@@ -1,10 +1,11 @@
 /* Lokaler Server für Tests: liefert public/ und api/ mit denselben Kopfzeilen wie auf Vercel. */
+import { fileURLToPath } from 'node:url';
 import { createServer } from 'node:http';
 import { readFile } from 'node:fs/promises';
 import { extname, join, normalize } from 'node:path';
 import { kontrolle } from '../lib/kern.mjs';
 import { github } from './falsch.mjs';
-const hier = new URL('..', import.meta.url).pathname, kopf = JSON.parse(await readFile(join(hier, 'vercel.json'))).headers[0].headers;
+const hier = fileURLToPath(new URL('..', import.meta.url)), kopf = JSON.parse(await readFile(join(hier, 'vercel.json'))).headers[0].headers;
 const ART = { '.html': 'text/html; charset=utf-8', '.js': 'text/javascript', '.mjs': 'text/javascript', '.css': 'text/css', '.json': 'application/json', '.svg': 'image/svg+xml', '.png': 'image/png', '.woff2': 'font/woff2', '.webmanifest': 'application/manifest+json' };
 export async function starte(port = 0) {
   const G = await github(join(hier, '../inhalte')); let f;
@@ -21,4 +22,4 @@ export async function starte(port = 0) {
   const E = { ADRESSE: `http://localhost:${s.address().port}`, GITHUB_API: `http://localhost:${G.port}`, GITHUB_WEB: `http://localhost:${G.port}`, GITHUB_CLIENT_ID: 'app', GITHUB_CLIENT_SECRET: 'geheim-app-nur-fuer-tests', ERLAUBT: '1, 2', REPO: 'wir/seite' };
   f = kontrolle(E); return { G, E, adresse: E.ADRESSE, neu: x => { f = kontrolle({ ...E, ...x }); }, zu: () => { s.close(); G.zu(); } };
 }
-if (process.argv[1] === new URL(import.meta.url).pathname) { const x = await starte(+process.argv[2] || 8130); console.log(x.adresse); }
+if (process.argv[1] === fileURLToPath(import.meta.url)) { const x = await starte(+process.argv[2] || 8130); console.log(x.adresse); }

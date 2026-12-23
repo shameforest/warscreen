@@ -1,10 +1,11 @@
 /* node werkzeug/seite.mjs: baut die fertige Seite nach ausgabe/. Vercel ruft das bei jeder Änderung auf.
    Nur diese Dateien werden öffentlich. inhalte/, aenderungen/, werkzeug/ und kontrolle/ gehören nie dazu. */
+import { fileURLToPath } from 'node:url';
 import { cp, mkdir, readFile, rm, writeFile } from 'node:fs/promises';
 import { join } from 'node:path';
 import { baue } from './daten.mjs';
 import { SEITE, liesInhalte } from './dateien.mjs';
-const wurzel = new URL('..', import.meta.url).pathname, ziel = join(wurzel, 'ausgabe');
+const wurzel = fileURLToPath(new URL('..', import.meta.url)), ziel = join(wurzel, 'ausgabe');
 const { orte, gemeinsam, gleich } = await liesInhalte(join(wurzel, 'inhalte'));
 const seite = { ...baue(orte, gemeinsam), ...gleich };
 const text = JSON.stringify(seite), fehlt = [];

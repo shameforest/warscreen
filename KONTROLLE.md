@@ -24,7 +24,7 @@ Entwürfe liegen im Zweig `entwuerfe`. Eine Freigabe schreibt Text und Verlauf i
    - Callback URL: `https://ADRESSE/api/zurueck`
    - Webhook ausschalten
    - Repository permissions: Contents „Read and write“, sonst nichts
-   - Only on this account
+   - „Any account“. Bei „Only on this account“ kann sich laut GitHub außer dem Besitzer vermutlich niemand anmelden. Hinein kommt trotzdem nur, wer in `ERLAUBT` steht.
    - danach nur im Projekt `warscreen` installieren und ein Client secret erzeugen
 3. **Vercel-Projekt** aus diesem GitHub-Projekt anlegen, Root Directory `kontrolle`. Umgebungswerte, nur für Production:
 
@@ -38,6 +38,8 @@ Entwürfe liegen im Zweig `entwuerfe`. Eine Freigabe schreibt Text und Verlauf i
 | `ERLAUBT` | Nummern der erlaubten GitHub-Konten, mit Komma. Die Nummer steht unter `https://api.github.com/users/NAME` bei `id`. |
 
 4. Die zweite Person im GitHub-Projekt als Mitarbeiter einladen.
+
+5. Das Vercel-Projekt der Website unter Settings, Git mit diesem GitHub-Projekt verbinden. Sonst erscheinen Freigaben nicht von selbst.
 
 ## Neue Fassung der Seite übernehmen
 

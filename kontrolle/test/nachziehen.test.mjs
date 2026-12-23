@@ -1,7 +1,8 @@
+import { fileURLToPath } from 'node:url';
 import test from 'node:test'; import assert from 'node:assert/strict';
 import { cpSync, mkdirSync, mkdtempSync, readFileSync, writeFileSync } from 'node:fs'; import { tmpdir } from 'node:os'; import { join } from 'node:path'; import { spawnSync } from 'node:child_process';
 import { SEITE } from '../../werkzeug/dateien.mjs';
-const w = new URL('../..', import.meta.url).pathname, node = (...a) => spawnSync('node', a, { encoding: 'utf8' });
+const w = fileURLToPath(new URL('../..', import.meta.url)), node = (...a) => spawnSync('node', a, { encoding: 'utf8' });
 const aufbau = () => { const d = mkdtempSync(join(tmpdir(), 'nz-')); cpSync(join(w, 'inhalte'), join(d, 'inhalte'), { recursive: true }); mkdirSync(join(d, 'aenderungen')); mkdirSync(join(d, 'neu')); for (const f of SEITE) writeFileSync(join(d, 'neu', f), f); assert.equal(node(join(w, 'werkzeug/bauen.mjs'), join(d, 'inhalte'), join(d, 'neu/daten')).status, 0); return d; };
 const lies = (d, id) => JSON.parse(readFileSync(join(d, `inhalte/orte/${id}.json`))), am = i => ({ am: `2026-12-24T0${i}:00:00Z`, von: {} });
 const leg = (d, a) => writeFileSync(join(d, `aenderungen/${a.id}.json`), JSON.stringify(a)), zieh = d => node(join(w, 'werkzeug/nachziehen.mjs'), join(d, 'neu'), d);
