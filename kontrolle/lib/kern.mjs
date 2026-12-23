@@ -13,7 +13,8 @@ const kennung = () => new Date().toISOString().replace(/[-:]/g, '').replace('T',
 
 export function kontrolle(env) {
   const adresse = new URL(env.ADRESSE).origin, web = env.GITHUB_WEB ?? 'https://github.com', api = env.GITHUB_API ?? 'https://api.github.com';
-  const erlaubt = new Set((env.ERLAUBT ?? '').split(',').map(s => s.trim()).filter(Boolean));
+  /* Nummer des GitHub-Kontos, dahinter auf Wunsch der Name, den die Kontrollseite zeigt: 123=anna, 456 */
+  const erlaubt = new Map((env.ERLAUBT ?? '').split(',').map(s => s.split('=').map(t => t.trim())).filter(([nr]) => /^\d+$/.test(nr)));
   /* Wer veröffentlichen darf. Leer heißt: alle Erlaubten. Vercel baut im kostenlosen Tarif bei privaten Projekten
      nur, was der Besitzer selbst nach GitHub schreibt. */
   const frei = new Set((env.FREIGABE ?? '').split(',').map(s => s.trim()).filter(Boolean)), darf = ich => !frei.size || frei.has(String(ich.id));
@@ -38,7 +39,7 @@ export function kontrolle(env) {
       /* Die Nummer des Kontos bleibt gleich, ein Name könnte den Besitzer wechseln. */
       if (!erlaubt.has(String(wer.id))) return start('konto', [weg]);
       const dauer = Math.min(STUNDEN * 3600, t.expires_in ?? STUNDEN * 3600);
-      return start('', [weg, cookie(SITZUNG, zu({ token: t.access_token, id: wer.id, name: wer.login }, env.GITHUB_CLIENT_SECRET, 'sitzung', dauer), dauer)]);
+      return start('', [weg, cookie(SITZUNG, zu({ token: t.access_token, id: wer.id, name: erlaubt.get(String(wer.id)) || wer.login }, env.GITHUB_CLIENT_SECRET, 'sitzung', dauer), dauer)]);
     },
 
     'POST abmelden': () => antwort(200, {}, { 'set-cookie': cookie(SITZUNG, '', 0) }),

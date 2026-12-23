@@ -35,7 +35,7 @@ Entwürfe liegen im Zweig `entwuerfe`. Eine Freigabe schreibt Text und Verlauf i
 | `GITHUB_CLIENT_ID` | aus der GitHub-App |
 | `GITHUB_CLIENT_SECRET` | aus der GitHub-App, als „Sensitive“ |
 | `FREIGABE` | Nummern der Konten, die veröffentlichen dürfen. Im kostenlosen Vercel-Tarif nur die Nummer des Besitzers, siehe unten. |
-| `ERLAUBT` | Nummern der erlaubten GitHub-Konten, mit Komma. Die Nummer steht unter `https://api.github.com/users/NAME` bei `id`. |
+| `ERLAUBT` | Nummern der erlaubten GitHub-Konten, mit Komma, dahinter auf Wunsch der angezeigte Name: `123=anna, 456=ben`. Die Nummer steht unter `https://api.github.com/users/NAME` bei `id`. |
 
 4. Die zweite Person im GitHub-Projekt als Mitarbeiter einladen.
 

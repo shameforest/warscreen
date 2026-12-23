@@ -32,6 +32,10 @@ test('Cookie: geschützt, verändert ungültig, Anmelde-Cookie ist keine Sitzung
 test('Token und Geheimnisse stehen in keiner Antwort', async () => { for (const w of ['ich', 'stand', 'ort?id=gaza']) { const t = JSON.stringify((await hol(w, DU)).d); assert.ok(!/ghu_|geheim-app-nur-fuer-tests/.test(t)); } });
 test('Fremde Seite kann nichts auslösen', async () => { assert.equal((await post('entwurf', DU, {}, 'https://boese.example')).s, 403); const r = await fetch(`${adresse}/api/freigeben`, { method: 'POST', headers: { cookie: DU, origin: adresse, 'content-type': 'text/plain' }, body: '{}' }); assert.equal(r.status, 403); });
 test('Wer von der Liste fällt oder den Zugriff verliert, ist sofort draußen', async () => { X.neu({ ERLAUBT: '1' }); assert.equal((await hol('stand', ZWEI)).s, 401); X.neu({}); G.kein.add(2); assert.equal((await hol('stand', ZWEI)).s, 404); G.kein.delete(2); assert.equal((await hol('stand', ZWEI)).s, 200); });
+test('Angezeigter Name kommt aus der Liste, sonst von GitHub', async () => {
+  X.neu({ ERLAUBT: '1=shame, 2' }); assert.equal((await hol('ich', (await melde({ id: 1, login: 'erste' })).k)).d.name, 'shame'); assert.equal((await hol('ich', (await melde({ id: 2, login: 'zweite' })).k)).d.name, 'zweite');
+  X.neu({ ERLAUBT: '=x, abc' }); assert.equal((await hol('ich', DU)).s, 401); X.neu({});
+});
 test('Leere Liste erlaubter Konten lässt niemanden hinein', async () => { X.neu({ ERLAUBT: '' }); assert.equal((await hol('ich', DU)).s, 401); X.neu({}); });
 test('Ist die Freigabe beschränkt, kann die andere Person nur Entwürfe schreiben', async () => {
   X.neu({ FREIGABE: '1' }); const o = ort('haiti'), e = await entwurf(ZWEI, 'haiti', [{ art: 'setze', pfad: '/text/kurz', alt: o.text.kurz, neu: 'Vorschlag.' }]);
