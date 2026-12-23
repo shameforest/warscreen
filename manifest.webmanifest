@@ -1,0 +1,31 @@
+{
+  "name": "WARSCREEN",
+  "short_name": "WARSCREEN",
+  "description": "Eine Weltkarte, die Kriege und Krisen einfach erklärt: was geschieht, wie es dazu kam, wer beteiligt ist und was jede Seite sagt. Mit Quellen.",
+  "lang": "de",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#1c1c1c",
+  "theme_color": "#1c1c1c",
+  "icons": [
+    {
+      "src": "zeichen/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "zeichen/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "zeichen/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
