@@ -732,7 +732,7 @@ dialog:not(#film),.kb,.vor{border-radius:8px}dialog:not(#film){border:2px solid 
 .kli{margin-top:2px}.kli summary{cursor:pointer;color:var(--leise);text-decoration:underline;text-underline-offset:4px;min-height:32px;display:inline-flex;align-items:center;font-weight:400;font-size:16px}.kli p{font-weight:400;font-size:16.5px;line-height:1.45;padding-top:2px}
 
 /* Neueste Ereignisse unter der Weltkarte, als Tageskarten. Die Karte lässt unten Platz, damit man den ersten Tag sieht */
-:root{--blick:92px}@media(min-width:861px){.aufkarte #welt{height:calc(100dvh - 74px - var(--blick));min-height:480px}.aufkarte .karte{flex:1;height:auto;min-height:260px}}
+:root{--blick:146px}@media(min-width:861px){.aufkarte #welt{height:calc(100dvh - 74px - var(--blick));min-height:480px}.aufkarte .karte{flex:1;height:auto;min-height:260px}}
 @media(max-width:860px),(max-height:520px){.aufkarte #welt{height:auto!important;min-height:0!important}.aufkarte .karte{flex:none!important;height:max(300px,44dvh)!important}}
 body:not(.aufkarte) #feed{display:none}
 #feed{padding-block:10px 44px}
@@ -747,8 +747,30 @@ body:not(.aufkarte) #feed{display:none}
 @media(min-width:861px) and (max-width:1100px){.vm{grid-template-columns:repeat(3,minmax(0,1fr))}.vm section:nth-child(4){display:none}}
 @media(max-width:860px){.vm{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;margin-inline:-18px;padding-inline:18px;scroll-padding-inline:18px;scrollbar-width:none;align-items:flex-start}.vm section{flex:none;width:min(80vw,340px);scroll-snap-align:start}}
 @media(max-width:359px){#feed .fdk h2{font-size:19px}#feed .fdk a{font-size:15px;white-space:nowrap}}
+/* Storys stehen in den Tageskarten: rundes Foto mit gelbem Ring, grau = schon gesehen */
+.fli{display:flex;gap:4px 22px;flex-wrap:wrap;justify-content:flex-end}.fal{font-size:16px;text-decoration:underline;text-underline-offset:4px;min-height:44px;margin-block:-12px;color:var(--ink)}
+.mx .fx{display:grid;grid-template-columns:44px minmax(0,1fr);gap:12px;align-items:center;min-height:62px}.fs .ru{--rg:38px;outline:2.5px solid var(--akz);outline-offset:2px;margin-left:3px}.fs.ge .ru{outline-color:#6d6d6d}.mx .fx>:is(.zei,svg){justify-self:center}
+.mx section{display:flex;flex-direction:column}.tsp{display:flex;align-items:center;justify-content:center;gap:9px;min-height:44px;margin:auto 0 6px;border:2px solid var(--strich);border-radius:8px;font-size:15px;font-weight:700;color:var(--ink)}.tsp .ik{position:static!important;flex:none;margin:0!important;width:15px;height:15px;fill:var(--akz)}@media(hover:hover){.tsp:hover{border-color:var(--ink)}}
+@media(max-width:359px){.fli{gap:0 12px}#feed .fdk{flex-wrap:wrap;gap:0 14px}#feed .fdk :is(a,.fal){margin-block:0;min-height:36px}}
+@media(min-width:360px) and (max-width:480px){#feed .fdk{gap:10px}#feed .fdk h2{font-size:18.5px;white-space:nowrap}.fli{flex-wrap:nowrap;gap:12px}#feed .fdk a,.fal{font-size:14px;white-space:nowrap}}
 
 .um[hidden]{display:none}.um button{background:var(--bg);color:var(--ink);font-weight:700}
+
+/* Startseite am PC: Karte über die volle Breite, eine gemeinsame Kante */
+.satz .tippo{display:none}
+@media(min-width:861px){:root{--blick:108px;--rand:clamp(24px,2vw,44px)}.kopf.g,#feed.g,#welt .satz.g{padding-inline:var(--rand)}
+ .zo,.reg{right:var(--rand)}.zrk,.tipp,.kb,.vor{left:var(--rand)}.um{right:var(--rand)}#li.g{padding-inline:var(--rand)}
+ .satz{gap:2px;padding-block:0 8px}#satz{font-size:18px;display:flex;flex-wrap:wrap;align-items:center;gap:0 22px}#satz .dazu{font-size:18px;padding:0;gap:0 22px}.satz .fil{min-height:40px}
+ .vm{gap:clamp(12px,1vw,20px)}.vm svg:has(.land){max-height:230px}}
+@media(min-width:861px) and (max-width:1240px){#satz,#satz .dazu{font-size:16px;gap:0 16px}.tipp{display:none}}
+@media (min-width:1200px) and (min-height:560px) and (min-aspect-ratio:17/10){#welt{position:relative}
+ #welt:not(:has(.alsliste)) .satz{position:absolute;z-index:3;left:var(--rand);bottom:20px;width:316px;padding:0!important;display:grid;gap:12px;pointer-events:none}
+ #welt:not(:has(.alsliste)) .satz :is(button,#folge){pointer-events:auto}
+ #welt:not(:has(.alsliste)) .tippo{display:block;color:var(--leise);font-size:16px;line-height:1.35;max-width:17em}
+ #welt:not(:has(.alsliste)) :is(#satz,#satz .dazu){display:grid;justify-items:start;gap:2px;font-size:18px}
+ #welt:not(:has(.alsliste)) #satz .fil{min-height:38px;border-bottom-width:0}#welt:not(:has(.alsliste)) #satz .fil:hover{text-decoration:underline;text-underline-offset:5px;text-decoration-thickness:2px}
+ #welt:not(:has(.alsliste)) .satz p:not(.tippo){display:grid;gap:12px}#welt:not(:has(.alsliste)) #zufall{margin:0;width:100%;padding-inline:8px;font-size:15.5px;white-space:nowrap;text-align:center;justify-content:center}#welt:not(:has(.alsliste)) #folge{display:flex;flex-wrap:wrap;gap:6px 8px}#welt:not(:has(.alsliste)) #folge button:not(.alles){padding-inline:12px}#welt:not(:has(.alsliste)) #folge .alles{padding-inline:2px;font-size:16px;white-space:nowrap}#welt:not(:has(.alsliste)) #folge>span:first-child{width:100%;font-size:16px}
+ .tipp{display:none}:is(.offen,.kontan) #welt .satz,#welt:has(.zeit) .satz{display:none!important}}
 
 /* Benennung: Land oder Region groß, Ort kleiner darunter, nie abgeschnitten */
 .l1,.l2{display:block}.l2{font-size:.84em;font-weight:500;line-height:1.2;opacity:.86}

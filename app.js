@@ -35,9 +35,11 @@ const grund=()=>`<path class="netz" d="${K.netz}"/><path class="land" d="${K.lan
 const REG={'Welt':null,'Amerika':[330,150,520],'Europa':[880,60,420],'Afrika':[830,300,480],'Naher Osten':[1060,210,300],'Asien':[1250,200,520]};
 let regAn='Welt';
 const feld=()=>{const r=$('#k').getBoundingClientRect();return[r.width||1200,r.height||600]};
-const passt=()=>{const[w,h]=feld();const br=Math.max(K.w*.94,K.h*w/h);return{x:(K.w-br)/2-10,y:(K.h-br*h/w)*(w<600?.3:.5),w:br}};
+/* Am PC füllt das Festland die Karte. Liegen die Filter links auf der Karte, rückt sie nach rechts, damit Amerika frei bleibt */
+const pcBreit=matchMedia('(min-width:1200px) and (min-height:560px) and (min-aspect-ratio:17/10)'),LAND=[128,10,1880,874],passtPC=(w,h)=>{const s=Math.min(w/(LAND[2]-LAND[0]),h/(LAND[3]-LAND[1])),bl=(LAND[2]-LAND[0])*s,frei=w-bl;let l=frei/2;if(pcBreit.matches){const p=$('.satz');l=Math.max(l,Math.min(frei,p.offsetLeft+p.offsetWidth+14-(400-LAND[0])*s))}return{x:LAND[0]-l/s,y:LAND[1]-(h/s-(LAND[3]-LAND[1]))/2,w:w/s}};
+const passt=()=>{const[w,h]=feld();if(w>860)return passtPC(w,h);const br=Math.max(K.w*.94,K.h*w/h);return{x:(K.w-br)/2-10,y:(K.h-br*h/w)*(w<600?.3:.5),w:br}};
 function setz(v){const[w,h]=feld(),s=$('#k'),hh=v.w*h/w;const z=kont?.9:.35;v={w:v.w,x:Math.max(-v.w*z,Math.min(K.w-v.w*(1-z),v.x)),y:Math.max(-hh*z,Math.min(K.h-hh*(1-z),v.y))};vb=v;s.style.touchAction=v.w<passt().w*.95?'none':'pan-y';$('#zm').disabled=v.w>=passt().w*.98;$('#zp').disabled=v.w<=150;s.setAttribute('viewBox',`${v.x} ${v.y} ${v.w} ${v.w*h/w}`);const f=v.w/w,nah=v.w<620;
- const gr=nah?(w<600?9:12):kont?(w<600?6.5:10):w<600?4.6:7.5;s.classList.toggle('klein',gr<7);s.querySelectorAll('[data-id]').forEach(c=>c.setAttribute('transform',`translate(${c.dataset.x} ${c.dataset.y}) scale(${gr*f})`));
+ const gr=nah?(w<600?9:12):kont?(w<600?6.5:10):w<600?4.6:w>1700?9.2:7.5;s.classList.toggle('klein',gr<7);s.querySelectorAll('[data-id]').forEach(c=>c.setAttribute('transform',`translate(${c.dataset.x} ${c.dataset.y}) scale(${gr*f})`));
  const da=I.orte.filter(o=>sicht(o)&&(!kont||kon(o)===kont)&&o.x>v.x&&o.x<v.x+v.w&&o.y>v.y&&o.y<v.y+v.w*h/w);
  let t='';const belegt=[];if(nah||wahl){for(const o of (nah?da.filter(o=>(o.y-v.y)/f<h-76||w>=600):[]).concat(wahl?[I.orte.find(o=>o.id===wahl)]:[]).reverse()){const b=[(o.x-v.x)/f+12,(o.y-v.y)/f-9,o.name.length*8.4,18];if(b[0]+b[2]>w-6)b[0]-=b[2]+24;
   if(belegt.some(a=>a[0]<b[0]+b[2]&&b[0]<a[0]+a[2]&&a[1]<b[1]+b[3]&&b[1]<a[1]+a[3])||da.some(p=>p!==o&&(p.x-v.x)/f>b[0]-6&&(p.x-v.x)/f<b[0]+b[2]&&Math.abs((p.y-v.y)/f-b[1]-9)<11))continue;belegt.push(b);
@@ -502,14 +504,14 @@ function zuletztSzene(e,o,a,rein,foto,zoom){const[n,x,y]=e.ort,b=Math.max(70,Mat
 const zuletztInfo=(e,seiten0,txt)=>seiten0(`<section><h3>${zk('zeit')}${e.kein?'Zuletzt':`${kurzTag(e.d)} ${e.d.slice(0,4)}`}</h3><p class="fit">${esc(e.satz)}</p><p>${esc(e.mehr)}</p></section>${txt('Was ist offen oder umstritten?',e.offen?`<p>${esc(e.offen)}</p>`:'')}${txt(e.q.length===1?'Quelle':`${e.q.length} Quellen`,`<ul class="fhl fzq">${e.q.map(q=>`<li><a href="${url(q.u)}" target="_blank" rel="noopener">${esc(q.h)}</a> <small>${kurzTag(q.d)}${q.d.slice(0,4)==='2026'?'':' '+q.d.slice(0,4)}</small><p class="beleg">${esc(q.k)}</p></li>`).join('')}</ul>`)}`);
 /* ---- Nachrichten-Story: die Reihe über der Karte zeigt Ereignisse statt Konflikte. Dieselben Daten wie „Zuletzt“. ---- */
 let neuGesehen=[];try{neuGesehen=JSON.parse(localStorage.getItem('ws-neu')||'[]')}catch(_){}
-const nzId=o=>o.id+' '+o.nz.d,nzMerk=o=>{const k=nzId(o);if(neuGesehen.includes(k))return;neuGesehen.push(k);neuGesehen=neuGesehen.slice(-300);try{localStorage.setItem('ws-neu',JSON.stringify(neuGesehen))}catch(_){}document.querySelectorAll(`[data-nz="${o.id}"]`).forEach(x=>x.classList.add('ge'))};
+const nzId=o=>o.id+' '+o.nz.d,nzMerk=o=>{const k=nzId(o);if(neuGesehen.includes(k))return;neuGesehen.push(k);neuGesehen=neuGesehen.slice(-300);try{localStorage.setItem('ws-neu',JSON.stringify(neuGesehen))}catch(_){}document.querySelectorAll(`[data-nz="${o.id}"],[data-tst="${o.id}"]`).forEach(x=>x.classList.add('ge'))};
 /* Neueste zuerst, je Konflikt nur das jüngste Ereignis. Am selben Tag gemischt, nicht zweimal dieselbe Gegend nacheinander, höchstens zwei der bekannten Kriege. Nie nach Totenzahl. */
 function neuFolge(n=8){const A=I.orte.filter(o=>o.nz&&sicht(o)&&(!kont||kon(o)===kont)).sort((a,b)=>a.nz.d<b.nz.d?1:a.nz.d>b.nz.d?-1:wurf(a.id+storyTag)-wurf(b.id+storyTag)),F=[];let bek=0;
  while(A.length&&F.length<n){const l=F[F.length-1],tag=A.filter(o=>o.nz.d===A[0].nz.d);let o=tag.find(o=>o.region!==l?.region&&!(o.bekannt&&(bek>1||l?.bekannt)))||tag.find(o=>!(o.bekannt&&bek>1))||tag[0];A.splice(A.indexOf(o),1);if(o.bekannt&&bek>1)continue;if(o.bekannt)bek++;F.push(o)}return F}
 const tagKurz=t=>{const h=new Date(storyTag+'T12:00'),n=Math.round((h-new Date(t+'T12:00'))/864e5);return n===0?'Heute':n===1?'Gestern':kurzTag(t)};
 const nzKnopf=o=>`<button class="stk nz${neuGesehen.includes(nzId(o))?' ge':''}" data-nz="${o.id}" aria-label="${esc(tagKurz(o.nz.d))}, ${esc(o.name)}: ${esc(o.nz.k)}. Ansehen"><u>${rund(o)}</u><span><b>${o.nz.o?zweiZ(...o.nz.o.split(/, (.*)/)):doppel(o)}</b><em>${esc(o.nz.k)}</em><small>${tagKurz(o.nz.d)}</small></span></button>`;
 let nzFolge=[];
-function reihe0(){const w=$('#sreihe');if(!w||!I)return;setTimeout(unterKarte);stFolge=storyFolge();nzFolge=neuFolge();w.hidden=!stFolge.length;w.innerHTML=`<h2 class="sr0">Neueste Ereignisse${kont?': '+kont:''}</h2><div class="srl">${nzFolge.map(nzKnopf).join('')}</div><button class="stk alle" id="stalle" aria-label="Alle ${stFolge.length} Konflikte als Story"><u><i class="ru oz">${stFolge.length}</i></u><span><b>Alle Konflikte</b><em>als Story ansehen</em></span></button>`}
+function reihe0(){const w=$('#sreihe');if(!w||!I)return;stFolge=storyFolge();nzFolge=neuFolge();w.hidden=true;setTimeout(unterKarte)}
 const nzFoto=(o,B)=>{const F=Object.entries(B.f||{}).flatMap(([i,l])=>l.map((x,m)=>[+i,m,x])).filter(x=>!x[2].sat);if(!F.length)return null;return(o.rb&&F.find(x=>x[0]===o.rb[0]&&x[1]===o.rb[1])||F.sort((a,b)=>b[0]-a[0])[0])[2]};
 function neuSzenen(L,D){const rein=(e,ms)=>e.querySelectorAll('[data-ab]').forEach(x=>{const k=ruhig.matches?1:1-(1-KLEMM((ms-x.dataset.ab)/480))**3;x.style.opacity=k;x.style.transform=k<1?`translateY(${14*(1-k)}px)`:''}),zoom=(e,p)=>{const i=e.querySelector('.fi img');if(i&&!ruhig.matches)i.style.transform=`scale(${1.1-.08*p})`};
  const S=L.map(o=>{const d=D[0][o.id],B=D[1][o.id]||{},e=d.zuletzt[d.zuletzt.length-1],x=nzFoto(o,B),[wo]=(x?.cap||'').split(':');
@@ -748,7 +750,7 @@ function texte(){const l=[...I.orte].sort((a,b)=>b.stand_datum.localeCompare(a.s
 function ortBerichte(id){berichte().then(D=>{const da=new Set(),L=D.berichte.filter(b=>b.o.includes(id)),X=L.filter(b=>b.e==null||!da.has(b.e)&&da.add(b.e)),z=$('#f-wo');if(!L.length||!z||decodeURIComponent(location.hash.slice(1))!==id||$('#f-neu'))return;
  z.insertAdjacentHTML('beforebegin',`<section class="q g" id="f-neu"><h2>Neueste Berichte</h2><ul class="nb-ob3">${X.slice(0,3).map(x=>x.e!=null?ereignis(D,x.e,D.berichte.filter(y=>y.e===x.e),`<span>${kurzDat(x.d)}</span>`):bericht(D,x,`<span>${kurzDat(x.d)}</span>`)).join('')}</ul>${X.length>3?`<a class="kn" href="#neu-${id}">Alle ${X.length} Einträge der letzten 90 Tage</a>`:''}</section>`)}).catch(()=>{})}
 
-/* Unter der Weltkarte: neueste Ereignisse als Tageskarten. Gelb = steht darunter, grau = weitere Orte des Tages. Neuestes zuerst, je Tag und Ort ein Eintrag, am selben Tag zuerst Ereignisse mit mehreren Quellen, Erdteile abwechselnd. Nie nach Totenzahl. */
+/* Unter der Weltkarte: Storys und Berichte zusammen als Tageskarten (Konzept 1, 23.12.2026 20:01). Rundes Foto mit gelbem Ring = Story, Zeichen = Bericht. Gelb = steht darunter, grau = weitere Orte des Tages. Neuestes zuerst, je Tag und Ort ein Eintrag, am selben Tag zuerst Ereignisse mit mehreren Quellen, Erdteile abwechselnd. Nie nach Totenzahl. */
 let feedX=[];
 function feedDaten(D){const da=new Set(),weg=new Set(),X=[];
  const inK=k=>{const o=alleO(k);return o&&sicht(o)&&(!kont||kon(o)===kont)},R=D.berichte.map((b,i)=>[b,i]).sort((a,b)=>a[0].d<b[0].d?1:a[0].d>b[0].d?-1:(a[0].e==null)-(b[0].e==null)||a[1]-b[1]);
@@ -763,13 +765,32 @@ const fWas=()=>[kont,...(typeof aus!=='undefined'&&aus.size?[...aus].map(k=>ART[
 const fLand=(x,e)=>`<b class="fla">${lw(x.o.vl||x.o.name)}</b>${e?fErd(x):''}${x.o.vo?`<span class="flo">${lw(x.o.vo)}</span>`:''}`;
 const fKnopf=(x,i,h)=>`<button class="fx" data-i="${i}" aria-expanded="false">${h}</button>`;
 const fDetail=(D,i)=>{const x=feedX[i];return`<div class="fde" data-de="${i}"><ul>${x.b.e==null?bericht(D,x.b):ereignis(D,x.b.e,x.L)}</ul><a class="kn" href="#${x.o.id}">Den Konflikt verstehen</a></div>`};
-function fKarten(X){const T=fTage(X,4);return`<div class="vm">${T.map(t=>{const A=fAm(X,t),L=fWahl(A,3),an=i=>L.some(l=>l[1]===i),P=A.filter(([,i])=>!an(i)).concat(L);return`<section><h3>${fTagN(t)[0]}<small>${fTagN(t)[1]}</small></h3><svg viewBox="240 30 1640 760" role="img" aria-label="Karte: ${A.length} Orte mit Meldungen vom ${kurzDat(t)}">${grund()}${P.map(([x,i])=>`<circle cx="${x.o.x}" cy="${x.o.y}" r="${an(i)?26:13}" class="${an(i)?'an':''}" data-p="${i}"/>`).join('')}</svg>${L.map(([x,i])=>fKnopf(x,i,`<span class="fll">${fLand(x,1)}</span><span class="flt">${lw(x.t)}</span>`)).join('')}</section>`}).join('')}</div>`}
+
+/* Je Tag und Ort ein Eintrag aus beiden Quellen. Gibt es eine Story, führt sie. */
+function mix(D){const X=feedDaten(D).map(x=>({...x})),bis=tagVor(D.bis,14);for(const o of I.orte)if(o.nz&&o.nz.d>=bis&&sicht(o)&&(!kont||kon(o)===kont)){const x=X.find(x=>x.o.id===o.id&&x.d===o.nz.d);x?x.s=1:X.push({d:o.nz.d,o,s:1,L:[],t:o.nz.k})}return X.sort((a,b)=>a.d<b.d?1:a.d>b.d?-1:0)}
+/* Storys eines Tages: gemischt wie in der Reihe, höchstens zwei der bekannten Kriege */
+function tagFolge(t,n=8){const A=I.orte.filter(o=>o.nz?.d===t&&sicht(o)&&(!kont||kon(o)===kont)).sort((a,b)=>wurf(a.id+storyTag)-wurf(b.id+storyTag)),F=[];let bek=0;while(A.length&&F.length<n){const l=F[F.length-1],o=A.find(o=>o.region!==l?.region&&!(o.bekannt&&(bek>1||l?.bekannt)))||A.find(o=>!(o.bekannt&&bek>1));if(!o)break;A.splice(A.indexOf(o),1);if(o.bekannt)bek++;F.push(o)}return F}
+const fGe=o=>neuGesehen.includes(nzId(o))?' ge':'',mStory=(X,t,n)=>{const F=tagFolge(t,99).map(o=>{const i=X.findIndex(x=>x.o===o&&x.d===t);return[X[i],i]});return fWahl(F,n)},
+ mRest=(X,t,n)=>fWahl(fAm(X,t).filter(([x])=>!x.s),n),
+ sKnopf=(x,i)=>`<button class="fx fs${fGe(x.o)}" data-i="${i}" data-tst="${x.o.id}" data-tg="${x.d}" aria-label="Story: ${esc(x.o.name)}, ${esc(x.o.nz.k)}">${rund(x.o)}<span><span class="fll">${fLand(x,1)}</span><span class="flt">${lw(x.o.nz.k)}</span></span></button>`,
+ rKnopf=(x,i)=>fKnopf(x,i,`${zeichen(x.o.krise)}<span><span class="fll">${fLand(x,1)}</span><span class="flt">${lw(x.t)}</span></span>`),
+ mWahl=(X,t,n)=>{const S=mStory(X,t,n);return S.concat(S.length<n?mRest(X,t,n-S.length):[])},
+ orteZahl=n=>n===1?'1 Ort':n+' Orte',spiel=()=>zk('spiel'),
+ alleKn=()=>`<button class="fal" id="stalle">Alle ${stFolge.length} Storys</button>`;
+const mKarte=(X,t,L)=>{const an=i=>L.some(l=>l[1]===i),A=fAm(X,t),P=A.filter(([,i])=>!an(i)).concat(L);return`<svg viewBox="240 30 1640 760" role="img" aria-label="Karte: ${orteZahl(A.length)} mit Meldungen vom ${kurzDat(t)}">${grund()}${P.map(([x,i])=>`<circle cx="${x.o.x}" cy="${x.o.y}" r="${an(i)?26:13}" class="${an(i)?'an':''}" data-p="${i}"/>`).join('')}</svg>`};
+const tagKopf=(X,t)=>`<h3>${fTagN(t)[0]}<small>${fTagN(t)[1]}</small></h3>`,tagSp=(X,t)=>{const n=tagFolge(t).length;return n?`<button class="tsp" data-tag0="${t}">${spiel()}${n===1?'1 Story':n+' Storys'} ansehen</button>`:''};
+function fKarten(X){return`<div class="vm mx">${fTage(X,4).map(t=>{const L=mWahl(X,t,3);return`<section>${tagKopf(X,t)}${mKarte(X,t,L)}${L.map(([x,i])=>x.s?sKnopf(x,i):rKnopf(x,i)).join('')}${tagSp(X,t)}</section>`}).join('')}</div>`}
 function fPunkt(i){document.querySelectorAll('.vm circle').forEach(c=>c.classList.toggle('hin',+c.dataset.p===i));document.querySelectorAll('#k .fpu').forEach(e=>e.remove());const x=feedX[i];if(!x||x.o.x==null)return;const r=vb?vb.w/60:22,c=document.createElementNS('http://www.w3.org/2000/svg','circle');for(const[k,v]of Object.entries({class:'fpu',cx:x.o.x,cy:x.o.y,r}))c.setAttribute(k,v);$('#k').append(c)}
+
 async function unterKarte(){const f=$('#feed');let D;try{D=await berichte()}catch(_){f.hidden=true;return}
- const X=feedX=feedDaten(D),w=fWas();f.hidden=false;
- f.innerHTML=`<div class="fdk"><h2 id="feed-h">Neueste Ereignisse${w?`: ${esc(w)}`:''}</h2><a href="#neu">Alle Berichte</a></div>${X.length?fKarten(X):'<p class="fno">In den letzten 14 Tagen haben wir dazu keine Berichte.</p>'}`;
+ const X=feedX=mix(D),w=fWas();f.hidden=false;
+ f.innerHTML=`<div class="fdk"><h2 id="feed-h">Neueste Ereignisse${w?`: ${esc(w)}`:''}</h2><span class="fli">${stFolge.length?alleKn():''}<a href="#neu">Alle Berichte</a></span></div>${X.length?fKarten(X):'<p class="fno">In den letzten 14 Tagen haben wir dazu keine Berichte.</p>'}`;
  f.onpointerover=f.onfocusin=e=>{const b=e.target.closest('.fx');if(b&&!(e.type==='pointerover'&&e.pointerType!=='mouse'))fPunkt(+b.dataset.i)};f.onpointerleave=()=>fPunkt(-1);
- f.onclick=e=>{const c=e.target.closest('.vm circle.an'),b=c?f.querySelector(`.fx[data-i="${c.dataset.p}"]`):e.target.closest('.fx');if(!b)return;const zu=b.getAttribute('aria-expanded')==='true';f.querySelectorAll('.fde').forEach(x=>x.remove());f.querySelectorAll('.fx').forEach(x=>x.setAttribute('aria-expanded','false'));if(zu)return;b.setAttribute('aria-expanded','true');b.insertAdjacentHTML('afterend',fDetail(D,+b.dataset.i));fPunkt(+b.dataset.i)}}
+ f.onclick=e=>{const c=e.target.closest('.vm circle.an'),b=c?f.querySelector(`.fx[data-i="${c.dataset.p}"]`):e.target.closest('.fx');if(!b)return;if(b.dataset.tst){if(c)b.click();return}
+  const zu=b.getAttribute('aria-expanded')==='true';f.querySelectorAll('.fde').forEach(x=>x.remove());f.querySelectorAll('.fx').forEach(x=>x.hasAttribute('aria-expanded')&&x.setAttribute('aria-expanded','false'));if(zu)return;b.setAttribute('aria-expanded','true');b.insertAdjacentHTML('afterend',fDetail(D,+b.dataset.i));fPunkt(+b.dataset.i)}}
+/* Tipp auf eine Story: sie beginnt, danach folgen die anderen Storys desselben Tages */
+document.addEventListener('click',e=>{const s=e.target.closest("[data-tst]"),t=e.target.closest('[data-tag0]');if(!s&&!t)return;const F=tagFolge(s?s.dataset.tg:t.dataset.tag0),o=s?I.orte.find(o=>o.id===s.dataset.tst):F[0];if(!F.includes(o))F.unshift(o);film(o.id,{news:F})});
+
 /* Wer mischt mit: je Akteur auf einen Blick, in wie vielen Konflikten er wie hilft */
 const HA={W:['waffe','Waffen','Waffen'],S:['soldat','Soldaten','Soldaten'],M:['lehre','Ausbildung, Ausrüstung','Ausbildung'],G:['geld','Geld','Geld'],H:['hilfe','Humanitäre Hilfe','Humanitäres'],D:['politik','Diplomatie','Diplomatie'],L:['handel','Handel, Energie','Handel'],A:['stop','Anderes','Anderes']};
 const HZ={'?':'umstritten',f:'früher',p:'geplant',k:'stimmt nur ab'},haZ=a=>[...(a||'')].find(c=>HZ[c]),haK=a=>[...(a||'')].filter(c=>HA[c]);

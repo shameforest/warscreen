@@ -7,7 +7,7 @@
 <title>WARSCREEN: Kriege und Krisen einfach erklärt</title>
 <meta name="description" content="Eine Weltkarte, die Kriege und Krisen einfach erklärt: was geschieht, wie es dazu kam, wer beteiligt ist und was jede Seite sagt. Mit Quellen.">
 <meta name="robots" content="noindex, nofollow">
-<link rel="manifest" href="manifest.webmanifest">
+<link rel="manifest" href="manifest.webmanifest" crossorigin="use-credentials">
 <meta name="apple-mobile-web-app-title" content="WARSCREEN">
 <style>
 @font-face{font-family:'Overpass';src:url(schriften/overpass-latin.woff2) format('woff2');font-weight:100 900;font-display:swap;unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
@@ -168,7 +168,7 @@ section.q{padding-block:36px 40px}
 }
 @media(prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
 </style>
-<link rel="stylesheet" href="funktionen.css?v=e8b76be369">
+<link rel="stylesheet" href="funktionen.css?v=48dd574484">
 </head>
 <body>
 <header class="kopf g">
@@ -177,7 +177,7 @@ section.q{padding-block:36px 40px}
 <div class="suche"><input id="suche" type="search" autocomplete="off" placeholder="Ort, Land, Gruppe" aria-label="Ort, Land oder Gruppe suchen"><ul id="treffer" hidden></ul></div>
 </header>
 <main id="welt">
-<div class="satz g"><div class="sreihe" id="sreihe" role="group" aria-label="Storys" hidden></div><h1 id="satz">Die Karte lädt …</h1>
+<div class="satz g"><div class="sreihe" id="sreihe" role="group" aria-label="Storys" hidden></div><p class="tippo">Tippe auf ein Zeichen. In 30 Sekunden weißt du, worum es geht.</p><h1 id="satz">Die Karte lädt …</h1>
 <p><span id="folge" role="group" aria-label="Nach Folgen filtern"></span><button class="kn" id="zufall">Zeig mir einen, den kaum jemand kennt</button></p></div>
 <div class="karte" id="karte-feld"><svg id="k" role="img" aria-label="Weltkarte der Kriege und Krisen. Alle Orte stehen auch als Liste unter Mehr."></svg>
 <div id="li" class="liste g" hidden></div>
@@ -204,8 +204,8 @@ section.q{padding-block:36px 40px}
  </div>
 </dialog><dialog id="fen"></dialog><div id="hin" role="status" hidden></div>
 
-<script src="app.js?v=e8b76be369"></script>
-<script src="karten.js?v=e8b76be369" defer></script>
-<script src="teilen.js?v=e8b76be369" defer></script>
+<script src="app.js?v=48dd574484"></script>
+<script src="karten.js?v=48dd574484" defer></script>
+<script src="teilen.js?v=48dd574484" defer></script>
 </body>
 </html>
