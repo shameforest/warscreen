@@ -921,4 +921,19 @@ summary u{white-space:nowrap}
 .lesen1::details-content{transition:none!important}
 #welt:has(.alsliste) .satz .tippo{display:none!important}
 
+/* ---- Storybilder (storybilder/einbau.py) ---- */
+#film .ft.sbt{padding-top:120px;justify-content:flex-end;gap:12px;background:linear-gradient(transparent,rgb(0 0 0/.74) 110px,rgb(0 0 0/.92) 45%,rgb(0 0 0/.95))}
+.fs1:has(.sbw){background:#1c1c1c}.sbw{position:absolute;inset:0;width:100%;height:100%}.sbb{fill:none;stroke:var(--blau);stroke-linecap:round}.sbb.str{stroke:#cfcfcf}.sbh{fill:var(--blau);stroke:#1c1c1c;stroke-width:0}
+.sbt .szh i{width:52px;height:52px;border-radius:10px}.sbt .szk{width:78px}.sbt .szk b{font-size:36px;padding:8px 0 4px}.sbt .szk b.mo{font-size:28px;padding:12px 0 8px}.sbt .szk small{min-height:0;font-size:14px;padding:7px 4px 5px}
+.ft.sbt.offen .fsz{background:rgb(0 0 0/.35)}
+.ft.sm.sbd{background:rgb(0 0 0/.68)}.fq~.ft.sm.sbd{padding-bottom:112px}@media(min-width:1100px){#film .ezb.n3{grid-template-columns:repeat(3,minmax(0,1fr));width:100%;max-width:none}}
+/* Breite Bilder: Text links, Karte rechts daneben */
+#film .sbq .ft.sbt{top:0;max-height:none;right:46%;padding-right:12px;justify-content:center;background:linear-gradient(90deg,rgb(0 0 0/.88) 82%,transparent)}
+#film .sbq .ft.sbt h2{font-size:clamp(26px,3.4cqw,52px)}
+
+/* ---- Wegkarten in der Story (storykorr.py) ---- */
+#film .gf .gfwe .on text{fill:#fff;paint-order:stroke;stroke:#141414;stroke-linejoin:round;font-weight:800;text-anchor:start}
+#film .wfq .ft{top:0;max-height:none;right:50%;padding-right:12px;justify-content:center;background:linear-gradient(90deg,rgb(0 0 0/.86) 80%,transparent)}
+#film .wfq .fgt{left:50%;right:0;padding-inline:20px 84px}
+
 #menu .vers{margin-top:18px;font-size:14px;color:var(--leise)}

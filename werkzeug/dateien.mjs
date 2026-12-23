@@ -5,7 +5,7 @@ import { join } from 'node:path';
 /* Aussehen und Technik der Seite, dazu Fotos */
 export const SEITE = ['index.html', 'app.js', 'karten.js', 'teilen.js', 'qrcode.js', 'funktionen.css', 'logo.png', 'manifest.webmanifest', 'version.json', 'fotos', 'videos', 'schriften', 'zeichen'];
 export const TEILE = ['index', 'orte', 'teilen', 'suche', 'bilder', 'verl'];
-export const GLEICH = ['berichte', 'karte', 'marken', 'regionen', 'zeit'];   // gelten für alle Orte, unverändert
+export const GLEICH = ['berichte', 'karte', 'marken', 'regionen', 'sbild', 'zeit'];   // gelten für alle Orte, unverändert
 const lies = async p => JSON.parse(await readFile(p, 'utf8'));
 export const schoen = x => JSON.stringify(x, null, 1) + '\n';
 
