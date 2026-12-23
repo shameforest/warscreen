@@ -868,3 +868,5 @@ summary u{white-space:nowrap}
 @media(max-width:380px){.fs1 .ft .fj:not(.sj):not(.sgz){font-size:29px}.fs1 .ft .fj.sgz{font-size:41px}}
 @media(max-height:799px) and (max-width:699px){.ft.sm.offen .fsz{padding:10px 14px;font-size:18px;line-height:1.28}.ft.sm .szr .fsz{font-size:19px}}
 #film .ft.fzl0 .fj,.stl p{flex-wrap:wrap}
+
+#menu .vers{margin-top:18px;font-size:14px;color:var(--leise)}
