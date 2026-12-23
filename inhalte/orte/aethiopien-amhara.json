@@ -1,0 +1,4365 @@
+{
+ "id": "aethiopien-amhara",
+ "text": {
+  "id": "aethiopien-amhara",
+  "name": "Äthiopien, Amhara",
+  "land": "Äthiopien",
+  "region": "Ostafrika und Horn von Afrika",
+  "lat": 11.6,
+  "lon": 38,
+  "alltag_land": "Äthiopien",
+  "art": "krieg",
+  "art2": null,
+  "kurz": "Seit 2023 kämpft die äthiopische Armee in der Region Amhara gegen bewaffnete Gruppen namens Fano, und Dörfer, Schulen und Kliniken geraten zwischen die Fronten.",
+  "beginn_jahr": 2023,
+  "dauer_worte": "So lange, wie ein Kind vom Kindergartenstart bis zur Einschulung braucht",
+  "reichweite": "region",
+  "verlauf": {
+   "wo": "Region im Norden von Äthiopien, einem großen Land in Ostafrika.",
+   "worum": "Die Armee und bewaffnete Gruppen kämpfen um die Macht in der Region Amhara.",
+   "menschen": "Dörfer, Schulen und Kliniken liegen zwischen den Fronten. Straßen sind gesperrt, Ernten fallen aus.",
+   "bleibt": "Viele in der Region fühlen sich benachteiligt. Von Friedensgesprächen ist nichts bekannt.",
+   "gruppen": [
+    {
+     "k": "regierung",
+     "typ": "regierung",
+     "name": "Regierung und Armee",
+     "wer": "Sie regieren Äthiopien. Ministerpräsident ist Abiy Ahmed.",
+     "will": "Sie sagen, sie setzen das Recht durch.",
+     "q": [
+      4,
+      8
+     ],
+     "helfer": [
+      {
+       "wer": "Vereinigte Arabische Emirate",
+       "womit": "Sie gehören laut Fachleuten zu den engsten Partnern bei Geld und Militär.",
+       "grund": "Die Emirate streiten die meisten Vorwürfe zu Einsätzen in Afrika ab.",
+       "eigen": "Fachleute sagen: Über Äthiopien versorgen sie auch eine Miliz im Sudan.",
+       "q": [
+        11,
+        12
+       ],
+       "kurz": "Emirate (umstritten)",
+       "ab": 2021
+      },
+      {
+       "wer": "Europäische Union",
+       "womit": "Seit April 2026 zahlt sie wieder Geld direkt an die Regierung. Wegen des Krieges in Tigray hatte sie es gestoppt.",
+       "grund": null,
+       "eigen": null,
+       "q": [
+        10
+       ],
+       "kurz": "Europäische Union",
+       "ab": 2026
+      },
+      {
+       "wer": "Deutschland",
+       "womit": "Es sagte Ende 2025 Geld zu: für Bauern, Wirtschaft und Vertriebene.",
+       "grund": "Als Ziele nennen beide Reformen der Wirtschaft und Ruhe in der Region.",
+       "eigen": null,
+       "q": [
+        9
+       ],
+       "kurz": "Deutschland",
+       "ab": 2025
+      }
+     ],
+     "anders": {
+      "text": "Europa hatte Aufklärung der Verbrechen verlangt. Menschenrechtler sagen: Das Geld fließt nun wieder, obwohl sie ausblieb.",
+      "q": [
+       10
+      ]
+     }
+    },
+    {
+     "k": "fano",
+     "typ": "bewaffnete",
+     "name": "Kämpfer aus Amhara",
+     "wer": "Sie nennen sich Fano und gehören zur Volksgruppe der Amharen.",
+     "will": "Sie sagen, sie schützen die Amharen vor Benachteiligung.",
+     "q": [
+      4
+     ],
+     "helfer": [
+      {
+       "wer": "Eritrea",
+       "womit": "Forscher nennen es den wichtigsten Helfer beim Nachschub. Eritrea bestreitet das.",
+       "grund": null,
+       "eigen": "Forscher sagen: Ein schwaches Äthiopien kann ihm keinen Hafen am Roten Meer streitig machen.",
+       "q": [
+        4
+       ],
+       "kurz": "Eritrea (umstritten)",
+       "ab": 2025
+      },
+      {
+       "wer": "Auswanderer in Amerika und Europa",
+       "womit": "Viele aus Amhara schicken Geld. Damit kaufen die Kämpfer Waffen auf dem Schwarzmarkt.",
+       "grund": null,
+       "eigen": null,
+       "q": [
+        4
+       ],
+       "kurz": "Auswanderer",
+       "ab": 2026
+      },
+      {
+       "wer": "Partei aus Tigray",
+       "womit": "Beide schlossen im September 2026 ein Bündnis gegen die Regierung.",
+       "grund": null,
+       "eigen": "Beide haben denselben Gegner.",
+       "q": [
+        8
+       ],
+       "kurz": null
+      }
+     ],
+     "anders": {
+      "text": "Amhara und Tigray streiten um dieselben Gebiete. Ein bekannter Anführer verließ die Bewegung, weil er das Bündnis ablehnt.",
+      "q": [
+       3,
+       8
+      ]
+     }
+    },
+    {
+     "k": "tplf",
+     "typ": "bewaffnete",
+     "name": "Partei aus Tigray",
+     "wer": "Sie heißt TPLF und kommt aus der Nachbarregion.",
+     "will": null,
+     "q": [
+      8
+     ],
+     "helfer": [
+      {
+       "wer": "Eritrea",
+       "womit": "Fachleute berichten von engen Verbindungen zum Militär. Eritrea bestreitet, Kämpfer in Äthiopien zu unterstützen.",
+       "grund": null,
+       "eigen": "Fachleute sagen: Es will nicht, dass Äthiopien einen Hafen am Roten Meer bekommt.",
+       "q": [
+        4,
+        8
+       ],
+       "kurz": "Eritrea (umstritten)",
+       "ab": 2026
+      }
+     ],
+     "anders": {
+      "text": "Ein Beobachter sagt: Die Verbündeten eint nur der gemeinsame Gegner. Ihre Ziele beim Land passen nicht zusammen.",
+      "q": [
+       8
+      ]
+     }
+    },
+    {
+     "k": "menschen",
+     "typ": "menschen",
+     "name": "Familien in Amhara",
+     "wer": "Menschen in Dörfern und Städten, viele davon vertrieben.",
+     "will": "Ein Bewohner zweifelt, dass die Ruhe in seinem Ort hält.",
+     "q": [
+      2,
+      6
+     ],
+     "helfer": [
+      {
+       "wer": "Hilfswerke der Vereinten Nationen",
+       "womit": "Sie helfen Kindern, Müttern und Vertriebenen. Gewalt und Angriffe halten die Hilfe aber oft auf.",
+       "grund": "Das ist Auftrag der Vereinten Nationen: Ihre Charta verlangt, Frieden zu sichern und bei Not zusammenzuarbeiten.",
+       "eigen": null,
+       "q": [
+        5,
+        6,
+        13
+       ],
+       "kurz": "Vereinte Nationen",
+       "ab": 2026
+      }
+     ],
+     "anders": null
+    }
+   ],
+   "stationen": [
+    {
+     "jahr": "2020",
+     "satz": "In der Nachbarregion ist Krieg. Armee und Kämpfer aus Amhara stehen auf einer Seite.",
+     "warum": null,
+     "q": [
+      4,
+      8
+     ],
+     "lage": [
+      [
+       "regierung",
+       "bund",
+       "fano"
+      ],
+      [
+       "regierung",
+       "kampf",
+       "tplf"
+      ],
+      [
+       "fano",
+       "kampf",
+       "tplf"
+      ]
+     ],
+     "nr": "0",
+     "text": "In der Nachbarregion Tigray beginnt ein Krieg. Die Fano, bewaffnete Gruppen aus der Volksgruppe der Amharen, kämpfen dort an der Seite der Armee [4][8]."
+    },
+    {
+     "jahr": "2022",
+     "satz": "Ein Abkommen beendet diesen Krieg. Viele in Amhara sind enttäuscht.",
+     "warum": "Sie finden, der Frieden geht auf ihre Kosten. Es geht auch um Land.",
+     "q": [
+      4
+     ],
+     "lage": [
+      [
+       "regierung",
+       "gespräch",
+       "tplf"
+      ]
+     ],
+     "nr": "1",
+     "text": "Ein Friedensabkommen beendet diesen Krieg. Viele in Amhara halten es für ein Zugeständnis auf ihre Kosten, auch wegen der Gebiete, die beide Regionen beanspruchen [4]."
+    },
+    {
+     "jahr": "April 2023",
+     "satz": "Die Regierung löst die Sondertruppen der Regionen auf. Viele in Amhara sehen darin eine Schwächung ihrer Region.",
+     "warum": null,
+     "q": [
+      4
+     ],
+     "lage": [
+      [
+       "regierung",
+       "streit",
+       "fano"
+      ]
+     ],
+     "nr": "n0",
+     "text": "Im April 2023 löst die Regierung die Sondertruppen der Regionen auf. Viele in Amhara sehen darin den Versuch, ihre Region zu schwächen [4]."
+    },
+    {
+     "jahr": "2023",
+     "satz": "Aus Partnern werden Gegner. In Amhara beginnt ein Aufstand.",
+     "warum": "Die Regierung löst Truppen der Regionen auf. Viele fühlen sich dadurch geschwächt.",
+     "q": [
+      4
+     ],
+     "lage": [
+      [
+       "regierung",
+       "kampf",
+       "fano"
+      ]
+     ],
+     "nr": "2",
+     "beginn": "Armee gegen Fano-Kämpfer",
+     "text": "Daraus wird ein Aufstand: Die Fano, bis dahin Partner der Armee, kämpfen nun gegen sie [4]."
+    },
+    {
+     "jahr": "August 2023",
+     "satz": "Der Ausnahmezustand beginnt. Er gilt bis Juni 2024.",
+     "warum": null,
+     "q": [
+      4
+     ],
+     "lage": [
+      [
+       "regierung",
+       "kampf",
+       "fano"
+      ]
+     ],
+     "nr": "n1",
+     "text": "Die Regierung verhängt im August den Ausnahmezustand. Er gilt bis Juni 2024, die Kämpfe gehen danach weiter [4]."
+    },
+    {
+     "jahr": "Januar 2026",
+     "satz": "Mehrere Fano-Verbände schließen sich zur Bewegung AFNM zusammen.",
+     "warum": null,
+     "q": [
+      4
+     ],
+     "lage": [
+      [
+       "regierung",
+       "kampf",
+       "fano"
+      ]
+     ],
+     "nr": "n2",
+     "text": "Lange kämpfen die Fano in getrennten Verbänden. Im Januar 2026 schließen sich mehrere davon zur Bewegung AFNM zusammen [4]."
+    },
+    {
+     "jahr": "2026",
+     "satz": "Ein Teil der Kämpfer verbündet sich mit früheren Gegnern.",
+     "warum": "Gemeinsam wollen sie die Regierung stürzen. Einige Gruppen lehnen das ab.",
+     "q": [
+      8
+     ],
+     "lage": [
+      [
+       "fano",
+       "bund",
+       "tplf"
+      ],
+      [
+       "regierung",
+       "kampf",
+       "fano"
+      ]
+     ],
+     "nr": "3",
+     "text": "Im September tritt die AFNM einem Bündnis bei, das die Regierung stürzen will. Dazu gehört auch ihr früherer Gegner, die TPLF aus Tigray. Einige Fano-Gruppen lehnen das ab [8]."
+    },
+    {
+     "jahr": "2026",
+     "satz": "Mitten in der Ernte wird gekämpft. Menschenrechtler werfen beiden Seiten Gewalt gegen Bewohner vor.",
+     "warum": null,
+     "q": [
+      2,
+      4
+     ],
+     "lage": [
+      [
+       "regierung",
+       "kampf",
+       "fano"
+      ],
+      [
+       "regierung",
+       "vorwurf",
+       "menschen"
+      ],
+      [
+       "fano",
+       "vorwurf",
+       "menschen"
+      ]
+     ],
+     "nr": "4",
+     "text": "Gekämpft wird nun mitten in der Ernte. Menschenrechtler werfen beiden Seiten Gewalt gegen Bewohner vor [2][4]."
+    },
+    {
+     "jahr": "Dezember 2026",
+     "satz": "Kämpfer greifen die Militärschule Bir Sheleko an. Über die Folgen gibt es nur ungeprüfte Angaben.",
+     "warum": null,
+     "q": [
+      1
+     ],
+     "lage": [
+      [
+       "fano",
+       "kampf",
+       "regierung"
+      ]
+     ],
+     "nr": "n3",
+     "text": "Im Dezember greifen Kämpfer die Militärschule Bir Sheleko an. Über die Folgen gibt es nur ungeprüfte Angaben [1]."
+    }
+   ]
+  },
+  "entstehung": "Im Krieg um die Nachbarregion Tigray kämpften ab 2020 die Fano an der Seite der Armee. So heißen bewaffnete Gruppen aus der Volksgruppe der Amharen. Das Friedensabkommen von 2022 galt vielen in Amhara als Zugeständnis auf ihre Kosten, auch wegen der Gebiete, die beide Regionen beanspruchen. Im April 2023 löste die Regierung die Sondertruppen der Regionen auf. Viele in Amhara sahen darin den Versuch, ihre Region zu schwächen. Daraus wurde ein Aufstand. Von August 2023 bis Juni 2024 galt der Ausnahmezustand, gekämpft wird bis heute. Im Januar 2026 schlossen sich mehrere Fano-Verbände zur Bewegung AFNM zusammen [4]. Im September trat sie einem Bündnis bei, das die Regierung stürzen will. Dazu gehört auch die TPLF aus Tigray, ihr früherer Gegner. Einige Fano-Gruppen lehnen das ab [8]. Anführer Eskinder Nega trat deshalb nach eigenen Angaben aus [3].",
+  "stand": "Am 21. Dezember 2026 griffen Fano-Kämpfer die Militärschule Bir Sheleko im Westen der Region an. Armeevertreter bestätigten den Angriff anonym, über die Folgen gibt es nur ungeprüfte Angaben [1]. Mitte Dezember flammten die Kämpfe in Nord- und Süd-Wollo wieder auf, die Straße zwischen Dessie und Woldia war zeitweise gesperrt. Nach Angaben von Bewohnern traf am 12. Dezember eine Drohne die Klinik von Girana. Eine Stellungnahme der Regierung war nicht auffindbar [2]. Die Gefechte fallen in die Erntezeit. Entlang des Flusses Tekeze im Norden ist die Ernte fast ganz ausgefallen [2][7]. Menschenrechtsgruppen lasten der Armee einen besonders großen Teil der Übergriffe an. Fano-Gruppen wird vorgeworfen, Lehrkräfte entführt und Dörfer angegriffen zu haben [4]. Das UN-Flüchtlingswerk nennt die Lage der Vertriebenen weiter kritisch [6].",
+  "stand_datum": "2026-12-21",
+  "ausblick": "Anfang 2027 erwartet das Frühwarnsystem FEWS NET in Teilen Amharas eine Notlage bei der Ernährung [7]. Im November bat AFNM-Chef Zemene Kassie den UN-Gesandten für das Horn von Afrika, einen politischen Dialog zu unterstützen. Ministerpräsident Abiy Ahmed nannte die bewaffneten Gruppen kurz darauf eine Bedrohung von innen [8]. Laufende Verhandlungen haben wir nicht gefunden. Ein Abkommen der Region mit einem einzelnen Fano-Vertreter vom Dezember 2025 wies dessen Gruppe zurück [4]. Besserung wäre an offenen Schulen und Straßen zu erkennen.",
+  "umstritten": "Erfolgsmeldungen beider Seiten sind nicht überprüfbar. Für die Drohne auf Girana macht ein Verband von Amharen in den USA die Regierung verantwortlich, bestätigt ist das nicht. Das UN-Flüchtlingswerk nannte für Juni 2026 rund 479.000 Vertriebene, danach 332.000. Der Grund ist unklar.",
+  "blickwinkel": [
+   {
+    "wer": "Bewohnerinnen und Bewohner in Wollo",
+    "sicht": "Sie berichteten der Deutschen Welle auf Amharisch, dass ein Geschoss Tagelöhner bei der Ernte traf. Manche Familien gingen zu Fuß nach Hayk und Dessie. Ein Bewohner bezweifelt, dass die Ruhe nach dem Einrücken der Armee hält.",
+    "q": [
+     2
+    ]
+   },
+   {
+    "wer": "Fano-Bewegung AFNM",
+    "sicht": "Sie versteht sich als Schutz der Amharen vor Benachteiligung. Ihr Vorsitzender verlangt einen von den UN begleiteten Dialog, an dem Vertreter aller Volksgruppen teilnehmen und der Fragen von Überleben, Gerechtigkeit und Demokratie klärt.",
+    "q": [
+     4,
+     8
+    ]
+   },
+   {
+    "wer": "Regierung und Armee",
+    "sicht": "Die Armee bezeichnet ihren Einsatz als Durchsetzung des Rechts gegen extremistische Kräfte. Ministerpräsident Abiy Ahmed wirft den bewaffneten Gruppen vor, die eigenen Gemeinschaften anzugreifen, die sie zu vertreten behaupten.",
+    "q": [
+     4,
+     8
+    ]
+   }
+  ],
+  "groesse": [
+   {
+    "worte": "Etwa jeder siebte Mensch in der Region braucht humanitäre Hilfe.",
+    "beleg": {
+     "zahl": "Mehr als 3,5 Millionen Menschen",
+     "bezug": "Zahl der äthiopischen Katastrophenschutzbehörde, zitiert von UNICEF. Bezogen auf 24,2 Millionen Einwohner laut Statistikbehörde etwa 14,5 Prozent; die Region selbst nannte für 2023 über 40 Millionen Einwohner",
+     "stand": "2026-11-12",
+     "q": [
+      5,
+      4
+     ]
+    }
+   },
+   {
+    "worte": "Mehr Kinder, als in Hamburg und Köln zusammen Menschen leben, gingen im Frühjahr wegen des Konflikts nicht zur Schule.",
+    "beleg": {
+     "zahl": "Mehr als 3,1 Millionen Kinder",
+     "bezug": "Angabe der Katastrophenschutzbehörde der Region; Hamburg und Köln haben zusammen rund 2,9 Millionen Einwohner",
+     "stand": "2026-03",
+     "q": [
+      4
+     ]
+    }
+   },
+   {
+    "worte": "In den Lagern und Sammelunterkünften leben ungefähr so viele Vertriebene, wie Bonn Einwohner hat.",
+    "beleg": {
+     "zahl": "Mehr als 332.000 Binnenvertriebene",
+     "bezug": "Angabe des UN-Flüchtlingswerks für Vertriebene an Sammelstandorten in Amhara; Bonn hat rund 330.000 Einwohner",
+     "stand": "2026-10-31",
+     "q": [
+      6
+     ]
+    }
+   }
+  ],
+  "warum": {
+   "text": "Unabhängige Medien können in den umkämpften Gebieten nicht arbeiten. Gewalt gegen die Bevölkerung wird deshalb weitgehend nicht berichtet, hält das niederländische Außenministerium fest. Reporter ohne Grenzen beschreibt Festnahmen, Einschüchterung und Zensur. Auch Telefon und Internet wurden Berichten zufolge abgeschaltet. Die Armee nennt ihren Einsatz Rechtsdurchsetzung gegen Extremisten [4]. Deutschsprachige Beiträge gibt es vereinzelt, meist nach Drohnenangriffen",
+   "gruende": [
+    "zugang",
+    "benennung",
+    "ueberlagerung"
+   ],
+   "art": "belegt"
+  },
+  "deutschland": {
+   "text": "Deutschland sagte Äthiopien im Dezember 2025 rund 206 Millionen Euro zu, davon 100 Millionen direkt für den Staatshaushalt [9]. Die EU kündigte im April 2026 an, ihre Haushaltshilfe wieder aufzunehmen. Human Rights Watch kritisiert das: Übergriffe, auch in Amhara, seien weitergegangen und kaum aufgearbeitet worden [10]."
+  },
+  "deutsch_lesen": [
+   {
+    "medium": "jungle.world, Blog Von Tunis nach Teheran",
+    "titel": "Dronen: Wenn zivile Zufluchtsorte zur Zielscheibe werden",
+    "datum": "2026-12-07",
+    "url": "https://www.jungle.world/blog/von-tunis-nach-teheran/2026/12/dronen-wenn-zivile-zufluchtsorte-zur-zielscheibe-werden"
+   },
+   {
+    "medium": "aethiopisch.de",
+    "titel": "Konflikt in Amhara: Fano und der Krieg seit 2023",
+    "datum": "2026-11-03",
+    "url": "https://aethiopisch.de/land-und-leute/amhara-fano/"
+   }
+  ],
+  "echo": {
+   "bundestag": {
+    "n": 0,
+    "titel": "„Amhara“"
+   },
+   "wiki": {
+    "n": 53,
+    "titel": "Amhara-Krieg"
+   }
+  },
+  "quellen": [
+   {
+    "n": 1,
+    "titel": "Bir Sheleko attack: Fano forces storm West Gojjam army training school",
+    "hrsg": "Mereja",
+    "datum": "2026-12-22",
+    "url": "https://mereja.com/index/840685",
+    "typ": "medien",
+    "kontext": "Regierungskritisches Exilmedium; nennt viele Angaben zum Angriff selbst ungeprüft."
+   },
+   {
+    "n": 2,
+    "titel": "Residents Tell DW Shelling Killed Five Harvest Workers and a Drone Hit a Health Center as Fighting Flares Again in Wollo",
+    "hrsg": "Zegabi, nach Deutsche Welle Amharisch",
+    "datum": "2026-12-15",
+    "url": "http://www.zegabi.com/articles/183182",
+    "typ": "betroffene",
+    "kontext": "Fasst Aussagen von Bewohnern gegenüber der Deutschen Welle zusammen und kennzeichnet Ungeprüftes."
+   },
+   {
+    "n": 3,
+    "titel": "Eskinder Nega says he quit Fano group over armed coalition",
+    "hrsg": "The Abay Times, nach BBC Amharisch",
+    "datum": "2026-12-21",
+    "url": "https://abaytimes.com/conflict/eskinder-nega-says-he-quit-fano-group-over-armed-coalition",
+    "typ": "medien",
+    "kontext": "Gibt ein BBC-Interview mit Eskinder Nega wieder; die AFNM hat ihn nach eigenen Angaben suspendiert."
+   },
+   {
+    "n": 4,
+    "titel": "COI report: Ethiopia – Amhara",
+    "hrsg": "ACCORD, Österreichisches Rotes Kreuz",
+    "datum": "2026-11",
+    "url": "https://www.ecoi.net/en/file/local/2147615/ACCORD_Amhara_November2026.pdf",
+    "typ": "ngo",
+    "kontext": "Auswertung öffentlicher Quellen für Asylverfahren; Zeitraum Januar 2025 bis August 2026."
+   },
+   {
+    "n": 5,
+    "titel": "Ethiopia Humanitarian Situation Report No. 5, September – October 2026",
+    "hrsg": "UNICEF",
+    "datum": "2026-12-17",
+    "url": "https://www.unicef.org/media/187521/file/Ethiopia%20Humanitarian%20Situation%20Report%20No.%205,%20September%20-%20October%202026.pdf",
+    "typ": "un",
+    "kontext": "Lagebericht für Geldgeber; stützt sich auf Behörden und UN-Partner und wirbt um Mittel."
+   },
+   {
+    "n": 6,
+    "titel": "UNHCR says displacement in Amhara 'remains critical' for over 332,000 people",
+    "hrsg": "The Abay Times, nach UNHCR",
+    "datum": "2026-12-10",
+    "url": "https://abaytimes.com/conflict/unhcr-says-amhara-displacement-remains-critical",
+    "typ": "medien",
+    "kontext": "Gibt ein Datenblatt des UN-Flüchtlingswerks vom 8. Dezember 2026 für Juli bis Oktober wieder."
+   },
+   {
+    "n": 7,
+    "titel": "Ethiopia Key Message Update, November 2026",
+    "hrsg": "FEWS NET",
+    "datum": "2026-11",
+    "url": "https://fews.net/east-africa/ethiopia/key-message-update/november-2026",
+    "typ": "forschung",
+    "kontext": "Von den USA finanziertes Frühwarnsystem; wertet Ernte, Preise und Konfliktdaten aus."
+   },
+   {
+    "n": 8,
+    "titel": "Ethiopia: Impact of the current conflict on Amhara (a-12897)",
+    "hrsg": "ACCORD, Österreichisches Rotes Kreuz",
+    "datum": "2026-12",
+    "url": "https://www.ecoi.net/en/file/local/2148651/a-12897.pdf",
+    "typ": "ngo",
+    "kontext": "Quellenauswertung im Auftrag des UN-Flüchtlingswerks für September bis November 2026."
+   },
+   {
+    "n": 9,
+    "titel": "Germany Commits EUR 206 Million to Deepen Partnership with Ethiopia",
+    "hrsg": "Finanzministerium Äthiopiens",
+    "datum": "2025-12-10",
+    "url": "https://www.mofed.gov.et/blog/germany-commits-eur-206-million-to-deepen-partnership-with-ethiopia-focus-on-economic-reforms-regional-stability-and-support-for-idps/",
+    "typ": "staat",
+    "kontext": "Mitteilung der äthiopischen Regierung, die die Zusage als Erfolg darstellt."
+   },
+   {
+    "n": 10,
+    "titel": "EU's Relations with Ethiopia Ignore Grim Human Rights Reality",
+    "hrsg": "Human Rights Watch",
+    "datum": "2026-04-22",
+    "url": "https://www.hrw.org/news/2026/04/22/eus-relations-with-ethiopia-ignore-grim-human-rights-reality",
+    "typ": "ngo",
+    "kontext": "Stellungnahme der Menschenrechtsorganisation, die Druck auf die EU-Kommission ausüben will."
+   },
+   {
+    "n": 11,
+    "titel": "Die Region Tigray in der Grauzone des Krieges (SWP-Aktuell 2026/A 35)",
+    "hrsg": "Stiftung Wissenschaft und Politik",
+    "datum": "2026-07-15",
+    "url": "https://www.swp-berlin.org/10.18449/2026A35/",
+    "typ": "forschung",
+    "kontext": "Analyse von Gerrit Kurtz. Das Institut berät Bundestag und Bundesregierung und wird vom Bund finanziert."
+   },
+   {
+    "n": 12,
+    "titel": "The Destabilising Role of the United Arab Emirates in African Conflicts",
+    "hrsg": "Stiftung Wissenschaft und Politik (SWP)",
+    "datum": "2026-05-13",
+    "url": "https://www.swp-berlin.org/10.18449/2026C19/",
+    "typ": "forschung",
+    "kontext": "Institut, das Bundestag und Bundesregierung berät. Wertet Berichte von Fachleuten der Vereinten Nationen aus."
+   },
+   {
+    "n": 13,
+    "titel": "Charta der Vereinten Nationen, Kapitel I: Ziele und Grundsätze",
+    "hrsg": "Vereinte Nationen",
+    "datum": "1945-06-26",
+    "url": "https://www.un.org/en/about-us/un-charter/chapter-1",
+    "typ": "un",
+    "kontext": "Gründungsvertrag von 1945. Er nennt die Ziele der Vereinten Nationen, nicht diesen Ort."
+   }
+  ],
+  "opfer": null,
+  "narrative": [
+   {
+    "k": "fano",
+    "konflikt": {
+     "text": "Die Fano sagen, sie schützten die Menschen in Amhara vor Benachteiligung.",
+     "q": [
+      4
+     ]
+    },
+    "ziele": null,
+    "gegner": {
+     "text": "Viele in Amhara sehen in der Auflösung der regionalen Sondertruppen 2023 eine Schwächung der Region durch die Regierung.",
+     "q": [
+      4
+     ]
+    },
+    "unterstuetzer": []
+   },
+   {
+    "k": "tplf",
+    "konflikt": {
+     "text": "2025 sagte die Partei, sie unterstütze die Kämpfer in Amhara nicht.",
+     "q": [
+      4,
+      8
+     ]
+    },
+    "ziele": {
+     "text": "2026 schloss sie ein Bündnis mit ihnen. Alle Beteiligten wollen den Regierungschef absetzen.",
+     "q": [
+      4,
+      8
+     ]
+    },
+    "gegner": null,
+    "unterstuetzer": []
+   },
+   {
+    "k": "regierung",
+    "konflikt": {
+     "text": "Die Regierung sagt, sie gehe gegen Extremisten vor.",
+     "q": [
+      4,
+      8
+     ]
+    },
+    "ziele": {
+     "text": "Sie will die Sondertruppen der Regionen in die nationale Armee eingliedern.",
+     "q": [
+      4,
+      8
+     ]
+    },
+    "gegner": {
+     "text": "Sie sagt, die Kämpfer griffen ihre eigenen Leute an.",
+     "q": [
+      4,
+      8
+     ]
+    },
+    "unterstuetzer": [
+     {
+      "wer": "Vereinigte Arabische Emirate",
+      "konflikt": null,
+      "ziele": {
+       "text": "Die Emirate weisen die meisten Vorwürfe zu ihren Einsätzen in Afrika zurück.",
+       "q": [
+        11,
+        12
+       ]
+      },
+      "gegner": null
+     },
+     {
+      "wer": "Deutschland",
+      "konflikt": null,
+      "ziele": {
+       "text": "Als Ziele nennt die Bundesregierung Reformen der Wirtschaft und Ruhe in der Region.",
+       "q": [
+        9
+       ]
+      },
+      "gegner": null
+     }
+    ]
+   }
+  ],
+  "befunde": [
+   {
+    "zu": "Regierung und Armee",
+    "text": "Auch den Kämpfern werden Entführungen und Angriffe auf Dörfer vorgeworfen. Einen großen Teil der Übergriffe schreiben Menschenrechtler der Armee zu.",
+    "q": [
+     4
+    ]
+   },
+   {
+    "zu": "Kämpfer aus Amhara",
+    "text": "Die Truppen wurden aufgelöst. Viele Menschen in Amhara lehnten das ab. Den Kämpfern werden auch Entführungen und Angriffe auf Dörfer vorgeworfen.",
+    "q": [
+     3,
+     4
+    ]
+   },
+   {
+    "zu": "Partei aus Tigray",
+    "text": "Für 2025 nennen unsere Quellen keinen Beweis. Seit September 2026 arbeitet sie offen mit den Kämpfern zusammen.",
+    "q": [
+     4,
+     8
+    ]
+   }
+  ],
+  "stimmen": [],
+  "eckdaten": {
+   "beginn": {
+    "text": "2023",
+    "hinweis": "Armee gegen Fano-Kämpfer",
+    "q": [
+     4
+    ]
+   },
+   "rechte": [
+    {
+     "text": "Menschenrechtler werfen beiden Seiten Gewalt gegen Bewohner vor, der Armee den größeren Teil. Fano-Kämpfern werden Entführungen vorgeworfen.",
+     "q": [
+      4
+     ]
+    }
+   ],
+   "zivil": {
+    "text": "rund 1.300",
+    "von": 1293,
+    "bis": null,
+    "hinweis": "",
+    "q": [
+     "U"
+    ]
+   },
+   "soldaten": {
+    "text": "rund 6.500",
+    "von": 6466,
+    "bis": null,
+    "hinweis": "",
+    "q": [
+     "U"
+    ]
+   },
+   "unklar": {
+    "text": "rund 1.800",
+    "von": 1819,
+    "bis": null,
+    "hinweis": "",
+    "q": [
+     "U"
+    ]
+   },
+   "gezaehlt": {
+    "ab": "April 2023",
+    "bis": "November 2026",
+    "gebiet": "Region Amhara",
+    "gesamt": [
+     7805,
+     26668
+    ]
+   },
+   "anmerkung": "",
+   "quellen": {
+    "U": {
+     "hrsg": "UCDP, Universität Uppsala",
+     "titel": "Georeferenced Event Dataset 26.1 und Monatsdaten bis November 2026 (CC BY 4.0), eigene Auswertung",
+     "datum": "2026-11",
+     "url": "https://ucdp.uu.se/downloads/",
+     "kontext": "Forschungsprogramm in Schweden, das seit Jahrzehnten Kriegstote zählt."
+    }
+   },
+   "stand": "2026-12-23"
+  },
+  "zuletzt": [
+   {
+    "d": "2026-12-21",
+    "ort": [
+     "Bir Sheleko",
+     1143.8,
+     419.1
+    ],
+    "q": [
+     {
+      "h": "Mereja",
+      "d": "2026-12-22",
+      "k": "Regierungskritisches Exilmedium; nennt viele Angaben zum Angriff selbst ungeprüft.",
+      "u": "https://mereja.com/index/840685"
+     }
+    ],
+    "st": 8,
+    "satz": {
+     "$": "/text/verlauf/stationen/8/satz"
+    },
+    "mehr": "Die Schule liegt im Westen der Region. Vertreter der Armee bestätigten den Angriff, ohne ihren Namen zu nennen.",
+    "offen": "Wie er ausging. Ein Medium spricht von Tausenden entkommenen oder gefangenen Rekruten. Regierungsnahe Quellen sagen, der Angriff sei abgewehrt worden."
+   }
+  ],
+  "alt": "Amhara",
+  "vl": "Äthiopien",
+  "vo": "Amhara"
+ },
+ "karte": {
+  "id": "aethiopien-amhara",
+  "name": {
+   "$": "/text/name"
+  },
+  "land": {
+   "$": "/text/land"
+  },
+  "region": {
+   "$": "/text/region"
+  },
+  "art": {
+   "$": "/text/art"
+  },
+  "art2": null,
+  "kurz": {
+   "$": "/text/kurz"
+  },
+  "stand_datum": {
+   "$": "/text/stand_datum"
+  },
+  "beginn_jahr": {
+   "$": "/text/beginn_jahr"
+  },
+  "x": 1148.5,
+  "y": 411.7,
+  "bekannt": false,
+  "krise": "krieg",
+  "karte": {
+   "wer": "Äthiopiens Armee VS Fano-Kämpfer",
+   "seit": {
+    "$": "/text/eckdaten/beginn/text"
+   },
+   "warum": "Bis 2022 waren beide Verbündete im Krieg um Tigray. Der Frieden dort galt vielen Amharen als Nachteil. 2023 löste die Regierung die Sondertruppen der Regionen auf, daraus wurde ein Aufstand.",
+   "tote": "Belegt: rund 1.300 Zivilisten, rund 6.500 Kämpfer. Bei rund 1.800 weiteren ist es unklar.",
+   "folgen": "Dörfer, Schulen und Kliniken liegen zwischen den Fronten. Mehr als 332.000 Vertriebene."
+  },
+  "folgen": [
+   "flucht"
+  ],
+  "neu": "2026-12-22",
+  "sb": 1,
+  "nz": {
+   "d": "2026-12-21",
+   "k": "Angriff auf Militärschule",
+   "o": {
+    "$": "/text/name"
+   }
+  },
+  "alt": {
+   "$": "/text/alt"
+  },
+  "vl": {
+   "$": "/text/vl"
+  },
+  "vo": {
+   "$": "/text/vo"
+  }
+ },
+ "teilen": {
+  "id": "aethiopien-amhara",
+  "name": {
+   "$": "/text/name"
+  },
+  "land": {
+   "$": "/text/land"
+  },
+  "stand": {
+   "$": "/text/stand_datum"
+  },
+  "x": 1148.5,
+  "y": 411.7,
+  "seit": {
+   "$": "/text/eckdaten/beginn/text"
+  },
+  "wer": {
+   "$": "/karte/karte/wer"
+  },
+  "warum": {
+   "$": "/karte/karte/warum"
+  },
+  "worum": {
+   "$": "/text/verlauf/worum"
+  },
+  "q": [
+   "ACCORD",
+   "The Abay Times"
+  ],
+  "st": [
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/0/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/0/satz"
+    },
+    "q": [
+     "ACCORD"
+    ],
+    "f": null,
+    "p": [
+     [
+      1143.8,
+      403.9
+     ],
+     [
+      1144.5,
+      399
+     ],
+     [
+      1145.2,
+      405.3
+     ],
+     [
+      1151.5,
+      412.3
+     ],
+     [
+      1159.9,
+      415.1
+     ]
+    ]
+   },
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/1/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/1/satz"
+    },
+    "q": [
+     "ACCORD"
+    ],
+    "f": {
+     "d": "aethiopien-amhara/1/0",
+     "cap": "Mekelle, Nachbarregion Tigray, 26. August 2022: zerstörter Spielplatz.",
+     "von": "Mulugeta Atsbeha",
+     "liz": "gemeinfrei",
+     "a": 0
+    },
+    "p": [
+     [
+      1138.2,
+      401.8
+     ],
+     [
+      1143.1,
+      404.6
+     ],
+     [
+      1145.2,
+      404.6
+     ],
+     [
+      1148,
+      398.3
+     ],
+     [
+      1148,
+      399
+     ],
+     [
+      1148.7,
+      397.6
+     ],
+     [
+      1148.7,
+      398.3
+     ],
+     [
+      1152.2,
+      403.2
+     ],
+     [
+      1152.9,
+      400.4
+     ],
+     [
+      1152.9,
+      403.2
+     ],
+     [
+      1153.6,
+      401.8
+     ],
+     [
+      1153.6,
+      403.9
+     ],
+     [
+      1153.6,
+      404.6
+     ],
+     [
+      1153.6,
+      406
+     ],
+     [
+      1154.3,
+      401.8
+     ],
+     [
+      1154.3,
+      403.9
+     ],
+     [
+      1154.3,
+      409.5
+     ],
+     [
+      1155.7,
+      406.7
+     ],
+     [
+      1155.7,
+      408.1
+     ],
+     [
+      1155.7,
+      416.5
+     ],
+     [
+      1156.4,
+      406.7
+     ],
+     [
+      1156.4,
+      407.4
+     ],
+     [
+      1156.4,
+      410.9
+     ],
+     [
+      1157.1,
+      406.7
+     ],
+     [
+      1157.1,
+      407.4
+     ],
+     [
+      1157.1,
+      408.1
+     ],
+     [
+      1157.1,
+      408.8
+     ],
+     [
+      1157.1,
+      409.5
+     ],
+     [
+      1157.1,
+      410.2
+     ],
+     [
+      1157.8,
+      406.7
+     ],
+     [
+      1157.8,
+      407.4
+     ],
+     [
+      1157.8,
+      408.1
+     ],
+     [
+      1157.8,
+      408.8
+     ],
+     [
+      1157.8,
+      409.5
+     ],
+     [
+      1158.5,
+      425.6
+     ],
+     [
+      1159.2,
+      417.9
+     ],
+     [
+      1159.2,
+      421.4
+     ],
+     [
+      1159.2,
+      423.5
+     ],
+     [
+      1159.9,
+      415.1
+     ],
+     [
+      1159.9,
+      417.9
+     ],
+     [
+      1159.9,
+      418.6
+     ],
+     [
+      1159.9,
+      422.1
+     ],
+     [
+      1160.6,
+      420.7
+     ]
+    ]
+   },
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/2/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/2/satz"
+    },
+    "q": [
+     "ACCORD"
+    ],
+    "f": null,
+    "p": [
+     [
+      1136.8,
+      406
+     ],
+     [
+      1141.7,
+      414.4
+     ],
+     [
+      1141.7,
+      416.5
+     ],
+     [
+      1142.4,
+      414.4
+     ],
+     [
+      1142.4,
+      415.1
+     ],
+     [
+      1143.1,
+      417.2
+     ],
+     [
+      1143.8,
+      403.9
+     ],
+     [
+      1143.8,
+      406
+     ],
+     [
+      1143.8,
+      413
+     ],
+     [
+      1143.8,
+      415.1
+     ],
+     [
+      1143.8,
+      418.6
+     ],
+     [
+      1143.8,
+      419.3
+     ],
+     [
+      1144.5,
+      405.3
+     ],
+     [
+      1144.5,
+      418.6
+     ],
+     [
+      1145.2,
+      404.6
+     ],
+     [
+      1145.2,
+      405.3
+     ],
+     [
+      1145.2,
+      411.6
+     ],
+     [
+      1145.2,
+      418.6
+     ],
+     [
+      1145.2,
+      422.1
+     ],
+     [
+      1145.9,
+      403.2
+     ],
+     [
+      1145.9,
+      406
+     ],
+     [
+      1145.9,
+      414.4
+     ],
+     [
+      1145.9,
+      416.5
+     ],
+     [
+      1145.9,
+      419.3
+     ],
+     [
+      1145.9,
+      421.4
+     ],
+     [
+      1146.6,
+      401.8
+     ],
+     [
+      1146.6,
+      409.5
+     ],
+     [
+      1146.6,
+      417.2
+     ],
+     [
+      1146.6,
+      420
+     ],
+     [
+      1147.3,
+      408.1
+     ],
+     [
+      1147.3,
+      415.8
+     ],
+     [
+      1147.3,
+      417.9
+     ],
+     [
+      1147.3,
+      421.4
+     ],
+     [
+      1147.3,
+      422.8
+     ],
+     [
+      1147.3,
+      423.5
+     ],
+     [
+      1148,
+      409.5
+     ],
+     [
+      1148,
+      415.8
+     ],
+     [
+      1148,
+      420
+     ],
+     [
+      1148.7,
+      408.1
+     ],
+     [
+      1148.7,
+      410.2
+     ],
+     [
+      1148.7,
+      421.4
+     ],
+     [
+      1149.4,
+      401.1
+     ],
+     [
+      1149.4,
+      416.5
+     ],
+     [
+      1149.4,
+      418.6
+     ],
+     [
+      1149.4,
+      422.1
+     ],
+     [
+      1150.1,
+      410.2
+     ],
+     [
+      1150.1,
+      417.2
+     ],
+     [
+      1150.1,
+      420
+     ],
+     [
+      1150.1,
+      422.1
+     ],
+     [
+      1151.5,
+      412.3
+     ],
+     [
+      1152.2,
+      414.4
+     ],
+     [
+      1152.2,
+      416.5
+     ],
+     [
+      1153.6,
+      407.4
+     ],
+     [
+      1154.3,
+      408.8
+     ],
+     [
+      1154.3,
+      409.5
+     ],
+     [
+      1154.3,
+      414.4
+     ],
+     [
+      1154.3,
+      417.9
+     ],
+     [
+      1154.3,
+      419.3
+     ],
+     [
+      1154.3,
+      423.5
+     ],
+     [
+      1155,
+      411.6
+     ],
+     [
+      1155.7,
+      408.8
+     ],
+     [
+      1155.7,
+      413.7
+     ],
+     [
+      1155.7,
+      416.5
+     ],
+     [
+      1155.7,
+      420.7
+     ],
+     [
+      1156.4,
+      409.5
+     ],
+     [
+      1156.4,
+      410.9
+     ],
+     [
+      1156.4,
+      419.3
+     ],
+     [
+      1157.1,
+      407.4
+     ],
+     [
+      1157.1,
+      408.1
+     ],
+     [
+      1157.1,
+      410.2
+     ],
+     [
+      1157.1,
+      412.3
+     ],
+     [
+      1157.1,
+      413
+     ],
+     [
+      1157.1,
+      426.3
+     ],
+     [
+      1157.1,
+      432.6
+     ],
+     [
+      1157.8,
+      406.7
+     ],
+     [
+      1157.8,
+      410.9
+     ],
+     [
+      1157.8,
+      413.7
+     ],
+     [
+      1158.5,
+      419.3
+     ],
+     [
+      1158.5,
+      424.9
+     ],
+     [
+      1158.5,
+      425.6
+     ],
+     [
+      1158.5,
+      426.3
+     ],
+     [
+      1158.5,
+      429.8
+     ],
+     [
+      1159.2,
+      413
+     ],
+     [
+      1159.2,
+      417.9
+     ],
+     [
+      1159.2,
+      418.6
+     ],
+     [
+      1159.2,
+      419.3
+     ],
+     [
+      1159.2,
+      420
+     ],
+     [
+      1159.2,
+      420.7
+     ],
+     [
+      1159.2,
+      423.5
+     ],
+     [
+      1159.9,
+      418.6
+     ],
+     [
+      1159.9,
+      421.4
+     ],
+     [
+      1159.9,
+      422.1
+     ],
+     [
+      1159.9,
+      422.8
+     ],
+     [
+      1160.6,
+      420.7
+     ]
+    ]
+   },
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/3/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/3/satz"
+    },
+    "q": [
+     "ACCORD"
+    ],
+    "f": null,
+    "p": [
+     [
+      1136.8,
+      406
+     ],
+     [
+      1141.7,
+      414.4
+     ],
+     [
+      1141.7,
+      416.5
+     ],
+     [
+      1142.4,
+      414.4
+     ],
+     [
+      1142.4,
+      415.1
+     ],
+     [
+      1143.1,
+      417.2
+     ],
+     [
+      1143.8,
+      403.9
+     ],
+     [
+      1143.8,
+      406
+     ],
+     [
+      1143.8,
+      413
+     ],
+     [
+      1143.8,
+      415.1
+     ],
+     [
+      1143.8,
+      418.6
+     ],
+     [
+      1143.8,
+      419.3
+     ],
+     [
+      1144.5,
+      405.3
+     ],
+     [
+      1144.5,
+      418.6
+     ],
+     [
+      1145.2,
+      404.6
+     ],
+     [
+      1145.2,
+      405.3
+     ],
+     [
+      1145.2,
+      411.6
+     ],
+     [
+      1145.2,
+      418.6
+     ],
+     [
+      1145.2,
+      422.1
+     ],
+     [
+      1145.9,
+      403.2
+     ],
+     [
+      1145.9,
+      406
+     ],
+     [
+      1145.9,
+      414.4
+     ],
+     [
+      1145.9,
+      416.5
+     ],
+     [
+      1145.9,
+      419.3
+     ],
+     [
+      1145.9,
+      421.4
+     ],
+     [
+      1146.6,
+      401.8
+     ],
+     [
+      1146.6,
+      409.5
+     ],
+     [
+      1146.6,
+      417.2
+     ],
+     [
+      1146.6,
+      420
+     ],
+     [
+      1147.3,
+      408.1
+     ],
+     [
+      1147.3,
+      415.8
+     ],
+     [
+      1147.3,
+      417.9
+     ],
+     [
+      1147.3,
+      421.4
+     ],
+     [
+      1147.3,
+      422.8
+     ],
+     [
+      1147.3,
+      423.5
+     ],
+     [
+      1148,
+      409.5
+     ],
+     [
+      1148,
+      415.8
+     ],
+     [
+      1148,
+      420
+     ],
+     [
+      1148.7,
+      408.1
+     ],
+     [
+      1148.7,
+      410.2
+     ],
+     [
+      1148.7,
+      421.4
+     ],
+     [
+      1149.4,
+      401.1
+     ],
+     [
+      1149.4,
+      416.5
+     ],
+     [
+      1149.4,
+      418.6
+     ],
+     [
+      1149.4,
+      422.1
+     ],
+     [
+      1150.1,
+      410.2
+     ],
+     [
+      1150.1,
+      417.2
+     ],
+     [
+      1150.1,
+      420
+     ],
+     [
+      1150.1,
+      422.1
+     ],
+     [
+      1151.5,
+      412.3
+     ],
+     [
+      1152.2,
+      414.4
+     ],
+     [
+      1152.2,
+      416.5
+     ],
+     [
+      1153.6,
+      407.4
+     ],
+     [
+      1154.3,
+      408.8
+     ],
+     [
+      1154.3,
+      409.5
+     ],
+     [
+      1154.3,
+      414.4
+     ],
+     [
+      1154.3,
+      417.9
+     ],
+     [
+      1154.3,
+      419.3
+     ],
+     [
+      1154.3,
+      423.5
+     ],
+     [
+      1155,
+      411.6
+     ],
+     [
+      1155.7,
+      408.8
+     ],
+     [
+      1155.7,
+      413.7
+     ],
+     [
+      1155.7,
+      416.5
+     ],
+     [
+      1155.7,
+      420.7
+     ],
+     [
+      1156.4,
+      409.5
+     ],
+     [
+      1156.4,
+      410.9
+     ],
+     [
+      1156.4,
+      419.3
+     ],
+     [
+      1157.1,
+      407.4
+     ],
+     [
+      1157.1,
+      408.1
+     ],
+     [
+      1157.1,
+      410.2
+     ],
+     [
+      1157.1,
+      412.3
+     ],
+     [
+      1157.1,
+      413
+     ],
+     [
+      1157.1,
+      426.3
+     ],
+     [
+      1157.1,
+      432.6
+     ],
+     [
+      1157.8,
+      406.7
+     ],
+     [
+      1157.8,
+      410.9
+     ],
+     [
+      1157.8,
+      413.7
+     ],
+     [
+      1158.5,
+      419.3
+     ],
+     [
+      1158.5,
+      424.9
+     ],
+     [
+      1158.5,
+      425.6
+     ],
+     [
+      1158.5,
+      426.3
+     ],
+     [
+      1158.5,
+      429.8
+     ],
+     [
+      1159.2,
+      413
+     ],
+     [
+      1159.2,
+      417.9
+     ],
+     [
+      1159.2,
+      418.6
+     ],
+     [
+      1159.2,
+      419.3
+     ],
+     [
+      1159.2,
+      420
+     ],
+     [
+      1159.2,
+      420.7
+     ],
+     [
+      1159.2,
+      423.5
+     ],
+     [
+      1159.9,
+      418.6
+     ],
+     [
+      1159.9,
+      421.4
+     ],
+     [
+      1159.9,
+      422.1
+     ],
+     [
+      1159.9,
+      422.8
+     ],
+     [
+      1160.6,
+      420.7
+     ]
+    ]
+   },
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/4/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/4/satz"
+    },
+    "q": [
+     "ACCORD"
+    ],
+    "f": null,
+    "p": [
+     [
+      1136.8,
+      406
+     ],
+     [
+      1141.7,
+      414.4
+     ],
+     [
+      1141.7,
+      416.5
+     ],
+     [
+      1142.4,
+      414.4
+     ],
+     [
+      1142.4,
+      415.1
+     ],
+     [
+      1143.1,
+      417.2
+     ],
+     [
+      1143.8,
+      403.9
+     ],
+     [
+      1143.8,
+      406
+     ],
+     [
+      1143.8,
+      413
+     ],
+     [
+      1143.8,
+      415.1
+     ],
+     [
+      1143.8,
+      418.6
+     ],
+     [
+      1143.8,
+      419.3
+     ],
+     [
+      1144.5,
+      405.3
+     ],
+     [
+      1144.5,
+      418.6
+     ],
+     [
+      1145.2,
+      404.6
+     ],
+     [
+      1145.2,
+      405.3
+     ],
+     [
+      1145.2,
+      411.6
+     ],
+     [
+      1145.2,
+      418.6
+     ],
+     [
+      1145.2,
+      422.1
+     ],
+     [
+      1145.9,
+      403.2
+     ],
+     [
+      1145.9,
+      406
+     ],
+     [
+      1145.9,
+      414.4
+     ],
+     [
+      1145.9,
+      416.5
+     ],
+     [
+      1145.9,
+      419.3
+     ],
+     [
+      1145.9,
+      421.4
+     ],
+     [
+      1146.6,
+      401.8
+     ],
+     [
+      1146.6,
+      409.5
+     ],
+     [
+      1146.6,
+      417.2
+     ],
+     [
+      1146.6,
+      420
+     ],
+     [
+      1147.3,
+      408.1
+     ],
+     [
+      1147.3,
+      415.8
+     ],
+     [
+      1147.3,
+      417.9
+     ],
+     [
+      1147.3,
+      421.4
+     ],
+     [
+      1147.3,
+      422.8
+     ],
+     [
+      1147.3,
+      423.5
+     ],
+     [
+      1148,
+      409.5
+     ],
+     [
+      1148,
+      415.8
+     ],
+     [
+      1148,
+      420
+     ],
+     [
+      1148.7,
+      408.1
+     ],
+     [
+      1148.7,
+      410.2
+     ],
+     [
+      1148.7,
+      421.4
+     ],
+     [
+      1149.4,
+      401.1
+     ],
+     [
+      1149.4,
+      416.5
+     ],
+     [
+      1149.4,
+      418.6
+     ],
+     [
+      1149.4,
+      422.1
+     ],
+     [
+      1150.1,
+      410.2
+     ],
+     [
+      1150.1,
+      417.2
+     ],
+     [
+      1150.1,
+      420
+     ],
+     [
+      1150.1,
+      422.1
+     ],
+     [
+      1151.5,
+      412.3
+     ],
+     [
+      1152.2,
+      414.4
+     ],
+     [
+      1152.2,
+      416.5
+     ],
+     [
+      1153.6,
+      407.4
+     ],
+     [
+      1154.3,
+      408.8
+     ],
+     [
+      1154.3,
+      409.5
+     ],
+     [
+      1154.3,
+      414.4
+     ],
+     [
+      1154.3,
+      417.9
+     ],
+     [
+      1154.3,
+      419.3
+     ],
+     [
+      1154.3,
+      423.5
+     ],
+     [
+      1155,
+      411.6
+     ],
+     [
+      1155.7,
+      408.8
+     ],
+     [
+      1155.7,
+      413.7
+     ],
+     [
+      1155.7,
+      416.5
+     ],
+     [
+      1155.7,
+      420.7
+     ],
+     [
+      1156.4,
+      409.5
+     ],
+     [
+      1156.4,
+      410.9
+     ],
+     [
+      1156.4,
+      419.3
+     ],
+     [
+      1157.1,
+      407.4
+     ],
+     [
+      1157.1,
+      408.1
+     ],
+     [
+      1157.1,
+      410.2
+     ],
+     [
+      1157.1,
+      412.3
+     ],
+     [
+      1157.1,
+      413
+     ],
+     [
+      1157.1,
+      426.3
+     ],
+     [
+      1157.1,
+      432.6
+     ],
+     [
+      1157.8,
+      406.7
+     ],
+     [
+      1157.8,
+      410.9
+     ],
+     [
+      1157.8,
+      413.7
+     ],
+     [
+      1158.5,
+      419.3
+     ],
+     [
+      1158.5,
+      424.9
+     ],
+     [
+      1158.5,
+      425.6
+     ],
+     [
+      1158.5,
+      426.3
+     ],
+     [
+      1158.5,
+      429.8
+     ],
+     [
+      1159.2,
+      413
+     ],
+     [
+      1159.2,
+      417.9
+     ],
+     [
+      1159.2,
+      418.6
+     ],
+     [
+      1159.2,
+      419.3
+     ],
+     [
+      1159.2,
+      420
+     ],
+     [
+      1159.2,
+      420.7
+     ],
+     [
+      1159.2,
+      423.5
+     ],
+     [
+      1159.9,
+      418.6
+     ],
+     [
+      1159.9,
+      421.4
+     ],
+     [
+      1159.9,
+      422.1
+     ],
+     [
+      1159.9,
+      422.8
+     ],
+     [
+      1160.6,
+      420.7
+     ]
+    ]
+   },
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/5/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/5/satz"
+    },
+    "q": [
+     "ACCORD"
+    ],
+    "f": null,
+    "p": [
+     [
+      1136.1,
+      405.3
+     ],
+     [
+      1136.8,
+      404.6
+     ],
+     [
+      1138.2,
+      401.1
+     ],
+     [
+      1138.2,
+      401.8
+     ],
+     [
+      1138.2,
+      402.5
+     ],
+     [
+      1138.9,
+      399
+     ],
+     [
+      1139.6,
+      402.5
+     ],
+     [
+      1140.3,
+      411.6
+     ],
+     [
+      1140.3,
+      412.3
+     ],
+     [
+      1141.7,
+      401.8
+     ],
+     [
+      1141.7,
+      404.6
+     ],
+     [
+      1141.7,
+      413.7
+     ],
+     [
+      1141.7,
+      414.4
+     ],
+     [
+      1141.7,
+      416.5
+     ],
+     [
+      1141.7,
+      418.6
+     ],
+     [
+      1142.4,
+      408.8
+     ],
+     [
+      1142.4,
+      409.5
+     ],
+     [
+      1142.4,
+      413
+     ],
+     [
+      1142.4,
+      414.4
+     ],
+     [
+      1142.4,
+      415.8
+     ],
+     [
+      1142.4,
+      420
+     ],
+     [
+      1142.4,
+      420.7
+     ],
+     [
+      1143.1,
+      399
+     ],
+     [
+      1143.1,
+      406
+     ],
+     [
+      1143.1,
+      407.4
+     ],
+     [
+      1143.1,
+      413.7
+     ],
+     [
+      1143.1,
+      416.5
+     ],
+     [
+      1143.1,
+      417.2
+     ],
+     [
+      1143.1,
+      418.6
+     ],
+     [
+      1143.1,
+      420
+     ],
+     [
+      1143.8,
+      406
+     ],
+     [
+      1143.8,
+      412.3
+     ],
+     [
+      1143.8,
+      414.4
+     ],
+     [
+      1143.8,
+      415.1
+     ],
+     [
+      1143.8,
+      417.2
+     ],
+     [
+      1143.8,
+      417.9
+     ],
+     [
+      1143.8,
+      418.6
+     ],
+     [
+      1143.8,
+      419.3
+     ],
+     [
+      1144.5,
+      403.2
+     ],
+     [
+      1144.5,
+      414.4
+     ],
+     [
+      1144.5,
+      417.9
+     ],
+     [
+      1144.5,
+      418.6
+     ],
+     [
+      1145.2,
+      404.6
+     ],
+     [
+      1145.2,
+      406
+     ],
+     [
+      1145.2,
+      411.6
+     ],
+     [
+      1145.2,
+      413
+     ],
+     [
+      1145.2,
+      417.9
+     ],
+     [
+      1145.2,
+      418.6
+     ],
+     [
+      1145.2,
+      419.3
+     ],
+     [
+      1145.2,
+      422.1
+     ],
+     [
+      1145.9,
+      401.1
+     ],
+     [
+      1145.9,
+      403.2
+     ],
+     [
+      1145.9,
+      406
+     ],
+     [
+      1145.9,
+      410.2
+     ],
+     [
+      1145.9,
+      414.4
+     ],
+     [
+      1145.9,
+      417.2
+     ],
+     [
+      1145.9,
+      419.3
+     ],
+     [
+      1145.9,
+      420.7
+     ],
+     [
+      1146.6,
+      401.8
+     ],
+     [
+      1146.6,
+      402.5
+     ],
+     [
+      1146.6,
+      408.8
+     ],
+     [
+      1146.6,
+      409.5
+     ],
+     [
+      1146.6,
+      410.9
+     ],
+     [
+      1146.6,
+      411.6
+     ],
+     [
+      1146.6,
+      412.3
+     ],
+     [
+      1146.6,
+      416.5
+     ],
+     [
+      1146.6,
+      417.2
+     ],
+     [
+      1146.6,
+      418.6
+     ],
+     [
+      1147.3,
+      399
+     ],
+     [
+      1147.3,
+      399.7
+     ],
+     [
+      1147.3,
+      400.4
+     ],
+     [
+      1147.3,
+      401.1
+     ],
+     [
+      1147.3,
+      403.2
+     ],
+     [
+      1147.3,
+      407.4
+     ],
+     [
+      1147.3,
+      408.1
+     ],
+     [
+      1147.3,
+      412.3
+     ],
+     [
+      1147.3,
+      415.1
+     ],
+     [
+      1147.3,
+      417.2
+     ],
+     [
+      1147.3,
+      417.9
+     ],
+     [
+      1147.3,
+      419.3
+     ],
+     [
+      1147.3,
+      421.4
+     ],
+     [
+      1148,
+      410.9
+     ],
+     [
+      1148,
+      413
+     ],
+     [
+      1148,
+      416.5
+     ],
+     [
+      1148,
+      418.6
+     ],
+     [
+      1148,
+      420
+     ],
+     [
+      1148,
+      422.8
+     ],
+     [
+      1148.7,
+      398.3
+     ],
+     [
+      1148.7,
+      408.1
+     ],
+     [
+      1148.7,
+      410.2
+     ],
+     [
+      1148.7,
+      411.6
+     ],
+     [
+      1148.7,
+      412.3
+     ],
+     [
+      1148.7,
+      420
+     ],
+     [
+      1148.7,
+      420.7
+     ],
+     [
+      1148.7,
+      421.4
+     ],
+     [
+      1148.7,
+      422.1
+     ],
+     [
+      1149.4,
+      410.2
+     ],
+     [
+      1149.4,
+      414.4
+     ],
+     [
+      1149.4,
+      416.5
+     ],
+     [
+      1149.4,
+      417.9
+     ],
+     [
+      1149.4,
+      418.6
+     ],
+     [
+      1149.4,
+      420
+     ],
+     [
+      1149.4,
+      420.7
+     ],
+     [
+      1150.1,
+      410.9
+     ],
+     [
+      1150.1,
+      413
+     ],
+     [
+      1150.1,
+      417.2
+     ],
+     [
+      1150.1,
+      418.6
+     ],
+     [
+      1150.1,
+      419.3
+     ],
+     [
+      1150.8,
+      409.5
+     ],
+     [
+      1150.8,
+      410.9
+     ],
+     [
+      1150.8,
+      417.2
+     ],
+     [
+      1150.8,
+      421.4
+     ],
+     [
+      1151.5,
+      410.2
+     ],
+     [
+      1151.5,
+      412.3
+     ],
+     [
+      1151.5,
+      418.6
+     ],
+     [
+      1151.5,
+      420
+     ],
+     [
+      1152.2,
+      405.3
+     ],
+     [
+      1152.2,
+      407.4
+     ],
+     [
+      1152.2,
+      410.2
+     ],
+     [
+      1152.2,
+      415.8
+     ]
+    ]
+   },
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/6/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/6/satz"
+    },
+    "q": [
+     "ACCORD"
+    ],
+    "f": null,
+    "p": [
+     [
+      1136.1,
+      405.3
+     ],
+     [
+      1136.8,
+      404.6
+     ],
+     [
+      1138.2,
+      401.1
+     ],
+     [
+      1138.2,
+      401.8
+     ],
+     [
+      1138.2,
+      402.5
+     ],
+     [
+      1138.9,
+      399
+     ],
+     [
+      1139.6,
+      402.5
+     ],
+     [
+      1140.3,
+      411.6
+     ],
+     [
+      1140.3,
+      412.3
+     ],
+     [
+      1141.7,
+      401.8
+     ],
+     [
+      1141.7,
+      404.6
+     ],
+     [
+      1141.7,
+      413.7
+     ],
+     [
+      1141.7,
+      414.4
+     ],
+     [
+      1141.7,
+      416.5
+     ],
+     [
+      1141.7,
+      418.6
+     ],
+     [
+      1142.4,
+      408.8
+     ],
+     [
+      1142.4,
+      409.5
+     ],
+     [
+      1142.4,
+      413
+     ],
+     [
+      1142.4,
+      414.4
+     ],
+     [
+      1142.4,
+      415.8
+     ],
+     [
+      1142.4,
+      420
+     ],
+     [
+      1142.4,
+      420.7
+     ],
+     [
+      1143.1,
+      399
+     ],
+     [
+      1143.1,
+      406
+     ],
+     [
+      1143.1,
+      407.4
+     ],
+     [
+      1143.1,
+      413.7
+     ],
+     [
+      1143.1,
+      416.5
+     ],
+     [
+      1143.1,
+      417.2
+     ],
+     [
+      1143.1,
+      418.6
+     ],
+     [
+      1143.1,
+      420
+     ],
+     [
+      1143.8,
+      406
+     ],
+     [
+      1143.8,
+      412.3
+     ],
+     [
+      1143.8,
+      414.4
+     ],
+     [
+      1143.8,
+      415.1
+     ],
+     [
+      1143.8,
+      417.2
+     ],
+     [
+      1143.8,
+      417.9
+     ],
+     [
+      1143.8,
+      418.6
+     ],
+     [
+      1143.8,
+      419.3
+     ],
+     [
+      1144.5,
+      403.2
+     ],
+     [
+      1144.5,
+      414.4
+     ],
+     [
+      1144.5,
+      417.9
+     ],
+     [
+      1144.5,
+      418.6
+     ],
+     [
+      1145.2,
+      404.6
+     ],
+     [
+      1145.2,
+      406
+     ],
+     [
+      1145.2,
+      411.6
+     ],
+     [
+      1145.2,
+      413
+     ],
+     [
+      1145.2,
+      417.9
+     ],
+     [
+      1145.2,
+      418.6
+     ],
+     [
+      1145.2,
+      419.3
+     ],
+     [
+      1145.2,
+      422.1
+     ],
+     [
+      1145.9,
+      401.1
+     ],
+     [
+      1145.9,
+      403.2
+     ],
+     [
+      1145.9,
+      406
+     ],
+     [
+      1145.9,
+      410.2
+     ],
+     [
+      1145.9,
+      414.4
+     ],
+     [
+      1145.9,
+      417.2
+     ],
+     [
+      1145.9,
+      419.3
+     ],
+     [
+      1145.9,
+      420.7
+     ],
+     [
+      1146.6,
+      401.8
+     ],
+     [
+      1146.6,
+      402.5
+     ],
+     [
+      1146.6,
+      408.8
+     ],
+     [
+      1146.6,
+      409.5
+     ],
+     [
+      1146.6,
+      410.9
+     ],
+     [
+      1146.6,
+      411.6
+     ],
+     [
+      1146.6,
+      412.3
+     ],
+     [
+      1146.6,
+      416.5
+     ],
+     [
+      1146.6,
+      417.2
+     ],
+     [
+      1146.6,
+      418.6
+     ],
+     [
+      1147.3,
+      399
+     ],
+     [
+      1147.3,
+      399.7
+     ],
+     [
+      1147.3,
+      400.4
+     ],
+     [
+      1147.3,
+      401.1
+     ],
+     [
+      1147.3,
+      403.2
+     ],
+     [
+      1147.3,
+      407.4
+     ],
+     [
+      1147.3,
+      408.1
+     ],
+     [
+      1147.3,
+      412.3
+     ],
+     [
+      1147.3,
+      415.1
+     ],
+     [
+      1147.3,
+      417.2
+     ],
+     [
+      1147.3,
+      417.9
+     ],
+     [
+      1147.3,
+      419.3
+     ],
+     [
+      1147.3,
+      421.4
+     ],
+     [
+      1148,
+      410.9
+     ],
+     [
+      1148,
+      413
+     ],
+     [
+      1148,
+      416.5
+     ],
+     [
+      1148,
+      418.6
+     ],
+     [
+      1148,
+      420
+     ],
+     [
+      1148,
+      422.8
+     ],
+     [
+      1148.7,
+      398.3
+     ],
+     [
+      1148.7,
+      408.1
+     ],
+     [
+      1148.7,
+      410.2
+     ],
+     [
+      1148.7,
+      411.6
+     ],
+     [
+      1148.7,
+      412.3
+     ],
+     [
+      1148.7,
+      420
+     ],
+     [
+      1148.7,
+      420.7
+     ],
+     [
+      1148.7,
+      421.4
+     ],
+     [
+      1148.7,
+      422.1
+     ],
+     [
+      1149.4,
+      410.2
+     ],
+     [
+      1149.4,
+      414.4
+     ],
+     [
+      1149.4,
+      416.5
+     ],
+     [
+      1149.4,
+      417.9
+     ],
+     [
+      1149.4,
+      418.6
+     ],
+     [
+      1149.4,
+      420
+     ],
+     [
+      1149.4,
+      420.7
+     ],
+     [
+      1150.1,
+      410.9
+     ],
+     [
+      1150.1,
+      413
+     ],
+     [
+      1150.1,
+      417.2
+     ],
+     [
+      1150.1,
+      418.6
+     ],
+     [
+      1150.1,
+      419.3
+     ],
+     [
+      1150.8,
+      409.5
+     ],
+     [
+      1150.8,
+      410.9
+     ],
+     [
+      1150.8,
+      417.2
+     ],
+     [
+      1150.8,
+      421.4
+     ],
+     [
+      1151.5,
+      410.2
+     ],
+     [
+      1151.5,
+      412.3
+     ],
+     [
+      1151.5,
+      418.6
+     ],
+     [
+      1151.5,
+      420
+     ],
+     [
+      1152.2,
+      405.3
+     ],
+     [
+      1152.2,
+      407.4
+     ],
+     [
+      1152.2,
+      410.2
+     ],
+     [
+      1152.2,
+      415.8
+     ]
+    ]
+   },
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/7/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/7/satz"
+    },
+    "q": [
+     "Zegabi",
+     "ACCORD"
+    ],
+    "f": null,
+    "p": [
+     [
+      1136.1,
+      405.3
+     ],
+     [
+      1136.8,
+      404.6
+     ],
+     [
+      1138.2,
+      401.1
+     ],
+     [
+      1138.2,
+      401.8
+     ],
+     [
+      1138.2,
+      402.5
+     ],
+     [
+      1138.9,
+      399
+     ],
+     [
+      1139.6,
+      402.5
+     ],
+     [
+      1140.3,
+      411.6
+     ],
+     [
+      1140.3,
+      412.3
+     ],
+     [
+      1141.7,
+      401.8
+     ],
+     [
+      1141.7,
+      404.6
+     ],
+     [
+      1141.7,
+      413.7
+     ],
+     [
+      1141.7,
+      414.4
+     ],
+     [
+      1141.7,
+      416.5
+     ],
+     [
+      1141.7,
+      418.6
+     ],
+     [
+      1142.4,
+      408.8
+     ],
+     [
+      1142.4,
+      409.5
+     ],
+     [
+      1142.4,
+      413
+     ],
+     [
+      1142.4,
+      414.4
+     ],
+     [
+      1142.4,
+      415.8
+     ],
+     [
+      1142.4,
+      420
+     ],
+     [
+      1142.4,
+      420.7
+     ],
+     [
+      1143.1,
+      399
+     ],
+     [
+      1143.1,
+      406
+     ],
+     [
+      1143.1,
+      407.4
+     ],
+     [
+      1143.1,
+      413.7
+     ],
+     [
+      1143.1,
+      416.5
+     ],
+     [
+      1143.1,
+      417.2
+     ],
+     [
+      1143.1,
+      418.6
+     ],
+     [
+      1143.1,
+      420
+     ],
+     [
+      1143.8,
+      406
+     ],
+     [
+      1143.8,
+      412.3
+     ],
+     [
+      1143.8,
+      414.4
+     ],
+     [
+      1143.8,
+      415.1
+     ],
+     [
+      1143.8,
+      417.2
+     ],
+     [
+      1143.8,
+      417.9
+     ],
+     [
+      1143.8,
+      418.6
+     ],
+     [
+      1143.8,
+      419.3
+     ],
+     [
+      1144.5,
+      403.2
+     ],
+     [
+      1144.5,
+      414.4
+     ],
+     [
+      1144.5,
+      417.9
+     ],
+     [
+      1144.5,
+      418.6
+     ],
+     [
+      1145.2,
+      404.6
+     ],
+     [
+      1145.2,
+      406
+     ],
+     [
+      1145.2,
+      411.6
+     ],
+     [
+      1145.2,
+      413
+     ],
+     [
+      1145.2,
+      417.9
+     ],
+     [
+      1145.2,
+      418.6
+     ],
+     [
+      1145.2,
+      419.3
+     ],
+     [
+      1145.2,
+      422.1
+     ],
+     [
+      1145.9,
+      401.1
+     ],
+     [
+      1145.9,
+      403.2
+     ],
+     [
+      1145.9,
+      406
+     ],
+     [
+      1145.9,
+      410.2
+     ],
+     [
+      1145.9,
+      414.4
+     ],
+     [
+      1145.9,
+      417.2
+     ],
+     [
+      1145.9,
+      419.3
+     ],
+     [
+      1145.9,
+      420.7
+     ],
+     [
+      1146.6,
+      401.8
+     ],
+     [
+      1146.6,
+      402.5
+     ],
+     [
+      1146.6,
+      408.8
+     ],
+     [
+      1146.6,
+      409.5
+     ],
+     [
+      1146.6,
+      410.9
+     ],
+     [
+      1146.6,
+      411.6
+     ],
+     [
+      1146.6,
+      412.3
+     ],
+     [
+      1146.6,
+      416.5
+     ],
+     [
+      1146.6,
+      417.2
+     ],
+     [
+      1146.6,
+      418.6
+     ],
+     [
+      1147.3,
+      399
+     ],
+     [
+      1147.3,
+      399.7
+     ],
+     [
+      1147.3,
+      400.4
+     ],
+     [
+      1147.3,
+      401.1
+     ],
+     [
+      1147.3,
+      403.2
+     ],
+     [
+      1147.3,
+      407.4
+     ],
+     [
+      1147.3,
+      408.1
+     ],
+     [
+      1147.3,
+      412.3
+     ],
+     [
+      1147.3,
+      415.1
+     ],
+     [
+      1147.3,
+      417.2
+     ],
+     [
+      1147.3,
+      417.9
+     ],
+     [
+      1147.3,
+      419.3
+     ],
+     [
+      1147.3,
+      421.4
+     ],
+     [
+      1148,
+      410.9
+     ],
+     [
+      1148,
+      413
+     ],
+     [
+      1148,
+      416.5
+     ],
+     [
+      1148,
+      418.6
+     ],
+     [
+      1148,
+      420
+     ],
+     [
+      1148,
+      422.8
+     ],
+     [
+      1148.7,
+      398.3
+     ],
+     [
+      1148.7,
+      408.1
+     ],
+     [
+      1148.7,
+      410.2
+     ],
+     [
+      1148.7,
+      411.6
+     ],
+     [
+      1148.7,
+      412.3
+     ],
+     [
+      1148.7,
+      420
+     ],
+     [
+      1148.7,
+      420.7
+     ],
+     [
+      1148.7,
+      421.4
+     ],
+     [
+      1148.7,
+      422.1
+     ],
+     [
+      1149.4,
+      410.2
+     ],
+     [
+      1149.4,
+      414.4
+     ],
+     [
+      1149.4,
+      416.5
+     ],
+     [
+      1149.4,
+      417.9
+     ],
+     [
+      1149.4,
+      418.6
+     ],
+     [
+      1149.4,
+      420
+     ],
+     [
+      1149.4,
+      420.7
+     ],
+     [
+      1150.1,
+      410.9
+     ],
+     [
+      1150.1,
+      413
+     ],
+     [
+      1150.1,
+      417.2
+     ],
+     [
+      1150.1,
+      418.6
+     ],
+     [
+      1150.1,
+      419.3
+     ],
+     [
+      1150.8,
+      409.5
+     ],
+     [
+      1150.8,
+      410.9
+     ],
+     [
+      1150.8,
+      417.2
+     ],
+     [
+      1150.8,
+      421.4
+     ],
+     [
+      1151.5,
+      410.2
+     ],
+     [
+      1151.5,
+      412.3
+     ],
+     [
+      1151.5,
+      418.6
+     ],
+     [
+      1151.5,
+      420
+     ],
+     [
+      1152.2,
+      405.3
+     ],
+     [
+      1152.2,
+      407.4
+     ],
+     [
+      1152.2,
+      410.2
+     ],
+     [
+      1152.2,
+      415.8
+     ]
+    ]
+   },
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/8/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/8/satz"
+    },
+    "q": [
+     "Mereja"
+    ],
+    "f": null,
+    "p": [
+     [
+      1136.1,
+      405.3
+     ],
+     [
+      1136.8,
+      404.6
+     ],
+     [
+      1138.2,
+      401.1
+     ],
+     [
+      1138.2,
+      401.8
+     ],
+     [
+      1138.2,
+      402.5
+     ],
+     [
+      1138.9,
+      399
+     ],
+     [
+      1139.6,
+      402.5
+     ],
+     [
+      1140.3,
+      411.6
+     ],
+     [
+      1140.3,
+      412.3
+     ],
+     [
+      1141.7,
+      401.8
+     ],
+     [
+      1141.7,
+      404.6
+     ],
+     [
+      1141.7,
+      413.7
+     ],
+     [
+      1141.7,
+      414.4
+     ],
+     [
+      1141.7,
+      416.5
+     ],
+     [
+      1141.7,
+      418.6
+     ],
+     [
+      1142.4,
+      408.8
+     ],
+     [
+      1142.4,
+      409.5
+     ],
+     [
+      1142.4,
+      413
+     ],
+     [
+      1142.4,
+      414.4
+     ],
+     [
+      1142.4,
+      415.8
+     ],
+     [
+      1142.4,
+      420
+     ],
+     [
+      1142.4,
+      420.7
+     ],
+     [
+      1143.1,
+      399
+     ],
+     [
+      1143.1,
+      406
+     ],
+     [
+      1143.1,
+      407.4
+     ],
+     [
+      1143.1,
+      413.7
+     ],
+     [
+      1143.1,
+      416.5
+     ],
+     [
+      1143.1,
+      417.2
+     ],
+     [
+      1143.1,
+      418.6
+     ],
+     [
+      1143.1,
+      420
+     ],
+     [
+      1143.8,
+      406
+     ],
+     [
+      1143.8,
+      412.3
+     ],
+     [
+      1143.8,
+      414.4
+     ],
+     [
+      1143.8,
+      415.1
+     ],
+     [
+      1143.8,
+      417.2
+     ],
+     [
+      1143.8,
+      417.9
+     ],
+     [
+      1143.8,
+      418.6
+     ],
+     [
+      1143.8,
+      419.3
+     ],
+     [
+      1144.5,
+      403.2
+     ],
+     [
+      1144.5,
+      414.4
+     ],
+     [
+      1144.5,
+      417.9
+     ],
+     [
+      1144.5,
+      418.6
+     ],
+     [
+      1145.2,
+      404.6
+     ],
+     [
+      1145.2,
+      406
+     ],
+     [
+      1145.2,
+      411.6
+     ],
+     [
+      1145.2,
+      413
+     ],
+     [
+      1145.2,
+      417.9
+     ],
+     [
+      1145.2,
+      418.6
+     ],
+     [
+      1145.2,
+      419.3
+     ],
+     [
+      1145.2,
+      422.1
+     ],
+     [
+      1145.9,
+      401.1
+     ],
+     [
+      1145.9,
+      403.2
+     ],
+     [
+      1145.9,
+      406
+     ],
+     [
+      1145.9,
+      410.2
+     ],
+     [
+      1145.9,
+      414.4
+     ],
+     [
+      1145.9,
+      417.2
+     ],
+     [
+      1145.9,
+      419.3
+     ],
+     [
+      1145.9,
+      420.7
+     ],
+     [
+      1146.6,
+      401.8
+     ],
+     [
+      1146.6,
+      402.5
+     ],
+     [
+      1146.6,
+      408.8
+     ],
+     [
+      1146.6,
+      409.5
+     ],
+     [
+      1146.6,
+      410.9
+     ],
+     [
+      1146.6,
+      411.6
+     ],
+     [
+      1146.6,
+      412.3
+     ],
+     [
+      1146.6,
+      416.5
+     ],
+     [
+      1146.6,
+      417.2
+     ],
+     [
+      1146.6,
+      418.6
+     ],
+     [
+      1147.3,
+      399
+     ],
+     [
+      1147.3,
+      399.7
+     ],
+     [
+      1147.3,
+      400.4
+     ],
+     [
+      1147.3,
+      401.1
+     ],
+     [
+      1147.3,
+      403.2
+     ],
+     [
+      1147.3,
+      407.4
+     ],
+     [
+      1147.3,
+      408.1
+     ],
+     [
+      1147.3,
+      412.3
+     ],
+     [
+      1147.3,
+      415.1
+     ],
+     [
+      1147.3,
+      417.2
+     ],
+     [
+      1147.3,
+      417.9
+     ],
+     [
+      1147.3,
+      419.3
+     ],
+     [
+      1147.3,
+      421.4
+     ],
+     [
+      1148,
+      410.9
+     ],
+     [
+      1148,
+      413
+     ],
+     [
+      1148,
+      416.5
+     ],
+     [
+      1148,
+      418.6
+     ],
+     [
+      1148,
+      420
+     ],
+     [
+      1148,
+      422.8
+     ],
+     [
+      1148.7,
+      398.3
+     ],
+     [
+      1148.7,
+      408.1
+     ],
+     [
+      1148.7,
+      410.2
+     ],
+     [
+      1148.7,
+      411.6
+     ],
+     [
+      1148.7,
+      412.3
+     ],
+     [
+      1148.7,
+      420
+     ],
+     [
+      1148.7,
+      420.7
+     ],
+     [
+      1148.7,
+      421.4
+     ],
+     [
+      1148.7,
+      422.1
+     ],
+     [
+      1149.4,
+      410.2
+     ],
+     [
+      1149.4,
+      414.4
+     ],
+     [
+      1149.4,
+      416.5
+     ],
+     [
+      1149.4,
+      417.9
+     ],
+     [
+      1149.4,
+      418.6
+     ],
+     [
+      1149.4,
+      420
+     ],
+     [
+      1149.4,
+      420.7
+     ],
+     [
+      1150.1,
+      410.9
+     ],
+     [
+      1150.1,
+      413
+     ],
+     [
+      1150.1,
+      417.2
+     ],
+     [
+      1150.1,
+      418.6
+     ],
+     [
+      1150.1,
+      419.3
+     ],
+     [
+      1150.8,
+      409.5
+     ],
+     [
+      1150.8,
+      410.9
+     ],
+     [
+      1150.8,
+      417.2
+     ],
+     [
+      1150.8,
+      421.4
+     ],
+     [
+      1151.5,
+      410.2
+     ],
+     [
+      1151.5,
+      412.3
+     ],
+     [
+      1151.5,
+      418.6
+     ],
+     [
+      1151.5,
+      420
+     ],
+     [
+      1152.2,
+      405.3
+     ],
+     [
+      1152.2,
+      407.4
+     ],
+     [
+      1152.2,
+      410.2
+     ],
+     [
+      1152.2,
+      415.8
+     ]
+    ]
+   }
+  ],
+  "tote": [
+   {
+    "k": "Zivilisten",
+    "t": {
+     "$": "/text/eckdaten/zivil/text"
+    },
+    "h": ""
+   },
+   {
+    "k": "Soldaten und Kämpfer",
+    "t": {
+     "$": "/text/eckdaten/soldaten/text"
+    },
+    "h": ""
+   },
+   {
+    "k": "Nicht zuzuordnen",
+    "t": {
+     "$": "/text/eckdaten/unklar/text"
+    },
+    "h": ""
+   }
+  ],
+  "totq": [
+   "UCDP"
+  ],
+  "zeitraum": "April 2023 bis November 2026, Region Amhara",
+  "anm": "",
+  "totst": {
+   "$": "/text/eckdaten/stand"
+  },
+  "narr": [
+   {
+    "n": {
+     "$": "/text/verlauf/gruppen/1/name"
+    },
+    "t": {
+     "$": "/text/narrative/0/konflikt/text"
+    },
+    "q": [
+     "ACCORD"
+    ]
+   },
+   {
+    "n": {
+     "$": "/text/verlauf/gruppen/1/helfer/2/wer"
+    },
+    "t": {
+     "$": "/text/narrative/1/konflikt/text"
+    },
+    "q": [
+     "ACCORD"
+    ]
+   },
+   {
+    "n": {
+     "$": "/text/verlauf/gruppen/0/name"
+    },
+    "t": {
+     "$": "/text/narrative/2/konflikt/text"
+    },
+    "q": [
+     "ACCORD"
+    ]
+   }
+  ],
+  "n": [
+   [
+    "Gondar",
+    1145.4,
+    404.3
+   ],
+   [
+    "Dessie",
+    1157.6,
+    415.2
+   ],
+   [
+    "Lalibela",
+    1154.1,
+    408.5
+   ],
+   [
+    "Bahir Dar",
+    1145.2,
+    411.8
+   ]
+  ],
+  "alt": {
+   "$": "/text/alt"
+  },
+  "vl": {
+   "$": "/text/vl"
+  },
+  "vo": {
+   "$": "/text/vo"
+  }
+ },
+ "suche": {
+  "g": [
+   "Regierung und Armee",
+   "Kämpfer aus Amhara",
+   "Partei aus Tigray"
+  ],
+  "w": "AFNM AFNM-Chef Abiy Ahmed Amhara Amharas Amharen Amharisch Armeevertreter Aufklärung Auflösung Auswanderer Beteiligten Beweis Bewohnerinnen Bezogen Demokratie Dessie Deutschen Drohnenangriffen Durchsetzung Einrücken Einschulung Einschüchterung Entlang Erfolgsmeldungen Eritrea Erntezeit Ernährung Eskinder Extremisten Fano Fano-Bewegung Fano-Gruppen Fano-Kämpfer Fano-Verbände Fano-Vertreter Flusses Friedensgesprächen Fronten Gefechte Gegnern Gemeinsam Gemeinschaften Geschoss Girana Haushaltshilfe Hayk Kassie Katastrophenschutzbehörde Kindergartenstart Klinik Laufende Militärschule Ministerpräsident Mitten Müttern Nega Nord- Rechts Rechtsdurchsetzung Reformen Sammelstandorten Sammelunterkünften Schwarzmarkt Schwächung Sheleko Sondertruppen Staatshaushalt Statistikbehörde Süd-Wollo TPLF Tagelöhner Tekeze Telefon Tigray UN-Flüchtlingswerk UN-Flüchtlingswerks UN-Gesandten Unabhängige Verbindungen Versuch Vorsitzender Woldia Wollo Zemene Zensur Zugeständnis Überleben"
+ }
+}

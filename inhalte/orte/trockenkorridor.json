@@ -1,0 +1,502 @@
+{
+ "id": "trockenkorridor",
+ "text": {
+  "id": "trockenkorridor",
+  "name": "Guatemala und Honduras, Dürre im Trockenkorridor",
+  "land": "Guatemala und Honduras",
+  "region": "Lateinamerika und Karibik",
+  "lat": 14.7,
+  "lon": -89.4,
+  "alltag_land": null,
+  "art": "natur",
+  "art2": "versorgung",
+  "kurz": "In Guatemala und Honduras vertrocknete 2026 ein großer Teil der ersten Ernte. Familien verkaufen Besitz, um Essen zu bezahlen. Hilfe kommt langsam an.",
+  "beginn_jahr": 2026,
+  "dauer_worte": "Seit der ersten Anbauzeit 2026",
+  "reichweite": "grenzen",
+  "eckdaten": {
+   "beginn": {
+    "text": "2026",
+    "hinweis": "Der Regen setzt im Sommer aus",
+    "q": [
+     1
+    ]
+   },
+   "zivil": {
+    "text": "53 durch akute Mangelernährung in Guatemala",
+    "von": 53,
+    "bis": 53,
+    "hinweis": "Bestätigte Fälle in den ersten 47 Wochen 2026. Sie lassen sich nicht allein der Dürre zuordnen. Für Honduras fanden wir keine Zahl.",
+    "q": [
+     3
+    ]
+   },
+   "rechte": [
+    {
+     "text": "In jedem zehnten befragten Haushalt in Guatemala ging mindestens ein Kind nicht mehr zur Schule.",
+     "q": [
+      2
+     ]
+    },
+    {
+     "text": "Von der ersten Runde der staatlichen Lebensmittelhilfe in Guatemala waren Anfang Dezember 13,2 Prozent verteilt.",
+     "q": [
+      3
+     ]
+    }
+   ],
+   "anmerkung": "",
+   "quellen": {},
+   "not": 1,
+   "stand": "2026-12-23"
+  },
+  "verlauf": {
+   "wo": "Der Trockenkorridor zieht sich durch Mittelamerika. Hier geht es um Guatemala und Honduras.",
+   "worum": "Es regnete wochenlang nicht. Mais und Bohnen vertrockneten, viele Familien haben nichts geerntet.",
+   "menschen": "Familien verkaufen Dinge aus dem Haushalt oder machen Schulden. Manche Kinder arbeiten mit.",
+   "bleibt": "Die Vorräte sind leer. Auch die nächste Ernte ist in Gefahr.",
+   "gruppen": [
+    {
+     "k": "regierung",
+     "typ": "regierung",
+     "name": "Beide Regierungen",
+     "wer": "Ihre Behörden verteilen Lebensmittel und rufen Warnstufen aus.",
+     "will": "Sie wollen Essen in die betroffenen Gemeinden bringen.",
+     "q": [
+      1,
+      3
+     ],
+     "helfer": [],
+     "sagt": null,
+     "anders": null,
+     "recht": null
+    },
+    {
+     "k": "helfer",
+     "typ": "helfer",
+     "name": "Hilfsorganisationen",
+     "wer": "Oxfam, Save the Children und das Welternährungsprogramm.",
+     "will": "Sie fordern, auf frühe Warnungen schneller zu reagieren.",
+     "q": [
+      1,
+      2
+     ],
+     "helfer": [],
+     "sagt": null,
+     "anders": null,
+     "recht": null
+    },
+    {
+     "k": "menschen",
+     "typ": "menschen",
+     "name": "Bauernfamilien",
+     "wer": "Sie bauen vor allem Mais und Bohnen an.",
+     "will": null,
+     "q": [
+      1
+     ],
+     "helfer": [],
+     "sagt": {
+      "text": "Ein Bauer in Chiquimula sagt: Hier ziehen die Wolken nur vorbei.",
+      "q": [
+       1
+      ]
+     },
+     "anders": null,
+     "recht": null
+    }
+   ],
+   "stationen": [
+    {
+     "jahr": "Sommer 2026",
+     "satz": "Der Regen setzt lange aus. Ein großer Teil der ersten Ernte geht verloren.",
+     "warum": null,
+     "q": [
+      1,
+      5
+     ],
+     "lage": [],
+     "nr": "0",
+     "beginn": {
+      "$": "/text/eckdaten/beginn/hinweis"
+     },
+     "text": "2026 setzt der Regen mitten in der Anbauzeit bis zu 100 Tage aus. Mais und Bohnen vertrocknen, ein großer Teil der ersten Ernte geht verloren [1]. Fachleute sehen El Niño als einen Grund [5]."
+    },
+    {
+     "jahr": "Herbst 2026",
+     "satz": "In Honduras gilt in vielen Gemeinden die höchste Warnstufe. Mais wird viel teurer.",
+     "warum": null,
+     "q": [
+      1
+     ],
+     "lage": [
+      [
+       "helfer",
+       "hilfe",
+       "menschen"
+      ]
+     ],
+     "nr": "1",
+     "text": "Die Vorräte werden knapp. In Honduras gilt für 103 Gemeinden Alarmstufe Rot. In einem Ort kostet Mais mehr als dreimal so viel wie fünf Monate vorher [1]."
+    },
+    {
+     "jahr": "Dezember 2026",
+     "satz": "Guatemala verteilt Lebensmittel. Erst ein kleiner Teil ist angekommen.",
+     "warum": null,
+     "q": [
+      3
+     ],
+     "lage": [
+      [
+       "regierung",
+       "hilfe",
+       "menschen"
+      ],
+      [
+       "helfer",
+       "hilfe",
+       "menschen"
+      ]
+     ],
+     "nr": "2",
+     "text": "In Guatemala sind Anfang Dezember 901.392 Familien betroffen. Von der ersten Runde der staatlichen Lebensmittel sind 13,2 Prozent verteilt [3]."
+    }
+   ]
+  },
+  "entstehung": "Der Trockenkorridor reicht von Mexiko bis Costa Rica, dort leben mehr als zehn Millionen Menschen. 2026 setzte der Regen mitten in der Anbauzeit bis zu 100 Tage aus, die Temperaturen lagen über dem Mittel [1]. Fachleute bringen das mit dem Wetterphänomen El Niño in Verbindung [5]. Oxfam befragte 354 Gemeinden in Guatemala, Honduras und El Salvador: Fast alle Haushalte meldeten Verluste, 78,6 Prozent verloren mindestens drei Viertel ihrer Ernte. Dazu kam ein Schädling im Mais [1].",
+  "stand": "In Guatemala waren Anfang Dezember 2026 laut Behörden 901.392 Familien in allen 22 Departamentos betroffen [3]. In Honduras galt für 103 Gemeinden Alarmstufe Rot. In einem Ort dort kostete ein Zentner Mais 700 Lempiras, fünf Monate vorher 200 [1]. Bis Februar 2027 erwarten Fachleute in Guatemala rund 3,2 Millionen und in Honduras rund 1,8 Millionen Menschen in einer Ernährungskrise oder schlimmer [4]. In Guatemala verkauften laut einer Umfrage 42 Prozent der Familien in Dürregebieten Besitz [2].",
+  "ausblick": "In Guatemala könnten bis zum Jahreswechsel eine Million Familien Hilfe brauchen. Für die zweite Runde der Lebensmittelhilfe war 60 Prozent des beantragten Geldes bewilligt [3]. In Honduras rechnete eine örtliche Organisation damit, dass auch die zweite Ernte des Jahres mit großer Wahrscheinlichkeit verloren geht [1].",
+  "umstritten": "Offen ist, wie viele Kinder wirklich mangelernährt sind. Guatemala meldete 2026 weniger Fälle als im Jahr davor. Gesundheitsbehörden warnen, dass die Zahl täuschen kann, weil Familien nicht zur Untersuchung kommen [3]. Die Zahl betroffener Familien stieg zwischen zwei Berichten von 708.469 auf 901.392, der frühere Wert galt nur für 13 Departamentos [1][3].",
+  "blickwinkel": [
+   {
+    "wer": "Ada Velásquez, Gemeindesprecherin in El Triunfo, Honduras",
+    "sicht": "Eine solche Dürre habe man dort noch nie gesehen.",
+    "q": [
+     1
+    ]
+   },
+   {
+    "wer": "Jony Izaguirre, Bauer in Texiguat, Honduras",
+    "sicht": "Er versorgt eine Familie von neun Menschen. Alles sei teuer.",
+    "q": [
+     1
+    ]
+   },
+   {
+    "wer": "Rosa, 28, Mutter in Quiché, Guatemala",
+    "sicht": "Geerntet habe man nichts. Selbst das Geld für die Aussaat sei verloren.",
+    "q": [
+     2
+    ]
+   }
+  ],
+  "groesse": [
+   {
+    "worte": "Fast eine Million Familien ist allein in Guatemala betroffen.",
+    "beleg": {
+     "zahl": "901.392 Familien",
+     "bezug": "alle 22 Departamentos",
+     "stand": "2026-12-08",
+     "q": [
+      3
+     ]
+    }
+   },
+   {
+    "worte": "Von zehn Familien in Dürregebieten verkauften etwa vier etwas aus ihrem Besitz.",
+    "beleg": {
+     "zahl": "42 Prozent",
+     "bezug": "Umfrage unter mehr als 3.330 Familien in Guatemala, August 2026",
+     "stand": "2026-11-27",
+     "q": [
+      2
+     ]
+    }
+   }
+  ],
+  "klima": {
+   "stand": "offen",
+   "text": "Bis zum 23. Dezember 2026 fanden wir keine Studie dazu. Als Auslöser gilt das Wetterphänomen El Niño.",
+   "q": [
+    5
+   ]
+  },
+  "warum": {
+   "text": "Eine Dürre hat keinen einzelnen Tag, über den man berichten kann. Der Schaden wächst über Monate. Die Berichte, die wir gefunden haben, kommen vor allem von Medien aus Lateinamerika auf Spanisch und von UN-Organisationen [1][3][4]. Die UN haben den Trockenkorridor erst im November 2026 neu auf ihre Liste der Brennpunkte des Hungers gesetzt [5].",
+   "gruende": [
+    "dauer"
+   ],
+   "art": "einschätzung"
+  },
+  "stand_datum": "2026-12-23",
+  "deutschland": null,
+  "deutsch_lesen": [],
+  "quellen": [
+   {
+    "n": 1,
+    "titel": "La sequía del Corredor Seco impacta la seguridad alimentaria en Honduras y Guatemala",
+    "hrsg": "Contra Corriente",
+    "datum": "2026-11-24",
+    "url": "https://contracorriente.red/2026/11/24/la-sequia-del-corredor-seco-impacta-la-seguridad-alimentaria-en-honduras-y-guatemala/",
+    "typ": "medien",
+    "kontext": "Unabhängiges Medium aus Honduras, Reportage aus beiden Ländern."
+   },
+   {
+    "n": 2,
+    "titel": "La sequía prolongada obliga a familias rurales de Guatemala a enviar a sus hijos a trabajar y a vender sus pocas pertenencias",
+    "hrsg": "Infobae",
+    "datum": "2026-11-27",
+    "url": "https://www.infobae.com/guatemala/2026/11/27/la-sequia-prolongada-obliga-a-familias-rurales-de-guatemala-a-enviar-a-sus-hijos-a-trabajar-y-a-vender-sus-pocas-pertenencias/",
+    "typ": "medien",
+    "kontext": "Über eine Umfrage der Organisation Save the Children."
+   },
+   {
+    "n": 3,
+    "titel": "Guatemala cierra el año con 901,392 familias afectadas por la sequía: así avanza la entrega de alimentos",
+    "hrsg": "Infobae",
+    "datum": "2026-12-08",
+    "url": "https://www.infobae.com/guatemala/2026/12/08/guatemala-cierra-el-ano-con-901392-familias-afectadas-por-la-sequia-asi-avanza-la-entrega-de-alimentos/",
+    "typ": "medien",
+    "kontext": "Zahlen der Behörden Guatemalas."
+   },
+   {
+    "n": 4,
+    "titel": "Public Health Situation Analysis: El Niño in the Americas, 2026-2027",
+    "hrsg": "Panamerikanische Gesundheitsorganisation",
+    "datum": "2026-12-08",
+    "url": "https://www.paho.org/sites/default/files/2026/12/phsaelninoregional2026updateeng.pdf",
+    "typ": "un",
+    "kontext": "Lagebericht zu Folgen von El Niño in Amerika."
+   },
+   {
+    "n": 5,
+    "titel": "El Niño Adds New Hunger Hotspots as Conflict Continues to Drive Risk of Famine, Warn FAO and WFP",
+    "hrsg": "Welternährungsprogramm",
+    "datum": "2026-11-27",
+    "url": "https://www.wfp.org/news/el-nino-adds-new-hunger-hotspots-conflict-continues-drive-risk-famine-warn-fao-and-wfp",
+    "typ": "un",
+    "kontext": "Bericht zweier UN-Organisationen über Hunger weltweit."
+   }
+  ],
+  "narrative": [],
+  "befunde": [],
+  "stimmen": [],
+  "echo": [],
+  "zuletzt": [
+   {
+    "d": "2026-12-08",
+    "ort": [
+     "Guatemala-Stadt",
+     444.8,
+     389.4
+    ],
+    "q": [
+     {
+      "h": "Infobae",
+      "d": "2026-12-08",
+      "k": "Zahlen der Behörden Guatemalas.",
+      "u": "https://www.infobae.com/guatemala/2026/12/08/guatemala-cierra-el-ano-con-901392-familias-afectadas-por-la-sequia-asi-avanza-la-entrega-de-alimentos/"
+     }
+    ],
+    "st": 2,
+    "satz": "Guatemala zählt 901.392 Familien, die von der Dürre betroffen sind.",
+    "mehr": "Von der ersten Runde der staatlichen Lebensmittelhilfe waren 13,2 Prozent verteilt. Für die zweite Runde waren 60 Prozent des beantragten Geldes bewilligt.",
+    "offen": "Bis zum Jahreswechsel könnten eine Million Familien Hilfe brauchen."
+   }
+  ],
+  "alt": "Dürre im Trockenkorridor",
+  "vl": "Guatemala und Honduras",
+  "vo": "Dürre im Trockenkorridor"
+ },
+ "karte": {
+  "id": "trockenkorridor",
+  "x": 451,
+  "y": 388.9,
+  "name": {
+   "$": "/text/name"
+  },
+  "land": {
+   "$": "/text/land"
+  },
+  "region": {
+   "$": "/text/region"
+  },
+  "art": {
+   "$": "/text/art"
+  },
+  "art2": {
+   "$": "/text/art2"
+  },
+  "kurz": {
+   "$": "/text/kurz"
+  },
+  "stand_datum": {
+   "$": "/text/stand_datum"
+  },
+  "beginn_jahr": {
+   "$": "/text/beginn_jahr"
+  },
+  "bekannt": false,
+  "krise": "natur",
+  "unter": "Dürre und Hunger",
+  "karte": {
+   "wer": "Kein Kampf zweier Seiten;;Betroffen: Bauernfamilien in Guatemala und Honduras",
+   "seit": {
+    "$": "/text/eckdaten/beginn/text"
+   },
+   "warum": "2026 setzte der Regen mitten in der Anbauzeit bis zu 100 Tage aus. Mais und Bohnen vertrockneten. Fachleute bringen das mit El Niño in Verbindung.",
+   "tote": "53 bestätigte Tote durch Mangelernährung in Guatemala, nicht alle wegen der Dürre.",
+   "folgen": "Allein in Guatemala sind 901.392 Familien betroffen."
+  },
+  "folgen": [
+   "hunger"
+  ],
+  "neu": "2026-12-08",
+  "sb": 84,
+  "nz": {
+   "d": "2026-12-08",
+   "k": "901.392 Familien betroffen",
+   "o": "Guatemala und Honduras"
+  },
+  "alt": {
+   "$": "/text/alt"
+  },
+  "vl": {
+   "$": "/text/vl"
+  },
+  "vo": {
+   "$": "/text/vo"
+  }
+ },
+ "teilen": {
+  "id": "trockenkorridor",
+  "name": {
+   "$": "/text/name"
+  },
+  "land": {
+   "$": "/text/land"
+  },
+  "stand": {
+   "$": "/text/stand_datum"
+  },
+  "x": 451,
+  "y": 388.9,
+  "seit": {
+   "$": "/text/eckdaten/beginn/text"
+  },
+  "wer": {
+   "$": "/karte/karte/wer"
+  },
+  "warum": {
+   "$": "/karte/karte/warum"
+  },
+  "worum": {
+   "$": "/text/verlauf/worum"
+  },
+  "q": [
+   "Contra Corriente",
+   "Welternährungsprogramm"
+  ],
+  "st": [
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/0/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/0/satz"
+    },
+    "q": [
+     "Contra Corriente",
+     "Welternährungsprogramm"
+    ],
+    "f": {
+     "d": "trockenkorridor/0/0",
+     "cap": "Guatemala, Jahr unbekannt: Ein Bauer pflügt sein Maisfeld.",
+     "von": "Tomas Castelazo",
+     "liz": "CC BY 3.0",
+     "a": 1
+    },
+    "p": []
+   },
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/1/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/1/satz"
+    },
+    "q": [
+     "Contra Corriente"
+    ],
+    "f": null,
+    "p": []
+   },
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/2/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/2/satz"
+    },
+    "q": [
+     "Infobae"
+    ],
+    "f": null,
+    "p": []
+   }
+  ],
+  "tote": [
+   {
+    "k": "Zivilisten",
+    "t": {
+     "$": "/text/eckdaten/zivil/text"
+    },
+    "h": {
+     "$": "/text/eckdaten/zivil/hinweis"
+    }
+   }
+  ],
+  "totq": [
+   "Infobae"
+  ],
+  "zeitraum": "",
+  "anm": "",
+  "totst": {
+   "$": "/text/eckdaten/stand"
+  },
+  "narr": [],
+  "n": [
+   [
+    "Chiquimula",
+    450.3,
+    388.1
+   ],
+   [
+    "Choluteca",
+    461.5,
+    399.2
+   ],
+   [
+    "Guatemala-Stadt",
+    444.8,
+    389.4
+   ]
+  ],
+  "alt": {
+   "$": "/text/alt"
+  },
+  "vl": {
+   "$": "/text/vl"
+  },
+  "vo": {
+   "$": "/text/vo"
+  }
+ },
+ "suche": {
+  "g": [
+   "Beide Regierungen",
+   "Hilfsorganisationen"
+  ],
+  "w": "Alarmstufe Alles Anbauzeit Aussaat Bauernfamilien Bestätigte Bohnen Brennpunkte Children Chiquimula Costa Departamentos Dinge Dürregebieten Ernährungskrise Geerntet Gemeindesprecherin Gesundheitsbehörden Guatemala Honduras Hungers Izaguirre Jahreswechsel Jony Lebensmittelhilfe Lempiras Mais Mangelernährung Mexiko Mittelamerika Niño Oxfam Quiché Rica Rosa Runde Salvador Save Schaden Schulden Schädling Selbst Spanisch Temperaturen Texiguat Triunfo Trockenkorridor UN-Organisationen Umfrage Velásquez Verbindung Wahrscheinlichkeit Warnstufe Warnstufen Warnungen Wetterphänomen Wolken Zentner"
+ }
+}

@@ -1,0 +1,860 @@
+{
+ "id": "guinea-bissau",
+ "text": {
+  "id": "guinea-bissau",
+  "name": "Guinea-Bissau",
+  "land": "Guinea-Bissau",
+  "region": "Westafrika und Sahel",
+  "lat": 12,
+  "lon": -15,
+  "alltag_land": "Guinea-Bissau",
+  "art": "herrschaft",
+  "art2": null,
+  "kurz": "In Guinea-Bissau übernahm das Militär nach einer Wahl die Macht. Das Ergebnis ging verloren, die Neuwahl ist auf Ende 2028 verschoben.",
+  "beginn_jahr": 2025,
+  "dauer_worte": "Seit gut einem Jahr. Bis zur nächsten Wahl sollen es drei Jahre werden.",
+  "reichweite": "land",
+  "verlauf": {
+   "wo": "Kleines Land an der Küste von Westafrika, zwischen Senegal und Guinea.",
+   "worum": "Generäle haben die Macht übernommen und verschieben die nächste Wahl.",
+   "menschen": "Protest und Streik sind verboten. Einen neuen Präsidenten dürfen die Menschen lange nicht wählen.",
+   "bleibt": "Niemand weiß sicher, wer die letzte Wahl gewonnen hat. Über den neuen Termin entscheiden die Generäle.",
+   "gruppen": [
+    {
+     "k": "militaer",
+     "typ": "regierung",
+     "name": "Generäle an der Macht",
+     "wer": "Offiziere um General Horta Inta-a. Sie regieren seit November 2025.",
+     "will": "Sie sagen, für eine Wahl fehlten Technik, Material und Geld.",
+     "q": [
+      3
+     ],
+     "helfer": [],
+     "anders": {
+      "text": "Der Staatenbund Westafrikas schickt eine Schutzmission und verlangt einen klaren Zeitplan. Das Militär will erst Ende 2028 wählen lassen.",
+      "q": [
+       1,
+       3
+      ]
+     }
+    },
+    {
+     "k": "embalo",
+     "typ": "regierung",
+     "name": "Früherer Präsident",
+     "wer": "Er heißt Umaro Sissoco Embaló und regierte bis 2025.",
+     "will": "Er will zurückkehren und wieder antreten.",
+     "q": [
+      3,
+      11
+     ],
+     "helfer": [],
+     "anders": null
+    },
+    {
+     "k": "opposition",
+     "typ": "menschen",
+     "name": "Andere Parteien",
+     "wer": "Dazu gehören der Politiker Fernando Dias und zwei Parteibündnisse.",
+     "will": "Sie wollen beim Termin für die Wahl mitreden.",
+     "q": [
+      2,
+      4
+     ],
+     "helfer": [
+      {
+       "wer": "Nigeria",
+       "womit": "Es gab dem Kandidaten Dias 2025 Schutz. Sein Leben sei in Gefahr gewesen.",
+       "grund": "Nigeria sagt: Dem Politiker drohte unmittelbar der Tod.",
+       "eigen": null,
+       "q": [
+        2
+       ],
+       "kurz": "Nigeria",
+       "ab": 2025
+      }
+     ],
+     "anders": null
+    },
+    {
+     "k": "buerger",
+     "typ": "menschen",
+     "name": "Bürger im Land",
+     "wer": "Wähler, Aktivisten und Menschenrechtler.",
+     "will": "Menschenrechtler sagen, einer allein bekomme zu viel Macht.",
+     "q": [
+      7
+     ],
+     "helfer": [
+      {
+       "wer": "Staatenbund Westafrikas",
+       "womit": "Er hält eine Schutzmission im Land und verlangt einen klaren Weg zur Wahl.",
+       "grund": null,
+       "eigen": null,
+       "q": [
+        1
+       ],
+       "kurz": "Westafrika-Bund",
+       "ab": 2026
+      }
+     ],
+     "anders": {
+      "text": "Die EU bezahlt für Fischrechte vor der Küste. Eine Gruppe für Menschenrechte wirft ihr vor, zur Macht der Generäle zu schweigen.",
+      "q": [
+       7,
+       9
+      ]
+     }
+    }
+   ],
+   "stationen": [
+    {
+     "jahr": "2025",
+     "satz": "Die Menschen wählen. Danach sagen zwei Männer, sie hätten gewonnen.",
+     "warum": null,
+     "q": [
+      2,
+      3
+     ],
+     "lage": [
+      [
+       "embalo",
+       "streit",
+       "opposition"
+      ]
+     ],
+     "nr": "0",
+     "text": "Seit der Unabhängigkeit von Portugal erlebt Guinea-Bissau mehrere Putsche. Im November 2025 wählen die Menschen einen Präsidenten. Der Amtsinhaber und sein Gegner erklären sich beide zum Sieger [2][3]."
+    },
+    {
+     "jahr": "2025",
+     "satz": "Generäle übernehmen die Macht. Bewaffnete nehmen die Stimmzettel mit.",
+     "warum": "Die Generäle sagen, sie wollten Gewalt verhindern. Viele Beobachter bezweifeln das.",
+     "q": [
+      2,
+      3
+     ],
+     "lage": [
+      [
+       "embalo",
+       "streit",
+       "opposition"
+      ],
+      [
+       "militaer",
+       "druck",
+       "buerger"
+      ]
+     ],
+     "nr": "1",
+     "beginn": "Militärputsch",
+     "text": "Einen Tag vor den ersten Zahlen übernehmen Offiziere die Macht. Bewaffnete nehmen die Stimmzettel mit. Die Offiziere sagen, sie wollten Gewalt verhindern, viele Beobachter bezweifeln das [2][3]."
+    },
+    {
+     "jahr": "März 2026",
+     "satz": "Der Aktivist Vigário Luís Balanta wird tot aufgefunden.",
+     "warum": null,
+     "q": [
+      5
+     ],
+     "lage": [],
+     "nr": "n0",
+     "text": "Unter der Militärführung wird im März 2026 der Aktivist Vigário Luís Balanta tot aufgefunden [5]."
+    },
+    {
+     "jahr": "2026",
+     "satz": "Eine neue Verfassung gibt dem Präsidenten mehr Macht. Proteste sind verboten.",
+     "warum": null,
+     "q": [
+      5,
+      6
+     ],
+     "lage": [
+      [
+       "militaer",
+       "druck",
+       "buerger"
+      ]
+     ],
+     "nr": "2",
+     "text": "Die Militärführung baut den Staat um: Eine neue Verfassung gibt dem Präsidenten mehr Macht, Proteste sind verboten [5][6]."
+    },
+    {
+     "jahr": "2026",
+     "satz": "Die Generäle verschieben die neue Wahl auf Ende 2028.",
+     "warum": "Sie sagen, Technik und Geld fehlten. Der frühere Präsident widerspricht.",
+     "q": [
+      3,
+      4,
+      5,
+      11
+     ],
+     "lage": [
+      [
+       "militaer",
+       "streit",
+       "opposition"
+      ],
+      [
+       "militaer",
+       "streit",
+       "embalo"
+      ],
+      [
+       "militaer",
+       "druck",
+       "buerger"
+      ]
+     ],
+     "nr": "3",
+     "text": "Die neue Wahl verschieben die Generäle auf Ende 2028. Sie sagen, Technik und Geld fehlten. Der frühere Präsident widerspricht [3][4][5][11]."
+    },
+    {
+     "jahr": "Dezember 2026",
+     "satz": "Das Staatenbündnis Ecowas verlängert seine Mission. Es verlangt von der Militärführung einen klaren Zeitplan.",
+     "warum": null,
+     "q": [
+      1
+     ],
+     "lage": [
+      [
+       "opposition",
+       "streit",
+       "militaer"
+      ]
+     ],
+     "nr": "n1",
+     "text": "Das westafrikanische Staatenbündnis Ecowas verlängert im Dezember seine Mission und verlangt von der Militärführung einen klaren Zeitplan [1]."
+    }
+   ]
+  },
+  "entstehung": "Guinea-Bissau war portugiesische Kolonie und hat seit der Unabhängigkeit mehrere Putsche erlebt [3]. Am 23. November 2025 wählten die Menschen einen Präsidenten und ein Parlament [3]. Die PAIGC, einst die Partei der Unabhängigkeit, durfte keinen Kandidaten aufstellen [2]. Präsident Umaro Sissoco Embaló und sein Gegner Fernando Dias erklärten sich beide zum Sieger. Am 26. November, einen Tag vor den ersten Zahlen, übernahmen Offiziere die Macht. Bewaffnete nahmen Stimmzettel und Wahlprotokolle mit und zerstörten den Rechner mit den Ergebnissen. Die Wahlbehörde konnte die Auszählung deshalb nicht beenden [2]. Die Offiziere sagten, sie hätten ein Blutbad zwischen den Lagern verhindern wollen. Viele Beobachter vermuteten dagegen, dass Embaló selbst dahintersteckte, weil er zu verlieren drohte [3]. Er bestreitet das [11].",
+  "stand": "Am 13. Dezember 2026 verlängerte das westafrikanische Staatenbündnis Ecowas seine Stabilisierungsmission im Land bis Mai 2027. Es verlangte von der Militärführung einen klaren Zeitplan, an dem alle beteiligt sind [1]. Gut zwei Wochen vorher hatte Übergangspräsident General Horta Inta-a die Wahl vom 6. Dezember 2026 auf den 26. November 2028 verschoben. Technik, Material und Geld reichten nicht aus, sagte er [3]. Der gestürzte Präsident Embaló widerspricht: Für ein Referendum seien die Mittel ja auch da gewesen [11]. Ende August hatte das Militär über eine neue Verfassung abstimmen lassen, die dem Präsidenten mehr Macht gibt [6]. Proteste, Streiks und nicht genehmigte Pressekonferenzen sind verboten [5]. Für Parteien lockerte das Militär im November einige Regeln, Kundgebungen bleiben untersagt [3]. Im März 2026 wurde der Aktivist Vigário Luís Balanta tot aufgefunden. Er hatte das Militär kritisiert [5].",
+  "stand_datum": "2026-12-13",
+  "ausblick": "Die Mission der Ecowas läuft bis zum 22. Mai 2027 [1]. Im selben Jahr will die Militärführung die ersten Kommunalwahlen des Landes abhalten. Vor der Wahl 2028 sollen alle Wähler neu registriert werden [3]. Embaló will 2027 zurückkehren und wieder antreten [11]. Zwei Oppositionsbündnisse lehnen die Verlängerung ab, sind aber zu Gesprächen bereit [4]. Besserung hieße, dass Parteien wieder Kundgebungen abhalten dürfen und ein früherer Wahltermin vereinbart wird. Ein schlechtes Zeichen wäre, wenn auch die Kommunalwahl ausfällt oder weitere Kritiker festgenommen werden.",
+  "umstritten": "Wer die Wahl 2025 gewonnen hat, ist nicht geklärt [2]. Ob Embaló hinter dem Putsch steckte, ist offen. Er bestreitet es, und zuletzt verloren viele seiner Vertrauten ihre Posten [3][11]. Beim Referendum meldete die Wahlbehörde fast 60 Prozent Beteiligung, Agenturen sahen weitgehend leere Wahllokale [6].",
+  "blickwinkel": [
+   {
+    "wer": "Bubacar Turé, Guineische Liga für Menschenrechte",
+    "sicht": "Er kritisiert, dass die neue Verfassung zu viel Macht in einer Person bündelt und Parlamentswahlen entwertet. Die Freiheiten seien ausgesetzt. Den Vereinten Nationen und der EU wirft er vor, dazu zu schweigen.",
+    "q": [
+     7
+    ]
+   },
+   {
+    "wer": "Sumaila Jaló, Aktivist in Portugal",
+    "sicht": "Er protestierte im Juli 2026 mit anderen Bissauern in Lissabon. Sie erinnerten an Vigário Luís Balanta und forderten Strafmaßnahmen gegen die Putschisten sowie die Freilassung des damals festgehaltenen Oppositionsführers. Der Gemeinschaft portugiesischsprachiger Länder werfen sie Mitschuld vor.",
+    "q": [
+     8
+    ]
+   },
+   {
+    "wer": "Übergangspräsident General Horta Inta-a",
+    "sicht": "Er bewertet das erste Jahr als Erfolg. Vor der Wahl müssten Wähler registriert, Wahlkreise neu zugeschnitten und Gemeinderäte gewählt werden. Das brauche mehr Zeit und Geld als gedacht.",
+    "q": [
+     3
+    ]
+   },
+   {
+    "wer": "Oppositionsbündnisse PAI-TR und API-CG",
+    "sicht": "Sie sehen die Gefahr, dass das Militär das Land dauerhaft bevormundet. Die Übergangscharta habe den Offizieren nur zwölf Monate gegeben. Einen neuen Zeitplan könne niemand allein festlegen.",
+    "q": [
+     4
+    ]
+   }
+  ],
+  "groesse": [
+   {
+    "worte": "Etwas mehr Menschen, als in Hamburg leben, haben nie erfahren, wie ihre Wahl ausging.",
+    "beleg": {
+     "zahl": "rund 2,2 Millionen Einwohner",
+     "bezug": "Hamburg rund 1,9 Millionen; Wahl vom 23.11.2025 ohne veröffentlichtes Ergebnis",
+     "stand": "2026-11-27",
+     "q": [
+      2,
+      3
+     ]
+    }
+   },
+   {
+    "worte": "Aus einem versprochenen Jahr bis zur Neuwahl werden drei.",
+    "beleg": {
+     "zahl": "12 Monate laut Übergangscharta, 36 Monate nach neuem Termin",
+     "bezug": "Putsch am 26.11.2025, neuer Wahltermin 26.11.2028",
+     "stand": "2026-11-28",
+     "q": [
+      3,
+      4
+     ]
+    }
+   },
+   {
+    "worte": "Selbst nach amtlichen Zahlen stimmte weniger als die Hälfte der Wahlberechtigten für die neue Verfassung, die dem Präsidenten viel Macht gibt.",
+    "beleg": {
+     "zahl": "70 Prozent Ja-Stimmen bei fast 60 Prozent Beteiligung",
+     "bezug": "0,70 x 0,60 = 42 Prozent aller Wahlberechtigten, nach Angaben der Wahlbehörde",
+     "stand": "2026-09-01",
+     "q": [
+      6
+     ]
+    }
+   }
+  ],
+  "warum": {
+   "text": "Guinea-Bissau ist klein, spricht Portugiesisch und hat im deutschen Sprachraum kaum Fürsprecher. Der Protest der Auswanderer findet in Lissabon statt [8]. Deutschland hat im Land keine Botschaft, zuständig ist die in Dakar [10]. Auf Deutsch gibt es Meldungen, etwa von epd und Euronews. Sie erscheinen aber meist zu festen Terminen wie Putsch, Referendum und Jahrestag. Was dazwischen geschieht, etwa Verbote und Festnahmen, fanden wir dort kaum. Mehrere große deutsche Medien konnten wir allerdings nicht durchsuchen. Zugleich ziehen die Militärregierungen in Mali, Burkina Faso und Niger mehr Aufmerksamkeit auf sich.",
+   "gruende": [
+    "diaspora",
+    "ueberlagerung",
+    "anlass"
+   ],
+   "art": "einschätzung"
+  },
+  "deutschland": {
+   "text": "Die EU zahlt Guinea-Bissau bis 2029 jedes Jahr 17 Millionen Euro, damit Schiffe aus fünf EU-Ländern dort fischen und die Behörden Hilfe bekommen [9]. Eine Aussetzung nach dem Putsch haben wir nicht gefunden. Deutschland hilft vor allem über EU, UN und Hilfswerke. Viele Bissauer haben einst in der DDR studiert [10]."
+  },
+  "deutsch_lesen": [
+   {
+    "medium": "evangelisch.de (epd)",
+    "titel": "Guinea-Bissau: Militärjunta verschiebt Präsidentschaftswahlen",
+    "datum": "2026-11-27",
+    "url": "https://www.evangelisch.de/inhalte/261477/27-11-2026/guinea-bissau-militaerjunta-verschiebt-praesidentschaftswahlen"
+   },
+   {
+    "medium": "Euronews",
+    "titel": "Nach Putsch: Militär in Guinea-Bissau lässt über neue Verfassung abstimmen",
+    "datum": "2026-08-29",
+    "url": "https://de.euronews.com/2026/08/29/putsch-militar-guinea-bissau-verfassung-abstimmung"
+   }
+  ],
+  "echo": {
+   "bundestag": {
+    "n": 0,
+    "titel": "„Guinea-Bissau“"
+   },
+   "wiki": {
+    "n": 78,
+    "titel": "Putsch in Guinea-Bissau 2025"
+   }
+  },
+  "quellen": [
+   {
+    "n": 1,
+    "titel": "Guinea-Bissau: ECOWAS extends stabilization mission until May 2027",
+    "hrsg": "Benin Web TV",
+    "datum": "2026-12-14",
+    "url": "https://beninwebtv.bj/en/guinea-bissau-ecowas-extends-stabilization-mission-until-may-2027/",
+    "typ": "medien",
+    "kontext": "Onlinemedium aus Benin; fasst das Abschlusspapier des Ecowas-Gipfels nach anderen Medien zusammen"
+   },
+   {
+    "n": 2,
+    "titel": "Guinea-Bissau's electoral commission says coup destroyed election results",
+    "hrsg": "Al Jazeera",
+    "datum": "2025-12-02",
+    "url": "https://www.aljazeera.com/news/2025/12/2/guinea-bissaus-electoral-commission-says-coup-destroyed-election-results",
+    "typ": "medien",
+    "kontext": "Sender aus Katar; stützt sich auf eine Erklärung der Wahlbehörde nach dem Überfall"
+   },
+   {
+    "n": 3,
+    "titel": "Guinea-Bissau's transition extended by two years after presidential election is postponed",
+    "hrsg": "AFP bei Le Temps",
+    "datum": "2026-11-27",
+    "url": "https://www.letemps.ch/en/world/guinea-bissau-s-transition-extended-by-two-years-after-presidential-election-is-postponed",
+    "typ": "medien",
+    "kontext": "Agenturbericht in einer Schweizer Zeitung; zitiert Dekret und Fernsehansprache des Generals"
+   },
+   {
+    "n": 4,
+    "titel": "Oposição guineense rejeita proposta dos militares",
+    "hrsg": "Lusa bei Notícias ao Minuto",
+    "datum": "2026-11-28",
+    "url": "https://www.noticiasaominuto.com/mundo/3091776/oposicao-guineense-rejeita-proposta-dos-militares",
+    "typ": "medien",
+    "kontext": "Portugiesische Nachrichtenagentur; gibt eine Erklärung zweier Oppositionsbündnisse wieder"
+   },
+   {
+    "n": 5,
+    "titel": "Guinea-Bissau downgraded in global ratings report on civic freedoms",
+    "hrsg": "CIVICUS Monitor",
+    "datum": "2026-12",
+    "url": "https://monitor.civicus.org/press_release/2026/guinea-bissau/",
+    "typ": "ngo",
+    "kontext": "Weltweiter Verband der Zivilgesellschaft; bewertet Freiheiten mit Partnern im Land"
+   },
+   {
+    "n": 6,
+    "titel": "Guinea-Bissau referendum nods to expansion of presidential powers",
+    "hrsg": "Al Jazeera",
+    "datum": "2026-09-01",
+    "url": "https://www.aljazeera.com/news/2026/9/1/guinea-bissau-referendum-nods-to-expansion-of-presidential-powers",
+    "typ": "medien",
+    "kontext": "Sender aus Katar; stellt amtliche Zahlen und Beobachtungen von Agenturen nebeneinander"
+   },
+   {
+    "n": 7,
+    "titel": "Nach Putsch: Militär in Guinea-Bissau lässt über neue Verfassung abstimmen",
+    "hrsg": "Euronews",
+    "datum": "2026-08-29",
+    "url": "https://de.euronews.com/2026/08/29/putsch-militar-guinea-bissau-verfassung-abstimmung",
+    "typ": "betroffene",
+    "kontext": "Europäischer Sender; ausführliches Gespräch mit dem Leiter der Menschenrechtsliga in Bissau"
+   },
+   {
+    "n": 8,
+    "titel": "Guineenses em Portugal exigem que CPLP intervenha e aplique sanções a golpistas",
+    "hrsg": "Lusa bei Observador",
+    "datum": "2026-07-17",
+    "url": "https://observador.pt/2026/07/17/guineenses-em-portugal-exigem-que-cplp-intervenha-e-aplique-sancoes-a-golpistas/",
+    "typ": "betroffene",
+    "kontext": "Agenturbericht von einer kleinen Kundgebung; Sicht von Gegnern des Militärs im Ausland"
+   },
+   {
+    "n": 9,
+    "titel": "EU and Guinea-Bissau Fisheries Partnership Agreement",
+    "hrsg": "AGRINFO",
+    "datum": "2025-05-27",
+    "url": "https://agrinfo.eu/book-of-reports/eu-and-guinea-bissau-fisheries-partnership-agreement/",
+    "typ": "staat",
+    "kontext": "Von der EU bezahlter Infodienst; fasst Rechtstexte zusammen, Stand vor dem Putsch"
+   },
+   {
+    "n": 10,
+    "titel": "Deutschland und Guinea-Bissau: Bilaterale Beziehungen",
+    "hrsg": "Auswärtiges Amt",
+    "datum": "2026-10-02",
+    "url": "https://www.auswaertiges-amt.de/de/service/laender/guineabissau-node/bilaterales-220336",
+    "typ": "staat",
+    "kontext": "Selbstdarstellung der deutschen Außenpolitik"
+   },
+   {
+    "n": 11,
+    "titel": "Guiné-Bissau: Sissoco Embaló anuncia regresso em 2027 e candidatura às presidenciais de 2028",
+    "hrsg": "Lusa bei Diário de Notícias",
+    "datum": "2026-12-08",
+    "url": "https://www.dn.pt/internacional/guin-bissau-sissoco-embal-anuncia-regresso-em-2027-e-candidatura-s-presidenciais-de-2028",
+    "typ": "medien",
+    "kontext": "Agenturbericht über ein Interview des gestürzten Präsidenten; seine Angaben sind nicht geprüft"
+   }
+  ],
+  "opfer": null,
+  "narrative": [
+   {
+    "k": "embalo",
+    "konflikt": {
+     "text": "Embaló sagt, er habe den Putsch nicht vorgetäuscht. Eine geheime Absprache mit dem Militär gebe es nicht.",
+     "q": [
+      11
+     ]
+    },
+    "ziele": {
+     "text": "Er will zurückkehren und wieder antreten. Das Land brauche ihn, die Menschen wünschten seine Rückkehr.",
+     "q": [
+      11
+     ]
+    },
+    "gegner": null,
+    "unterstuetzer": []
+   },
+   {
+    "k": "militaer",
+    "konflikt": {
+     "text": "Die Generäle sagen, sie hätten die Macht übernommen, um ein Blutbad zwischen den politischen Lagern zu verhindern.",
+     "q": [
+      3
+     ]
+    },
+    "ziele": {
+     "text": "Sie wollen erst Ende 2028 wählen lassen. Für eine Wahl fehlten noch Geld, Technik und Vorbereitung.",
+     "q": [
+      3
+     ]
+    },
+    "gegner": null,
+    "unterstuetzer": []
+   }
+  ],
+  "befunde": [
+   {
+    "zu": "Generäle an der Macht",
+    "text": "Für ein drohendes Blutbad nennen unsere Quellen keinen Beweis. Bewaffnete raubten Stimmzettel. Eine Volksabstimmung war trotz fehlender Mittel möglich.",
+    "q": [
+     2,
+     3,
+     6
+    ]
+   },
+   {
+    "zu": "Früherer Präsident",
+    "text": "Gegner halten den Putsch für gespielt. Beweise dafür oder dagegen nennen unsere Quellen nicht. Das Militär nannte seine Rückkehr im Oktober zu unsicher.",
+    "q": [
+     3,
+     11
+    ]
+   },
+   {
+    "zu": "Andere Parteien",
+    "text": "Die Frist von zwölf Monaten ist überschritten, die Wahl kommt erst 2028. Ob das Militär danach geht, ist offen.",
+    "q": [
+     3,
+     4
+    ]
+   },
+   {
+    "zu": "Bürger im Land",
+    "text": "Der Aktivist nennt keine Beweise für eine Mithilfe. Proteste sind verboten, ein Aktivist wurde getötet.",
+    "q": [
+     5,
+     8
+    ]
+   }
+  ],
+  "stimmen": [
+   {
+    "wer": "Andere Parteien",
+    "text": "Sie warnen: Das Militär will das Land auf Dauer bevormunden.",
+    "q": [
+     4
+    ]
+   },
+   {
+    "wer": "Andere Parteien",
+    "text": "Das Militär hatte sich selbst nur zwölf Monate gegeben. Daran wollen sie es messen.",
+    "q": [
+     4
+    ]
+   },
+   {
+    "wer": "Bürger im Land",
+    "text": "Ein Aktivist sagt: Frankreich, Senegal und frühere Politiker aus Portugal helfen der Diktatur.",
+    "q": [
+     8
+    ]
+   },
+   {
+    "wer": "Bürger im Land",
+    "text": "Sie wollen protestieren dürfen und wieder eine gewählte Regierung haben.",
+    "q": [
+     5,
+     8
+    ]
+   }
+  ],
+  "eckdaten": {
+   "beginn": {
+    "text": "2025",
+    "hinweis": "Militärputsch",
+    "q": [
+     2,
+     3
+    ]
+   },
+   "rechte": [
+    {
+     "text": "Die Liga für Menschenrechte sagt: Die Freiheiten im Land sind ausgesetzt.",
+     "q": [
+      7
+     ]
+    }
+   ],
+   "kein": {
+    "text": "Hier geht es nicht um einen Krieg vor Ort",
+    "hinweis": "Das Militär hat die Macht übernommen."
+   },
+   "anmerkung": "",
+   "quellen": {},
+   "stand": "2026-12-23"
+  },
+  "zuletzt": [
+   {
+    "d": "2026-11-26",
+    "ort": [
+     "Bissau",
+     853.7,
+     409.8
+    ],
+    "q": [
+     {
+      "h": "AFP bei Le Temps",
+      "d": "2026-11-27",
+      "k": "Agenturbericht in einer Schweizer Zeitung; zitiert Dekret und Fernsehansprache des Generals",
+      "u": "https://www.letemps.ch/en/world/guinea-bissau-s-transition-extended-by-two-years-after-presidential-election-is-postponed"
+     },
+     {
+      "h": "Lusa bei Diário de Notícias",
+      "d": "2026-12-08",
+      "k": "Agenturbericht über ein Interview des gestürzten Präsidenten; seine Angaben sind nicht geprüft",
+      "u": "https://www.dn.pt/internacional/guin-bissau-sissoco-embal-anuncia-regresso-em-2027-e-candidatura-s-presidenciais-de-2028"
+     }
+    ],
+    "st": 4,
+    "satz": "Das Militär verschiebt die Wahl vom 6. Dezember 2026 auf den 26. November 2028.",
+    "mehr": "Es sagt, Technik, Material und Geld reichten nicht aus.",
+    "offen": "Ob das stimmt. Der gestürzte Präsident Embaló sagt, für ein Referendum seien die Mittel da gewesen."
+   },
+   {
+    "d": "2026-12-13",
+    "ort": [
+     "Abuja",
+     980.6,
+     430.6
+    ],
+    "q": [
+     {
+      "h": "Benin Web TV",
+      "d": "2026-12-14",
+      "k": "Onlinemedium aus Benin; fasst das Abschlusspapier des Ecowas-Gipfels nach anderen Medien zusammen",
+      "u": "https://beninwebtv.bj/en/guinea-bissau-ecowas-extends-stabilization-mission-until-may-2027/"
+     }
+    ],
+    "st": 5,
+    "satz": "Das Staatenbündnis Ecowas verlängert seine Mission in Guinea-Bissau bis Mai 2027.",
+    "mehr": "Es fordert einen klaren Zeitplan, damit die Verfassung wieder gilt. Guinea-Bissau ist seit dem Putsch 2025 ausgeschlossen und war nicht dabei.",
+    "offen": "Ob das Militär einen früheren Termin für die Wahl nennt."
+   }
+  ],
+  "vl": "Guinea-Bissau"
+ },
+ "karte": {
+  "id": "guinea-bissau",
+  "name": {
+   "$": "/text/name"
+  },
+  "land": {
+   "$": "/text/land"
+  },
+  "region": {
+   "$": "/text/region"
+  },
+  "art": {
+   "$": "/text/art"
+  },
+  "art2": null,
+  "kurz": {
+   "$": "/text/kurz"
+  },
+  "stand_datum": {
+   "$": "/text/stand_datum"
+  },
+  "beginn_jahr": {
+   "$": "/text/beginn_jahr"
+  },
+  "x": 857.1,
+  "y": 408.8,
+  "bekannt": false,
+  "krise": "politik",
+  "unter": "Unterdrückung",
+  "karte": {
+   "wer": "Militär VS gewählte Politiker",
+   "seit": {
+    "$": "/text/eckdaten/beginn/text"
+   },
+   "warum": "Nach der Wahl im November 2025 erklärten sich zwei Bewerber zum Sieger. Einen Tag vor den ersten Zahlen übernahmen Offiziere die Macht. Die nächste Wahl verschoben sie auf Ende 2028.",
+   "tote": "Hier wird nicht gekämpft.",
+   "folgen": "Wahlprotokolle wurden geraubt, der Rechner mit den Ergebnissen zerstört."
+  },
+  "folgen": [],
+  "neu": "2026-12-14",
+  "sb": 15,
+  "nz": {
+   "d": "2026-12-13",
+   "k": "Ecowas verlängert ihre Mission"
+  },
+  "vl": {
+   "$": "/text/vl"
+  }
+ },
+ "teilen": {
+  "id": "guinea-bissau",
+  "name": {
+   "$": "/text/name"
+  },
+  "land": {
+   "$": "/text/land"
+  },
+  "stand": {
+   "$": "/text/stand_datum"
+  },
+  "x": 857.1,
+  "y": 408.8,
+  "seit": {
+   "$": "/text/eckdaten/beginn/text"
+  },
+  "wer": {
+   "$": "/karte/karte/wer"
+  },
+  "warum": {
+   "$": "/karte/karte/warum"
+  },
+  "worum": {
+   "$": "/text/verlauf/worum"
+  },
+  "q": [
+   "AFP bei Le Temps",
+   "Al Jazeera",
+   "Lusa bei Diário de Notícias"
+  ],
+  "st": [
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/0/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/0/satz"
+    },
+    "q": [
+     "Al Jazeera",
+     "AFP bei Le Temps"
+    ],
+    "f": {
+     "d": "guinea-bissau/0/0",
+     "cap": "Washington, 9. Juli 2025: Präsident Embaló zu Besuch im Weißen Haus.",
+     "von": "The White House",
+     "liz": "gemeinfrei",
+     "a": 0
+    },
+    "p": []
+   },
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/1/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/1/satz"
+    },
+    "q": [
+     "Al Jazeera",
+     "AFP bei Le Temps"
+    ],
+    "f": {
+     "d": "guinea-bissau/1/0",
+     "cap": "Bei Bissau, 30. Mai 2025: Nationalgardisten bei einer Übung.",
+     "von": "U.S. Air Force photo by Tech. Sgt. Kirby Turbak",
+     "liz": "gemeinfrei",
+     "a": 0
+    },
+    "p": []
+   },
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/2/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/2/satz"
+    },
+    "q": [
+     "CIVICUS Monitor"
+    ],
+    "f": null,
+    "p": []
+   },
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/3/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/3/satz"
+    },
+    "q": [
+     "CIVICUS Monitor",
+     "Al Jazeera"
+    ],
+    "f": {
+     "d": "guinea-bissau/3/0",
+     "cap": "Bissau, 26. April 2007: Einschusslöcher aus dem Bürgerkrieg von 1998.",
+     "von": "Colleen Taugher",
+     "liz": "CC BY 2.0",
+     "a": 1
+    },
+    "p": []
+   },
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/4/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/4/satz"
+    },
+    "q": [
+     "AFP bei Le Temps",
+     "Lusa bei Notícias ao Minuto",
+     "CIVICUS Monitor",
+     "Lusa bei Diário de Notícias"
+    ],
+    "f": null,
+    "p": []
+   },
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/5/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/5/satz"
+    },
+    "q": [
+     "Benin Web TV"
+    ],
+    "f": null,
+    "p": []
+   }
+  ],
+  "tote": [],
+  "totq": [],
+  "zeitraum": "",
+  "anm": "",
+  "totst": {
+   "$": "/text/eckdaten/stand"
+  },
+  "narr": [
+   {
+    "n": {
+     "$": "/text/verlauf/gruppen/1/name"
+    },
+    "t": {
+     "$": "/text/narrative/0/konflikt/text"
+    },
+    "q": [
+     "Lusa bei Diário de Notícias"
+    ]
+   },
+   {
+    "n": {
+     "$": "/text/verlauf/gruppen/0/name"
+    },
+    "t": {
+     "$": "/text/narrative/1/konflikt/text"
+    },
+    "q": [
+     "AFP bei Le Temps"
+    ]
+   }
+  ],
+  "n": [
+   [
+    "Bissau",
+    853.7,
+    409.8
+   ],
+   [
+    "Bafatá",
+    859,
+    407.5
+   ],
+   [
+    "Gabú",
+    861.4,
+    406.7
+   ]
+  ],
+  "vl": {
+   "$": "/text/vl"
+  }
+ },
+ "suche": {
+  "g": [
+   "Generäle an der Macht",
+   "Früherer Präsident"
+  ],
+  "w": "API-CG Agenturen Aktivist Aktivisten Aussetzung Auswanderer Auszählung Balanta Beweis Bissauer Bissauern Blutbad Botschaft Bubacar Dakar Daran Dias Diktatur EU-Ländern Ecowas Embaló Erfolg Ergebnissen Etwas Euronews Fernando Fischrechte Freiheiten Früherer Fürsprecher Gemeinderäte Guinea Guinea-Bissau Guineische Horta Inta-a Ja-Stimmen Jaló Kandidaten Kleines Kommunalwahl Kommunalwahlen Kundgebungen Liga Lissabon Luís Militärführung Militärregierungen Mithilfe Mitschuld Neuwahl Offiziere Offizieren Oppositionsbündnisse Oppositionsführers PAI-TR PAIGC Parlamentswahlen Parteibündnisse Parteien Portugal Portugiesisch Pressekonferenzen Putsche Putschisten Rechner Referendum Schutzmission Selbst Senegal Sieger Sissoco Sprachraum Staatenbund Staatenbündnis Stabilisierungsmission Stimmzettel Strafmaßnahmen Streik Streiks Sumaila Terminen Turé Umaro Verbote Vertrauten Vigário Volksabstimmung Vorbereitung Wahlbehörde Wahlberechtigten Wahlkreise Wahllokale Wahlprotokolle Wahltermin Westafrika-Bund Westafrikas Wähler Zeitplan Übergangscharta Übergangspräsident"
+ }
+}

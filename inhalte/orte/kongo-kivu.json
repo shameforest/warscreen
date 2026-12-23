@@ -1,0 +1,3005 @@
+{
+ "id": "kongo-kivu",
+ "text": {
+  "id": "kongo-kivu",
+  "name": "DR Kongo, Nord- und Südkivu",
+  "land": "DR Kongo",
+  "region": "Zentralafrika",
+  "lat": -2.4,
+  "lon": 28.6,
+  "alltag_land": "DR Kongo",
+  "art": "krieg",
+  "art2": "zuflucht",
+  "kurz": "Rebellen, die laut UN-Ermittlern von Ruanda unterstützt werden, rücken in Süd-Kivu erneut vor. Viele Familien sind seit November auf der Flucht.",
+  "beginn_jahr": 2021,
+  "dauer_worte": "Der jetzige Krieg dauert so lange, wie ein Kind vom Laufenlernen bis zur Einschulung braucht. Die Vorgeschichte reicht drei Jahrzehnte zurück.",
+  "reichweite": "grenzen",
+  "verlauf": {
+   "wo": "Osten der Demokratischen Republik Kongo in Zentralafrika, neben Ruanda und Burundi.",
+   "worum": "Rebellen und die Regierung des Kongo kämpfen um Städte und Land im Osten.",
+   "menschen": "Viele Familien sind auf der Flucht. Manche schlafen im Freien, und Hilfe kommt oft nicht an.",
+   "bleibt": "Nachbarländer mischen mit. Es geht um Land, wertvolle Rohstoffe und die Folgen eines Völkermords.",
+   "gruppen": [
+    {
+     "k": "rebellen",
+     "typ": "bewaffnete",
+     "name": "Rebellen im Osten",
+     "wer": "Ihre Miliz heißt M23, ihr Bündnis FRN. Ein früherer Präsident führt es an.",
+     "will": "Sie wollen die Stadt Uvira einnehmen.",
+     "q": [
+      3,
+      6
+     ],
+     "helfer": [
+      {
+       "wer": "Ruanda",
+       "womit": "Fachleute der Vereinten Nationen belegen Soldaten und Ausrüstung aus Ruanda.",
+       "grund": "Ruanda sagt: Wir stimmen uns nur ab, um uns vor einer feindlichen Miliz zu schützen.",
+       "eigen": "Die Fachleute sagen: Ruanda bekommt so Rohstoffe, gutes Land und Einfluss.",
+       "q": [
+        3,
+        6,
+        10
+       ],
+       "kurz": null
+      }
+     ],
+     "anders": {
+      "text": "Die Rebellen wollten zuerst Straffreiheit und Posten im Kongo. Ruanda bekam laut Vereinten Nationen Zugang zu Rohstoffen und Land.",
+      "q": [
+       10
+      ]
+     }
+    },
+    {
+     "k": "kongo",
+     "typ": "regierung",
+     "name": "Regierung des Kongo",
+     "wer": "Sie und ihre Armee kämpfen gegen die Rebellen. Burundi hilft ihr mit Soldaten.",
+     "will": "Sie will eine Kampfpause, wenn auch Ruanda sich daran bindet.",
+     "q": [
+      1,
+      3
+     ],
+     "helfer": [
+      {
+       "wer": "Burundi",
+       "womit": "Es schickt Soldaten und Ausrüstung für den Kampf gegen die Rebellen.",
+       "grund": "Offiziere sagen: Wir jagen dort Rebellen, die Burundi angreifen.",
+       "eigen": "Burundis Präsident fürchtet, dass Ruanda etwas gegen sein Land plant.",
+       "q": [
+        3,
+        14
+       ],
+       "kurz": "Burundi",
+       "ab": 2023
+      },
+      {
+       "wer": "Vereinigte Staaten (USA)",
+       "womit": "Auf ihren Druck verließen die Rebellen 2026 Uvira. Im März straften sie Ruandas Armee.",
+       "grund": null,
+       "eigen": null,
+       "q": [
+        6,
+        13
+       ],
+       "kurz": "USA",
+       "ab": 2026
+      },
+      {
+       "wer": "Vereinte Nationen",
+       "womit": "Ihre Blauhelme dürfen seit Dezember 2026 auch wieder nach Süd-Kivu.",
+       "grund": "Das ist Auftrag der Vereinten Nationen: Ihre Charta verlangt, Frieden zu sichern und bei Not zusammenzuarbeiten.",
+       "eigen": null,
+       "q": [
+        3,
+        15
+       ],
+       "kurz": "Vereinte Nationen",
+       "ab": 2026
+      }
+     ],
+     "anders": {
+      "text": "Die Vereinigten Staaten wollen eine Pause für Nothilfe ohne Bedingungen. Kongo stellt Bedingungen. Laut taz heuerte es auch ausländische Kämpfer gegen Bezahlung an.",
+      "q": [
+       1,
+       3
+      ]
+     }
+    },
+    {
+     "k": "ruanda",
+     "typ": "ausland",
+     "name": "Ruanda",
+     "wer": "Nachbarland. Ermittler der Vereinten Nationen sagen, es helfe den Rebellen.",
+     "will": "Es gibt das nicht zu und sorgt sich um seine Sicherheit.",
+     "q": [
+      3,
+      7
+     ],
+     "helfer": [
+      {
+       "wer": "Fünf Länder der EU",
+       "womit": "Deutschland, Österreich, Dänemark, Griechenland und die Niederlande wollen Abgeschobene nach Ruanda bringen.",
+       "grund": "Sie sagen: Wir wollen weniger unerlaubte Einwanderung und weniger Geld für Schleuser.",
+       "eigen": null,
+       "q": [
+        9
+       ],
+       "kurz": "EU-Länder (geplant)",
+       "ab": 2027
+      }
+     ],
+     "anders": {
+      "text": "Deutschland kürzte 2025 die Zusammenarbeit, weil Ruanda im Kongo Völkerrecht bricht. Zugleich will es Ruanda für Abschiebungen nutzen.",
+      "q": [
+       8,
+       9
+      ]
+     }
+    },
+    {
+     "k": "familien",
+     "typ": "menschen",
+     "name": "Familien auf der Flucht",
+     "wer": "Menschen aus der Gegend um die Stadt Uvira.",
+     "will": "Eine Bürgergruppe fordert für sie Essen, Wasser und Unterkünfte.",
+     "q": [
+      11
+     ],
+     "helfer": [
+      {
+       "wer": "Familien, Schulen und Kirchen",
+       "womit": "Bewohner in Uvira nehmen Geflohene auf. Andere schlafen in Klassenräumen und Kirchen.",
+       "grund": null,
+       "eigen": null,
+       "q": [
+        11
+       ],
+       "kurz": null
+      }
+     ],
+     "anders": {
+      "text": "Regierung und Rebellen zeigen sich offen für eine Pause, damit Hilfe ankommt. Im Dezember 2026 gab es sie trotzdem noch nicht.",
+      "q": [
+       1,
+       11
+      ]
+     }
+    }
+   ],
+   "stationen": [
+    {
+     "jahr": "1994",
+     "satz": "Nach einem Völkermord in Ruanda fliehen Hunderttausende in den Kongo.",
+     "warum": "Unter ihnen sind auch Täter. Ruanda fühlt sich durch ihre Miliz bis heute bedroht.",
+     "q": [
+      7
+     ],
+     "lage": [],
+     "nr": "0",
+     "text": "Nach dem Völkermord in Ruanda 1994 fliehen Hunderttausende in den Ostkongo, darunter auch Täter. Durch deren Miliz FDLR sieht sich Ruanda bis heute bedroht [7]."
+    },
+    {
+     "jahr": "2021",
+     "satz": "Eine Rebellengruppe im Osten greift wieder zu den Waffen.",
+     "warum": null,
+     "q": [
+      10
+     ],
+     "lage": [
+      [
+       "rebellen",
+       "kampf",
+       "kongo"
+      ]
+     ],
+     "nr": "1",
+     "beginn": "Die M23 greift wieder an",
+     "text": "Dazu kommen Streit um Land, ein schwacher Staat und der Handel mit Rohstoffen [7]. 2021 greift die Rebellengruppe M23 wieder zu den Waffen [10]."
+    },
+    {
+     "jahr": "2025",
+     "satz": "Die Rebellen nehmen drei große Städte ein. Kongo und Ruanda schließen ein Friedensabkommen.",
+     "warum": "Ermittler sagen, Ruanda helfe den Rebellen. Ruanda gibt das nicht zu.",
+     "q": [
+      6,
+      7
+     ],
+     "lage": [
+      [
+       "rebellen",
+       "kampf",
+       "kongo"
+      ],
+      [
+       "kongo",
+       "gespräch",
+       "ruanda"
+      ]
+     ],
+     "nr": "2",
+     "text": "Anfang 2025 nimmt die M23 die Millionenstädte Goma und Bukavu ein, laut UN-Berichten mit Hilfe ruandischer Soldaten. Ruanda gibt das nicht zu [6][7]."
+    },
+    {
+     "jahr": "Dezember 2025",
+     "satz": "Wenige Tage nach einem Friedensabkommen zwischen Kongo und Ruanda nimmt die M23 auch Uvira ein.",
+     "warum": null,
+     "q": [
+      6
+     ],
+     "lage": [
+      [
+       "rebellen",
+       "kampf",
+       "kongo"
+      ]
+     ],
+     "nr": "n0",
+     "text": "Im Dezember schließen Kongo und Ruanda ein Friedensabkommen. Nur Tage später nimmt die M23 auch die Stadt Uvira ein [6]."
+    },
+    {
+     "jahr": "2026",
+     "satz": "Im Januar verlassen die Rebellen eine der Städte wieder.",
+     "warum": "Die Vereinigten Staaten hatten Druck gemacht.",
+     "q": [
+      6
+     ],
+     "lage": [
+      [
+       "rebellen",
+       "kampf",
+       "kongo"
+      ]
+     ],
+     "nr": "3",
+     "text": "Die USA machen Druck. Daraufhin ziehen die Rebellen im Januar 2026 wieder aus Uvira ab [6]."
+    },
+    {
+     "jahr": "2026",
+     "satz": "Am Jahresende rücken die Rebellen wieder vor. Viele Familien fliehen.",
+     "warum": {
+      "$": "/text/verlauf/gruppen/0/will"
+     },
+     "q": [
+      1,
+      3,
+      11
+     ],
+     "lage": [
+      [
+       "rebellen",
+       "kampf",
+       "kongo"
+      ],
+      [
+       "rebellen",
+       "druck",
+       "familien"
+      ]
+     ],
+     "nr": "4",
+     "text": "Der Abzug hält nicht dauerhaft: Am Jahresende rücken die Rebellen erneut auf Uvira vor. Viele Familien fliehen [1][3][11]."
+    },
+    {
+     "jahr": "20. Dezember 2026",
+     "satz": "Rebellen nehmen laut einem Bericht die Kleinstadt Sange ein. Die Armee sagt, niemand kontrolliere den Ort.",
+     "warum": null,
+     "q": [
+      3,
+      2
+     ],
+     "lage": [
+      [
+       "rebellen",
+       "kampf",
+       "kongo"
+      ]
+     ],
+     "nr": "n1",
+     "text": "Im Dezember nehmen Rebellen laut einem Bericht die Kleinstadt Sange ein. Die Armee sagt, niemand kontrolliere den Ort [2][3]."
+    }
+   ]
+  },
+  "entstehung": "Nach dem Völkermord in Ruanda 1994 flohen Hunderttausende in den Ostkongo, darunter auch Täter. Einige von ihnen gehören zur Hutu-Miliz FDLR, durch die Ruanda sich bis heute bedroht sieht. Dazu kommen Streit um Land, ein schwacher Staat und der Handel mit Rohstoffen wie dem Erz Coltan. [7] 2021 griff die Rebellengruppe M23 wieder zu den Waffen. [10] Anfang 2025 nahm sie die Millionenstädte Goma und Bukavu ein, laut UN-Berichten mit Hilfe ruandischer Soldaten. [7] Im Dezember 2025 nahm sie auch Uvira ein, nur Tage nach einem Friedensabkommen zwischen Kongo und Ruanda. Auf Druck der USA zog sie im Januar 2026 wieder ab. Inzwischen gehört die M23 zu einem neuen Bündnis, der FRN (Front zur Neugründung der Nation). Der frühere Präsident Joseph Kabila führt es an. [6]",
+  "stand": "Am 22. Dezember berichtete eine örtliche Bürgerbewegung, dass Familien aus Sange und Umgebung nahe der Stadt Uvira im Freien schlafen. Manche suchen Schutz in Burundi. [11] Die taz hatte am 20. Dezember gemeldet, die Rebellen der FRN hätten die Kleinstadt Sange eingenommen. [3] Kongos Armee sagte einen Tag später, niemand kontrolliere den Ort, die Kämpfe gingen weiter. [2] Sange liegt an der Straße nach Uvira, einer großen Stadt an der Grenze zu Burundi. Auf beiden Seiten mischen Nachbarstaaten mit: Ruanda unterstützt laut UN-Ermittlern die FRN mit Soldaten und Ausrüstung. Burundi hat Soldaten zu Kongos Armee geschickt. [3] Schon am 10. Dezember meldeten die UN, dass Hilfe die Geflohenen in der Ruzizi-Ebene wegen der Kämpfe nicht erreicht. [4]",
+  "stand_datum": "2026-12-22",
+  "ausblick": "Die USA fordern eine Kampfpause von zunächst einem Monat, damit Hilfe ankommt. Kongos Regierung ist dazu bereit, verlangt aber, dass auch Ruanda sich bindet. Ruanda sagt, die Krise betreffe es nicht. [1] Der UN-Sicherheitsrat hat das Mandat der Blauhelme am 18. Dezember um ein Jahr verlängert. Sie dürfen wieder einen kleinen Stützpunkt in Süd-Kivu aufbauen. [3] Ein gutes Zeichen wären Hilfskonvois in der Ruzizi-Ebene. Ein schlechtes wäre ein Angriff auf den Ort Kiliba kurz vor Uvira, den die Rebellen als nächstes Ziel nennen. [3]",
+  "umstritten": "Wer Sange kontrolliert, ist offen: Die taz meldete die Einnahme durch die Rebellen, laut Armee kontrolliert niemand den Ort. [2][3] Ruanda gibt seine Unterstützung für die Rebellen nicht zu. [7] Die Gesamtzahl der Vertriebenen in Süd-Kivu stammt vom April, eine neuere war nicht zu finden.",
+  "blickwinkel": [
+   {
+    "wer": "Bürgerbewegung Machozi ya Raiya in der Region Uvira",
+    "sicht": "Ihr Sprecher Dunia Amisi sagt, für viele Geflohene gebe es keine Unterkunft, sie seien dem Wetter schutzlos ausgesetzt. Er verlangt rasch Notunterkünfte, Essen, Trinkwasser und ärztliche Hilfe.",
+    "q": [
+     11
+    ]
+   },
+   {
+    "wer": "Rebellenbündnis FRN mit der M23",
+    "sicht": "Es will nach eigenen Worten Uvira befreien und Nachschub nach Minembwe bringen. Dort leben viele Banyamulenge, eine Minderheit kongolesischer Tutsi. Das Bündnis wirft Kongos Regierung vor, den Ort von der Versorgung abzuschneiden.",
+    "q": [
+     1,
+     3
+    ]
+   },
+   {
+    "wer": "Kongos Regierung und Armee",
+    "sicht": "Der Armeesprecher sagt, Kongos Soldaten versuchten in Sange, ruandische Truppen aufzuhalten. Die Regierung ist für eine Kampfpause, traut Ruanda aber nicht: Eine Pause könne auch für andere Zwecke ausgenutzt werden.",
+    "q": [
+     1,
+     2
+    ]
+   },
+   {
+    "wer": "Ruandas Regierung (Stand Februar 2025)",
+    "sicht": "Präsident Paul Kagame räumt eine Unterstützung der Rebellen nicht ein. Er verweist auf Ruandas Sicherheit, die er durch die Hutu-Miliz FDLR im Ostkongo gefährdet sieht.",
+    "q": [
+     7
+    ]
+   }
+  ],
+  "groesse": [
+   {
+    "worte": "Allein in der Provinz Süd-Kivu gab es im Frühjahr mehr Vertriebene, als Hamburg Einwohner hat.",
+    "beleg": {
+     "zahl": "rund 2,4 Millionen Vertriebene, etwa 44 Prozent aller Vertriebenen im Land",
+     "bezug": "Angabe des UN-Nothilfebüros OCHA für die Provinz Süd-Kivu; Hamburg hat rund 1,9 Millionen Einwohner",
+     "stand": "2026-04-13",
+     "q": [
+      5
+     ]
+    }
+   },
+   {
+    "worte": "Vom späten November an flohen in der Gegend um die Stadt Uvira binnen knapp drei Wochen so viele Menschen, dass sie eine eigene Großstadt füllen würden.",
+    "beleg": {
+     "zahl": "mindestens 156.000 neu Vertriebene",
+     "bezug": "OCHA-Angabe für die Zeit seit dem 20. November 2026, Schwerpunkt Gesundheitszonen Ruzizi und Lemera; Großstadt bedeutet ab 100.000 Einwohner",
+     "stand": "2026-12-10",
+     "q": [
+      4
+     ]
+    }
+   }
+  ],
+  "warum": {
+   "text": "Aus dem Kampfgebiet gibt es bisher nur wenige unabhängige Berichte, stellte Human Rights Watch im Dezember fest. [6] Auf Deutsch erklären etwa die taz und die Bundeszentrale für politische Bildung den Krieg. [3][7] Wer ihn nach dem Fall von Goma 2025 aus den Augen verlor, findet aber schwer zurück: Die Rebellen tragen einen neuen Namen, mehrere Staaten sind beteiligt, und Abkommen enden in neuen Kämpfen. Für Deutschland ist das Thema zudem heikel. Das Entwicklungsministerium wirft Ruanda vor, im Ostkongo das Völkerrecht zu brechen. [8] Zugleich soll Ruanda abgelehnte Asylbewerber aus Deutschland aufnehmen. [9]",
+   "gruende": [
+    "zugang",
+    "dauer",
+    "verstrickung"
+   ],
+   "art": "einschätzung"
+  },
+  "deutschland": {
+   "text": "Deutschland hat die Entwicklungszusammenarbeit mit Ruanda seit März 2025 eingeschränkt, wegen Ruandas völkerrechtswidrigem Vorgehen im Ostkongo. [8] Zugleich plant es mit vier EU-Staaten ein Zentrum in Ruanda für abgelehnte Asylbewerber. Ruanda will das Abkommen nach eigenen Angaben im Januar 2027 unterschreiben. [9]"
+  },
+  "deutsch_lesen": [
+   {
+    "medium": "taz",
+    "titel": "Neue Kämpfe in DR Kongo: UN-Blauhelme sollen ins Kriegsgebiet zurückkehren",
+    "datum": "2026-12-20",
+    "url": "https://taz.de/Neue-Kaempfe-in-DR-Kongo/!6240057/"
+   },
+   {
+    "medium": "Bundeszentrale für politische Bildung",
+    "titel": "Demokratische Republik Kongo (Dossier Kriege und Konflikte)",
+    "datum": "2025-02-24",
+    "url": "https://www.bpb.de/themen/kriege-konflikte/dossier-kriege-konflikte/54628/demokratische-republik-kongo/"
+   }
+  ],
+  "echo": {
+   "bundestag": {
+    "n": 27,
+    "titel": "„Kongo“"
+   },
+   "wiki": {
+    "n": 790,
+    "titel": "Kongolesisch-ruandischer Konflikt seit 2022"
+   }
+  },
+  "quellen": [
+   {
+    "n": 1,
+    "titel": "Humanitäre Kampfpause: Kinshasa stimmt erneut nur unter Bedingungen zu (französisch)",
+    "hrsg": "Actualite.cd",
+    "datum": "2026-12-22",
+    "url": "https://actualite.cd/2026/12/22/treve-humanitaire-nous-ne-pouvons-pas-nous-opposer-une-telle-idee-repete-kinshasa-mais",
+    "typ": "medien",
+    "kontext": "Kongolesisches Onlinemedium; gibt die Positionen von Kinshasa, Rebellen, Ruanda und USA wieder"
+   },
+   {
+    "n": 2,
+    "titel": "Armeesprecher Ekenge: Niemand kontrolliert Sange, die Kämpfe sind hart (französisch)",
+    "hrsg": "Radio Okapi",
+    "datum": "2026-12-22",
+    "url": "https://www.radiookapi.net/2026/12/22/actualite/securite/sylvain-ekenge-personne-ne-controle-sange-les-combats-sont-durs",
+    "typ": "medien",
+    "kontext": "UN-finanzierter Sender im Kongo; gibt Aussagen des Armeesprechers vom 21. Dezember wieder"
+   },
+   {
+    "n": 3,
+    "titel": "Neue Kämpfe in DR Kongo: UN-Blauhelme sollen ins Kriegsgebiet zurückkehren",
+    "hrsg": "taz",
+    "datum": "2026-12-20",
+    "url": "https://taz.de/Neue-Kaempfe-in-DR-Kongo/!6240057/",
+    "typ": "medien",
+    "kontext": "Deutsche Tageszeitung; sprach mit der M23-Führung und wertete Videos der Rebellen aus"
+   },
+   {
+    "n": 4,
+    "titel": "Süd-Kivu: Gewalt verschärft Vertreibung und behindert Hilfe in Uvira, Flash Update 3 (französisch)",
+    "hrsg": "UN-Nothilfebüro OCHA",
+    "datum": "2026-12-10",
+    "url": "https://reliefweb.int/report/democratic-republic-congo/republique-democratique-du-congo-sud-kivu-les-violences-aggravent-les-deplacements-et-entravent-lassistance-humanitaire-dans-le-territoire-duvira-flash-update-3-10-decembre-2026",
+    "typ": "un",
+    "kontext": "Lagebericht mit Hilfswerken vor Ort; Zahlen sind Schätzungen aus schwer erreichbaren Gebieten"
+   },
+   {
+    "n": 5,
+    "titel": "Mit mehr als 2 Millionen Vertriebenen wird Süd-Kivu zum Zentrum der Krise (französisch)",
+    "hrsg": "Radio Okapi, über allAfrica",
+    "datum": "2026-04-13",
+    "url": "https://fr.allafrica.com/stories/202604130482.html",
+    "typ": "medien",
+    "kontext": "Gibt Zahlen des UN-Nothilfebüros OCHA vom April wieder; seither gab es Rückkehr und neue Flucht"
+   },
+   {
+    "n": 6,
+    "titel": "RD Kongo: Neue Kämpfe wecken Sorge um den Schutz der Zivilbevölkerung (französisch)",
+    "hrsg": "Human Rights Watch",
+    "datum": "2026-12-11",
+    "url": "https://www.hrw.org/fr/news/2026/12/11/en-rd-congo-la-reprise-des-combats-ravive-les-inquietudes-concernant-la-protection",
+    "typ": "ngo",
+    "kontext": "Menschenrechtsorganisation; stützt sich auf eigene Untersuchungen zu Uvira und kritisiert alle Seiten"
+   },
+   {
+    "n": 7,
+    "titel": "Demokratische Republik Kongo (Dossier Kriege und Konflikte)",
+    "hrsg": "Bundeszentrale für politische Bildung",
+    "datum": "2025-02-24",
+    "url": "https://www.bpb.de/themen/kriege-konflikte/dossier-kriege-konflikte/54628/demokratische-republik-kongo/",
+    "typ": "forschung",
+    "kontext": "Überblick für Bildungszwecke; Autor leitet das Kongo-Büro der CDU-nahen Konrad-Adenauer-Stiftung"
+   },
+   {
+    "n": 8,
+    "titel": "Ruanda: Länderseite des Entwicklungsministeriums",
+    "hrsg": "Bundesministerium für wirtschaftliche Zusammenarbeit und Entwicklung",
+    "datum": "2026",
+    "url": "https://www.bmz.de/de/laender/ruanda",
+    "typ": "staat",
+    "kontext": "Darstellung der Bundesregierung über ihre eigene Politik; abgerufen im Dezember 2026"
+   },
+   {
+    "n": 9,
+    "titel": "Rwanda set to sign migrant deal with 5 EU nations in January",
+    "hrsg": "Africanews",
+    "datum": "2026-12-17",
+    "url": "https://www.africanews.com/2026/12/17/rwanda-set-to-sign-migrant-deal-with-5-eu-nations-in-january",
+    "typ": "medien",
+    "kontext": "Afrikanischer Ableger des Senders Euronews; stützt sich auf Aussagen des ruandischen Innenministers"
+   },
+   {
+    "n": 10,
+    "titel": "Abschlussbericht der UN-Sachverständigengruppe zum Kongo, S/2025/446 (englisch)",
+    "hrsg": "UN-Sicherheitsrat, über ecoi.net",
+    "datum": "2025-07-03",
+    "url": "https://www.ecoi.net/en/file/local/2127798/n2512440.pdf",
+    "typ": "un",
+    "kontext": "Unabhängige Fachleute im Auftrag des Sicherheitsrats; viele Quellen bleiben aus Schutzgründen anonym"
+   },
+   {
+    "n": 11,
+    "titel": "Tausende Vertriebene nach den Kämpfen in Sange ohne Obdach (französisch)",
+    "hrsg": "Radio Okapi",
+    "datum": "2026-12-22",
+    "url": "https://www.radiookapi.net/2026/12/22/actualite/securite/des-milliers-de-deplaces-sans-abri-apres-les-combats-sange",
+    "typ": "medien",
+    "kontext": "UN-finanzierter Sender im Kongo; einzige Quelle ist der Sprecher einer örtlichen Bürgerbewegung"
+   },
+   {
+    "n": 12,
+    "titel": "Statement of Amb. Mathilde to the House Foreign Affairs Committee",
+    "hrsg": "Botschaft von Ruanda in Washington",
+    "datum": "2026-01-22",
+    "url": "https://www.rwandainusa.gov.rw/actualites/info-details/statement-of-ambmathilde-to-house-foreign-affairs-committee",
+    "typ": "staat",
+    "kontext": "Rede der Botschafterin von Ruanda vor dem amerikanischen Parlament. Zeigt die amtliche Sicht Ruandas."
+   },
+   {
+    "n": 13,
+    "titel": "Kagame: US sanctions won’t weaken Rwanda’s defence forces",
+    "hrsg": "Mail & Guardian",
+    "datum": "2026-04-10",
+    "url": "https://mg.co.za/news/africa/2026-04-10-kagame-us-sanctions-won-t-weaken-rwanda-s-defence-forces/",
+    "typ": "medien",
+    "kontext": "Zeitung aus Südafrika, berichtet über eine Rede des Präsidenten zum Gedenken an den Völkermord von 1994."
+   },
+   {
+    "n": 14,
+    "titel": "Burundi sends extra battalion to DRC conflict",
+    "hrsg": "AFP, veröffentlicht bei Eyewitness News",
+    "datum": "2025-02-07",
+    "url": "https://ewn.co.za/2025/02/07/burundi-sends-extra-battalion-to-drc-conflict",
+    "typ": "medien",
+    "kontext": "Nachrichtenagentur. Beruft sich auf Offiziere aus Burundi, die ihren Namen nicht nennen wollten."
+   },
+   {
+    "n": 15,
+    "titel": "Charta der Vereinten Nationen, Kapitel I: Ziele und Grundsätze",
+    "hrsg": "Vereinte Nationen",
+    "datum": "1945-06-26",
+    "url": "https://www.un.org/en/about-us/un-charter/chapter-1",
+    "typ": "un",
+    "kontext": "Gründungsvertrag von 1945. Er nennt die Ziele der Vereinten Nationen, nicht diesen Ort."
+   }
+  ],
+  "opfer": null,
+  "narrative": [
+   {
+    "k": "rebellen",
+    "konflikt": {
+     "text": "Die Rebellen sagen, sie befreiten Uvira.",
+     "q": [
+      1,
+      3,
+      7,
+      12
+     ]
+    },
+    "ziele": {
+     "text": "Sie sagen, sie schützten die Minderheit der Banyamulenge.",
+     "q": [
+      1,
+      3,
+      7,
+      12
+     ]
+    },
+    "gegner": {
+     "text": "Sie sagen, die Regierung bombardiere die Banyamulenge.",
+     "q": [
+      1,
+      3,
+      7,
+      12
+     ]
+    },
+    "unterstuetzer": [
+     {
+      "wer": "Ruanda",
+      "konflikt": null,
+      "ziele": {
+       "text": "Ruanda sagt, es stimme sich nur ab, um sich vor einer feindlichen Miliz zu schützen.",
+       "q": [
+        3,
+        6,
+        10
+       ]
+      },
+      "gegner": null
+     }
+    ]
+   },
+   {
+    "k": "kongo",
+    "konflikt": {
+     "text": "Die Regierung sagt, Ruanda stecke hinter dem Krieg.",
+     "q": [
+      1
+     ]
+    },
+    "ziele": {
+     "text": "Sie sagt, eine Waffenruhe gehe nur, wenn auch Ruanda mitmacht.",
+     "q": [
+      1
+     ]
+    },
+    "gegner": {
+     "text": "Sie sagt, eine Pause könne auch für andere Zwecke missbraucht werden.",
+     "q": [
+      1
+     ]
+    },
+    "unterstuetzer": [
+     {
+      "wer": "Burundi",
+      "konflikt": null,
+      "ziele": {
+       "text": "Offiziere aus Burundi sagen, sie suchten dort Rebellen, die Burundi angreifen.",
+       "q": [
+        3,
+        14
+       ]
+      },
+      "gegner": null
+     }
+    ]
+   },
+   {
+    "k": "ruanda",
+    "konflikt": {
+     "text": "Der Präsident sagt, Ruanda helfe den Rebellen nicht. Es schütze sich.",
+     "q": [
+      7,
+      12,
+      13
+     ]
+    },
+    "ziele": {
+     "text": "Ruanda sagt, es wolle nie wieder einen Völkermord. Es sieht sich als Schutzmacht der Tutsi im Kongo.",
+     "q": [
+      7,
+      12,
+      13
+     ]
+    },
+    "gegner": {
+     "text": "Er sagt, im Kongo gebe es eine Miliz, die Täter von 1994 gegründet hätten.",
+     "q": [
+      7,
+      12,
+      13
+     ]
+    },
+    "unterstuetzer": [
+     {
+      "wer": "Fünf Länder der EU",
+      "konflikt": null,
+      "ziele": {
+       "text": "Die fünf Länder sagen, sie wollten weniger unerlaubte Einwanderung und weniger Geld für Schleuser.",
+       "q": [
+        9
+       ]
+      },
+      "gegner": null
+     }
+    ]
+   }
+  ],
+  "befunde": [
+   {
+    "zu": "Rebellen im Osten",
+    "text": "Die Benachteiligung ist belegt. Menschenrechtler belegen auch Morde, Vergewaltigungen und Zwang zum Kämpfen durch diese Rebellen.",
+    "q": [
+     6,
+     7
+    ]
+   },
+   {
+    "zu": "Regierung des Kongo",
+    "text": "Ruandas Hilfe für die Rebellen ist belegt. Auch Milizen auf der Seite der Regierung wird Gewalt gegen Menschen im Dorf vorgeworfen.",
+    "q": [
+     6,
+     7,
+     10
+    ]
+   },
+   {
+    "zu": "Ruanda",
+    "text": "Die Miliz gibt es. Belegt sind auch Soldaten aus Ruanda im Kongo. Seine Botschafterin gab 2026 Absprachen mit den Rebellen zu.",
+    "q": [
+     6,
+     7,
+     10,
+     12
+    ]
+   }
+  ],
+  "stimmen": [
+   {
+    "wer": "Familien auf der Flucht",
+    "text": "Eine Bürgergruppe sagt: Tausende sind geflohen und schlafen unter freiem Himmel.",
+    "q": [
+     11
+    ]
+   },
+   {
+    "wer": "Familien auf der Flucht",
+    "text": "Sie brauchen schnell Dach, Essen und Schutz.",
+    "q": [
+     11
+    ]
+   }
+  ],
+  "eckdaten": {
+   "beginn": {
+    "text": "2021",
+    "hinweis": "Die M23 greift wieder an",
+    "q": [
+     10
+    ]
+   },
+   "rechte": [
+    {
+     "text": "Menschenrechtler belegen Morde, Vergewaltigungen und Zwang zum Kämpfen durch die M23.",
+     "q": [
+      6
+     ]
+    }
+   ],
+   "zivil": {
+    "text": "rund 4.400",
+    "von": 4435,
+    "bis": null,
+    "hinweis": "",
+    "q": [
+     "U"
+    ]
+   },
+   "soldaten": {
+    "text": "rund 3.400",
+    "von": 3353,
+    "bis": null,
+    "hinweis": "",
+    "q": [
+     "U"
+    ]
+   },
+   "unklar": {
+    "text": "rund 2.500",
+    "von": 2529,
+    "bis": null,
+    "hinweis": "",
+    "q": [
+     "U"
+    ]
+   },
+   "gezaehlt": {
+    "ab": "November 2021",
+    "bis": "November 2026",
+    "gebiet": "Krieg um die M23 im Ostkongo",
+    "gesamt": [
+     9188,
+     36917
+    ]
+   },
+   "anmerkung": "",
+   "quellen": {
+    "U": {
+     "hrsg": "UCDP, Universität Uppsala",
+     "titel": "Georeferenced Event Dataset 26.1 und Monatsdaten bis November 2026 (CC BY 4.0), eigene Auswertung",
+     "datum": "2026-11",
+     "url": "https://ucdp.uu.se/downloads/",
+     "kontext": "Forschungsprogramm in Schweden, das seit Jahrzehnten Kriegstote zählt."
+    }
+   },
+   "stand": "2026-12-23"
+  },
+  "zuletzt": [
+   {
+    "d": "2026-12-18",
+    "ort": [
+     "Süd-Kivu",
+     1098.3,
+     520.7
+    ],
+    "q": [
+     {
+      "h": "taz",
+      "d": "2026-12-20",
+      "k": "Deutsche Tageszeitung; sprach mit der M23-Führung und wertete Videos der Rebellen aus",
+      "u": "https://taz.de/Neue-Kaempfe-in-DR-Kongo/!6240057/"
+     },
+     {
+      "h": "Vereinte Nationen, Sicherheitsrat",
+      "d": "2026-12-18",
+      "k": "Offizielle Zusammenfassung der Sitzung mit Aussagen der Mitgliedstaaten; kein Wortprotokoll",
+      "u": "https://press.un.org/en/2026/sc16550.doc.htm"
+     }
+    ],
+    "satz": "Der UN-Sicherheitsrat verlängert die Blauhelm-Mission um ein Jahr. Sie darf nach Süd-Kivu zurück.",
+    "mehr": "Erlaubt ist ein kleiner Stützpunkt. Der Abzug der Blauhelme aus dem Kongo ist vorerst gestoppt.",
+    "offen": "Wie viel ein kleiner Stützpunkt bewirken kann, während gekämpft wird."
+   },
+   {
+    "d": "2026-12-20",
+    "ort": [
+     "Sange",
+     1100.6,
+     521.4
+    ],
+    "q": [
+     {
+      "h": "taz",
+      "d": "2026-12-20",
+      "k": "Deutsche Tageszeitung; sprach mit der M23-Führung und wertete Videos der Rebellen aus",
+      "u": "https://taz.de/Neue-Kaempfe-in-DR-Kongo/!6240057/"
+     },
+     {
+      "h": "Radio Okapi",
+      "d": "2026-12-22",
+      "k": "UN-finanzierter Sender im Kongo; gibt Aussagen des Armeesprechers vom 21. Dezember wieder",
+      "u": "https://www.radiookapi.net/2026/12/22/actualite/securite/sylvain-ekenge-personne-ne-controle-sange-les-combats-sont-durs"
+     }
+    ],
+    "st": 6,
+    "satz": {
+     "$": "/text/verlauf/stationen/6/satz"
+    },
+    "mehr": "Sange liegt etwa 40 Kilometer vor der großen Stadt Uvira. Die Rebellen heißen FRN, zu ihnen gehört die M23. Laut UN-Ermittlern unterstützt Ruanda sie.",
+    "offen": "Wer den Ort hält. Unabhängig bestätigt ist es nicht."
+   },
+   {
+    "d": "2026-12-21",
+    "ort": [
+     "Uvira",
+     1100.7,
+     523.7
+    ],
+    "q": [
+     {
+      "h": "Actualite.cd",
+      "d": "2026-12-22",
+      "k": "Kongolesisches Onlinemedium; gibt die Positionen von Kinshasa, Rebellen, Ruanda und USA wieder",
+      "u": "https://actualite.cd/2026/12/22/treve-humanitaire-nous-ne-pouvons-pas-nous-opposer-une-telle-idee-repete-kinshasa-mais"
+     }
+    ],
+    "satz": "Die USA schlagen eine Kampfpause von einem Monat vor, damit Hilfe ankommt.",
+    "mehr": "Kongos Regierung sagt, sie könne sich dem nicht verschließen. Sie verlangt aber, dass Ruanda sich mit verpflichtet.",
+    "offen": "Ob es dazu kommt. Ruanda sieht sich laut dem Bericht nicht betroffen. Was die Rebellen dazu sagen, steht dort nicht."
+   }
+  ],
+  "alt": "Nord- und Südkivu",
+  "vl": "DR Kongo",
+  "vo": "Nord- und Südkivu"
+ },
+ "karte": {
+  "id": "kongo-kivu",
+  "name": {
+   "$": "/text/name"
+  },
+  "land": {
+   "$": "/text/land"
+  },
+  "region": {
+   "$": "/text/region"
+  },
+  "art": {
+   "$": "/text/art"
+  },
+  "art2": {
+   "$": "/text/art2"
+  },
+  "kurz": {
+   "$": "/text/kurz"
+  },
+  "stand_datum": {
+   "$": "/text/stand_datum"
+  },
+  "beginn_jahr": {
+   "$": "/text/beginn_jahr"
+  },
+  "x": 1097.7,
+  "y": 516.2,
+  "bekannt": false,
+  "krise": "krieg",
+  "karte": {
+   "wer": "Rebellen der M23 VS Kongos Armee;;Ruanda hilft laut UN der M23",
+   "seit": {
+    "$": "/text/eckdaten/beginn/text"
+   },
+   "warum": "Nach dem Völkermord in Ruanda 1994 flohen auch Täter hierher, Ruanda fühlt sich bis heute bedroht. Dazu kommt Streit um Land und Rohstoffe wie Coltan. 2021 griff die M23 wieder an.",
+   "tote": "Belegt: rund 4.400 Zivilisten, rund 3.400 Kämpfer. Bei rund 2.500 weiteren ist es unklar.",
+   "folgen": "Rund 2,4 Millionen Vertriebene allein in Süd-Kivu."
+  },
+  "folgen": [
+   "hunger",
+   "flucht"
+  ],
+  "neu": "2026-12-22",
+  "sb": 30,
+  "nz": {
+   "d": "2026-12-21",
+   "k": "USA schlagen Kampfpause vor",
+   "o": "DR Kongo, Kivu"
+  },
+  "alt": {
+   "$": "/text/alt"
+  },
+  "vl": {
+   "$": "/text/vl"
+  },
+  "vo": {
+   "$": "/text/vo"
+  }
+ },
+ "teilen": {
+  "id": "kongo-kivu",
+  "name": {
+   "$": "/text/name"
+  },
+  "land": {
+   "$": "/text/land"
+  },
+  "stand": {
+   "$": "/text/stand_datum"
+  },
+  "x": 1097.7,
+  "y": 516.2,
+  "seit": {
+   "$": "/text/eckdaten/beginn/text"
+  },
+  "wer": {
+   "$": "/karte/karte/wer"
+  },
+  "warum": {
+   "$": "/karte/karte/warum"
+  },
+  "worum": {
+   "$": "/text/verlauf/worum"
+  },
+  "q": [
+   "Bundeszentrale für politische Bildung",
+   "UN-Sicherheitsrat",
+   "Human Rights Watch"
+  ],
+  "st": [
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/0/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/0/satz"
+    },
+    "q": [
+     "Bundeszentrale für politische Bildung"
+    ],
+    "f": null,
+    "p": [
+     [
+      1101.1,
+      510.3
+     ],
+     [
+      1104.6,
+      495.6
+     ]
+    ]
+   },
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/1/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/1/satz"
+    },
+    "q": [
+     "UN-Sicherheitsrat"
+    ],
+    "f": null,
+    "p": [
+     [
+      1098.3,
+      516.6
+     ],
+     [
+      1100.4,
+      506.1
+     ],
+     [
+      1101.1,
+      506.1
+     ],
+     [
+      1101.1,
+      507.5
+     ],
+     [
+      1101.8,
+      506.1
+     ],
+     [
+      1101.8,
+      508.2
+     ],
+     [
+      1102.5,
+      505.4
+     ],
+     [
+      1102.5,
+      508.2
+     ],
+     [
+      1102.5,
+      508.9
+     ],
+     [
+      1103.2,
+      504.7
+     ],
+     [
+      1103.2,
+      505.4
+     ],
+     [
+      1103.2,
+      508.2
+     ]
+    ]
+   },
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/2/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/2/satz"
+    },
+    "q": [
+     "Human Rights Watch",
+     "Bundeszentrale für politische Bildung"
+    ],
+    "f": {
+     "d": "kongo-kivu/2/1",
+     "cap": "Goma, 14. Dezember 2024: Lager für Vertriebene kurz vor dem Einmarsch der Rebellen.",
+     "von": "Sunway godianne",
+     "liz": "gemeinfrei",
+     "a": 0
+    },
+    "p": [
+     [
+      1078,
+      498.4
+     ],
+     [
+      1090.6,
+      517.3
+     ],
+     [
+      1093.4,
+      508.2
+     ],
+     [
+      1094.8,
+      507.5
+     ],
+     [
+      1094.8,
+      508.2
+     ],
+     [
+      1094.8,
+      508.9
+     ],
+     [
+      1095.5,
+      507.5
+     ],
+     [
+      1095.5,
+      522.2
+     ],
+     [
+      1096.2,
+      506.8
+     ],
+     [
+      1096.2,
+      518
+     ],
+     [
+      1096.9,
+      507.5
+     ],
+     [
+      1096.9,
+      518
+     ],
+     [
+      1096.9,
+      520.8
+     ],
+     [
+      1097.6,
+      507.5
+     ],
+     [
+      1097.6,
+      508.2
+     ],
+     [
+      1097.6,
+      508.9
+     ],
+     [
+      1097.6,
+      514.5
+     ],
+     [
+      1097.6,
+      515.9
+     ],
+     [
+      1097.6,
+      516.6
+     ],
+     [
+      1097.6,
+      517.3
+     ],
+     [
+      1097.6,
+      518
+     ],
+     [
+      1097.6,
+      518.7
+     ],
+     [
+      1097.6,
+      520.1
+     ],
+     [
+      1097.6,
+      523.6
+     ],
+     [
+      1098.3,
+      503.3
+     ],
+     [
+      1098.3,
+      505.4
+     ],
+     [
+      1098.3,
+      507.5
+     ],
+     [
+      1098.3,
+      508.2
+     ],
+     [
+      1098.3,
+      509.6
+     ],
+     [
+      1098.3,
+      515.9
+     ],
+     [
+      1098.3,
+      516.6
+     ],
+     [
+      1098.3,
+      517.3
+     ],
+     [
+      1098.3,
+      518
+     ],
+     [
+      1098.3,
+      526.4
+     ],
+     [
+      1098.3,
+      527.1
+     ],
+     [
+      1098.3,
+      527.8
+     ],
+     [
+      1099,
+      503.3
+     ],
+     [
+      1099,
+      504.7
+     ],
+     [
+      1099,
+      505.4
+     ],
+     [
+      1099,
+      506.8
+     ],
+     [
+      1099,
+      508.2
+     ],
+     [
+      1099,
+      508.9
+     ],
+     [
+      1099,
+      509.6
+     ],
+     [
+      1099,
+      510.3
+     ],
+     [
+      1099,
+      511
+     ],
+     [
+      1099,
+      511.7
+     ],
+     [
+      1099,
+      513.1
+     ],
+     [
+      1099,
+      513.8
+     ],
+     [
+      1099,
+      514.5
+     ],
+     [
+      1099,
+      515.2
+     ],
+     [
+      1099,
+      515.9
+     ],
+     [
+      1099,
+      516.6
+     ],
+     [
+      1099,
+      517.3
+     ],
+     [
+      1099,
+      518
+     ],
+     [
+      1099,
+      518.7
+     ],
+     [
+      1099,
+      519.4
+     ],
+     [
+      1099,
+      523.6
+     ],
+     [
+      1099,
+      525
+     ],
+     [
+      1099,
+      526.4
+     ],
+     [
+      1099,
+      527.1
+     ],
+     [
+      1099.7,
+      501.9
+     ],
+     [
+      1099.7,
+      503.3
+     ],
+     [
+      1099.7,
+      504
+     ],
+     [
+      1099.7,
+      504.7
+     ],
+     [
+      1099.7,
+      506.1
+     ],
+     [
+      1099.7,
+      506.8
+     ],
+     [
+      1099.7,
+      507.5
+     ],
+     [
+      1099.7,
+      508.9
+     ],
+     [
+      1099.7,
+      511.7
+     ],
+     [
+      1099.7,
+      512.4
+     ],
+     [
+      1099.7,
+      513.8
+     ],
+     [
+      1099.7,
+      518.7
+     ],
+     [
+      1099.7,
+      519.4
+     ],
+     [
+      1099.7,
+      520.1
+     ],
+     [
+      1099.7,
+      524.3
+     ],
+     [
+      1099.7,
+      530.6
+     ],
+     [
+      1100.4,
+      502.6
+     ],
+     [
+      1100.4,
+      505.4
+     ],
+     [
+      1100.4,
+      506.1
+     ],
+     [
+      1100.4,
+      506.8
+     ],
+     [
+      1100.4,
+      507.5
+     ],
+     [
+      1100.4,
+      508.9
+     ],
+     [
+      1100.4,
+      509.6
+     ],
+     [
+      1100.4,
+      510.3
+     ],
+     [
+      1100.4,
+      511
+     ],
+     [
+      1100.4,
+      520.8
+     ],
+     [
+      1100.4,
+      521.5
+     ],
+     [
+      1100.4,
+      523.6
+     ],
+     [
+      1100.4,
+      524.3
+     ],
+     [
+      1100.4,
+      525
+     ],
+     [
+      1100.4,
+      527.8
+     ],
+     [
+      1101.1,
+      475.3
+     ],
+     [
+      1101.1,
+      499.8
+     ],
+     [
+      1101.1,
+      500.5
+     ],
+     [
+      1101.1,
+      501.2
+     ],
+     [
+      1101.1,
+      503.3
+     ],
+     [
+      1101.1,
+      504.7
+     ],
+     [
+      1101.1,
+      505.4
+     ],
+     [
+      1101.1,
+      506.1
+     ],
+     [
+      1101.1,
+      506.8
+     ],
+     [
+      1101.1,
+      507.5
+     ],
+     [
+      1101.1,
+      509.6
+     ],
+     [
+      1101.1,
+      510.3
+     ],
+     [
+      1101.1,
+      511
+     ],
+     [
+      1101.1,
+      522.9
+     ],
+     [
+      1101.1,
+      523.6
+     ],
+     [
+      1101.8,
+      500.5
+     ],
+     [
+      1101.8,
+      505.4
+     ],
+     [
+      1101.8,
+      506.1
+     ],
+     [
+      1101.8,
+      506.8
+     ],
+     [
+      1101.8,
+      508.2
+     ],
+     [
+      1101.8,
+      509.6
+     ],
+     [
+      1101.8,
+      510.3
+     ],
+     [
+      1102.5,
+      504.7
+     ],
+     [
+      1102.5,
+      506.1
+     ],
+     [
+      1102.5,
+      506.8
+     ],
+     [
+      1102.5,
+      546.7
+     ],
+     [
+      1103.2,
+      504.7
+     ],
+     [
+      1103.2,
+      506.8
+     ]
+    ]
+   },
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/3/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/3/satz"
+    },
+    "q": [
+     "Human Rights Watch"
+    ],
+    "f": {
+     "d": "kongo-kivu/3/0",
+     "cap": "Washington, 25. April 2025: Die Außenminister Kongos, Ruandas und der USA unterzeichnen eine erste Erklärung.",
+     "von": "U.S. Department of State",
+     "liz": "gemeinfrei",
+     "a": 1
+    },
+    "p": [
+     [
+      1078,
+      498.4
+     ],
+     [
+      1090.6,
+      517.3
+     ],
+     [
+      1093.4,
+      508.2
+     ],
+     [
+      1094.8,
+      507.5
+     ],
+     [
+      1094.8,
+      508.2
+     ],
+     [
+      1094.8,
+      508.9
+     ],
+     [
+      1095.5,
+      507.5
+     ],
+     [
+      1095.5,
+      522.2
+     ],
+     [
+      1096.2,
+      506.8
+     ],
+     [
+      1096.2,
+      518
+     ],
+     [
+      1096.9,
+      507.5
+     ],
+     [
+      1096.9,
+      518
+     ],
+     [
+      1096.9,
+      520.8
+     ],
+     [
+      1097.6,
+      507.5
+     ],
+     [
+      1097.6,
+      508.2
+     ],
+     [
+      1097.6,
+      508.9
+     ],
+     [
+      1097.6,
+      514.5
+     ],
+     [
+      1097.6,
+      515.9
+     ],
+     [
+      1097.6,
+      516.6
+     ],
+     [
+      1097.6,
+      517.3
+     ],
+     [
+      1097.6,
+      518
+     ],
+     [
+      1097.6,
+      518.7
+     ],
+     [
+      1097.6,
+      520.1
+     ],
+     [
+      1097.6,
+      523.6
+     ],
+     [
+      1098.3,
+      503.3
+     ],
+     [
+      1098.3,
+      505.4
+     ],
+     [
+      1098.3,
+      507.5
+     ],
+     [
+      1098.3,
+      508.2
+     ],
+     [
+      1098.3,
+      509.6
+     ],
+     [
+      1098.3,
+      515.9
+     ],
+     [
+      1098.3,
+      516.6
+     ],
+     [
+      1098.3,
+      517.3
+     ],
+     [
+      1098.3,
+      518
+     ],
+     [
+      1098.3,
+      526.4
+     ],
+     [
+      1098.3,
+      527.1
+     ],
+     [
+      1098.3,
+      527.8
+     ],
+     [
+      1099,
+      503.3
+     ],
+     [
+      1099,
+      504.7
+     ],
+     [
+      1099,
+      505.4
+     ],
+     [
+      1099,
+      506.8
+     ],
+     [
+      1099,
+      508.2
+     ],
+     [
+      1099,
+      508.9
+     ],
+     [
+      1099,
+      509.6
+     ],
+     [
+      1099,
+      510.3
+     ],
+     [
+      1099,
+      511
+     ],
+     [
+      1099,
+      511.7
+     ],
+     [
+      1099,
+      513.1
+     ],
+     [
+      1099,
+      513.8
+     ],
+     [
+      1099,
+      514.5
+     ],
+     [
+      1099,
+      515.2
+     ],
+     [
+      1099,
+      515.9
+     ],
+     [
+      1099,
+      516.6
+     ],
+     [
+      1099,
+      517.3
+     ],
+     [
+      1099,
+      518
+     ],
+     [
+      1099,
+      518.7
+     ],
+     [
+      1099,
+      519.4
+     ],
+     [
+      1099,
+      523.6
+     ],
+     [
+      1099,
+      525
+     ],
+     [
+      1099,
+      526.4
+     ],
+     [
+      1099,
+      527.1
+     ],
+     [
+      1099.7,
+      501.9
+     ],
+     [
+      1099.7,
+      503.3
+     ],
+     [
+      1099.7,
+      504
+     ],
+     [
+      1099.7,
+      504.7
+     ],
+     [
+      1099.7,
+      506.1
+     ],
+     [
+      1099.7,
+      506.8
+     ],
+     [
+      1099.7,
+      507.5
+     ],
+     [
+      1099.7,
+      508.9
+     ],
+     [
+      1099.7,
+      511.7
+     ],
+     [
+      1099.7,
+      512.4
+     ],
+     [
+      1099.7,
+      513.8
+     ],
+     [
+      1099.7,
+      518.7
+     ],
+     [
+      1099.7,
+      519.4
+     ],
+     [
+      1099.7,
+      520.1
+     ],
+     [
+      1099.7,
+      524.3
+     ],
+     [
+      1099.7,
+      530.6
+     ],
+     [
+      1100.4,
+      502.6
+     ],
+     [
+      1100.4,
+      505.4
+     ],
+     [
+      1100.4,
+      506.1
+     ],
+     [
+      1100.4,
+      506.8
+     ],
+     [
+      1100.4,
+      507.5
+     ],
+     [
+      1100.4,
+      508.9
+     ],
+     [
+      1100.4,
+      509.6
+     ],
+     [
+      1100.4,
+      510.3
+     ],
+     [
+      1100.4,
+      511
+     ],
+     [
+      1100.4,
+      520.8
+     ],
+     [
+      1100.4,
+      521.5
+     ],
+     [
+      1100.4,
+      523.6
+     ],
+     [
+      1100.4,
+      524.3
+     ],
+     [
+      1100.4,
+      525
+     ],
+     [
+      1100.4,
+      527.8
+     ],
+     [
+      1101.1,
+      475.3
+     ],
+     [
+      1101.1,
+      499.8
+     ],
+     [
+      1101.1,
+      500.5
+     ],
+     [
+      1101.1,
+      501.2
+     ],
+     [
+      1101.1,
+      503.3
+     ],
+     [
+      1101.1,
+      504.7
+     ],
+     [
+      1101.1,
+      505.4
+     ],
+     [
+      1101.1,
+      506.1
+     ],
+     [
+      1101.1,
+      506.8
+     ],
+     [
+      1101.1,
+      507.5
+     ],
+     [
+      1101.1,
+      509.6
+     ],
+     [
+      1101.1,
+      510.3
+     ],
+     [
+      1101.1,
+      511
+     ],
+     [
+      1101.1,
+      522.9
+     ],
+     [
+      1101.1,
+      523.6
+     ],
+     [
+      1101.8,
+      500.5
+     ],
+     [
+      1101.8,
+      505.4
+     ],
+     [
+      1101.8,
+      506.1
+     ],
+     [
+      1101.8,
+      506.8
+     ],
+     [
+      1101.8,
+      508.2
+     ],
+     [
+      1101.8,
+      509.6
+     ],
+     [
+      1101.8,
+      510.3
+     ],
+     [
+      1102.5,
+      504.7
+     ],
+     [
+      1102.5,
+      506.1
+     ],
+     [
+      1102.5,
+      506.8
+     ],
+     [
+      1102.5,
+      546.7
+     ],
+     [
+      1103.2,
+      504.7
+     ],
+     [
+      1103.2,
+      506.8
+     ]
+    ]
+   },
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/4/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/4/satz"
+    },
+    "q": [
+     "Human Rights Watch"
+    ],
+    "f": null,
+    "p": [
+     [
+      1095.5,
+      522.2
+     ],
+     [
+      1096.9,
+      518.7
+     ],
+     [
+      1096.9,
+      523.6
+     ],
+     [
+      1097.6,
+      508.2
+     ],
+     [
+      1097.6,
+      517.3
+     ],
+     [
+      1098.3,
+      503.3
+     ],
+     [
+      1098.3,
+      505.4
+     ],
+     [
+      1098.3,
+      508.2
+     ],
+     [
+      1098.3,
+      508.9
+     ],
+     [
+      1098.3,
+      509.6
+     ],
+     [
+      1098.3,
+      510.3
+     ],
+     [
+      1098.3,
+      511
+     ],
+     [
+      1098.3,
+      511.7
+     ],
+     [
+      1098.3,
+      517.3
+     ],
+     [
+      1098.3,
+      518
+     ],
+     [
+      1098.3,
+      519.4
+     ],
+     [
+      1098.3,
+      525
+     ],
+     [
+      1098.3,
+      526.4
+     ],
+     [
+      1098.3,
+      527.1
+     ],
+     [
+      1098.3,
+      527.8
+     ],
+     [
+      1098.3,
+      529.2
+     ],
+     [
+      1099,
+      504.7
+     ],
+     [
+      1099,
+      505.4
+     ],
+     [
+      1099,
+      506.8
+     ],
+     [
+      1099,
+      508.2
+     ],
+     [
+      1099,
+      508.9
+     ],
+     [
+      1099,
+      509.6
+     ],
+     [
+      1099,
+      511
+     ],
+     [
+      1099,
+      511.7
+     ],
+     [
+      1099,
+      512.4
+     ],
+     [
+      1099,
+      514.5
+     ],
+     [
+      1099,
+      515.2
+     ],
+     [
+      1099,
+      515.9
+     ],
+     [
+      1099,
+      527.1
+     ],
+     [
+      1099,
+      527.8
+     ],
+     [
+      1099.7,
+      503.3
+     ],
+     [
+      1099.7,
+      504.7
+     ],
+     [
+      1099.7,
+      506.1
+     ],
+     [
+      1099.7,
+      506.8
+     ],
+     [
+      1099.7,
+      507.5
+     ],
+     [
+      1099.7,
+      509.6
+     ],
+     [
+      1099.7,
+      513.8
+     ],
+     [
+      1099.7,
+      520.1
+     ],
+     [
+      1099.7,
+      520.8
+     ],
+     [
+      1099.7,
+      524.3
+     ],
+     [
+      1099.7,
+      527.1
+     ],
+     [
+      1099.7,
+      530.6
+     ],
+     [
+      1100.4,
+      504
+     ],
+     [
+      1100.4,
+      505.4
+     ],
+     [
+      1100.4,
+      506.1
+     ],
+     [
+      1100.4,
+      507.5
+     ],
+     [
+      1100.4,
+      508.2
+     ],
+     [
+      1100.4,
+      508.9
+     ],
+     [
+      1100.4,
+      510.3
+     ],
+     [
+      1100.4,
+      520.1
+     ],
+     [
+      1100.4,
+      520.8
+     ],
+     [
+      1100.4,
+      528.5
+     ],
+     [
+      1101.1,
+      500.5
+     ],
+     [
+      1101.1,
+      504.7
+     ],
+     [
+      1101.1,
+      505.4
+     ],
+     [
+      1101.1,
+      506.1
+     ],
+     [
+      1101.1,
+      511
+     ],
+     [
+      1101.1,
+      520.8
+     ],
+     [
+      1101.1,
+      522.2
+     ],
+     [
+      1101.8,
+      506.1
+     ],
+     [
+      1101.8,
+      510.3
+     ],
+     [
+      1102.5,
+      506.1
+     ],
+     [
+      1102.5,
+      506.8
+     ],
+     [
+      1102.5,
+      507.5
+     ]
+    ]
+   },
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/5/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/5/satz"
+    },
+    "q": [
+     "Actualite.cd",
+     "taz",
+     "Radio Okapi"
+    ],
+    "f": {
+     "d": "kongo-kivu/5/0",
+     "cap": "Bunagana, Februar 2013: Kämpfer der M23 über der Stadt.",
+     "von": "VOA, Nicolas Pinault",
+     "liz": "gemeinfrei",
+     "a": 1
+    },
+    "p": [
+     [
+      1095.5,
+      522.2
+     ],
+     [
+      1096.9,
+      518.7
+     ],
+     [
+      1096.9,
+      523.6
+     ],
+     [
+      1097.6,
+      508.2
+     ],
+     [
+      1097.6,
+      517.3
+     ],
+     [
+      1098.3,
+      503.3
+     ],
+     [
+      1098.3,
+      505.4
+     ],
+     [
+      1098.3,
+      508.2
+     ],
+     [
+      1098.3,
+      508.9
+     ],
+     [
+      1098.3,
+      509.6
+     ],
+     [
+      1098.3,
+      510.3
+     ],
+     [
+      1098.3,
+      511
+     ],
+     [
+      1098.3,
+      511.7
+     ],
+     [
+      1098.3,
+      517.3
+     ],
+     [
+      1098.3,
+      518
+     ],
+     [
+      1098.3,
+      519.4
+     ],
+     [
+      1098.3,
+      525
+     ],
+     [
+      1098.3,
+      526.4
+     ],
+     [
+      1098.3,
+      527.1
+     ],
+     [
+      1098.3,
+      527.8
+     ],
+     [
+      1098.3,
+      529.2
+     ],
+     [
+      1099,
+      504.7
+     ],
+     [
+      1099,
+      505.4
+     ],
+     [
+      1099,
+      506.8
+     ],
+     [
+      1099,
+      508.2
+     ],
+     [
+      1099,
+      508.9
+     ],
+     [
+      1099,
+      509.6
+     ],
+     [
+      1099,
+      511
+     ],
+     [
+      1099,
+      511.7
+     ],
+     [
+      1099,
+      512.4
+     ],
+     [
+      1099,
+      514.5
+     ],
+     [
+      1099,
+      515.2
+     ],
+     [
+      1099,
+      515.9
+     ],
+     [
+      1099,
+      527.1
+     ],
+     [
+      1099,
+      527.8
+     ],
+     [
+      1099.7,
+      503.3
+     ],
+     [
+      1099.7,
+      504.7
+     ],
+     [
+      1099.7,
+      506.1
+     ],
+     [
+      1099.7,
+      506.8
+     ],
+     [
+      1099.7,
+      507.5
+     ],
+     [
+      1099.7,
+      509.6
+     ],
+     [
+      1099.7,
+      513.8
+     ],
+     [
+      1099.7,
+      520.1
+     ],
+     [
+      1099.7,
+      520.8
+     ],
+     [
+      1099.7,
+      524.3
+     ],
+     [
+      1099.7,
+      527.1
+     ],
+     [
+      1099.7,
+      530.6
+     ],
+     [
+      1100.4,
+      504
+     ],
+     [
+      1100.4,
+      505.4
+     ],
+     [
+      1100.4,
+      506.1
+     ],
+     [
+      1100.4,
+      507.5
+     ],
+     [
+      1100.4,
+      508.2
+     ],
+     [
+      1100.4,
+      508.9
+     ],
+     [
+      1100.4,
+      510.3
+     ],
+     [
+      1100.4,
+      520.1
+     ],
+     [
+      1100.4,
+      520.8
+     ],
+     [
+      1100.4,
+      528.5
+     ],
+     [
+      1101.1,
+      500.5
+     ],
+     [
+      1101.1,
+      504.7
+     ],
+     [
+      1101.1,
+      505.4
+     ],
+     [
+      1101.1,
+      506.1
+     ],
+     [
+      1101.1,
+      511
+     ],
+     [
+      1101.1,
+      520.8
+     ],
+     [
+      1101.1,
+      522.2
+     ],
+     [
+      1101.8,
+      506.1
+     ],
+     [
+      1101.8,
+      510.3
+     ],
+     [
+      1102.5,
+      506.1
+     ],
+     [
+      1102.5,
+      506.8
+     ],
+     [
+      1102.5,
+      507.5
+     ]
+    ]
+   },
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/6/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/6/satz"
+    },
+    "q": [
+     "taz",
+     "Radio Okapi"
+    ],
+    "f": null,
+    "p": [
+     [
+      1095.5,
+      522.2
+     ],
+     [
+      1096.9,
+      518.7
+     ],
+     [
+      1096.9,
+      523.6
+     ],
+     [
+      1097.6,
+      508.2
+     ],
+     [
+      1097.6,
+      517.3
+     ],
+     [
+      1098.3,
+      503.3
+     ],
+     [
+      1098.3,
+      505.4
+     ],
+     [
+      1098.3,
+      508.2
+     ],
+     [
+      1098.3,
+      508.9
+     ],
+     [
+      1098.3,
+      509.6
+     ],
+     [
+      1098.3,
+      510.3
+     ],
+     [
+      1098.3,
+      511
+     ],
+     [
+      1098.3,
+      511.7
+     ],
+     [
+      1098.3,
+      517.3
+     ],
+     [
+      1098.3,
+      518
+     ],
+     [
+      1098.3,
+      519.4
+     ],
+     [
+      1098.3,
+      525
+     ],
+     [
+      1098.3,
+      526.4
+     ],
+     [
+      1098.3,
+      527.1
+     ],
+     [
+      1098.3,
+      527.8
+     ],
+     [
+      1098.3,
+      529.2
+     ],
+     [
+      1099,
+      504.7
+     ],
+     [
+      1099,
+      505.4
+     ],
+     [
+      1099,
+      506.8
+     ],
+     [
+      1099,
+      508.2
+     ],
+     [
+      1099,
+      508.9
+     ],
+     [
+      1099,
+      509.6
+     ],
+     [
+      1099,
+      511
+     ],
+     [
+      1099,
+      511.7
+     ],
+     [
+      1099,
+      512.4
+     ],
+     [
+      1099,
+      514.5
+     ],
+     [
+      1099,
+      515.2
+     ],
+     [
+      1099,
+      515.9
+     ],
+     [
+      1099,
+      527.1
+     ],
+     [
+      1099,
+      527.8
+     ],
+     [
+      1099.7,
+      503.3
+     ],
+     [
+      1099.7,
+      504.7
+     ],
+     [
+      1099.7,
+      506.1
+     ],
+     [
+      1099.7,
+      506.8
+     ],
+     [
+      1099.7,
+      507.5
+     ],
+     [
+      1099.7,
+      509.6
+     ],
+     [
+      1099.7,
+      513.8
+     ],
+     [
+      1099.7,
+      520.1
+     ],
+     [
+      1099.7,
+      520.8
+     ],
+     [
+      1099.7,
+      524.3
+     ],
+     [
+      1099.7,
+      527.1
+     ],
+     [
+      1099.7,
+      530.6
+     ],
+     [
+      1100.4,
+      504
+     ],
+     [
+      1100.4,
+      505.4
+     ],
+     [
+      1100.4,
+      506.1
+     ],
+     [
+      1100.4,
+      507.5
+     ],
+     [
+      1100.4,
+      508.2
+     ],
+     [
+      1100.4,
+      508.9
+     ],
+     [
+      1100.4,
+      510.3
+     ],
+     [
+      1100.4,
+      520.1
+     ],
+     [
+      1100.4,
+      520.8
+     ],
+     [
+      1100.4,
+      528.5
+     ],
+     [
+      1101.1,
+      500.5
+     ],
+     [
+      1101.1,
+      504.7
+     ],
+     [
+      1101.1,
+      505.4
+     ],
+     [
+      1101.1,
+      506.1
+     ],
+     [
+      1101.1,
+      511
+     ],
+     [
+      1101.1,
+      520.8
+     ],
+     [
+      1101.1,
+      522.2
+     ],
+     [
+      1101.8,
+      506.1
+     ],
+     [
+      1101.8,
+      510.3
+     ],
+     [
+      1102.5,
+      506.1
+     ],
+     [
+      1102.5,
+      506.8
+     ],
+     [
+      1102.5,
+      507.5
+     ]
+    ]
+   }
+  ],
+  "tote": [
+   {
+    "k": "Zivilisten",
+    "t": {
+     "$": "/text/eckdaten/zivil/text"
+    },
+    "h": ""
+   },
+   {
+    "k": "Soldaten und Kämpfer",
+    "t": {
+     "$": "/text/eckdaten/soldaten/text"
+    },
+    "h": ""
+   },
+   {
+    "k": "Nicht zuzuordnen",
+    "t": {
+     "$": "/text/eckdaten/unklar/text"
+    },
+    "h": ""
+   }
+  ],
+  "totq": [
+   "UCDP"
+  ],
+  "zeitraum": "November 2021 bis November 2026, Krieg um die M23 im Ostkongo",
+  "anm": "",
+  "totst": {
+   "$": "/text/eckdaten/stand"
+  },
+  "narr": [
+   {
+    "n": {
+     "$": "/text/verlauf/gruppen/0/name"
+    },
+    "t": {
+     "$": "/text/narrative/0/konflikt/text"
+    },
+    "q": [
+     "Actualite.cd",
+     "taz",
+     "Bundeszentrale für politische Bildung",
+     "Botschaft von Ruanda in Washington"
+    ]
+   },
+   {
+    "n": {
+     "$": "/text/verlauf/gruppen/1/name"
+    },
+    "t": {
+     "$": "/text/narrative/1/konflikt/text"
+    },
+    "q": [
+     "Actualite.cd"
+    ]
+   },
+   {
+    "n": "Ruanda",
+    "t": {
+     "$": "/text/narrative/2/konflikt/text"
+    },
+    "q": [
+     "Bundeszentrale für politische Bildung",
+     "Botschaft von Ruanda in Washington",
+     "Mail & Guardian"
+    ]
+   }
+  ],
+  "n": [
+   [
+    "Goma",
+    1101.3,
+    510.7
+   ],
+   [
+    "Bunagana",
+    1103.3,
+    508
+   ],
+   [
+    "Uvira",
+    1100.7,
+    523.7
+   ],
+   [
+    "Walikale",
+    1094.8,
+    508.9
+   ]
+  ],
+  "alt": {
+   "$": "/text/alt"
+  },
+  "vl": {
+   "$": "/text/vl"
+  },
+  "vo": {
+   "$": "/text/vo"
+  }
+ },
+ "suche": {
+  "g": [
+   "Rebellen im Osten",
+   "Regierung des Kongo",
+   "Ruanda"
+  ],
+  "w": "Abgeschobene Allein Amisi Armeesprecher Asylbewerber Augen Banyamulenge Belegt Bezahlung Botschafterin Bukavu Bundeszentrale Burundi Burundis Bürgerbewegung Bürgergruppe Coltan Dach Dunia Dänemark EU-Länder EU-Staaten Einnahme Einschulung Einwanderung Entwicklungsministerium Entwicklungszusammenarbeit FDLR Freien Fünf Gesundheitszonen Goma Griechenland Hilfskonvois Himmel Hutu-Miliz Jahrzehnte Kabila Kagame Kampfgebiet Kampfpause Kiliba Klassenräumen Kleinstadt Kongos Laufenlernen Lemera Machozi Millionenstädte Minembwe Nachbarstaaten Nation Neugründung Niederlande Nord- OCHA-Angabe Offiziere Ostkongo Paul Raiya Rebellenbündnis Rohstoffen Ruandas Ruzizi Ruzizi-Ebene Sange Schleuser Schutzmacht Schwerpunkt Straffreiheit Stützpunkt Süd-Kivu Südkivu Tutsi UN-Berichten UN-Ermittlern UN-Nothilfebüros Unterkünfte Uvira Vergewaltigungen Vorgeschichte Völkermords Völkerrecht Wenige Wetter Zwang Zwecke Österreich"
+ }
+}

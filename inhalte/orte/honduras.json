@@ -1,0 +1,1002 @@
+{
+ "id": "honduras",
+ "text": {
+  "id": "honduras",
+  "name": "Honduras",
+  "land": "Honduras",
+  "region": "Lateinamerika und Karibik",
+  "lat": 14.9,
+  "lon": -86.8,
+  "alltag_land": "Honduras",
+  "art": "zuflucht",
+  "art2": "krieg",
+  "kurz": "In Honduras vertreiben Banden Familien mit Drohungen und Schutzgeld aus ihren Vierteln. Ein Schutzgesetz gibt es, aber kaum Geld dafür.",
+  "beginn_jahr": 2013,
+  "dauer_worte": "Seit der Staat das Problem anerkannt hat, sind Kleinkinder zu Jugendlichen geworden",
+  "reichweite": "land",
+  "verlauf": {
+   "wo": "Honduras liegt in Mittelamerika, zwischen Guatemala und Nicaragua.",
+   "worum": "Banden bedrohen und erpressen Familien, bis sie ihr Zuhause verlassen.",
+   "menschen": "Viele kommen kaum zur Schule oder zum Arzt. Manche fliehen, damit Banden ihre Kinder nicht holen.",
+   "bleibt": "Die Banden erpressen weiter Geld. Für den Schutz der Familien fehlt dem Staat das Geld.",
+   "gruppen": [
+    {
+     "k": "banden",
+     "typ": "bewaffnete",
+     "name": "Banden in den Städten",
+     "wer": "Sie heißen MS-13 und Barrio 18. Entstanden sind sie in Los Angeles.",
+     "will": null,
+     "q": [
+      1,
+      2
+     ],
+     "helfer": [],
+     "anders": null
+    },
+    {
+     "k": "land",
+     "typ": "bewaffnete",
+     "name": "Bewaffnete auf dem Land",
+     "wer": "Sie vertreiben Menschen, um an ihren Boden zu kommen.",
+     "will": null,
+     "q": [
+      5
+     ],
+     "helfer": [],
+     "anders": null
+    },
+    {
+     "k": "staat",
+     "typ": "regierung",
+     "name": "Regierung von Honduras",
+     "wer": "Dazu gehören auch Polizei und Armee.",
+     "will": "Sie will die Kontrolle über verlorene Gebiete zurück.",
+     "q": [
+      9
+     ],
+     "helfer": [
+      {
+       "wer": "Vereinigte Staaten (USA)",
+       "womit": "Sie haben Soldaten im Land und bieten gemeinsame Einsätze gegen Banden an.",
+       "grund": "Präsident Trump sagt: Es geht gegen Drogenbanden und um Abschiebungen.",
+       "eigen": "Ihr Minister will fremde Gegner fernhalten. Er nennt die Region den eigenen Hinterhof.",
+       "q": [
+        12,
+        13
+       ],
+       "kurz": "USA",
+       "ab": 2026
+      }
+     ],
+     "anders": {
+      "text": "Die Vereinigten Staaten wollen weniger Zuwanderung. Viele fliehen aber vor den Banden. Trump begnadigte zudem einen früheren Präsidenten, der wegen Drogenschmuggels saß.",
+      "q": [
+       1,
+       5,
+       12
+      ]
+     }
+    },
+    {
+     "k": "familien",
+     "typ": "menschen",
+     "name": "Vertriebene Familien",
+     "wer": "Viele suchen Schutz im eigenen Land, manche im Ausland.",
+     "will": "Ein Mann sagt, seine Familie musste binnen eines Tages gehen.",
+     "q": [
+      6,
+      10
+     ],
+     "helfer": [
+      {
+       "wer": "Norwegischer Flüchtlingsrat",
+       "womit": "Die Organisation spricht mit Vertriebenen und verlangt mehr Hilfe für sie.",
+       "grund": null,
+       "eigen": null,
+       "q": [
+        2,
+        5
+       ],
+       "kurz": "Norwegische Helfer",
+       "ab": 2025
+      },
+      {
+       "wer": "Staat Honduras",
+       "womit": "Das Ministerium für Menschenrechte bezahlte 2026 Essen, Fahrten und Unterkunft.",
+       "grund": null,
+       "eigen": null,
+       "q": [
+        3
+       ],
+       "kurz": null
+      }
+     ],
+     "anders": null
+    }
+   ],
+   "stationen": [
+    {
+     "jahr": "2000",
+     "satz": "Anfang der 2000er Jahre kommen Banden aus Los Angeles ins Land.",
+     "warum": "Die Vereinigten Staaten schieben viele Mitglieder nach Honduras ab.",
+     "q": [
+      1
+     ],
+     "lage": [
+      [
+       "banden",
+       "druck",
+       "familien"
+      ]
+     ],
+     "nr": "0",
+     "text": "Die Banden MS-13 und Barrio 18 entstehen in Los Angeles. Anfang der 2000er Jahre kommen sie nach Honduras, weil die USA viele Mitglieder abschieben. Sie erpressen Schutzgeld [1]."
+    },
+    {
+     "jahr": "2013",
+     "satz": "Der Staat erkennt an, dass Menschen im eigenen Land vertrieben werden.",
+     "warum": "Manche fliehen vor Banden, andere vor Bewaffneten, die ihr Land wollen.",
+     "q": [
+      6,
+      3,
+      5
+     ],
+     "lage": [
+      [
+       "banden",
+       "gewalt",
+       "familien"
+      ],
+      [
+       "land",
+       "gewalt",
+       "familien"
+      ]
+     ],
+     "nr": "1",
+     "beginn": "Vertreibung durch Banden",
+     "text": "Familien fliehen vor den Banden, oft damit ihre Kinder nicht angeworben werden. Andere vertreiben Bewaffnete, die ihr Land wollen. 2013 erkennt der Staat an, dass es diese Vertreibung gibt [3][5][6]."
+    },
+    {
+     "jahr": "2022",
+     "satz": "Bis 2024 gehen Hunderte Beschwerden über Übergriffe im Ausnahmezustand ein.",
+     "warum": null,
+     "q": [
+      8
+     ],
+     "lage": [
+      [
+       "staat",
+       "druck",
+       "familien"
+      ]
+     ],
+     "nr": "n0",
+     "text": "Gegen die Banden verhängt der Staat einen Ausnahmezustand. Bis 2024 gehen Hunderte Beschwerden über Übergriffe dabei ein [8]."
+    },
+    {
+     "jahr": "2023",
+     "satz": "Ein Gesetz soll die Vertriebenen schützen. Geld und genaue Regeln dafür fehlen.",
+     "warum": null,
+     "q": [
+      6,
+      5
+     ],
+     "lage": [
+      [
+       "staat",
+       "kampf",
+       "banden"
+      ],
+      [
+       "banden",
+       "druck",
+       "familien"
+      ]
+     ],
+     "nr": "2",
+     "text": "2023 folgt ein Gesetz, das die Vertriebenen schützen soll. Geld und genaue Regeln dafür fehlen bis heute [5][6]."
+    },
+    {
+     "jahr": "19. November 2026",
+     "satz": "Nach der Tötung mehrerer Menschen erklärt die Regierung die Region Yoro zum Gebiet mit hohem Risiko.",
+     "warum": null,
+     "q": [
+      7
+     ],
+     "lage": [
+      [
+       "staat",
+       "kampf",
+       "banden"
+      ]
+     ],
+     "nr": "n1",
+     "text": "Die Gewalt hält an. Im November 2026 werden in der Region Yoro mehrere Menschen getötet, die Regierung erklärt sie zum Gebiet mit hohem Risiko [7]."
+    },
+    {
+     "jahr": "2026",
+     "satz": "In einer Region gelten strenge Sonderregeln. Teils darf nachts niemand hinaus.",
+     "warum": "Dort wurden viele Menschen auf einmal getötet. Kritiker warnen, dass auch Unbeteiligte verdächtigt werden.",
+     "q": [
+      7,
+      8,
+      3
+     ],
+     "lage": [
+      [
+       "staat",
+       "kampf",
+       "banden"
+      ],
+      [
+       "banden",
+       "gewalt",
+       "familien"
+      ],
+      [
+       "staat",
+       "hilfe",
+       "familien"
+      ]
+     ],
+     "nr": "3",
+     "text": "Dort gelten nun strenge Sonderregeln, teils darf nachts niemand hinaus. Kritiker warnen, dass auch Unbeteiligte verdächtigt werden [3][7][8]."
+    }
+   ]
+  },
+  "entstehung": "Die Banden MS-13 und Barrio 18 entstanden in Los Angeles. Anfang der 2000er Jahre kamen sie nach Honduras, weil die USA viele Mitglieder abschoben. Bis heute erpressen sie Schutzgeld [1]. In den Städten ziehen Bewaffnete unsichtbare Grenzen. Viele kommen kaum noch zur Schule, zur Arbeit oder zum Arzt [2]. Manche Familien gehen, damit ihre Kinder nicht angeworben werden [3]. Anderswo vertreiben Bewaffnete Menschen, um an ihren Boden zu kommen [5]. Weil die Vertriebenen im eigenen Land bleiben, heißt das Binnenvertreibung. Der Staat erkannte sie 2013 an. Seit April 2023 gibt es ein Gesetz zum Schutz der Betroffenen [6]. Ihm fehlen aber Ausführungsregeln und eigenes Geld [5]. Gegen die Banden verhängte der Staat einen Ausnahmezustand. Von 2022 bis 2024 gingen Hunderte Beschwerden über Übergriffe dabei ein [8].",
+  "stand": "Am 16. Dezember 2026 zog das Menschenrechtsministerium Bilanz. Es gab in diesem Jahr rund 29 Millionen Lempiras für Essen, Fahrten und Unterkunft von Vertriebenen aus. Besonders betroffen sind die Hauptstadt Tegucigalpa, San Pedro Sula, La Ceiba und Choluteca [3]. Ende November wurde bekannt, dass drei Familien aus der Region Yoro ins Ausland flohen. Nach ihren Angaben verlangte der Anführer einer Gruppe namens Cartel del Diablo ihr Land und Vieh [10]. Nach der Tötung mehrerer Menschen in Yoro erklärte die Regierung die Region am 19. November zum Gebiet mit hohem Risiko. In drei Gemeinden verhängte sie eine nächtliche Ausgangssperre [7]. Das erlaubt ein Sondergesetz gegen Banden vom September [9]. Die Menschenrechtsorganisation Cristosal warnte im Dezember, dass dadurch auch Unbeteiligte unter Verdacht geraten. Sie verlangt, dass Richter solche Erklärungen prüfen [8].",
+  "stand_datum": "2026-12-16",
+  "ausblick": "2027 läuft nach Angaben des Menschenrechtsministeriums das Geld aus dem Ausland aus, mit dem Vertriebene unterstützt werden [3]. Dann zeigt sich, ob der Staat selbst einspringt. Offen ist, wie lange die Sonderregeln in Yoro gelten und ob weitere Gebiete folgen. Besserung würde man daran erkennen, dass die Regierung die fehlenden Regeln zum Schutzgesetz erlässt und mehr Menschen Drohungen anzeigen. Schlechter wird es, wenn Militäreinsätze zusätzlich Menschen vertreiben oder die USA Bedrohte abschieben, die nicht nach Hause zurückkönnen [5].",
+  "umstritten": "Die Zahl von 423.845 meint alle, die jemals vertrieben wurden [4]. Wie viele es heute sind, ist nicht bekannt. Der Norwegische Flüchtlingsrat schätzt, dass in neun Monaten 2025 mindestens 21.000 Menschen fliehen mussten, weniger als die Hälfte davon wegen Gewalt [2].",
+  "blickwinkel": [
+   {
+    "wer": "Alejandra (Name geändert), Mutter von fünf Kindern",
+    "sicht": "Sie zeigte ein Verbrechen an und bekam danach Morddrohungen. Mit ihren Kindern floh sie und bat in den USA um Asyl. Sie musste zurückkehren. Heute lebt sie versteckt, weit weg von ihrem früheren Zuhause.",
+    "q": [
+     5
+    ]
+   },
+   {
+    "wer": "Ein Geflohener aus Sulaco in der Region Yoro",
+    "sicht": "Nach seinen Worten sollten er und seine Verwandten binnen eines Tages gehen, sonst drohe ihnen Gewalt. Für eine Anzeige blieb keine Zeit. Häuser, Land und Besitz ließen sie zurück. Die Behörden hatten seinen Bericht bei Erscheinen nicht bestätigt.",
+    "q": [
+     10
+    ]
+   },
+   {
+    "wer": "Gerson Velásquez, Minister für Sicherheit",
+    "sicht": "Er sagt, die Banden forderten den Staat offen heraus, deshalb brauche es entschlossenes Handeln. Das Sondergesetz gebe den Sicherheitskräften die rechtlichen Mittel, um die Kontrolle über verlorene Gebiete zurückzugewinnen.",
+    "q": [
+     9
+    ]
+   },
+   {
+    "wer": "Staatliche Menschenrechtsbeauftragte (Conadeh)",
+    "sicht": "Die Behörde nimmt Beschwerden von Vertriebenen auf. Sie warnt, dass Gruppen Kinder und Jugendliche anwerben und Familien deshalb weggehen. Viele Frauen fliehen zudem vor Gewalt durch Partner oder Bekannte.",
+    "q": [
+     3,
+     6
+    ]
+   }
+  ],
+  "groesse": [
+   {
+    "worte": "Etwa jeder zweiundzwanzigste Mensch im Land musste irgendwann im Leben wegen Gewalt umziehen.",
+    "beleg": {
+     "zahl": "423.845 Menschen, das sind 4,5 %",
+     "bezug": "Anteil an der Bevölkerung, hochgerechnet aus einer Befragung von 6.487 Haushalten. Zählt alle, die jemals vertrieben wurden, nicht nur die heute Vertriebenen.",
+     "stand": "2024-08",
+     "q": [
+      4
+     ]
+    }
+   },
+   {
+    "worte": "Vier von fünf befragten Haushalten erlebten binnen eines halben Jahres mindestens eine Bedrohung, etwa Erpressung, Einschüchterung oder Vertreibung. Mehr als die Hälfte der Betroffenen zeigt so etwas nicht an.",
+    "beleg": {
+     "zahl": "82 % der befragten Haushalte",
+     "bezug": "Befragung des Norwegischen Flüchtlingsrats (Projekt ProLAC), Juli bis Dezember 2025. Zahl und Auswahl der Haushalte nennt der Text nicht; auf das ganze Land lässt sich das nicht übertragen.",
+     "stand": "2025-12",
+     "q": [
+      5
+     ]
+    }
+   },
+   {
+    "worte": "Von zehn Euro, die internationale Helfer für das Land brauchten, kam ungefähr einer an.",
+    "beleg": {
+     "zahl": "11 % des UN-Hilfsplans finanziert",
+     "bezug": "Eingegangenes Geld im Verhältnis zum Bedarf des Hilfsplans für 2025",
+     "stand": "2025-12",
+     "q": [
+      2
+     ]
+    }
+   }
+  ],
+  "warum": {
+   "text": "Der Norwegische Flüchtlingsrat beschreibt, warum die Vertreibung unsichtbar bleibt: Es gibt keine Lager und keine Bilder, die Schlagzeilen machen. Familien gehen einzeln, kommen bei Verwandten unter oder verstecken sich. Viele zeigen aus Angst nichts an [5], die Zahlen sind deshalb zu niedrig. Die internationale Berichterstattung stuft er als verschwindend gering ein [2]. Für Deutschland ist das nicht eigens untersucht. Vermutlich gilt Honduras hier eher als Land der Bandenkriminalität oder als Herkunftsland von Migranten auf dem Weg in die USA. Deutschsprachige Texte fanden sich vor allem zu Landkonflikten und zur Gewalt gegen queere Menschen.",
+   "gruende": [
+    "anlass",
+    "zahlen"
+   ],
+   "art": "belegt"
+  },
+  "deutschland": {
+   "text": "Im Tal Aguán im Norden werden Familien im Streit um Palmölplantagen vertrieben. Deutsche Organisationen kritisieren, dass Palmöl des Konzerns Dinant von dort über Händler auch nach Deutschland gelangt. Sie fordern Firmen auf, dort nicht mehr zu kaufen. Das Palmöl trägt ein Siegel für Nachhaltigkeit [11]."
+  },
+  "deutsch_lesen": [
+   {
+    "medium": "Bundeszentrale für politische Bildung",
+    "titel": "Honduras",
+    "datum": "2024-08-19",
+    "url": "https://www.bpb.de/themen/kriege-konflikte/dossier-kriege-konflikte/315932/honduras/"
+   },
+   {
+    "medium": "der Freitag",
+    "titel": "Gewalt gegen Queere und Bauern in Honduras: Trägt Trump eine Mitschuld an der Eskalation?",
+    "datum": "2026-06-18",
+    "url": "https://www.freitag.de/autoren/knut-henkel/honduras-traegt-trump-eine-mitschuld-an-der-gewalt-gegen-queere-und-bauern"
+   }
+  ],
+  "echo": {
+   "bundestag": {
+    "n": 1,
+    "titel": "„Honduras“"
+   },
+   "wiki": {
+    "n": null,
+    "text": "Einen eigenen Artikel zu diesem Konflikt haben wir in der deutschen Wikipedia nicht gefunden."
+   }
+  },
+  "quellen": [
+   {
+    "n": 1,
+    "titel": "Honduras (Konfliktporträt)",
+    "hrsg": "Bundeszentrale für politische Bildung (bpb)",
+    "datum": "2024-08-19",
+    "url": "https://www.bpb.de/themen/kriege-konflikte/dossier-kriege-konflikte/315932/honduras/",
+    "typ": "forschung",
+    "kontext": "Überblick von Peter Stegemann für die politische Bildung; Stand August 2024"
+   },
+   {
+    "n": 2,
+    "titel": "The world's most neglected displacement crises (Berichtsjahr 2025)",
+    "hrsg": "Norwegischer Flüchtlingsrat (NRC)",
+    "datum": "2026-06-04",
+    "url": "https://www.nrc.no/globalassets/pdf/reports/neglected-2025/the-worlds-most-neglected-displacement-crises.pdf",
+    "typ": "ngo",
+    "kontext": "Hilfsorganisation, selbst im Land tätig und auf Spenden angewiesen; wirbt für mehr Aufmerksamkeit"
+   },
+   {
+    "n": 3,
+    "titel": "La SEDH destinó L29 millones para atender el desplazamiento forzado en 2026",
+    "hrsg": "El Heraldo (Honduras)",
+    "datum": "2026-12-16",
+    "url": "https://www.elheraldo.hn/honduras/secretaria-derechos-humanos-29-millones-desplazamiento-forzado-2026-HM32948834",
+    "typ": "medien",
+    "kontext": "Tageszeitung aus Tegucigalpa; gibt Angaben der Ministerin und der Menschenrechtsbeauftragten wieder"
+   },
+   {
+    "n": 4,
+    "titel": "Características de la población desplazada internamente en Honduras (Zusammenfassung)",
+    "hrsg": "Statistikamt INE, Menschenrechtsministerium und UNHCR",
+    "datum": "2026-04",
+    "url": "https://ine.gob.hn/wp-content/uploads/2026/04/Resumen-Caracteristicas-de-la-poblacion-desplazada-internamente-en-Honduras.pdf",
+    "typ": "staat",
+    "kontext": "Amtliche Haushaltsbefragung mit UN-Unterstützung, erhoben von Juni bis August 2024"
+   },
+   {
+    "n": 5,
+    "titel": "I saw and heard the fear in Honduras",
+    "hrsg": "Beatriz Ochoa, Norwegischer Flüchtlingsrat (NRC)",
+    "datum": "2026-06-18",
+    "url": "https://www.nrc.no/perspectives/2026/i-saw-and-heard-the-fear-in-honduras",
+    "typ": "ngo",
+    "kontext": "Bericht einer Mitarbeiterin nach Gesprächen mit Vertriebenen; Namen zum Schutz geändert"
+   },
+   {
+    "n": 6,
+    "titel": "Conadeh advierte que mujeres enfrentan múltiples formas de violencia y abandonan sus hogares",
+    "hrsg": "El Heraldo (Honduras)",
+    "datum": "2026-03-07",
+    "url": "https://www.elheraldo.hn/honduras/conadeh-advierte-mujeres-enfrentan-multiples-formas-violencia-abandonan-hogares-GP29623243",
+    "typ": "medien",
+    "kontext": "Zeitungsbericht über Daten der staatlichen Menschenrechtsbeauftragten; nur gemeldete Fälle"
+   },
+   {
+    "n": 7,
+    "titel": "Declaran toque de queda en tres municipios de Honduras: estas son las restricciones",
+    "hrsg": "Tunota (Honduras)",
+    "datum": "2026-11-19",
+    "url": "https://www.tunota.com/honduras-hoy/toque-de-queda-honduras-yoro-restricciones-2026-11-19",
+    "typ": "medien",
+    "kontext": "Nachrichtenportal; gibt eine Mitteilung des Sicherheitsministeriums wieder"
+   },
+   {
+    "n": 8,
+    "titel": "Cristosal advierte sobre la vigilancia de barrios enteros en Honduras",
+    "hrsg": "Tunota (Honduras)",
+    "datum": "2026-12-08",
+    "url": "https://www.tunota.com/honduras-hoy/cristosal-advierte-sobre-la-vigilancia-de-barrios-enteros-en-honduras-2026-12-08",
+    "typ": "medien",
+    "kontext": "Bericht über eine Stellungnahme der Menschenrechtsorganisation Cristosal zum neuen Gesetz"
+   },
+   {
+    "n": 9,
+    "titel": "Aprueban por unanimidad ley especial para combatir el terrorismo, maras y pandillas",
+    "hrsg": "La Prensa (Honduras)",
+    "datum": "2026-09-22",
+    "url": "https://www.laprensa.hn/honduras/aprueban-unanimidad-ley-especial-combatir-terrorismo-maras-pandillas-KB32117159",
+    "typ": "medien",
+    "kontext": "Tageszeitung aus San Pedro Sula; Bericht aus dem Parlament mit Aussagen der Regierung"
+   },
+   {
+    "n": 10,
+    "titel": "'Nos dieron 24 horas': familias huyen de Yoro tras amenazas del 'Cartel del Diablo'",
+    "hrsg": "Tunota (Honduras)",
+    "datum": "2026-11-27",
+    "url": "https://www.tunota.com/honduras-hoy/nos-dieron-24-horas-familias-huyen-yoro-tras-amenazas-cartel-del-diablo-2026-11-27",
+    "typ": "medien",
+    "kontext": "Telefongespräch mit einem Geflohenen; von den Behörden nicht bestätigt"
+   },
+   {
+    "n": 11,
+    "titel": "Landkonflikt um Palmölplantagen eskaliert: 33 Organisationen fordern kein Palmöl von Dinant",
+    "hrsg": "Ökumenisches Büro München und Christliche Initiative Romero",
+    "datum": "2025-02-12",
+    "url": "https://oeku-buero.de/nachricht-506/landkonflikt-um-palmoelplantagen-eskaliert-33-menschenrechts-und-umweltorganisationen-fordern-kein-palmoel-von-dinant-aus-honduras.html",
+    "typ": "ngo",
+    "kontext": "Aufruf deutscher Solidaritätsgruppen an Firmen; vertritt die Sicht der Bauerngemeinden"
+   },
+   {
+    "n": 12,
+    "titel": "Trump hosts Honduras’s new president Asfura at Mar-a-Lago in US",
+    "hrsg": "Al Jazeera",
+    "datum": "2026-02-08",
+    "url": "https://www.aljazeera.com/news/2026/2/8/trump-hosts-hondurass-new-president-asfura-at-mar-a-lago-in-us",
+    "typ": "medien",
+    "kontext": "Nachrichtensender aus Katar, den der Staat dort bezahlt. Der Bericht gibt Trumps Worte wieder und erklärt die Vorgeschichte."
+   },
+   {
+    "n": 13,
+    "titel": "Pete Hegseth plantea \"operaciones militares\" con Honduras y dice que EEUU no cederá su \"patio trasero\"",
+    "hrsg": "N+ Univision",
+    "datum": "2026-11-20",
+    "url": "https://www.univision.com/noticias/mundo/prete-hegseth-plantea-operaciones-militares-con-honduras-y-dice-que-eeuu-no-cedera-su-patio-trasero",
+    "typ": "medien",
+    "kontext": "Spanischsprachiger Fernsehsender aus den Vereinigten Staaten. Der Text zitiert den amerikanischen Verteidigungsminister."
+   }
+  ],
+  "opfer": null,
+  "narrative": [
+   {
+    "k": "banden",
+    "konflikt": null,
+    "ziele": null,
+    "gegner": null,
+    "unterstuetzer": []
+   },
+   {
+    "k": "land",
+    "konflikt": null,
+    "ziele": null,
+    "gegner": null,
+    "unterstuetzer": []
+   },
+   {
+    "k": "staat",
+    "konflikt": {
+     "text": "Die Regierung sagt, der Staat brauche strenge Regeln.",
+     "q": [
+      9
+     ]
+    },
+    "ziele": {
+     "text": "Sie sagt, mit einem neuen Gesetz hole der Staat verlorene Gebiete zurück.",
+     "q": [
+      9
+     ]
+    },
+    "gegner": {
+     "text": "Sie sagt, die Banden forderten den Staat offen heraus und lenkten Verbrechen sogar aus dem Gefängnis.",
+     "q": [
+      9
+     ]
+    },
+    "unterstuetzer": [
+     {
+      "wer": "Vereinigte Staaten (USA)",
+      "konflikt": null,
+      "ziele": {
+       "text": "Präsident Trump sagt, es gehe gegen Drogenbanden und um Abschiebungen.",
+       "q": [
+        12,
+        13
+       ]
+      },
+      "gegner": null
+     }
+    ]
+   }
+  ],
+  "befunde": [
+   {
+    "zu": "Regierung von Honduras",
+    "text": "Die Gewalt der Banden ist belegt. Menschenrechtler warnen: Auch Unbeteiligte geraten unter Verdacht. Frühere Sonderregeln brachten kaum Erfolg.",
+    "q": [
+     1,
+     8
+    ]
+   },
+   {
+    "zu": "Vertriebene Familien",
+    "text": "Eine Hilfsorganisation befragte viele Haushalte. Die meisten berichteten von Drohungen, Gewalt oder anderen Gefahren.",
+    "q": [
+     5
+    ]
+   }
+  ],
+  "stimmen": [
+   {
+    "wer": "Vertriebene Familien",
+    "text": "Eine Familie erzählt: Bewaffnete gaben ihr nur einen Tag, um ihr Zuhause zu verlassen.",
+    "q": [
+     10
+    ]
+   }
+  ],
+  "eckdaten": {
+   "beginn": {
+    "text": "2013",
+    "hinweis": "Vertreibung durch Banden",
+    "q": [
+     6,
+     3,
+     5
+    ]
+   },
+   "rechte": [
+    {
+     "text": "In einer Region gelten strenge Sonderregeln. Menschenrechtler warnen, dass auch Unbeteiligte verdächtigt werden.",
+     "q": [
+      7,
+      8
+     ]
+    },
+    {
+     "text": "Banden werben Kinder und Jugendliche an.",
+     "q": [
+      3
+     ]
+    }
+   ],
+   "zivil": {
+    "text": "84",
+    "von": 84,
+    "bis": null,
+    "hinweis": "",
+    "q": [
+     "U"
+    ]
+   },
+   "soldaten": {
+    "text": "67",
+    "von": 67,
+    "bis": null,
+    "hinweis": "",
+    "q": [
+     "U"
+    ]
+   },
+   "unklar": {
+    "text": "rund 210",
+    "von": 207,
+    "bis": null,
+    "hinweis": "",
+    "q": [
+     "U"
+    ]
+   },
+   "gezaehlt": {
+    "ab": "Januar 2013",
+    "bis": "November 2026",
+    "gebiet": "ganzes Land",
+    "gesamt": [
+     216,
+     383
+    ]
+   },
+   "anmerkung": "Gezählt werden nur Kämpfe und Angriffe bekannter Gruppen. Viele Morde und Überfälle fehlen. Bei den meisten Toten ist unbekannt, ob sie gekämpft haben.",
+   "quellen": {
+    "U": {
+     "hrsg": "UCDP, Universität Uppsala",
+     "titel": "Georeferenced Event Dataset 26.1 und Monatsdaten bis November 2026 (CC BY 4.0), eigene Auswertung",
+     "datum": "2026-11",
+     "url": "https://ucdp.uu.se/downloads/",
+     "kontext": "Forschungsprogramm in Schweden, das seit Jahrzehnten Kriegstote zählt."
+    }
+   },
+   "stand": "2026-12-23"
+  },
+  "zuletzt": [
+   {
+    "d": "2026-11-19",
+    "ort": [
+     "Yorito",
+     462.9,
+     386.2
+    ],
+    "q": [
+     {
+      "h": "Tunota (Honduras)",
+      "d": "2026-11-19",
+      "k": "Nachrichtenportal; gibt eine Mitteilung des Sicherheitsministeriums wieder",
+      "u": "https://www.tunota.com/honduras-hoy/toque-de-queda-honduras-yoro-restricciones-2026-11-19"
+     }
+    ],
+    "st": 4,
+    "satz": "Nach der Tötung von zwölf Menschen in Yorito gilt in drei Gemeinden nachts eine Ausgangssperre.",
+    "mehr": "Sie gilt von 21 bis 4 Uhr in Yorito, Sulaco und Victoria. Die Regierung nennt das Gebiet hoch riskant, weil dort Banden aktiv sind.",
+    "offen": "Wie lange sie gilt. Ein Ende nennt der Bericht nicht."
+   },
+   {
+    "d": "2026-12-16",
+    "ort": [
+     "Tegucigalpa",
+     462.3,
+     393.5
+    ],
+    "q": [
+     {
+      "h": "El Heraldo (Honduras)",
+      "d": "2026-12-16",
+      "k": "Tageszeitung aus Tegucigalpa; gibt Angaben der Ministerin und der Menschenrechtsbeauftragten wieder",
+      "u": "https://www.elheraldo.hn/honduras/secretaria-derechos-humanos-29-millones-desplazamiento-forzado-2026-HM32948834"
+     }
+    ],
+    "satz": "Die Regierung zieht Bilanz: Rund 29 Millionen Lempira gingen 2026 an Vertriebene.",
+    "mehr": "Das Geld war für Essen, Fahrten und Unterkunft. Viele kommen aus Tegucigalpa, San Pedro Sula, La Ceiba und Choluteca.",
+    "offen": "Wie viele Vertriebene keine Hilfe bekamen."
+   }
+  ],
+  "vl": "Honduras"
+ },
+ "karte": {
+  "id": "honduras",
+  "name": {
+   "$": "/text/name"
+  },
+  "land": {
+   "$": "/text/land"
+  },
+  "region": {
+   "$": "/text/region"
+  },
+  "art": {
+   "$": "/text/art"
+  },
+  "art2": {
+   "$": "/text/art2"
+  },
+  "kurz": {
+   "$": "/text/kurz"
+  },
+  "stand_datum": {
+   "$": "/text/stand_datum"
+  },
+  "beginn_jahr": {
+   "$": "/text/beginn_jahr"
+  },
+  "x": 465.4,
+  "y": 387.4,
+  "bekannt": false,
+  "krise": "krieg",
+  "banden": true,
+  "karte": {
+   "wer": "Banden VS Bewohner",
+   "seit": {
+    "$": "/text/eckdaten/beginn/text"
+   },
+   "warum": "Die Banden entstanden in Los Angeles und kamen durch Abschiebungen aus den USA ins Land. Sie leben von Schutzgeld. Wer nicht zahlt oder seine Kinder schützen will, muss gehen.",
+   "tote": "Belegt: 84 Zivilisten, 67 Kämpfer. Bei rund 210 weiteren ist es unklar.",
+   "folgen": "Rund 424.000 Menschen mussten umziehen oder fliehen."
+  },
+  "folgen": [
+   "flucht"
+  ],
+  "neu": "2026-12-16",
+  "sb": 18,
+  "nz": {
+   "d": "2026-12-16",
+   "k": "Bilanz: Hilfe für Vertriebene"
+  },
+  "vl": {
+   "$": "/text/vl"
+  }
+ },
+ "teilen": {
+  "id": "honduras",
+  "name": {
+   "$": "/text/name"
+  },
+  "land": {
+   "$": "/text/land"
+  },
+  "stand": {
+   "$": "/text/stand_datum"
+  },
+  "x": 465.4,
+  "y": 387.4,
+  "seit": {
+   "$": "/text/eckdaten/beginn/text"
+  },
+  "wer": {
+   "$": "/karte/karte/wer"
+  },
+  "warum": {
+   "$": "/karte/karte/warum"
+  },
+  "worum": {
+   "$": "/text/verlauf/worum"
+  },
+  "q": [
+   "Bundeszentrale für politische Bildung",
+   {
+    "$": "/text/verlauf/gruppen/3/helfer/0/wer"
+   },
+   "El Heraldo",
+   "Beatriz Ochoa",
+   "Tunota"
+  ],
+  "st": [
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/0/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/0/satz"
+    },
+    "q": [
+     "Bundeszentrale für politische Bildung"
+    ],
+    "f": {
+     "d": "honduras/0/0",
+     "cap": "Honduras, 29. April 2007: Radpanzer auf Patrouille.",
+     "von": "madmack66",
+     "liz": "CC BY 2.0",
+     "a": 1
+    },
+    "p": [
+     [
+      459.9,
+      382.2
+     ]
+    ]
+   },
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/1/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/1/satz"
+    },
+    "q": [
+     "El Heraldo",
+     "Beatriz Ochoa"
+    ],
+    "f": null,
+    "p": [
+     [
+      461.3,
+      392.7
+     ],
+     [
+      462,
+      393.4
+     ]
+    ]
+   },
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/2/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/2/satz"
+    },
+    "q": [
+     "Tunota"
+    ],
+    "f": null,
+    "p": [
+     [
+      459.2,
+      382.9
+     ],
+     [
+      461.3,
+      384.3
+     ],
+     [
+      462,
+      393.4
+     ]
+    ]
+   },
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/3/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/3/satz"
+    },
+    "q": [
+     "El Heraldo",
+     "Beatriz Ochoa"
+    ],
+    "f": null,
+    "p": [
+     [
+      457.8,
+      386.4
+     ],
+     [
+      459.2,
+      382.9
+     ],
+     [
+      459.9,
+      382.2
+     ],
+     [
+      459.9,
+      382.9
+     ],
+     [
+      461.3,
+      392.7
+     ],
+     [
+      462,
+      393.4
+     ]
+    ]
+   },
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/4/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/4/satz"
+    },
+    "q": [
+     "Tunota"
+    ],
+    "f": {
+     "d": "honduras/4/0",
+     "cap": "Honduras, 9. Juni 2016: Soldaten steigen für einen Einsatz gegen Drogenhandel in einen US-Hubschrauber.",
+     "von": "Staff Sgt. Siuta Ika",
+     "liz": "gemeinfrei",
+     "a": 1
+    },
+    "p": [
+     [
+      459.2,
+      382.9
+     ],
+     [
+      460.6,
+      383.6
+     ],
+     [
+      462.7,
+      387.1
+     ]
+    ]
+   },
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/5/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/5/satz"
+    },
+    "q": [
+     "Tunota",
+     "El Heraldo"
+    ],
+    "f": null,
+    "p": [
+     [
+      459.2,
+      382.9
+     ],
+     [
+      460.6,
+      383.6
+     ],
+     [
+      462.7,
+      387.1
+     ]
+    ]
+   }
+  ],
+  "tote": [
+   {
+    "k": "Zivilisten",
+    "t": {
+     "$": "/text/eckdaten/zivil/text"
+    },
+    "h": ""
+   },
+   {
+    "k": "Soldaten und Kämpfer",
+    "t": {
+     "$": "/text/eckdaten/soldaten/text"
+    },
+    "h": ""
+   },
+   {
+    "k": "Nicht zuzuordnen",
+    "t": {
+     "$": "/text/eckdaten/unklar/text"
+    },
+    "h": ""
+   }
+  ],
+  "totq": [
+   "UCDP"
+  ],
+  "zeitraum": "Januar 2013 bis November 2026, ganzes Land",
+  "anm": {
+   "$": "/text/eckdaten/anmerkung"
+  },
+  "totst": {
+   "$": "/text/eckdaten/stand"
+  },
+  "narr": [
+   {
+    "n": {
+     "$": "/text/verlauf/gruppen/2/name"
+    },
+    "t": {
+     "$": "/text/narrative/2/konflikt/text"
+    },
+    "q": [
+     "La Prensa"
+    ]
+   }
+  ],
+  "n": [
+   [
+    "San Pedro Sula",
+    459.4,
+    383
+   ],
+   [
+    "Tegucigalpa",
+    462.2,
+    393.4
+   ],
+   [
+    "Choloma",
+    460,
+    382.2
+   ]
+  ],
+  "vl": {
+   "$": "/text/vl"
+  }
+ },
+ "suche": {
+  "g": [
+   "Banden in den Städten",
+   "Bewaffnete auf dem Land",
+   "Regierung von Honduras"
+  ],
+  "w": "Aguán Alejandra Anderswo Angeles Anzeige Asyl Ausführungsregeln Ausgangssperre Auswahl Bandenkriminalität Barrio Bedrohte Bekannte Berichterstattung Beschwerden Besonders Bilanz Binnenvertreibung Cartel Ceiba Choluteca Conadeh Cristosal Diablo Dinant Drogenbanden Drogenschmuggels Eingegangenes Einschüchterung Entstanden Erfolg Erklärungen Erscheinen Fahrten Flüchtlingsrats Gefahren Geflohener Gerson Guatemala Handeln Herkunftsland Hilfsplans Hinterhof Honduras Jugendlichen Kleinkinder Konzerns Landkonflikten Lempiras MS-13 Menschenrechtsbeauftragte Menschenrechtsministerium Menschenrechtsministeriums Mittelamerika Morddrohungen Nachhaltigkeit Nicaragua Norwegischen Norwegischer Palmöl Palmölplantagen Pedro ProLAC Risiko Schutzgeld Schutzgesetz Siegel Sondergesetz Sonderregeln Staatliche Sula Sulaco Tages Tegucigalpa Teils Text Tötung UN-Hilfsplans Velásquez Vermutlich Vierteln Yoro Zuwanderung Zählt"
+ }
+}

@@ -1,0 +1,1455 @@
+{
+ "id": "myanmar-shan",
+ "text": {
+  "id": "myanmar-shan",
+  "name": "Myanmar, Nördlicher Shan-Staat",
+  "land": "Myanmar",
+  "region": "Südostasien und Pazifik",
+  "lat": 23.2,
+  "lon": 98.2,
+  "alltag_land": "Myanmar",
+  "art": "krieg",
+  "art2": "herrschaft",
+  "kurz": "Im Norden des Shan-Staats haben frühere Verbündete das Land unter sich aufgeteilt. Die Menschen leben zwischen mehreren Armeen, deren Posten und Rekrutierern.",
+  "beginn_jahr": 2023,
+  "dauer_worte": "So lange, wie ein Kind in den Kindergarten geht",
+  "reichweite": "region",
+  "verlauf": {
+   "wo": "Myanmar liegt in Südostasien. Der Shan-Staat ist ein Landesteil im Osten, an der Grenze zu China.",
+   "worum": "Mehrere Armeen streiten darum, wem welche Städte und Dörfer gehören.",
+   "menschen": "Viele wissen nicht mehr, wer ihr Dorf beherrscht. Junge Menschen müssen zum Dienst bei einer der Armeen.",
+   "bleibt": "Jede Gruppe will eigenes Gebiet behalten. Viel hängt auch davon ab, was China an seiner Grenze erlaubt.",
+   "gruppen": [
+    {
+     "k": "armee",
+     "typ": "regierung",
+     "name": "Armee von Myanmar",
+     "wer": "Soldaten und die Regierung, die sie führen. Sie verhandeln mit jeder Gruppe einzeln.",
+     "will": "Sie will mehrere Städte zurück.",
+     "q": [
+      4,
+      5
+     ],
+     "helfer": [
+      {
+       "wer": "China",
+       "womit": "Es drängte die Rebellen zu Waffenruhen. Auch die Rückgabe der Stadt Lashio setzte es durch.",
+       "grund": "China sagt: Es steht fest zu Myanmars Unabhängigkeit und Sicherheit.",
+       "eigen": "Fachleute nennen Ruhe an der Grenze, Rohstoffe und eigene Bauprojekte.",
+       "q": [
+        3,
+        12
+       ],
+       "kurz": "China",
+       "ab": 2024
+      },
+      {
+       "wer": "Russland",
+       "womit": "Es liefert Waffen, Öl und Treibstoff für Flugzeuge. Die Machtübernahme von 2021 erkannte es sofort an.",
+       "grund": null,
+       "eigen": "Fachleute sagen: Es gewinnt einen treuen Partner und einen Käufer für Öl und Waffen.",
+       "q": [
+        13
+       ],
+       "kurz": "Russland",
+       "ab": 2021
+      }
+     ],
+     "anders": {
+      "text": "China will vor allem Ruhe an seiner Grenze. Den Angriff der Rebellen ließ es 2023 zuerst laufen. Erst nach dem Fall von Lashio griff es ein.",
+      "q": [
+       3
+      ]
+     }
+    },
+    {
+     "k": "kokang",
+     "typ": "bewaffnete",
+     "name": "Kämpfer aus Kokang",
+     "wer": "Kokang ist eine Gegend an der Grenze zu China. Ihre Armee heißt MNDAA.",
+     "will": "Sie wollen mehrere Orte verwalten und dafür anerkannt werden.",
+     "q": [
+      3,
+      5
+     ],
+     "helfer": [
+      {
+       "wer": "China",
+       "womit": "Es duldete ihren Angriff 2023 zuerst. Später zwang es sie, die Stadt Lashio zurückzugeben.",
+       "grund": null,
+       "eigen": "Fachleute sagen: Es wollte damit Druck auf die Regierung machen.",
+       "q": [
+        3
+       ],
+       "kurz": null
+      },
+      {
+       "wer": "Wa-Armee",
+       "womit": "Sie ist mit ihnen verbündet. Auf Druck Chinas stoppte sie 2025 die Hilfe für andere bewaffnete Gruppen.",
+       "grund": null,
+       "eigen": null,
+       "q": [
+        3
+       ],
+       "kurz": null
+      }
+     ],
+     "anders": {
+      "text": "China sieht sie laut Fachleuten nicht als echten Partner. Es wechselt die Seite, sobald eigene Ziele in Gefahr sind.",
+      "q": [
+       3
+      ]
+     }
+    },
+    {
+     "k": "taang",
+     "typ": "bewaffnete",
+     "name": "Kämpfer der Ta'ang",
+     "wer": "Die Ta'ang sind eine Volksgruppe. Ihre Armee heißt TNLA.",
+     "will": "Sie wollen einen eigenen Ta'ang-Staat innerhalb von Myanmar.",
+     "q": [
+      4
+     ],
+     "helfer": [
+      {
+       "wer": "China",
+       "womit": "Es vermittelte 2025 die Waffenruhe mit der Regierung.",
+       "grund": null,
+       "eigen": "Fachleute sagen: Es will Ruhe an der Grenze und Schutz für seine Projekte.",
+       "q": [
+        3,
+        4
+       ],
+       "kurz": "China (Vermittler)",
+       "ab": 2025
+      }
+     ],
+     "anders": {
+      "text": "Nach der Waffenruhe mussten sie zwei Städte abgeben. Als die Kokang-Armee sie 2026 angriff, schwieg China.",
+      "q": [
+       3,
+       4
+      ]
+     }
+    },
+    {
+     "k": "dorf",
+     "typ": "menschen",
+     "name": "Menschen in den Dörfern",
+     "wer": "Familien rund um die Städte Lashio und Hsenwi.",
+     "will": "Eine Bewohnerin sagt, man habe inzwischen vor allen Angst.",
+     "q": [
+      1,
+      2
+     ],
+     "helfer": [
+      {
+       "wer": "Vereinte Nationen und Partner",
+       "womit": "Sie bringen Nothilfe nach Myanmar. Kämpfe und Sperren halten sie oft auf.",
+       "grund": "Die Vereinten Nationen sagen: Sie wollen Leben retten und Menschen schützen.",
+       "eigen": null,
+       "q": [
+        10
+       ],
+       "kurz": "Vereinte Nationen",
+       "ab": 2026
+      }
+     ],
+     "anders": null
+    }
+   ],
+   "stationen": [
+    {
+     "jahr": "2023",
+     "satz": "Drei Gruppen greifen zusammen die Armee an.",
+     "warum": null,
+     "q": [
+      3
+     ],
+     "lage": [
+      [
+       "kokang",
+       "bund",
+       "taang"
+      ],
+      [
+       "kokang",
+       "kampf",
+       "armee"
+      ],
+      [
+       "taang",
+       "kampf",
+       "armee"
+      ]
+     ],
+     "nr": "0",
+     "beginn": {
+      "$": "/text/eckdaten/beginn/hinweis"
+     },
+     "text": "Im Norden des Shan-Staats an der Grenze zu China greifen im Oktober 2023 drei Gruppen gemeinsam Myanmars Militär an: aus Kokang, von der Volksgruppe Ta'ang und aus dem Westen des Landes [3]."
+    },
+    {
+     "jahr": "2024",
+     "satz": "Die Armee verliert die Stadt Lashio an die Kämpfer aus Kokang.",
+     "warum": null,
+     "q": [
+      3
+     ],
+     "lage": [
+      [
+       "kokang",
+       "kampf",
+       "armee"
+      ]
+     ],
+     "nr": "1",
+     "text": "Sie haben Erfolg: Im Sommer 2024 verliert die Armee die Stadt Lashio an die Kämpfer aus Kokang [3]."
+    },
+    {
+     "jahr": "2025",
+     "satz": "Die Armee bekommt Lashio zurück. Mit den Kämpfern der Ta'ang schließt sie eine Waffenruhe.",
+     "warum": "China schließt Grenzübergänge und macht Druck auf die Gruppen.",
+     "q": [
+      3,
+      4
+     ],
+     "lage": [
+      [
+       "taang",
+       "gespräch",
+       "armee"
+      ]
+     ],
+     "nr": "2",
+     "text": "China schließt Grenzübergänge und setzt die Gruppen unter Druck. Die Armee bekommt Lashio 2025 zurück und schließt mit den Ta'ang-Kämpfern eine Waffenruhe [3][4]."
+    },
+    {
+     "jahr": "2026",
+     "satz": "Das Bündnis zerbricht. Die Kämpfer aus Kokang nehmen ihren früheren Partnern eine Stadt ab.",
+     "warum": null,
+     "q": [
+      4
+     ],
+     "lage": [
+      [
+       "kokang",
+       "kampf",
+       "taang"
+      ]
+     ],
+     "nr": "3",
+     "text": "Danach zerbricht das Bündnis. Im März 2026 nehmen die Kämpfer aus Kokang ihren früheren Partnern von den Ta'ang die Stadt Kutkai ab [4]."
+    },
+    {
+     "jahr": "2026",
+     "satz": "Die Kämpfer aus Kokang holen auch junge Frauen zum Dienst. Manche fliehen davor.",
+     "warum": "Die Gruppe sagt, die Ausbildung diene der Sicherheit der Dörfer.",
+     "q": [
+      2,
+      5
+     ],
+     "lage": [
+      [
+       "kokang",
+       "druck",
+       "dorf"
+      ],
+      [
+       "kokang",
+       "gespräch",
+       "armee"
+      ]
+     ],
+     "nr": "4",
+     "text": "Die Kokang-Gruppe holt nun auch junge Frauen zum Dienst, manche fliehen davor. Die Gruppe sagt, die Ausbildung diene der Sicherheit der Dörfer [2][5]."
+    },
+    {
+     "jahr": "9. Dezember 2026",
+     "satz": "Bei Lashio schlagen Kämpfer aus Kokang laut einer Bewohnerin einen Dorfältesten. Viele wissen nicht mehr, wer ihr Dorf beherrscht.",
+     "warum": null,
+     "q": [
+      1
+     ],
+     "lage": [
+      [
+       "kokang",
+       "gewalt",
+       "dorf"
+      ]
+     ],
+     "nr": "n0",
+     "text": "Aus dem gemeinsamen Kampf ist ein Nebeneinander mehrerer Armeen geworden [4]. Viele wissen nicht mehr, wer ihr Dorf beherrscht. Bei Lashio schlagen Kokang-Kämpfer laut einer Bewohnerin einen Dorfältesten [1]."
+    }
+   ]
+  },
+  "entstehung": "Der Norden des Shan-Staats grenzt an China. Am 27. Oktober 2023 griffen drei Gruppen gemeinsam das Militär an: die MNDAA aus der Grenzregion Kokang, die TNLA der Volksgruppe Ta'ang und die Arakan-Armee aus dem Westen Myanmars. Im Sommer 2024 fiel Lashio an die MNDAA. China schloss Grenzübergänge und setzte die Gruppen unter Druck. Im April 2025 ging Lashio zurück an das Militär. [3] Die TNLA unterschrieb im Oktober 2025 eine Waffenruhe, die China vermittelt hatte, und gab danach zwei Städte ab. Dann zerbrach auch das Bündnis. Im März 2026 nahm die MNDAA ihrem früheren Partner TNLA die Stadt Kutkai ab. [4] So wurde aus einem gemeinsamen Kampf gegen das Militär ein Nebeneinander mehrerer Armeen.",
+  "stand": "Am 19. Dezember 2026 meldete das Medium Narinjara anhaltende Kämpfe bei Mabein und Mongmit. Dort steht das Militär gegen die Kachin-Armee KIA. [11] Bei Mongmit hielten Soldaten im Herbst Dorfbewohner fest, dazu kamen Luftangriffe, berichtet die Shan Human Rights Foundation. Inzwischen durften die Menschen gehen. [6] Bei Lashio schlugen Kämpfer der MNDAA am 9. Dezember nach Angaben einer Bewohnerin einen Dorfältesten. Er hatte ein Treffen der UWSA besucht, einer weiteren Armee mit eigenem Gebiet. Viele wissen nicht mehr, wer ihr Dorf beherrscht. [1] In Hsenwi zieht die MNDAA seit November auch junge Frauen ein. Manche fliehen, andere heiraten überstürzt, um dem Dienst zu entgehen. [2] In Lashio verhandeln Militär und MNDAA nach unbestätigten Berichten darüber, wem welche Gebiete gehören. [5]",
+  "stand_datum": "2026-12-19",
+  "ausblick": "Die MNDAA will ihre Herrschaft in Hsenwi, Kutkai und Teilen von Lashio anerkannt haben. Das Militär will sie auf die alte Kokang-Zone begrenzen. [5] Von der TNLA fordert es vier Städte zurück. Die TNLA will dagegen einen eigenen Ta'ang-Staat in Myanmar. [4] Am 12. Februar 2027 plant die Regierung eine Friedenskonferenz, auch mit Gruppen, die eine Waffenruhe haben. [11] Viel hängt davon ab, was China an seiner Grenze duldet. [3] Gute Zeichen wären weniger Posten und ein Ende der Zwangsdienste. Neue Kämpfe unter früheren Verbündeten wären ein schlechtes Zeichen.",
+  "umstritten": "Für den Norden meldet das UNHCR im Dezember 2026 rund 23.800 Vertriebene. [9] Das UN-Nothilfebüro nannte im Juli noch 40.800 und warnte vor verfrühter Rückkehr. [10] Wie viele Menschen wirklich zu Hause sind, ist unklar. Die Berichte über die Gespräche in Lashio nennen keine Quellen. [5]",
+  "blickwinkel": [
+   {
+    "wer": "Bewohnerin eines Dorfes bei Lashio",
+    "sicht": "Sie sagt, niemand wisse, welche Gruppe das Dorf kontrolliert. Inzwischen fürchte man sich vor allen. Wer Reis verkaufen will, zahlt an den Posten Gebühren. Offen über Übergriffe zu sprechen, trauen sich die Leute nicht.",
+    "q": [
+     1
+    ]
+   },
+   {
+    "wer": "MNDAA (Armee der Kokang)",
+    "sicht": "Sie stellt die Einberufungen in Hsenwi als Ausbildung für die Sicherheit der Dörfer dar. In den Verhandlungen will sie als Verwaltung mehrerer Orte anerkannt werden. Auf Fragen zu den Schlägen antwortete sie nicht.",
+    "q": [
+     1,
+     2,
+     5
+    ]
+   },
+   {
+    "wer": "TNLA (Armee der Ta'ang)",
+    "sicht": "Sie verlangt einen anerkannten Ta'ang-Staat mit eigener Verwaltung. Abspalten will sie sich nach eigener Aussage nicht. Dem neuen Präsidenten Min Aung Hlaing gratulierte sie zur Amtseinführung.",
+    "q": [
+     4
+    ]
+   },
+   {
+    "wer": "Militärregierung",
+    "sicht": "Sie verhandelt mit jeder Gruppe einzeln. Von der TNLA verlangt sie Namhkam, Namtu, Mongngawt und Monglon zurück, der MNDAA will sie nur das frühere Kokang-Gebiet zugestehen.",
+    "q": [
+     4,
+     5
+    ]
+   }
+  ],
+  "groesse": [
+   {
+    "worte": "In einem Gebiet, das knapp eine Marathonstrecke von der Stadt Lashio entfernt liegt, betreiben drei verschiedene bewaffnete Gruppen eigene Kontrollposten. Vor der Stadt folgen die des Militärs.",
+    "beleg": {
+     "zahl": "7 Posten: 4 der MNDAA, 2 der UWSA, 1 der TNLA; dazu 2 Posten des Militärs vor Lashio",
+     "bezug": "Zählung der Shan Herald Agency for News an der Straße im Gebiet Mankawng, rund 24 Meilen (39 Kilometer) von Lashio",
+     "stand": "2026-12-17",
+     "q": [
+      1
+     ]
+    }
+   },
+   {
+    "worte": "Im Landkreis Hsenwi muss nach Angaben eines Bewohners jede Familie mit mehreren Kindern mindestens ein Mitglied zur Truppe schicken.",
+    "beleg": {
+     "zahl": "mindestens 1 Person je Haushalt mit 2 oder mehr Kindern",
+     "bezug": "Regel der MNDAA nach Aussage eines Bewohners; die Gruppe selbst spricht von Übungen für die Sicherheit der Dörfer",
+     "stand": "2026-11-27",
+     "q": [
+      2
+     ]
+    }
+   },
+   {
+    "worte": "Im ganzen Shan-Staat gibt es heute etwa siebenmal so viele Minen für Seltene Erden wie vor dem Putsch.",
+    "beleg": {
+     "zahl": "85 Abbaustellen nach dem Putsch, 12 davor",
+     "bezug": "Satellitenauswertung für den ganzen Shan-Staat, nicht nur den Norden; 85 geteilt durch 12 ergibt rund 7",
+     "stand": "2026-05-31",
+     "q": [
+      7
+     ]
+    }
+   }
+  ],
+  "warum": {
+   "text": "Hier gilt an vielen Orten eine Waffenruhe, und das klingt nach Frieden. Was bleibt, sind Straßenposten, Gebühren und Zwangsdienst. Davon gibt es kaum Bilder. Auch die Fronten sind schwer zu erklären: Die Gruppen tragen Kürzel, und aus Verbündeten wurden Gegner. Befragte aus Shan und Kachin beschreiben den UN beim Bergbau ein Informationsloch, weil der Zugang streng kontrolliert wird. [7] Die Nachrichten, die sich fanden, stammen fast alle von kleinen Exilmedien. Auf Deutsch gab es Berichte über die große Offensive von 2023. Aktuelle Beiträge über Lashio oder Hsenwi waren bei der Suche nicht zu finden.",
+   "gruende": [
+    "benennung",
+    "zugang",
+    "anlass"
+   ],
+   "art": "einschätzung"
+  },
+  "deutschland": {
+   "text": "Die Bundesregierung weiß, dass sich der Abbau Seltener Erden in den Shan-Staat ausweitet und dass bewaffnete Gruppen wie auch das Militär daran verdienen. Deutsche Firmen verweist sie auf das Lieferkettengesetz und auf Beratungsangebote. [8]"
+  },
+  "deutsch_lesen": [
+   {
+    "medium": "taz",
+    "titel": "Widerstand gegen Junta in Myanmar: Rebellen auf dem Vormarsch",
+    "datum": "2023-11-05",
+    "url": "https://taz.de/Widerstand-gegen-Junta-in-Myanmar/!5970810/"
+   }
+  ],
+  "echo": {
+   "bundestag": {
+    "n": 6,
+    "titel": "„Myanmar“"
+   },
+   "wiki": {
+    "n": 216,
+    "titel": "Operation 1027"
+   }
+  },
+  "quellen": [
+   {
+    "n": 1,
+    "titel": "Fear grips Lashio Township residents after MNDAA beats village elder twice",
+    "hrsg": "Shan Herald Agency for News / Burma News International",
+    "datum": "2026-12-17",
+    "url": "https://www.bnionline.net/en/news/fear-grips-lashio-township-residents-after-mndaa-beats-village-elder-twice",
+    "typ": "betroffene",
+    "kontext": "Exilmedium der Shan; Bewohner sprechen anonym, die Gruppen äußerten sich nicht"
+   },
+   {
+    "n": 2,
+    "titel": "MNDAA recruitment of women raises fears among Hsenwi youth, prompting some to flee",
+    "hrsg": "Shan Herald Agency for News / Burma News International",
+    "datum": "2026-11-27",
+    "url": "https://www.bnionline.net/en/news/mndaa-recruitment-women-raises-fears-among-hsenwi-youth-prompting-some-flee",
+    "typ": "medien",
+    "kontext": "Exilmedium der Shan, kritisch gegenüber der MNDAA; anonyme Bewohner"
+   },
+   {
+    "n": 3,
+    "titel": "Managing the Margins: China's Risk Calculus in Myanmar's Civil War (Perspective 2026/49)",
+    "hrsg": "ISEAS – Yusof Ishak Institute, Singapur",
+    "datum": "2026-07-09",
+    "url": "https://www.iseas.edu.sg/wp-content/uploads/2026/07/ISEAS-Perspective_2026_49.pdf",
+    "typ": "forschung",
+    "kontext": "Staatlich gefördertes Institut in Singapur; Autor arbeitet beim Institut ISP-Myanmar"
+   },
+   {
+    "n": 4,
+    "titel": "TNLA wants formal recognition of ‘Ta’ang State’ from regime in Naypyidaw",
+    "hrsg": "Democratic Voice of Burma (DVB)",
+    "datum": "2026-07-20",
+    "url": "https://english.dvb.no/tnla-wants-formal-recognition-of-taang-state-from-regime-in-naypyidaw/",
+    "typ": "medien",
+    "kontext": "Vom Militär verbotener Exilsender, steht der Demokratiebewegung nahe"
+   },
+   {
+    "n": 5,
+    "titel": "December 5, 2026 (m.CDM Domestic News)",
+    "hrsg": "MoeMaKa / m.CDM",
+    "datum": "2026-12-05",
+    "url": "https://moemaka.net/eng/2026/12/december-5-2026-m-cdm-domestic-news/",
+    "typ": "medien",
+    "kontext": "Nachrichtenüberblick aus der Protestbewegung; nennt für die Gespräche nur ungenannte Quellen"
+   },
+   {
+    "n": 6,
+    "titel": "Myanmar military traps civilians in Mongmit villages, carries out airstrikes: SHRF",
+    "hrsg": "Shan Herald Agency for News / Burma News International",
+    "datum": "2026-11-28",
+    "url": "https://www.bnionline.net/en/news/myanmar-military-traps-civilians-mongmit-villages-carries-out-airstrikes-shrf",
+    "typ": "ngo",
+    "kontext": "Gibt einen Bericht der Shan Human Rights Foundation wieder, die Übergriffe dokumentiert"
+   },
+   {
+    "n": 7,
+    "titel": "Situation of human rights of Rohingya Muslims and other minorities in Myanmar (A/HRC/63/21)",
+    "hrsg": "UN-Menschenrechtsbüro (OHCHR)",
+    "datum": "2026-09-03",
+    "url": "https://www.ecoi.net/en/file/local/2144355/g2612971.pdf",
+    "typ": "un",
+    "kontext": "Bericht für den UN-Menschenrechtsrat; Interviews aus der Ferne und Satellitenbilder"
+   },
+   {
+    "n": 8,
+    "titel": "Antwort der Bundesregierung: Lage in Myanmar (Drucksache 21/4144)",
+    "hrsg": "Deutscher Bundestag",
+    "datum": "2026-02-13",
+    "url": "https://dserver.bundestag.de/btd/21/041/2104144.pdf",
+    "typ": "staat",
+    "kontext": "Antwort auf Fragen der Grünen; die Regierung stellt ihr eigenes Handeln dar"
+   },
+   {
+    "n": 9,
+    "titel": "Myanmar: Operational Data Portal",
+    "hrsg": "UNHCR",
+    "datum": "2026-12-07",
+    "url": "https://data.unhcr.org/en/country/mmr",
+    "typ": "un",
+    "kontext": "Laufende Schätzung der UN; Gebiete bewaffneter Gruppen sind schwer zu erfassen"
+   },
+   {
+    "n": 10,
+    "titel": "Myanmar: Humanitarian Update No. 52",
+    "hrsg": "UN-Nothilfebüro (OCHA)",
+    "datum": "2026-07-13",
+    "url": "https://myanmar.un.org/sites/default/files/2026-07/OCHA%20Myanmar%20-%20Humanitarian%20Update%20No.%2052_final.pdf",
+    "typ": "un",
+    "kontext": "Lagebericht der Hilfsorganisationen; beruht auf deren eigenen Meldungen und dient der Spendenwerbung"
+   },
+   {
+    "n": 11,
+    "titel": "Myanmar junta pledges inclusive peace talks, yet Arakan Army remains uninvited",
+    "hrsg": "Narinjara / Burma News International",
+    "datum": "2026-12-19",
+    "url": "https://www.bnionline.net/en/news/myanmar-junta-pledges-inclusive-peace-talks-yet-arakan-army-remains-uninvited",
+    "typ": "medien",
+    "kontext": "Medium aus Rakhine im Exil; fasst Ankündigungen der Regierung und Reaktionen bewaffneter Gruppen zusammen"
+   },
+   {
+    "n": 12,
+    "titel": "China deepens its foothold in post-coup Myanmar",
+    "hrsg": "East Asia Forum",
+    "datum": "2026-06-07",
+    "url": "https://eastasiaforum.org/2026/06/07/china-deepens-its-foothold-in-post-coup-myanmar/",
+    "typ": "forschung",
+    "kontext": "Fachzeitschrift der Australischen Nationaluniversität. Der Beitrag gibt die Einschätzung der Autoren wieder und nennt Chinas eigene Worte."
+   },
+   {
+    "n": 13,
+    "titel": "Oil, Arms, and Recognition: How Far Will Russia’s Partnership With Myanmar Go?",
+    "hrsg": "Carnegie Endowment for International Peace",
+    "datum": "2026-11-30",
+    "url": "https://carnegieendowment.org/russia-eurasia/politika/2026/11/russia-myanman-current-relationships",
+    "typ": "forschung",
+    "kontext": "Amerikanisches Forschungsinstitut mit einem eigenen Team zu Russland. Es sieht die russische Regierung kritisch."
+   },
+   {
+    "n": 14,
+    "titel": "Myanmar outlook: Fighting is set to intensify in the center of the country",
+    "hrsg": "ACLED",
+    "datum": "2026-08-06",
+    "url": "https://acleddata.com/report/myanmar-outlook-fighting-set-intensify-center-country",
+    "typ": "forschung",
+    "kontext": "Forschungsprojekt, das Konfliktereignisse aus Medien und örtlichen Quellen auswertet"
+   }
+  ],
+  "opfer": null,
+  "narrative": [
+   {
+    "k": "armee",
+    "konflikt": null,
+    "ziele": {
+     "text": "Die Regierung verlangt von der Ta'ang-Armee vier weitere Städte zurück.",
+     "q": [
+      4,
+      5,
+      14
+     ]
+    },
+    "gegner": {
+     "text": "Sie will der Kokang-Armee nur ihr altes Gebiet lassen.",
+     "q": [
+      4,
+      5,
+      14
+     ]
+    },
+    "unterstuetzer": [
+     {
+      "wer": "China",
+      "konflikt": null,
+      "ziele": {
+       "text": "China sagt, es stehe fest zu Myanmars Unabhängigkeit und Sicherheit.",
+       "q": [
+        3,
+        12
+       ]
+      },
+      "gegner": null
+     }
+    ]
+   },
+   {
+    "k": "kokang",
+    "konflikt": {
+     "text": "Die Kokang-Armee stellt die Einberufung junger Leute als Training für die Sicherheit der Dörfer dar.",
+     "q": [
+      2,
+      4,
+      5
+     ]
+    },
+    "ziele": {
+     "text": "Sie will als eigene Verwaltung anerkannt werden.",
+     "q": [
+      2,
+      4,
+      5
+     ]
+    },
+    "gegner": null,
+    "unterstuetzer": []
+   },
+   {
+    "k": "taang",
+    "konflikt": null,
+    "ziele": {
+     "text": "Die Ta'ang-Armee will einen eigenen Ta'ang-Staat innerhalb von Myanmar, keine Abspaltung.",
+     "q": [
+      4
+     ]
+    },
+    "gegner": null,
+    "unterstuetzer": []
+   }
+  ],
+  "befunde": [
+   {
+    "zu": "Armee von Myanmar",
+    "text": "China half der Regierung stark. Auf seinen Druck gaben die Rebellen 2025 die Stadt Lashio zurück.",
+    "q": [
+     3
+    ]
+   },
+   {
+    "zu": "Kämpfer aus Kokang",
+    "text": "Training gibt es. Bewohner erzählen: Manche kamen nicht zurück. Junge Leute fliehen oder heiraten schnell, um nicht kämpfen zu müssen.",
+    "q": [
+     2
+    ]
+   },
+   {
+    "zu": "Kämpfer der Ta'ang",
+    "text": "Genaue Grenzen nannten sie nicht. Die Regierung verlangt noch mehr Städte zurück.",
+    "q": [
+     4
+    ]
+   }
+  ],
+  "stimmen": [
+   {
+    "wer": "Menschen in den Dörfern",
+    "text": "Eine Bewohnerin erzählt: Niemand weiß, wer ihr Dorf beherrscht. Man habe vor allen Gruppen Angst.",
+    "q": [
+     1
+    ]
+   }
+  ],
+  "eckdaten": {
+   "beginn": {
+    "text": "2023",
+    "hinweis": "Angriff eines Rebellenbündnisses",
+    "q": [
+     3
+    ]
+   },
+   "rechte": [
+    {
+     "text": {
+      "$": "/text/verlauf/stationen/4/satz"
+     },
+     "q": [
+      2
+     ]
+    }
+   ],
+   "zivil": {
+    "text": "rund 720",
+    "von": 715,
+    "bis": null,
+    "hinweis": "",
+    "q": [
+     "U"
+    ]
+   },
+   "soldaten": {
+    "text": "rund 120",
+    "von": 123,
+    "bis": null,
+    "hinweis": "",
+    "q": [
+     "U"
+    ]
+   },
+   "unklar": {
+    "text": "51",
+    "von": 51,
+    "bis": null,
+    "hinweis": "",
+    "q": [
+     "U"
+    ]
+   },
+   "gezaehlt": {
+    "ab": "Oktober 2023",
+    "bis": "November 2026",
+    "gebiet": "Bundesstaat Shan",
+    "gesamt": [
+     855,
+     1204
+    ]
+   },
+   "anmerkung": "Die Zahl der Kämpfer ist wahrscheinlich viel zu niedrig.",
+   "quellen": {
+    "U": {
+     "hrsg": "UCDP, Universität Uppsala",
+     "titel": "Georeferenced Event Dataset 26.1 und Monatsdaten bis November 2026 (CC BY 4.0), eigene Auswertung",
+     "datum": "2026-11",
+     "url": "https://ucdp.uu.se/downloads/",
+     "kontext": "Forschungsprogramm in Schweden, das seit Jahrzehnten Kriegstote zählt."
+    }
+   },
+   "stand": "2026-12-23"
+  },
+  "zuletzt": [
+   {
+    "d": "2026-11-27",
+    "ort": [
+     "Hsenwi",
+     1464.2,
+     326.4
+    ],
+    "q": [
+     {
+      "h": "Shan Herald Agency for News / Burma News International",
+      "d": "2026-11-27",
+      "k": "Exilmedium der Shan, kritisch gegenüber der MNDAA; anonyme Bewohner",
+      "u": "https://www.bnionline.net/en/news/mndaa-recruitment-women-raises-fears-among-hsenwi-youth-prompting-some-flee"
+     }
+    ],
+    "satz": "Die Miliz aus Kokang ruft in Hsenwi jetzt auch junge Frauen zum Militärtraining. Manche fliehen davor.",
+    "mehr": "Haushalte mit zwei oder mehr Kindern müssen nach Angaben von Bewohnern mindestens eines schicken. Manche Eltern verheiraten ihre Töchter früh.",
+    "offen": "Wie viele betroffen sind. Die Miliz MNDAA spricht von Training für die Sicherheit der Dörfer, Bewohner von Zwang."
+   },
+   {
+    "d": "2026-12-09",
+    "ort": [
+     "Lashio",
+     1463.6,
+     329
+    ],
+    "q": [
+     {
+      "h": "Shan Herald Agency for News / Burma News International",
+      "d": "2026-12-17",
+      "k": "Exilmedium der Shan; Bewohner sprechen anonym, die Gruppen äußerten sich nicht",
+      "u": "https://www.bnionline.net/en/news/fear-grips-lashio-township-residents-after-mndaa-beats-village-elder-twice"
+     }
+    ],
+    "st": 5,
+    "satz": "Bei Lashio schlagen Kämpfer aus Kokang laut einer Bewohnerin einen Dorfältesten.",
+    "mehr": "Er hatte ein Treffen einer anderen Armee besucht. Viele wissen nicht mehr, wer ihr Dorf beherrscht.",
+    "offen": "Wem das Gebiet künftig gehört. Militär und MNDAA verhandeln laut unbestätigten Berichten darüber."
+   }
+  ],
+  "alt": "Nördlicher Shan-Staat",
+  "vl": "Myanmar",
+  "vo": "Nördlicher Shan-Staat"
+ },
+ "karte": {
+  "id": "myanmar-shan",
+  "name": {
+   "$": "/text/name"
+  },
+  "land": {
+   "$": "/text/land"
+  },
+  "region": {
+   "$": "/text/region"
+  },
+  "art": {
+   "$": "/text/art"
+  },
+  "art2": {
+   "$": "/text/art2"
+  },
+  "kurz": {
+   "$": "/text/kurz"
+  },
+  "stand_datum": {
+   "$": "/text/stand_datum"
+  },
+  "beginn_jahr": {
+   "$": "/text/beginn_jahr"
+  },
+  "x": 1465.6,
+  "y": 327.1,
+  "bekannt": false,
+  "krise": "krieg",
+  "karte": {
+   "wer": "Militär VS Kokang-Armee VS Ta’ang-Armee",
+   "seit": {
+    "$": "/text/eckdaten/beginn/text"
+   },
+   "warum": "2023 griffen verbündete Rebellen das Militär an und nahmen viele Orte ein. China drängte sie zur Waffenruhe. Dann zerbrach das Bündnis, nun streiten auch die früheren Partner um Städte.",
+   "tote": "Belegt: rund 720 Zivilisten, rund 120 Kämpfer.",
+   "folgen": "Bewohner müssen Kämpfer stellen und an vielen Posten zahlen."
+  },
+  "folgen": [
+   "hunger"
+  ],
+  "neu": "2026-12-19",
+  "sb": 44,
+  "nz": {
+   "d": "2026-12-09",
+   "k": "Dorfältester geschlagen",
+   "o": "Myanmar, Shan"
+  },
+  "alt": {
+   "$": "/text/alt"
+  },
+  "vl": {
+   "$": "/text/vl"
+  },
+  "vo": {
+   "$": "/text/vo"
+  }
+ },
+ "teilen": {
+  "id": "myanmar-shan",
+  "name": {
+   "$": "/text/name"
+  },
+  "land": {
+   "$": "/text/land"
+  },
+  "stand": {
+   "$": "/text/stand_datum"
+  },
+  "x": 1465.6,
+  "y": 327.1,
+  "seit": {
+   "$": "/text/eckdaten/beginn/text"
+  },
+  "wer": {
+   "$": "/karte/karte/wer"
+  },
+  "warum": {
+   "$": "/karte/karte/warum"
+  },
+  "worum": {
+   "$": "/text/verlauf/worum"
+  },
+  "q": [
+   "ISEAS – Yusof Ishak Institute",
+   "Democratic Voice of Burma"
+  ],
+  "st": [
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/0/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/0/satz"
+    },
+    "q": [
+     "ISEAS – Yusof Ishak Institute"
+    ],
+    "f": {
+     "d": "myanmar-shan/0/0",
+     "cap": "Shan, September 2023: Kämpfer der Ta’ang-Armee TNLA.",
+     "von": "PSLF-TNLA News",
+     "liz": "CC BY 3.0",
+     "a": 0
+    },
+    "p": [
+     [
+      1456.7,
+      324.1
+     ],
+     [
+      1457.4,
+      327.6
+     ],
+     [
+      1457.4,
+      331.8
+     ],
+     [
+      1458.1,
+      333.9
+     ],
+     [
+      1458.8,
+      333.2
+     ],
+     [
+      1458.8,
+      333.9
+     ],
+     [
+      1459.5,
+      331.1
+     ],
+     [
+      1459.5,
+      333.2
+     ],
+     [
+      1460.2,
+      329
+     ],
+     [
+      1460.2,
+      331.8
+     ],
+     [
+      1461.6,
+      322.7
+     ],
+     [
+      1461.6,
+      323.4
+     ],
+     [
+      1461.6,
+      328.3
+     ],
+     [
+      1461.6,
+      330.4
+     ],
+     [
+      1462.3,
+      350
+     ],
+     [
+      1463,
+      321.3
+     ],
+     [
+      1463,
+      323.4
+     ],
+     [
+      1463,
+      324.1
+     ],
+     [
+      1463,
+      324.8
+     ],
+     [
+      1463,
+      346.5
+     ],
+     [
+      1463,
+      350.7
+     ],
+     [
+      1463.7,
+      322
+     ],
+     [
+      1463.7,
+      324.8
+     ],
+     [
+      1463.7,
+      325.5
+     ],
+     [
+      1463.7,
+      329
+     ],
+     [
+      1463.7,
+      350.7
+     ],
+     [
+      1464.4,
+      320.6
+     ],
+     [
+      1464.4,
+      323.4
+     ],
+     [
+      1464.4,
+      324.1
+     ],
+     [
+      1464.4,
+      326.2
+     ],
+     [
+      1464.4,
+      326.9
+     ],
+     [
+      1464.4,
+      328.3
+     ],
+     [
+      1464.4,
+      352.1
+     ],
+     [
+      1465.1,
+      326.2
+     ],
+     [
+      1465.8,
+      326.2
+     ],
+     [
+      1466.5,
+      324.1
+     ],
+     [
+      1466.5,
+      336
+     ],
+     [
+      1467.2,
+      322.7
+     ],
+     [
+      1467.9,
+      324.1
+     ],
+     [
+      1468.6,
+      324.1
+     ],
+     [
+      1468.6,
+      325.5
+     ],
+     [
+      1468.6,
+      342.3
+     ],
+     [
+      1468.6,
+      349.3
+     ]
+    ]
+   },
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/1/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/1/satz"
+    },
+    "q": [
+     "ISEAS – Yusof Ishak Institute"
+    ],
+    "f": {
+     "d": "myanmar-shan/1/0",
+     "cap": "Kutkai, 13. Januar 2024: Kämpfer der TNLA bewachen die Einfahrt zur Stadt.",
+     "von": "Myanmar Now",
+     "liz": "CC BY 4.0",
+     "a": 0
+    },
+    "p": [
+     [
+      1451.8,
+      330.4
+     ],
+     [
+      1456,
+      322.7
+     ],
+     [
+      1457.4,
+      327.6
+     ],
+     [
+      1458.8,
+      333.2
+     ],
+     [
+      1458.8,
+      333.9
+     ],
+     [
+      1459.5,
+      327.6
+     ],
+     [
+      1459.5,
+      329.7
+     ],
+     [
+      1459.5,
+      331.1
+     ],
+     [
+      1459.5,
+      333.2
+     ],
+     [
+      1459.5,
+      340.9
+     ],
+     [
+      1460.2,
+      329
+     ],
+     [
+      1460.2,
+      331.8
+     ],
+     [
+      1461.6,
+      322.7
+     ],
+     [
+      1461.6,
+      323.4
+     ],
+     [
+      1461.6,
+      331.1
+     ],
+     [
+      1462.3,
+      349.3
+     ],
+     [
+      1462.3,
+      350
+     ],
+     [
+      1463,
+      323.4
+     ],
+     [
+      1463,
+      328.3
+     ],
+     [
+      1463,
+      350.7
+     ],
+     [
+      1463.7,
+      325.5
+     ],
+     [
+      1463.7,
+      329
+     ],
+     [
+      1463.7,
+      333.2
+     ],
+     [
+      1463.7,
+      348.6
+     ],
+     [
+      1463.7,
+      352.1
+     ],
+     [
+      1464.4,
+      328.3
+     ],
+     [
+      1464.4,
+      330.4
+     ],
+     [
+      1464.4,
+      345.1
+     ],
+     [
+      1464.4,
+      351.4
+     ],
+     [
+      1464.4,
+      352.1
+     ],
+     [
+      1465.1,
+      348.6
+     ],
+     [
+      1465.1,
+      349.3
+     ],
+     [
+      1465.8,
+      322.7
+     ],
+     [
+      1465.8,
+      326.2
+     ],
+     [
+      1465.8,
+      332.5
+     ],
+     [
+      1466.5,
+      324.1
+     ],
+     [
+      1466.5,
+      336
+     ]
+    ]
+   },
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/2/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/2/satz"
+    },
+    "q": [
+     "ISEAS – Yusof Ishak Institute",
+     "Democratic Voice of Burma"
+    ],
+    "f": {
+     "d": "myanmar-shan/2/0",
+     "cap": "Bei Mogok, 21. Oktober 2025: Kämpfer der TNLA mit einem Maschinengewehr auf einem Wagen.",
+     "von": "Myanmar Now News",
+     "liz": "CC BY 4.0",
+     "a": 0
+    },
+    "p": [
+     [
+      1456.7,
+      326.9
+     ],
+     [
+      1456.7,
+      327.6
+     ],
+     [
+      1457.4,
+      327.6
+     ],
+     [
+      1458.1,
+      329.7
+     ],
+     [
+      1458.8,
+      333.2
+     ],
+     [
+      1458.8,
+      333.9
+     ],
+     [
+      1459.5,
+      330.4
+     ],
+     [
+      1459.5,
+      331.1
+     ],
+     [
+      1459.5,
+      333.2
+     ],
+     [
+      1460.2,
+      329
+     ],
+     [
+      1460.2,
+      331.1
+     ],
+     [
+      1460.2,
+      331.8
+     ],
+     [
+      1460.2,
+      333.2
+     ],
+     [
+      1460.2,
+      334.6
+     ],
+     [
+      1460.9,
+      331.8
+     ],
+     [
+      1460.9,
+      334.6
+     ],
+     [
+      1461.6,
+      328.3
+     ],
+     [
+      1461.6,
+      331.1
+     ],
+     [
+      1463,
+      347.2
+     ],
+     [
+      1463.7,
+      325.5
+     ],
+     [
+      1463.7,
+      333.2
+     ],
+     [
+      1464.4,
+      352.1
+     ],
+     [
+      1465.1,
+      348.6
+     ]
+    ]
+   },
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/3/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/3/satz"
+    },
+    "q": [
+     "Democratic Voice of Burma"
+    ],
+    "f": {
+     "d": "myanmar-shan/3/0",
+     "cap": "Shan, 12. Januar 2026: Parade der TNLA.",
+     "von": "Ta'ang TV",
+     "liz": "CC BY 4.0",
+     "a": 0
+    },
+    "p": [
+     [
+      1456.7,
+      324.8
+     ],
+     [
+      1464.4,
+      352.1
+     ]
+    ]
+   },
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/4/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/4/satz"
+    },
+    "q": [
+     "Shan Herald Agency for News / Burma News International",
+     "MoeMaKa / m.CDM"
+    ],
+    "f": null,
+    "p": [
+     [
+      1456.7,
+      324.8
+     ],
+     [
+      1464.4,
+      352.1
+     ]
+    ]
+   },
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/5/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/5/satz"
+    },
+    "q": [
+     "Shan Herald Agency for News / Burma News International"
+    ],
+    "f": {
+     "d": "myanmar-shan/5/0",
+     "cap": "Gebiet der Wa, April 2019: Soldatinnen der Wa-Armee UWSA bei einer Feier.",
+     "von": "Steve Sandford",
+     "liz": "gemeinfrei",
+     "a": 1
+    },
+    "p": [
+     [
+      1456.7,
+      324.8
+     ],
+     [
+      1464.4,
+      352.1
+     ]
+    ]
+   }
+  ],
+  "tote": [
+   {
+    "k": "Zivilisten",
+    "t": {
+     "$": "/text/eckdaten/zivil/text"
+    },
+    "h": ""
+   },
+   {
+    "k": "Soldaten und Kämpfer",
+    "t": {
+     "$": "/text/eckdaten/soldaten/text"
+    },
+    "h": ""
+   },
+   {
+    "k": "Nicht zuzuordnen",
+    "t": {
+     "$": "/text/eckdaten/unklar/text"
+    },
+    "h": ""
+   }
+  ],
+  "totq": [
+   "UCDP"
+  ],
+  "zeitraum": "Oktober 2023 bis November 2026, Bundesstaat Shan",
+  "anm": {
+   "$": "/text/eckdaten/anmerkung"
+  },
+  "totst": {
+   "$": "/text/eckdaten/stand"
+  },
+  "narr": [
+   {
+    "n": {
+     "$": "/text/verlauf/gruppen/1/name"
+    },
+    "t": {
+     "$": "/text/narrative/1/konflikt/text"
+    },
+    "q": [
+     "Shan Herald Agency for News / Burma News International",
+     "Democratic Voice of Burma",
+     "MoeMaKa / m.CDM"
+    ]
+   }
+  ],
+  "n": [
+   [
+    "Laukkai",
+    1467.8,
+    323.6
+   ],
+   [
+    "Lashio",
+    1463.6,
+    329
+   ],
+   [
+    "Kutkai",
+    1463.9,
+    325.3
+   ]
+  ],
+  "alt": {
+   "$": "/text/alt"
+  },
+  "vl": {
+   "$": "/text/vl"
+  },
+  "vo": {
+   "$": "/text/vo"
+  }
+ },
+ "suche": {
+  "g": [
+   "Armee von Myanmar",
+   "Kämpfer aus Kokang",
+   "Kämpfer der Ta'ang"
+  ],
+  "w": "Abbaustellen Abspalten Agency Aktuelle Amtseinführung Arakan-Armee Aung Bauprojekte Beratungsangebote Bewohners Chinas Davon Dienst Dorfes Dorfältesten Einberufung Einberufungen Erden Exilmedien Foundation Friedenskonferenz Fronten Gebühren Genaue Grenzübergänge Herald Hlaing Hsenwi Informationsloch Jede Junge Kachin Kachin-Armee Kokang Kokang-Armee Kokang-Gebiet Kokang-Zone Kontrollposten Kutkai Kürzel Landesteil Landkreis Lashio Lieferkettengesetz MNDAA Mabein Mankawng Marathonstrecke Meilen Mitglied Monglon Mongmit Mongngawt Namhkam Namtu Narinjara Nebeneinander Nördlicher Offensive Regel Rekrutierern Rückgabe Satellitenauswertung Schlägen Seltene Seltener Shan Shan-Staat Shan-Staats Straßenposten TNLA Ta'ang Ta'ang-Armee Ta'ang-Staat Training UWSA Wa-Armee Zwangsdienst Zwangsdienste Übungen"
+ }
+}

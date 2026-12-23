@@ -1,0 +1,1831 @@
+{
+ "id": "kolumbien-pazifik",
+ "text": {
+  "id": "kolumbien-pazifik",
+  "name": "Kolumbien, Pazifikküste und Friedensabkommen",
+  "land": "Kolumbien",
+  "region": "Lateinamerika und Karibik",
+  "lat": 4.6,
+  "lon": -76.9,
+  "alltag_land": "Kolumbien",
+  "art": "krieg",
+  "art2": "herrschaft",
+  "kurz": "An Kolumbiens Pazifikküste riegeln bewaffnete Gruppen Dörfer ab, während der Staat Geld für das Friedensabkommen kürzt, das schwarze und indigene Gemeinden schützen soll.",
+  "beginn_jahr": 2016,
+  "dauer_worte": "Zehn Jahre seit dem Friedensabkommen, so lange, wie ein Kind von der Geburt bis zum Ende der Grundschule braucht",
+  "reichweite": "region",
+  "verlauf": {
+   "wo": "Kolumbien liegt im Nordwesten von Südamerika. Seine Pazifikküste reicht von Panama bis Ecuador.",
+   "worum": "Bewaffnete Gruppen kämpfen an der Küste und sperren dabei ganze Dörfer ein.",
+   "menschen": "Viele Familien können ihr Dorf nicht verlassen. Sie können nicht frei fischen und ernten.",
+   "bleibt": "Menschenrechtler sagen: Verbotene Geschäfte bringen viel Geld. Und Täter bleiben oft ohne Strafe.",
+   "gruppen": [
+    {
+     "k": "rebellen",
+     "typ": "bewaffnete",
+     "name": "Rebellen",
+     "wer": "Sie nennen sich ELN und kämpfen im Norden der Küste.",
+     "will": null,
+     "q": [
+      7
+     ],
+     "helfer": [],
+     "anders": null
+    },
+    {
+     "k": "bande",
+     "typ": "bewaffnete",
+     "name": "Bewaffnete Bande",
+     "wer": "Sie heißt Clan del Golfo und kämpft gegen die Rebellen.",
+     "will": null,
+     "q": [
+      7
+     ],
+     "helfer": [],
+     "anders": null
+    },
+    {
+     "k": "staat",
+     "typ": "regierung",
+     "name": "Kolumbiens Regierung",
+     "wer": "Sie muss die Versprechen aus dem Friedensvertrag erfüllen.",
+     "will": "Sie sagt, zum Frieden gehören Sicherheit und Gerechtigkeit.",
+     "q": [
+      4,
+      5
+     ],
+     "helfer": [
+      {
+       "wer": "Vereinigte Staaten (USA)",
+       "womit": "Sie arbeiten eng mit der Armee zusammen. 2026 übergaben sie ein großes Transportflugzeug.",
+       "grund": "Ihr Minister sagt: Beide Länder sind sich im Kampf gegen Banden und Drogen einig.",
+       "eigen": null,
+       "q": [
+        12
+       ],
+       "kurz": "USA",
+       "ab": 2026
+      },
+      {
+       "wer": "Deutschland",
+       "womit": "Es half beim Frieden mit vielen Projekten. Sie sollen aber bis 2028 enden.",
+       "grund": null,
+       "eigen": "Hilfsorganisationen sagen: Künftig geht es Deutschland mehr um Wirtschaft und Rohstoffe.",
+       "q": [
+        10
+       ],
+       "kurz": "Deutschland",
+       "ab": 2016
+      }
+     ],
+     "anders": {
+      "text": "Deutschland half, den Friedensvertrag umzusetzen. Die neue Regierung kritisiert ihn stark. Sie strich wichtigen Stellen für den Frieden viel Geld.",
+      "q": [
+       10
+      ]
+     }
+    },
+    {
+     "k": "dorf",
+     "typ": "menschen",
+     "name": "Menschen in den Dörfern",
+     "wer": "Schwarze und indigene Familien. Indigene stammen von den ersten Bewohnern ab.",
+     "will": "Sie verlangen Schutz und wollen, dass Täter gefunden werden.",
+     "q": [
+      7,
+      2
+     ],
+     "helfer": [
+      {
+       "wer": "Vereinigte Staaten (USA)",
+       "womit": "Sie bezahlten zwei Programme für schwarze und indigene Gemeinden. 2025 endeten sie plötzlich.",
+       "grund": null,
+       "eigen": null,
+       "q": [
+        4
+       ],
+       "kurz": "USA",
+       "ab": 2017,
+       "bis": 2025
+      },
+      {
+       "wer": "Deutschland",
+       "womit": {
+        "$": "/text/verlauf/gruppen/2/helfer/1/womit"
+       },
+       "grund": null,
+       "eigen": {
+        "$": "/text/verlauf/gruppen/2/helfer/1/eigen"
+       },
+       "q": [
+        10
+       ],
+       "kurz": "Deutschland",
+       "ab": 2016
+      }
+     ],
+     "anders": {
+      "text": "Deutschland will künftig auch beim Abbau von Rohstoffen zusammenarbeiten. Hilfsorganisationen verlangen dafür feste Regeln zum Schutz der Menschen.",
+      "q": [
+       10
+      ]
+     }
+    }
+   ],
+   "stationen": [
+    {
+     "jahr": "1996",
+     "satz": "Aus den Jahren 1996 bis 2016 stammen die Taten, die ein Sondergericht früheren Rebellenführern vorwirft: Vertreibung und Folter.",
+     "warum": null,
+     "q": [
+      1
+     ],
+     "lage": [
+      [
+       "rebellen",
+       "gewalt",
+       "dorf"
+      ]
+     ],
+     "nr": "n0",
+     "text": "An Kolumbiens Pazifikküste leben viele afrokolumbianische und indigene Gemeinden [7]. Die Guerilla FARC übt dort Gewalt aus. Ein Sondergericht wirft Kommandeuren Vertreibung und Folter von 1996 bis 2016 vor [1]."
+    },
+    {
+     "jahr": "2016",
+     "satz": "Der Staat schließt Frieden mit einer anderen Rebellengruppe. Den Dörfern verspricht er Schutz.",
+     "warum": "Diese Gruppe hatte an der Küste Gewalt ausgeübt.",
+     "q": [
+      1,
+      4
+     ],
+     "lage": [],
+     "nr": "0",
+     "beginn": {
+      "$": "/text/eckdaten/beginn/hinweis"
+     },
+     "text": "2016 schließt der Staat Frieden mit der FARC. Den Gemeinden verspricht er Schutz und Mitsprache, doch viele Zusagen bleiben unerfüllt [1][4]."
+    },
+    {
+     "jahr": "2022",
+     "satz": "Von nun an gibt es immer mehr Bewaffnete. Rebellen und eine Bande bekämpfen sich.",
+     "warum": "Menschenrechtler nennen verbotene Geschäfte und fehlende Strafen als Grund.",
+     "q": [
+      4,
+      7
+     ],
+     "lage": [
+      [
+       "rebellen",
+       "kampf",
+       "bande"
+      ]
+     ],
+     "nr": "1",
+     "text": "Andere Gruppen wachsen: Seit 2022 gibt es immer mehr Bewaffnete, an der Küste kämpfen die Guerilla ELN und der Clan del Golfo. Menschenrechtler nennen illegale Geschäfte und Straflosigkeit als Antrieb [4][7]."
+    },
+    {
+     "jahr": "2024",
+     "satz": "In keinem Jahr seit 2016 sind hier mehr Tote durch Gewalt belegt: rund 230.",
+     "warum": null,
+     "q": [
+      "U"
+     ],
+     "lage": [],
+     "nr": "nu",
+     "text": "2024 ist das Jahr mit den meisten belegten Toten seit dem Frieden von 2016: rund 230."
+    },
+    {
+     "jahr": "2026",
+     "satz": "An einem Fluss sitzen viele Familien fest. Auch ein Erdbeben hat dort Häuser zerstört.",
+     "warum": "Rebellen und Bande kämpfen dort gegeneinander.",
+     "q": [
+      7
+     ],
+     "lage": [
+      [
+       "rebellen",
+       "kampf",
+       "bande"
+      ],
+      [
+       "rebellen",
+       "druck",
+       "dorf"
+      ],
+      [
+       "bande",
+       "druck",
+       "dorf"
+      ]
+     ],
+     "nr": "2",
+     "text": "2026 sitzen an einem Fluss viele Familien fest, weil ELN und Clan dort gegeneinander kämpfen. Auch ein Erdbeben hat Häuser zerstört [7]."
+    },
+    {
+     "jahr": "2026",
+     "satz": "Ein Gericht beschuldigt frühere Rebellenführer. Die Dörfer verlangen mehr Schutz vom Staat.",
+     "warum": "Die Männer sollen Verbrechen an den Menschen der Küste begangen haben.",
+     "q": [
+      1,
+      2,
+      7
+     ],
+     "lage": [
+      [
+       "dorf",
+       "streit",
+       "staat"
+      ],
+      [
+       "rebellen",
+       "druck",
+       "dorf"
+      ],
+      [
+       "bande",
+       "druck",
+       "dorf"
+      ]
+     ],
+     "nr": "3",
+     "text": "Während das Sondergericht frühere FARC-Führer beschuldigt, verlangen die Dörfer mehr Schutz vor den Gruppen von heute [1][2][7]."
+    },
+    {
+     "jahr": "Anfang Dezember 2026",
+     "satz": "Eine Drohne wirft in Nóvita Sprengsätze nahe der Polizeiwache ab.",
+     "warum": null,
+     "q": [
+      8
+     ],
+     "lage": [],
+     "nr": "n1",
+     "text": "Auch hier kommen nun Drohnen zum Einsatz. In Nóvita wirft eine davon Sprengsätze nahe der Polizeiwache ab [8]."
+    }
+   ]
+  },
+  "entstehung": "An der Küste zwischen Panama und Ecuador leben viele afrokolumbianische und indigene Gemeinden, oft auf gemeinsamem Land [7]. Die Guerilla FARC übte dort Gewalt aus. Die Sonderjustiz für den Frieden, ein Gericht für Taten aus dem Krieg, wirft früheren Kommandeuren unter anderem Vertreibung und Folter in den Jahren 1996 bis 2016 vor [1]. Im Friedensabkommen von 2016 versprach der Staat den Gemeinden Schutz und Mitsprache in einem eigenen Kapitel. Viele Zusagen blieben unerfüllt. Seit 2022 hat sich die Zahl der Bewaffneten im ganzen Land fast verdoppelt. Die Menschenrechtsorganisation WOLA sieht Straflosigkeit und einträgliche illegale Geschäfte als Antrieb [4]. Im Chocó, dem nördlichen Teil der Küste, bekämpfen sich die Guerilla ELN und die kriminelle Gruppe Clan del Golfo [7].",
+  "stand": "Am 17. Dezember 2026 beschuldigte die Sonderjustiz sechs frühere FARC-Kommandeure förmlich. Sie wirft ihnen Kriegsverbrechen und Verbrechen gegen die Menschlichkeit an indigenen und schwarzen Gemeinden vor [1]. Am Tag davor wurde in El Carmen de Atrato im Chocó ein indigener Anführer erschossen. Seine Gemeinde riegelte sich zum Schutz selbst ab. Sie macht eine bewaffnete Gruppe verantwortlich. Welche, ist ungeklärt [2]. Am Fluss San Juan bekämpfen sich ELN und Clan del Golfo. Im August und September saßen dort Hunderte Familien fest, nachdem ein Erdbeben auch noch Häuser zerstört hatte [7]. Anfang Dezember warf eine Drohne in Nóvita Sprengsätze nahe der Polizeiwache ab. Die Polizei vermutet die ELN [8]. Von Januar bis November saßen im Chocó mehr Menschen fest als in jeder anderen Provinz [3].",
+  "stand_datum": "2026-12-17",
+  "ausblick": "Die sechs Beschuldigten müssen nun gestehen oder bestreiten. Wer bestreitet, dem drohen bei einem Urteil bis zu 20 Jahre Haft [1]. Im März 2027 gibt die Sonderjustiz ihren Hauptsitz auf, weil ihr Geld gekürzt wurde. Sie bittet die Regierung, den Schutz bedrohter Opfer zu übernehmen [6]. Die UN-Mission bleibt bis Ende Oktober 2027 [5], prüft die Zusagen an ethnische Gemeinden laut WOLA aber nicht mehr [4]. Besser würde es, wenn Familien wieder frei fischen und ernten können. Schlechter würde es, wenn weitere Dörfer abgeriegelt werden oder Opfer ihren Schutz verlieren.",
+  "umstritten": "Die Regierung meldet bei knapp der Hälfte der Zusagen an ethnische Gemeinden Fortschritte. Das Kroc-Institut hält nur einen kleinen Teil für voll erfüllt. Beide messen verschieden [4]. Ein Forum vor Ort zählte im Chocó laut taz schon bis August mehr Eingeschlossene als die Ombudsstelle bis November [3][11].",
+  "blickwinkel": [
+   {
+    "wer": "Acadesan, Rat von 72 schwarzen Gemeinden am San Juan",
+    "sicht": "Der Rat sieht seine Dörfer zwischen zwei bewaffneten Gruppen und den Folgen des Erdbebens. Er befürchtet, dass Familien in den amtlichen Schadenslisten fehlen, und verlangt vom Staat Gemeinschaftshäuser für alle, die nicht zurückkönnen.",
+    "q": [
+     7
+    ]
+   },
+   {
+    "wer": "Indigene Gemeinde in El Carmen de Atrato",
+    "sicht": "Nach dem Mord an ihrem Anführer berichtet die Gemeinde, dass mehrere ihrer Leute von verschiedenen bewaffneten Gruppen bedroht werden. Sie verlangt Schutz für alle Familien, Hilfe während der Einschließung und Ermittlungen, die die Täter benennen.",
+    "q": [
+     2
+    ]
+   },
+   {
+    "wer": "Kolumbiens Regierung",
+    "sicht": "Sie sagt, Frieden ohne Sicherheit und Gerechtigkeit ende in Straflosigkeit, und verweist darauf, dass bewaffnete Gruppen heute mehr Mitglieder haben als 2016. Die Landreform aus dem Abkommen will sie allein verantworten. Auf ihren Wunsch prüft die UN-Mission diesen Teil nicht mehr.",
+    "q": [
+     5
+    ]
+   },
+   {
+    "wer": "WOLA, Menschenrechtsorganisation in Washington",
+    "sicht": "WOLA wirft der Regierung vor, den Schutz der Gemeinden abzubauen. Sie wolle deren eigene Wachen einschränken und setze starre Fristen. Damit werde das Recht der Bewohner, bei Vorhaben auf ihrem Land mitzureden, zur Formsache.",
+    "q": [
+     4
+    ]
+   }
+  ],
+  "groesse": [
+   {
+    "worte": "Auf jeden Menschen, der in Kolumbien bei einer Massenvertreibung fliehen musste, kommen rund drei, die ihren Ort nicht verlassen konnten.",
+    "beleg": {
+     "zahl": "95.497 Eingeschlossene und 31.208 massenhaft Vertriebene",
+     "bezug": "95.497 geteilt durch 31.208 = 3,06; Zahlen der Ombudsstelle für das ganze Land, Januar bis November 2026. Bei den Einschließungen liegt der Chocó mit mehr als 17.150 Menschen vorn",
+     "stand": "2026-11-30",
+     "q": [
+      3
+     ]
+    }
+   },
+   {
+    "worte": "Von sieben Zusagen an ethnische Gemeinden im Friedensabkommen war nach neun Jahren eine ganz erfüllt.",
+    "beleg": {
+     "zahl": "14 Prozent der Bestimmungen voll umgesetzt",
+     "bezug": "14 Prozent entsprechen etwa einem Siebtel; Messung des Kroc-Instituts (USA), zitiert von WOLA",
+     "stand": "2025-11-30",
+     "q": [
+      4
+     ]
+    }
+   },
+   {
+    "worte": "Dem Gericht für die Kriegstaten fehlt im kommenden Jahr etwa jeder fünfte Peso, den es eingeplant hatte.",
+    "beleg": {
+     "zahl": "651.803 Millionen Pesos bewilligt, rund 170.000 Millionen weniger als geplant",
+     "bezug": "170.000 geteilt durch (651.803 + 170.000) = 20,7 Prozent",
+     "stand": "2026-11-05",
+     "q": [
+      6
+     ]
+    }
+   }
+  ],
+  "warum": {
+   "text": "Auf Deutsch kommt die Küste vor allem dann vor, wenn es einen Anlass gibt. Nach dem Erdbeben im August 2026 berichteten taz und amerika21 auch darüber, dass Bewaffnete Orte absperren. Zum zehnten Jahrestag des Friedensabkommens im November ging es in den Beiträgen, die wir fanden, eher um das ganze Land und andere Regionen. Auch der Kolumbien-Antrag von Union und SPD nennt weder den Pazifik noch den Chocó [9]. Dazu kommt die Art der Gewalt. Wer eingeschlossen ist, erscheint an keiner Grenze und in keinem Lager. Viele Orte liegen an Flüssen und sind für Reporter und Helfer schwer zu erreichen.",
+   "gruende": [
+    "anlass",
+    "zugang"
+   ],
+   "art": "einschätzung"
+  },
+  "deutschland": {
+   "text": "Union und SPD wollen laut ihrem Bundestagsantrag die Sonderjustiz weiter unterstützen und zugleich enger mit Kolumbiens Polizei und Armee zusammenarbeiten [9]. Zehn deutsche Organisationen werfen der Bundesregierung vor, sich aus der Friedensförderung zurückziehen zu wollen. Die Projekte sollen demnach bis 2028 enden [10]."
+  },
+  "deutsch_lesen": [
+   {
+    "medium": "taz",
+    "titel": "Nach Erdbeben in Kolumbien: „Sie werden die Situation ausnutzen“",
+    "datum": "2026-08-12",
+    "url": "https://taz.de/Nach-Erdbeben-in-Kolumbien/!6203613/"
+   },
+   {
+    "medium": "amerika21",
+    "titel": "Kolumbien: Erdbeben verschärft strukturelle Verarmung im Pazifik",
+    "datum": "2026-08-20",
+    "url": "https://amerika21.de/2026/08/289691/choco-erdbeben-ungleichheit"
+   }
+  ],
+  "echo": {
+   "bundestag": {
+    "n": 56,
+    "titel": "„Kolumbien“"
+   },
+   "wiki": {
+    "n": 1916,
+    "titel": "Bewaffneter Konflikt in Kolumbien"
+   }
+  },
+  "quellen": [
+   {
+    "n": 1,
+    "titel": "JEP imputó a Pablo Catatumbo y a otros cinco exfarc por crímenes contra comunidades indígenas y afro",
+    "hrsg": "Blu Radio",
+    "datum": "2026-12-17",
+    "url": "https://www.bluradio.com/judicial/jep-imputo-a-pablo-catatumbo-y-a-otros-cinco-exfarc-por-crimenes-contra-comunidades-indigenas-y-afro-rg10",
+    "typ": "medien",
+    "kontext": "Kolumbianischer Radiosender, fasst die Entscheidung der Sonderjustiz zusammen"
+   },
+   {
+    "n": 2,
+    "titel": "Asesinaron a líder indígena en El Carmen de Atrato, Chocó; comunidad se confinó y exige protección urgente",
+    "hrsg": "La FM",
+    "datum": "2026-12-16",
+    "url": "https://www.lafm.com.co/orden-publico/asesinato-lider-social-choco-confinamiento-comunidad-indigenas-420474",
+    "typ": "medien",
+    "kontext": "Radiosender, stützt sich auf eine Mitteilung der indigenen Gemeinde und örtliche Behörden"
+   },
+   {
+    "n": 3,
+    "titel": "Desplazamiento forzado en Colombia: Cauca supera las 7.850 víctimas y Chocó lidera los confinamientos en 2026",
+    "hrsg": "Infobae",
+    "datum": "2026-12-22",
+    "url": "https://www.infobae.com/colombia/2026/12/22/desplazamiento-forzado-en-colombia-cauca-supera-las-7850-victimas-y-choco-lidera-los-confinamientos-en-2026/",
+    "typ": "medien",
+    "kontext": "Nachrichtenportal mit Zahlen der staatlichen Ombudsstelle; entlegene Fälle können fehlen"
+   },
+   {
+    "n": 4,
+    "titel": "El Capítulo Étnico del Acuerdo de Paz de 2016 en Colombia, diez años después",
+    "hrsg": "Washington Office on Latin America (WOLA)",
+    "datum": "2026-11-24",
+    "url": "https://www.wola.org/es/analysis/capitulo-etnico-acuerdo-paz-diez-anos/",
+    "typ": "ngo",
+    "kontext": "Analyse einer US-Organisation, die mit schwarzen und indigenen Verbänden zusammenarbeitet"
+   },
+   {
+    "n": 5,
+    "titel": "Security Council Renews United Nations Colombia Mission, as Resolution 2833 (2026) Narrows Mandate to Security",
+    "hrsg": "Vereinte Nationen",
+    "datum": "2026-10-30",
+    "url": "https://press.un.org/en/2026/sc16495.doc.htm",
+    "typ": "un",
+    "kontext": "Sitzungsbericht der UN-Pressestelle mit den Reden Kolumbiens und der Ratsmitglieder"
+   },
+   {
+    "n": 6,
+    "titel": "JEP reduce protección a víctimas, sedes y contratos por Presupuesto",
+    "hrsg": "La Silla Vacía",
+    "datum": "2026-11-05",
+    "url": "https://www.lasillavacia.com/en-vivo/jep-reduce-proteccion-a-victimas-sedes-y-contratos-por-presupuesto/",
+    "typ": "medien",
+    "kontext": "Unabhängiges Politikportal aus Bogotá, gibt den Sparplan des Gerichtspräsidenten wieder"
+   },
+   {
+    "n": 7,
+    "titel": "Triple emergencia en Chocó colombiano: ataques con drones, desplazamiento y ecos del terremoto golpean a cerca de 3000 personas",
+    "hrsg": "Mongabay Latam",
+    "datum": "2026-09-28",
+    "url": "https://es.mongabay.com/2026/09/triple-emergencia-choco-colombiano-ataques-drones-desplazamiento-terremoto/",
+    "typ": "medien",
+    "kontext": "Umweltredaktion, spricht ausführlich mit dem betroffenen Gemeinderat Acadesan"
+   },
+   {
+    "n": 8,
+    "titel": "Nuevo ataque con drones contra una estación de Policía en el Chocó: esta vez fue en Novita",
+    "hrsg": "La FM",
+    "datum": "2026-12-09",
+    "url": "https://www.lafm.com.co/orden-publico/ataque-drones-choco-policia-novita-eln-419647",
+    "typ": "medien",
+    "kontext": "Radiosender, gibt eine erste Mitteilung der Polizei im Chocó wieder; die Täterschaft ist nicht bestätigt"
+   },
+   {
+    "n": 9,
+    "titel": "Zehn Jahre Friedensabkommen in Kolumbien, Antrag der Fraktionen CDU/CSU und SPD (Drucksache 21/9864)",
+    "hrsg": "Deutscher Bundestag",
+    "datum": "2026-12-15",
+    "url": "https://dserver.bundestag.de/btd/21/098/2109864.pdf",
+    "typ": "staat",
+    "kontext": "Politischer Antrag der Regierungsfraktionen, gibt deren Ziele und Sicht wieder"
+   },
+   {
+    "n": 10,
+    "titel": "Zum 10. Jahrestag des Friedensabkommens von 2016 in Kolumbien",
+    "hrsg": "Pressenza",
+    "datum": "2026-11-29",
+    "url": "https://www.pressenza.com/de/2026/11/zum-10-jahrestag-des-friedensabkommens-von-2016-in-kolumbien/",
+    "typ": "ngo",
+    "kontext": "Gemeinsame Erklärung deutscher Organisationen, die selbst Friedensarbeit in Kolumbien fördern"
+   },
+   {
+    "n": 11,
+    "titel": "Nach Erdbeben in Kolumbien: „Sie werden die Situation ausnutzen“",
+    "hrsg": "taz",
+    "datum": "2026-08-12",
+    "url": "https://taz.de/Nach-Erdbeben-in-Kolumbien/!6203613/",
+    "typ": "medien",
+    "kontext": "Deutsche Tageszeitung. Interview mit einer Menschenrechtlerin aus Kolumbien; sie gibt die Zählung eines Forums aus dem Chocó wieder."
+   },
+   {
+    "n": 12,
+    "titel": "‘On the same page’: Hegseth hails US ties with Colombia’s de la Espriella",
+    "hrsg": "Al Jazeera",
+    "datum": "2026-11-19",
+    "url": "https://www.aljazeera.com/news/2026/11/19/on-the-same-page-hegseth-hails-us-ties-with-colombias-de-la-espriella",
+    "typ": "medien",
+    "kontext": "Nachrichtensender aus Katar, den der Staat dort bezahlt. Der Bericht zitiert den amerikanischen Verteidigungsminister und einen Fachmann aus Kolumbien."
+   }
+  ],
+  "opfer": null,
+  "narrative": [
+   {
+    "k": "staat",
+    "konflikt": {
+     "text": "Die Regierung sagt, zum Frieden gehörten Sicherheit und Gerechtigkeit.",
+     "q": [
+      4,
+      5
+     ]
+    },
+    "ziele": {
+     "text": "Sie will die Landreform selbst umsetzen, ohne Prüfung durch die Vereinten Nationen.",
+     "q": [
+      4,
+      5
+     ]
+    },
+    "gegner": {
+     "text": "Sie sagt, Täter dürften nicht ohne Strafe davonkommen.",
+     "q": [
+      4,
+      5
+     ]
+    },
+    "unterstuetzer": [
+     {
+      "wer": "Vereinigte Staaten (USA)",
+      "konflikt": null,
+      "ziele": {
+       "text": "Der US-Minister sagt, beide Länder seien sich im Kampf gegen Banden und Drogen einig.",
+       "q": [
+        12
+       ]
+      },
+      "gegner": null
+     }
+    ]
+   },
+   {
+    "k": "rebellen",
+    "konflikt": null,
+    "ziele": null,
+    "gegner": null,
+    "unterstuetzer": []
+   },
+   {
+    "k": "bande",
+    "konflikt": null,
+    "ziele": null,
+    "gegner": null,
+    "unterstuetzer": []
+   }
+  ],
+  "befunde": [
+   {
+    "zu": "Kolumbiens Regierung",
+    "text": "Bewaffnete Gruppen sind seit 2022 stark gewachsen. Fachleute sagen: Die Regierung streicht Geld und Schutz, die der Frieden braucht.",
+    "q": [
+     4,
+     6
+    ]
+   },
+   {
+    "zu": "Menschen in den Dörfern",
+    "text": "Auch eine staatliche Ombudsstelle meldet Kämpfe, Drohnen und eingeschlossene Dörfer. Im Dezember 2026 wurde wieder ein indigener Anführer getötet.",
+    "q": [
+     2,
+     7
+    ]
+   }
+  ],
+  "stimmen": [
+   {
+    "wer": "Menschen in den Dörfern",
+    "text": "Sie sagen: Der Staat schützt sie zu wenig. Sie wissen selbst am besten, welcher Schutz bei ihnen hilft.",
+    "q": [
+     2,
+     7
+    ]
+   }
+  ],
+  "eckdaten": {
+   "beginn": {
+    "text": "2016",
+    "hinweis": "Neue Gewalt nach dem Friedensvertrag",
+    "q": [
+     1,
+     4
+    ]
+   },
+   "rechte": [
+    {
+     "text": "Indigene und schwarze Gemeinden sind besonders bedroht. Früheren Kommandeuren werden Kriegsverbrechen vorgeworfen.",
+     "q": [
+      1
+     ]
+    },
+    {
+     "text": "Landesweit waren 2026 mehr als 95.000 Menschen in ihren Dörfern eingeschlossen.",
+     "q": [
+      3
+     ]
+    }
+   ],
+   "zivil": {
+    "text": "rund 650",
+    "von": 654,
+    "bis": null,
+    "hinweis": "",
+    "q": [
+     "U"
+    ]
+   },
+   "soldaten": {
+    "text": "rund 390",
+    "von": 390,
+    "bis": null,
+    "hinweis": "",
+    "q": [
+     "U"
+    ]
+   },
+   "unklar": {
+    "text": "rund 130",
+    "von": 125,
+    "bis": null,
+    "hinweis": "",
+    "q": [
+     "U"
+    ]
+   },
+   "gezaehlt": {
+    "ab": "November 2016",
+    "bis": "November 2026",
+    "gebiet": "Chocó, Valle del Cauca, Cauca und Nariño",
+    "gesamt": [
+     1089,
+     1314
+    ]
+   },
+   "anmerkung": "",
+   "quellen": {
+    "U": {
+     "hrsg": "UCDP, Universität Uppsala",
+     "titel": "Georeferenced Event Dataset 26.1 und Monatsdaten bis November 2026 (CC BY 4.0), eigene Auswertung",
+     "datum": "2026-11",
+     "url": "https://ucdp.uu.se/downloads/",
+     "kontext": "Forschungsprogramm in Schweden, das seit Jahrzehnten Kriegstote zählt."
+    }
+   },
+   "stand": "2026-12-23"
+  },
+  "zuletzt": [
+   {
+    "d": "2026-12-16",
+    "ort": [
+     "El Carmen de Atrato",
+     517.1,
+     454.1
+    ],
+    "q": [
+     {
+      "h": "La FM",
+      "d": "2026-12-16",
+      "k": "Radiosender, stützt sich auf eine Mitteilung der indigenen Gemeinde und örtliche Behörden",
+      "u": "https://www.lafm.com.co/orden-publico/asesinato-lider-social-choco-confinamiento-comunidad-indigenas-420474"
+     }
+    ],
+    "satz": "Im Chocó wird der indigene Anführer Roberto Tequia Rivera erschossen. Seine Gemeinde riegelt sich zum Schutz ab.",
+    "mehr": "Bewaffnete hatten ihn auf der Straße abgefangen. Die Gemeinde verlangt Schutz und eine Untersuchung.",
+    "offen": "Welche Gruppe es war. Der Bürgermeister sagt, dass in der Gegend die ELN und der Clan del Golfo aktiv sind."
+   },
+   {
+    "d": "2026-12-17",
+    "ort": [
+     "Buenaventura",
+     511.5,
+     469.2
+    ],
+    "q": [
+     {
+      "h": "Blu Radio",
+      "d": "2026-12-17",
+      "k": "Kolumbianischer Radiosender, fasst die Entscheidung der Sonderjustiz zusammen",
+      "u": "https://www.bluradio.com/judicial/jep-imputo-a-pablo-catatumbo-y-a-otros-cinco-exfarc-por-crimenes-contra-comunidades-indigenas-y-afro-rg10"
+     }
+    ],
+    "st": 5,
+    "satz": "Ein Sondergericht wirft sechs früheren FARC-Kommandeuren Verbrechen an indigenen und schwarzen Gemeinden vor.",
+    "mehr": "Es geht um Taten von 1996 bis 2016. Geben die sechs sie zu, folgt eine Anhörung statt langer Haft. Sonst drohen bis zu 20 Jahre.",
+    "offen": "Ob sie die Taten zugeben. Sie müssen schriftlich antworten."
+   }
+  ],
+  "alt": "Pazifikküste und Friedensabkommen",
+  "vl": "Kolumbien",
+  "vo": "Pazifikküste und Friedensabkommen"
+ },
+ "karte": {
+  "id": "kolumbien-pazifik",
+  "name": {
+   "$": "/text/name"
+  },
+  "land": {
+   "$": "/text/land"
+  },
+  "region": {
+   "$": "/text/region"
+  },
+  "art": {
+   "$": "/text/art"
+  },
+  "art2": {
+   "$": "/text/art2"
+  },
+  "kurz": {
+   "$": "/text/kurz"
+  },
+  "stand_datum": {
+   "$": "/text/stand_datum"
+  },
+  "beginn_jahr": {
+   "$": "/text/beginn_jahr"
+  },
+  "x": 512.4,
+  "y": 463.8,
+  "bekannt": false,
+  "krise": "krieg",
+  "karte": {
+   "wer": "Rebellen VS Banden VS Staat",
+   "seit": {
+    "$": "/text/eckdaten/beginn/text"
+   },
+   "warum": "2016 schloss der Staat Frieden mit der FARC und versprach den Dörfern Schutz. Vieles davon blieb aus. Andere bewaffnete Gruppen rückten nach und kämpfen um Gebiet und Einnahmen.",
+   "tote": "Belegt: rund 650 Zivilisten, rund 390 Kämpfer.",
+   "folgen": "Landesweit waren 2026 rund 95.000 Menschen in ihren Orten eingeschlossen."
+  },
+  "folgen": [],
+  "neu": "2026-12-22",
+  "sb": 27,
+  "nz": {
+   "d": "2026-12-17",
+   "k": "Sechs Ex-Kommandeure beschuldigt",
+   "o": "Kolumbien, Pazifik"
+  },
+  "alt": {
+   "$": "/text/alt"
+  },
+  "vl": {
+   "$": "/text/vl"
+  },
+  "vo": {
+   "$": "/text/vo"
+  }
+ },
+ "teilen": {
+  "id": "kolumbien-pazifik",
+  "name": {
+   "$": "/text/name"
+  },
+  "land": {
+   "$": "/text/land"
+  },
+  "stand": {
+   "$": "/text/stand_datum"
+  },
+  "x": 512.4,
+  "y": 463.8,
+  "seit": {
+   "$": "/text/eckdaten/beginn/text"
+  },
+  "wer": {
+   "$": "/karte/karte/wer"
+  },
+  "warum": {
+   "$": "/karte/karte/warum"
+  },
+  "worum": {
+   "$": "/text/verlauf/worum"
+  },
+  "q": [
+   "Mongabay Latam",
+   "Blu Radio",
+   "Washington Office on Latin America"
+  ],
+  "st": [
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/0/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/0/satz"
+    },
+    "q": [
+     "Blu Radio"
+    ],
+    "f": null,
+    "p": [
+     [
+      505.4,
+      487.2
+     ],
+     [
+      508.9,
+      446.6
+     ],
+     [
+      512.4,
+      442.4
+     ],
+     [
+      512.4,
+      453.6
+     ],
+     [
+      512.4,
+      479.5
+     ],
+     [
+      513.1,
+      437.5
+     ],
+     [
+      514.5,
+      472.5
+     ],
+     [
+      515.2,
+      477.4
+     ],
+     [
+      515.9,
+      473.2
+     ],
+     [
+      517.3,
+      478.1
+     ]
+    ]
+   },
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/1/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/1/satz"
+    },
+    "q": [
+     "Blu Radio",
+     "Washington Office on Latin America"
+    ],
+    "f": null,
+    "p": [
+     [
+      502.6,
+      484.4
+     ],
+     [
+      505.4,
+      487.2
+     ],
+     [
+      508.2,
+      480.2
+     ],
+     [
+      509.6,
+      489.3
+     ],
+     [
+      511.7,
+      469
+     ],
+     [
+      511.7,
+      483
+     ],
+     [
+      512.4,
+      443.1
+     ],
+     [
+      512.4,
+      453.6
+     ],
+     [
+      514.5,
+      454.3
+     ],
+     [
+      514.5,
+      467.6
+     ],
+     [
+      514.5,
+      476.7
+     ],
+     [
+      515.2,
+      475.3
+     ],
+     [
+      517.3,
+      461.3
+     ]
+    ]
+   },
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/2/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/2/satz"
+    },
+    "q": [
+     "Washington Office on Latin America",
+     "Mongabay Latam"
+    ],
+    "f": {
+     "d": "kolumbien-pazifik/2/0",
+     "cap": "Tumaco, März 2007: Häuser am Wasser, aus der Luft gesehen.",
+     "von": "US Government official, work product",
+     "liz": "gemeinfrei",
+     "a": 1
+    },
+    "p": [
+     [
+      505.4,
+      483.7
+     ],
+     [
+      508.2,
+      477.4
+     ],
+     [
+      508.2,
+      480.2
+     ],
+     [
+      508.9,
+      494.2
+     ],
+     [
+      509.6,
+      481.6
+     ],
+     [
+      511,
+      455.7
+     ],
+     [
+      511,
+      461.3
+     ],
+     [
+      511,
+      479.5
+     ],
+     [
+      511,
+      482.3
+     ],
+     [
+      511.7,
+      456.4
+     ],
+     [
+      511.7,
+      466.2
+     ],
+     [
+      511.7,
+      469
+     ],
+     [
+      512.4,
+      453.6
+     ],
+     [
+      512.4,
+      476.7
+     ],
+     [
+      512.4,
+      479.5
+     ],
+     [
+      512.4,
+      481.6
+     ],
+     [
+      513.1,
+      476
+     ],
+     [
+      513.1,
+      476.7
+     ],
+     [
+      513.1,
+      477.4
+     ],
+     [
+      513.1,
+      478.1
+     ],
+     [
+      513.8,
+      453.6
+     ],
+     [
+      513.8,
+      459.9
+     ],
+     [
+      513.8,
+      479.5
+     ],
+     [
+      514.5,
+      461.3
+     ],
+     [
+      514.5,
+      476.7
+     ],
+     [
+      514.5,
+      477.4
+     ],
+     [
+      515.2,
+      456.4
+     ],
+     [
+      515.9,
+      463.4
+     ],
+     [
+      515.9,
+      473.9
+     ],
+     [
+      515.9,
+      476
+     ]
+    ]
+   },
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/3/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/3/satz"
+    },
+    "q": [
+     "UCDP"
+    ],
+    "f": null,
+    "p": [
+     [
+      502.6,
+      484.4
+     ],
+     [
+      504,
+      483.7
+     ],
+     [
+      504.7,
+      489.3
+     ],
+     [
+      505.4,
+      483.7
+     ],
+     [
+      506.1,
+      478.8
+     ],
+     [
+      506.1,
+      479.5
+     ],
+     [
+      507.5,
+      477.4
+     ],
+     [
+      508.2,
+      477.4
+     ],
+     [
+      508.2,
+      485.8
+     ],
+     [
+      508.2,
+      487.2
+     ],
+     [
+      508.9,
+      486.5
+     ],
+     [
+      509.6,
+      445.9
+     ],
+     [
+      509.6,
+      479.5
+     ],
+     [
+      509.6,
+      481.6
+     ],
+     [
+      510.3,
+      451.5
+     ],
+     [
+      510.3,
+      479.5
+     ],
+     [
+      510.3,
+      480.2
+     ],
+     [
+      510.3,
+      482.3
+     ],
+     [
+      510.3,
+      484.4
+     ],
+     [
+      511,
+      482.3
+     ],
+     [
+      511,
+      484.4
+     ],
+     [
+      511.7,
+      469
+     ],
+     [
+      511.7,
+      483
+     ],
+     [
+      512.4,
+      443.1
+     ],
+     [
+      512.4,
+      476.7
+     ],
+     [
+      512.4,
+      478.1
+     ],
+     [
+      512.4,
+      480.2
+     ],
+     [
+      512.4,
+      482.3
+     ],
+     [
+      513.1,
+      445.9
+     ],
+     [
+      513.1,
+      471.1
+     ],
+     [
+      513.1,
+      476
+     ],
+     [
+      513.1,
+      476.7
+     ],
+     [
+      513.1,
+      477.4
+     ],
+     [
+      513.1,
+      478.1
+     ],
+     [
+      513.8,
+      455.7
+     ],
+     [
+      513.8,
+      462
+     ],
+     [
+      513.8,
+      473.9
+     ],
+     [
+      513.8,
+      474.6
+     ],
+     [
+      513.8,
+      476.7
+     ],
+     [
+      513.8,
+      477.4
+     ],
+     [
+      513.8,
+      478.1
+     ],
+     [
+      513.8,
+      478.8
+     ],
+     [
+      514.5,
+      457.1
+     ],
+     [
+      514.5,
+      458.5
+     ],
+     [
+      514.5,
+      464.1
+     ],
+     [
+      514.5,
+      476
+     ],
+     [
+      514.5,
+      476.7
+     ],
+     [
+      514.5,
+      477.4
+     ],
+     [
+      514.5,
+      478.8
+     ],
+     [
+      514.5,
+      479.5
+     ],
+     [
+      514.5,
+      481.6
+     ],
+     [
+      515.2,
+      459.2
+     ],
+     [
+      515.2,
+      469.7
+     ],
+     [
+      515.2,
+      475.3
+     ],
+     [
+      515.2,
+      476
+     ],
+     [
+      515.2,
+      476.7
+     ],
+     [
+      515.2,
+      477.4
+     ],
+     [
+      515.2,
+      490
+     ],
+     [
+      515.9,
+      467.6
+     ],
+     [
+      515.9,
+      469
+     ],
+     [
+      515.9,
+      473.2
+     ],
+     [
+      515.9,
+      473.9
+     ],
+     [
+      515.9,
+      474.6
+     ],
+     [
+      515.9,
+      476
+     ],
+     [
+      516.6,
+      477.4
+     ],
+     [
+      516.6,
+      478.1
+     ],
+     [
+      516.6,
+      478.8
+     ],
+     [
+      517.3,
+      479.5
+     ],
+     [
+      520.1,
+      467.6
+     ],
+     [
+      528.5,
+      462.7
+     ]
+    ]
+   },
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/4/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/4/satz"
+    },
+    "q": [
+     "Mongabay Latam"
+    ],
+    "f": {
+     "d": "kolumbien-pazifik/4/0",
+     "cap": "Tumaco, 23. Januar 2026: Flüsse und Wald an der Küste aus der Luft.",
+     "von": "REPÚBLICA DE COLOMBIA",
+     "liz": "gemeinfrei",
+     "a": 0
+    },
+    "p": [
+     [
+      504.7,
+      489.3
+     ],
+     [
+      506.1,
+      489.3
+     ],
+     [
+      507.5,
+      492.1
+     ],
+     [
+      508.2,
+      485.8
+     ],
+     [
+      508.9,
+      485.8
+     ],
+     [
+      509.6,
+      483.7
+     ],
+     [
+      510.3,
+      451.5
+     ],
+     [
+      510.3,
+      479.5
+     ],
+     [
+      511,
+      479.5
+     ],
+     [
+      511.7,
+      469
+     ],
+     [
+      511.7,
+      483
+     ],
+     [
+      512.4,
+      476.7
+     ],
+     [
+      512.4,
+      478.1
+     ],
+     [
+      512.4,
+      479.5
+     ],
+     [
+      513.1,
+      476
+     ],
+     [
+      513.1,
+      479.5
+     ],
+     [
+      513.8,
+      474.6
+     ],
+     [
+      513.8,
+      478.8
+     ],
+     [
+      514.5,
+      476
+     ],
+     [
+      515.2,
+      475.3
+     ],
+     [
+      515.9,
+      463.4
+     ],
+     [
+      515.9,
+      473.2
+     ],
+     [
+      515.9,
+      473.9
+     ],
+     [
+      516.6,
+      461.3
+     ],
+     [
+      516.6,
+      467.6
+     ],
+     [
+      517.3,
+      463.4
+     ],
+     [
+      517.3,
+      470.4
+     ],
+     [
+      517.3,
+      478.1
+     ],
+     [
+      518,
+      462.7
+     ],
+     [
+      518,
+      463.4
+     ],
+     [
+      518,
+      464.1
+     ]
+    ]
+   },
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/5/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/5/satz"
+    },
+    "q": [
+     "Blu Radio",
+     "La FM",
+     "Mongabay Latam"
+    ],
+    "f": null,
+    "p": [
+     [
+      504.7,
+      489.3
+     ],
+     [
+      506.1,
+      489.3
+     ],
+     [
+      507.5,
+      492.1
+     ],
+     [
+      508.2,
+      485.8
+     ],
+     [
+      508.9,
+      485.8
+     ],
+     [
+      509.6,
+      483.7
+     ],
+     [
+      510.3,
+      451.5
+     ],
+     [
+      510.3,
+      479.5
+     ],
+     [
+      511,
+      479.5
+     ],
+     [
+      511.7,
+      469
+     ],
+     [
+      511.7,
+      483
+     ],
+     [
+      512.4,
+      476.7
+     ],
+     [
+      512.4,
+      478.1
+     ],
+     [
+      512.4,
+      479.5
+     ],
+     [
+      513.1,
+      476
+     ],
+     [
+      513.1,
+      479.5
+     ],
+     [
+      513.8,
+      474.6
+     ],
+     [
+      513.8,
+      478.8
+     ],
+     [
+      514.5,
+      476
+     ],
+     [
+      515.2,
+      475.3
+     ],
+     [
+      515.9,
+      463.4
+     ],
+     [
+      515.9,
+      473.2
+     ],
+     [
+      515.9,
+      473.9
+     ],
+     [
+      516.6,
+      461.3
+     ],
+     [
+      516.6,
+      467.6
+     ],
+     [
+      517.3,
+      463.4
+     ],
+     [
+      517.3,
+      470.4
+     ],
+     [
+      517.3,
+      478.1
+     ],
+     [
+      518,
+      462.7
+     ],
+     [
+      518,
+      463.4
+     ],
+     [
+      518,
+      464.1
+     ]
+    ]
+   },
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/6/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/6/satz"
+    },
+    "q": [
+     "La FM"
+    ],
+    "f": null,
+    "p": [
+     [
+      504.7,
+      489.3
+     ],
+     [
+      506.1,
+      489.3
+     ],
+     [
+      507.5,
+      492.1
+     ],
+     [
+      508.2,
+      485.8
+     ],
+     [
+      508.9,
+      485.8
+     ],
+     [
+      509.6,
+      483.7
+     ],
+     [
+      510.3,
+      451.5
+     ],
+     [
+      510.3,
+      479.5
+     ],
+     [
+      511,
+      479.5
+     ],
+     [
+      511.7,
+      469
+     ],
+     [
+      511.7,
+      483
+     ],
+     [
+      512.4,
+      476.7
+     ],
+     [
+      512.4,
+      478.1
+     ],
+     [
+      512.4,
+      479.5
+     ],
+     [
+      513.1,
+      476
+     ],
+     [
+      513.1,
+      479.5
+     ],
+     [
+      513.8,
+      474.6
+     ],
+     [
+      513.8,
+      478.8
+     ],
+     [
+      514.5,
+      476
+     ],
+     [
+      515.2,
+      475.3
+     ],
+     [
+      515.9,
+      463.4
+     ],
+     [
+      515.9,
+      473.2
+     ],
+     [
+      515.9,
+      473.9
+     ],
+     [
+      516.6,
+      461.3
+     ],
+     [
+      516.6,
+      467.6
+     ],
+     [
+      517.3,
+      463.4
+     ],
+     [
+      517.3,
+      470.4
+     ],
+     [
+      517.3,
+      478.1
+     ],
+     [
+      518,
+      462.7
+     ],
+     [
+      518,
+      463.4
+     ],
+     [
+      518,
+      464.1
+     ]
+    ]
+   }
+  ],
+  "tote": [
+   {
+    "k": "Zivilisten",
+    "t": {
+     "$": "/text/eckdaten/zivil/text"
+    },
+    "h": ""
+   },
+   {
+    "k": "Soldaten und Kämpfer",
+    "t": {
+     "$": "/text/eckdaten/soldaten/text"
+    },
+    "h": ""
+   },
+   {
+    "k": "Nicht zuzuordnen",
+    "t": {
+     "$": "/text/eckdaten/unklar/text"
+    },
+    "h": ""
+   }
+  ],
+  "totq": [
+   "UCDP"
+  ],
+  "zeitraum": "November 2016 bis November 2026, Chocó, Valle del Cauca, Cauca und Nariño",
+  "anm": "",
+  "totst": {
+   "$": "/text/eckdaten/stand"
+  },
+  "narr": [
+   {
+    "n": {
+     "$": "/text/verlauf/gruppen/2/name"
+    },
+    "t": {
+     "$": "/text/narrative/0/konflikt/text"
+    },
+    "q": [
+     "Washington Office on Latin America",
+     "Vereinte Nationen"
+    ]
+   }
+  ],
+  "n": [
+   [
+    "Cartagena",
+    523.1,
+    420.5
+   ],
+   [
+    "Buenaventura",
+    511.5,
+    469.2
+   ],
+   [
+    "Istmina",
+    513.8,
+    459.6
+   ],
+   [
+    "Quibdó",
+    514.2,
+    455.7
+   ]
+  ],
+  "alt": {
+   "$": "/text/alt"
+  },
+  "vl": {
+   "$": "/text/vl"
+  },
+  "vo": {
+   "$": "/text/vo"
+  }
+ },
+ "suche": {
+  "g": [
+   "Rebellen",
+   "Bewaffnete Bande",
+   "Kolumbiens Regierung"
+  ],
+  "w": "Acadesan Antrieb Atrato Bande Beiträgen Beschuldigten Bestimmungen Bundestagsantrag Carmen Chocó Clan Ecuador Eingeschlossene Einschließung Einschließungen Erdbebens FARC FARC-Kommandeure Flüssen Formsache Forum Friedensabkommens Friedensförderung Fristen Geburt Gemeinde Gemeinschaftshäuser Golfo Guerilla Hauptsitz Indigene Juan Kapitel Kolumbien-Antrag Kolumbiens Kommandeuren Kriegstaten Kroc-Institut Kroc-Instituts Künftig Landreform Massenvertreibung Messung Mitsprache Mord Nóvita Ombudsstelle Panama Pazifikküste Peso Pesos Polizeiwache Programme Projekten Rebellenführer Rebellenführern Rohstoffen Schadenslisten Schwarze Siebtel Sondergericht Sonderjustiz Sprengsätze Strafe Straflosigkeit Transportflugzeug US-Minister Verbotene Vorhaben WOLA Wachen Washington Zehn"
+ }
+}

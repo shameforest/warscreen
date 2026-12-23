@@ -1,0 +1,1231 @@
+{
+ "id": "pakistan-tirah",
+ "text": {
+  "id": "pakistan-tirah",
+  "name": "Pakistan, Tirah-Tal",
+  "land": "Pakistan",
+  "region": "Zentral- und Südasien",
+  "lat": 33.75,
+  "lon": 70.9,
+  "alltag_land": "Pakistan",
+  "art": "zuflucht",
+  "art2": "krieg",
+  "kurz": "Tausende Familien verließen ab Januar 2026 das Tirah-Tal in Nordwestpakistan, weil ein Militäreinsatz erwartet wurde. Auf eine sichere Rückkehr warten sie bis heute.",
+  "beginn_jahr": 2026,
+  "dauer_worte": "Versprochen waren zwei Monate, inzwischen ist es fast ein Jahr",
+  "reichweite": "ort",
+  "verlauf": {
+   "wo": "Ein Tal im Nordwesten von Pakistan, nahe der Grenze zu Afghanistan.",
+   "worum": "Tausende Familien haben ihr Tal verlassen und warten auf eine sichere Rückkehr.",
+   "menschen": "Sie leben fern von ihren Häusern und Feldern. Viele sagen, versprochenes Geld komme nicht an.",
+   "bleibt": "Im Tal läuft laut Behörden noch ein Einsatz. Einen festen Termin für die Rückkehr gibt es nicht.",
+   "gruppen": [
+    {
+     "k": "familien",
+     "typ": "menschen",
+     "name": "Familien aus dem Tal",
+     "wer": "Sie kommen aus dem Tirah-Tal und zogen nach Bara und Peschawar.",
+     "will": "Sie wollen auf Dauer zurück und das versprochene Geld.",
+     "q": [
+      1,
+      2,
+      4
+     ],
+     "helfer": [
+      {
+       "wer": "Menschenrechtskommission Pakistans",
+       "womit": "Sie fordert Zugang für Hilfe und eine freiwillige, sichere Rückkehr.",
+       "grund": "Sie sagt: Beim Schutz und bei der Vorbereitung gab es ernste Mängel.",
+       "eigen": null,
+       "q": [
+        4
+       ],
+       "kurz": "Menschenrechtler",
+       "ab": 2026
+      },
+      {
+       "wer": "Regierung der Provinz",
+       "womit": "Sie gab Geld für die Umsiedlung. Ihr Chef war gegen den Einsatz der Armee. Im Oktober 2026 wurde sie abgesetzt.",
+       "grund": null,
+       "eigen": null,
+       "q": [
+        5,
+        6,
+        7
+       ],
+       "kurz": "Provinzregierung",
+       "ab": 2025,
+       "bis": 2026
+      }
+     ],
+     "anders": null
+    },
+    {
+     "k": "staat",
+     "typ": "regierung",
+     "name": "Regierung und Armee",
+     "wer": "Pakistans Regierung, ihre Armee und die Behörden vor Ort",
+     "will": "Die Regierung sagt, sie habe keine Räumung befohlen.",
+     "q": [
+      1,
+      5
+     ],
+     "helfer": [
+      {
+       "wer": "China",
+       "womit": "Es liefert Pakistan die meisten Waffen. Forscher nennen es Pakistans wichtigsten Verbündeten.",
+       "grund": null,
+       "eigen": null,
+       "q": [
+        14
+       ],
+       "kurz": "China",
+       "ab": 2016
+      }
+     ],
+     "anders": null
+    },
+    {
+     "k": "kaempfer",
+     "typ": "bewaffnete",
+     "name": "Bewaffnete Kämpfer",
+     "wer": "Vor allem die pakistanischen Taliban, kurz TTP",
+     "will": "Sie bekämpfen den pakistanischen Staat.",
+     "q": [
+      3,
+      6
+     ],
+     "helfer": [
+      {
+       "wer": "Taliban in Afghanistan",
+       "womit": "Fachleute der Vereinten Nationen sagen: Sie geben Waffen, Geld und Ausbildung. Die Taliban bestreiten das.",
+       "grund": null,
+       "eigen": "Fachleute schreiben: Beide denken ähnlich. Früher halfen die Kämpfer den Taliban mit Leuten und Verstecken.",
+       "q": [
+        12,
+        13
+       ],
+       "kurz": "Taliban (umstritten)",
+       "ab": 2021
+      },
+      {
+       "wer": "Indien",
+       "womit": "Pakistan behauptet, Indien helfe heimlich. Indien und Fachleute widersprechen.",
+       "grund": null,
+       "eigen": null,
+       "q": [
+        13
+       ],
+       "kurz": null
+      }
+     ],
+     "anders": null
+    }
+   ],
+   "stationen": [
+    {
+     "jahr": "2001",
+     "satz": "Die Armee beginnt Einsätze in der Grenzregion. Bis heute werden es Dutzende.",
+     "warum": null,
+     "q": [
+      6
+     ],
+     "lage": [
+      [
+       "staat",
+       "kampf",
+       "kaempfer"
+      ]
+     ],
+     "nr": "n0",
+     "text": "Das Tirah-Tal liegt in Pakistan nahe der Grenze zu Afghanistan. Ab 2001 führt die Armee in dieser Grenzregion Dutzende Einsätze [6]."
+    },
+    {
+     "jahr": "2010",
+     "satz": "Eine Bewohnerin berichtet, ihre Familie sei in diesem Jahr vertrieben worden.",
+     "warum": null,
+     "q": [
+      6
+     ],
+     "lage": [
+      [
+       "staat",
+       "druck",
+       "familien"
+      ]
+     ],
+     "nr": "n1",
+     "text": "Für Bewohner heißt das oft Flucht. Eine Frau berichtet, ihre Familie sei 2010 zum ersten Mal vertrieben worden [6]."
+    },
+    {
+     "jahr": "2019",
+     "satz": "Dieselbe Familie kehrt zurück und findet nur zerstörte Häuser vor.",
+     "warum": null,
+     "q": [
+      6
+     ],
+     "lage": [],
+     "nr": "n2",
+     "text": "Neun Jahre später kehrt diese Familie zurück und findet nur zerstörte Häuser vor [6]."
+    },
+    {
+     "jahr": "2021",
+     "satz": "Bewaffnete Kämpfer kommen in die Gegend zurück.",
+     "warum": "Im Nachbarland Afghanistan hat gerade die Macht gewechselt.",
+     "q": [
+      3,
+      6
+     ],
+     "lage": [
+      [
+       "kaempfer",
+       "kampf",
+       "staat"
+      ]
+     ],
+     "nr": "0",
+     "text": "2021 übernehmen in Afghanistan die Taliban die Macht. Danach kommen bewaffnete Gruppen in die Gegend zurück, vor allem die pakistanischen Taliban, die den eigenen Staat bekämpfen [3][6]."
+    },
+    {
+     "jahr": "2025",
+     "satz": "Dorfälteste vereinbaren mit der Armee, dass die Menschen ihre Häuser räumen.",
+     "warum": "Im Tal wird ein Einsatz der Armee erwartet.",
+     "q": [
+      3,
+      5
+     ],
+     "lage": [
+      [
+       "familien",
+       "gespräch",
+       "staat"
+      ]
+     ],
+     "nr": "1",
+     "text": "Im Tal wird deshalb ein neuer Einsatz der Armee erwartet. Im Dezember 2025 vereinbaren Dorfälteste nach wochenlangen Gesprächen, dass die Menschen ihre Häuser räumen [3][5]."
+    },
+    {
+     "jahr": "2026",
+     "satz": "Tausende Familien ziehen im Schnee fort. Viele sagen, sie wurden gezwungen.",
+     "warum": "Die Behörden vor Ort sagen, es sei so vereinbart gewesen.",
+     "q": [
+      4,
+      5
+     ],
+     "lage": [
+      [
+       "familien",
+       "streit",
+       "staat"
+      ]
+     ],
+     "nr": "2",
+     "beginn": "Räumung des Tals",
+     "text": "Im Januar 2026 ziehen Tausende Familien im Schnee fort. Viele sagen, sie seien gezwungen worden. Die Bezirksverwaltung spricht von einer Einigung [4][5]."
+    },
+    {
+     "jahr": "2026",
+     "satz": "Nur eine Person pro Familie darf kurz ins Tal. Im Dezember ruhen auch diese Besuche.",
+     "warum": "Die Behörden nennen das Winterwetter als Grund.",
+     "q": [
+      1
+     ],
+     "lage": [
+      [
+       "familien",
+       "streit",
+       "staat"
+      ]
+     ],
+     "nr": "3",
+     "text": "Zugesagt war die Rückkehr nach zwei Monaten [3]. Bis heute darf nur eine Person je Familie kurz ins Tal. Im Dezember ruhen auch diese Besuche, laut Behörden wegen des Winterwetters [1]."
+    }
+   ]
+  },
+  "entstehung": "Das Tirah-Tal liegt im Nordwesten Pakistans im Bezirk Khyber, nahe der Grenze zu Afghanistan. Seit 2001 führte die Armee in der Grenzregion dutzende Einsätze. Eine Bewohnerin berichtet, ihre Familie sei schon 2010 vertrieben worden und habe 2019 nur zerstörte Häuser vorgefunden [6]. Nach der Machtübernahme der Taliban in Kabul 2021 kamen bewaffnete Gruppen zurück [3], vor allem die pakistanischen Taliban (TTP), die den eigenen Staat bekämpfen [6]. Im Dezember 2025 vereinbarten Älteste nach wochenlangen Gesprächen mit Armee und Verwaltung, die Häuser ab dem 10. Januar zu räumen [5]. Zugesagt war die Rückkehr nach zwei Monaten [3]. Die Familien zogen im Schnee hinunter nach Bara und Peschawar. Vertriebene nennen das erzwungen, die Bezirksverwaltung spricht von einer Einigung [4].",
+  "stand": "Am 13. Dezember 2026 meldete die Zeitung Express Tribune, die befristeten Besuche im Tal ruhten wegen des Winterwetters. Seit dem 11. November durfte je Familie eine Person hinein [1]. Der Bezirkschef sagt, auch an der dauerhaften Rückkehr werde niemand gehindert. Rund 3.000 Menschen seien einzeln zurückgekehrt, um nach Häusern und Feldern zu sehen. Ein Mitglied des Regionalrats sagt dagegen, darüber sei noch nicht entschieden [1]. Laut Bezirkschef läuft im Tal noch ein Sicherungseinsatz, den er nicht näher erklärt [1]. In Bara protestieren Vertriebene seit rund neun Monaten in einem Lager. Sie sagen, zugesagte Hilfen seien nicht ausgezahlt worden [2]. Die Behörden verweisen auf eine Einmalzahlung und zwei Monatsraten [3]. Am 8. Dezember verlängerte das Parlament die Zentralverwaltung der Provinz; die gewählte Regierung war im Oktober abgesetzt worden [7][9].",
+  "stand_datum": "2026-12-13",
+  "ausblick": "Die Verwaltung will die Besuche fortsetzen, sobald das Wetter besser wird [1]. Schnee könnte Reparaturen um Monate verzögern [3]. Die Zentralverwaltung der Provinz gilt bis zum 11. Februar 2027 und kann höchstens bis zum 11. April dauern [7]. Wer danach über Rückkehr und Entschädigung entscheidet, ist offen. Besserung wäre an einem festen Termin für ganze Familien und an ausgezahltem Geld zu erkennen. Mehrere Termine sind bereits verstrichen [3].",
+  "umstritten": "Schon die Einwohnerzahl ist unklar: Genannt werden rund 100.000 [3], 150.000 [6] und 286.000 Menschen [4]. Hilfe erhielt laut Vertriebenen nur etwa jeder Fünfte, laut Verwaltung fast jeder registrierte Haushalt [4]. Strittig ist auch, wer die Räumung wollte [4][5].",
+  "blickwinkel": [
+   {
+    "wer": "Vertriebene im Protestlager von Bara",
+    "sicht": "Sie sagen, keiner der 37 vereinbarten Punkte sei vollständig erfüllt. Sie verlangen eine würdige Rückkehr auf Dauer, die zugesagten Zahlungen und Entschädigung für Angehörige von Getöteten, für genutztes Land und gefällte Wälder.",
+    "q": [
+     1,
+     2
+    ]
+   },
+   {
+    "wer": "Pakistans Zentralregierung",
+    "sicht": "Sie bestritt im Januar, eine Räumung angeordnet zu haben. Die Menschen zögen jeden Winter freiwillig fort. Die Armee gehe nur gezielt und nach Hinweisen der Geheimdienste gegen Bewaffnete vor.",
+    "q": [
+     5
+    ]
+   },
+   {
+    "wer": "Menschenrechtskommission Pakistans (HRCP)",
+    "sicht": "Die unabhängige Organisation fordert Zugang für Hilfswerke und eine freiwillige, sichere Rückkehr. Sie sieht ernste Mängel beim Schutz der Menschen, bei der Vorbereitung und bei der Registrierung.",
+    "q": [
+     4
+    ]
+   }
+  ],
+  "groesse": [
+   {
+    "worte": "Als vertrieben anerkannt sind etwa so viele Familien, wie nach amtlichen Schätzungen vorher im ganzen Tal lebten.",
+    "beleg": {
+     "zahl": "22.710 geprüfte Familien",
+     "bezug": "von der Katastrophenschutzbehörde geprüft; vor der Räumung schätzten Behörden 19.100 bis 24.890 Haushalte im Tal. In den Listen des Bezirks stehen mehr als 40.000 Familien, viele noch ungeprüft",
+     "stand": "2026-11-21",
+     "q": [
+      3
+     ]
+    }
+   },
+   {
+    "worte": "Nur etwa jede achte anerkannte Familie konnte bisher ein Mitglied mit Passierschein nach dem Haus sehen lassen.",
+    "beleg": {
+     "zahl": "2.761 Personen",
+     "bezug": "eine Person je Haushalt, 11. November bis 3. Dezember; geteilt durch 22.710 geprüfte Familien ergibt 12 Prozent",
+     "stand": "2026-12-03",
+     "q": [
+      1,
+      3
+     ]
+    }
+   }
+  ],
+  "warum": {
+   "text": "Der Vorgang trägt in Pakistan harmlose Namen: Die Regierung sprach von der üblichen Winterwanderung [5]. Amtlich heißen die Menschen vorübergehend Vertriebene. Eine Juristin kritisiert, so umgehe der Staat die UN-Leitlinien für Binnenvertriebene [11]. Journalisten vor Ort berichteten der Menschenrechtskommission von Drohungen [4]. Wer für ausländische Medien arbeitet, braucht seit August 2026 außerhalb von drei Großstädten eine Genehmigung [8]. Hilfsorganisationen mussten im Frühjahr je nach Angabe mindestens 30 oder 45 Tage auf eine Erlaubnis warten [10][11]. So kommen wenig Bilder und Berichte heraus. In deutschen Medien fand sich nur die Absetzung der Provinzregierung, nicht das Schicksal des Tals [9].",
+   "gruende": [
+    "zugang",
+    "benennung"
+   ],
+   "art": "einschätzung"
+  },
+  "deutschland": null,
+  "deutsch_lesen": [
+   {
+    "medium": "taz",
+    "titel": "Politische Krise: „Maskierter Coup“ in Pakistan (zur Provinz, nicht zum Tal)",
+    "datum": "2026-10-12",
+    "url": "https://taz.de/Politische-Krise/!6220857/"
+   }
+  ],
+  "echo": {
+   "bundestag": {
+    "n": 31,
+    "titel": "„Pakistan“"
+   },
+   "wiki": {
+    "n": 227,
+    "titel": "Konflikt in Nordwest-Pakistan"
+   }
+  },
+  "quellen": [
+   {
+    "n": 1,
+    "titel": "Weather halts temporary Tirah Valley return",
+    "hrsg": "The Express Tribune",
+    "datum": "2026-12-13",
+    "url": "https://tribune.com.pk/story/2645329/weather-halts-temporary-tirah-valley-return",
+    "typ": "medien",
+    "kontext": "Pakistanische Zeitung, Reporter im Bezirk Khyber; befragt Verwaltung, Regionalrat und Protestierende."
+   },
+   {
+    "n": 2,
+    "titel": "Tirah IDPs' temporary return suspended, 274-day protest continues over unfulfilled demands",
+    "hrsg": "Tribal News Network, über MENAFN",
+    "datum": "2026-12-07",
+    "url": "https://menafn.com/1112075739/Tirah-Idps-Temporary-Return-Suspended-274-Day-Protest-Continues-Over-Unfulfilled-Demands",
+    "typ": "betroffene",
+    "kontext": "Lokalredaktion aus der paschtunischen Grenzregion; lässt vor allem Vertriebene sprechen."
+   },
+   {
+    "n": 3,
+    "titel": "Tirah Valley: Ten Months Of Displacement, Repeated Promises Of Return And An Uncertain Future",
+    "hrsg": "The Friday Times",
+    "datum": "2026-11-21",
+    "url": "https://www.thefridaytimes.com/21-Nov-2026/tirah-valley-ten-months-displacement-repeated-promises-return-uncertain-future",
+    "typ": "medien",
+    "kontext": "Unabhängiges pakistanisches Magazin; Recherche mit Behördenzahlen und Gesprächen."
+   },
+   {
+    "n": 4,
+    "titel": "Displaced by Conflict: The Humanitarian Crisis in Tirah Valley",
+    "hrsg": "Human Rights Commission of Pakistan",
+    "datum": "2026-07",
+    "url": "https://sihreclib.plandstudios.com/library/displaced-by-conflict-the-humanitarian-crisis-in-tirah-valley",
+    "typ": "ngo",
+    "kontext": "Unabhängige Kommission; eintägiger Besuch am 19. Mai 2026 bei Vertriebenen, Presse, Polizei und Verwaltung."
+   },
+   {
+    "n": 5,
+    "titel": "Armed forces, federal govt have not issued any orders for 'depopulation' of Tirah: information ministry",
+    "hrsg": "Dawn",
+    "datum": "2026-01-25",
+    "url": "https://www.dawn.com/news/1968991",
+    "typ": "medien",
+    "kontext": "Große pakistanische Tageszeitung; gibt Zentralregierung und Provinzregierung wieder."
+   },
+   {
+    "n": 6,
+    "titel": "Anger and chaos as thousands displaced ahead of Pakistani military operation",
+    "hrsg": "Radio Free Europe/Radio Liberty",
+    "datum": "2026-01-23",
+    "url": "https://www.rferl.org/amp/pakistan-ttp-taliban-afghanistan/33657799.html",
+    "typ": "medien",
+    "kontext": "Vom US-Kongress finanzierter Sender mit paschtusprachigen Reportern in der Region."
+   },
+   {
+    "n": 7,
+    "titel": "Parliament extends governor's rule in KP",
+    "hrsg": "Dawn",
+    "datum": "2026-12-09",
+    "url": "https://www.dawn.com/news/2050037",
+    "typ": "medien",
+    "kontext": "Bericht aus der Parlamentssitzung; nennt Fristen der Verfassung und Einwände der Opposition."
+   },
+   {
+    "n": 8,
+    "titel": "Pakistan introduces sweeping rules to restrict foreign media amid Kashmir unrest",
+    "hrsg": "Committee to Protect Journalists",
+    "datum": "2026-08-06",
+    "url": "https://cpj.org/2026/08/pakistan-introduces-sweeping-rules-to-restrict-foreign-media-amid-kashmir-unrest/",
+    "typ": "ngo",
+    "kontext": "Organisation für Pressefreiheit; wertet die neuen Regeln aus, nennt Tirah nicht eigens."
+   },
+   {
+    "n": 9,
+    "titel": "Politische Krise: „Maskierter Coup“ in Pakistan",
+    "hrsg": "taz",
+    "datum": "2026-10-12",
+    "url": "https://taz.de/Politische-Krise/!6220857/",
+    "typ": "medien",
+    "kontext": "Deutsche Tageszeitung; ordnet die Absetzung der Provinzregierung ein."
+   },
+   {
+    "n": 10,
+    "titel": "NCSW urges KP govt to remove barriers for Tirah women IDPs",
+    "hrsg": "Dawn",
+    "datum": "2026-03-03",
+    "url": "https://www.dawn.com/news/1977628",
+    "typ": "medien",
+    "kontext": "Gibt eine Stellungnahme der staatlichen Kommission für die Rechte der Frauen wieder."
+   },
+   {
+    "n": 11,
+    "titel": "Pakistan lacks national IDP policy as Tirah displacement crisis deepens, experts warn",
+    "hrsg": "Khyber Mail",
+    "datum": "2026-05-23",
+    "url": "https://khybermail.com/news/pakistan-lacks-national-idp-policy-as-tirah-displacement-crisis-deepens-experts-warn/",
+    "typ": "medien",
+    "kontext": "Lokalzeitung aus Peschawar; berichtet über eine Fachrunde der Universität mit Juristin und Journalist."
+   },
+   {
+    "n": 12,
+    "titel": "Afghan Taliban continue to arm TTP militants as attacks in Pakistan surge — UN monitors",
+    "hrsg": "Arab News Pakistan",
+    "datum": "2026-12-07",
+    "url": "https://www.arabnews.pk/pakistan/afghan-taliban-continue-to-arm-ttp-militants-as-attacks-in-pakistan-surge-un-monitors-3009233",
+    "typ": "medien",
+    "kontext": "Zeitung aus Saudi-Arabien. Sie berichtet über einen Bericht von Fachleuten der Vereinten Nationen und nennt den Widerspruch der Taliban."
+   },
+   {
+    "n": 13,
+    "titel": "Conflict Between Afghanistan and Pakistan",
+    "hrsg": "Council on Foreign Relations",
+    "datum": "2026-10-07",
+    "url": "https://www.cfr.org/global-conflict-tracker/conflict/islamist-militancy-pakistan",
+    "typ": "forschung",
+    "kontext": "Forschungsinstitut in Amerika. Die Seite wird laufend erneuert, zuletzt im Oktober 2026."
+   },
+   {
+    "n": 14,
+    "titel": "Pakistan’s arms imports ‘grow 66pc with Chinese help’",
+    "hrsg": "Dawn",
+    "datum": "2026-03-10",
+    "url": "https://www.dawn.com/news/1980396",
+    "typ": "medien",
+    "kontext": "Große Zeitung aus Pakistan. Die Zahlen stammen von einem Friedensforschungsinstitut in Stockholm."
+   }
+  ],
+  "opfer": null,
+  "narrative": [
+   {
+    "k": "kaempfer",
+    "konflikt": null,
+    "ziele": null,
+    "gegner": null,
+    "unterstuetzer": []
+   },
+   {
+    "k": "staat",
+    "konflikt": {
+     "text": "Die Regierung sagt, sie habe keine Räumung befohlen. Die Menschen zögen jeden Winter freiwillig fort.",
+     "q": [
+      5
+     ]
+    },
+    "ziele": {
+     "text": "Sie sagt, die Armee gehe nur gezielt gegen bewaffnete Kämpfer vor.",
+     "q": [
+      5
+     ]
+    },
+    "gegner": null,
+    "unterstuetzer": []
+   }
+  ],
+  "befunde": [
+   {
+    "zu": "Familien aus dem Tal",
+    "text": "Eine dauerhafte Rückkehr gibt es noch nicht. Beim Geld steht Aussage gegen Aussage: Behörden sagen, geprüfte Familien wurden bezahlt.",
+    "q": [
+     1,
+     3,
+     4
+    ]
+   },
+   {
+    "zu": "Regierung und Armee",
+    "text": "Dorfälteste stimmten der Räumung zu. Bewohner und Beamte sagen: Die Armee setzte eine Frist. Auf Dauer zurück dürfen sie bis heute nicht.",
+    "q": [
+     5,
+     6,
+     1
+    ]
+   }
+  ],
+  "stimmen": [
+   {
+    "wer": "Familien aus dem Tal",
+    "text": "Sie sagen: Keiner der vereinbarten Punkte ist ganz erfüllt. Wir wollen für immer zurück und das versprochene Geld.",
+    "q": [
+     1,
+     2
+    ]
+   },
+   {
+    "wer": "Familien aus dem Tal",
+    "text": "Sie rechneten mit einer Rückkehr nach zwei Monaten. Inzwischen ist fast ein Jahr vergangen.",
+    "q": [
+     3,
+     1
+    ]
+   }
+  ],
+  "eckdaten": {
+   "beginn": {
+    "text": "2026",
+    "hinweis": "Räumung des Tals",
+    "q": [
+     4,
+     5
+    ]
+   },
+   "rechte": [
+    {
+     "text": "Die Menschenrechtskommission Pakistans sieht ernste Mängel beim Schutz der Vertriebenen.",
+     "q": [
+      4
+     ]
+    }
+   ],
+   "zivil": {
+    "text": "16",
+    "von": 16,
+    "bis": null,
+    "hinweis": "",
+    "q": [
+     "U"
+    ]
+   },
+   "soldaten": {
+    "text": "rund 220",
+    "von": 224,
+    "bis": null,
+    "hinweis": "",
+    "q": [
+     "U"
+    ]
+   },
+   "gezaehlt": {
+    "ab": "Januar 2026",
+    "bis": "November 2026",
+    "gebiet": "Tirah und Umgebung",
+    "gesamt": [
+     235,
+     262
+    ]
+   },
+   "anmerkung": "",
+   "quellen": {
+    "U": {
+     "hrsg": "UCDP, Universität Uppsala",
+     "titel": "Georeferenced Event Dataset 26.1 und Monatsdaten bis November 2026 (CC BY 4.0), eigene Auswertung",
+     "datum": "2026-11",
+     "url": "https://ucdp.uu.se/downloads/",
+     "kontext": "Forschungsprogramm in Schweden, das seit Jahrzehnten Kriegstote zählt."
+    }
+   },
+   "stand": "2026-12-23"
+  },
+  "zuletzt": [
+   {
+    "d": "2026-12-13",
+    "ort": [
+     "Tirah-Tal",
+     1305.4,
+     253.5
+    ],
+    "q": [
+     {
+      "h": "The Express Tribune",
+      "d": "2026-12-13",
+      "k": "Pakistanische Zeitung, Reporter im Bezirk Khyber; befragt Verwaltung, Regionalrat und Protestierende.",
+      "u": "https://tribune.com.pk/story/2645329/weather-halts-temporary-tirah-valley-return"
+     }
+    ],
+    "st": 6,
+    "satz": "Das Winterwetter stoppt die kurzen Besuche im Tal. Bis dahin durfte je Familie eine Person hinein.",
+    "mehr": "Seit dem 11. November waren 2.761 Menschen dort. In Bara protestieren Vertriebene seit rund neun Monaten.",
+    "offen": "Wann alle zurückkönnen. Der Bezirkschef sagt, niemand werde gehindert. Ein Mitglied des Regionalrats sagt, das sei noch nicht entschieden."
+   }
+  ],
+  "alt": "Tirah-Tal",
+  "vl": "Pakistan",
+  "vo": "Tirah-Tal"
+ },
+ "karte": {
+  "id": "pakistan-tirah",
+  "name": {
+   "$": "/text/name"
+  },
+  "land": {
+   "$": "/text/land"
+  },
+  "region": {
+   "$": "/text/region"
+  },
+  "art": {
+   "$": "/text/art"
+  },
+  "art2": {
+   "$": "/text/art2"
+  },
+  "kurz": {
+   "$": "/text/kurz"
+  },
+  "stand_datum": {
+   "$": "/text/stand_datum"
+  },
+  "beginn_jahr": {
+   "$": "/text/beginn_jahr"
+  },
+  "x": 1305.7,
+  "y": 253.5,
+  "bekannt": false,
+  "krise": "folgen",
+  "karte": {
+   "wer": "Armee VS pakistanische Taliban (TTP);;Tausende Familien dazwischen",
+   "seit": {
+    "$": "/text/eckdaten/beginn/text"
+   },
+   "warum": "Seit die Taliban 2021 in Kabul regieren, kehrten Kämpfer in das Grenztal zurück. Vor einem Einsatz der Armee räumten Familien ab Januar 2026 ihre Häuser. Die zugesagte Rückkehr nach zwei Monaten blieb aus.",
+   "tote": "Belegt: 16 Zivilisten, rund 220 Kämpfer.",
+   "folgen": "Rund 22.700 Familien verließen ihr Tal."
+  },
+  "folgen": [
+   "flucht"
+  ],
+  "neu": "2026-12-13",
+  "sb": 51,
+  "nz": {
+   "d": "2026-12-13",
+   "k": "Winter stoppt Besuche im Tal",
+   "o": {
+    "$": "/text/name"
+   }
+  },
+  "alt": {
+   "$": "/text/alt"
+  },
+  "vl": {
+   "$": "/text/vl"
+  },
+  "vo": {
+   "$": "/text/vo"
+  }
+ },
+ "teilen": {
+  "id": "pakistan-tirah",
+  "name": {
+   "$": "/text/name"
+  },
+  "land": {
+   "$": "/text/land"
+  },
+  "stand": {
+   "$": "/text/stand_datum"
+  },
+  "x": 1305.7,
+  "y": 253.5,
+  "seit": {
+   "$": "/text/eckdaten/beginn/text"
+  },
+  "wer": {
+   "$": "/karte/karte/wer"
+  },
+  "warum": {
+   "$": "/karte/karte/warum"
+  },
+  "worum": {
+   "$": "/text/verlauf/worum"
+  },
+  "q": [
+   "Radio Free Europe/Radio Liberty",
+   "The Friday Times",
+   "Dawn",
+   "Human Rights Commission of Pakistan"
+  ],
+  "st": [
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/0/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/0/satz"
+    },
+    "q": [
+     "Radio Free Europe/Radio Liberty"
+    ],
+    "f": null,
+    "p": []
+   },
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/1/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/1/satz"
+    },
+    "q": [
+     "Radio Free Europe/Radio Liberty"
+    ],
+    "f": null,
+    "p": [
+     [
+      1303.4,
+      253.4
+     ],
+     [
+      1304.1,
+      253.4
+     ],
+     [
+      1304.1,
+      254.8
+     ],
+     [
+      1304.8,
+      252.7
+     ],
+     [
+      1304.8,
+      253.4
+     ],
+     [
+      1304.8,
+      254.1
+     ],
+     [
+      1304.8,
+      254.8
+     ],
+     [
+      1305.5,
+      252
+     ],
+     [
+      1305.5,
+      252.7
+     ],
+     [
+      1305.5,
+      253.4
+     ],
+     [
+      1305.5,
+      254.1
+     ],
+     [
+      1305.5,
+      254.8
+     ],
+     [
+      1306.2,
+      251.3
+     ],
+     [
+      1306.2,
+      252
+     ],
+     [
+      1306.2,
+      252.7
+     ],
+     [
+      1306.2,
+      253.4
+     ],
+     [
+      1306.2,
+      254.1
+     ],
+     [
+      1306.2,
+      254.8
+     ],
+     [
+      1306.9,
+      251.3
+     ],
+     [
+      1306.9,
+      252.7
+     ],
+     [
+      1306.9,
+      253.4
+     ],
+     [
+      1306.9,
+      254.1
+     ],
+     [
+      1306.9,
+      254.8
+     ],
+     [
+      1307.6,
+      252.7
+     ],
+     [
+      1307.6,
+      253.4
+     ],
+     [
+      1308.3,
+      252.7
+     ]
+    ]
+   },
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/2/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/2/satz"
+    },
+    "q": [
+     "Radio Free Europe/Radio Liberty"
+    ],
+    "f": null,
+    "p": [
+     [
+      1305.5,
+      252
+     ],
+     [
+      1305.5,
+      254.8
+     ],
+     [
+      1306.9,
+      254.8
+     ]
+    ]
+   },
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/3/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/3/satz"
+    },
+    "q": [
+     "The Friday Times",
+     "Radio Free Europe/Radio Liberty"
+    ],
+    "f": null,
+    "p": [
+     [
+      1306.9,
+      254.8
+     ]
+    ]
+   },
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/4/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/4/satz"
+    },
+    "q": [
+     "The Friday Times",
+     "Dawn"
+    ],
+    "f": {
+     "d": "pakistan-tirah/4/0",
+     "cap": "Mingora, 15. November 2009: Unterricht vor einer zerstörten Schule nach dem Einsatz der Armee.",
+     "von": "Kashif Mardani",
+     "liz": "CC BY 2.0",
+     "a": 1
+    },
+    "p": [
+     [
+      1303.4,
+      253.4
+     ],
+     [
+      1304.1,
+      252.7
+     ],
+     [
+      1304.1,
+      253.4
+     ],
+     [
+      1304.1,
+      254.8
+     ],
+     [
+      1304.8,
+      252.7
+     ],
+     [
+      1304.8,
+      253.4
+     ],
+     [
+      1304.8,
+      254.8
+     ],
+     [
+      1305.5,
+      252
+     ],
+     [
+      1305.5,
+      253.4
+     ],
+     [
+      1305.5,
+      254.1
+     ],
+     [
+      1305.5,
+      254.8
+     ],
+     [
+      1306.2,
+      251.3
+     ],
+     [
+      1306.2,
+      252
+     ],
+     [
+      1306.2,
+      252.7
+     ],
+     [
+      1306.2,
+      254.1
+     ],
+     [
+      1306.9,
+      251.3
+     ],
+     [
+      1306.9,
+      254.8
+     ],
+     [
+      1307.6,
+      252
+     ],
+     [
+      1307.6,
+      252.7
+     ],
+     [
+      1307.6,
+      254.1
+     ],
+     [
+      1308.3,
+      254.8
+     ]
+    ]
+   },
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/5/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/5/satz"
+    },
+    "q": [
+     "Human Rights Commission of Pakistan",
+     "Dawn"
+    ],
+    "f": null,
+    "p": [
+     [
+      1303.4,
+      253.4
+     ],
+     [
+      1304.1,
+      252.7
+     ],
+     [
+      1304.1,
+      253.4
+     ],
+     [
+      1304.8,
+      252.7
+     ],
+     [
+      1304.8,
+      253.4
+     ],
+     [
+      1305.5,
+      250.6
+     ],
+     [
+      1305.5,
+      252.7
+     ],
+     [
+      1305.5,
+      253.4
+     ],
+     [
+      1305.5,
+      254.1
+     ],
+     [
+      1305.5,
+      254.8
+     ],
+     [
+      1306.2,
+      251.3
+     ],
+     [
+      1306.2,
+      252
+     ],
+     [
+      1306.2,
+      252.7
+     ],
+     [
+      1306.2,
+      254.1
+     ],
+     [
+      1306.2,
+      254.8
+     ],
+     [
+      1306.9,
+      254.8
+     ],
+     [
+      1307.6,
+      251.3
+     ],
+     [
+      1307.6,
+      252
+     ],
+     [
+      1307.6,
+      252.7
+     ],
+     [
+      1307.6,
+      254.8
+     ]
+    ]
+   },
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/6/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/6/satz"
+    },
+    "q": [
+     "The Express Tribune"
+    ],
+    "f": null,
+    "p": [
+     [
+      1303.4,
+      253.4
+     ],
+     [
+      1304.1,
+      252.7
+     ],
+     [
+      1304.1,
+      253.4
+     ],
+     [
+      1304.8,
+      252.7
+     ],
+     [
+      1304.8,
+      253.4
+     ],
+     [
+      1305.5,
+      250.6
+     ],
+     [
+      1305.5,
+      252.7
+     ],
+     [
+      1305.5,
+      253.4
+     ],
+     [
+      1305.5,
+      254.1
+     ],
+     [
+      1305.5,
+      254.8
+     ],
+     [
+      1306.2,
+      251.3
+     ],
+     [
+      1306.2,
+      252
+     ],
+     [
+      1306.2,
+      252.7
+     ],
+     [
+      1306.2,
+      254.1
+     ],
+     [
+      1306.2,
+      254.8
+     ],
+     [
+      1306.9,
+      254.8
+     ],
+     [
+      1307.6,
+      251.3
+     ],
+     [
+      1307.6,
+      252
+     ],
+     [
+      1307.6,
+      252.7
+     ],
+     [
+      1307.6,
+      254.8
+     ]
+    ]
+   }
+  ],
+  "tote": [
+   {
+    "k": "Zivilisten",
+    "t": {
+     "$": "/text/eckdaten/zivil/text"
+    },
+    "h": ""
+   },
+   {
+    "k": "Soldaten und Kämpfer",
+    "t": {
+     "$": "/text/eckdaten/soldaten/text"
+    },
+    "h": ""
+   }
+  ],
+  "totq": [
+   "UCDP"
+  ],
+  "zeitraum": "Januar 2026 bis November 2026, Tirah und Umgebung",
+  "anm": "",
+  "totst": {
+   "$": "/text/eckdaten/stand"
+  },
+  "narr": [
+   {
+    "n": {
+     "$": "/text/verlauf/gruppen/1/name"
+    },
+    "t": {
+     "$": "/text/narrative/1/konflikt/text"
+    },
+    "q": [
+     "Dawn"
+    ]
+   }
+  ],
+  "n": [
+   [
+    "Bara",
+    1308.2,
+    252.3
+   ],
+   [
+    "Tirah-Tal",
+    1305.3,
+    253.6
+   ]
+  ],
+  "alt": {
+   "$": "/text/alt"
+  },
+  "vl": {
+   "$": "/text/vl"
+  },
+  "vo": {
+   "$": "/text/vo"
+  }
+ },
+ "suche": {
+  "g": [
+   "Regierung und Armee",
+   "Bewaffnete Kämpfer"
+  ],
+  "w": "Absetzung Amtlich Bara Besuche Bezirks Bezirkschef Bezirksverwaltung Dorfälteste Einmalzahlung Express Fünfte Geheimdienste Genannt Großstädten HRCP Hilfen Hinweisen Juristin Kabul Katastrophenschutzbehörde Keiner Khyber Leuten Listen Militäreinsatz Mitglied Monatsraten Mängel Nordwestpakistan Passierschein Peschawar Protestlager Provinzregierung Punkte Regionalrats Registrierung Reparaturen Räumung Schicksal Schnee Sicherungseinsatz Taliban Tals Termine Tirah-Tal Tribune UN-Leitlinien Umsiedlung Versprochen Verstecken Vorbereitung Vorgang Wetter Winterwanderung Winterwetter Winterwetters Wälder Zahlungen Zentralverwaltung Zugesagt Älteste"
+ }
+}

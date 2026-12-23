@@ -1,0 +1,1588 @@
+{
+ "id": "nigeria-nordwest",
+ "text": {
+  "id": "nigeria-nordwest",
+  "name": "Nigeria, Nordwesten",
+  "land": "Nigeria",
+  "region": "Westafrika und Sahel",
+  "lat": 12.6,
+  "lon": 6.2,
+  "alltag_land": "Nigeria",
+  "art": "krieg",
+  "art2": "zuflucht",
+  "kurz": "Im Nordwesten Nigerias greifen bewaffnete Banden Dörfer an, entführen Menschen für Lösegeld und treiben Abgaben ein. Viele Familien sind geflohen.",
+  "beginn_jahr": 2011,
+  "dauer_worte": "So lange, dass ein Kind aus dem ersten Jahr heute bald die Schule abschließt",
+  "reichweite": "region",
+  "verlauf": {
+   "wo": "Es geht um den Nordwesten von Nigeria. Nigeria liegt in Westafrika, südlich von Niger.",
+   "worum": "Bewaffnete Banden greifen Dörfer an und verlangen Geld von den Menschen.",
+   "menschen": "Viele kommen schwer zu Feldern und Märkten. Viele Kinder bekommen zu wenig zu essen.",
+   "bleibt": "Die Banden leben von Viehraub und Lösegeld. Soldaten allein reichen nicht, sagt ein Regierungsamt.",
+   "gruppen": [
+    {
+     "k": "doerfer",
+     "typ": "menschen",
+     "name": "Bauern und Familien",
+     "wer": "Die Bauern hier sind meist Hausa, eine Volksgruppe.",
+     "will": "Geflohene wollen Schutz und zurück nach Hause.",
+     "q": [
+      2,
+      6
+     ],
+     "helfer": [
+      {
+       "wer": "Kinderhilfswerk der Vereinten Nationen",
+       "womit": "Es behandelt hungernde Kinder und impft. Geld kommt unter anderem aus Schweden, Kanada und Großbritannien.",
+       "grund": "Das ist Auftrag der Vereinten Nationen: Ihre Charta verlangt, Frieden zu sichern und bei Not zusammenzuarbeiten.",
+       "eigen": null,
+       "q": [
+        8,
+        13
+       ],
+       "kurz": "Kinderhilfswerk",
+       "ab": 2026
+      }
+     ],
+     "anders": null
+    },
+    {
+     "k": "hirten",
+     "typ": "menschen",
+     "name": "Viehhirten",
+     "wer": "Die Hirten hier sind meist Fulani. Auch sie werden angegriffen.",
+     "will": "Viele fühlten sich übergangen, als Land verkauft wurde.",
+     "q": [
+      2
+     ],
+     "helfer": [],
+     "anders": null
+    },
+    {
+     "k": "banden",
+     "typ": "bewaffnete",
+     "name": "Bewaffnete Banden",
+     "wer": "In Nigeria nennt man sie Banditen.",
+     "will": "Ein Anführer sagte 2022, er wehre sich gegen Unrecht an Fulani.",
+     "q": [
+      2,
+      7
+     ],
+     "helfer": [
+      {
+       "wer": "Kein Staat bekannt",
+       "womit": "Sie leben von Raub und Lösegeld. Laut einem deutschen Diplomaten verdienen auch Mittelsmänner in Städten mit.",
+       "grund": null,
+       "eigen": null,
+       "q": [
+        2,
+        10
+       ],
+       "kurz": null
+      }
+     ],
+     "anders": null
+    },
+    {
+     "k": "staat",
+     "typ": "regierung",
+     "name": "Regierung und Armee",
+     "wer": "Die Regierung von Nigeria mit Soldaten und Polizei.",
+     "will": "Ihr Amt gegen Terror will auch bessere Verwaltung und Vorbeugung.",
+     "q": [
+      2,
+      10
+     ],
+     "helfer": [
+      {
+       "wer": "Vereinigte Staaten (USA)",
+       "womit": "Luftangriffe im Dezember 2025, mit Nigeria abgesprochen.",
+       "grund": "Präsident Trump sagte: Islamisten töten dort vor allem unschuldige Christen.",
+       "eigen": null,
+       "q": [
+        3
+       ],
+       "kurz": "USA",
+       "ab": 2025
+      },
+      {
+       "wer": "Europäische Union",
+       "womit": "Geld für Nigerias Armee: Schutz vor Bomben und Drohnen, Geräte für die Nacht, keine Waffen.",
+       "grund": "Die EU sagt: Wir wollen Frieden und Sicherheit in der Gegend stärken.",
+       "eigen": null,
+       "q": [
+        12
+       ],
+       "kurz": "Europäische Union",
+       "ab": 2026
+      },
+      {
+       "wer": "Deutschland",
+       "womit": "Es unterstützt Treffen, bei denen es um Vorbeugung und Aussteiger geht.",
+       "grund": null,
+       "eigen": null,
+       "q": [
+        10
+       ],
+       "kurz": "Deutschland",
+       "ab": 2026
+      }
+     ],
+     "anders": {
+      "text": "Trump spricht vor allem von getöteten Christen. Forscher der Vereinten Nationen sagen: Im Nordwesten sind die meisten Opfer Muslime.",
+      "q": [
+       2,
+       3
+      ]
+     }
+    }
+   ],
+   "stationen": [
+    {
+     "jahr": "2009",
+     "satz": "Viehdiebe werden häufiger. Dörfer gründen Bürgerwehren, auch Hirten bewaffnen sich.",
+     "warum": "Viel Land wurde verkauft. Den Hirten fehlen Wege für ihr Vieh.",
+     "q": [
+      2
+     ],
+     "lage": [
+      [
+       "doerfer",
+       "kampf",
+       "hirten"
+      ]
+     ],
+     "nr": "0",
+     "text": "Hirten, meist Fulani, und Bauern, meist Hausa, leben lange weitgehend friedlich zusammen. Dann wird viel Land verkauft, Weidewege gehen verloren. Ab 2009 nimmt der Viehdiebstahl zu, beide Seiten bewaffnen sich [2]."
+    },
+    {
+     "jahr": "2011",
+     "satz": "Bewaffnete Banden entstehen. Sie rauben Bauern und Hirten aus.",
+     "warum": "Sie leben von geraubtem Vieh und Lösegeld.",
+     "q": [
+      2
+     ],
+     "lage": [
+      [
+       "banden",
+       "gewalt",
+       "doerfer"
+      ],
+      [
+       "banden",
+       "gewalt",
+       "hirten"
+      ]
+     ],
+     "nr": "1",
+     "beginn": {
+      "$": "/text/eckdaten/beginn/hinweis"
+     },
+     "text": "Ab 2011 entstehen daraus zuerst in Zamfara bewaffnete Banden. Sie leben von geraubtem Vieh, Angriffen und Lösegeld, und sie treffen Hausa wie Fulani [2]."
+    },
+    {
+     "jahr": "2015",
+     "satz": "Die Banden greifen auch in Sokoto, Katsina und Kebbi an.",
+     "warum": null,
+     "q": [
+      2
+     ],
+     "lage": [
+      [
+       "banden",
+       "gewalt",
+       "doerfer"
+      ]
+     ],
+     "nr": "n0",
+     "text": "Vier Jahre später greifen die Banden auch in Sokoto, Katsina und Kebbi an [2]."
+    },
+    {
+     "jahr": "2022",
+     "satz": "Die Regierung stuft einige Banden als Terroristen ein.",
+     "warum": null,
+     "q": [
+      2
+     ],
+     "lage": [
+      [
+       "staat",
+       "kampf",
+       "banden"
+      ],
+      [
+       "banden",
+       "gewalt",
+       "doerfer"
+      ],
+      [
+       "banden",
+       "gewalt",
+       "hirten"
+      ]
+     ],
+     "nr": "2",
+     "text": "2022 reagiert die Regierung und stuft einige der Banden als Terroristen ein [2]."
+    },
+    {
+     "jahr": "2025",
+     "satz": "Einige Gemeinden schließen eigene Abkommen mit den Banden.",
+     "warum": null,
+     "q": [
+      11
+     ],
+     "lage": [
+      [
+       "doerfer",
+       "gespräch",
+       "banden"
+      ],
+      [
+       "staat",
+       "kampf",
+       "banden"
+      ]
+     ],
+     "nr": "3",
+     "text": "Weil die Angriffe weitergehen, schließen einige Gemeinden 2025 eigene Abkommen mit den Banden [11]."
+    },
+    {
+     "jahr": "Dezember 2025",
+     "satz": "Die USA beschießen in Absprache mit Nigeria Ziele in Sokoto.",
+     "warum": null,
+     "q": [
+      3
+     ],
+     "lage": [
+      [
+       "staat",
+       "kampf",
+       "banden"
+      ]
+     ],
+     "nr": "n1",
+     "text": "Im Dezember 2025 greifen auch die USA ein. In Absprache mit Nigeria beschießen sie in Sokoto Ziele, die sie dem Islamischen Staat zurechnen [3]."
+    },
+    {
+     "jahr": "2026",
+     "satz": "Banden sperren eine wichtige Straße und verlangen Geld. Die Angriffe gehen weiter.",
+     "warum": null,
+     "q": [
+      4,
+      5
+     ],
+     "lage": [
+      [
+       "banden",
+       "gewalt",
+       "doerfer"
+      ],
+      [
+       "staat",
+       "kampf",
+       "banden"
+      ]
+     ],
+     "nr": "4",
+     "text": "2026 sperren Banden eine wichtige Straße und verlangen Geld. Die Angriffe auf Dörfer gehen weiter [4][5]."
+    }
+   ]
+  },
+  "entstehung": "Viehhirten, meist Fulani, und Bauern, meist Hausa, lebten hier bis in die 2000er-Jahre weitgehend friedlich zusammen. Streit um Weiden und Wasser schlichteten meist die Gemeinden. Dann verkauften Behörden und Gemeinden immer mehr Land. Weidewege gingen verloren, viele Hirten fühlten sich übergangen. Ab 2009 nahm der Viehdiebstahl zu. Hausa-Dörfer gründeten Bürgerwehren. Diese straften hart und trafen auch unbeteiligte Fulani. Fulani bewaffneten sich ebenfalls. Ab 2011 entstanden zuerst in Zamfara Banden, die von Viehraub, Angriffen und Lösegeld leben. Ab 2015 griffen sie auch in Sokoto, Katsina und Kebbi an. In Nigeria heißen sie Banditen. Seit 2022 stuft die Regierung einige Gruppen als Terroristen ein. Angegriffen werden Hausa und Fulani [2]. Am 25. Dezember 2025 beschossen die USA in Absprache mit Nigeria Ziele in Sokoto. Sie nannten Kämpfer des Islamischen Staats als Ziel [3].",
+  "stand": "Am 21. Dezember 2026 griffen Bewaffnete das Dorf Kwarare in Sokoto an. Nach Angaben des örtlichen Gemeinderats hatten die Bewohner einen Schutzzaun gebaut. Sie wehrten den Angriff mit Leuten aus Nachbarorten ab. Trotzdem gab es Opfer, und einige Getreidespeicher brannten [4]. In Zamfara verlangten Banden im Oktober von Orten im Gebiet Dansadau hohe Zahlungen und sperrten die Straße nach Gusau, der Hauptstadt des Bundesstaats. Soldaten öffneten sie, zehn Tage später war sie wieder blockiert [5]. In Teilen von Katsina schlossen Gemeinden seit September 2025 eigene Abkommen mit Banden. Um Faskari kehrten danach einige Bewohner auf ihre Felder zurück, doch auch dort gab es weiter Angriffe [11]. In Teilen von Sokoto und Kebbi kommen Menschen schwerer zu Feldern und Märkten. Dort sind besonders viele Kinder mangelernährt, berichtet UNICEF, das Kinderhilfswerk der UN [8].",
+  "stand_datum": "2026-12-21",
+  "ausblick": "Nigeria wählt am 16. Januar 2027 Präsident und Parlament, am 6. Februar folgen die Gouverneure. In Anka in Zamfara hat ein Bandenanführer laut einem Sicherheitsbericht gedroht, in den Dörfern keine Wahl zuzulassen [5]. Ein eigener Hilfsplan für den Nordwesten lief bis Juli 2026 [9]. Einen Nachfolger haben wir nicht gefunden. Besserung wäre daran zu erkennen, dass Straßen offen bleiben und Vertriebene wieder säen. Nigerias Zentrum gegen Terrorismus warnt, dass sich kriminelle Banden und extremistische Gruppen immer mehr überschneiden [10].",
+  "umstritten": "Bei den Vertriebenen liegen UNHCR mit rund 737.000 [1] und UNICEF mit fast 1,4 Millionen [8] weit auseinander, weil sie anders zählen. Angaben zu einzelnen Angriffen stammen meist von Behörden oder Bewohnern und sind selten unabhängig geprüft.",
+  "blickwinkel": [
+   {
+    "wer": "Vertriebene aus Tambuwal und Shagari in Sokoto",
+    "sicht": "Sie sind in einer Schule im Ort Jabo untergekommen. Einer von ihnen sagt, die Angriffe gingen nun ins siebte Jahr. Ohne ihre Felder können sie sich nicht selbst versorgen. Sie verlangen Schutz und Lebensmittel und wollen nach Hause.",
+    "q": [
+     6
+    ]
+   },
+   {
+    "wer": "Bandenchef Bello Turji (Interview von 2022)",
+    "sicht": "Er stellt die Gewalt als Gegenwehr dar. Fulani würden ungerecht behandelt. Hirten seien aus der Stadt Shinkafi ausgesperrt worden, und Bürgerwehren hätten dort vor seinen Augen einen Mann getötet.",
+    "q": [
+     7
+    ]
+   },
+   {
+    "wer": "Nigerias staatliches Zentrum gegen Terrorismus",
+    "sicht": "Sein Leiter Adamu Laka sagt, Militär und Polizei seien nötig, reichten aber nicht aus. Dazu gehörten eine bessere Verwaltung, die Einbindung der Gemeinden, Vorbeugung und glaubwürdige Wege zurück für Aussteiger.",
+    "q": [
+     10
+    ]
+   }
+  ],
+  "groesse": [
+   {
+    "worte": "Fast so viele Menschen, wie in Frankfurt am Main leben, sind aus ihren Dörfern vertrieben. Das ist die vorsichtigere von zwei Zählungen.",
+    "beleg": {
+     "zahl": "737.073 Vertriebene",
+     "bezug": "Menschen, die innerhalb Nigerias geflohen sind, Region Nordwest, laut UNHCR. Frankfurt hat rund 0,76 Millionen Einwohner. UNICEF nennt für nur vier Bundesstaaten fast 1,4 Millionen und rechnet dabei eigene Schätzungen ein.",
+     "stand": "2026-11-01",
+     "q": [
+      1,
+      8
+     ]
+    }
+   },
+   {
+    "worte": "Etwa vier von fünf Vertriebenen leben nicht in Lagern. Sie kommen in anderen Orten bei der dortigen Bevölkerung unter.",
+    "beleg": {
+     "zahl": "rund 80 Prozent in aufnehmenden Gemeinden",
+     "bezug": "Anteil an den Vertriebenen in Katsina, Kebbi, Sokoto und Zamfara, laut UNICEF nach Daten der UN-Migrationsorganisation IOM und eigenen Schätzungen",
+     "stand": "2026-06-30",
+     "q": [
+      8
+     ]
+    }
+   },
+   {
+    "worte": "In einer Befragung in drei Bundesstaaten sagten fast zwei von drei Menschen, dass Banden schon Angehörige von ihnen angegriffen haben.",
+    "beleg": {
+     "zahl": "knapp zwei Drittel von 2.947 Befragten",
+     "bezug": "Telefonumfrage in Katsina, Zamfara und Sokoto, Januar bis März 2024; fast alle Befragten leben in drei Verwaltungsbezirken, das Ergebnis gilt nicht für die ganze Region",
+     "stand": "2024-03-31",
+     "q": [
+      2
+     ]
+    }
+   }
+  ],
+  "warum": {
+   "text": "Die Gewalt heißt Banditentum und klingt damit nach gewöhnlicher Kriminalität. UN-Forscher schrieben 2024, dass solche Etiketten das Bild verzerren. International gelte die Aufmerksamkeit eher Boko Haram im Nordosten, obwohl die Gewalt im Nordwesten zuletzt größer gewesen sei [2]. Auch der UN-Hilfsplan für Nigeria schließt die Region nicht ein [9]. Damit fehlt ein Anlass für Berichte. Ausführlicher wurde es hier etwa, als die USA Ende 2025 Ziele in Sokoto beschossen [3]. Sonst fanden wir meist einzelne Meldungen über Angriffe, aber selten den Zusammenhang.",
+   "gruende": [
+    "benennung",
+    "ueberlagerung",
+    "anlass"
+   ],
+   "art": "einschätzung"
+  },
+  "deutschland": {
+   "text": "Das Auswärtige Amt unterstützte im Oktober 2026 eine Fachtagung in Abuja mit dem Bonner Konfliktforschungsinstitut BICC. Der stellvertretende deutsche Botschafter sagte dort, das Lösegeld werde in den Städten ausgegeben, und Mittelsleute säßen überall in der Gesellschaft [10]. Auch die UN-Befragung zu den Banden förderte das Amt mit [2]."
+  },
+  "deutsch_lesen": [
+   {
+    "medium": "taz",
+    "titel": "US-Angriffe auf Ziele in Nigeria: Islamisten im Visier, Erfolge unklar",
+    "datum": "2025-12-28",
+    "url": "https://taz.de/US-Angriffe-auf-Ziele-in-Nigeria/!6141384/"
+   },
+   {
+    "medium": "Bundeszentrale für politische Bildung",
+    "titel": "Konfliktporträt: Nigeria",
+    "datum": "2024-07-11",
+    "url": "https://www.bpb.de/themen/kriege-konflikte/dossier-kriege-konflikte/176466/nigeria/"
+   }
+  ],
+  "echo": {
+   "bundestag": {
+    "n": 17,
+    "titel": "„Nigeria“"
+   },
+   "wiki": {
+    "n": null,
+    "text": "Einen eigenen Artikel zu diesem Konflikt haben wir in der deutschen Wikipedia nicht gefunden."
+   }
+  },
+  "quellen": [
+   {
+    "n": 1,
+    "titel": "Nigeria: Forcibly Displaced Populations Dashboard, 1 November 2026",
+    "hrsg": "UNHCR, Flüchtlingshilfswerk der UN",
+    "datum": "2026-11-30",
+    "url": "https://data.unhcr.org/en/documents/details/125062",
+    "typ": "un",
+    "kontext": "Sammelt Zählungen von Behörden und UN-Stellen; unsichere Gebiete sind lückenhaft erfasst."
+   },
+   {
+    "n": 2,
+    "titel": "Banditry Violence in Nigeria's North West: Insights from Affected Communities",
+    "hrsg": "UNIDIR, Forschungsinstitut der UN für Abrüstung",
+    "datum": "2024-07-31",
+    "url": "https://unidir.org/wp-content/uploads/2024/07/UNIDIR_Banditry_Violence_Nigeria_North_West_Insights_Affected_Communities.pdf",
+    "typ": "forschung",
+    "kontext": "Umfrage unter Bewohnern in drei Bundesstaaten; mitbezahlt von Deutschland, Kanada, Schweiz und Irland."
+   },
+   {
+    "n": 3,
+    "titel": "US-Angriffe auf Ziele in Nigeria: Islamisten im Visier, Erfolge unklar",
+    "hrsg": "taz",
+    "datum": "2025-12-28",
+    "url": "https://taz.de/US-Angriffe-auf-Ziele-in-Nigeria/!6141384/",
+    "typ": "medien",
+    "kontext": "Deutsche Tageszeitung; stützt sich auf Angaben der USA, der Regierung und nigerianischer Medien."
+   },
+   {
+    "n": 4,
+    "titel": "Five bandits killed as residents repel attack in Sokoto",
+    "hrsg": "Daily Trust",
+    "datum": "2026-12-21",
+    "url": "https://dailytrust.com/five-bandits-killed-as-residents-repel-attack-in-sokoto/",
+    "typ": "medien",
+    "kontext": "Nigerianische Tageszeitung; stützt sich auf einen Gemeinderat und einen anonymen Polizisten."
+   },
+   {
+    "n": 5,
+    "titel": "Bandits threaten to stop 2027 elections in Zamfara communities",
+    "hrsg": "Arise News",
+    "datum": "2026-11-22",
+    "url": "https://www.arise.tv/bandits-threaten-to-stop-2027-elections-in-zamfara-communities/",
+    "typ": "medien",
+    "kontext": "Nigerianischer Sender; fasst den Monatsbericht der privaten Sicherheitsfirma SARI Global zusammen."
+   },
+   {
+    "n": 6,
+    "titel": "We are now in seventh year of bandits' attacks: Sokoto IDPs beg to return home",
+    "hrsg": "SaharaReporters",
+    "datum": "2026-10-14",
+    "url": "https://saharareporters.com/2026/10/14/we-are-now-seventh-year-bandits-attacks-sokoto-idps-beg-return-home-lament-abandoned",
+    "typ": "betroffene",
+    "kontext": "Regierungskritisches Portal; gibt Radiointerviews mit Vertriebenen auf Hausa wieder."
+   },
+   {
+    "n": 7,
+    "titel": "Why we took up arms: Turji, other bandit kingpins speak in Trust TV documentary",
+    "hrsg": "Daily Trust / Trust TV",
+    "datum": "2022-03-04",
+    "url": "https://dailytrust.com/why-we-took-up-arms-turji-other-bandit-kingpins-speak-in-explosive-trust-tv-documentary",
+    "typ": "medien",
+    "kontext": "Interviews mit Bandenchefs; sie rechtfertigen sich selbst, ihre Angaben sind nicht geprüft."
+   },
+   {
+    "n": 8,
+    "titel": "Nigeria Humanitarian Situation Report No. 1 (Mid-Year), 30 June 2026",
+    "hrsg": "UNICEF, Kinderhilfswerk der UN",
+    "datum": "2026-08-23",
+    "url": "https://www.unicef.org/media/183796/file/Nigeria-Humanitarian-Situation-Report-No.1-(Mid-Year),30-June-2026.pdf.pdf",
+    "typ": "un",
+    "kontext": "Halbjahresbericht über die eigene Hilfe; dient auch dazu, Spenden einzuwerben."
+   },
+   {
+    "n": 9,
+    "titel": "North-West Nigeria: Second Operational Response Plan, August 2025 to July 2026",
+    "hrsg": "Nigeria INGO Forum und UNICEF",
+    "datum": "2026-01-16",
+    "url": "https://reliefweb.int/report/nigeria/north-west-nigeria-second-operational-response-plan-august-2025-july-2026",
+    "typ": "ngo",
+    "kontext": "Plan der Hilfsorganisationen vor Ort; sie werben um Geld für eine Region ohne UN-Hilfsplan."
+   },
+   {
+    "n": 10,
+    "titel": "NCTC coordinator calls for comprehensive approach to curb insurgency in North-West, North-Central",
+    "hrsg": "News Agency of Nigeria (NAN)",
+    "datum": "2026-10-29",
+    "url": "https://nannews.ng/nctc-coordinator-calls-for-comprehensive-approach-to-curb-insurgency-in-north-west-north-central/",
+    "typ": "staat",
+    "kontext": "Staatliche Nachrichtenagentur; berichtet über eine Tagung von Behörden und Forschern."
+   },
+   {
+    "n": 11,
+    "titel": "Bandits continue attacks in Sokoto, Katsina despite local peace deals, military operations",
+    "hrsg": "Premium Times",
+    "datum": "2026-09-22",
+    "url": "https://www.premiumtimesng.com/features-and-interviews/911415-bandits-continue-attacks-in-sokoto-katsina-despite-local-peace-deals-military-operations.html",
+    "typ": "medien",
+    "kontext": "Nigerianisches Recherchemedium; sprach mit Bewohnern, viele blieben aus Angst anonym."
+   },
+   {
+    "n": 12,
+    "titel": "EU adopts €20 million assistance measure to bolster Nigeria’s defence capacities",
+    "hrsg": "DevelopmentAid",
+    "datum": "2026-10-20",
+    "url": "https://www.developmentaid.org/news-stream/post/211562/eu-adopts-e20-million-assistance-measure-to-bolster-nigerias-defence-capacities",
+    "typ": "medien",
+    "kontext": "Nachrichtendienst für die Hilfsbranche. Der Text gibt vor allem die Mitteilung der EU wieder."
+   },
+   {
+    "n": 13,
+    "titel": "Charta der Vereinten Nationen, Kapitel I: Ziele und Grundsätze",
+    "hrsg": "Vereinte Nationen",
+    "datum": "1945-06-26",
+    "url": "https://www.un.org/en/about-us/un-charter/chapter-1",
+    "typ": "un",
+    "kontext": "Gründungsvertrag von 1945. Er nennt die Ziele der Vereinten Nationen, nicht diesen Ort."
+   }
+  ],
+  "opfer": null,
+  "narrative": [
+   {
+    "k": "banden",
+    "konflikt": {
+     "text": "Anführer Turji sagte 2022, Fulbe würden ungerecht behandelt.",
+     "q": [
+      7
+     ]
+    },
+    "ziele": null,
+    "gegner": {
+     "text": "Er sagte, Bürgerwehren hätten Menschen ermordet. Ein anderer Anführer sagte, die Regierung habe ihr Versprechen nicht gehalten.",
+     "q": [
+      7
+     ]
+    },
+    "unterstuetzer": []
+   },
+   {
+    "k": "staat",
+    "konflikt": {
+     "text": "Ein General sagt, Soldaten seien nötig, reichten aber nicht.",
+     "q": [
+      10
+     ]
+    },
+    "ziele": {
+     "text": "Er sagt, wer aussteigen wolle, brauche einen echten Weg zurück ins normale Leben.",
+     "q": [
+      10
+     ]
+    },
+    "gegner": null,
+    "unterstuetzer": [
+     {
+      "wer": "Vereinigte Staaten (USA)",
+      "konflikt": null,
+      "ziele": {
+       "text": "Präsident Trump sagte, Islamisten töteten dort vor allem unschuldige Christen.",
+       "q": [
+        3
+       ]
+      },
+      "gegner": null
+     },
+     {
+      "wer": "Europäische Union",
+      "konflikt": null,
+      "ziele": {
+       "text": "Die EU sagt, sie wolle Frieden und Sicherheit in der Gegend stärken.",
+       "q": [
+        12
+       ]
+      },
+      "gegner": null
+     }
+    ]
+   }
+  ],
+  "befunde": [
+   {
+    "zu": "Bauern und Familien",
+    "text": "Auch 2026 wurden Dörfer angegriffen. Forscher der Vereinten Nationen beschreiben Morde, Entführungen und Viehdiebstahl.",
+    "q": [
+     2,
+     4,
+     5
+    ]
+   },
+   {
+    "zu": "Viehhirten",
+    "text": "Forscher der Vereinten Nationen beschreiben beides. Sie sagen auch: Banden greifen auch Hirten an und zwingen Männer zum Mitmachen.",
+    "q": [
+     2
+    ]
+   },
+   {
+    "zu": "Bewaffnete Banden",
+    "text": "Bürgerwehren töteten auch Unbeteiligte. Betroffene sagen: Den Banden geht es um Geld. Sie greifen auch Fulbe an.",
+    "q": [
+     2
+    ]
+   },
+   {
+    "zu": "Regierung und Armee",
+    "text": "Bisher gehen die Angriffe weiter.",
+    "q": [
+     4,
+     5
+    ]
+   }
+  ],
+  "stimmen": [
+   {
+    "wer": "Bauern und Familien",
+    "text": "Geflohene in Jabo sagen: Wir werden seit Jahren angegriffen. Wir wollen Schutz, Essen und nach Hause.",
+    "q": [
+     6
+    ]
+   },
+   {
+    "wer": "Viehhirten",
+    "text": "Viele Hirten fühlten sich übergangen, als Weideland verkauft wurde.",
+    "q": [
+     2
+    ]
+   },
+   {
+    "wer": "Viehhirten",
+    "text": "Bürgerwehren griffen auch unbeteiligte Fulbe an. Zum Schutz bewaffneten sich einige Gemeinschaften.",
+    "q": [
+     2
+    ]
+   }
+  ],
+  "eckdaten": {
+   "beginn": {
+    "text": "2011",
+    "hinweis": "Überfälle bewaffneter Banden",
+    "q": [
+     2
+    ]
+   },
+   "rechte": [
+    {
+     "text": "UN-Forscher beschreiben Morde, Entführungen und Viehdiebstahl durch Banden.",
+     "q": [
+      2
+     ]
+    }
+   ],
+   "zivil": {
+    "text": "rund 770",
+    "von": 773,
+    "bis": null,
+    "hinweis": "",
+    "q": [
+     "U"
+    ]
+   },
+   "soldaten": {
+    "text": "rund 1.600",
+    "von": 1551,
+    "bis": null,
+    "hinweis": "",
+    "q": [
+     "U"
+    ]
+   },
+   "unklar": {
+    "text": "rund 910",
+    "von": 913,
+    "bis": null,
+    "hinweis": "",
+    "q": [
+     "U"
+    ]
+   },
+   "gezaehlt": {
+    "ab": "Januar 2011",
+    "bis": "November 2026",
+    "gebiet": "sechs Bundesstaaten im Nordwesten",
+    "gesamt": [
+     2974,
+     3937
+    ]
+   },
+   "anmerkung": "Gezählt werden nur Kämpfe und Angriffe bekannter Gruppen. Viele Morde und Überfälle fehlen.",
+   "quellen": {
+    "U": {
+     "hrsg": "UCDP, Universität Uppsala",
+     "titel": "Georeferenced Event Dataset 26.1 und Monatsdaten bis November 2026 (CC BY 4.0), eigene Auswertung",
+     "datum": "2026-11",
+     "url": "https://ucdp.uu.se/downloads/",
+     "kontext": "Forschungsprogramm in Schweden, das seit Jahrzehnten Kriegstote zählt."
+    }
+   },
+   "stand": "2026-12-23"
+  },
+  "zuletzt": [
+   {
+    "d": "2026-12-21",
+    "ort": [
+     "Kwarare",
+     970.3,
+     404.3
+    ],
+    "q": [
+     {
+      "h": "Daily Trust",
+      "d": "2026-12-21",
+      "k": "Nigerianische Tageszeitung; stützt sich auf einen Gemeinderat und einen anonymen Polizisten.",
+      "u": "https://dailytrust.com/five-bandits-killed-as-residents-repel-attack-in-sokoto/"
+     }
+    ],
+    "satz": "Bewohner des Dorfes Kwarare wehren einen Angriff ab. Ein Bewohner und fünf Angreifer sterben, sagt der Gemeinderat.",
+    "mehr": "Der Kampf dauerte etwa eine Stunde. Getreidespeicher brannten ab.",
+    "offen": "Ob die Zahlen stimmen. Die Polizei hatte sich noch nicht geäußert."
+   }
+  ],
+  "alt": "Nordwestnigeria",
+  "vl": "Nigeria",
+  "vo": "Nordwesten"
+ },
+ "karte": {
+  "id": "nigeria-nordwest",
+  "name": {
+   "$": "/text/name"
+  },
+  "land": {
+   "$": "/text/land"
+  },
+  "region": {
+   "$": "/text/region"
+  },
+  "art": {
+   "$": "/text/art"
+  },
+  "art2": {
+   "$": "/text/art2"
+  },
+  "kurz": {
+   "$": "/text/kurz"
+  },
+  "stand_datum": {
+   "$": "/text/stand_datum"
+  },
+  "beginn_jahr": {
+   "$": "/text/beginn_jahr"
+  },
+  "x": 973.6,
+  "y": 404.3,
+  "bekannt": false,
+  "krise": "krieg",
+  "banden": true,
+  "karte": {
+   "wer": "Banden VS Dörfer und Armee",
+   "seit": {
+    "$": "/text/eckdaten/beginn/text"
+   },
+   "warum": "Viehhirten verloren Weidewege, weil immer mehr Land verkauft wurde. Es folgten Viehdiebstahl, Bürgerwehren und Rache. Daraus entstanden ab 2011 Banden, die von Angriffen und Lösegeld leben.",
+   "tote": "Belegt: rund 770 Zivilisten, rund 1.600 Kämpfer. Bei rund 910 weiteren ist es unklar.",
+   "folgen": "Rund 737.000 Vertriebene."
+  },
+  "folgen": [
+   "hunger",
+   "flucht"
+  ],
+  "neu": "2026-12-21",
+  "sb": 48,
+  "nz": {
+   "d": "2026-12-21",
+   "k": "Dorf wehrt Angriff ab",
+   "o": "Nigeria, Sokoto"
+  },
+  "alt": {
+   "$": "/text/alt"
+  },
+  "vl": {
+   "$": "/text/vl"
+  },
+  "vo": {
+   "$": "/text/vo"
+  }
+ },
+ "teilen": {
+  "id": "nigeria-nordwest",
+  "name": {
+   "$": "/text/name"
+  },
+  "land": {
+   "$": "/text/land"
+  },
+  "stand": {
+   "$": "/text/stand_datum"
+  },
+  "x": 973.6,
+  "y": 404.3,
+  "seit": {
+   "$": "/text/eckdaten/beginn/text"
+  },
+  "wer": {
+   "$": "/karte/karte/wer"
+  },
+  "warum": {
+   "$": "/karte/karte/warum"
+  },
+  "worum": {
+   "$": "/text/verlauf/worum"
+  },
+  "q": [
+   "UNIDIR",
+   "taz"
+  ],
+  "st": [
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/0/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/0/satz"
+    },
+    "q": [
+     "UNIDIR"
+    ],
+    "f": null,
+    "p": [
+     [
+      978.6,
+      429.8
+     ]
+    ]
+   },
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/1/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/1/satz"
+    },
+    "q": [
+     "UNIDIR"
+    ],
+    "f": null,
+    "p": [
+     [
+      965.3,
+      406
+     ],
+     [
+      968.1,
+      401.1
+     ],
+     [
+      968.8,
+      401.1
+     ],
+     [
+      972.3,
+      423.5
+     ],
+     [
+      973.7,
+      407.4
+     ],
+     [
+      978.6,
+      429.8
+     ],
+     [
+      980,
+      409.5
+     ],
+     [
+      980.7,
+      406.7
+     ],
+     [
+      980.7,
+      420
+     ],
+     [
+      981.4,
+      401.1
+     ],
+     [
+      982.1,
+      415.8
+     ],
+     [
+      982.1,
+      421.4
+     ],
+     [
+      983.5,
+      425.6
+     ],
+     [
+      984.9,
+      424.9
+     ],
+     [
+      984.9,
+      427
+     ],
+     [
+      987,
+      420.7
+     ]
+    ]
+   },
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/2/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/2/satz"
+    },
+    "q": [
+     "UNIDIR"
+    ],
+    "f": null,
+    "p": [
+     [
+      979.3,
+      421.4
+     ],
+     [
+      980.7,
+      420
+     ],
+     [
+      982.1,
+      415.8
+     ],
+     [
+      984.2,
+      427
+     ],
+     [
+      985.6,
+      414.4
+     ],
+     [
+      985.6,
+      429.1
+     ],
+     [
+      986.3,
+      426.3
+     ],
+     [
+      987,
+      420.7
+     ]
+    ]
+   },
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/3/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/3/satz"
+    },
+    "q": [
+     "UNIDIR"
+    ],
+    "f": {
+     "d": "nigeria-nordwest/3/0",
+     "cap": "Thiès im Senegal, 17. Februar 2020: nigerianische Soldaten bei einer Übung.",
+     "von": "USAFRICOM",
+     "liz": "CC BY 2.0",
+     "a": 1
+    },
+    "p": [
+     [
+      963.9,
+      424.2
+     ],
+     [
+      975.1,
+      406.7
+     ],
+     [
+      975.8,
+      404.6
+     ],
+     [
+      975.8,
+      409.5
+     ],
+     [
+      977.2,
+      422.8
+     ],
+     [
+      978.6,
+      429.8
+     ],
+     [
+      979.3,
+      421.4
+     ],
+     [
+      980,
+      415.1
+     ],
+     [
+      982.1,
+      415.8
+     ],
+     [
+      983.5,
+      425.6
+     ],
+     [
+      984.9,
+      422.1
+     ],
+     [
+      984.9,
+      424.9
+     ],
+     [
+      986.3,
+      424.9
+     ],
+     [
+      986.3,
+      426.3
+     ],
+     [
+      987,
+      424.9
+     ]
+    ]
+   },
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/4/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/4/satz"
+    },
+    "q": [
+     "Premium Times"
+    ],
+    "f": null,
+    "p": [
+     [
+      959.7,
+      405.3
+     ],
+     [
+      960.4,
+      404.6
+     ],
+     [
+      960.4,
+      409.5
+     ],
+     [
+      961.1,
+      406.7
+     ],
+     [
+      961.1,
+      415.1
+     ],
+     [
+      962.5,
+      406
+     ],
+     [
+      963.2,
+      403.9
+     ],
+     [
+      965.3,
+      396.2
+     ],
+     [
+      965.3,
+      397.6
+     ],
+     [
+      966,
+      399.7
+     ],
+     [
+      966,
+      417.9
+     ],
+     [
+      966.7,
+      396.2
+     ],
+     [
+      966.7,
+      397.6
+     ],
+     [
+      966.7,
+      398.3
+     ],
+     [
+      967.4,
+      396.9
+     ],
+     [
+      967.4,
+      398.3
+     ],
+     [
+      967.4,
+      399
+     ],
+     [
+      968.1,
+      396.9
+     ],
+     [
+      968.8,
+      401.1
+     ],
+     [
+      974.4,
+      397.6
+     ],
+     [
+      974.4,
+      399.7
+     ],
+     [
+      975.1,
+      399.7
+     ],
+     [
+      975.1,
+      401.1
+     ],
+     [
+      975.1,
+      402.5
+     ],
+     [
+      975.1,
+      404.6
+     ],
+     [
+      975.1,
+      422.1
+     ],
+     [
+      975.8,
+      404.6
+     ],
+     [
+      975.8,
+      405.3
+     ],
+     [
+      975.8,
+      406.7
+     ],
+     [
+      975.8,
+      420.7
+     ],
+     [
+      975.8,
+      430.5
+     ],
+     [
+      976.5,
+      399
+     ],
+     [
+      977.9,
+      408.8
+     ],
+     [
+      978.6,
+      412.3
+     ],
+     [
+      980.7,
+      410.2
+     ],
+     [
+      980.7,
+      411.6
+     ],
+     [
+      980.7,
+      417.9
+     ],
+     [
+      981.4,
+      410.2
+     ],
+     [
+      982.1,
+      420.7
+     ]
+    ]
+   },
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/5/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/5/satz"
+    },
+    "q": [
+     "taz"
+    ],
+    "f": null,
+    "p": [
+     [
+      959.7,
+      405.3
+     ],
+     [
+      960.4,
+      404.6
+     ],
+     [
+      960.4,
+      409.5
+     ],
+     [
+      961.1,
+      406.7
+     ],
+     [
+      961.1,
+      415.1
+     ],
+     [
+      962.5,
+      406
+     ],
+     [
+      963.2,
+      403.9
+     ],
+     [
+      965.3,
+      396.2
+     ],
+     [
+      965.3,
+      397.6
+     ],
+     [
+      966,
+      399.7
+     ],
+     [
+      966,
+      417.9
+     ],
+     [
+      966.7,
+      396.2
+     ],
+     [
+      966.7,
+      397.6
+     ],
+     [
+      966.7,
+      398.3
+     ],
+     [
+      967.4,
+      396.9
+     ],
+     [
+      967.4,
+      398.3
+     ],
+     [
+      967.4,
+      399
+     ],
+     [
+      968.1,
+      396.9
+     ],
+     [
+      968.8,
+      401.1
+     ],
+     [
+      974.4,
+      397.6
+     ],
+     [
+      974.4,
+      399.7
+     ],
+     [
+      975.1,
+      399.7
+     ],
+     [
+      975.1,
+      401.1
+     ],
+     [
+      975.1,
+      402.5
+     ],
+     [
+      975.1,
+      404.6
+     ],
+     [
+      975.1,
+      422.1
+     ],
+     [
+      975.8,
+      404.6
+     ],
+     [
+      975.8,
+      405.3
+     ],
+     [
+      975.8,
+      406.7
+     ],
+     [
+      975.8,
+      420.7
+     ],
+     [
+      975.8,
+      430.5
+     ],
+     [
+      976.5,
+      399
+     ],
+     [
+      977.9,
+      408.8
+     ],
+     [
+      978.6,
+      412.3
+     ],
+     [
+      980.7,
+      410.2
+     ],
+     [
+      980.7,
+      411.6
+     ],
+     [
+      980.7,
+      417.9
+     ],
+     [
+      981.4,
+      410.2
+     ],
+     [
+      982.1,
+      420.7
+     ]
+    ]
+   },
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/6/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/6/satz"
+    },
+    "q": [
+     "Daily Trust",
+     "Arise News"
+    ],
+    "f": null,
+    "p": [
+     [
+      960.4,
+      420.7
+     ],
+     [
+      961.8,
+      412.3
+     ],
+     [
+      962.5,
+      413.7
+     ],
+     [
+      962.5,
+      417.2
+     ],
+     [
+      963.9,
+      404.6
+     ],
+     [
+      964.6,
+      418.6
+     ],
+     [
+      965.3,
+      415.1
+     ],
+     [
+      968.1,
+      396.2
+     ],
+     [
+      972.3,
+      396.9
+     ],
+     [
+      972.3,
+      409.5
+     ],
+     [
+      973,
+      396.9
+     ],
+     [
+      973,
+      397.6
+     ],
+     [
+      973.7,
+      396.2
+     ],
+     [
+      973.7,
+      396.9
+     ],
+     [
+      973.7,
+      397.6
+     ],
+     [
+      973.7,
+      422.8
+     ],
+     [
+      974.4,
+      396.9
+     ],
+     [
+      974.4,
+      397.6
+     ],
+     [
+      974.4,
+      398.3
+     ],
+     [
+      974.4,
+      399.7
+     ],
+     [
+      974.4,
+      426.3
+     ],
+     [
+      975.1,
+      399
+     ],
+     [
+      975.1,
+      399.7
+     ],
+     [
+      977.2,
+      409.5
+     ],
+     [
+      977.9,
+      426.3
+     ],
+     [
+      981.4,
+      406.7
+     ],
+     [
+      981.4,
+      409.5
+     ]
+    ]
+   }
+  ],
+  "tote": [
+   {
+    "k": "Zivilisten",
+    "t": {
+     "$": "/text/eckdaten/zivil/text"
+    },
+    "h": ""
+   },
+   {
+    "k": "Soldaten und Kämpfer",
+    "t": {
+     "$": "/text/eckdaten/soldaten/text"
+    },
+    "h": ""
+   },
+   {
+    "k": "Nicht zuzuordnen",
+    "t": {
+     "$": "/text/eckdaten/unklar/text"
+    },
+    "h": ""
+   }
+  ],
+  "totq": [
+   "UCDP"
+  ],
+  "zeitraum": "Januar 2011 bis November 2026, sechs Bundesstaaten im Nordwesten",
+  "anm": {
+   "$": "/text/eckdaten/anmerkung"
+  },
+  "totst": {
+   "$": "/text/eckdaten/stand"
+  },
+  "narr": [
+   {
+    "n": {
+     "$": "/text/verlauf/gruppen/2/name"
+    },
+    "t": {
+     "$": "/text/narrative/0/konflikt/text"
+    },
+    "q": [
+     "Daily Trust / Trust TV"
+    ]
+   },
+   {
+    "n": {
+     "$": "/text/verlauf/gruppen/3/name"
+    },
+    "t": {
+     "$": "/text/narrative/1/konflikt/text"
+    },
+    "q": [
+     "News Agency of Nigeria"
+    ]
+   }
+  ],
+  "n": [
+   [
+    "Kano",
+    986.4,
+    408.8
+   ],
+   [
+    "Zamfara",
+    972.1,
+    408
+   ],
+   [
+    "Birnin Gwari",
+    976.8,
+    416.1
+   ],
+   [
+    "Katsina",
+    981.3,
+    401.5
+   ]
+  ],
+  "alt": {
+   "$": "/text/alt"
+  },
+  "vl": {
+   "$": "/text/vl"
+  },
+  "vo": {
+   "$": "/text/vo"
+  }
+ },
+ "suche": {
+  "g": [
+   "Bewaffnete Banden",
+   "Regierung und Armee"
+  ],
+  "w": "Abuja Adamu Angegriffen Anka Augen Ausführlicher Aussteiger BICC Bandenanführer Bandenchef Banditen Banditentum Bello Bisher Bonner Bundesstaats Bürgerwehren Dansadau Diplomaten Einbindung Etiketten Fachtagung Faskari Frankfurt Fulani Fulbe Gegenwehr Gemeinderats Gemeinschaften Geräte Gesellschaft Getreidespeicher Gouverneure Gusau Hausa Hausa-Dörfer Interview Jabo Kanada Katsina Kebbi Kinderhilfswerk Konfliktforschungsinstitut Kwarare Laka Leuten Main Mitmachen Mittelsleute Mittelsmänner Märkten Nachbarorten Nachfolger Nordwest Nordwestnigeria Raub Regierungsamt Schutzzaun Schweden Shagari Shinkafi Sicherheitsbericht Sokoto Sonst Tambuwal Telefonumfrage Turji UN-Befragung UN-Forscher UN-Hilfsplan UN-Migrationsorganisation Unrecht Verwaltungsbezirken Viehdiebe Viehdiebstahl Viehhirten Viehraub Vorbeugung Weiden Weidewege Zahlungen Zamfara Zusammenhang Zählungen"
+ }
+}

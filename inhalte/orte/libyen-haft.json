@@ -1,0 +1,1215 @@
+{
+ "id": "libyen-haft",
+ "text": {
+  "id": "libyen-haft",
+  "name": "Libyen, Haftzentren im Westen",
+  "land": "Libyen",
+  "region": "Nordafrika",
+  "lat": 32.6,
+  "lon": 13.2,
+  "alltag_land": "Libyen",
+  "art": "herrschaft",
+  "art2": null,
+  "kurz": "In und um Tripolis halten Milizen und Behörden Migranten und auch Libyer willkürlich fest. Viele kommen laut UN nur gegen Lösegeld frei.",
+  "beginn_jahr": 2014,
+  "dauer_worte": "Ein Kind, das zu Beginn geboren wurde, geht heute in die weiterführende Schule",
+  "reichweite": "region",
+  "verlauf": {
+   "wo": "Libyen liegt in Nordafrika am Mittelmeer. Tripolis ist die Hauptstadt.",
+   "worum": "Bewaffnete und Behörden sperren Menschen willkürlich ein, oft um Geld zu erpressen.",
+   "menschen": "Eingesperrte berichten von Schlägen. Ein Mann traut sich an manchen Tagen nicht vor die Tür.",
+   "bleibt": "Mit der Haft lässt sich Geld verdienen. Bestraft wird das laut Vereinten Nationen fast nie.",
+   "gruppen": [
+    {
+     "k": "inhaft",
+     "typ": "menschen",
+     "name": "Eingesperrte Menschen",
+     "wer": "Eingewanderte und auch Libyer.",
+     "will": "Ein Mann sagt, er kam nur gegen Geld frei.",
+     "q": [
+      3,
+      7
+     ],
+     "helfer": [
+      {
+       "wer": "Hilfswerk der Vereinten Nationen",
+       "womit": "Es versorgt Menschen in einzelnen Haftlagern.",
+       "grund": "Das ist Auftrag der Vereinten Nationen: Ihre Charta verlangt, Frieden zu sichern und bei Not zusammenzuarbeiten.",
+       "eigen": null,
+       "q": [
+        4,
+        12
+       ],
+       "kurz": "Vereinte Nationen",
+       "ab": 2026
+      },
+      {
+       "wer": "Menschenrechtsgruppen aus Libyen",
+       "womit": "Sie schreiben Gewalt und Entführungen auf und machen sie öffentlich.",
+       "grund": null,
+       "eigen": null,
+       "q": [
+        2
+       ],
+       "kurz": null
+      }
+     ],
+     "anders": null
+    },
+    {
+     "k": "milizen",
+     "typ": "bewaffnete",
+     "name": "Bewaffnete Gruppen",
+     "wer": "Es sind Milizen. Laut einem Fachmann beherrschen sie die meisten Haftorte.",
+     "will": null,
+     "q": [
+      8
+     ],
+     "helfer": [
+      {
+       "wer": "Europäische Union",
+       "womit": "Kritiker sagen: Sie arbeitet mit Milizen zusammen, die Menschen auf dem Weg nach Europa aufhalten.",
+       "grund": "Die EU sagt: Sie will die Grenze stärken und die Lage der Menschen verbessern.",
+       "eigen": null,
+       "q": [
+        2,
+        7,
+        11
+       ],
+       "kurz": null
+      }
+     ],
+     "anders": {
+      "text": "Ein Beschuldigter steht vor dem Weltstrafgericht. Er bestreitet, dass das Gericht über ihn urteilen darf.",
+      "q": [
+       5
+      ]
+     }
+    },
+    {
+     "k": "staat",
+     "typ": "regierung",
+     "name": "Libyscher Staat",
+     "wer": "Die Regierung in Tripolis, ihre Behörden und die Küstenwache.",
+     "will": "Er will gegen verbotene Einwanderung vorgehen.",
+     "q": [
+      4,
+      8
+     ],
+     "helfer": [
+      {
+       "wer": "Europäische Union",
+       "womit": "Sie hilft der Küstenwache seit 2016 mit Geld, Schulung und Ausrüstung.",
+       "grund": {
+        "$": "/text/verlauf/gruppen/1/helfer/0/grund"
+       },
+       "eigen": "Der zuständige EU-Kommissar sagt: Es sollen weniger Menschen unerlaubt nach Europa kommen.",
+       "q": [
+        2,
+        8,
+        11
+       ],
+       "kurz": "Europäische Union",
+       "ab": 2016
+      }
+     ],
+     "anders": {
+      "text": "Europa will weniger Boote. Fachleute warnen: So wird es abhängig und erpressbar. Der bessere Schutz der Menschen blieb aus.",
+      "q": [
+       8
+      ]
+     }
+    },
+    {
+     "k": "eu",
+     "typ": "ausland",
+     "name": "Europäische Union",
+     "wer": "Sie hilft der Küstenwache, die Boote stoppt und Menschen zurückbringt.",
+     "will": null,
+     "q": [
+      8
+     ],
+     "helfer": [
+      {
+       "wer": "Libyscher Staat und seine Küstenwache",
+       "womit": "Sie fangen Boote ab und bringen die Menschen zurück nach Libyen.",
+       "grund": null,
+       "eigen": "Kritiker sagen: Sie bekommen dafür Geld, Material und Anerkennung.",
+       "q": [
+        2,
+        8
+       ],
+       "kurz": null
+      }
+     ],
+     "anders": {
+      "text": "Die EU spricht von besserem Schutz. Menschenrechtler verlangen, dass sie die Zusammenarbeit beendet.",
+      "q": [
+       2,
+       11
+      ]
+     }
+    }
+   ],
+   "stationen": [
+    {
+     "jahr": "2010",
+     "satz": "Libyen stellt unerlaubte Einreise und unerlaubten Aufenthalt unter Strafe.",
+     "warum": null,
+     "q": [
+      8
+     ],
+     "lage": [
+      [
+       "staat",
+       "druck",
+       "inhaft"
+      ]
+     ],
+     "nr": "n0",
+     "text": "Libyen stellt 2010 unerlaubte Einreise und unerlaubten Aufenthalt unter Strafe. Das Gesetz erlaubt Haft ohne feste Dauer [8]."
+    },
+    {
+     "jahr": "2014",
+     "satz": "Zwei Lager streiten um die Macht in Libyen. Bewaffnete Gruppen beherrschen viele Haftorte.",
+     "warum": "Ein Gesetz erlaubt Haft ohne feste Dauer.",
+     "q": [
+      8
+     ],
+     "lage": [
+      [
+       "milizen",
+       "druck",
+       "inhaft"
+      ]
+     ],
+     "nr": "0",
+     "beginn": {
+      "$": "/text/eckdaten/beginn/hinweis"
+     },
+     "text": "Seit 2014 streiten zwei Lager um die Macht, eines im Westen und eines im Osten. Die meisten Haftorte beherrschen nach Angaben eines Fachmanns Milizen [8]."
+    },
+    {
+     "jahr": "2016",
+     "satz": "Europa hilft nun der Küstenwache. Sie stoppt Boote und bringt Menschen zurück nach Libyen.",
+     "warum": null,
+     "q": [
+      8
+     ],
+     "lage": [
+      [
+       "eu",
+       "hilfe",
+       "staat"
+      ],
+      [
+       "milizen",
+       "druck",
+       "inhaft"
+      ]
+     ],
+     "nr": "1",
+     "text": "2016 beginnt die EU, die libysche Küstenwache zu unterstützen. Diese stoppt Boote und bringt Menschen zurück nach Libyen [8]. Dort ist Haft laut UN zu einem Geschäft mit Lösegeld geworden [3]."
+    },
+    {
+     "jahr": "2025",
+     "satz": "Deutschland nimmt einen Verdächtigen fest. Er kommt vor ein Gericht in Den Haag.",
+     "warum": "Er soll in einem Gefängnis in Tripolis viel Macht gehabt haben. Bewiesen ist das nicht.",
+     "q": [
+      3,
+      5
+     ],
+     "lage": [
+      [
+       "milizen",
+       "druck",
+       "inhaft"
+      ]
+     ],
+     "nr": "2",
+     "text": "Bestraft wird das fast nie [3]. 2025 nimmt Deutschland einen Verdächtigen fest, der im Gefängnis Mitiga in Tripolis viel Macht gehabt haben soll. Er kommt vor ein Gericht in Den Haag, bewiesen ist nichts [5]."
+    },
+    {
+     "jahr": "Juli 2026",
+     "satz": "Der Internationale Strafgerichtshof lässt die Anklage gegen Khaled El Hishri zu. Es geht um das Gefängnis Mitiga.",
+     "warum": null,
+     "q": [
+      5
+     ],
+     "lage": [],
+     "nr": "n1",
+     "text": "Im Juli 2026 lässt der Internationale Strafgerichtshof die Anklage gegen ihn zu. Er heißt Khaled El Hishri [5]."
+    },
+    {
+     "jahr": "2026",
+     "satz": "Nach nächtlichen Razzien sind Haftzentren im Westen von Libyen überfüllt.",
+     "warum": "Die Regierung will gegen verbotene Einwanderung vorgehen.",
+     "q": [
+      4,
+      6
+     ],
+     "lage": [
+      [
+       "staat",
+       "druck",
+       "inhaft"
+      ],
+      [
+       "milizen",
+       "druck",
+       "inhaft"
+      ],
+      [
+       "eu",
+       "hilfe",
+       "staat"
+      ]
+     ],
+     "nr": "3",
+     "text": "In Libyen gehen die Festnahmen weiter. Nach nächtlichen Razzien sind Haftzentren im Westen überfüllt. Die Regierung will gegen unerlaubte Einwanderung vorgehen [4][6]."
+    },
+    {
+     "jahr": "22. Dezember 2026",
+     "satz": "Fünf Mitglieder einer bewaffneten Einheit und zwei weitere Beschuldigte kommen in Untersuchungshaft.",
+     "warum": null,
+     "q": [
+      1
+     ],
+     "lage": [
+      [
+       "staat",
+       "druck",
+       "milizen"
+      ]
+     ],
+     "nr": "n2",
+     "text": "Kurz vor Jahresende kommen fünf Mitglieder einer bewaffneten Einheit und zwei weitere Beschuldigte in Untersuchungshaft [1]."
+    }
+   ]
+  },
+  "entstehung": "Libyen stellt seit 2010 unerlaubte Einreise und unerlaubten Aufenthalt unter Strafe. Das Gesetz erlaubt Haft ohne feste Dauer [8]. Seit 2014 konkurrieren zwei Machtzentren: die Regierung in Tripolis im Westen und die Truppen der Familie Haftar im Osten [8]. Die meisten Haftorte kontrollieren nach Angaben eines libyschen Fachmanns Milizen [8]. Ein Beispiel ist das Gefängnis Mitiga in Tripolis, geprägt von der Miliz Rada, die später einen staatlichen Auftrag bekam. Der Internationale Strafgerichtshof untersucht mutmaßliche Taten dort von 2014 bis 2020 an libyschen Frauen und Männern und an Migranten [5]. Seit 2016 unterstützt die EU die libysche Küstenwache, die Boote abfängt und Menschen zurückbringt [8]. Nach einem UN-Bericht ist aus der Haft ein Geschäft geworden: Bewaffnete erpressen Lösegeld, verkaufen Menschen weiter und zwingen sie zur Arbeit. Bestraft werde das fast nie [3].",
+  "stand": "Am 22. Dezember 2026 meldete die staatliche Agentur LANA Untersuchungshaft für fünf Mitglieder einer bewaffneten Einheit und zwei weitere Beschuldigte. Die Staatsanwaltschaft in Misrata wirft ihnen vor, neun Migranten aus Bangladesch festgehalten und gegen Geld an Menschenhändler übergeben zu haben [1]. Solche Verfahren sind laut UN selten [3]. Die Organisation Libya Crimes Watch zählt seit Juni Tausende willkürlich festgehaltene Migranten in West und Ost [2]. Nach nächtlichen Razzien im Sommer waren die Haftzentren Tajoura und Bir al-Ghanam im Westen stark überfüllt [6]. Im Juli ließ der Internationale Strafgerichtshof die Anklage gegen Khaled El Hishri zu, der im Gefängnis Mitiga eine führende Rolle gehabt haben soll [5]. Den früheren Direktor von Mitiga, Osama Njeem, verurteilte ein Gericht in Tripolis im Juni zu gut sieben Jahren Haft. Nach Hinweisen an die Ankläger in Den Haag ist er aber auf freiem Fuß [5].",
+  "stand_datum": "2026-12-22",
+  "ausblick": "Am 4. Mai 2027 soll in Den Haag der Prozess gegen El Hishri beginnen, der erste des Strafgerichtshofs zu Libyen. Im November war über seine Beschwerde gegen die Zuständigkeit noch nicht entschieden. US-Sanktionen gegen das Gericht könnten weitere Ermittlungen verzögern [5]. Besserung hieße: Die UN dürfen alle Haftorte besuchen, Schutzbedürftige kommen frei, und Fälle wie der aus Misrata enden mit Urteilen. Schlechter wird es, wenn neue Razzien die Zentren weiter füllen. Viel hängt davon ab, ob Europa Einheiten weiter unterstützt, denen Menschenrechtler Misshandlungen vorwerfen [2].",
+  "umstritten": "Niemand weiß, wie viele Menschen in inoffiziellen Haftorten sitzen. Die UN-Zahlen erfassen nur offizielle Zentren [4]. Die Vorwürfe gegen El Hishri sind nicht bewiesen, er bestreitet die Zuständigkeit des Gerichts [5]. Auch im Fall Misrata gibt es noch kein Urteil [1].",
+  "blickwinkel": [
+   {
+    "wer": "Jalloh, lebt seit über drei Jahren in Tripolis",
+    "sicht": "Er engagiert sich bei der Selbstorganisation Refugees in Libya und bleibt aus Angst anonym. Er saß mehrfach in Haft, zuletzt im November. Bewacher hätten ihn geschlagen, frei kam er gegen Lösegeld. An Tagen mit Protesten gegen Migranten geht er nicht vor die Tür.",
+    "q": [
+     7
+    ]
+   },
+   {
+    "wer": "Innenministerium in Tripolis",
+    "sicht": "Das Ministerium kündigte im Mai an, drei Haftzentren im Westen wieder zu öffnen. Es stellt das als Teil einer Strategie gegen unerlaubte Einwanderung dar. Die Zentren sollen nach seinen Angaben humanitäre Standards und die Menschenrechte einhalten.",
+    "q": [
+     4
+    ]
+   },
+   {
+    "wer": "Libya Crimes Watch, libysche Menschenrechtsorganisation",
+    "sicht": "Die Organisation wirft Behörden und Milizen in beiden Landesteilen Folter, Verschwindenlassen und Menschenhandel vor. Von der EU verlangt sie, beteiligte Einheiten nicht länger mit Geld, Ausrüstung und Ausbildung zu unterstützen.",
+    "q": [
+     2
+    ]
+   },
+   {
+    "wer": "UN-Menschenrechtsbüro und UN-Mission in Libyen",
+    "sicht": "Sie sehen kein Versagen Einzelner, sondern ein eingespieltes Geschäft, an dem auch staatliche Stellen beteiligt sind. Trotz mehrfacher Anfragen durften ihre Fachleute mehrere Haftzentren im Osten und Westen nicht besuchen.",
+    "q": [
+     3
+    ]
+   }
+  ],
+  "groesse": [
+   {
+    "worte": "Etwa jeder achte Mensch in Libyen ist zugewandert. Ein geregeltes Asylverfahren gibt es für niemanden.",
+    "beleg": {
+     "zahl": "knapp 944.000 von rund 7,4 Millionen Menschen",
+     "bezug": "Zählung der UN-Organisation für Migration; 944.000 : 7,4 Mio. = 12,8 %",
+     "stand": "2026-04",
+     "q": [
+      8
+     ]
+    }
+   },
+   {
+    "worte": "Fast die Hälfte der Menschen in den offiziellen Haftzentren braucht nach Einschätzung der UN Schutz vor Verfolgung oder Krieg.",
+    "beleg": {
+     "zahl": "etwa 3.619 von etwa 7.717 Menschen",
+     "bezug": "Nur offizielle Haftzentren, ganz Libyen; 3.619 : 7.717 = 47 %. Inoffizielle Haftorte sind nicht erfasst.",
+     "stand": "2026-07-19",
+     "q": [
+      4
+     ]
+    }
+   },
+   {
+    "worte": "Wer auf dem Mittelmeer abgefangen und nach Libyen zurückgebracht wird, kommt nach Angaben des UN-Flüchtlingshilfswerks in Haft.",
+    "beleg": {
+     "zahl": "9.934 Menschen auf See abgefangen und zurückgebracht",
+     "bezug": "1. Januar bis 13. Juni 2026, ganz Libyen; laut UN-Flüchtlingshilfswerk werden alle inhaftiert",
+     "stand": "2026-06-13",
+     "q": [
+      6
+     ]
+    }
+   }
+  ],
+  "warum": {
+   "text": "Über Boote auf dem Mittelmeer wird in Deutschland oft berichtet, über die Haft davor und danach nach unserem Eindruck viel seltener. Von außen kommt kaum jemand hinein, selbst die UN erhielten zu mehreren Zentren keinen Zutritt [3]. Viele Helfer äußern sich kaum öffentlich: UN-Stellen und Hilfsorganisationen brauchen Visa und Zugang von genau den Behörden, die festnehmen, heißt es in einem Beitrag beim Global Detention Project [6]. Hinzu kommt das Wort Migration. Es klingt nach Verwaltung, nicht nach Geiselhaft. Und Europa ist beteiligt, weil es die Küstenwache unterstützt [8].",
+   "gruende": [
+    "zugang",
+    "verstrickung",
+    "benennung"
+   ],
+   "art": "einschätzung"
+  },
+  "deutschland": {
+   "text": "Deutschland nahm El Hishri im Juli 2025 fest und übergab ihn an das Gericht in Den Haag [3]. Zugleich verlängerte der Bundestag am 12. November 2026 den Bundeswehreinsatz in der EU-Mission IRINI vor Libyen um ein Jahr [9]. Die Mission soll Waffenschmuggel aufdecken und hilft auch, die libysche Küstenwache aufzubauen [10]."
+  },
+  "deutsch_lesen": [
+   {
+    "medium": "Bundeszentrale für politische Bildung",
+    "titel": "Migration und Flucht nach Libyen",
+    "datum": "2026-10-02",
+    "url": "https://www.bpb.de/themen/migration-integration/regionalprofile/582020/migration-und-flucht-nach-libyen/"
+   },
+   {
+    "medium": "taz",
+    "titel": "Libyscher Kommandant wegen Folter von Migrant:innen vor IStGH",
+    "datum": "2026-05-20",
+    "url": "https://taz.de/Internationaler-Strafgerichtshof/!6180561/"
+   }
+  ],
+  "echo": {
+   "bundestag": {
+    "n": 67,
+    "titel": "„Libyen“"
+   },
+   "wiki": {
+    "n": 82,
+    "titel": "Sklaverei in Libyen"
+   }
+  },
+  "quellen": [
+   {
+    "n": 1,
+    "titel": "Staatsanwaltschaft ordnet Haft für fünf Mitglieder einer Einsatztruppe an (arabisch)",
+    "hrsg": "Libysche Nachrichtenagentur LANA",
+    "datum": "2026-12-22",
+    "url": "https://lana.gov.ly/post.php?id=372684&lang=ar",
+    "typ": "staat",
+    "kontext": "Staatliche Agentur; gibt die Mitteilung des Generalstaatsanwalts wieder, keine Stimme der Beschuldigten"
+   },
+   {
+    "n": 2,
+    "titel": "Statement: Escalating violations against migrants amid persistent impunity and continued European support",
+    "hrsg": "Libya Crimes Watch",
+    "datum": "2026-12-18",
+    "url": "https://lcw.ngo/en/blog/statement-escalating-violations-against-migrants-amid-persistent-impunity-and-continued-european-support/",
+    "typ": "ngo",
+    "kontext": "Libysche Menschenrechtsorganisation; eigene Fallsammlung, verbunden mit Forderungen an die EU"
+   },
+   {
+    "n": 3,
+    "titel": "Business as Usual: Bericht über Verletzungen der Rechte von Migranten in Libyen (englisch)",
+    "hrsg": "UN-Mission in Libyen (UNSMIL) und UN-Menschenrechtsbüro",
+    "datum": "2026-02-17",
+    "url": "https://unsmil.unmissions.org/sites/default/files/2026-02/unsmil-ohchr_business_as_usual_-_en_with_layout_final.pdf",
+    "typ": "un",
+    "kontext": "Beruht auf über 95 Gesprächen mit Betroffenen von Anfang 2024 bis November 2025"
+   },
+   {
+    "n": 4,
+    "titel": "United Nations Support Mission in Libya: Report of the Secretary-General, S/2026/661",
+    "hrsg": "UN-Generalsekretär",
+    "datum": "2026-08-10",
+    "url": "https://unsmil.unmissions.org/sites/default/files/2026-08/n2619096.pdf",
+    "typ": "un",
+    "kontext": "Regelmäßiger Bericht an den Sicherheitsrat; Haftzahlen nur aus offiziellen Zentren"
+   },
+   {
+    "n": 5,
+    "titel": "32nd Report of the Office of the Prosecutor on the Situation in Libya",
+    "hrsg": "Internationaler Strafgerichtshof, Anklagebehörde",
+    "datum": "2026-11",
+    "url": "https://www.icc-cpi.int/sites/default/files/2026-11/EN%20-%20UNSC%2032nd%20Report%20on%20the%20Situation%20in%20Libya%20-%20OTP-ICC.pdf",
+    "typ": "gericht",
+    "kontext": "Bericht der Anklage an den Sicherheitsrat; gibt die Sicht der Anklage wieder, kein Urteil"
+   },
+   {
+    "n": 6,
+    "titel": "Mass Raids, Mass Expulsions, Conflicting Data, and Deafening Silence",
+    "hrsg": "Global Detention Project",
+    "datum": "2026-12-08",
+    "url": "https://www.globaldetentionproject.org/guest-post-mass-raids-mass-expulsions-conflicting-data-and-deafening-silence-who-accounts-for-the-people-vanishing-across-libya",
+    "typ": "ngo",
+    "kontext": "Gastbeitrag bei einer Organisation, die Abschiebehaft weltweit dokumentiert; kritisiert auch die UN"
+   },
+   {
+    "n": 7,
+    "titel": "Gefangen im europäischen Grenzregime",
+    "hrsg": "dilemma (Schweiz)",
+    "datum": "2026-12-09",
+    "url": "https://dilemma.ch/gefangen-im-europaeischen-grenzregime/",
+    "typ": "medien",
+    "kontext": "Recherche eines kleinen Schweizer Magazins; Telefongespräch mit einem anonymen Betroffenen"
+   },
+   {
+    "n": 8,
+    "titel": "Migration und Flucht nach Libyen",
+    "hrsg": "Bundeszentrale für politische Bildung (bpb)",
+    "datum": "2026-10-02",
+    "url": "https://www.bpb.de/themen/migration-integration/regionalprofile/582020/migration-und-flucht-nach-libyen/",
+    "typ": "forschung",
+    "kontext": "Länderprofil; die Autorin leitete bis 2025 das Libyen-Büro der Friedrich-Ebert-Stiftung"
+   },
+   {
+    "n": 9,
+    "titel": "Bundeswehr soll Einsatz im Mittelmeer (EUNAVFOR MED IRINI) verlängern",
+    "hrsg": "abgeordnetenwatch.de",
+    "datum": "2026-11-12",
+    "url": "https://www.abgeordnetenwatch.de/bundestag/21/abstimmungen/bundeswehr-soll-einsatz-im-mittelmeer-eunavfor-med-irini-verlaengern",
+    "typ": "ngo",
+    "kontext": "Transparenzportal; dokumentiert die namentliche Abstimmung im Bundestag"
+   },
+   {
+    "n": 10,
+    "titel": "Zentrales Mittelmeer: EUNAVFOR MED Irini",
+    "hrsg": "Bundeswehr",
+    "datum": "2026-06-02",
+    "url": "https://www.bundeswehr.de/de/auftrag/einsaetze/missionen/mittelmeer-unifil-irini-sea-guardian/zentrales-mittelmeer-eunavfor-med-irini",
+    "typ": "staat",
+    "kontext": "Eigene Darstellung der Bundeswehr; beschreibt Auftrag und Aufgaben, geht auf Kritik nicht ein"
+   },
+   {
+    "n": 11,
+    "titel": "How migration pushed Europe to cut deals with Libya's Haftars",
+    "hrsg": "Reuters, veröffentlicht bei Al-Monitor",
+    "datum": "2026-12-21",
+    "url": "https://www.al-monitor.com/originals/2026/12/how-migration-pushed-europe-cut-deals-libyas-haftars",
+    "typ": "medien",
+    "kontext": "Nachrichtenagentur, sprach mit mehr als einem Dutzend Beteiligten in Libyen und Europa. Nennt auch interne Papiere der EU."
+   },
+   {
+    "n": 12,
+    "titel": "Charta der Vereinten Nationen, Kapitel I: Ziele und Grundsätze",
+    "hrsg": "Vereinte Nationen",
+    "datum": "1945-06-26",
+    "url": "https://www.un.org/en/about-us/un-charter/chapter-1",
+    "typ": "un",
+    "kontext": "Gründungsvertrag von 1945. Er nennt die Ziele der Vereinten Nationen, nicht diesen Ort."
+   }
+  ],
+  "opfer": null,
+  "narrative": [
+   {
+    "k": "milizen",
+    "konflikt": null,
+    "ziele": null,
+    "gegner": null,
+    "unterstuetzer": [
+     {
+      "wer": "Europäische Union",
+      "konflikt": null,
+      "ziele": {
+       "text": "Die EU sagt, sie wolle die Grenze stärken und die Lage der Menschen verbessern.",
+       "q": [
+        2,
+        7,
+        11
+       ]
+      },
+      "gegner": null
+     }
+    ]
+   },
+   {
+    "k": "eu",
+    "konflikt": {
+     "text": "Die EU sagt, sie verbessere die Lage von Migranten in ganz Libyen.",
+     "q": [
+      11
+     ]
+    },
+    "ziele": {
+     "text": "Der zuständige Kommissar sagt, unerlaubte Einreisen sollten sinken und Leben auf dem Meer gerettet werden.",
+     "q": [
+      11
+     ]
+    },
+    "gegner": null,
+    "unterstuetzer": []
+   },
+   {
+    "k": "staat",
+    "konflikt": {
+     "text": "Das Innenministerium sagt, die Lager würden wieder geöffnet und sollten menschlich sein.",
+     "q": [
+      4,
+      8
+     ]
+    },
+    "ziele": {
+     "text": "Es sagt, es wolle unerlaubte Einreise bekämpfen.",
+     "q": [
+      4,
+      8
+     ]
+    },
+    "gegner": null,
+    "unterstuetzer": [
+     {
+      "wer": "Europäische Union",
+      "konflikt": null,
+      "ziele": {
+       "text": {
+        "$": "/text/narrative/0/unterstuetzer/0/ziele/text"
+       },
+       "q": [
+        2,
+        8,
+        11
+       ]
+      },
+      "gegner": null
+     }
+    ]
+   }
+  ],
+  "befunde": [
+   {
+    "zu": "Eingesperrte Menschen",
+    "text": "Die Vereinten Nationen nennen Lösegeld, Zwangsarbeit und Gewalt in der Haft ein Geschäft.",
+    "q": [
+     3,
+     8
+    ]
+   },
+   {
+    "zu": "Libyscher Staat",
+    "text": "Den Plan gegen unerlaubte Einreise gibt es. Menschlich ist die Haft nicht: Belegt sind Folter, Zwangsarbeit und Lösegeld, auch durch Leute des Staates.",
+    "q": [
+     3,
+     6,
+     8
+    ]
+   },
+   {
+    "zu": "Europäische Union",
+    "text": "In manchen Jahren kamen weniger Boote. Eine dauerhafte Lösung ist es laut Fachleuten nicht. Gerettete kommen zurück in Haft und Folter.",
+    "q": [
+     2,
+     8
+    ]
+   }
+  ],
+  "stimmen": [
+   {
+    "wer": "Eingesperrte Menschen",
+    "text": "Ein junger Mann erzählt: Man hat mich geschlagen und gefilmt. Erst nach einem Lösegeld kam ich frei.",
+    "q": [
+     7
+    ]
+   },
+   {
+    "wer": "Eingesperrte Menschen",
+    "text": "Sie suchen Arbeit oder Schutz. Viele wollen weiter nach Europa.",
+    "q": [
+     7,
+     8
+    ]
+   }
+  ],
+  "eckdaten": {
+   "beginn": {
+    "text": "2014",
+    "hinweis": "Das Land zerfällt in zwei Machtzentren",
+    "q": [
+     8
+    ]
+   },
+   "rechte": [
+    {
+     "text": "Die UN beschreiben Folter, Zwangsarbeit und Lösegeld in der Haft, auch durch Leute des Staates.",
+     "q": [
+      3
+     ]
+    },
+    {
+     "text": "Das Gesetz erlaubt Haft ohne feste Dauer.",
+     "q": [
+      8
+     ]
+    }
+   ],
+   "zivil": {
+    "text": "rund 1.000",
+    "von": 1009,
+    "bis": null,
+    "hinweis": "",
+    "q": [
+     "U"
+    ]
+   },
+   "soldaten": {
+    "text": "rund 5.900",
+    "von": 5852,
+    "bis": null,
+    "hinweis": "",
+    "q": [
+     "U"
+    ]
+   },
+   "unklar": {
+    "text": "rund 2.800",
+    "von": 2777,
+    "bis": null,
+    "hinweis": "",
+    "q": [
+     "U"
+    ]
+   },
+   "gezaehlt": {
+    "ab": "Mai 2014",
+    "bis": "November 2026",
+    "gebiet": "Krieg in ganz Libyen, nicht die Haftlager",
+    "gesamt": [
+     8908,
+     11529
+    ]
+   },
+   "anmerkung": "",
+   "quellen": {
+    "U": {
+     "hrsg": "UCDP, Universität Uppsala",
+     "titel": "Georeferenced Event Dataset 26.1 und Monatsdaten bis November 2026 (CC BY 4.0), eigene Auswertung",
+     "datum": "2026-11",
+     "url": "https://ucdp.uu.se/downloads/",
+     "kontext": "Forschungsprogramm in Schweden, das seit Jahrzehnten Kriegstote zählt."
+    }
+   },
+   "stand": "2026-12-23"
+  },
+  "zuletzt": [
+   {
+    "d": "2026-12-22",
+    "ort": [
+     "Misrata",
+     1021,
+     262.8
+    ],
+    "q": [
+     {
+      "h": "Libysche Nachrichtenagentur LANA",
+      "d": "2026-12-22",
+      "k": "Staatliche Agentur; gibt die Mitteilung des Generalstaatsanwalts wieder, keine Stimme der Beschuldigten",
+      "u": "https://lana.gov.ly/post.php?id=372684&lang=ar"
+     }
+    ],
+    "st": 6,
+    "satz": "Fünf Mitglieder einer bewaffneten Einheit und zwei weitere Männer kommen in Untersuchungshaft.",
+    "mehr": "Sie sollen neun Migranten aus Bangladesch festgehalten und gegen Geld an Menschenhändler übergeben haben. Solche Verfahren sind laut UN selten.",
+    "offen": "Wer noch dazugehörte. Die Ermittler suchen weitere Beteiligte."
+   }
+  ],
+  "alt": "Haftsystem in Westlibyen",
+  "vl": "Libyen",
+  "vo": "Haftzentren im Westen"
+ },
+ "karte": {
+  "id": "libyen-haft",
+  "name": {
+   "$": "/text/name"
+  },
+  "land": {
+   "$": "/text/land"
+  },
+  "region": {
+   "$": "/text/region"
+  },
+  "art": {
+   "$": "/text/art"
+  },
+  "art2": null,
+  "kurz": {
+   "$": "/text/kurz"
+  },
+  "stand_datum": {
+   "$": "/text/stand_datum"
+  },
+  "beginn_jahr": {
+   "$": "/text/beginn_jahr"
+  },
+  "x": 1011.3,
+  "y": 261.3,
+  "bekannt": false,
+  "krise": "politik",
+  "unter": "Unterdrückung",
+  "karte": {
+   "wer": "Milizen und Behörden VS Migranten und Libyer",
+   "seit": {
+    "$": "/text/eckdaten/beginn/text"
+   },
+   "warum": "Libyen ist seit 2014 in zwei Machtzentren geteilt. Einreise ohne Erlaubnis ist strafbar, die Haft hat keine feste Dauer. Die meisten Haftorte beherrschen Milizen, die oft Lösegeld verlangen.",
+   "tote": "Belegt: rund 1.000 Zivilisten, rund 5.900 Kämpfer. Bei rund 2.800 weiteren ist es unklar.",
+   "folgen": "Rund 7.700 Menschen saßen allein in offiziellen Haftzentren."
+  },
+  "folgen": [],
+  "neu": "2026-12-22",
+  "sb": 33,
+  "nz": {
+   "d": "2026-12-22",
+   "k": "Sieben Männer in Haft",
+   "o": "Libyen, Haftzentren"
+  },
+  "alt": {
+   "$": "/text/alt"
+  },
+  "vl": {
+   "$": "/text/vl"
+  },
+  "vo": {
+   "$": "/text/vo"
+  }
+ },
+ "teilen": {
+  "id": "libyen-haft",
+  "name": {
+   "$": "/text/name"
+  },
+  "land": {
+   "$": "/text/land"
+  },
+  "stand": {
+   "$": "/text/stand_datum"
+  },
+  "x": 1011.3,
+  "y": 261.3,
+  "seit": {
+   "$": "/text/eckdaten/beginn/text"
+  },
+  "wer": {
+   "$": "/karte/karte/wer"
+  },
+  "warum": {
+   "$": "/karte/karte/warum"
+  },
+  "worum": {
+   "$": "/text/verlauf/worum"
+  },
+  "q": [
+   "Bundeszentrale für politische Bildung",
+   "Internationaler Strafgerichtshof",
+   "UN-Mission in Libyen und UN-Menschenrechtsbüro"
+  ],
+  "st": [
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/0/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/0/satz"
+    },
+    "q": [
+     "Bundeszentrale für politische Bildung"
+    ],
+    "f": null,
+    "p": []
+   },
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/1/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/1/satz"
+    },
+    "q": [
+     "Bundeszentrale für politische Bildung"
+    ],
+    "f": {
+     "d": "libyen-haft/1/0",
+     "cap": "Tripolis, 7. Juli 2019: Kämpfer der damaligen Regierung neben einem Panzer.",
+     "von": "VOA",
+     "liz": "gemeinfrei",
+     "a": 1
+    },
+    "p": [
+     [
+      1003.1,
+      257.6
+     ],
+     [
+      1005.2,
+      259
+     ],
+     [
+      1008,
+      263.2
+     ],
+     [
+      1008.7,
+      264.6
+     ],
+     [
+      1009.4,
+      303.1
+     ],
+     [
+      1010.1,
+      261.8
+     ],
+     [
+      1010.1,
+      263.9
+     ],
+     [
+      1011.5,
+      259
+     ],
+     [
+      1017.8,
+      299.6
+     ],
+     [
+      1029,
+      270.9
+     ],
+     [
+      1038.1,
+      275.1
+     ],
+     [
+      1046.5,
+      264.6
+     ],
+     [
+      1047.2,
+      264.6
+     ],
+     [
+      1065.4,
+      319.9
+     ]
+    ]
+   },
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/2/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/2/satz"
+    },
+    "q": [
+     "Bundeszentrale für politische Bildung"
+    ],
+    "f": null,
+    "p": [
+     [
+      1007.3,
+      259.7
+     ],
+     [
+      1009.4,
+      303.1
+     ],
+     [
+      1011.5,
+      259
+     ],
+     [
+      1017.8,
+      299.6
+     ],
+     [
+      1018.5,
+      262.5
+     ],
+     [
+      1018.5,
+      268.8
+     ],
+     [
+      1021.3,
+      262.5
+     ],
+     [
+      1021.3,
+      268.1
+     ],
+     [
+      1022,
+      269.5
+     ],
+     [
+      1023.4,
+      269.5
+     ],
+     [
+      1024.1,
+      269.5
+     ],
+     [
+      1026.2,
+      284.9
+     ],
+     [
+      1029,
+      270.9
+     ],
+     [
+      1029,
+      271.6
+     ],
+     [
+      1031.8,
+      314.3
+     ],
+     [
+      1036.7,
+      273.7
+     ],
+     [
+      1037.4,
+      274.4
+     ],
+     [
+      1038.1,
+      275.1
+     ],
+     [
+      1039.5,
+      296.1
+     ],
+     [
+      1041.6,
+      290.5
+     ],
+     [
+      1044.4,
+      276.5
+     ],
+     [
+      1045.1,
+      276.5
+     ],
+     [
+      1046.5,
+      269.5
+     ],
+     [
+      1047.2,
+      264.6
+     ],
+     [
+      1047.2,
+      269.5
+     ],
+     [
+      1047.9,
+      271.6
+     ],
+     [
+      1047.9,
+      273.7
+     ],
+     [
+      1047.9,
+      281.4
+     ],
+     [
+      1050.7,
+      280
+     ],
+     [
+      1055.6,
+      321.3
+     ],
+     [
+      1057.7,
+      264.6
+     ],
+     [
+      1058.4,
+      315
+     ],
+     [
+      1059.8,
+      260.4
+     ],
+     [
+      1071.7,
+      281.4
+     ]
+    ]
+   },
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/3/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/3/satz"
+    },
+    "q": [
+     "UN-Mission in Libyen und UN-Menschenrechtsbüro",
+     "Internationaler Strafgerichtshof"
+    ],
+    "f": null,
+    "p": []
+   },
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/4/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/4/satz"
+    },
+    "q": [
+     "Internationaler Strafgerichtshof"
+    ],
+    "f": null,
+    "p": [
+     [
+      1047.2,
+      264.6
+     ]
+    ]
+   },
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/5/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/5/satz"
+    },
+    "q": [
+     "UN-Generalsekretär",
+     "Global Detention Project"
+    ],
+    "f": {
+     "d": "libyen-haft/5/0",
+     "cap": "Mittelmeer, 15. Juni 2015: Ein irisches Marineschiff nimmt Menschen von einem Boot auf.",
+     "von": "Irish Defence Forces",
+     "liz": "CC BY 2.0",
+     "a": 1
+    },
+    "p": [
+     [
+      1047.2,
+      264.6
+     ]
+    ]
+   },
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/6/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/6/satz"
+    },
+    "q": [
+     "Libysche Nachrichtenagentur LANA"
+    ],
+    "f": null,
+    "p": [
+     [
+      1047.2,
+      264.6
+     ]
+    ]
+   }
+  ],
+  "tote": [
+   {
+    "k": "Zivilisten",
+    "t": {
+     "$": "/text/eckdaten/zivil/text"
+    },
+    "h": ""
+   },
+   {
+    "k": "Soldaten und Kämpfer",
+    "t": {
+     "$": "/text/eckdaten/soldaten/text"
+    },
+    "h": ""
+   },
+   {
+    "k": "Nicht zuzuordnen",
+    "t": {
+     "$": "/text/eckdaten/unklar/text"
+    },
+    "h": ""
+   }
+  ],
+  "totq": [
+   "UCDP"
+  ],
+  "zeitraum": "Mai 2014 bis November 2026, Krieg in ganz Libyen, nicht die Haftlager",
+  "anm": "",
+  "totst": {
+   "$": "/text/eckdaten/stand"
+  },
+  "narr": [
+   {
+    "n": {
+     "$": "/text/verlauf/gruppen/1/helfer/0/wer"
+    },
+    "t": {
+     "$": "/text/narrative/1/konflikt/text"
+    },
+    "q": [
+     "Reuters"
+    ]
+   },
+   {
+    "n": {
+     "$": "/text/verlauf/gruppen/2/name"
+    },
+    "t": {
+     "$": "/text/narrative/2/konflikt/text"
+    },
+    "q": [
+     "UN-Generalsekretär",
+     "Bundeszentrale für politische Bildung"
+    ]
+   }
+  ],
+  "n": [
+   [
+    "Tripolis",
+    1011.2,
+    259.4
+   ],
+   [
+    "Sawija",
+    1008.9,
+    260.2
+   ],
+   [
+    "Sabrata",
+    1007.6,
+    260
+   ]
+  ],
+  "alt": {
+   "$": "/text/alt"
+  },
+  "vl": {
+   "$": "/text/vl"
+  },
+  "vo": {
+   "$": "/text/vo"
+  }
+ },
+ "suche": {
+  "g": [
+   "Bewaffnete Gruppen",
+   "Libyscher Staat",
+   "Europäische Union"
+  ],
+  "w": "Anerkennung Anfragen Anklage Ankläger Asylverfahren Aufenthalt Bangladesch Belegt Beschuldigte Beschuldigter Bestraft Bewacher Bewiesen Bundeswehreinsatz Crimes Detention Direktor EU-Kommissar EU-Mission Eingesperrte Eingewanderte Einheiten Einreise Einreisen Einwanderung Einzelner Fachmanns Fünf Geiselhaft Gerettete Gerichts Geschäft Ghanam Global Haag Haftar Haftlagern Haftorte Haftorten Haftsystem Haftzentren Hinweisen Hinzu Hishri IRINI Innenministerium Inoffizielle Jalloh Khaled Kommissar Küstenwache LANA Libya Libyer Libyscher Machtzentren Menschenhandel Menschenhändler Menschlich Misrata Misshandlungen Mitiga Männern Njeem Nordafrika Osama Project Rada Razzien Refugees Schlägen Schulung Schutzbedürftige Selbstorganisation Solche Staatsanwaltschaft Standards Strafe Strafgerichtshof Strafgerichtshofs Strategie Tajoura Tripolis Trotz UN-Stellen UN-Zahlen US-Sanktionen Untersuchungshaft Urteilen Verdächtigen Verfolgung Versagen Verschwindenlassen Visa Waffenschmuggel Weltstrafgericht West Westlibyen Zentren Zuständigkeit Zutritt Zwangsarbeit"
+ }
+}

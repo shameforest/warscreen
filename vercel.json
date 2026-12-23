@@ -1,9 +1,9 @@
 {
   "$schema": "https://openapi.vercel.sh/vercel.json",
   "framework": null,
-  "buildCommand": "",
+  "buildCommand": "node werkzeug/seite.mjs",
   "installCommand": "",
-  "outputDirectory": ".",
+  "outputDirectory": "ausgabe",
   "headers": [
     {
       "source": "/(.*)",
@@ -30,6 +30,19 @@
           "value": "public, max-age=604800"
         }
       ]
+    }
+  ],
+  "git": {
+    "deploymentEnabled": {
+      "entwuerfe": false
+    }
+  },
+  "ignoreCommand": "git diff --quiet ${VERCEL_GIT_PREVIOUS_SHA:-HEAD^} HEAD -- . \":!kontrolle\"",
+  "redirects": [
+    {
+      "source": "/kontrolle",
+      "destination": "https://warscreen-kontrolle.vercel.app/",
+      "permanent": false
     }
   ]
 }

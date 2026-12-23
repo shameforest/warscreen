@@ -1,0 +1,2000 @@
+{
+ "id": "libanon-sued",
+ "text": {
+  "id": "libanon-sued",
+  "name": "Libanon, Süden",
+  "land": "Libanon",
+  "region": "Naher Osten und Kaukasus",
+  "lat": 33.3,
+  "lon": 35.4,
+  "alltag_land": "Libanon",
+  "art": "krieg",
+  "art2": "zuflucht",
+  "kurz": "Israels Armee kontrolliert einen Grenzstreifen im Süden des Libanon. Sie hat dort Dutzende Dörfer zerstört, und die Vertriebenen dürfen nicht zurück.",
+  "beginn_jahr": 2026,
+  "dauer_worte": "Fast so lange, wie ein Schuljahr dauert",
+  "reichweite": "region",
+  "verlauf": {
+   "wo": "Der Libanon ist ein kleines Land am Mittelmeer. Im Süden grenzt er an Israel.",
+   "worum": "Israels Armee kontrolliert einen Streifen im Süden des Libanon.",
+   "menschen": "Viele Häuser sind zerstört. Geflohene Familien dürfen nicht zurück in ihre Dörfer.",
+   "bleibt": "Israel soll abziehen, während die bewaffnete Partei ihre Waffen abgibt. Die Partei will das nicht.",
+   "gruppen": [
+    {
+     "k": "israel",
+     "typ": "ausland",
+     "name": "Israel",
+     "wer": "Das Nachbarland im Süden und seine Armee",
+     "will": "Es sagt, es wolle keine Lücke lassen, in die Bewaffnete nachrücken.",
+     "q": [
+      1,
+      3
+     ],
+     "helfer": [
+      {
+       "wer": "Amerika (USA)",
+       "womit": "Es gibt jedes Jahr viel Geld für Waffen. Es lehnte auch ab, dass die Friedenstruppe länger bleibt.",
+       "grund": "Viele Abgeordnete der Republikaner sagen: Die Hilfe macht auch Amerika sicherer.",
+       "eigen": "Fachleute nennen ein altes Versprechen, gemeinsame Ziele gegen Iran und Aufträge für Waffenfirmen.",
+       "q": [
+        12,
+        1
+       ],
+       "kurz": "USA",
+       "ab": 1971
+      },
+      {
+       "wer": "Deutschland",
+       "womit": "Es erlaubt Firmen, Rüstung nach Israel zu liefern. Das meiste davon ist für ein großes Projekt auf See.",
+       "grund": null,
+       "eigen": "Ein Teil dient laut Bundesregierung der Zusammenarbeit für die Bundeswehr.",
+       "q": [
+        10
+       ],
+       "kurz": "Deutschland",
+       "ab": 2026
+      }
+     ],
+     "anders": null
+    },
+    {
+     "k": "partei",
+     "typ": "bewaffnete",
+     "name": "Bewaffnete Partei",
+     "wer": "Sie heißt Hisbollah, hat eigene Kämpfer und bekommt Hilfe vom Iran.",
+     "will": "Sie will ihre Waffen nicht abgeben.",
+     "q": [
+      4,
+      8
+     ],
+     "helfer": [
+      {
+       "wer": "Iran",
+       "womit": "Er gibt den größten Teil der Waffen, der Ausbildung und des Geldes.",
+       "grund": "Iran sagt: Er mischt sich nicht ein. Es gehe ihm um Frieden und Sicherheit in der Region.",
+       "eigen": "Fachleute sagen: Iran gewinnt so Einfluss in arabischen Ländern.",
+       "q": [
+        13,
+        11,
+        14
+       ],
+       "kurz": "Iran",
+       "ab": 1982
+      }
+     ],
+     "anders": {
+      "text": "Iran sagt: Die Hisbollah entscheidet selbst. Ein Fachmann sagt: Am Ende entscheidet Iran. Die Hisbollah weiß aber, dass ihre Leute eine Pause brauchen.",
+      "q": [
+       14,
+       11
+      ]
+     }
+    },
+    {
+     "k": "libanon",
+     "typ": "regierung",
+     "name": "Regierung des Libanon",
+     "wer": "Sie sitzt in der Hauptstadt Beirut. Für den Wiederaufbau fehlt ihr viel Geld.",
+     "will": null,
+     "q": [
+      4,
+      8
+     ],
+     "helfer": [
+      {
+       "wer": "Amerika (USA)",
+       "womit": "Es bezahlt seit Jahren die Armee des Libanon mit. Es vermittelte auch das Abkommen mit Israel.",
+       "grund": null,
+       "eigen": "Fachleute sagen: Amerika sieht die Armee als Gegengewicht zur Hisbollah.",
+       "q": [
+        13,
+        4
+       ],
+       "kurz": "USA",
+       "ab": 2006
+      },
+      {
+       "wer": "Vereinte Nationen",
+       "womit": "Ihre Friedenstruppe war lange im Süden. Ende 2026 endet ihr Auftrag, dann zieht sie ab.",
+       "grund": "Das ist Auftrag der Vereinten Nationen: Ihre Charta verlangt, Frieden zu sichern und bei Not zusammenzuarbeiten.",
+       "eigen": null,
+       "q": [
+        1,
+        3,
+        15
+       ],
+       "kurz": "Vereinte Nationen",
+       "ab": 1978,
+       "bis": 2026
+      },
+      {
+       "wer": "EU und Deutschland",
+       "womit": "Eine neue Mission der EU übernimmt einen Teil der Aufgaben. Deutschland bildet die Marine mit aus.",
+       "grund": null,
+       "eigen": null,
+       "q": [
+        7
+       ],
+       "kurz": "EU",
+       "ab": 2026
+      }
+     ],
+     "anders": {
+      "text": "Amerika drängt die Regierung, härter gegen die Hisbollah vorzugehen. Die Regierung will keine Gewalt im eigenen Land. Amerika wollte auch nicht, dass die Friedenstruppe länger bleibt.",
+      "q": [
+       11,
+       4,
+       1
+      ]
+     }
+    },
+    {
+     "k": "familien",
+     "typ": "menschen",
+     "name": "Familien im Süden",
+     "wer": "Menschen aus den Dörfern an der Grenze zu Israel",
+     "will": "Sie wollen nach Hause und ihre Häuser wieder aufbauen.",
+     "q": [
+      5
+     ],
+     "helfer": [
+      {
+       "wer": "Hisbollah",
+       "womit": "Sie verspricht Familien Geld, wenn ihr Haus zerstört ist.",
+       "grund": "Sie sagt: Das ist ihre religiöse und moralische Pflicht.",
+       "eigen": "Eine Forscherin sagt: So will sie ihren Rückhalt sichern.",
+       "q": [
+        11
+       ],
+       "kurz": null
+      },
+      {
+       "wer": "Vereinte Nationen",
+       "womit": "Ihre Friedenstruppe ließ Familien in ihren Lagern Schutz suchen.",
+       "grund": {
+        "$": "/text/verlauf/gruppen/2/helfer/1/grund"
+       },
+       "eigen": null,
+       "q": [
+        1,
+        15
+       ],
+       "kurz": null,
+       "ab": 2024
+      }
+     ],
+     "anders": null
+    }
+   ],
+   "stationen": [
+    {
+     "jahr": "1978",
+     "satz": "Israels Armee marschiert in den Süden des Libanon ein. Sie bleibt bis zum Jahr 2000.",
+     "warum": null,
+     "q": [
+      1
+     ],
+     "lage": [
+      [
+       "israel",
+       "gewalt",
+       "libanon"
+      ]
+     ],
+     "nr": "0",
+     "text": "1978 marschiert Israels Armee in den Süden des Libanon ein. Die UN schicken die Friedenstruppe UNIFIL, Israels Soldaten bleiben bis zum Jahr 2000 [1]."
+    },
+    {
+     "jahr": "2000",
+     "satz": "Israels Soldaten verlassen den Süden des Libanon nach 22 Jahren.",
+     "warum": null,
+     "q": [
+      1
+     ],
+     "lage": [
+      [
+       "israel",
+       "streit",
+       "partei"
+      ]
+     ],
+     "nr": "n0",
+     "text": "Nach 22 Jahren verlassen Israels Soldaten den Süden [1]. Dort ist die Hisbollah aktiv, eine vom Iran unterstützte Partei mit eigener Miliz [8]."
+    },
+    {
+     "jahr": "2006–2024",
+     "satz": "Israel und die bewaffnete Partei führen zwei große Kriege, 2006 und 2024.",
+     "warum": null,
+     "q": [
+      1
+     ],
+     "lage": [
+      [
+       "israel",
+       "kampf",
+       "partei"
+      ]
+     ],
+     "nr": "1",
+     "text": "Zwischen Israel und der Hisbollah kommt es danach zu zwei großen Kriegen, 2006 und 2024 [1]."
+    },
+    {
+     "jahr": "2026",
+     "satz": "Die Partei schießt Raketen auf Israel. Israels Armee nimmt einen Streifen im Süden ein und zerstört viele Häuser.",
+     "warum": "Kurz vorher haben Israel und Amerika den Iran angegriffen. Der Iran hilft der Partei.",
+     "q": [
+      3,
+      8
+     ],
+     "lage": [
+      [
+       "israel",
+       "kampf",
+       "partei"
+      ],
+      [
+       "israel",
+       "gewalt",
+       "familien"
+      ]
+     ],
+     "nr": "2",
+     "beginn": {
+      "$": "/text/eckdaten/beginn/hinweis"
+     },
+     "text": "Im März 2026 greifen Israel und die USA den Iran an. Die Hisbollah schießt Raketen auf Israel. Israels Armee nimmt einen etwa zehn Kilometer tiefen Streifen ein und zerstört viele Häuser [3][8]."
+    },
+    {
+     "jahr": "2026",
+     "satz": "Es gibt ein Abkommen über den Abzug. Doch die Gespräche stocken.",
+     "warum": "Die bewaffnete Partei lehnt das Abkommen ab.",
+     "q": [
+      4
+     ],
+     "lage": [
+      [
+       "israel",
+       "gespräch",
+       "libanon"
+      ],
+      [
+       "partei",
+       "streit",
+       "libanon"
+      ]
+     ],
+     "nr": "3",
+     "text": "Seit Juni gibt es ein Rahmenabkommen: Israel soll abziehen, während die Hisbollah entwaffnet wird. Die Hisbollah lehnt das ab, die Gespräche stocken [4]."
+    },
+    {
+     "jahr": "2026",
+     "satz": "Israels Armee ist noch da. Familien dürfen nicht zurück.",
+     "warum": "Israel sagt, sonst rücken dort Bewaffnete nach.",
+     "q": [
+      1,
+      3
+     ],
+     "lage": [
+      [
+       "israel",
+       "druck",
+       "familien"
+      ],
+      [
+       "partei",
+       "streit",
+       "libanon"
+      ]
+     ],
+     "nr": "4",
+     "text": "Israels Armee bleibt deshalb im Süden, Familien dürfen nicht zurück. Israel sagt, sonst rückten dort Bewaffnete nach [1][3]."
+    },
+    {
+     "jahr": "Dezember 2026",
+     "satz": "Die Hisbollah lehnt das Abkommen ab und protestiert in Beirut gegen die Regierung.",
+     "warum": null,
+     "q": [
+      4
+     ],
+     "lage": [
+      [
+       "partei",
+       "streit",
+       "libanon"
+      ]
+     ],
+     "nr": "n1",
+     "text": "Im Dezember protestiert die Hisbollah in Beirut gegen die eigene Regierung und das Abkommen [4]."
+    }
+   ]
+  },
+  "entstehung": "1978 marschierte Israel in den Süden Libanons ein, und die UN schickten die Friedenstruppe UNIFIL. Israels Soldaten blieben bis zum Jahr 2000. 2006 und 2024 folgten große Kriege mit der Hisbollah [1], einer vom Iran unterstützten Partei mit eigener Miliz. Im März 2026, kurz nach dem Angriff Israels und der USA auf den Iran, schoss die Hisbollah Raketen auf Nordisrael [8]. Israel schickte fünf Divisionen und nahm einen etwa zehn Kilometer tiefen Streifen ein. Viele Häuser zerstörte die Armee erst, als die Kämpfe vorbei waren [3]. Das UN-Menschenrechtsbüro sieht darin Kriegsverbrechen. Auch der Hisbollah wirft es Kriegsverbrechen vor, weil sie Wohnorte in Israel beschoss [2]. Seit Juni gibt es ein Rahmenabkommen: Israel soll schrittweise abziehen, während die Hisbollah nachweislich entwaffnet wird [4].",
+  "stand": "Am 22. Dezember 2026 forderte Frankreichs Präsident Macron zum Ende seines Besuchs im Libanon, dass Israels Armee mit dem Abzug beginnt [9]. Vor Ort deutet wenig darauf hin. Die Armee baut Straßen, Tore und Kontrollpunkte und hat nur drei Orte am Rand geräumt [3]. Trotz der Waffenruhe greift sie laut UN weiter an, wenn auch weniger heftig [2]. Die Gespräche über den Abzug stocken seit August. Die Hisbollah lehnt das Abkommen ab und protestiert seit Anfang Dezember in Beirut gegen die Regierung [4]. Offen ist, wer die Häuser wieder aufbaut. Dem Staat fehlen dafür nach Angaben des Finanzministers Milliarden, er repariert zuerst Straßen, Schulen und Krankenhäuser [8]. Die Hisbollah hat Familien mit zerstörten Häusern Geld zugesagt. Eine Forscherin sieht darin den Versuch, Rückhalt zu sichern [11].",
+  "stand_datum": "2026-12-22",
+  "ausblick": "Am 31. Dezember endet das Mandat von UNIFIL, im Lauf des Jahres 2027 zieht die Truppe ab. Bis zum 31. März 2027 will der UN-Sicherheitsrat über weitere Hilfe für den Libanon entscheiden [1]. Frankreich wirbt für eine neue internationale Truppe [9]. Die Hisbollah würde Soldaten ohne UN-Auftrag als Besatzer betrachten [1]. Besserung würde man daran erkennen, dass Israel weitere Orte räumt und Bewohner heimkehren. Schlechter würde es, wenn Libanons Armee und die Hisbollah gegeneinander kämpfen. Das will nach Einschätzung eines Beiruter Analysten derzeit keine Seite [4].",
+  "umstritten": "Israel bestreitet, Kriegsverbrechen begangen zu haben [3]. Das UN-Büro fand Tunnel der Hisbollah unter Dörfern, sieht darin aber keinen militärischen Grund für die flächige Zerstörung. Die Zahl der zerstörten Dörfer und Häuser geht auf Israels früheren Verteidigungsminister Katz zurück [2].",
+  "blickwinkel": [
+   {
+    "wer": "Vertriebene aus Sautar asch-Scharkija",
+    "sicht": "Am libanesischen Unabhängigkeitstag im November standen sie im Nachbarort und sahen ihre Häuser nur aus der Ferne. Sie verlangen, dass der Staat die Zerstörung stoppt und ihnen Rückkehr und Wiederaufbau sichert.",
+    "q": [
+     5
+    ]
+   },
+   {
+    "wer": "Bewohner von Schebaa, die bleiben konnten",
+    "sicht": "In dem überwiegend sunnitischen Bergdorf gab die UN-Truppe vielen ein Gefühl von Sicherheit. Sie fürchten, nach deren Abzug faktisch unter israelische Verwaltung zu geraten.",
+    "q": [
+     1
+    ]
+   },
+   {
+    "wer": "Israels Regierung",
+    "sicht": "Sie sagt, sie wolle kein Gebiet annektieren, aber auch keine Lücke lassen, in die bewaffnete Gruppen nachrücken. Vorwürfe von Kriegsverbrechen weist sie zurück und beruft sich auf Selbstverteidigung.",
+    "q": [
+     1,
+     3
+    ]
+   },
+   {
+    "wer": "Hisbollah",
+    "sicht": "Sie lehnt das Abkommen vom Juni ab, ihr Anführer nennt es eine Preisgabe der Souveränität. Entwaffnen lassen will sie sich nicht. Dem UN-Sicherheitsrat wirft sie vor, über Israels Besatzung hinwegzusehen.",
+    "q": [
+     4,
+     1,
+     9
+    ]
+   }
+  ],
+  "groesse": [
+   {
+    "worte": "So viele Menschen, wie in Kassel leben, dürfen nicht in ihre Dörfer zurück.",
+    "beleg": {
+     "zahl": "rund 200.000 Menschen aus der von Israel kontrollierten Zone",
+     "bezug": "Aussage des damaligen israelischen Verteidigungsministers Katz, wiedergegeben im Bericht des UN-Menschenrechtsbüros. Zum Vergleich: Kassel hat rund 200.000 Einwohner.",
+     "stand": "2026-10",
+     "q": [
+      2
+     ]
+    }
+   },
+   {
+    "worte": "Die von Israel kontrollierte Zone umfasst etwa ein Vierzehntel des ganzen Landes.",
+    "beleg": {
+     "zahl": "rund 700 Quadratkilometer, 7 Prozent der Landesfläche",
+     "bezug": "Angabe im Bericht des UN-Menschenrechtsbüros, 7 von 100 entspricht etwa einem Vierzehntel",
+     "stand": "2026-12-01",
+     "q": [
+      2
+     ]
+    }
+   },
+   {
+    "worte": "Im Ort Sautar asch-Scharkija sind etwa vier von fünf Wohnungen zerstört.",
+    "beleg": {
+     "zahl": "rund 800 Wohneinheiten, etwa 80 Prozent aller Wohnungen im Ort",
+     "bezug": "Schätzung des Bürgermeisters nach Besichtigungen und Luftbildern, nicht unabhängig geprüft",
+     "stand": "2026-11-22",
+     "q": [
+      5
+     ]
+    }
+   }
+  ],
+  "warum": {
+   "text": "Es gibt gute deutsche Recherchen dazu. Trotzdem sind Vertreibung und Zerstörung laut dem Magazin Übermedien weder in Redaktionen noch in der Öffentlichkeit Allgemeinwissen. Viele kurze Meldungen übernehmen die Angaben der israelischen Armee, ohne sie einzuordnen. Oft heißt es, Truppen blieben, statt dass sie Land besetzen. Vertriebene kommen selten vor. Der Krieg zwischen Iran und USA zog zudem Aufmerksamkeit ab [6]. In die besetzte Zone selbst kommen Reporter nur selten, etwa in Begleitung der UN-Truppe und mit Auflagen [3]. Das UN-Menschenrechtsbüro fordert Israel auf, Medien den Zugang zu erlauben [2].",
+   "gruende": [
+    "benennung",
+    "ueberlagerung",
+    "zugang"
+   ],
+   "art": "belegt"
+  },
+  "deutschland": {
+   "text": "Die deutsche Marine gehörte zwanzig Jahre zur UN-Truppe, ihr letztes Schiff verließ Beirut am 7. Dezember 2026 [7]. Zugleich genehmigte die Bundesregierung von April bis Juni 2026 Rüstungsexporte nach Israel für rund 736 Millionen Euro, etwa zwei Drittel davon für ein großes Marineprojekt [10]."
+  },
+  "deutsch_lesen": [
+   {
+    "medium": "SRF",
+    "titel": "Blauhelme im Libanon: Die UNO zieht ab – und der Süden fürchtet den Tag danach",
+    "datum": "2026-12-18",
+    "url": "https://www.srf.ch/news/international/blauhelme-im-libanon-die-uno-zieht-ab-und-der-sueden-fuerchtet-den-tag-danach"
+   },
+   {
+    "medium": "Übermedien",
+    "titel": "Und jetzt werfen wir noch keinen gründlichen Blick auf den Libanon",
+    "datum": "2026-08-05",
+    "url": "https://uebermedien.de/119499/und-jetzt-werfen-wir-noch-keinen-gruendlichen-blick-auf-den-libanon/"
+   }
+  ],
+  "echo": {
+   "bundestag": {
+    "n": 255,
+    "titel": "„Libanon“"
+   },
+   "wiki": {
+    "n": 582,
+    "titel": "Israelische Bodenoffensive im Südlibanon 2024"
+   }
+  },
+  "quellen": [
+   {
+    "n": 1,
+    "titel": "Israeli-occupied south Lebanon on edge as UN force exits after decades",
+    "hrsg": "Reuters, veröffentlicht bei Al-Monitor",
+    "datum": "2026-12-22",
+    "url": "https://www.al-monitor.com/originals/2026/12/israeli-occupied-south-lebanon-edge-un-force-exits-after-decades",
+    "typ": "medien",
+    "kontext": "Agenturbericht aus dem Ort Schebaa mit Stimmen von Bewohnern, Israel und Hisbollah."
+   },
+   {
+    "n": 2,
+    "titel": "United Nations Human Rights: Lebanon Assessment Report",
+    "hrsg": "UN-Menschenrechtsbüro (OHCHR)",
+    "datum": "2026-12-01",
+    "url": "https://www.ohchr.org/en/documents/country-reports/united-nations-human-rights-lebanon-assessment-report",
+    "typ": "un",
+    "kontext": "Über 350 Gespräche, unter anderem mit Betroffenen. Israel und Hisbollah antworteten nicht auf Anfragen."
+   },
+   {
+    "n": 3,
+    "titel": "A CBC News team visited southern Lebanon. We saw where Israel's military erased entire villages",
+    "hrsg": "CBC News",
+    "datum": "2026-12-19",
+    "url": "https://www.cbc.ca/news/world/southern-lebanon-israeli-military-presence-9.7467064",
+    "typ": "medien",
+    "kontext": "Kanadischer öffentlicher Sender, vor Ort nur in UN-Begleitung und mit Auflagen beim Filmen."
+   },
+   {
+    "n": 4,
+    "titel": "What's next for Lebanon; could Hezbollah clash with the government?",
+    "hrsg": "Al Jazeera",
+    "datum": "2026-12-05",
+    "url": "https://www.aljazeera.com/news/2026/12/5/whats-next-for-lebanon-could-hezbollah-clash-with-the-government",
+    "typ": "medien",
+    "kontext": "Analyse mit mehreren libanesischen Fachleuten. Der Sender wird vom Staat Katar finanziert."
+   },
+   {
+    "n": 5,
+    "titel": "Unabhängigkeitstag im Libanon: Was steckt hinter dem Protest der Grenzdörfer? (arabisch)",
+    "hrsg": "Al Jazeera Arabisch",
+    "datum": "2026-11-22",
+    "url": "https://www.aljazeera.net/politics/2026/11/22/%d8%b0%d9%83%d8%b1%d9%89-%d8%a7%d8%b3%d8%aa%d9%82%d9%84%d8%a7%d9%84-%d9%84%d8%a8%d9%86%d8%a7%d9%86-%d9%85%d8%a7%d8%b0%d8%a7-%d9%88%d8%b1%d8%a7%d8%a1-%d8%aa%d8%ad%d8%b1%d9%83-2",
+    "typ": "betroffene",
+    "kontext": "Reporterin vor Ort spricht mit Vertriebenen und Bürgermeister. Sender vom Staat Katar finanziert."
+   },
+   {
+    "n": 6,
+    "titel": "Und jetzt werfen wir noch keinen gründlichen Blick auf den Libanon",
+    "hrsg": "Übermedien",
+    "datum": "2026-08-05",
+    "url": "https://uebermedien.de/119499/und-jetzt-werfen-wir-noch-keinen-gruendlichen-blick-auf-den-libanon/",
+    "typ": "medien",
+    "kontext": "Medienkritik von Annika Schneider anhand von Beispielen, keine vollständige Auszählung."
+   },
+   {
+    "n": 7,
+    "titel": "UNIFIL: Nach 20 Jahren: Deutsche Marine beendet Einsatz vor dem Libanon",
+    "hrsg": "Europäische Sicherheit & Technik",
+    "datum": "2026-12-21",
+    "url": "https://esut.de/2026/12/exp/77713/unifil/",
+    "typ": "medien",
+    "kontext": "Fachmagazin für Militär und Rüstung, Autor ist ein früherer Marineoffizier."
+   },
+   {
+    "n": 8,
+    "titel": "Lebanon's reconstruction costs top $11bn: finance minister",
+    "hrsg": "Arab News",
+    "datum": "2026-12-02",
+    "url": "https://www.arabnews.com/middle-east/lebanons-reconstruction-costs-top-11bn-finance-minister-3014946",
+    "typ": "medien",
+    "kontext": "Saudische Zeitung, stützt sich auf ein Interview der türkischen Agentur Anadolu mit dem Minister."
+   },
+   {
+    "n": 9,
+    "titel": "Macron urges Israeli withdrawal from Lebanon, warns of security vacuum after UNIFIL exit",
+    "hrsg": "Arab News",
+    "datum": "2026-12-22",
+    "url": "https://www.arabnews.com/middle-east/macron-urges-israeli-withdrawal-from-lebanon-warns-of-security-vacuum-after-unifil-exit-3017418",
+    "typ": "medien",
+    "kontext": "Bericht der Korrespondentin in Beirut für eine saudische Zeitung."
+   },
+   {
+    "n": 10,
+    "titel": "Drucksache 21/7784: Antwort auf die Kleine Anfrage zu Waffenexporten nach Israel im zweiten Quartal 2026",
+    "hrsg": "Bundesregierung, abrufbar bei kleineanfragen.info",
+    "datum": "2026-08-28",
+    "url": "https://kleineanfragen.info/drucksache/21/7784/",
+    "typ": "staat",
+    "kontext": "Vorläufige Zahlen der Regierung, erfragt von der Oppositionsfraktion Die Linke."
+   },
+   {
+    "n": 11,
+    "titel": "Hezbollah funding plan indicates a new challenge to Lebanon's government",
+    "hrsg": "Al Jazeera",
+    "datum": "2026-10-19",
+    "url": "https://www.aljazeera.com/news/2026/10/19/hezbollah-funding-plan-indicates-a-new-challenge-to-lebanons-government",
+    "typ": "medien",
+    "kontext": "Stützt sich auf Angaben der Hisbollah und Fachleute von US-Denkfabriken. Vom Staat Katar finanziert."
+   },
+   {
+    "n": 12,
+    "titel": "U.S. Aid to Israel in Four Charts",
+    "hrsg": "Council on Foreign Relations",
+    "datum": "2025-10-07",
+    "url": "https://www.cfr.org/article/us-aid-israel-four-charts",
+    "typ": "forschung",
+    "kontext": "Forschungsinstitut in Amerika. Es erklärt die Hilfe für Israel und nennt Gründe von Befürwortern und Gegnern."
+   },
+   {
+    "n": 13,
+    "titel": "What Is Hezbollah?",
+    "hrsg": "Council on Foreign Relations",
+    "datum": "2026-04-17",
+    "url": "https://www.cfr.org/backgrounder/what-hezbollah",
+    "typ": "forschung",
+    "kontext": "Forschungsinstitut in Amerika. Angaben zum Geld aus Iran stammen zum Teil von Amerikas Außenministerium."
+   },
+   {
+    "n": 14,
+    "titel": "Tehran responds to Rajji: Hezbollah decides its own policies",
+    "hrsg": "L’Orient Today",
+    "datum": "2025-12-07",
+    "url": "https://today.lorientlejour.com/article/1487579/tehran-responds-to-rajji-hezbollah-decides-its-own-policies.html",
+    "typ": "medien",
+    "kontext": "Unabhängige Zeitung aus Beirut. Sie gibt hier wieder, was Irans Außenministerium sagt."
+   },
+   {
+    "n": 15,
+    "titel": "Charta der Vereinten Nationen, Kapitel I: Ziele und Grundsätze",
+    "hrsg": "Vereinte Nationen",
+    "datum": "1945-06-26",
+    "url": "https://www.un.org/en/about-us/un-charter/chapter-1",
+    "typ": "un",
+    "kontext": "Gründungsvertrag von 1945. Er nennt die Ziele der Vereinten Nationen, nicht diesen Ort."
+   }
+  ],
+  "opfer": null,
+  "narrative": [
+   {
+    "k": "partei",
+    "konflikt": {
+     "text": "Die Hisbollah sagt, das Abkommen vom Juni gebe die Freiheit des Landes preis.",
+     "q": [
+      4,
+      9,
+      11,
+      13
+     ]
+    },
+    "ziele": {
+     "text": "Sie nennt sich Widerstand gegen Israel.",
+     "q": [
+      4,
+      9,
+      11,
+      13
+     ]
+    },
+    "gegner": {
+     "text": "Sie sagt, Israel halte Land besetzt und habe die Waffenruhe oft gebrochen.",
+     "q": [
+      4,
+      9,
+      11,
+      13
+     ]
+    },
+    "unterstuetzer": [
+     {
+      "wer": "Iran",
+      "konflikt": null,
+      "ziele": {
+       "text": "Iran sagt, er mische sich nicht ein. Es gehe ihm um Frieden und Sicherheit in der Region.",
+       "q": [
+        13,
+        11,
+        14
+       ]
+      },
+      "gegner": null
+     }
+    ]
+   },
+   {
+    "k": "israel",
+    "konflikt": {
+     "text": "Israel nennt sein Vorgehen Selbstverteidigung.",
+     "q": [
+      1,
+      3
+     ]
+    },
+    "ziele": {
+     "text": "Es sagt, es wolle das Land nicht behalten. Der Streifen solle ein Puffer sein.",
+     "q": [
+      1,
+      3
+     ]
+    },
+    "gegner": {
+     "text": "Es nennt die Hisbollah Terroristen und verweist auf Raketen aus dem Libanon.",
+     "q": [
+      1,
+      3
+     ]
+    },
+    "unterstuetzer": [
+     {
+      "wer": "Amerika (USA)",
+      "konflikt": null,
+      "ziele": {
+       "text": "Viele Abgeordnete der Republikaner sagen, die Hilfe mache auch Amerika sicherer.",
+       "q": [
+        12,
+        1
+       ]
+      },
+      "gegner": null
+     }
+    ]
+   },
+   {
+    "k": "libanon",
+    "konflikt": {
+     "text": "Der Regierungschef sagt, Beschlüsse müssten umgesetzt werden. Sonst gehe das Vertrauen der Menschen und der Partnerländer verloren.",
+     "q": [
+      4
+     ]
+    },
+    "ziele": {
+     "text": "Die Regierung sagt, nur der Staat solle Waffen haben. Mit Gewalt wolle sie die Hisbollah nicht entwaffnen.",
+     "q": [
+      4
+     ]
+    },
+    "gegner": null,
+    "unterstuetzer": []
+   }
+  ],
+  "befunde": [
+   {
+    "zu": "Israel",
+    "text": "Raketen und Tunnel gab es. Das Menschenrechtsbüro der Vereinten Nationen sieht keinen Grund für so viel Zerstörung. Es spricht von Kriegsverbrechen.",
+    "q": [
+     2,
+     3
+    ]
+   },
+   {
+    "zu": "Bewaffnete Partei",
+    "text": "Israel hält Land besetzt und greift weiter an. Auch die Hisbollah beschoss Wohnorte. Die Vereinten Nationen sehen darin Kriegsverbrechen.",
+    "q": [
+     2,
+     3,
+     4
+    ]
+   },
+   {
+    "zu": "Regierung des Libanon",
+    "text": "Die Regierung verbot der Hisbollah im März 2026 den Kampf. Die Hisbollah gibt ihre Waffen trotzdem nicht ab.",
+    "q": [
+     4
+    ]
+   },
+   {
+    "zu": "Familien im Süden",
+    "text": "Die Vereinten Nationen haben die Zerstörung vieler Dörfer untersucht.",
+    "q": [
+     2
+    ]
+   }
+  ],
+  "stimmen": [
+   {
+    "wer": "Familien im Süden",
+    "text": "Vertriebene sagen: Wir haben alles verloren. Der Staat soll uns schützen. Sie wollen zurück und neu bauen.",
+    "q": [
+     5
+    ]
+   },
+   {
+    "wer": "Familien im Süden",
+    "text": "Sie sagen: Der Libanon ist nicht frei, solange sie nicht in ihre Dörfer dürfen.",
+    "q": [
+     5
+    ]
+   }
+  ],
+  "eckdaten": {
+   "beginn": {
+    "text": "2026",
+    "hinweis": "Neuer Krieg und Besatzung",
+    "q": [
+     3,
+     8
+    ]
+   },
+   "rechte": [
+    {
+     "text": "Das UN-Menschenrechtsbüro wirft Israel und der Hisbollah Kriegsverbrechen vor. Israel bestreitet das.",
+     "q": [
+      2,
+      3
+     ]
+    }
+   ],
+   "zivil": {
+    "text": "nicht getrennt gezählt",
+    "von": null,
+    "bis": null,
+    "hinweis": "4.387 Tote im Libanon insgesamt bis 11. Oktober 2026, laut Gesundheitsministerium. In Israel 2 Zivilisten bis Juni.",
+    "q": [
+     "LBC",
+     2
+    ]
+   },
+   "soldaten": {
+    "text": "29 israelische",
+    "von": 29,
+    "bis": null,
+    "hinweis": "bis Juni 2026. Für die Hisbollah gibt es keine getrennte Zahl.",
+    "q": [
+     2
+    ]
+   },
+   "anmerkung": "",
+   "quellen": {
+    "LBC": {
+     "hrsg": "LBC mit Zahlen des libanesischen Gesundheitsministeriums",
+     "titel": "4,387 killed since March 2",
+     "datum": "2026-10-11",
+     "url": "https://www.lbcgroup.tv/news/lebanon-news/962291/lebanons-health-ministry-says-4387-killed-12424-wounded-since-march-2/en",
+     "kontext": "Libanesischer Sender. Die Zahl stammt von einer Behörde eines beteiligten Landes."
+    }
+   },
+   "stand": "2026-12-23"
+  },
+  "zuletzt": [
+   {
+    "d": "2026-12-01",
+    "ort": [
+     "Beirut",
+     1124.9,
+     252.5
+    ],
+    "q": [
+     {
+      "h": "Al Jazeera",
+      "d": "2026-12-05",
+      "k": "Analyse mit mehreren libanesischen Fachleuten. Der Sender wird vom Staat Katar finanziert.",
+      "u": "https://www.aljazeera.com/news/2026/12/5/whats-next-for-lebanon-could-hezbollah-clash-with-the-government"
+     }
+    ],
+    "st": 6,
+    "satz": "Die Regierung bringt einen Fall um beschlagnahmten Sprengstoff vor ein Sondergericht. Anhänger der Hisbollah sperren danach Straßen in Beirut.",
+    "mehr": "Der Sprengstoff war im Oktober gefunden worden. Die Hisbollah sagt, er gehöre ihr. Ihr Anführer Qassem nennt das Abkommen mit Israel vom Juni „demütigend“.",
+    "offen": "Wofür der Sprengstoff bestimmt war und ob der Streit in Gewalt umschlägt. Die Regierung sagt, sie wolle die Hisbollah nicht mit militärischen Mitteln entwaffnen."
+   },
+   {
+    "d": "2026-12-22",
+    "ort": [
+     "Baabda",
+     1125.2,
+     252.9
+    ],
+    "q": [
+     {
+      "h": "Arab News",
+      "d": "2026-12-22",
+      "k": "Bericht der Korrespondentin in Beirut für eine saudische Zeitung.",
+      "u": "https://www.arabnews.com/middle-east/macron-urges-israeli-withdrawal-from-lebanon-warns-of-security-vacuum-after-unifil-exit-3017418"
+     },
+     {
+      "h": "Reuters, veröffentlicht bei Al-Monitor",
+      "d": "2026-12-22",
+      "k": "Agenturbericht aus dem Ort Schebaa mit Stimmen von Bewohnern, Israel und Hisbollah.",
+      "u": "https://www.al-monitor.com/originals/2026/12/israeli-occupied-south-lebanon-edge-un-force-exits-after-decades"
+     }
+    ],
+    "satz": "Frankreichs Präsident Macron verlangt im Libanon, dass Israels Armee schrittweise abzieht.",
+    "mehr": "Er nennt die Besetzung unerträglich. Zugleich warnt er vor einem Bürgerkrieg, falls nicht allein die Armee des Libanon Waffen trägt.",
+    "offen": "Was nach der UN-Truppe kommt. Ihr Auftrag endet am 31. Dezember. Der Sicherheitsrat will bis Ende März 2027 entscheiden, ob es eine Nachfolge gibt."
+   }
+  ],
+  "alt": "Südlibanon",
+  "vl": "Libanon",
+  "vo": "Süden"
+ },
+ "karte": {
+  "id": "libanon-sued",
+  "name": {
+   "$": "/text/name"
+  },
+  "land": {
+   "$": "/text/land"
+  },
+  "region": {
+   "$": "/text/region"
+  },
+  "art": {
+   "$": "/text/art"
+  },
+  "art2": {
+   "$": "/text/art2"
+  },
+  "kurz": {
+   "$": "/text/kurz"
+  },
+  "stand_datum": {
+   "$": "/text/stand_datum"
+  },
+  "beginn_jahr": {
+   "$": "/text/beginn_jahr"
+  },
+  "x": 1124.8,
+  "y": 256.5,
+  "bekannt": false,
+  "krise": "krieg",
+  "karte": {
+   "wer": "Israel VS Hisbollah",
+   "seit": {
+    "$": "/text/eckdaten/beginn/text"
+   },
+   "warum": "Die Hisbollah wird vom Iran unterstützt, seit Jahrzehnten gibt es Kriege mit Israel. Im März 2026 griffen Israel und die USA den Iran an. Die Hisbollah schoss Raketen auf Israel, Israel nahm den Grenzstreifen ein.",
+   "tote": "4.387 im Libanon bis Oktober 2026, nicht getrennt gezählt. In Israel 29 Soldaten und 2 Zivilisten bis Juni.",
+   "folgen": "Dutzende Dörfer sind zerstört. Rund 200.000 Menschen dürfen nicht zurück."
+  },
+  "folgen": [
+   "flucht"
+  ],
+  "neu": "2026-12-22",
+  "sb": 32,
+  "nz": {
+   "d": "2026-12-22",
+   "k": "Macron verlangt Israels Abzug",
+   "o": {
+    "$": "/text/name"
+   }
+  },
+  "alt": {
+   "$": "/text/alt"
+  },
+  "vl": {
+   "$": "/text/vl"
+  },
+  "vo": {
+   "$": "/text/vo"
+  }
+ },
+ "teilen": {
+  "id": "libanon-sued",
+  "name": {
+   "$": "/text/name"
+  },
+  "land": {
+   "$": "/text/land"
+  },
+  "stand": {
+   "$": "/text/stand_datum"
+  },
+  "x": 1124.8,
+  "y": 256.5,
+  "seit": {
+   "$": "/text/eckdaten/beginn/text"
+  },
+  "wer": {
+   "$": "/karte/karte/wer"
+  },
+  "warum": {
+   "$": "/karte/karte/warum"
+  },
+  "worum": {
+   "$": "/text/verlauf/worum"
+  },
+  "q": [
+   "Reuters",
+   "Arab News",
+   "CBC News",
+   "UN-Menschenrechtsbüro",
+   "Al Jazeera"
+  ],
+  "st": [
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/0/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/0/satz"
+    },
+    "q": [
+     "Reuters"
+    ],
+    "f": null,
+    "p": []
+   },
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/1/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/1/satz"
+    },
+    "q": [
+     "Reuters"
+    ],
+    "f": {
+     "d": "libanon-sued/1/0",
+     "cap": "Süden des Libanon, Datum unbekannt: Tafel der Hisbollah über einer Straße.",
+     "von": "Eternalsleeper",
+     "liz": "gemeinfrei",
+     "a": 1
+    },
+    "p": [
+     [
+      1124.2,
+      257.6
+     ],
+     [
+      1124.9,
+      256.2
+     ],
+     [
+      1124.9,
+      256.9
+     ],
+     [
+      1125.6,
+      255.5
+     ],
+     [
+      1125.6,
+      256.2
+     ],
+     [
+      1125.6,
+      256.9
+     ],
+     [
+      1126.3,
+      254.1
+     ],
+     [
+      1126.3,
+      256.2
+     ],
+     [
+      1127.7,
+      252.7
+     ]
+    ]
+   },
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/2/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/2/satz"
+    },
+    "q": [
+     "Reuters"
+    ],
+    "f": {
+     "d": "libanon-sued/2/1",
+     "cap": "Kfar Vradim in Israel, 7. Oktober 2024: Autos brennen nach dem Einschlag einer Rakete aus dem Libanon.",
+     "von": "שלמה רודד",
+     "liz": "CC BY 2.5",
+     "a": 0
+    },
+    "p": [
+     [
+      1123.5,
+      256.9
+     ],
+     [
+      1123.5,
+      257.6
+     ],
+     [
+      1124.2,
+      252
+     ],
+     [
+      1124.2,
+      254.8
+     ],
+     [
+      1124.2,
+      255.5
+     ],
+     [
+      1124.2,
+      256.2
+     ],
+     [
+      1124.2,
+      256.9
+     ],
+     [
+      1124.2,
+      257.6
+     ],
+     [
+      1124.9,
+      252.7
+     ],
+     [
+      1124.9,
+      253.4
+     ],
+     [
+      1124.9,
+      254.1
+     ],
+     [
+      1124.9,
+      254.8
+     ],
+     [
+      1124.9,
+      255.5
+     ],
+     [
+      1124.9,
+      256.2
+     ],
+     [
+      1124.9,
+      256.9
+     ],
+     [
+      1124.9,
+      257.6
+     ],
+     [
+      1124.9,
+      258.3
+     ],
+     [
+      1125.6,
+      251.3
+     ],
+     [
+      1125.6,
+      252
+     ],
+     [
+      1125.6,
+      252.7
+     ],
+     [
+      1125.6,
+      253.4
+     ],
+     [
+      1125.6,
+      254.1
+     ],
+     [
+      1125.6,
+      254.8
+     ],
+     [
+      1125.6,
+      255.5
+     ],
+     [
+      1125.6,
+      256.2
+     ],
+     [
+      1125.6,
+      256.9
+     ],
+     [
+      1125.6,
+      257.6
+     ],
+     [
+      1126.3,
+      248.5
+     ],
+     [
+      1126.3,
+      249.9
+     ],
+     [
+      1126.3,
+      251.3
+     ],
+     [
+      1126.3,
+      254.1
+     ],
+     [
+      1126.3,
+      254.8
+     ],
+     [
+      1126.3,
+      255.5
+     ],
+     [
+      1126.3,
+      256.2
+     ],
+     [
+      1126.3,
+      256.9
+     ],
+     [
+      1127,
+      247.8
+     ],
+     [
+      1127,
+      249.9
+     ],
+     [
+      1127,
+      252
+     ],
+     [
+      1127,
+      252.7
+     ],
+     [
+      1127,
+      253.4
+     ],
+     [
+      1127,
+      254.1
+     ],
+     [
+      1127,
+      254.8
+     ],
+     [
+      1127,
+      255.5
+     ],
+     [
+      1127.7,
+      248.5
+     ],
+     [
+      1127.7,
+      250.6
+     ],
+     [
+      1127.7,
+      251.3
+     ],
+     [
+      1127.7,
+      252
+     ],
+     [
+      1127.7,
+      252.7
+     ],
+     [
+      1127.7,
+      253.4
+     ],
+     [
+      1128.4,
+      248.5
+     ],
+     [
+      1128.4,
+      249.9
+     ],
+     [
+      1128.4,
+      250.6
+     ],
+     [
+      1128.4,
+      251.3
+     ],
+     [
+      1128.4,
+      252
+     ],
+     [
+      1128.4,
+      252.7
+     ],
+     [
+      1129.1,
+      247.8
+     ],
+     [
+      1129.1,
+      248.5
+     ],
+     [
+      1129.1,
+      249.2
+     ],
+     [
+      1129.1,
+      249.9
+     ],
+     [
+      1129.1,
+      250.6
+     ],
+     [
+      1129.1,
+      251.3
+     ],
+     [
+      1129.8,
+      248.5
+     ],
+     [
+      1129.8,
+      249.2
+     ]
+    ]
+   },
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/3/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/3/satz"
+    },
+    "q": [
+     "CBC News",
+     "Arab News"
+    ],
+    "f": {
+     "d": "libanon-sued/3/0",
+     "cap": "Kasimija-Brücke über den Litani, 23. März 2026: zerstört durch einen israelischen Angriff.",
+     "von": "Megaphone",
+     "liz": "CC BY 4.0",
+     "a": 0
+    },
+    "p": [
+     [
+      1123.5,
+      256.9
+     ],
+     [
+      1123.5,
+      257.6
+     ],
+     [
+      1124.2,
+      254.8
+     ],
+     [
+      1124.2,
+      255.5
+     ],
+     [
+      1124.2,
+      256.2
+     ],
+     [
+      1124.2,
+      256.9
+     ],
+     [
+      1124.2,
+      257.6
+     ],
+     [
+      1124.9,
+      252.7
+     ],
+     [
+      1124.9,
+      253.4
+     ],
+     [
+      1124.9,
+      254.1
+     ],
+     [
+      1124.9,
+      254.8
+     ],
+     [
+      1124.9,
+      255.5
+     ],
+     [
+      1124.9,
+      256.2
+     ],
+     [
+      1124.9,
+      256.9
+     ],
+     [
+      1124.9,
+      257.6
+     ],
+     [
+      1124.9,
+      258.3
+     ],
+     [
+      1125.6,
+      253.4
+     ],
+     [
+      1125.6,
+      254.8
+     ],
+     [
+      1125.6,
+      255.5
+     ],
+     [
+      1125.6,
+      256.2
+     ],
+     [
+      1125.6,
+      256.9
+     ],
+     [
+      1126.3,
+      248.5
+     ],
+     [
+      1126.3,
+      254.1
+     ],
+     [
+      1126.3,
+      254.8
+     ],
+     [
+      1126.3,
+      255.5
+     ],
+     [
+      1126.3,
+      256.2
+     ],
+     [
+      1127,
+      252.7
+     ],
+     [
+      1127,
+      254.1
+     ],
+     [
+      1127.7,
+      252
+     ],
+     [
+      1127.7,
+      252.7
+     ],
+     [
+      1128.4,
+      250.6
+     ],
+     [
+      1128.4,
+      252
+     ],
+     [
+      1128.4,
+      252.7
+     ],
+     [
+      1129.1,
+      249.2
+     ],
+     [
+      1129.1,
+      250.6
+     ]
+    ]
+   },
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/4/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/4/satz"
+    },
+    "q": [
+     "Al Jazeera"
+    ],
+    "f": {
+     "d": "libanon-sued/4/0",
+     "cap": "Beirut, 18. März 2026: Trümmer nach einem israelischen Luftangriff.",
+     "von": "Megaphone",
+     "liz": "CC BY 4.0",
+     "a": 0
+    },
+    "p": [
+     [
+      1123.5,
+      256.9
+     ],
+     [
+      1123.5,
+      257.6
+     ],
+     [
+      1124.2,
+      254.8
+     ],
+     [
+      1124.2,
+      255.5
+     ],
+     [
+      1124.2,
+      256.2
+     ],
+     [
+      1124.2,
+      256.9
+     ],
+     [
+      1124.2,
+      257.6
+     ],
+     [
+      1124.9,
+      252.7
+     ],
+     [
+      1124.9,
+      253.4
+     ],
+     [
+      1124.9,
+      254.1
+     ],
+     [
+      1124.9,
+      254.8
+     ],
+     [
+      1124.9,
+      255.5
+     ],
+     [
+      1124.9,
+      256.2
+     ],
+     [
+      1124.9,
+      256.9
+     ],
+     [
+      1124.9,
+      257.6
+     ],
+     [
+      1124.9,
+      258.3
+     ],
+     [
+      1125.6,
+      253.4
+     ],
+     [
+      1125.6,
+      254.8
+     ],
+     [
+      1125.6,
+      255.5
+     ],
+     [
+      1125.6,
+      256.2
+     ],
+     [
+      1125.6,
+      256.9
+     ],
+     [
+      1126.3,
+      248.5
+     ],
+     [
+      1126.3,
+      254.1
+     ],
+     [
+      1126.3,
+      254.8
+     ],
+     [
+      1126.3,
+      255.5
+     ],
+     [
+      1126.3,
+      256.2
+     ],
+     [
+      1127,
+      252.7
+     ],
+     [
+      1127,
+      254.1
+     ],
+     [
+      1127.7,
+      252
+     ],
+     [
+      1127.7,
+      252.7
+     ],
+     [
+      1128.4,
+      250.6
+     ],
+     [
+      1128.4,
+      252
+     ],
+     [
+      1128.4,
+      252.7
+     ],
+     [
+      1129.1,
+      249.2
+     ],
+     [
+      1129.1,
+      250.6
+     ]
+    ]
+   },
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/5/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/5/satz"
+    },
+    "q": [
+     "Reuters",
+     "CBC News"
+    ],
+    "f": null,
+    "p": [
+     [
+      1123.5,
+      256.9
+     ],
+     [
+      1123.5,
+      257.6
+     ],
+     [
+      1124.2,
+      254.8
+     ],
+     [
+      1124.2,
+      255.5
+     ],
+     [
+      1124.2,
+      256.2
+     ],
+     [
+      1124.2,
+      256.9
+     ],
+     [
+      1124.2,
+      257.6
+     ],
+     [
+      1124.9,
+      252.7
+     ],
+     [
+      1124.9,
+      253.4
+     ],
+     [
+      1124.9,
+      254.1
+     ],
+     [
+      1124.9,
+      254.8
+     ],
+     [
+      1124.9,
+      255.5
+     ],
+     [
+      1124.9,
+      256.2
+     ],
+     [
+      1124.9,
+      256.9
+     ],
+     [
+      1124.9,
+      257.6
+     ],
+     [
+      1124.9,
+      258.3
+     ],
+     [
+      1125.6,
+      253.4
+     ],
+     [
+      1125.6,
+      254.8
+     ],
+     [
+      1125.6,
+      255.5
+     ],
+     [
+      1125.6,
+      256.2
+     ],
+     [
+      1125.6,
+      256.9
+     ],
+     [
+      1126.3,
+      248.5
+     ],
+     [
+      1126.3,
+      254.1
+     ],
+     [
+      1126.3,
+      254.8
+     ],
+     [
+      1126.3,
+      255.5
+     ],
+     [
+      1126.3,
+      256.2
+     ],
+     [
+      1127,
+      252.7
+     ],
+     [
+      1127,
+      254.1
+     ],
+     [
+      1127.7,
+      252
+     ],
+     [
+      1127.7,
+      252.7
+     ],
+     [
+      1128.4,
+      250.6
+     ],
+     [
+      1128.4,
+      252
+     ],
+     [
+      1128.4,
+      252.7
+     ],
+     [
+      1129.1,
+      249.2
+     ],
+     [
+      1129.1,
+      250.6
+     ]
+    ]
+   },
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/6/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/6/satz"
+    },
+    "q": [
+     "Al Jazeera"
+    ],
+    "f": null,
+    "p": [
+     [
+      1123.5,
+      256.9
+     ],
+     [
+      1123.5,
+      257.6
+     ],
+     [
+      1124.2,
+      254.8
+     ],
+     [
+      1124.2,
+      255.5
+     ],
+     [
+      1124.2,
+      256.2
+     ],
+     [
+      1124.2,
+      256.9
+     ],
+     [
+      1124.2,
+      257.6
+     ],
+     [
+      1124.9,
+      252.7
+     ],
+     [
+      1124.9,
+      253.4
+     ],
+     [
+      1124.9,
+      254.1
+     ],
+     [
+      1124.9,
+      254.8
+     ],
+     [
+      1124.9,
+      255.5
+     ],
+     [
+      1124.9,
+      256.2
+     ],
+     [
+      1124.9,
+      256.9
+     ],
+     [
+      1124.9,
+      257.6
+     ],
+     [
+      1124.9,
+      258.3
+     ],
+     [
+      1125.6,
+      253.4
+     ],
+     [
+      1125.6,
+      254.8
+     ],
+     [
+      1125.6,
+      255.5
+     ],
+     [
+      1125.6,
+      256.2
+     ],
+     [
+      1125.6,
+      256.9
+     ],
+     [
+      1126.3,
+      248.5
+     ],
+     [
+      1126.3,
+      254.1
+     ],
+     [
+      1126.3,
+      254.8
+     ],
+     [
+      1126.3,
+      255.5
+     ],
+     [
+      1126.3,
+      256.2
+     ],
+     [
+      1127,
+      252.7
+     ],
+     [
+      1127,
+      254.1
+     ],
+     [
+      1127.7,
+      252
+     ],
+     [
+      1127.7,
+      252.7
+     ],
+     [
+      1128.4,
+      250.6
+     ],
+     [
+      1128.4,
+      252
+     ],
+     [
+      1128.4,
+      252.7
+     ],
+     [
+      1129.1,
+      249.2
+     ],
+     [
+      1129.1,
+      250.6
+     ]
+    ]
+   }
+  ],
+  "tote": [
+   {
+    "k": "Zivilisten",
+    "t": {
+     "$": "/text/eckdaten/zivil/text"
+    },
+    "h": {
+     "$": "/text/eckdaten/zivil/hinweis"
+    }
+   },
+   {
+    "k": "Soldaten und Kämpfer",
+    "t": {
+     "$": "/text/eckdaten/soldaten/text"
+    },
+    "h": {
+     "$": "/text/eckdaten/soldaten/hinweis"
+    }
+   }
+  ],
+  "totq": [
+   "LBC mit Zahlen des libanesischen Gesundheitsministeriums",
+   "UN-Menschenrechtsbüro"
+  ],
+  "zeitraum": "",
+  "anm": "",
+  "totst": {
+   "$": "/text/eckdaten/stand"
+  },
+  "narr": [
+   {
+    "n": {
+     "$": "/text/verlauf/gruppen/1/name"
+    },
+    "t": {
+     "$": "/text/narrative/0/konflikt/text"
+    },
+    "q": [
+     "Al Jazeera",
+     "Arab News",
+     "Council on Foreign Relations"
+    ]
+   },
+   {
+    "n": "Israel",
+    "t": {
+     "$": "/text/narrative/1/konflikt/text"
+    },
+    "q": [
+     "Reuters",
+     "CBC News"
+    ]
+   },
+   {
+    "n": {
+     "$": "/text/verlauf/gruppen/2/name"
+    },
+    "t": {
+     "$": "/text/narrative/2/konflikt/text"
+    },
+    "q": [
+     "Al Jazeera"
+    ]
+   }
+  ],
+  "n": [
+   [
+    "Nabatäa",
+    1125.2,
+    256
+   ],
+   [
+    "Bint Dschubail",
+    1125.1,
+    257.8
+   ],
+   [
+    "Naqura",
+    1123.6,
+    257.8
+   ],
+   [
+    "Chiam",
+    1125.8,
+    256.3
+   ]
+  ],
+  "alt": {
+   "$": "/text/alt"
+  },
+  "vl": {
+   "$": "/text/vl"
+  },
+  "vo": {
+   "$": "/text/vo"
+  }
+ },
+ "suche": {
+  "g": [
+   "Israel",
+   "Bewaffnete Partei",
+   "Regierung des Libanon"
+  ],
+  "w": "Allgemeinwissen Analysten Aufgaben Auflagen Aufträge Begleitung Beirut Beiruter Bergdorf Besatzer Besatzung Beschlüsse Besichtigungen Besuchs Bürgermeisters Divisionen Entwaffnen Ferne Finanzministers Frankreichs Freiheit Friedenstruppe Gefühl Gegengewicht Grenzstreifen Hisbollah Katz Kontrollpunkte Krankenhäuser Landesfläche Lauf Libanon Libanons Luftbildern Lücke Macron Magazin Marine Marineprojekt Menschenrechtsbüro Nachbarort Nordisrael Partnerländer Pflicht Preisgabe Puffer Quadratkilometer Rahmenabkommen Recherchen Republikaner Rückhalt Rüstung Rüstungsexporte Sautar Scharkija Schebaa Schiff Schuljahr Selbstverteidigung Sonst Streifen Südlibanon Tore Trotz Tunnel UN-Auftrag UN-Büro UN-Menschenrechtsbüros UN-Truppe UNIFIL Unabhängigkeitstag Versuch Verteidigungsministers Vertrauen Vierzehntel Waffenfirmen Widerstand Wohneinheiten Wohnorte Zerstörung Zone Öffentlichkeit Übermedien"
+ }
+}

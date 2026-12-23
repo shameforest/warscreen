@@ -1,0 +1,1173 @@
+{
+ "id": "tschadsee",
+ "text": {
+  "id": "tschadsee",
+  "name": "Tschad, Tschadsee",
+  "land": "Tschad",
+  "region": "Zentralafrika",
+  "lat": 13.6,
+  "lon": 14.4,
+  "alltag_land": "Tschad",
+  "art": "krieg",
+  "art2": "zuflucht",
+  "kurz": "Im Westen des Tschad greifen islamistische Gruppen Fischer und Dörfer am Tschadsee an, erpressen Geld und vertreiben ganze Inseln.",
+  "beginn_jahr": 2015,
+  "dauer_worte": "So lange, wie ein Kind von der Geburt bis in die sechste Klasse braucht",
+  "reichweite": "region",
+  "verlauf": {
+   "wo": "Der Tschadsee liegt mitten in Afrika. Vier Länder treffen dort aufeinander.",
+   "worum": "Zwei bewaffnete Gruppen kämpfen um Inseln und um Geld von den Fischern.",
+   "menschen": "Fischer müssen den Kämpfern Geld zahlen. Viele Familien verlassen ihre Inseln.",
+   "bleibt": "Die Inseln bringen den Kämpfern Geld. Armut und Streit um Wasser kommen dazu.",
+   "gruppen": [
+    {
+     "k": "familien",
+     "typ": "menschen",
+     "name": "Fischer und Familien",
+     "wer": "Menschen, die auf den Inseln und am Ufer leben.",
+     "will": "Fischer fürchten die Kämpfer und auch Luftangriffe.",
+     "q": [
+      5,
+      9
+     ],
+     "helfer": [
+      {
+       "wer": "Kinderhilfswerk der Vereinten Nationen",
+       "womit": "Ärzte kommen zu den Dörfern. Getrennte Familien werden wieder zusammengebracht.",
+       "grund": "Das ist Auftrag der Vereinten Nationen: Ihre Charta verlangt, Frieden zu sichern und bei Not zusammenzuarbeiten.",
+       "eigen": null,
+       "q": [
+        9,
+        13
+       ],
+       "kurz": "Kinderhilfswerk",
+       "ab": 2026
+      }
+     ],
+     "anders": null
+    },
+    {
+     "k": "alt",
+     "typ": "bewaffnete",
+     "name": "Alte Kämpfergruppe",
+     "wer": "Der alte Kern der islamistischen Gruppe Boko Haram. Er heißt auch JAS.",
+     "will": null,
+     "q": [
+      1
+     ],
+     "helfer": [
+      {
+       "wer": "Kein Staat bekannt",
+       "womit": "Unsere Quellen nennen kein Land, das ihr hilft. Sie nimmt Abgaben von den Fischern.",
+       "grund": null,
+       "eigen": null,
+       "q": [
+        5
+       ],
+       "kurz": null
+      }
+     ],
+     "anders": null
+    },
+    {
+     "k": "neu",
+     "typ": "bewaffnete",
+     "name": "Neue Kämpfergruppe",
+     "wer": "Sie heißt ISWAP und gehört zum sogenannten Islamischen Staat.",
+     "will": null,
+     "q": [
+      1
+     ],
+     "helfer": [
+      {
+       "wer": "Kein Staat bekannt",
+       "womit": "Sie gehört zum Netz des Islamischen Staats. Hilfe eines Landes nennen unsere Quellen nicht.",
+       "grund": null,
+       "eigen": null,
+       "q": [
+        5
+       ],
+       "kurz": null
+      }
+     ],
+     "anders": null
+    },
+    {
+     "k": "armee",
+     "typ": "regierung",
+     "name": "Regierung und Armee",
+     "wer": "Die Regierung des Tschad und ihre Soldaten.",
+     "will": "Sie sagt, sie antworte auf Überfälle auf ihre Soldaten.",
+     "q": [
+      6
+     ],
+     "helfer": [
+      {
+       "wer": "Europäische Union",
+       "womit": "Geld, Drohnen, Boote und Ausbildung für die gemeinsame Truppe der Nachbarländer.",
+       "grund": "Die EU sagt: Wir wollen, dass die Gegend wieder sicher und ruhig wird.",
+       "eigen": null,
+       "q": [
+        12
+       ],
+       "kurz": "Europäische Union",
+       "ab": 2022
+      },
+      {
+       "wer": "Nigeria",
+       "womit": "Beide Präsidenten versprachen 2026, enger zusammen gegen die Kämpfer vorzugehen.",
+       "grund": null,
+       "eigen": null,
+       "q": [
+        6
+       ],
+       "kurz": "Nigeria",
+       "ab": 2026
+      }
+     ],
+     "anders": null
+    }
+   ],
+   "stationen": [
+    {
+     "jahr": "2015",
+     "satz": "Islamistische Kämpfer greifen zum ersten Mal einen Ort im Tschad an.",
+     "warum": "Eine Studie nennt Armut und Streit um Land und Wasser als Ursachen.",
+     "q": [
+      1,
+      3
+     ],
+     "lage": [
+      [
+       "alt",
+       "gewalt",
+       "familien"
+      ]
+     ],
+     "nr": "0",
+     "beginn": "Angriffe von Boko Haram",
+     "text": "Am Tschadsee treffen vier Länder aufeinander. 2015 greift Boko Haram erstmals einen Ort im Tschad an. Eine Studie nennt Armut und Streit um Land und Wasser als Ursachen [1][3][5]."
+    },
+    {
+     "jahr": "2016",
+     "satz": "Die Gruppe zerbricht in zwei Teile. Beide kämpfen jetzt um die Inseln.",
+     "warum": "Laut Beobachtern geht es beiden um die Einnahmen dort.",
+     "q": [
+      1,
+      5
+     ],
+     "lage": [
+      [
+       "alt",
+       "kampf",
+       "neu"
+      ],
+      [
+       "alt",
+       "gewalt",
+       "familien"
+      ],
+      [
+       "neu",
+       "gewalt",
+       "familien"
+      ]
+     ],
+     "nr": "1",
+     "text": "2016 zerbricht die Gruppe in zwei Teile. Beide kämpfen seither um die Inseln, laut Beobachtern wegen der Einnahmen: Sie bestimmen, wer fischen darf, und verlangen Abgaben [1][5]."
+    },
+    {
+     "jahr": "Mai 2026",
+     "satz": "Nach einem Angriff auf den Militärstützpunkt Barka Tolorom ruft die Regierung den Notstand aus. Er endet im August.",
+     "warum": null,
+     "q": [
+      1,
+      8
+     ],
+     "lage": [],
+     "nr": "n0",
+     "text": "Im Mai 2026 wird der Militärstützpunkt Barka Tolorom angegriffen. Die Regierung des Tschad ruft den Notstand aus, er endet im August [1][8]."
+    },
+    {
+     "jahr": "2026",
+     "satz": "Die Armee bombardiert Inseln. Ein Verband fürchtet tote Fischer, die Regierung weist das zurück.",
+     "warum": "Vorher haben Bewaffnete einen Stützpunkt der Armee angegriffen.",
+     "q": [
+      1,
+      5,
+      6
+     ],
+     "lage": [
+      [
+       "armee",
+       "kampf",
+       "alt"
+      ],
+      [
+       "alt",
+       "kampf",
+       "neu"
+      ]
+     ],
+     "nr": "2",
+     "text": "Als Antwort bombardiert die Armee Inseln. Ein Verband fürchtet, dass dabei Fischer getötet wurden, die Regierung weist das zurück [1][5][6]."
+    },
+    {
+     "jahr": "2026",
+     "satz": "Wieder schießen Bewaffnete auf Fischer. Die Armee kommt zu spät.",
+     "warum": null,
+     "q": [
+      4,
+      5
+     ],
+     "lage": [
+      [
+       "armee",
+       "kampf",
+       "alt"
+      ],
+      [
+       "alt",
+       "gewalt",
+       "familien"
+      ],
+      [
+       "alt",
+       "kampf",
+       "neu"
+      ]
+     ],
+     "nr": "3",
+     "text": "Die Fischer sind auch danach nicht sicher: Wieder schießen Bewaffnete auf sie, die Armee kommt zu spät [4][5]."
+    }
+   ]
+  },
+  "entstehung": "Am Tschadsee treffen vier Länder aufeinander: Tschad, Nigeria, Niger und Kamerun [5]. Die islamistische Gruppe Boko Haram griff im Februar 2015 mit Ngouboua zum ersten Mal einen Ort im Tschad an. 2016 spaltete sie sich. Seither kämpfen zwei Lager um die Inseln: der alte Kern, kurz JAS, und ISWAP, der westafrikanische Ableger des sogenannten Islamischen Staats [1]. Auf Teilen des Sees bestimmen sie, wer fischen darf, und verlangen Abgaben [5]. Eine vom Auswärtigen Amt mitgeförderte Studie nennt weitere Ursachen: Armut, Streit um Land und Wasser und immer unberechenbarere Regenzeiten. Militäreinsätze brachten mancherorts Ruhe, schränkten aber Handel und Bewegung ein. Der See schrumpfte in den 1970er und 1980er Jahren stark, verschwindet derzeit aber nicht [3].",
+  "stand": "Am 19. Dezember 2026 schossen Bewaffnete auf einer Insel bei Ngouboua auf Fischer. Die Armee schreibt die Tat Boko Haram zu und räumt ein, dass ihre Soldaten zu spät kamen. Mehrere Frauen werden vermisst [4]. Drei Tage zuvor wurden laut UN Bewohner eines Ortes nahe Baga-Sola entführt. Von dort aus wird die Hilfe für die Provinz gesteuert [7]. Im Mai hatte die Regierung nach einem Angriff auf den Militärstützpunkt Barka Tolorom den Notstand ausgerufen [1]. Danach bombardierte die Luftwaffe Inseln. Ein Fischereiverband aus Nigeria befürchtet, dass dabei viele Fischer starben [5]. Der Tschad weist das zurück und bot eine eigene Untersuchung an [6]. Ende August endete der Notstand [8]. Zehntausende sind seit Mai neu geflohen, für ihre Versorgung fehlt Geld. Zusätzlich kommen Menschen an, die der Niger bis Jahresende des Landes verweist [2].",
+  "stand_datum": "2026-12-19",
+  "ausblick": "Ein von mehreren Staaten bezahltes Aufbauprogramm der UN für Polizei, Schulen und Märkte läuft bis 2028 [11]. Es wirkt nur dort, wo Dörfer sicher bleiben. Bei Hochwasser kommen Angreifer mit Kanus leichter an die Orte heran [1]. Besser würde es, wenn Fischer ohne Abgaben an Bewaffnete arbeiten könnten und Familien auf ihre Inseln zurückkehren. Ein wichtiges Zeichen wäre auch, ob die Vorwürfe zu den Luftangriffen unabhängig geprüft werden.",
+  "umstritten": "Wie viele Fischer bei den Luftangriffen im Mai starben, ist nicht geklärt: Der Verband nennt nur eine Schätzung, der Tschad bestreitet den Vorwurf. Zu den Angriffen bei Daboua im Oktober fehlt eine amtliche Zahl. Oft bleibt offen, welche der beiden Gruppen eine Tat beging.",
+  "blickwinkel": [
+   {
+    "wer": "Vertriebene Familien in Fourkoulom",
+    "sicht": "Howa Adam, Mutter aus einem Inseldorf, erzählte UNICEF von ihrer Flucht. Sie weiß nicht, wie lange ihre Familie unter den jetzigen Bedingungen durchhält. Der kleine Ort wuchs in wenigen Monaten auf ein Vielfaches.",
+    "q": [
+     9
+    ]
+   },
+   {
+    "wer": "Fischer aus Nigeria",
+    "sicht": "Ihr Verbandschef sagt, Fischer und Kämpfer lebten auf denselben Inseln. Wer dort arbeite, zahle Abgaben an Boko Haram und gerate bei Luftangriffen mit in Gefahr.",
+    "q": [
+     5
+    ]
+   },
+   {
+    "wer": "Regierung des Tschad",
+    "sicht": "Sie nennt die Luftangriffe eine Antwort auf Überfälle auf ihre Soldaten. Den Vorwurf, Zivilisten getroffen zu haben, wies sie entschieden zurück. Aufklären sollen das ihre eigenen staatlichen Stellen.",
+    "q": [
+     6
+    ]
+   },
+   {
+    "wer": "Bewaffnete Gruppen JAS und ISWAP",
+    "sicht": "Eine unabhängig überprüfbare Darstellung ihrer Ziele zum Tschad liegt nicht vor. Beobachter beschreiben, dass beide Gruppen um die Inseln und die Einnahmen daraus kämpfen.",
+    "q": [
+     1
+    ]
+   }
+  ],
+  "groesse": [
+   {
+    "worte": "In der Provinz Lac musste jeder vierte Mensch sein Zuhause verlassen.",
+    "beleg": {
+     "zahl": "1 von 4",
+     "bezug": "Anteil der gewaltsam Vertriebenen an der Bevölkerung der Provinz Lac, Angabe UNHCR",
+     "stand": "2026-07-02",
+     "q": [
+      10
+     ]
+    }
+   },
+   {
+    "worte": "Von fünf Kindern in der Provinz gehen etwa vier nicht zur Schule.",
+    "beleg": {
+     "zahl": "über 78 Prozent",
+     "bezug": "Anteil der Kinder ohne Schulbesuch in den untersuchten Gebieten der Provinz Lac, Angabe UNHCR",
+     "stand": "2026-07-02",
+     "q": [
+      10
+     ]
+    }
+   },
+   {
+    "worte": "In der Provinz wird kaum mehr als ein Drittel der Getreideernte vom Vorjahr erwartet.",
+    "beleg": {
+     "zahl": "voraussichtlich 64 Prozent weniger Getreide",
+     "bezug": "Ernte 2026 gegenüber 2025, Prognose der Entwicklungsgesellschaft SODELAC im OCHA-Bericht; 100 minus 64 = 36 Prozent",
+     "stand": "2026-11-30",
+     "q": [
+      2
+     ]
+    }
+   }
+  ],
+  "warum": {
+   "text": "Der Leiter der Hilfsorganisation INSO im Tschad nennt die Lage am See eine vergessene Krise [1]. Beim Namen Boko Haram denken viele an Nigeria. Beim Tschad geht es meist um Geflüchtete aus dem Sudan, also um das andere Ende des Landes. Zwischen diesen beiden Themen fällt die Provinz Lac durch. Zu manchen Angriffen gibt es keine amtliche Opferzahl [1]. Ohne bestätigte Angaben wird daraus selten eine Meldung. Auf Deutsch fanden wir 2026 vor allem Texte von Swissinfo und dem Spendenportal Donare. Unsere Suche erfasst allerdings nicht alle großen Redaktionen.",
+   "gruende": [
+    "ueberlagerung",
+    "zahlen",
+    "dauer"
+   ],
+   "art": "einschätzung"
+  },
+  "deutschland": {
+   "text": "Deutschland gehört zu den Geldgebern des UN-Aufbauprogramms am Tschadsee [11] und bezahlt mit anderen die Sicherheitsberatung für Helfer. Zugleich kürzt es seine Hilfe [1]. Die deutsche Botschaft lud im November 2026 in N'Djamena zu einer Debatte über Klima und Sicherheit am See ein [3]."
+  },
+  "deutsch_lesen": [
+   {
+    "medium": "Swissinfo",
+    "titel": "Im Tschad hilft die Schweiz mit, humanitäre Helfer:innen zu schützen",
+    "datum": "2026-11-16",
+    "url": "https://www.swissinfo.ch/ger/internationale-zusammenarbeit/im-tschad-hilft-die-schweiz-mit-humanit%c3%a4re-helferinnen-zu-sch%c3%bctzen/92386626"
+   },
+   {
+    "medium": "Donare",
+    "titel": "Tschadseebecken: UNHCR warnt vor zunehmender Gewalt und Vertreibung",
+    "datum": "2026-07-04",
+    "url": "https://www.donare.info/news/tschadseebecken_unhcr_warnt_vor_zunehmender_gewalt_und_vertreibung"
+   }
+  ],
+  "echo": {
+   "bundestag": {
+    "n": 0,
+    "titel": "„Tschadsee“"
+   },
+   "wiki": {
+    "n": 4542,
+    "titel": "Boko Haram"
+   }
+  },
+  "quellen": [
+   {
+    "n": 1,
+    "titel": "Im Tschad hilft die Schweiz mit, humanitäre Helfer:innen zu schützen",
+    "hrsg": "Swissinfo",
+    "datum": "2026-11-16",
+    "url": "https://www.swissinfo.ch/ger/internationale-zusammenarbeit/im-tschad-hilft-die-schweiz-mit-humanit%c3%a4re-helferinnen-zu-sch%c3%bctzen/92386626",
+    "typ": "medien",
+    "kontext": "Reportage vor Ort; der Schweizer Sender berichtet auch über Schweizer Hilfsgeld"
+   },
+   {
+    "n": 2,
+    "titel": "Tchad: Rapport de situation Lac n°3 (30 novembre 2026)",
+    "hrsg": "OCHA",
+    "datum": "2026-12-18",
+    "url": "https://reliefweb.int/report/chad/tchad-rapport-de-situation-lac-ndeg3-30-novembre-2026",
+    "typ": "un",
+    "kontext": "UN-Nothilfebüro, fasst Meldungen von Behörden und Hilfsorganisationen zusammen, Stand 30. November"
+   },
+   {
+    "n": 3,
+    "titel": "Bassin du lac Tchad: l'Allemagne met en lumière les liens entre climat, paix et sécurité",
+    "hrsg": "Tchadinfos",
+    "datum": "2026-11-24",
+    "url": "https://tchadinfos.com/2026/11/24/bassin-du-lac-tchad-lallemagne-met-en-lumiere-les-liens-entre-climat-paix-et-securite/",
+    "typ": "medien",
+    "kontext": "Bericht über eine Botschaftsveranstaltung; stellt die Studie „Shoring up Stability“ vor"
+   },
+   {
+    "n": 4,
+    "titel": "Al menos 17 muertos y cinco desaparecidos tras un ataque atribuido a Boko Haram en Chad",
+    "hrsg": "EFE, hier bei Swissinfo",
+    "datum": "2026-12-19",
+    "url": "https://www.swissinfo.ch/spa/al-menos-17-muertos-y-cinco-desaparecidos-tras-un-ataque-atribuido-a-boko-haram-en-chad/92571608",
+    "typ": "medien",
+    "kontext": "Spanische Agentur, zitiert einen Überlebenden und den örtlichen Kommandeur"
+   },
+   {
+    "n": 5,
+    "titel": "Dozens of Nigerian fishermen feared dead after Chad air strikes on Boko Haram",
+    "hrsg": "BBC",
+    "datum": "2026-05-11",
+    "url": "https://www.bbc.com/news/articles/cr5p85v446ro",
+    "typ": "medien",
+    "kontext": "Beruht vor allem auf Angaben des nigerianischen Fischereiverbands, Tote nicht bestätigt"
+   },
+   {
+    "n": 6,
+    "titel": "Bericht des Generalsekretärs zu Zentralafrika (S/2026/445)",
+    "hrsg": "UN-Sicherheitsrat",
+    "datum": "2026-05-29",
+    "url": "https://fln.dk/media/o3enqmkd/459-260701-burundi-un-security-council-the-situation-in-central-africa-and-the-activities-of-the-un-regional-offce-for-central-africa-udgivet-29052026.pdf",
+    "typ": "un",
+    "kontext": "UN-Bericht, hier in der Ablage der dänischen Asylbehörde; nennt Vorwurf und Antwort"
+   },
+   {
+    "n": 7,
+    "titel": "West and Central Africa: Latest events at a glance (15–21 December 2026)",
+    "hrsg": "OCHA",
+    "datum": "2026-12-22",
+    "url": "https://reliefweb.int/report/chad/west-and-central-africa-latest-events-glance-15-21-december-2026",
+    "typ": "un",
+    "kontext": "Wochenüberblick des UN-Nothilfebüros; nennt die Entführung vom 16. Dezember als Bericht, nicht als geprüft"
+   },
+   {
+    "n": 8,
+    "titel": "Lac: fin de l'état d'urgence et levée du couvre-feu nocturne",
+    "hrsg": "Tchadinfos",
+    "datum": "2026-08-28",
+    "url": "https://tchadinfos.com/2026/08/28/lac-fin-de-letat-durgence-et-levee-du-couvre-feu-nocturne/",
+    "typ": "medien",
+    "kontext": "Tschadisches Nachrichtenportal, gibt die Mitteilung des Regierungsvertreters am See wieder"
+   },
+   {
+    "n": 9,
+    "titel": "We don't know how much longer we can survive under these conditions",
+    "hrsg": "UNICEF Tschad",
+    "datum": "2026-10-23",
+    "url": "https://www.unicef.org/chad/stories/we-dont-know-how-much-longer-we-can-survive-under-these-conditions-howa-adam-mother",
+    "typ": "betroffene",
+    "kontext": "Aussagen Vertriebener, aufgezeichnet vom Kinderhilfswerk, das damit um Hilfe wirbt"
+   },
+   {
+    "n": 10,
+    "titel": "Lake Chad Basin: Regional Protection and Displacement Crisis (June – December 2026)",
+    "hrsg": "UNHCR",
+    "datum": "2026-07-02",
+    "url": "https://reliefweb.int/report/cameroon/lake-chad-basin-regional-protection-and-displacement-crisis-humanitarian-priorities-and-funding-needs-across-cameroon-chad-niger-and-nigeria-june-december-2026",
+    "typ": "un",
+    "kontext": "Spendenaufruf mit Lagedaten zu vier Ländern"
+   },
+   {
+    "n": 11,
+    "titel": "Regional Stabilization Facility for Lake Chad: Abschlussbericht 2021 bis 2024",
+    "hrsg": "UNDP",
+    "datum": "2026-04",
+    "url": "https://www.undp.org/sites/g/files/zskgke326/files/2026-04/rsf_report_final.pdf",
+    "typ": "un",
+    "kontext": "Bericht des Programms über sich selbst, richtet sich an die Geberländer"
+   },
+   {
+    "n": 12,
+    "titel": "The EU strengthens the MNJTF drone capabilities",
+    "hrsg": "Europäische Kommission, Dienst für außenpolitische Instrumente",
+    "datum": "2026-02-06",
+    "url": "https://fpi.ec.europa.eu/news/eu-strengthens-mnjtf-drone-capabilities-fostering-stability-facilitating-cross-border-cooperation-2026-02-06_en",
+    "typ": "staat",
+    "kontext": "Eigene Mitteilung der EU über ihre Hilfe. Sie stellt den Erfolg heraus und nennt keine Kritik."
+   },
+   {
+    "n": 13,
+    "titel": "Charta der Vereinten Nationen, Kapitel I: Ziele und Grundsätze",
+    "hrsg": "Vereinte Nationen",
+    "datum": "1945-06-26",
+    "url": "https://www.un.org/en/about-us/un-charter/chapter-1",
+    "typ": "un",
+    "kontext": "Gründungsvertrag von 1945. Er nennt die Ziele der Vereinten Nationen, nicht diesen Ort."
+   }
+  ],
+  "opfer": null,
+  "narrative": [
+   {
+    "k": "alt",
+    "konflikt": null,
+    "ziele": null,
+    "gegner": null,
+    "unterstuetzer": []
+   },
+   {
+    "k": "neu",
+    "konflikt": null,
+    "ziele": null,
+    "gegner": null,
+    "unterstuetzer": []
+   },
+   {
+    "k": "armee",
+    "konflikt": {
+     "text": "Die Regierung des Tschad nennt die Luftangriffe eine Antwort auf den Tod vieler Soldaten.",
+     "q": [
+      5,
+      6
+     ]
+    },
+    "ziele": {
+     "text": "Sie sagt, sie habe Lager der Kämpfer getroffen, keine Zivilisten.",
+     "q": [
+      5,
+      6
+     ]
+    },
+    "gegner": null,
+    "unterstuetzer": [
+     {
+      "wer": "Europäische Union",
+      "konflikt": null,
+      "ziele": {
+       "text": "Die EU sagt, sie wolle, dass die Gegend wieder sicher und ruhig wird.",
+       "q": [
+        12
+       ]
+      },
+      "gegner": null
+     }
+    ]
+   }
+  ],
+  "befunde": [
+   {
+    "zu": "Fischer und Familien",
+    "text": "Fischer werden nach den Angriffen vermisst. Wie viele starben, ist unklar. Die Regierung sagt, sie habe keine Zivilisten getroffen.",
+    "q": [
+     5,
+     6
+    ]
+   },
+   {
+    "zu": "Regierung und Armee",
+    "text": "Ein Verband vermisst viele Fischer. Die Vereinten Nationen fordern, Zivilisten zu schützen. Die Regierung versprach, selbst zu prüfen.",
+    "q": [
+     5,
+     6
+    ]
+   }
+  ],
+  "stimmen": [
+   {
+    "wer": "Fischer und Familien",
+    "text": "Ein Vertreter der Fischer sagt: Wir leben auf denselben Inseln wie die Kämpfer. Luftangriffe treffen auch uns.",
+    "q": [
+     5
+    ]
+   },
+   {
+    "wer": "Fischer und Familien",
+    "text": "Sie leben vom Fischfang. Die Kämpfer kontrollieren die Plätze zum Fischen und verlangen Abgaben.",
+    "q": [
+     5
+    ]
+   }
+  ],
+  "eckdaten": {
+   "beginn": {
+    "text": "2015",
+    "hinweis": "Angriffe von Boko Haram",
+    "q": [
+     1,
+     3
+    ]
+   },
+   "rechte": [
+    {
+     "text": "Fischer geraten zwischen Kämpfer und Luftangriffe. Ein Verband vermisst viele, die Regierung bestreitet zivile Opfer.",
+     "q": [
+      5,
+      6
+     ]
+    }
+   ],
+   "zivil": {
+    "text": "rund 960",
+    "von": 955,
+    "bis": null,
+    "hinweis": "",
+    "q": [
+     "U"
+    ]
+   },
+   "soldaten": {
+    "text": "rund 2.500",
+    "von": 2484,
+    "bis": null,
+    "hinweis": "",
+    "q": [
+     "U"
+    ]
+   },
+   "gezaehlt": {
+    "ab": "Januar 2015",
+    "bis": "November 2026",
+    "gebiet": "Seeregion im Tschad und Region Diffa in Niger",
+    "gesamt": [
+     3289,
+     4825
+    ]
+   },
+   "anmerkung": "",
+   "quellen": {
+    "U": {
+     "hrsg": "UCDP, Universität Uppsala",
+     "titel": "Georeferenced Event Dataset 26.1 und Monatsdaten bis November 2026 (CC BY 4.0), eigene Auswertung",
+     "datum": "2026-11",
+     "url": "https://ucdp.uu.se/downloads/",
+     "kontext": "Forschungsprogramm in Schweden, das seit Jahrzehnten Kriegstote zählt."
+    }
+   },
+   "stand": "2026-12-23"
+  },
+  "zuletzt": [
+   {
+    "d": "2026-12-19",
+    "ort": [
+     "Ngouboua",
+     1018.6,
+     397.3
+    ],
+    "q": [
+     {
+      "h": "EFE, hier bei Swissinfo",
+      "d": "2026-12-19",
+      "k": "Spanische Agentur, zitiert einen Überlebenden und den örtlichen Kommandeur",
+      "u": "https://www.swissinfo.ch/spa/al-menos-17-muertos-y-cinco-desaparecidos-tras-un-ataque-atribuido-a-boko-haram-en-chad/92571608"
+     }
+    ],
+    "st": 4,
+    "satz": "Bewaffnete greifen auf einer Insel Fischer an. Die Armee des Tschad meldet mindestens 17 Tote.",
+    "mehr": "Sie macht Boko Haram verantwortlich. Die Verstärkung kam nach ihren Angaben zu spät.",
+    "offen": "Was mit fünf Vermissten ist. Dass es Boko Haram war, sagt bisher nur die Armee."
+   }
+  ],
+  "alt": "Tschadsee",
+  "vl": "Tschad",
+  "vo": "Tschadsee"
+ },
+ "karte": {
+  "id": "tschadsee",
+  "name": {
+   "$": "/text/name"
+  },
+  "land": {
+   "$": "/text/land"
+  },
+  "region": {
+   "$": "/text/region"
+  },
+  "art": {
+   "$": "/text/art"
+  },
+  "art2": {
+   "$": "/text/art2"
+  },
+  "kurz": {
+   "$": "/text/kurz"
+  },
+  "stand_datum": {
+   "$": "/text/stand_datum"
+  },
+  "beginn_jahr": {
+   "$": "/text/beginn_jahr"
+  },
+  "x": 1018.6,
+  "y": 397,
+  "bekannt": false,
+  "krise": "krieg",
+  "karte": {
+   "wer": "Tschads Armee VS Boko Haram VS ISWAP",
+   "seit": {
+    "$": "/text/eckdaten/beginn/text"
+   },
+   "warum": "Boko Haram griff 2015 erstmals im Tschad an und spaltete sich 2016. Beide Lager kämpfen um die Inseln und verlangen Geld von Fischern. Armut und Streit um Land und Wasser verschärfen die Lage.",
+   "tote": "Belegt: rund 960 Zivilisten, rund 2.500 Kämpfer.",
+   "folgen": "Jeder vierte Mensch in der Provinz ist vertrieben."
+  },
+  "folgen": [
+   "hunger",
+   "flucht"
+  ],
+  "neu": "2026-12-22",
+  "sb": 63,
+  "nz": {
+   "d": "2026-12-19",
+   "k": "Angriff auf Fischer",
+   "o": {
+    "$": "/text/name"
+   }
+  },
+  "alt": {
+   "$": "/text/alt"
+  },
+  "vl": {
+   "$": "/text/vl"
+  },
+  "vo": {
+   "$": "/text/vo"
+  }
+ },
+ "teilen": {
+  "id": "tschadsee",
+  "name": {
+   "$": "/text/name"
+  },
+  "land": {
+   "$": "/text/land"
+  },
+  "stand": {
+   "$": "/text/stand_datum"
+  },
+  "x": 1018.6,
+  "y": 397,
+  "seit": {
+   "$": "/text/eckdaten/beginn/text"
+  },
+  "wer": {
+   "$": "/karte/karte/wer"
+  },
+  "warum": {
+   "$": "/karte/karte/warum"
+  },
+  "worum": {
+   "$": "/text/verlauf/worum"
+  },
+  "q": [
+   "BBC",
+   "Swissinfo",
+   "Tchadinfos"
+  ],
+  "st": [
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/0/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/0/satz"
+    },
+    "q": [
+     "Swissinfo",
+     "Tchadinfos"
+    ],
+    "f": null,
+    "p": [
+     [
+      1007.3,
+      400.4
+     ],
+     [
+      1008,
+      396.2
+     ],
+     [
+      1008,
+      399
+     ],
+     [
+      1008,
+      400.4
+     ],
+     [
+      1008.7,
+      399
+     ],
+     [
+      1008.7,
+      399.7
+     ],
+     [
+      1010.1,
+      398.3
+     ],
+     [
+      1010.8,
+      397.6
+     ],
+     [
+      1011.5,
+      397.6
+     ],
+     [
+      1012.2,
+      394.8
+     ],
+     [
+      1012.2,
+      395.5
+     ],
+     [
+      1012.2,
+      396.2
+     ],
+     [
+      1012.2,
+      396.9
+     ],
+     [
+      1012.9,
+      395.5
+     ],
+     [
+      1012.9,
+      396.2
+     ],
+     [
+      1013.6,
+      395.5
+     ],
+     [
+      1014.3,
+      395.5
+     ],
+     [
+      1016.4,
+      396.9
+     ],
+     [
+      1017.1,
+      399
+     ],
+     [
+      1017.8,
+      397.6
+     ],
+     [
+      1018.5,
+      398.3
+     ],
+     [
+      1019.2,
+      397.6
+     ],
+     [
+      1019.9,
+      397.6
+     ],
+     [
+      1019.9,
+      398.3
+     ],
+     [
+      1020.6,
+      397.6
+     ]
+    ]
+   },
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/1/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/1/satz"
+    },
+    "q": [
+     "Swissinfo",
+     "BBC"
+    ],
+    "f": {
+     "d": "tschadsee/1/0",
+     "cap": "Bosso in Niger, 19. April 2017: tschadische Soldaten in einem Ort am Tschadsee.",
+     "von": "Nicolas Pinault (VOA)",
+     "liz": "gemeinfrei",
+     "a": 0
+    },
+    "p": [
+     [
+      1008.7,
+      399
+     ],
+     [
+      1010.1,
+      396.9
+     ],
+     [
+      1010.8,
+      394.1
+     ],
+     [
+      1010.8,
+      396.9
+     ],
+     [
+      1011.5,
+      396.2
+     ],
+     [
+      1012.2,
+      394.8
+     ],
+     [
+      1012.9,
+      395.5
+     ],
+     [
+      1012.9,
+      396.2
+     ],
+     [
+      1019.2,
+      397.6
+     ],
+     [
+      1020.6,
+      397.6
+     ]
+    ]
+   },
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/2/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/2/satz"
+    },
+    "q": [
+     "Swissinfo",
+     "Tchadinfos"
+    ],
+    "f": {
+     "d": "tschadsee/2/0",
+     "cap": "Sirte in Libyen, 20. April 2026: tschadischer Soldat bei einer Übung.",
+     "von": "U.S. Air Force photo by Tech. Sgt. Katelynn Moeller",
+     "liz": "gemeinfrei",
+     "a": 0
+    },
+    "p": [
+     [
+      1007.3,
+      398.3
+     ],
+     [
+      1008,
+      399.7
+     ],
+     [
+      1008.7,
+      399
+     ],
+     [
+      1011.5,
+      392
+     ],
+     [
+      1012.9,
+      396.2
+     ],
+     [
+      1015,
+      394.1
+     ],
+     [
+      1016.4,
+      397.6
+     ],
+     [
+      1016.4,
+      398.3
+     ],
+     [
+      1020.6,
+      397.6
+     ],
+     [
+      1020.6,
+      399.7
+     ],
+     [
+      1022,
+      399.7
+     ]
+    ]
+   },
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/3/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/3/satz"
+    },
+    "q": [
+     "Swissinfo",
+     "BBC",
+     "UN-Sicherheitsrat"
+    ],
+    "f": {
+     "d": "tschadsee/3/0",
+     "cap": "N’Djamena, 13. April 2020: Truppen kommen vom Einsatz gegen Boko Haram zurück.",
+     "von": "André Kodmadjingar (VOA)",
+     "liz": "gemeinfrei",
+     "a": 1
+    },
+    "p": [
+     [
+      1007.3,
+      398.3
+     ],
+     [
+      1008,
+      399.7
+     ],
+     [
+      1008.7,
+      399
+     ],
+     [
+      1011.5,
+      392
+     ],
+     [
+      1012.9,
+      396.2
+     ],
+     [
+      1015,
+      394.1
+     ],
+     [
+      1016.4,
+      397.6
+     ],
+     [
+      1016.4,
+      398.3
+     ],
+     [
+      1020.6,
+      397.6
+     ],
+     [
+      1020.6,
+      399.7
+     ],
+     [
+      1022,
+      399.7
+     ]
+    ]
+   },
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/4/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/4/satz"
+    },
+    "q": [
+     "EFE",
+     "BBC"
+    ],
+    "f": null,
+    "p": [
+     [
+      1007.3,
+      398.3
+     ],
+     [
+      1008,
+      399.7
+     ],
+     [
+      1008.7,
+      399
+     ],
+     [
+      1011.5,
+      392
+     ],
+     [
+      1012.9,
+      396.2
+     ],
+     [
+      1015,
+      394.1
+     ],
+     [
+      1016.4,
+      397.6
+     ],
+     [
+      1016.4,
+      398.3
+     ],
+     [
+      1020.6,
+      397.6
+     ],
+     [
+      1020.6,
+      399.7
+     ],
+     [
+      1022,
+      399.7
+     ]
+    ]
+   }
+  ],
+  "tote": [
+   {
+    "k": "Zivilisten",
+    "t": {
+     "$": "/text/eckdaten/zivil/text"
+    },
+    "h": ""
+   },
+   {
+    "k": "Soldaten und Kämpfer",
+    "t": {
+     "$": "/text/eckdaten/soldaten/text"
+    },
+    "h": ""
+   }
+  ],
+  "totq": [
+   "UCDP"
+  ],
+  "zeitraum": "Januar 2015 bis November 2026, Seeregion im Tschad und Region Diffa in Niger",
+  "anm": "",
+  "totst": {
+   "$": "/text/eckdaten/stand"
+  },
+  "narr": [
+   {
+    "n": {
+     "$": "/text/verlauf/gruppen/3/name"
+    },
+    "t": {
+     "$": "/text/narrative/2/konflikt/text"
+    },
+    "q": [
+     "BBC",
+     "UN-Sicherheitsrat"
+    ]
+   }
+  ],
+  "n": [
+   [
+    "Ngouboua",
+    1018.4,
+    397.3
+   ],
+   [
+    "Baga Sola",
+    1018.2,
+    397.4
+   ],
+   [
+    "Tschadsee",
+    1017.6,
+    400.6
+   ],
+   [
+    "Bol",
+    1020.3,
+    397.9
+   ]
+  ],
+  "alt": {
+   "$": "/text/alt"
+  },
+  "vl": {
+   "$": "/text/vl"
+  },
+  "vo": {
+   "$": "/text/vo"
+  }
+ },
+ "suche": {
+  "g": [
+   "Alte Kämpfergruppe",
+   "Neue Kämpfergruppe",
+   "Regierung und Armee"
+  ],
+  "w": "Ableger Adam Aufbauprogramm Aufklären Auswärtigen Baga-Sola Barka Beobachtern Botschaft Daboua Debatte Donare Entwicklungsgesellschaft Fischen Fischer Fischereiverband Fischern Fischfang Fourkoulom Geburt Geldgebern Getreide Getreideernte Getrennte Hochwasser Howa INSO ISWAP Inseldorf Inseln Kamerun Kanus Kern Kinderhilfswerk Klima Kämpfergruppe Luftwaffe Militärstützpunkt Märkte N'Djamena Ngouboua OCHA-Bericht Opferzahl Ortes Regenzeiten SODELAC Schulbesuch Sees Sicherheitsberatung Spendenportal Stützpunkt Swissinfo Themen Tolorom Tschadsee UN-Aufbauprogramms Ufer Ursachen Verbandschef Vielfaches Zusätzlich Überfälle"
+ }
+}

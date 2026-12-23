@@ -1,0 +1,4342 @@
+{
+ "id": "mali",
+ "text": {
+  "id": "mali",
+  "name": "Mali",
+  "land": "Mali",
+  "region": "Westafrika und Sahel",
+  "lat": 16.5,
+  "lon": -2.5,
+  "alltag_land": "Mali",
+  "art": "krieg",
+  "art2": null,
+  "kurz": "Bewaffnete Islamisten sperren Straßen und Städte ab, die Militärregierung antwortet mit Luftangriffen. Dazwischen verlieren Menschen Schule, Markt und Zuhause.",
+  "beginn_jahr": 2012,
+  "dauer_worte": "Wer zu Beginn des Krieges geboren wurde, ist heute ein Teenager",
+  "reichweite": "land",
+  "verlauf": {
+   "wo": "Mali liegt in Westafrika. Der Norden gehört zur Wüste Sahara.",
+   "worum": "Die Militärregierung kämpft gegen zwei bewaffnete Gruppen um Städte und Straßen.",
+   "menschen": "Straßen sind gesperrt, mancher Markt ist fast leer. In Krisengebieten sind Schulen zu.",
+   "bleibt": "Alle Seiten setzen auf Kampf. Ein Termin für Friedensgespräche ist nicht bekannt.",
+   "gruppen": [
+    {
+     "k": "familien",
+     "typ": "menschen",
+     "name": "Familien in Mali",
+     "wer": "Zum Beispiel in der Handelsstadt Tonka in der Region Timbuktu.",
+     "will": null,
+     "q": [
+      2,
+      5
+     ],
+     "helfer": [],
+     "anders": null
+    },
+    {
+     "k": "regierung",
+     "typ": "regierung",
+     "name": "Regierung und Armee",
+     "wer": "Heute regiert General Assimi Goïta. Russische Kämpfer helfen seiner Armee.",
+     "will": "Die Armee sagt, sie habe das Gebiet um Tonka unter Kontrolle.",
+     "q": [
+      2,
+      3
+     ],
+     "helfer": [
+      {
+       "wer": "Russland",
+       "womit": "Kämpfer und Berater. Erst kam die Truppe Wagner, seit 2025 das Afrikakorps des Militärs.",
+       "grund": null,
+       "eigen": "Fachleute sagen: Es will auf Dauer im Sahel bleiben und Europas Einfluss zurückdrängen.",
+       "q": [
+        3,
+        11,
+        12
+       ],
+       "kurz": "Russland",
+       "ab": 2021
+      }
+     ],
+     "anders": {
+      "text": "Fachleute sagen: Russland schützt vor allem die Regierung, nicht die Menschen. Gesiegt hat Mali mit dieser Hilfe nicht.",
+      "q": [
+       10,
+       12
+      ]
+     }
+    },
+    {
+     "k": "islam",
+     "typ": "bewaffnete",
+     "name": "Islamistische Kämpfer",
+     "wer": "Sie heißen JNIM und gehören zu al-Qaida.",
+     "will": "Sie bestrafen Menschen, die ihre religiösen Regeln brechen.",
+     "q": [
+      3,
+      4
+     ],
+     "helfer": [
+      {
+       "wer": "Kämpfer der Tuareg",
+       "womit": "Seit 2024 greifen beide gemeinsam die Armee an.",
+       "grund": null,
+       "eigen": null,
+       "q": [
+        3
+       ],
+       "kurz": null
+      }
+     ],
+     "anders": {
+      "text": "Die Islamisten wollen ihre strengen Regeln in der ganzen Gegend. Die Tuareg wollen einen eigenen Staat im Norden.",
+      "q": [
+       3
+      ]
+     }
+    },
+    {
+     "k": "tuareg",
+     "typ": "bewaffnete",
+     "name": "Kämpfer der Tuareg",
+     "wer": "Die Tuareg sind ein Volk der Sahara. Ihre Kämpfer heißen heute FLA.",
+     "will": "Sie wollen einen eigenen Staat.",
+     "q": [
+      3
+     ],
+     "helfer": [
+      {
+       "wer": "Islamistische Kämpfer",
+       "womit": {
+        "$": "/text/verlauf/gruppen/2/helfer/0/womit"
+       },
+       "grund": null,
+       "eigen": null,
+       "q": [
+        3
+       ],
+       "kurz": null
+      },
+      {
+       "wer": "Ukraine",
+       "womit": "Laut Medien üben Fachleute mit ihnen den Einsatz von Drohnen. 2024 stritt die Ukraine Hilfe ab.",
+       "grund": null,
+       "eigen": "Laut einer Analyse will sie Russland auch in Afrika treffen.",
+       "q": [
+        13
+       ],
+       "kurz": "Ukraine (umstritten)",
+       "ab": 2024
+      }
+     ],
+     "anders": {
+      "text": "Der Ukraine geht es laut einer Analyse um Russland. Die Tuareg wollen einen eigenen Staat. Ihre Verbündeten wollen strenge Religionsregeln.",
+      "q": [
+       3,
+       13
+      ]
+     }
+    }
+   ],
+   "stationen": [
+    {
+     "jahr": "2012",
+     "satz": "Zwei Arten von Kämpfern erheben sich gegen die Regierung.",
+     "warum": "Die Tuareg-Kämpfer wollen einen eigenen Staat. Die anderen sind Islamisten.",
+     "q": [
+      3
+     ],
+     "lage": [
+      [
+       "regierung",
+       "kampf",
+       "tuareg"
+      ],
+      [
+       "regierung",
+       "kampf",
+       "islam"
+      ]
+     ],
+     "nr": "0",
+     "beginn": "Aufstand im Norden",
+     "text": "2012 erheben sich zwei Arten von Kämpfern gegen die Regierung: Tuareg, ein Volk der Sahara, wollen einen eigenen Staat. Daneben kämpfen Islamisten um die Macht [3]."
+    },
+    {
+     "jahr": "2017",
+     "satz": "Mehrere islamistische Gruppen schließen sich zur JNIM zusammen. Sie gehört zu al-Qaida.",
+     "warum": null,
+     "q": [
+      4
+     ],
+     "lage": [
+      [
+       "islam",
+       "kampf",
+       "regierung"
+      ]
+     ],
+     "nr": "n0",
+     "text": "Fünf Jahre später schließen sich mehrere islamistische Gruppen zur JNIM zusammen. Sie gehört zu al-Qaida [4]."
+    },
+    {
+     "jahr": "2020–2021",
+     "satz": "Das Militär übernimmt die Macht. Später müssen Franzosen gehen, und russische Kämpfer kommen.",
+     "warum": null,
+     "q": [
+      3
+     ],
+     "lage": [
+      [
+       "regierung",
+       "kampf",
+       "islam"
+      ]
+     ],
+     "nr": "1",
+     "text": "Während der Krieg andauert, putscht 2020 und 2021 das Militär. General Assimi Goïta drängt französische Truppen und UN-Friedenstruppen aus dem Land und holt russische Kämpfer [3]."
+    },
+    {
+     "jahr": "2022",
+     "satz": "In keinem Jahr seit 2012 sind hier mehr Tote durch Gewalt belegt: rund 3.700.",
+     "warum": null,
+     "q": [
+      "U"
+     ],
+     "lage": [],
+     "nr": "nu",
+     "text": "Auch danach geht der Krieg weiter. 2022 ist das Jahr mit den meisten belegten Toten seit 2012: rund 3.700."
+    },
+    {
+     "jahr": "2024",
+     "satz": "Die beiden Kämpfergruppen verbünden sich gegen die Regierung.",
+     "warum": "Die Regierung hatte das Friedensabkommen mit den Tuareg-Gruppen beendet.",
+     "q": [
+      3
+     ],
+     "lage": [
+      [
+       "islam",
+       "bund",
+       "tuareg"
+      ],
+      [
+       "islam",
+       "kampf",
+       "regierung"
+      ],
+      [
+       "tuareg",
+       "kampf",
+       "regierung"
+      ]
+     ],
+     "nr": "2",
+     "text": "Goïta beendet das Friedensabkommen mit den Tuareg-Gruppen. 2024 verbünden sich daraufhin die beiden früher getrennten Gegner, JNIM und Tuareg, gegen ihn [3]."
+    },
+    {
+     "jahr": "2025",
+     "satz": "Islamistische Kämpfer greifen Tanklaster an und schneiden Städte ab.",
+     "warum": null,
+     "q": [
+      3
+     ],
+     "lage": [
+      [
+       "islam",
+       "druck",
+       "familien"
+      ],
+      [
+       "islam",
+       "kampf",
+       "regierung"
+      ],
+      [
+       "islam",
+       "bund",
+       "tuareg"
+      ]
+     ],
+     "nr": "3",
+     "text": "Seit September 2025 greift die JNIM Tanklaster an und schneidet Städte ab. So fehlt dort der Nachschub [3]."
+    },
+    {
+     "jahr": "April 2026",
+     "satz": "Islamisten und Tuareg-Kämpfer greifen im ganzen Land an.",
+     "warum": null,
+     "q": [
+      11
+     ],
+     "lage": [
+      [
+       "islam",
+       "kampf",
+       "regierung"
+      ],
+      [
+       "tuareg",
+       "kampf",
+       "regierung"
+      ]
+     ],
+     "nr": "n1",
+     "text": "Im April 2026 greifen beide Gruppen im ganzen Land an. Sie töten den Verteidigungsminister und nehmen Kidal ein. Im Oktober kehrt die Armee mit russischer Hilfe dorthin zurück [11]."
+    },
+    {
+     "jahr": "2026",
+     "satz": "Kämpfer sperren die Stadt Tonka ab. Die Armee bestreitet das.",
+     "warum": "Ein Mann aus Timbuktu sagt, sie wollen den Handel stoppen.",
+     "q": [
+      2,
+      5
+     ],
+     "lage": [
+      [
+       "islam",
+       "vorwurf",
+       "familien"
+      ],
+      [
+       "islam",
+       "kampf",
+       "regierung"
+      ],
+      [
+       "tuareg",
+       "kampf",
+       "regierung"
+      ]
+     ],
+     "nr": "4",
+     "text": "Am Jahresende sperren Kämpfer die Stadt Tonka ab, laut einem Mann aus Timbuktu, um den Handel zu stoppen. Die Armee bestreitet die Sperre [2][5]."
+    }
+   ]
+  },
+  "entstehung": "Seit 2012 kämpfen wechselnde Regierungen in Mali gegen zwei Arten bewaffneter Gruppen: gegen Islamisten und gegen Separatisten der Tuareg, eines Volkes der Sahara [3]. Mehrere islamistische Gruppen schlossen sich 2017 zur JNIM zusammen, die zu al-Qaida gehört [4]. In den Jahren 2020 und 2021 putschte das Militär. General Assimi Goïta drängte französische Truppen und UN-Friedenstruppen aus dem Land und holte russische Kämpfer [3]. Er beendete das Friedensabkommen mit den Tuareg-Gruppen. 2024 verbündeten sich JNIM und die Separatisten der FLA gegen ihn [3]. Seit September 2025 greift die JNIM Tanklaster an und schneidet Städte ab [3]. Im April 2026 griffen beide Gruppen im ganzen Land an. Sie töteten den Verteidigungsminister und nahmen die Stadt Kidal ein. Im Oktober kehrte die Armee mit russischer Hilfe nach Kidal zurück [11].",
+  "stand": "Am 19. Dezember traf eine Drohne im Norden ein Auto mit Kindern, nahe der Grenze zu Mauretanien. Angehörige und Amtsträger vor Ort machen die Armee verantwortlich, einer nennt auch ihre russischen Verbündeten. Die Armeeführung bestätigt Angriffe auf Ziele in der Gegend. Aus Militärkreisen heißt es, man untersuche den Fall [1]. Seit Ende November sperrt die JNIM die Handelsstadt Tonka in der Region Timbuktu ab. Auf den Straßen liegen Minen, der Markt ist fast leer, ein Teil der Ernte ist verbrannt [2]. Die Armee bestreitet die Blockade und fliegt Angriffe in der Umgebung [2]. Nach Angaben von Human Rights Watch töten beide Seiten Zivilisten. Von April bis August tötete die Armee demnach mehr als die JNIM [8].",
+  "stand_datum": "2026-12-19",
+  "ausblick": "Ein Termin für Friedensgespräche ist nicht bekannt. Die International Crisis Group, ein Institut für Konfliktforschung, rät der Regierung, neben dem Kampf auch zu verhandeln [4]. Besser würde es, wenn Händler wieder ohne Gefahr fahren könnten und weitere Schulen nach Absprachen in den Gemeinden öffnen. An einigen Orten gelang das schon [7]. Schlechter würde es, wenn die JNIM nach Tonka weitere Städte abschneidet. Oft nimmt sie Orte nicht ein, sondern isoliert sie [5].",
+  "umstritten": "Bewohner und Armee beschreiben die Lage in Tonka gegensätzlich [2]. Zum Drohnenangriff vom 19. Dezember bestätigt die Armee bisher keine getöteten Zivilisten [1]. Dass jede fünfte Schule geschlossen ist, gilt nur für die Krisengebiete, nicht für das ganze Land [7].",
+  "blickwinkel": [
+   {
+    "wer": "Menschen in und um Tonka",
+    "sicht": "Ein Bewohner berichtet anonym, ein Bus sei am 29. November auf einen Sprengsatz gefahren. Ahmed Baba aus der Zivilgesellschaft von Timbuktu sagt, die Sperre solle den Verkehr zwischen Norden und Süden kappen und den Handel ersticken.",
+    "q": [
+     5
+    ]
+   },
+   {
+    "wer": "JNIM, islamistisches Bündnis",
+    "sicht": "Die Gruppe schrieb im Juni an Human Rights Watch, ein Krieg ohne Kosten sei nicht möglich. Frieden komme erst nach langer Zermürbung. Strafen für Zivilisten, die ihre Regeln brechen, begründet sie mit islamischem Recht.",
+    "q": [
+     3
+    ]
+   },
+   {
+    "wer": "Malische Armee",
+    "sicht": "Armeesprecher Bakary Bocar Maïga bestreitet, dass Tonka abgeriegelt ist. Die Blockade sei eher eine Ankündigung des Gegners als militärische Wirklichkeit. Die Armee kontrolliere das Gebiet.",
+    "q": [
+     2
+    ]
+   },
+   {
+    "wer": "FLA, Separatisten der Tuareg",
+    "sicht": "Die Gruppe nannte ihren Abzug aus Kidal im Oktober geplant und vorübergehend. Sie habe damit Menschenleben schützen wollen. Als Grund gab sie die vielen Luftangriffe der russischen Kämpfer an.",
+    "q": [
+     11
+    ]
+   }
+  ],
+  "groesse": [
+   {
+    "worte": "Etwa jeder fünfte Mensch im Land ist auf Nothilfe angewiesen.",
+    "beleg": {
+     "zahl": "5,1 Millionen Menschen brauchen Nothilfe",
+     "bezug": "gemessen an 25,2 Millionen Einwohnern, das sind rund 20 Prozent (Bedarf für das Jahr 2026)",
+     "stand": "2026-12-22",
+     "q": [
+      6
+     ]
+    }
+   },
+   {
+    "worte": "In den Krisengebieten ist etwa jede fünfte Schule zu, im ganzen Land jede zehnte.",
+    "beleg": {
+     "zahl": "2.431 Schulen sind außer Betrieb",
+     "bezug": "21 Prozent der 11.850 Schulen in den beobachteten Krisengebieten, gut 10 Prozent aller 23.377 Schulen im Land",
+     "stand": "2026-10-31",
+     "q": [
+      7
+     ]
+    }
+   },
+   {
+    "worte": "Mehr Menschen, als in Bonn wohnen, leben im eigenen Land vertrieben.",
+    "beleg": {
+     "zahl": "knapp 415.000 Vertriebene im Land",
+     "bezug": "Bonn hat etwa 330.000 Einwohner; Menschen, die ins Ausland geflohen sind, zählen hier nicht mit",
+     "stand": "2025-12-31",
+     "q": [
+      6
+     ]
+    }
+   }
+  ],
+  "warum": {
+   "text": "Schon als die Bundeswehr in Mali im Einsatz war, blieb das Land in Deutschland blass. Eine Studie der Otto-Brenner-Stiftung zählte im Frühjahr 2021 bei vier großen Nachrichtenseiten in zwei Monaten nur 41 Beiträge zum Sahel. Eigene Reportagen fehlten, mehr als die Hälfte des Materials kam von Agenturen. Die zuständigen Korrespondenten saßen Tausende Kilometer entfernt [9]. Deutsche Welle und ORF berichten weiter auf Deutsch. Große Angriffe schaffen es in die Nachrichten, das langsame Abschnüren einer Stadt wie Tonka kaum.",
+   "gruende": [
+    "interesse",
+    "anlass"
+   ],
+   "art": "einschätzung"
+  },
+  "deutschland": {
+   "text": "Deutschland gab in Mali zwischen 2013 und 2023 mehr als fünf Milliarden Euro für Militär, Sicherheit und Entwicklung aus. Danach endete die militärische Zusammenarbeit weitgehend. Entwicklungshilfe läuft weiter, soll aber an der Regierung vorbeigehen [10]. Bei der Nothilfe war Deutschland 2026 der zweitgrößte Geber nach der EU-Kommission [6]."
+  },
+  "deutsch_lesen": [
+   {
+    "medium": "Deutsche Welle",
+    "titel": "Mali: Fast 4000 Vertriebene nach Angriff auf Souleye",
+    "datum": "2026-11-08",
+    "url": "https://www.dw.com/de/mali-fast-4000-vertriebene-nach-angriff-auf-souleye/a-79854085"
+   },
+   {
+    "medium": "ORF",
+    "titel": "Malis Regierungstruppen übernehmen Kontrolle in Kidal",
+    "datum": "2026-10-07",
+    "url": "https://orf.at/stories/3444324/"
+   }
+  ],
+  "echo": {
+   "bundestag": {
+    "n": 8,
+    "titel": "„Mali“"
+   },
+   "wiki": {
+    "n": 1341,
+    "titel": "Krieg in Mali seit 2012"
+   }
+  },
+  "quellen": [
+   {
+    "n": 1,
+    "titel": "Mali military strike kills 10 civilians: relatives, local officials",
+    "hrsg": "Nachrichtenagentur AFP, veröffentlicht bei African Insider",
+    "datum": "2026-12-21",
+    "url": "https://www.africaninsider.com/world/mali-military-strike-kills-10-civilians-relatives-local-officials/",
+    "typ": "medien",
+    "kontext": "Französische Nachrichtenagentur, Gespräche mit Angehörigen, Amtsträgern und der Armeeführung"
+   },
+   {
+    "n": 2,
+    "titel": "Mali: les jihadistes du Jnim maintiennent le blocus de Tonka depuis trois semaines, l'armée poursuit ses opérations",
+    "hrsg": "Radio France Internationale (RFI)",
+    "datum": "2026-12-18",
+    "url": "https://www.rfi.fr/fr/afrique/20261218-mali-les-jihadistes-du-jnim-maintiennent-le-blocus-de-tonka-depuis-trois-semaines-l-arm%C3%A9e-poursuit-ses-op%C3%A9rations",
+    "typ": "medien",
+    "kontext": "Französischer Auslandssender, stützt sich auf Bewohner und die Pressekonferenz der Armee"
+   },
+   {
+    "n": 3,
+    "titel": "Mali: Grave Abuses Amid Renewed Fighting",
+    "hrsg": "Human Rights Watch",
+    "datum": "2026-06-28",
+    "url": "https://www.hrw.org/news/2026/06/28/mali-grave-abuses-amid-renewed-fighting",
+    "typ": "ngo",
+    "kontext": "Menschenrechtsorganisation, Interviews aus der Ferne; enthält eine schriftliche Antwort der JNIM"
+   },
+   {
+    "n": 4,
+    "titel": "Handling JNIM's Threat to the Sahel's Urban Heartlands",
+    "hrsg": "International Crisis Group",
+    "datum": "2026-11-20",
+    "url": "https://www.crisisgroup.org/brf/africa/burkina-faso-mali-niger/b213-handling-jnims-threat-sahels-urban-heartlands",
+    "typ": "forschung",
+    "kontext": "Institut für Konfliktforschung, wirbt für Verhandlungen neben militärischem Druck"
+   },
+   {
+    "n": 5,
+    "titel": "A Tonka au Mali, la stratégie des blocus imposés par les djihadistes",
+    "hrsg": "Deutsche Welle, französischer Dienst",
+    "datum": "2026-12-03",
+    "url": "https://www.dw.com/fr/tonka-blocus-djihadiste/a-80135374",
+    "typ": "medien",
+    "kontext": "Deutscher Auslandssender, vom Bund finanziert; lässt Bewohner und Zivilgesellschaft zu Wort kommen"
+   },
+   {
+    "n": 6,
+    "titel": "Mali: Lage, Bedarf und Finanzierung der Nothilfe",
+    "hrsg": "UN-Nothilfebüro OCHA",
+    "datum": "2026-12",
+    "url": "https://www.unocha.org/mali",
+    "typ": "un",
+    "kontext": "Laufend aktualisierte Übersicht; OCHA wirbt damit auch um Geld für den Hilfsplan"
+   },
+   {
+    "n": 7,
+    "titel": "Fonctionnalité des écoles, octobre 2026",
+    "hrsg": "Cluster Éducation Mali (Zusammenschluss der Bildungshilfe unter UN-Dach)",
+    "datum": "2026-10",
+    "url": "https://reliefweb.int/attachments/63501ca9-f38c-47e1-9f9c-450f11d1f2d1/Cluster%20Education%20Mali%20-%20Situation%20des%20Ecoles%2C%20octobre%202026.pdf",
+    "typ": "un",
+    "kontext": "Regelmäßige Zählung geschlossener Schulen in Krisengebieten, Grundlage für Hilfsplanung"
+   },
+   {
+    "n": 8,
+    "titel": "Mali: Military Attacks on Civilians, Insurgent Abuses",
+    "hrsg": "Human Rights Watch",
+    "datum": "2026-10-19",
+    "url": "https://www.hrw.org/news/2026/10/19/mali-military-attacks-on-civilians-insurgent-abuses",
+    "typ": "ngo",
+    "kontext": "Eigene Interviews und Daten der Konfliktbeobachter von ACLED für April bis August 2026"
+   },
+   {
+    "n": 9,
+    "titel": "Mediale Routinen und Ignoranz? Die Sahel-Einsätze der Bundeswehr im öffentlichen Diskurs (Arbeitspapier 54, Kurzfassung)",
+    "hrsg": "Otto Brenner Stiftung, Autor Lutz Mükke",
+    "datum": "2022",
+    "url": "https://archiv.otto-brenner-stiftung.de/fileadmin/user_data/stiftung/02_Wissenschaftsportal/03_Publikationen/AP54_Bundeswehreinsatz_Sahel_Kurzfassung.pdf",
+    "typ": "forschung",
+    "kontext": "Medienstudie einer Stiftung der IG Metall, ausgewertet wurden vier Nachrichtenseiten"
+   },
+   {
+    "n": 10,
+    "titel": "Europäische Sahel-Politik: Zurück auf Start (SWP-Studie 2026/S 08)",
+    "hrsg": "Stiftung Wissenschaft und Politik",
+    "datum": "2026-03-20",
+    "url": "https://www.swp-berlin.org/10.18449/2026S08/",
+    "typ": "forschung",
+    "kontext": "Berliner Institut, das Bundesregierung und Bundestag außenpolitisch berät"
+   },
+   {
+    "n": 11,
+    "titel": "Mali's army says it has taken Kidal from Tuareg rebels, with Russia's help",
+    "hrsg": "Al Jazeera",
+    "datum": "2026-10-06",
+    "url": "https://www.aljazeera.com/news/2026/10/6/tuareg-rebels-withdraw-from-strategic-town-of-kidal-in-northern-mali",
+    "typ": "medien",
+    "kontext": "Sender aus Katar, gibt die Erklärungen der Armee und der FLA wieder"
+   },
+   {
+    "n": 12,
+    "titel": "Russia’s new security order in the Sahel and its Euro-Atlantic implications",
+    "hrsg": "Real Instituto Elcano, Madrid (Denkfabrik)",
+    "datum": "2026-07-01",
+    "url": "https://www.realinstitutoelcano.org/en/analyses/russias-new-security-order-in-the-sahel-and-its-euro-atlantic-implications/",
+    "typ": "forschung",
+    "kontext": "Analyse einer spanischen Denkfabrik. Sie schaut vor allem auf die Folgen für Europa."
+   },
+   {
+    "n": 13,
+    "titel": "Who Wins from Ukraine’s Drones in Mali?",
+    "hrsg": "African Arguments",
+    "datum": "2026-10-01",
+    "url": "https://africanarguments.org/?p=48440",
+    "typ": "medien",
+    "kontext": "Meinungsbeitrag von Sergey Eledinov. Er fasst eine Recherche von CNN zusammen und sieht die ukrainische Hilfe sehr kritisch."
+   }
+  ],
+  "opfer": null,
+  "narrative": [
+   {
+    "k": "islam",
+    "konflikt": {
+     "text": "Die Kämpfer sagen, kein Krieg sei ohne Opfer. Frieden komme erst nach langem Zermürben.",
+     "q": [
+      3
+     ]
+    },
+    "ziele": {
+     "text": "Sie begründen Strafen mit ihrer Auslegung der islamischen Regeln.",
+     "q": [
+      3
+     ]
+    },
+    "gegner": null,
+    "unterstuetzer": []
+   },
+   {
+    "k": "tuareg",
+    "konflikt": {
+     "text": "Die Kämpfer sagen, der Rückzug aus Kidal sei geplant gewesen und habe Leben retten sollen. Gefangene hätten sie nicht hingerichtet.",
+     "q": [
+      3,
+      8,
+      11
+     ]
+    },
+    "ziele": {
+     "text": "Sie wollen einen eigenen Staat im Norden.",
+     "q": [
+      3,
+      8,
+      11
+     ]
+    },
+    "gegner": null,
+    "unterstuetzer": []
+   },
+   {
+    "k": "regierung",
+    "konflikt": {
+     "text": "Die Armee sagt, Tonka sei nicht abgeriegelt. Die Gegend sei unter Kontrolle.",
+     "q": [
+      2
+     ]
+    },
+    "ziele": null,
+    "gegner": {
+     "text": "Sie sagt, die Blockade sei nur eine Ankündigung der Kämpfer.",
+     "q": [
+      2
+     ]
+    },
+    "unterstuetzer": []
+   }
+  ],
+  "befunde": [
+   {
+    "zu": "Familien in Mali",
+    "text": "Auch andere Bewohner melden verminte Straßen und einen leeren Markt. Zivilisten starben durch Islamisten und durch die Armee.",
+    "q": [
+     2,
+     8
+    ]
+   },
+   {
+    "zu": "Regierung und Armee",
+    "text": "Bewohner berichten das Gegenteil: Sprengsätze auf den Straßen, ein leerer Markt und eine zum Teil verbrannte Ernte.",
+    "q": [
+     2,
+     5
+    ]
+   },
+   {
+    "zu": "Islamistische Kämpfer",
+    "text": "Sie verbrannten viele zivile Fahrzeuge und sperren Orte ab.",
+    "q": [
+     2,
+     3
+    ]
+   },
+   {
+    "zu": "Kämpfer der Tuareg",
+    "text": "Die Armee sagt: Ihre Angriffe vertrieben sie aus Kidal. Gefangene Soldaten wurden getötet. Welche Gruppe es war, konnte Human Rights Watch nicht klären.",
+    "q": [
+     8,
+     11
+    ]
+   }
+  ],
+  "stimmen": [
+   {
+    "wer": "Familien in Mali",
+    "text": "Ein Bewohner von Tonka erzählt: Ein Bus fuhr auf einen Sprengsatz. Die Blockade würge den Handel ab.",
+    "q": [
+     5
+    ]
+   }
+  ],
+  "eckdaten": {
+   "beginn": {
+    "text": "2012",
+    "hinweis": "Aufstand im Norden",
+    "q": [
+     3
+    ]
+   },
+   "rechte": [
+    {
+     "text": "Zivilisten wurden von Islamisten und von der Armee getötet, auch gefangene Soldaten. Die Gruppe JNIM bestreitet, Gefangene hingerichtet zu haben.",
+     "q": [
+      8
+     ]
+    },
+    {
+     "text": "2.431 Schulen sind außer Betrieb.",
+     "q": [
+      7
+     ]
+    }
+   ],
+   "zivil": {
+    "text": "rund 6.800",
+    "von": 6845,
+    "bis": null,
+    "hinweis": "",
+    "q": [
+     "U"
+    ]
+   },
+   "soldaten": {
+    "text": "rund 11.000",
+    "von": 10600,
+    "bis": null,
+    "hinweis": "",
+    "q": [
+     "U"
+    ]
+   },
+   "unklar": {
+    "text": "rund 1.700",
+    "von": 1650,
+    "bis": null,
+    "hinweis": "",
+    "q": [
+     "U"
+    ]
+   },
+   "gezaehlt": {
+    "ab": "Januar 2012",
+    "bis": "November 2026",
+    "gebiet": "ganzes Land",
+    "gesamt": [
+     18293,
+     24680
+    ]
+   },
+   "anmerkung": "",
+   "quellen": {
+    "U": {
+     "hrsg": "UCDP, Universität Uppsala",
+     "titel": "Georeferenced Event Dataset 26.1 und Monatsdaten bis November 2026 (CC BY 4.0), eigene Auswertung",
+     "datum": "2026-11",
+     "url": "https://ucdp.uu.se/downloads/",
+     "kontext": "Forschungsprogramm in Schweden, das seit Jahrzehnten Kriegstote zählt."
+    }
+   },
+   "stand": "2026-12-23"
+  },
+  "zuletzt": [
+   {
+    "d": "2026-12-19",
+    "ort": [
+     "Taoudénit",
+     908.3,
+     350.2
+    ],
+    "q": [
+     {
+      "h": "Nachrichtenagentur AFP, veröffentlicht bei African Insider",
+      "d": "2026-12-21",
+      "k": "Französische Nachrichtenagentur, Gespräche mit Angehörigen, Amtsträgern und der Armeeführung",
+      "u": "https://www.africaninsider.com/world/mali-military-strike-kills-10-civilians-relatives-local-officials/"
+     }
+    ],
+    "satz": "Eine Drohne trifft im Norden ein Auto. Angehörige melden zehn getötete Zivilisten, darunter sieben Kinder.",
+    "mehr": "Sie machen die Armee verantwortlich. Die Armee bestätigt Angriffe auf Ziele in der Gegend und untersucht den Fall. Eine Bestätigung ziviler Toter gibt es von ihr nicht.",
+    "offen": "Wer im Auto saß und ob russische Kämpfer beteiligt waren. Ein Amtsträger aus der Gegend sagt das."
+   }
+  ],
+  "vl": "Mali"
+ },
+ "karte": {
+  "id": "mali",
+  "name": {
+   "$": "/text/name"
+  },
+  "land": {
+   "$": "/text/land"
+  },
+  "region": {
+   "$": "/text/region"
+  },
+  "art": {
+   "$": "/text/art"
+  },
+  "art2": null,
+  "kurz": {
+   "$": "/text/kurz"
+  },
+  "stand_datum": {
+   "$": "/text/stand_datum"
+  },
+  "beginn_jahr": {
+   "$": "/text/beginn_jahr"
+  },
+  "x": 926.5,
+  "y": 375.6,
+  "bekannt": false,
+  "krise": "krieg",
+  "karte": {
+   "wer": "Armee und Russland VS Islamisten (JNIM) und Tuareg-Rebellen",
+   "seit": {
+    "$": "/text/eckdaten/beginn/text"
+   },
+   "warum": "2012 erhoben sich im Norden Islamisten und Tuareg, die einen eigenen Staat wollen. Das Militär putschte, holte russische Kämpfer und beendete den Frieden mit den Tuareg. 2024 verbündeten sich beide Gegner.",
+   "tote": "Belegt: rund 6.800 Zivilisten, rund 11.000 Kämpfer.",
+   "folgen": "2.431 Schulen sind zu. Knapp 415.000 Vertriebene."
+  },
+  "folgen": [
+   "hunger"
+  ],
+  "neu": "2026-12-21",
+  "sb": 36,
+  "nz": {
+   "d": "2026-12-19",
+   "k": "Drohne trifft ein Auto"
+  },
+  "vl": {
+   "$": "/text/vl"
+  }
+ },
+ "teilen": {
+  "id": "mali",
+  "name": {
+   "$": "/text/name"
+  },
+  "land": {
+   "$": "/text/land"
+  },
+  "stand": {
+   "$": "/text/stand_datum"
+  },
+  "x": 926.5,
+  "y": 375.6,
+  "seit": {
+   "$": "/text/eckdaten/beginn/text"
+  },
+  "wer": {
+   "$": "/karte/karte/wer"
+  },
+  "warum": {
+   "$": "/karte/karte/warum"
+  },
+  "worum": {
+   "$": "/text/verlauf/worum"
+  },
+  "q": [
+   "Human Rights Watch",
+   "International Crisis Group",
+   "Al Jazeera"
+  ],
+  "st": [
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/0/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/0/satz"
+    },
+    "q": [
+     "Human Rights Watch"
+    ],
+    "f": {
+     "d": "mali/0/0",
+     "cap": "Norden Malis, 2012: Tuareg-Kämpfer.",
+     "von": "Magharebia",
+     "liz": "CC BY 2.0",
+     "a": 0
+    },
+    "p": [
+     [
+      895.3,
+      403.2
+     ],
+     [
+      896,
+      403.9
+     ],
+     [
+      905.1,
+      396.2
+     ],
+     [
+      907.2,
+      389.2
+     ],
+     [
+      917.7,
+      389.9
+     ],
+     [
+      918.4,
+      380.1
+     ],
+     [
+      918.4,
+      387.1
+     ],
+     [
+      924,
+      373.8
+     ],
+     [
+      924.7,
+      350
+     ],
+     [
+      926.8,
+      391.3
+     ],
+     [
+      938,
+      372.4
+     ],
+     [
+      940.1,
+      377.3
+     ],
+     [
+      940.8,
+      386.4
+     ],
+     [
+      942.9,
+      381.5
+     ],
+     [
+      943.6,
+      385
+     ],
+     [
+      943.6,
+      385.7
+     ],
+     [
+      944.3,
+      381.5
+     ],
+     [
+      945,
+      354.2
+     ],
+     [
+      946.4,
+      348.6
+     ],
+     [
+      947.1,
+      380.8
+     ],
+     [
+      947.8,
+      361.2
+     ],
+     [
+      953.4,
+      380.1
+     ],
+     [
+      956.9,
+      350.7
+     ]
+    ]
+   },
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/1/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/1/satz"
+    },
+    "q": [
+     "International Crisis Group"
+    ],
+    "f": {
+     "d": "mali/1/0",
+     "cap": "Gao, 18. Januar 2017: Menschen vor dem Krankenhaus nach einem Selbstmordanschlag.",
+     "von": "Touré Boubacar (VOA)",
+     "liz": "gemeinfrei",
+     "a": 0
+    },
+    "p": [
+     [
+      896,
+      403.9
+     ],
+     [
+      898.8,
+      388.5
+     ],
+     [
+      900.2,
+      385.7
+     ],
+     [
+      902.3,
+      387.8
+     ],
+     [
+      903.7,
+      402.5
+     ],
+     [
+      907.2,
+      389.2
+     ],
+     [
+      907.2,
+      392
+     ],
+     [
+      907.2,
+      396.9
+     ],
+     [
+      909.3,
+      386.4
+     ],
+     [
+      910.7,
+      394.1
+     ],
+     [
+      912.1,
+      392.7
+     ],
+     [
+      912.8,
+      390.6
+     ],
+     [
+      912.8,
+      391.3
+     ],
+     [
+      913.5,
+      393.4
+     ],
+     [
+      913.5,
+      394.8
+     ],
+     [
+      914.9,
+      392.7
+     ],
+     [
+      915.6,
+      390.6
+     ],
+     [
+      915.6,
+      396.2
+     ],
+     [
+      915.6,
+      397.6
+     ],
+     [
+      916.3,
+      380.8
+     ],
+     [
+      917,
+      386.4
+     ],
+     [
+      917,
+      390.6
+     ],
+     [
+      917.7,
+      389.2
+     ],
+     [
+      918.4,
+      373.8
+     ],
+     [
+      918.4,
+      380.1
+     ],
+     [
+      918.4,
+      387.1
+     ],
+     [
+      919.1,
+      377.3
+     ],
+     [
+      919.1,
+      392.7
+     ],
+     [
+      919.8,
+      373.8
+     ],
+     [
+      921.9,
+      375.2
+     ],
+     [
+      922.6,
+      393.4
+     ],
+     [
+      924,
+      373.8
+     ],
+     [
+      924,
+      386.4
+     ],
+     [
+      924.7,
+      350
+     ],
+     [
+      924.7,
+      386.4
+     ],
+     [
+      924.7,
+      390.6
+     ],
+     [
+      924.7,
+      392
+     ],
+     [
+      926.1,
+      385.7
+     ],
+     [
+      926.8,
+      386.4
+     ],
+     [
+      926.8,
+      387.8
+     ],
+     [
+      927.5,
+      386.4
+     ],
+     [
+      927.5,
+      390.6
+     ],
+     [
+      928.2,
+      386.4
+     ],
+     [
+      928.9,
+      389.2
+     ],
+     [
+      929.6,
+      373.1
+     ],
+     [
+      930.3,
+      374.5
+     ],
+     [
+      932.4,
+      371.7
+     ],
+     [
+      932.4,
+      387.8
+     ],
+     [
+      933.1,
+      380.8
+     ],
+     [
+      933.8,
+      388.5
+     ],
+     [
+      935.2,
+      378
+     ],
+     [
+      940.1,
+      377.3
+     ],
+     [
+      940.8,
+      369.6
+     ],
+     [
+      941.5,
+      370.3
+     ],
+     [
+      942.2,
+      366.1
+     ],
+     [
+      942.9,
+      381.5
+     ],
+     [
+      943.6,
+      364.7
+     ],
+     [
+      943.6,
+      387.1
+     ],
+     [
+      944.3,
+      384.3
+     ],
+     [
+      945,
+      354.2
+     ],
+     [
+      945.7,
+      350.7
+     ],
+     [
+      945.7,
+      376.6
+     ],
+     [
+      945.7,
+      380.1
+     ],
+     [
+      945.7,
+      380.8
+     ],
+     [
+      947.1,
+      380.8
+     ],
+     [
+      947.8,
+      361.2
+     ],
+     [
+      947.8,
+      364
+     ],
+     [
+      948.5,
+      375.2
+     ],
+     [
+      948.5,
+      380.1
+     ],
+     [
+      951.3,
+      357.7
+     ],
+     [
+      951.3,
+      380.1
+     ],
+     [
+      952.7,
+      350
+     ],
+     [
+      953.4,
+      380.1
+     ],
+     [
+      954.1,
+      361.2
+     ],
+     [
+      954.8,
+      374.5
+     ],
+     [
+      954.8,
+      382.9
+     ],
+     [
+      956.2,
+      383.6
+     ],
+     [
+      960.4,
+      380.8
+     ],
+     [
+      961.1,
+      380.8
+     ]
+    ]
+   },
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/2/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/2/satz"
+    },
+    "q": [
+     "Human Rights Watch"
+    ],
+    "f": {
+     "d": "mali/2/0",
+     "cap": "Bamako, 19. August 2020: Offiziere erklären, dass sie die Macht übernommen haben.",
+     "von": "Kassim Traoré / VOA",
+     "liz": "gemeinfrei",
+     "a": 0
+    },
+    "p": [
+     [
+      884.1,
+      383.6
+     ],
+     [
+      887.6,
+      400.4
+     ],
+     [
+      889.7,
+      389.9
+     ],
+     [
+      892.5,
+      405.3
+     ],
+     [
+      895.3,
+      394.8
+     ],
+     [
+      896,
+      392.7
+     ],
+     [
+      898.1,
+      386.4
+     ],
+     [
+      898.1,
+      390.6
+     ],
+     [
+      898.1,
+      413
+     ],
+     [
+      898.8,
+      387.1
+     ],
+     [
+      902.3,
+      387.8
+     ],
+     [
+      903,
+      389.2
+     ],
+     [
+      904.4,
+      395.5
+     ],
+     [
+      905.8,
+      394.8
+     ],
+     [
+      906.5,
+      386.4
+     ],
+     [
+      906.5,
+      387.1
+     ],
+     [
+      906.5,
+      388.5
+     ],
+     [
+      906.5,
+      389.2
+     ],
+     [
+      906.5,
+      390.6
+     ],
+     [
+      906.5,
+      392
+     ],
+     [
+      906.5,
+      392.7
+     ],
+     [
+      906.5,
+      394.1
+     ],
+     [
+      906.5,
+      395.5
+     ],
+     [
+      907.2,
+      387.8
+     ],
+     [
+      907.2,
+      388.5
+     ],
+     [
+      907.2,
+      389.2
+     ],
+     [
+      907.2,
+      392
+     ],
+     [
+      907.2,
+      396.9
+     ],
+     [
+      907.9,
+      388.5
+     ],
+     [
+      907.9,
+      389.2
+     ],
+     [
+      907.9,
+      394.8
+     ],
+     [
+      907.9,
+      401.8
+     ],
+     [
+      908.6,
+      394.1
+     ],
+     [
+      908.6,
+      410.9
+     ],
+     [
+      909.3,
+      384.3
+     ],
+     [
+      909.3,
+      394.1
+     ],
+     [
+      909.3,
+      412.3
+     ],
+     [
+      910,
+      389.9
+     ],
+     [
+      910,
+      409.5
+     ],
+     [
+      910,
+      415.1
+     ],
+     [
+      910.7,
+      394.1
+     ],
+     [
+      911.4,
+      387.8
+     ],
+     [
+      912.1,
+      389.2
+     ],
+     [
+      912.1,
+      392.7
+     ],
+     [
+      912.8,
+      376.6
+     ],
+     [
+      912.8,
+      399
+     ],
+     [
+      912.8,
+      399.7
+     ],
+     [
+      912.8,
+      402.5
+     ],
+     [
+      913.5,
+      381.5
+     ],
+     [
+      914.2,
+      394.1
+     ],
+     [
+      914.2,
+      399
+     ],
+     [
+      914.2,
+      408.1
+     ],
+     [
+      914.9,
+      382.9
+     ],
+     [
+      914.9,
+      392.7
+     ],
+     [
+      914.9,
+      401.1
+     ],
+     [
+      914.9,
+      406
+     ],
+     [
+      915.6,
+      383.6
+     ],
+     [
+      915.6,
+      393.4
+     ],
+     [
+      915.6,
+      394.1
+     ],
+     [
+      915.6,
+      403.2
+     ],
+     [
+      916.3,
+      392
+     ],
+     [
+      916.3,
+      392.7
+     ],
+     [
+      916.3,
+      394.1
+     ],
+     [
+      917,
+      386.4
+     ],
+     [
+      917,
+      387.1
+     ],
+     [
+      917,
+      387.8
+     ],
+     [
+      917,
+      388.5
+     ],
+     [
+      917,
+      390.6
+     ],
+     [
+      917,
+      392.7
+     ],
+     [
+      917,
+      393.4
+     ],
+     [
+      917,
+      394.1
+     ],
+     [
+      917.7,
+      388.5
+     ],
+     [
+      917.7,
+      389.2
+     ],
+     [
+      917.7,
+      389.9
+     ],
+     [
+      917.7,
+      392
+     ],
+     [
+      918.4,
+      371.7
+     ],
+     [
+      918.4,
+      387.1
+     ],
+     [
+      918.4,
+      388.5
+     ],
+     [
+      918.4,
+      389.9
+     ],
+     [
+      918.4,
+      392.7
+     ],
+     [
+      918.4,
+      394.1
+     ],
+     [
+      919.1,
+      380.1
+     ],
+     [
+      919.1,
+      380.8
+     ],
+     [
+      919.1,
+      387.1
+     ],
+     [
+      919.1,
+      389.9
+     ],
+     [
+      919.1,
+      390.6
+     ],
+     [
+      919.1,
+      391.3
+     ],
+     [
+      919.1,
+      392.7
+     ],
+     [
+      919.1,
+      393.4
+     ],
+     [
+      919.1,
+      395.5
+     ],
+     [
+      919.1,
+      397.6
+     ],
+     [
+      919.8,
+      376.6
+     ],
+     [
+      919.8,
+      386.4
+     ],
+     [
+      919.8,
+      390.6
+     ],
+     [
+      919.8,
+      391.3
+     ],
+     [
+      919.8,
+      392
+     ],
+     [
+      919.8,
+      392.7
+     ],
+     [
+      919.8,
+      396.2
+     ],
+     [
+      919.8,
+      396.9
+     ],
+     [
+      919.8,
+      398.3
+     ],
+     [
+      919.8,
+      399
+     ],
+     [
+      920.5,
+      393.4
+     ],
+     [
+      920.5,
+      395.5
+     ],
+     [
+      920.5,
+      396.2
+     ],
+     [
+      921.2,
+      387.1
+     ],
+     [
+      921.2,
+      392
+     ],
+     [
+      921.2,
+      393.4
+     ],
+     [
+      921.2,
+      396.2
+     ],
+     [
+      921.2,
+      396.9
+     ],
+     [
+      921.2,
+      397.6
+     ],
+     [
+      921.2,
+      398.3
+     ],
+     [
+      921.9,
+      374.5
+     ],
+     [
+      921.9,
+      387.1
+     ],
+     [
+      921.9,
+      390.6
+     ],
+     [
+      921.9,
+      394.1
+     ],
+     [
+      921.9,
+      398.3
+     ],
+     [
+      922.6,
+      377.3
+     ],
+     [
+      922.6,
+      389.2
+     ],
+     [
+      923.3,
+      386.4
+     ],
+     [
+      923.3,
+      389.2
+     ]
+    ]
+   },
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/3/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/3/satz"
+    },
+    "q": [
+     "UCDP"
+    ],
+    "f": {
+     "d": "mali/3/0",
+     "cap": "Gao, 1. Juli 2018: Panzerfahrzeug nach einem Anschlag.",
+     "von": "VOA",
+     "liz": "gemeinfrei",
+     "a": 1
+    },
+    "p": [
+     [
+      877.8,
+      388.5
+     ],
+     [
+      882,
+      385.7
+     ],
+     [
+      890.4,
+      394.1
+     ],
+     [
+      891.8,
+      390.6
+     ],
+     [
+      894.6,
+      390.6
+     ],
+     [
+      895.3,
+      396.2
+     ],
+     [
+      895.3,
+      403.2
+     ],
+     [
+      897.4,
+      391.3
+     ],
+     [
+      898.1,
+      413.7
+     ],
+     [
+      898.8,
+      386.4
+     ],
+     [
+      898.8,
+      387.1
+     ],
+     [
+      898.8,
+      387.8
+     ],
+     [
+      898.8,
+      394.1
+     ],
+     [
+      898.8,
+      400.4
+     ],
+     [
+      898.8,
+      403.2
+     ],
+     [
+      899.5,
+      396.9
+     ],
+     [
+      900.2,
+      394.8
+     ],
+     [
+      901.6,
+      387.8
+     ],
+     [
+      901.6,
+      403.2
+     ],
+     [
+      902.3,
+      399
+     ],
+     [
+      903,
+      389.2
+     ],
+     [
+      905.1,
+      396.2
+     ],
+     [
+      905.8,
+      385
+     ],
+     [
+      905.8,
+      387.8
+     ],
+     [
+      905.8,
+      394.1
+     ],
+     [
+      906.5,
+      387.1
+     ],
+     [
+      906.5,
+      387.8
+     ],
+     [
+      906.5,
+      388.5
+     ],
+     [
+      906.5,
+      392
+     ],
+     [
+      906.5,
+      396.2
+     ],
+     [
+      906.5,
+      408.8
+     ],
+     [
+      906.5,
+      410.2
+     ],
+     [
+      907.2,
+      387.8
+     ],
+     [
+      907.2,
+      389.2
+     ],
+     [
+      907.2,
+      389.9
+     ],
+     [
+      907.2,
+      391.3
+     ],
+     [
+      907.2,
+      392
+     ],
+     [
+      907.2,
+      392.7
+     ],
+     [
+      907.2,
+      394.1
+     ],
+     [
+      907.2,
+      394.8
+     ],
+     [
+      907.2,
+      396.9
+     ],
+     [
+      907.2,
+      412.3
+     ],
+     [
+      907.9,
+      391.3
+     ],
+     [
+      907.9,
+      392
+     ],
+     [
+      907.9,
+      394.8
+     ],
+     [
+      907.9,
+      395.5
+     ],
+     [
+      907.9,
+      413.7
+     ],
+     [
+      908.6,
+      394.1
+     ],
+     [
+      908.6,
+      394.8
+     ],
+     [
+      908.6,
+      395.5
+     ],
+     [
+      908.6,
+      399
+     ],
+     [
+      909.3,
+      385.7
+     ],
+     [
+      909.3,
+      406
+     ],
+     [
+      909.3,
+      406.7
+     ],
+     [
+      910,
+      385
+     ],
+     [
+      910,
+      394.1
+     ],
+     [
+      910,
+      412.3
+     ],
+     [
+      910.7,
+      401.1
+     ],
+     [
+      912.1,
+      385.7
+     ],
+     [
+      912.1,
+      389.2
+     ],
+     [
+      912.1,
+      392.7
+     ],
+     [
+      912.1,
+      407.4
+     ],
+     [
+      912.8,
+      390.6
+     ],
+     [
+      912.8,
+      392.7
+     ],
+     [
+      912.8,
+      399.7
+     ],
+     [
+      913.5,
+      388.5
+     ],
+     [
+      913.5,
+      389.2
+     ],
+     [
+      914.2,
+      389.2
+     ],
+     [
+      914.2,
+      394.1
+     ],
+     [
+      914.2,
+      402.5
+     ],
+     [
+      914.9,
+      391.3
+     ],
+     [
+      914.9,
+      394.1
+     ],
+     [
+      914.9,
+      394.8
+     ],
+     [
+      915.6,
+      394.1
+     ],
+     [
+      915.6,
+      394.8
+     ],
+     [
+      915.6,
+      395.5
+     ],
+     [
+      915.6,
+      399
+     ],
+     [
+      916.3,
+      380.8
+     ],
+     [
+      916.3,
+      394.1
+     ],
+     [
+      917,
+      383.6
+     ],
+     [
+      917,
+      394.1
+     ],
+     [
+      917,
+      396.2
+     ],
+     [
+      917,
+      397.6
+     ],
+     [
+      917.7,
+      381.5
+     ],
+     [
+      917.7,
+      388.5
+     ],
+     [
+      917.7,
+      389.9
+     ],
+     [
+      917.7,
+      390.6
+     ],
+     [
+      917.7,
+      393.4
+     ],
+     [
+      917.7,
+      394.1
+     ],
+     [
+      918.4,
+      380.1
+     ],
+     [
+      918.4,
+      387.1
+     ],
+     [
+      918.4,
+      387.8
+     ],
+     [
+      918.4,
+      388.5
+     ],
+     [
+      918.4,
+      391.3
+     ],
+     [
+      918.4,
+      392.7
+     ],
+     [
+      918.4,
+      394.8
+     ],
+     [
+      918.4,
+      396.9
+     ],
+     [
+      918.4,
+      397.6
+     ],
+     [
+      919.1,
+      387.1
+     ],
+     [
+      919.1,
+      387.8
+     ],
+     [
+      919.1,
+      388.5
+     ],
+     [
+      919.1,
+      391.3
+     ],
+     [
+      919.1,
+      392
+     ],
+     [
+      919.1,
+      392.7
+     ],
+     [
+      919.1,
+      394.8
+     ],
+     [
+      919.1,
+      395.5
+     ],
+     [
+      919.1,
+      396.9
+     ],
+     [
+      919.1,
+      397.6
+     ],
+     [
+      919.8,
+      376.6
+     ],
+     [
+      919.8,
+      390.6
+     ],
+     [
+      919.8,
+      391.3
+     ],
+     [
+      919.8,
+      392
+     ],
+     [
+      919.8,
+      392.7
+     ],
+     [
+      919.8,
+      396.2
+     ],
+     [
+      920.5,
+      393.4
+     ],
+     [
+      920.5,
+      395.5
+     ],
+     [
+      921.2,
+      358.4
+     ],
+     [
+      921.2,
+      393.4
+     ],
+     [
+      921.9,
+      389.2
+     ],
+     [
+      921.9,
+      389.9
+     ]
+    ]
+   },
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/4/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/4/satz"
+    },
+    "q": [
+     "Human Rights Watch"
+    ],
+    "f": null,
+    "p": [
+     [
+      875.7,
+      387.1
+     ],
+     [
+      882,
+      385.7
+     ],
+     [
+      883.4,
+      388.5
+     ],
+     [
+      886.2,
+      385.7
+     ],
+     [
+      886.2,
+      389.9
+     ],
+     [
+      886.9,
+      385
+     ],
+     [
+      889.7,
+      389.2
+     ],
+     [
+      891.1,
+      401.8
+     ],
+     [
+      891.1,
+      408.8
+     ],
+     [
+      891.8,
+      410.9
+     ],
+     [
+      892.5,
+      390.6
+     ],
+     [
+      892.5,
+      408.8
+     ],
+     [
+      894.6,
+      390.6
+     ],
+     [
+      894.6,
+      391.3
+     ],
+     [
+      894.6,
+      407.4
+     ],
+     [
+      896,
+      385
+     ],
+     [
+      896,
+      389.9
+     ],
+     [
+      896,
+      392.7
+     ],
+     [
+      896,
+      403.9
+     ],
+     [
+      897.4,
+      386.4
+     ],
+     [
+      897.4,
+      394.1
+     ],
+     [
+      898.1,
+      386.4
+     ],
+     [
+      898.1,
+      391.3
+     ],
+     [
+      898.1,
+      392
+     ],
+     [
+      898.8,
+      387.1
+     ],
+     [
+      898.8,
+      389.9
+     ],
+     [
+      898.8,
+      390.6
+     ],
+     [
+      899.5,
+      387.8
+     ],
+     [
+      900.2,
+      385.7
+     ],
+     [
+      900.9,
+      408.8
+     ],
+     [
+      903,
+      389.2
+     ],
+     [
+      904.4,
+      392
+     ],
+     [
+      905.8,
+      385
+     ],
+     [
+      906.5,
+      386.4
+     ],
+     [
+      906.5,
+      390.6
+     ],
+     [
+      906.5,
+      391.3
+     ],
+     [
+      906.5,
+      393.4
+     ],
+     [
+      906.5,
+      394.8
+     ],
+     [
+      906.5,
+      396.2
+     ],
+     [
+      907.2,
+      387.8
+     ],
+     [
+      907.2,
+      389.2
+     ],
+     [
+      907.2,
+      391.3
+     ],
+     [
+      907.2,
+      392
+     ],
+     [
+      907.2,
+      392.7
+     ],
+     [
+      907.2,
+      396.9
+     ],
+     [
+      907.9,
+      388.5
+     ],
+     [
+      907.9,
+      395.5
+     ],
+     [
+      908.6,
+      392
+     ],
+     [
+      908.6,
+      394.1
+     ],
+     [
+      908.6,
+      413.7
+     ],
+     [
+      909.3,
+      383.6
+     ],
+     [
+      909.3,
+      384.3
+     ],
+     [
+      909.3,
+      385.7
+     ],
+     [
+      909.3,
+      386.4
+     ],
+     [
+      909.3,
+      393.4
+     ],
+     [
+      909.3,
+      412.3
+     ],
+     [
+      910,
+      383.6
+     ],
+     [
+      910,
+      385
+     ],
+     [
+      910,
+      394.1
+     ],
+     [
+      910,
+      396.2
+     ],
+     [
+      910.7,
+      382.9
+     ],
+     [
+      910.7,
+      384.3
+     ],
+     [
+      910.7,
+      394.1
+     ],
+     [
+      910.7,
+      394.8
+     ],
+     [
+      910.7,
+      396.2
+     ],
+     [
+      911.4,
+      382.9
+     ],
+     [
+      911.4,
+      395.5
+     ],
+     [
+      912.1,
+      392.7
+     ],
+     [
+      912.1,
+      395.5
+     ],
+     [
+      912.1,
+      396.9
+     ],
+     [
+      912.8,
+      376.6
+     ],
+     [
+      912.8,
+      381.5
+     ],
+     [
+      912.8,
+      392.7
+     ],
+     [
+      912.8,
+      397.6
+     ],
+     [
+      912.8,
+      402.5
+     ],
+     [
+      913.5,
+      360.5
+     ],
+     [
+      913.5,
+      381.5
+     ],
+     [
+      913.5,
+      386.4
+     ],
+     [
+      914.2,
+      389.2
+     ],
+     [
+      914.2,
+      389.9
+     ],
+     [
+      914.9,
+      376.6
+     ],
+     [
+      914.9,
+      380.8
+     ],
+     [
+      914.9,
+      381.5
+     ],
+     [
+      914.9,
+      382.9
+     ],
+     [
+      914.9,
+      392.7
+     ],
+     [
+      914.9,
+      394.8
+     ],
+     [
+      914.9,
+      398.3
+     ],
+     [
+      915.6,
+      375.2
+     ],
+     [
+      915.6,
+      385
+     ],
+     [
+      915.6,
+      394.8
+     ],
+     [
+      915.6,
+      397.6
+     ],
+     [
+      916.3,
+      380.1
+     ],
+     [
+      916.3,
+      381.5
+     ],
+     [
+      916.3,
+      393.4
+     ],
+     [
+      916.3,
+      394.1
+     ],
+     [
+      917,
+      380.1
+     ],
+     [
+      917,
+      390.6
+     ],
+     [
+      917,
+      395.5
+     ],
+     [
+      917,
+      396.2
+     ],
+     [
+      917.7,
+      375.9
+     ],
+     [
+      917.7,
+      381.5
+     ],
+     [
+      917.7,
+      388.5
+     ],
+     [
+      917.7,
+      389.2
+     ],
+     [
+      917.7,
+      389.9
+     ],
+     [
+      917.7,
+      392
+     ],
+     [
+      917.7,
+      392.7
+     ],
+     [
+      917.7,
+      393.4
+     ],
+     [
+      918.4,
+      371.7
+     ],
+     [
+      918.4,
+      373.8
+     ],
+     [
+      918.4,
+      375.2
+     ],
+     [
+      918.4,
+      379.4
+     ],
+     [
+      918.4,
+      380.1
+     ],
+     [
+      918.4,
+      380.8
+     ],
+     [
+      918.4,
+      387.1
+     ],
+     [
+      918.4,
+      387.8
+     ],
+     [
+      918.4,
+      390.6
+     ],
+     [
+      918.4,
+      391.3
+     ],
+     [
+      918.4,
+      392.7
+     ],
+     [
+      918.4,
+      394.1
+     ],
+     [
+      919.1,
+      378
+     ]
+    ]
+   },
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/5/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/5/satz"
+    },
+    "q": [
+     "Human Rights Watch"
+    ],
+    "f": null,
+    "p": [
+     [
+      872.9,
+      390.6
+     ],
+     [
+      877.1,
+      390.6
+     ],
+     [
+      878.5,
+      390.6
+     ],
+     [
+      879.2,
+      387.1
+     ],
+     [
+      879.2,
+      394.1
+     ],
+     [
+      879.9,
+      393.4
+     ],
+     [
+      881.3,
+      389.2
+     ],
+     [
+      882,
+      385.7
+     ],
+     [
+      883.4,
+      387.8
+     ],
+     [
+      883.4,
+      388.5
+     ],
+     [
+      884.8,
+      385.7
+     ],
+     [
+      884.8,
+      389.2
+     ],
+     [
+      885.5,
+      390.6
+     ],
+     [
+      885.5,
+      400.4
+     ],
+     [
+      886.9,
+      385
+     ],
+     [
+      886.9,
+      385.7
+     ],
+     [
+      887.6,
+      385
+     ],
+     [
+      889,
+      381.5
+     ],
+     [
+      889.7,
+      389.2
+     ],
+     [
+      891.1,
+      390.6
+     ],
+     [
+      891.8,
+      401.8
+     ],
+     [
+      891.8,
+      407.4
+     ],
+     [
+      892.5,
+      392
+     ],
+     [
+      892.5,
+      406.7
+     ],
+     [
+      893.2,
+      384.3
+     ],
+     [
+      893.2,
+      402.5
+     ],
+     [
+      893.9,
+      390.6
+     ],
+     [
+      893.9,
+      401.1
+     ],
+     [
+      894.6,
+      391.3
+     ],
+     [
+      895.3,
+      394.8
+     ],
+     [
+      895.3,
+      403.2
+     ],
+     [
+      895.3,
+      404.6
+     ],
+     [
+      896,
+      392.7
+     ],
+     [
+      896,
+      403.9
+     ],
+     [
+      896,
+      420.7
+     ],
+     [
+      896.7,
+      409.5
+     ],
+     [
+      896.7,
+      410.2
+     ],
+     [
+      897.4,
+      394.1
+     ],
+     [
+      897.4,
+      410.9
+     ],
+     [
+      898.1,
+      391.3
+     ],
+     [
+      898.1,
+      399
+     ],
+     [
+      898.1,
+      402.5
+     ],
+     [
+      898.1,
+      413
+     ],
+     [
+      898.1,
+      415.1
+     ],
+     [
+      898.8,
+      387.1
+     ],
+     [
+      898.8,
+      390.6
+     ],
+     [
+      898.8,
+      392
+     ],
+     [
+      898.8,
+      403.2
+     ],
+     [
+      898.8,
+      416.5
+     ],
+     [
+      899.5,
+      390.6
+     ],
+     [
+      899.5,
+      412.3
+     ],
+     [
+      900.2,
+      404.6
+     ],
+     [
+      900.2,
+      405.3
+     ],
+     [
+      900.9,
+      396.2
+     ],
+     [
+      900.9,
+      410.2
+     ],
+     [
+      900.9,
+      415.1
+     ],
+     [
+      900.9,
+      416.5
+     ],
+     [
+      901.6,
+      403.2
+     ],
+     [
+      901.6,
+      415.8
+     ],
+     [
+      902.3,
+      401.8
+     ],
+     [
+      902.3,
+      409.5
+     ],
+     [
+      902.3,
+      415.8
+     ],
+     [
+      902.3,
+      416.5
+     ],
+     [
+      903,
+      417.2
+     ],
+     [
+      903.7,
+      388.5
+     ],
+     [
+      903.7,
+      400.4
+     ],
+     [
+      903.7,
+      408.8
+     ],
+     [
+      903.7,
+      413
+     ],
+     [
+      905.1,
+      395.5
+     ],
+     [
+      905.1,
+      396.2
+     ],
+     [
+      905.8,
+      395.5
+     ],
+     [
+      905.8,
+      396.2
+     ],
+     [
+      905.8,
+      397.6
+     ],
+     [
+      906.5,
+      386.4
+     ],
+     [
+      906.5,
+      387.1
+     ],
+     [
+      906.5,
+      388.5
+     ],
+     [
+      906.5,
+      392
+     ],
+     [
+      906.5,
+      393.4
+     ],
+     [
+      906.5,
+      394.1
+     ],
+     [
+      906.5,
+      394.8
+     ],
+     [
+      906.5,
+      395.5
+     ],
+     [
+      906.5,
+      396.2
+     ],
+     [
+      906.5,
+      409.5
+     ],
+     [
+      907.2,
+      387.8
+     ],
+     [
+      907.2,
+      388.5
+     ],
+     [
+      907.2,
+      389.2
+     ],
+     [
+      907.2,
+      392
+     ],
+     [
+      907.2,
+      392.7
+     ],
+     [
+      907.2,
+      394.1
+     ],
+     [
+      907.2,
+      396.9
+     ],
+     [
+      907.9,
+      394.1
+     ],
+     [
+      907.9,
+      401.8
+     ],
+     [
+      908.6,
+      394.1
+     ],
+     [
+      908.6,
+      413.7
+     ],
+     [
+      908.6,
+      415.1
+     ],
+     [
+      908.6,
+      416.5
+     ],
+     [
+      908.6,
+      417.2
+     ],
+     [
+      908.6,
+      419.3
+     ],
+     [
+      909.3,
+      384.3
+     ],
+     [
+      909.3,
+      392.7
+     ],
+     [
+      909.3,
+      393.4
+     ],
+     [
+      909.3,
+      394.1
+     ],
+     [
+      909.3,
+      395.5
+     ],
+     [
+      909.3,
+      406
+     ],
+     [
+      909.3,
+      414.4
+     ],
+     [
+      909.3,
+      415.1
+     ],
+     [
+      909.3,
+      417.2
+     ],
+     [
+      910,
+      392.7
+     ],
+     [
+      910,
+      394.1
+     ],
+     [
+      910,
+      415.1
+     ],
+     [
+      910.7,
+      382.9
+     ],
+     [
+      910.7,
+      394.1
+     ],
+     [
+      910.7,
+      394.8
+     ],
+     [
+      911.4,
+      387.8
+     ],
+     [
+      911.4,
+      388.5
+     ],
+     [
+      911.4,
+      396.2
+     ],
+     [
+      912.1,
+      382.2
+     ],
+     [
+      912.1,
+      385.7
+     ],
+     [
+      912.1,
+      389.2
+     ],
+     [
+      912.1,
+      390.6
+     ]
+    ]
+   },
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/6/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/6/satz"
+    },
+    "q": [
+     "Al Jazeera"
+    ],
+    "f": null,
+    "p": [
+     [
+      875,
+      389.9
+     ],
+     [
+      876.4,
+      385.7
+     ],
+     [
+      877.1,
+      401.8
+     ],
+     [
+      879.2,
+      394.1
+     ],
+     [
+      879.9,
+      391.3
+     ],
+     [
+      880.6,
+      390.6
+     ],
+     [
+      882,
+      385.7
+     ],
+     [
+      883.4,
+      388.5
+     ],
+     [
+      884.1,
+      387.8
+     ],
+     [
+      884.8,
+      387.8
+     ],
+     [
+      885.5,
+      390.6
+     ],
+     [
+      886.9,
+      385
+     ],
+     [
+      889,
+      386.4
+     ],
+     [
+      889,
+      387.1
+     ],
+     [
+      889.7,
+      389.2
+     ],
+     [
+      891.1,
+      408.8
+     ],
+     [
+      891.8,
+      389.9
+     ],
+     [
+      891.8,
+      401.8
+     ],
+     [
+      892.5,
+      403.9
+     ],
+     [
+      893.9,
+      390.6
+     ],
+     [
+      893.9,
+      399.7
+     ],
+     [
+      893.9,
+      401.1
+     ],
+     [
+      894.6,
+      415.1
+     ],
+     [
+      895.3,
+      394.1
+     ],
+     [
+      895.3,
+      396.2
+     ],
+     [
+      895.3,
+      415.8
+     ],
+     [
+      896,
+      392.7
+     ],
+     [
+      896,
+      396.9
+     ],
+     [
+      896,
+      403.9
+     ],
+     [
+      896.7,
+      404.6
+     ],
+     [
+      896.7,
+      410.2
+     ],
+     [
+      897.4,
+      394.1
+     ],
+     [
+      898.1,
+      394.1
+     ],
+     [
+      898.8,
+      390.6
+     ],
+     [
+      898.8,
+      403.2
+     ],
+     [
+      899.5,
+      405.3
+     ],
+     [
+      899.5,
+      413
+     ],
+     [
+      899.5,
+      413.7
+     ],
+     [
+      900.2,
+      385.7
+     ],
+     [
+      900.2,
+      394.8
+     ],
+     [
+      900.2,
+      401.8
+     ],
+     [
+      900.2,
+      405.3
+     ],
+     [
+      900.9,
+      394.1
+     ],
+     [
+      900.9,
+      410.2
+     ],
+     [
+      900.9,
+      411.6
+     ],
+     [
+      900.9,
+      413
+     ],
+     [
+      900.9,
+      415.8
+     ],
+     [
+      900.9,
+      416.5
+     ],
+     [
+      902.3,
+      406
+     ],
+     [
+      902.3,
+      420.7
+     ],
+     [
+      903,
+      403.9
+     ],
+     [
+      903.7,
+      398.3
+     ],
+     [
+      903.7,
+      404.6
+     ],
+     [
+      903.7,
+      417.9
+     ],
+     [
+      904.4,
+      398.3
+     ],
+     [
+      904.4,
+      405.3
+     ],
+     [
+      905.1,
+      398.3
+     ],
+     [
+      906.5,
+      387.1
+     ],
+     [
+      906.5,
+      392
+     ],
+     [
+      906.5,
+      396.2
+     ],
+     [
+      907.2,
+      387.8
+     ],
+     [
+      907.2,
+      389.2
+     ],
+     [
+      907.2,
+      389.9
+     ],
+     [
+      907.2,
+      391.3
+     ],
+     [
+      907.2,
+      392
+     ],
+     [
+      907.2,
+      392.7
+     ],
+     [
+      907.2,
+      396.9
+     ],
+     [
+      907.9,
+      387.1
+     ],
+     [
+      907.9,
+      388.5
+     ],
+     [
+      907.9,
+      392
+     ],
+     [
+      907.9,
+      394.8
+     ],
+     [
+      907.9,
+      395.5
+     ],
+     [
+      907.9,
+      396.2
+     ],
+     [
+      907.9,
+      401.8
+     ],
+     [
+      907.9,
+      411.6
+     ],
+     [
+      908.6,
+      392
+     ],
+     [
+      908.6,
+      407.4
+     ],
+     [
+      908.6,
+      413.7
+     ],
+     [
+      908.6,
+      415.1
+     ],
+     [
+      908.6,
+      417.9
+     ],
+     [
+      909.3,
+      384.3
+     ],
+     [
+      909.3,
+      385.7
+     ],
+     [
+      909.3,
+      394.1
+     ],
+     [
+      909.3,
+      394.8
+     ],
+     [
+      909.3,
+      406
+     ],
+     [
+      910,
+      383.6
+     ],
+     [
+      910,
+      385
+     ],
+     [
+      910,
+      394.1
+     ],
+     [
+      910,
+      411.6
+     ],
+     [
+      910.7,
+      382.9
+     ],
+     [
+      910.7,
+      388.5
+     ],
+     [
+      910.7,
+      394.1
+     ],
+     [
+      910.7,
+      394.8
+     ],
+     [
+      910.7,
+      401.1
+     ],
+     [
+      911.4,
+      387.8
+     ],
+     [
+      911.4,
+      388.5
+     ],
+     [
+      912.1,
+      389.2
+     ],
+     [
+      912.1,
+      392.7
+     ],
+     [
+      912.1,
+      395.5
+     ],
+     [
+      912.1,
+      400.4
+     ],
+     [
+      912.8,
+      361.2
+     ],
+     [
+      912.8,
+      376.6
+     ],
+     [
+      912.8,
+      378.7
+     ],
+     [
+      912.8,
+      381.5
+     ],
+     [
+      912.8,
+      399
+     ],
+     [
+      912.8,
+      399.7
+     ],
+     [
+      913.5,
+      381.5
+     ],
+     [
+      913.5,
+      386.4
+     ],
+     [
+      913.5,
+      388.5
+     ],
+     [
+      913.5,
+      393.4
+     ],
+     [
+      913.5,
+      394.8
+     ],
+     [
+      913.5,
+      395.5
+     ],
+     [
+      913.5,
+      396.2
+     ],
+     [
+      913.5,
+      396.9
+     ],
+     [
+      913.5,
+      399
+     ],
+     [
+      914.2,
+      396.2
+     ],
+     [
+      914.2,
+      408.1
+     ],
+     [
+      914.9,
+      376.6
+     ],
+     [
+      914.9,
+      382.9
+     ],
+     [
+      914.9,
+      387.1
+     ]
+    ]
+   },
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/7/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/7/satz"
+    },
+    "q": [
+     "Radio France Internationale",
+     "Deutsche Welle"
+    ],
+    "f": null,
+    "p": [
+     [
+      875,
+      389.9
+     ],
+     [
+      876.4,
+      385.7
+     ],
+     [
+      877.1,
+      401.8
+     ],
+     [
+      879.2,
+      394.1
+     ],
+     [
+      879.9,
+      391.3
+     ],
+     [
+      880.6,
+      390.6
+     ],
+     [
+      882,
+      385.7
+     ],
+     [
+      883.4,
+      388.5
+     ],
+     [
+      884.1,
+      387.8
+     ],
+     [
+      884.8,
+      387.8
+     ],
+     [
+      885.5,
+      390.6
+     ],
+     [
+      886.9,
+      385
+     ],
+     [
+      889,
+      386.4
+     ],
+     [
+      889,
+      387.1
+     ],
+     [
+      889.7,
+      389.2
+     ],
+     [
+      891.1,
+      408.8
+     ],
+     [
+      891.8,
+      389.9
+     ],
+     [
+      891.8,
+      401.8
+     ],
+     [
+      892.5,
+      403.9
+     ],
+     [
+      893.9,
+      390.6
+     ],
+     [
+      893.9,
+      399.7
+     ],
+     [
+      893.9,
+      401.1
+     ],
+     [
+      894.6,
+      415.1
+     ],
+     [
+      895.3,
+      394.1
+     ],
+     [
+      895.3,
+      396.2
+     ],
+     [
+      895.3,
+      415.8
+     ],
+     [
+      896,
+      392.7
+     ],
+     [
+      896,
+      396.9
+     ],
+     [
+      896,
+      403.9
+     ],
+     [
+      896.7,
+      404.6
+     ],
+     [
+      896.7,
+      410.2
+     ],
+     [
+      897.4,
+      394.1
+     ],
+     [
+      898.1,
+      394.1
+     ],
+     [
+      898.8,
+      390.6
+     ],
+     [
+      898.8,
+      403.2
+     ],
+     [
+      899.5,
+      405.3
+     ],
+     [
+      899.5,
+      413
+     ],
+     [
+      899.5,
+      413.7
+     ],
+     [
+      900.2,
+      385.7
+     ],
+     [
+      900.2,
+      394.8
+     ],
+     [
+      900.2,
+      401.8
+     ],
+     [
+      900.2,
+      405.3
+     ],
+     [
+      900.9,
+      394.1
+     ],
+     [
+      900.9,
+      410.2
+     ],
+     [
+      900.9,
+      411.6
+     ],
+     [
+      900.9,
+      413
+     ],
+     [
+      900.9,
+      415.8
+     ],
+     [
+      900.9,
+      416.5
+     ],
+     [
+      902.3,
+      406
+     ],
+     [
+      902.3,
+      420.7
+     ],
+     [
+      903,
+      403.9
+     ],
+     [
+      903.7,
+      398.3
+     ],
+     [
+      903.7,
+      404.6
+     ],
+     [
+      903.7,
+      417.9
+     ],
+     [
+      904.4,
+      398.3
+     ],
+     [
+      904.4,
+      405.3
+     ],
+     [
+      905.1,
+      398.3
+     ],
+     [
+      906.5,
+      387.1
+     ],
+     [
+      906.5,
+      392
+     ],
+     [
+      906.5,
+      396.2
+     ],
+     [
+      907.2,
+      387.8
+     ],
+     [
+      907.2,
+      389.2
+     ],
+     [
+      907.2,
+      389.9
+     ],
+     [
+      907.2,
+      391.3
+     ],
+     [
+      907.2,
+      392
+     ],
+     [
+      907.2,
+      392.7
+     ],
+     [
+      907.2,
+      396.9
+     ],
+     [
+      907.9,
+      387.1
+     ],
+     [
+      907.9,
+      388.5
+     ],
+     [
+      907.9,
+      392
+     ],
+     [
+      907.9,
+      394.8
+     ],
+     [
+      907.9,
+      395.5
+     ],
+     [
+      907.9,
+      396.2
+     ],
+     [
+      907.9,
+      401.8
+     ],
+     [
+      907.9,
+      411.6
+     ],
+     [
+      908.6,
+      392
+     ],
+     [
+      908.6,
+      407.4
+     ],
+     [
+      908.6,
+      413.7
+     ],
+     [
+      908.6,
+      415.1
+     ],
+     [
+      908.6,
+      417.9
+     ],
+     [
+      909.3,
+      384.3
+     ],
+     [
+      909.3,
+      385.7
+     ],
+     [
+      909.3,
+      394.1
+     ],
+     [
+      909.3,
+      394.8
+     ],
+     [
+      909.3,
+      406
+     ],
+     [
+      910,
+      383.6
+     ],
+     [
+      910,
+      385
+     ],
+     [
+      910,
+      394.1
+     ],
+     [
+      910,
+      411.6
+     ],
+     [
+      910.7,
+      382.9
+     ],
+     [
+      910.7,
+      388.5
+     ],
+     [
+      910.7,
+      394.1
+     ],
+     [
+      910.7,
+      394.8
+     ],
+     [
+      910.7,
+      401.1
+     ],
+     [
+      911.4,
+      387.8
+     ],
+     [
+      911.4,
+      388.5
+     ],
+     [
+      912.1,
+      389.2
+     ],
+     [
+      912.1,
+      392.7
+     ],
+     [
+      912.1,
+      395.5
+     ],
+     [
+      912.1,
+      400.4
+     ],
+     [
+      912.8,
+      361.2
+     ],
+     [
+      912.8,
+      376.6
+     ],
+     [
+      912.8,
+      378.7
+     ],
+     [
+      912.8,
+      381.5
+     ],
+     [
+      912.8,
+      399
+     ],
+     [
+      912.8,
+      399.7
+     ],
+     [
+      913.5,
+      381.5
+     ],
+     [
+      913.5,
+      386.4
+     ],
+     [
+      913.5,
+      388.5
+     ],
+     [
+      913.5,
+      393.4
+     ],
+     [
+      913.5,
+      394.8
+     ],
+     [
+      913.5,
+      395.5
+     ],
+     [
+      913.5,
+      396.2
+     ],
+     [
+      913.5,
+      396.9
+     ],
+     [
+      913.5,
+      399
+     ],
+     [
+      914.2,
+      396.2
+     ],
+     [
+      914.2,
+      408.1
+     ],
+     [
+      914.9,
+      376.6
+     ],
+     [
+      914.9,
+      382.9
+     ],
+     [
+      914.9,
+      387.1
+     ]
+    ]
+   }
+  ],
+  "tote": [
+   {
+    "k": "Zivilisten",
+    "t": {
+     "$": "/text/eckdaten/zivil/text"
+    },
+    "h": ""
+   },
+   {
+    "k": "Soldaten und Kämpfer",
+    "t": {
+     "$": "/text/eckdaten/soldaten/text"
+    },
+    "h": ""
+   },
+   {
+    "k": "Nicht zuzuordnen",
+    "t": {
+     "$": "/text/eckdaten/unklar/text"
+    },
+    "h": ""
+   }
+  ],
+  "totq": [
+   "UCDP"
+  ],
+  "zeitraum": "Januar 2012 bis November 2026, ganzes Land",
+  "anm": "",
+  "totst": {
+   "$": "/text/eckdaten/stand"
+  },
+  "narr": [
+   {
+    "n": {
+     "$": "/text/verlauf/gruppen/2/name"
+    },
+    "t": {
+     "$": "/text/narrative/0/konflikt/text"
+    },
+    "q": [
+     "Human Rights Watch"
+    ]
+   },
+   {
+    "n": {
+     "$": "/text/verlauf/gruppen/2/helfer/0/wer"
+    },
+    "t": {
+     "$": "/text/narrative/1/konflikt/text"
+    },
+    "q": [
+     "Human Rights Watch",
+     "Al Jazeera"
+    ]
+   },
+   {
+    "n": {
+     "$": "/text/verlauf/gruppen/1/name"
+    },
+    "t": {
+     "$": "/text/narrative/2/konflikt/text"
+    },
+    "q": [
+     "Radio France Internationale"
+    ]
+   }
+  ],
+  "n": [
+   [
+    "Bamako",
+    895.7,
+    404
+   ],
+   [
+    "Kidal",
+    948,
+    361.5
+   ],
+   [
+    "Kayes",
+    877.2,
+    390.7
+   ],
+   [
+    "Tonka",
+    919.6,
+    378.4
+   ]
+  ],
+  "vl": {
+   "$": "/text/vl"
+  }
+ },
+ "suche": {
+  "g": [
+   "Regierung und Armee",
+   "Islamistische Kämpfer",
+   "Kämpfer der Tuareg"
+  ],
+  "w": "Abschnüren Afrikakorps Agenturen Ahmed Amtsträger Analyse Ankündigung Armeeführung Armeesprecher Arten Assimi Auslegung Auto Baba Bakary Betrieb Bocar Dazwischen Drohnenangriff Entwicklungshilfe Fahrzeuge Franzosen Gegners Gesiegt Goïta Handelsstadt Institut Kidal Konfliktforschung Korrespondenten Krisengebiete Krisengebieten Kämpfergruppen Malische Materials Mauretanien Maïga Menschenleben Militärkreisen Nachrichtenseiten Otto-Brenner-Stiftung Qaida Religionsregeln Reportagen Rückzug Sahara Sperre Sprengsatz Sprengsätze Tanklaster Teenager Timbuktu Tonka Tuareg Tuareg-Gruppen Tuareg-Kämpfer UN-Friedenstruppen Verkehr Volkes Wagner Wirklichkeit Zermürben Zermürbung Zivilgesellschaft"
+ }
+}

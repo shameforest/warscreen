@@ -1,0 +1,3857 @@
+{
+ "id": "somalia",
+ "text": {
+  "id": "somalia",
+  "name": "Somalia",
+  "land": "Somalia",
+  "region": "Ostafrika und Horn von Afrika",
+  "lat": 3.1,
+  "lon": 44.2,
+  "alltag_land": "Somalia",
+  "art": "krieg",
+  "art2": "versorgung",
+  "kurz": "In Somalia kämpfen Regierung und abgesetzte Regionalführung um die Stadt Baidoa. Die Miliz al-Shabaab hält große Gebiete auf dem Land, viele Menschen hungern.",
+  "beginn_jahr": 1991,
+  "dauer_worte": "Wer beim Zerfall des Staates geboren wurde, ist heute Mitte dreißig",
+  "reichweite": "land",
+  "verlauf": {
+   "wo": "Land ganz im Osten von Afrika, am Meer, neben Äthiopien und Kenia.",
+   "worum": "Regierung und Regionen streiten, wer im Land wie viel zu sagen hat.",
+   "menschen": "Viele Menschen hungern. Zehntausende sind im Dezember vor Kämpfen geflohen.",
+   "bleibt": "Es fehlen Regeln, die alle anerkennen. Dazu beherrscht eine islamistische Miliz große Gebiete auf dem Land.",
+   "gruppen": [
+    {
+     "k": "regierung",
+     "typ": "regierung",
+     "name": "Regierung in Mogadischu",
+     "wer": "Sie sitzt in der Hauptstadt. Präsident ist Hassan Sheikh Mohamud.",
+     "will": "Sie will, dass die Menschen direkt wählen.",
+     "q": [
+      3
+     ],
+     "helfer": [
+      {
+       "wer": "Türkei",
+       "womit": "Sie bildet Soldaten aus und half der Armee 2026 beim Einmarsch in Baidoa.",
+       "grund": "Der Botschafter sagt: Wir helfen Somalia gegen Terror und beim Aufbau der Wirtschaft.",
+       "eigen": "Der Botschafter nennt selbst: Ölsuche vor der Küste, Fischfang und einen geplanten Startplatz für Raketen.",
+       "q": [
+        4,
+        12
+       ],
+       "kurz": "Türkei",
+       "ab": 2017
+      },
+      {
+       "wer": "Afrikanische Union",
+       "womit": "Ihre Soldaten kämpfen gegen Islamisten. In Baidoa hielten sie sich aus dem Streit heraus.",
+       "grund": null,
+       "eigen": null,
+       "q": [
+        4,
+        8
+       ],
+       "kurz": "Afrikanische Union",
+       "ab": 2026
+      }
+     ],
+     "anders": {
+      "text": "Äthiopien stellt Soldaten für die Afrikanische Union in Baidoa. Die Regierung ist mit deren Verhalten unzufrieden.",
+      "q": [
+       1,
+       8
+      ]
+     }
+    },
+    {
+     "k": "suedwest",
+     "typ": "bewaffnete",
+     "name": "Abgesetzter Regionalchef",
+     "wer": "Er heißt Abdiaziz Laftagareen und hat eigene Truppen.",
+     "will": "Er sagt, er sei weiter der rechtmäßige Präsident seiner Region.",
+     "q": [
+      1,
+      3
+     ],
+     "helfer": [],
+     "anders": {
+      "text": "Seine Truppen gaben in Baidoa meist schnell auf. Die äthiopischen Soldaten in der Stadt halfen ihm nicht.",
+      "q": [
+       4
+      ]
+     }
+    },
+    {
+     "k": "regionen",
+     "typ": "regierung",
+     "name": "Zwei andere Regionen",
+     "wer": "Sie heißen Puntland und Jubaland und haben eigene Verwaltungen.",
+     "will": "Sie wollen die Verfassung von 2012 behalten.",
+     "q": [
+      3,
+      11
+     ],
+     "helfer": [
+      {
+       "wer": "Vereinigte Arabische Emirate",
+       "womit": "Sie bauten in Puntland eine Küstenpolizei auf und nutzen dort einen Flughafen.",
+       "grund": "Die Emirate streiten die meisten Vorwürfe zu Einsätzen in Afrika ab.",
+       "eigen": "Fachleute nennen Häfen, Handelswege, Rohstoffe und Einfluss.",
+       "q": [
+        3,
+        13
+       ],
+       "kurz": "Emirate",
+       "ab": 2010
+      }
+     ],
+     "anders": {
+      "text": "Der Präsident sagt: Die Emirate stützen Chefs der Regionen gegen ihn. 2026 kündigte er ihre Verträge für Häfen und Sicherheit.",
+      "q": [
+       3
+      ]
+     }
+    },
+    {
+     "k": "menschen",
+     "typ": "menschen",
+     "name": "Familien in Baidoa",
+     "wer": "Menschen in einer umkämpften Stadt im Südwesten. Manche flohen schon mehrmals.",
+     "will": null,
+     "q": [
+      7
+     ],
+     "helfer": [
+      {
+       "wer": "Hilfswerke der Vereinten Nationen",
+       "womit": "Sie verteilen Nahrung und behandeln hungernde Kinder.",
+       "grund": "Das ist Auftrag der Vereinten Nationen: Ihre Charta verlangt, Frieden zu sichern und bei Not zusammenzuarbeiten.",
+       "eigen": null,
+       "q": [
+        6,
+        7,
+        14
+       ],
+       "kurz": "Vereinte Nationen",
+       "ab": 2026
+      }
+     ],
+     "anders": null
+    }
+   ],
+   "stationen": [
+    {
+     "jahr": "1991",
+     "satz": "Der Staat bricht zusammen. Danach bekommen Regionen eigene Verwaltungen und eigene Truppen.",
+     "warum": null,
+     "q": [
+      3
+     ],
+     "lage": [],
+     "nr": "0",
+     "beginn": {
+      "$": "/text/eckdaten/beginn/hinweis"
+     },
+     "text": "1991 bricht der somalische Staat zusammen. Danach entstehen aus Clanbündnissen Regionen mit eigenen Verwaltungen, Truppen und Einnahmen [3]."
+    },
+    {
+     "jahr": "2012",
+     "satz": "Somalia hat nun vorläufige Regeln. Wer Macht und Geld bekommt, bleibt offen.",
+     "warum": null,
+     "q": [
+      3
+     ],
+     "lage": [],
+     "nr": "1",
+     "text": "2012 bekommt das Land eine vorläufige Verfassung. Sie lässt offen, wie Macht und Geld zwischen Regierung und Regionen verteilt werden [3]."
+    },
+    {
+     "jahr": "2024–2026",
+     "satz": "Das Parlament gibt der Regierung mehr Rechte. Zwei Regionen machen nicht mehr mit.",
+     "warum": "Sie lehnen neue Regeln ab, wenn die Regionen nicht zustimmen.",
+     "q": [
+      3,
+      11
+     ],
+     "lage": [
+      [
+       "regierung",
+       "streit",
+       "regionen"
+      ]
+     ],
+     "nr": "2",
+     "text": "2024 und 2026 gibt das Parlament der Zentralregierung mehr Rechte. Puntland und Jubaland arbeiten nicht mehr mit ihr zusammen, denn sie lehnen Regeln ohne Zustimmung der Regionen ab [3][11]."
+    },
+    {
+     "jahr": "November 2026",
+     "satz": "Im Südwesten gilt die Gefahr einer Hungersnot als gebannt. Seit den Kämpfen im Dezember warnen die UN vor einem Rückfall.",
+     "warum": null,
+     "q": [
+      5
+     ],
+     "lage": [],
+     "nr": "n0",
+     "text": "Zugleich droht im Südwesten Hunger. Im November 2026 gilt die Gefahr einer Hungersnot dort als gebannt. Seit neuen Kämpfen im Dezember warnen die UN vor einem Rückfall [5]."
+    },
+    {
+     "jahr": "2026",
+     "satz": "Im März vertreiben Regierungstruppen einen Regionalchef aus der Stadt Baidoa.",
+     "warum": "Die Regierung erkennt seine Wiederwahl nicht an.",
+     "q": [
+      3,
+      4
+     ],
+     "lage": [
+      [
+       "regierung",
+       "kampf",
+       "suedwest"
+      ]
+     ],
+     "nr": "3",
+     "text": "Diese Kämpfe haben eine Vorgeschichte: Im März vertreiben Regierungstruppen den Präsidenten der Region Südwest aus Baidoa, weil die Regierung seine Wiederwahl nicht anerkennt [3][4]."
+    },
+    {
+     "jahr": "2026",
+     "satz": "Im Dezember sind seine Truppen zurück. Zehntausende Menschen fliehen vor den Kämpfen.",
+     "warum": "Er sieht sich weiter als rechtmäßigen Chef der Region.",
+     "q": [
+      1,
+      3,
+      7
+     ],
+     "lage": [
+      [
+       "regierung",
+       "kampf",
+       "suedwest"
+      ],
+      [
+       "regierung",
+       "druck",
+       "menschen"
+      ],
+      [
+       "suedwest",
+       "druck",
+       "menschen"
+      ]
+     ],
+     "nr": "4",
+     "text": "Er sieht sich weiter als rechtmäßigen Chef der Region. Im Dezember kehren seine Truppen zurück, Zehntausende Menschen fliehen vor den Kämpfen [1][3][7]."
+    },
+    {
+     "jahr": "20. Dezember 2026",
+     "satz": "Die Truppen des abgesetzten Regionalchefs nehmen laut Polizei und Augenzeugen auch die Stadt Wajid ein.",
+     "warum": null,
+     "q": [
+      2
+     ],
+     "lage": [
+      [
+       "suedwest",
+       "kampf",
+       "regierung"
+      ]
+     ],
+     "nr": "n1",
+     "text": "Seine Truppen nehmen kurz darauf laut Polizei und Augenzeugen auch die Stadt Wajid ein [2]."
+    }
+   ]
+  },
+  "entstehung": "1991 zerfiel der somalische Staat. Danach entstanden aus Clanbündnissen eigene Regionalverwaltungen mit eigenen Truppen und Einnahmen. Die vorläufige Verfassung von 2012 ließ offen, wie Macht und Einnahmen verteilt werden. 2024 und im März 2026 änderte das Parlament die Verfassung. Die Zentralregierung in Mogadischu bekam mehr Rechte, und die Amtszeiten wurden von vier auf fünf Jahre verlängert. Die Regionen Puntland und Jubaland arbeiten nicht mehr mit ihr zusammen [3]. Ende März 2026 vertrieben Regierungstruppen auch Abdiaziz Laftagareen aus Baidoa, den Präsidenten der Region Südwest. Die Regierung hatte seine Wiederwahl nicht anerkannt [3][4]. Große ländliche Gebiete in der Umgebung kontrolliert al-Shabaab, eine bewaffnete islamistische Gruppe [4].",
+  "stand": "Am 22. Dezember 2026 hob das Oberste Gericht sein eigenes Urteil vom November auf [9]. Damals hatten Richter entschieden, dass die Amtszeiten von Präsident Hassan Sheikh Mohamud und Parlament abgelaufen sind. Die Regierung erkannte das nicht an und setzte einen neuen Gerichtspräsidenten ein [3]. Im Südwesten halten Truppen des abgesetzten Laftagareen seit Anfang Dezember den größten Teil von Baidoa, aber nicht Flughafen und Präsidentenpalast [1]. Am 20. Dezember nahmen sie nach Angaben von Polizei und Augenzeugen auch die Stadt Wajid ein. Die Regierungsseite bestreitet das und macht al-Shabaab für den Angriff verantwortlich [2]. Zehntausende Menschen flohen im Dezember vor den Kämpfen in Baidoa. Der Hauptmarkt wurde teilweise zerstört [7]. Ende November galt die Gefahr einer Hungersnot dort als gebannt [5]. Jetzt warnen die UN vor einem Rückfall [6].",
+  "stand_datum": "2026-12-22",
+  "ausblick": "Puntland und Jubaland verlangen, dass Präsident Mohamud bis Ende Dezember seinen Rücktritt ankündigt. Sonst wollen sie im Januar 2027 eine eigene Konferenz abhalten [11]. Am 31. Dezember endet das Mandat der Mission der Afrikanischen Union. Erwartet wird, dass der UN-Sicherheitsrat es verlängert [8]. Ihre äthiopischen Soldaten schützen den Flughafen von Baidoa [7]. Laftagareen fordert ihn und den Palast für sich [1]. Am 15. April 2027 soll ein neues Parlament gewählt werden, das am 15. Mai den Präsidenten wählt [3]. Gut wäre eine Einigung über die Wahlen. Ein Warnzeichen wären Kämpfe am Flughafen und weitere Vertreibungen.",
+  "umstritten": "Wer Wajid hält, stellen beide Seiten verschieden dar. Wie viele Menschen dort starben, ist unklar [2]. Ein UN-Bericht sieht Anzeichen, dass al-Shabaab und örtliche bewaffnete Gruppen im August und September zusammengearbeitet haben könnten [1]. Die Hungerprognose entstand vor den Kämpfen im Dezember [5].",
+  "blickwinkel": [
+   {
+    "wer": "Menschen in Baidoa",
+    "sicht": "Ein Händler erzählt, dass bei den Kämpfen im Dezember sein Marktstand mit allen Waren verbrannt ist. Davon lebte seine Familie. Andere berichten, dass sie schon mehrmals fliehen mussten und jedes Mal mehr von ihrem Besitz verlieren.",
+    "q": [
+     7
+    ]
+   },
+   {
+    "wer": "Somalische Regierung",
+    "sicht": "Sie sagt, die Auswahl der Abgeordneten durch Clanälteste habe dem Staat keinen Rückhalt gegeben. Direkte Wahlen sollen das ändern. Laftagareen wirft sie vor, mit al-Shabaab zusammenzuarbeiten.",
+    "q": [
+     1,
+     3
+    ]
+   },
+   {
+    "wer": "Abdiaziz Laftagareen, abgesetzter Präsident der Region Südwest",
+    "sicht": "Er sieht sich weiter als rechtmäßigen Präsidenten der Region. Die neue Verfassung treibe das Land auseinander. Eine Zusammenarbeit mit al-Shabaab bestreitet er. Im August verlangte er dazu eine unabhängige Untersuchung.",
+    "q": [
+     1,
+     3
+    ]
+   },
+   {
+    "wer": "Regionen Puntland und Jubaland",
+    "sicht": "Sie erkennen nur die Verfassung von 2012 an und lehnen Änderungen ohne Einigung mit den Regionen ab. Aus ihrer Sicht sind die Amtszeiten von Präsident und Parlament seit dem Frühjahr 2026 abgelaufen.",
+    "q": [
+     3,
+     11
+    ]
+   }
+  ],
+  "groesse": [
+   {
+    "worte": "Mehr als jeder vierte Mensch im Land kann sich nicht ausreichend ernähren.",
+    "beleg": {
+     "zahl": "5,3 Millionen Menschen, 27 Prozent",
+     "bezug": "Anteil an der untersuchten Bevölkerung, der von Oktober bis Dezember 2026 in Stufe 3 oder höher der fünfstufigen Hungerskala IPC erwartet wird (Prognose)",
+     "stand": "2026-11-25",
+     "q": [
+      5
+     ]
+    }
+   },
+   {
+    "worte": "In der Stadt Baidoa leben mehr Vertriebene aus dem eigenen Land, als Bonn Einwohner hat.",
+    "beleg": {
+     "zahl": "rund 400.000 Vertriebene",
+     "bezug": "Angabe des UN-Nothilfebüros OCHA für Baidoa; zum Vergleich hat Bonn rund 330.000 Einwohner",
+     "stand": "2026-12-08",
+     "q": [
+      6
+     ]
+    }
+   },
+   {
+    "worte": "Von dem Geld, das die UN für die Nothilfe im Land veranschlagt haben, ist nur gut ein Drittel zusammengekommen.",
+    "beleg": {
+     "zahl": "36 Prozent von 852 Millionen US-Dollar",
+     "bezug": "Eingegangenes Geld gemessen am UN-Hilfsplan für 2026",
+     "stand": "2026-12-08",
+     "q": [
+      6
+     ]
+    }
+   }
+  ],
+  "warum": {
+   "text": "Somalia ist hier seit Jahrzehnten mit Terror und Hunger verbunden. Neue Meldungen wirken deshalb wie eine Wiederholung. Auch der Name des Gegners ist umkämpft: Die Regierung stellt Laftagareens Truppen in eine Reihe mit al-Shabaab, er weist das zurück [1]. So erscheint ein Streit über Wahlen, Amtszeiten und die Rechte der Regionen leicht als weiterer Terrorangriff. Auf Deutsch fanden wir nur wenig, das diesen Streit erklärt. Ein Fachportal berichtete im November über das Urteil zu den Amtszeiten. Mehrere große Nachrichtenseiten konnten wir allerdings nicht durchsuchen.",
+   "gruende": [
+    "benennung",
+    "dauer"
+   ],
+   "art": "einschätzung"
+  },
+  "deutschland": {
+   "text": "Die EU redet bei der Zukunft der Mission der Afrikanischen Union mit. Im November 2026 lud sie gemeinsam mit Somalia die UN und beteiligte Staaten nach Brüssel ein [8]. Deutschland schiebt nach Somalia ab: Von Januar bis September 2026 waren es 35 Menschen, die meisten davon mit einem Charterflug im September [10]."
+  },
+  "deutsch_lesen": [
+   {
+    "medium": "Fokus Afrika",
+    "titel": "Verfassungskrise in Somalia: Oberstes Gericht erklärt Amtszeit von Präsident Mohamud für beendet",
+    "datum": "2026-11-06",
+    "url": "https://fokus-afrika.de/verfassungskrise-in-somalia-oberstes-gericht-erklaert-amtszeit-von-praesident-mohamud-fuer-beendet/"
+   },
+   {
+    "medium": "taz",
+    "titel": "Deutsche Migrationspolitik: Drei Bundespolizisten für einen Abgeschobenen",
+    "datum": "2026-03-10",
+    "url": "https://taz.de/Deutsche-Migrationspolitik/!6160967/"
+   }
+  ],
+  "echo": {
+   "bundestag": {
+    "n": 8,
+    "titel": "„Somalia“"
+   },
+   "wiki": {
+    "n": 2894,
+    "titel": "Somalischer Bürgerkrieg"
+   }
+  },
+  "quellen": [
+   {
+    "n": 1,
+    "titel": "Somali president meets Ethiopia's Abiy in Addis Ababa amid South West State tensions",
+    "hrsg": "Horseed Media",
+    "datum": "2026-12-22",
+    "url": "https://horseedmedia.net/somali-president-meets-ethiopias-abiy-in-addis-ababa-amid-south-west-state-tensions/429089/",
+    "typ": "medien",
+    "kontext": "Somalisches Onlinemedium; stützt sich auch auf ungenannte Regierungs- und Sicherheitskreise"
+   },
+   {
+    "n": 2,
+    "titel": "Somali anti-government forces seize strategic town",
+    "hrsg": "AFP, veröffentlicht bei Arab News",
+    "datum": "2026-12-20",
+    "url": "https://www.arabnews.com/world/somali-anti-government-forces-seize-strategic-town-3017206",
+    "typ": "medien",
+    "kontext": "Agenturmeldung nach Polizei, Behörden und Augenzeugen; erschienen in einer saudischen Zeitung"
+   },
+   {
+    "n": 3,
+    "titel": "Somalia's constitutional overhaul tests its fragile federal bargain",
+    "hrsg": "Al Jazeera",
+    "datum": "2026-11-19",
+    "url": "https://www.aljazeera.com/news/2026/11/19/somalias-constitutional-overhaul-tests-its-fragile-federal-bargain",
+    "typ": "medien",
+    "kontext": "Analyse mit Stimmen beider Lager; der Sender wird vom Staat Katar finanziert"
+   },
+   {
+    "n": 4,
+    "titel": "Somalia: Security Situation, Abschnitt 2.2.2 Bay",
+    "hrsg": "Asylagentur der Europäischen Union (EUAA)",
+    "datum": "2026-06",
+    "url": "https://www.euaa.europa.eu/somalia-security-situation/222-bay",
+    "typ": "staat",
+    "kontext": "Länderbericht für Asylverfahren; Karten und Daten von Dritten, Stand Ende März 2026"
+   },
+   {
+    "n": 5,
+    "titel": "No risk of famine among Baidoa IDPs, but millions still face high levels of acute food insecurity and malnutrition",
+    "hrsg": "FSNAU, Auswertungsstelle für Ernährungssicherheit in Somalia",
+    "datum": "2026-11-25",
+    "url": "https://fsnau.org/in-focus/no-risk-famine-among-baidoa-idps-millions-still-face-high-levels-acute-food-insecurity-and-",
+    "typ": "un",
+    "kontext": "Prognose nach der gemeinsamen Hungerskala IPC; entstand vor den Kämpfen im Dezember"
+   },
+   {
+    "n": 6,
+    "titel": "Somalia: Children’s lives on the line as humanitarian funding plummets, UN warns",
+    "hrsg": "UN News",
+    "datum": "2026-12-08",
+    "url": "https://news.un.org/en/story/2026/12/1168963",
+    "typ": "un",
+    "kontext": "Nachrichtendienst der UN; das zitierte Nothilfebüro wirbt zugleich um Geld für seinen Hilfsplan"
+   },
+   {
+    "n": 7,
+    "titel": "UNHCR Somalia Flash Alert #26: Clashes in Baidoa trigger new displacement of over 30000 individuals",
+    "hrsg": "UN-Flüchtlingshilfswerk (UNHCR) Somalia",
+    "datum": "2026-12-15",
+    "url": "https://data.unhcr.org/en/documents/details/125244",
+    "typ": "un",
+    "kontext": "Vorläufige Schätzung und Gespräche örtlicher Partner; eine Überschrift im PDF nennt eine kleinere Zahl"
+   },
+   {
+    "n": 8,
+    "titel": "Somalia, December 2026 Monthly Forecast",
+    "hrsg": "Security Council Report",
+    "datum": "2026-12-01",
+    "url": "https://www.securitycouncilreport.org/monthly-forecast/2026-12/somalia-45.php",
+    "typ": "forschung",
+    "kontext": "Unabhängige Fachstelle zum UN-Sicherheitsrat; wertet UN-Dokumente und Diplomatengespräche aus"
+   },
+   {
+    "n": 9,
+    "titel": "Somalia Supreme Court Overturns Earlier Ruling in Sharif Sheikh Ahmed Case",
+    "hrsg": "Garowe Online",
+    "datum": "2026-12-22",
+    "url": "https://www.garoweonline.com/en/news/somalia/politics/somalia-supreme-court-overturns-earlier-ruling-in-sharif-sheikh-ahmed-case",
+    "typ": "medien",
+    "kontext": "Somalisches Onlinemedium; lehnt den Präsidenten ab und nennt seine Regierung verfassungswidrig"
+   },
+   {
+    "n": 10,
+    "titel": "Abschiebungen nach Somalia im bisherigen Jahr 2026, Bundestagsdrucksache 21/8756",
+    "hrsg": "Bundesregierung, Antwort auf eine Kleine Anfrage",
+    "datum": "2026-10-21",
+    "url": "https://kleineanfragen.info/drucksache/21/8756/",
+    "typ": "staat",
+    "kontext": "Amtliche Zahlen auf Nachfrage aus dem Bundestag, hier über ein Portal für Anfragen gelesen"
+   },
+   {
+    "n": 11,
+    "titel": "Puntland and Jubaland Call on Hassan Sheikh to Step Down by End of December",
+    "hrsg": "Dawan Africa",
+    "datum": "2026-12-12",
+    "url": "https://www.dawan.africa/news/puntland-and-jubaland-call-on-hassan-sheikh-to-step-down-by-end-of-december",
+    "typ": "medien",
+    "kontext": "Onlinemedium; gibt die gemeinsame Erklärung beider Regionen wieder, also die Sicht der Gegenseite"
+   },
+   {
+    "n": 12,
+    "titel": "Somalia: Türkiye Pledges Continued Security and Economic Support for Somalia",
+    "hrsg": "allAfrica",
+    "datum": "2026-09-01",
+    "url": "https://allafrica.com/stories/202609010398.html",
+    "typ": "medien",
+    "kontext": "Bericht über eine Rede des türkischen Botschafters in Mogadischu. Die Angaben sind seine Sicht und nicht unabhängig geprüft."
+   },
+   {
+    "n": 13,
+    "titel": "The Destabilising Role of the United Arab Emirates in African Conflicts",
+    "hrsg": "Stiftung Wissenschaft und Politik (SWP)",
+    "datum": "2026-05-13",
+    "url": "https://www.swp-berlin.org/10.18449/2026C19/",
+    "typ": "forschung",
+    "kontext": "Institut, das Bundestag und Bundesregierung berät. Wertet Berichte von Fachleuten der Vereinten Nationen aus."
+   },
+   {
+    "n": 14,
+    "titel": "Charta der Vereinten Nationen, Kapitel I: Ziele und Grundsätze",
+    "hrsg": "Vereinte Nationen",
+    "datum": "1945-06-26",
+    "url": "https://www.un.org/en/about-us/un-charter/chapter-1",
+    "typ": "un",
+    "kontext": "Gründungsvertrag von 1945. Er nennt die Ziele der Vereinten Nationen, nicht diesen Ort."
+   }
+  ],
+  "opfer": null,
+  "narrative": [
+   {
+    "k": "suedwest",
+    "konflikt": {
+     "text": "Der abgesetzte Regionalchef sagt, er sei noch immer der rechtmäßige Präsident der Region. Mit Islamisten arbeite er nicht zusammen.",
+     "q": [
+      1,
+      3
+     ]
+    },
+    "ziele": null,
+    "gegner": {
+     "text": "Er sagt, die neue Verfassung der Regierung treibe das Land auseinander.",
+     "q": [
+      1,
+      3
+     ]
+    },
+    "unterstuetzer": []
+   },
+   {
+    "k": "regierung",
+    "konflikt": {
+     "text": "Der Präsident sagt, das Volk solle die Abgeordneten direkt wählen, nicht mehr die Ältesten der Clans.",
+     "q": [
+      1,
+      3
+     ]
+    },
+    "ziele": {
+     "text": "Die Regierung will einen starken Staat mit klaren Regeln.",
+     "q": [
+      1,
+      3
+     ]
+    },
+    "gegner": {
+     "text": "Sie nennt den abgesetzten Regionalchef einen Helfer der Islamisten.",
+     "q": [
+      1,
+      3
+     ]
+    },
+    "unterstuetzer": [
+     {
+      "wer": "Türkei",
+      "konflikt": null,
+      "ziele": {
+       "text": "Der türkische Botschafter sagt, die Türkei helfe Somalia gegen Terror und beim Aufbau der Wirtschaft.",
+       "q": [
+        4,
+        12
+       ]
+      },
+      "gegner": null
+     }
+    ]
+   },
+   {
+    "k": "regionen",
+    "konflikt": {
+     "text": "Die Regionen sagen, die Amtszeit des Präsidenten sei abgelaufen.",
+     "q": [
+      11
+     ]
+    },
+    "ziele": {
+     "text": "Sie sagen, nur die alte Verfassung gelte.",
+     "q": [
+      11
+     ]
+    },
+    "gegner": {
+     "text": "Sie werfen ihm vor, gespendete Waffen gegen Gegner statt gegen Terroristen einzusetzen.",
+     "q": [
+      11
+     ]
+    },
+    "unterstuetzer": [
+     {
+      "wer": "Vereinigte Arabische Emirate",
+      "konflikt": null,
+      "ziele": {
+       "text": "Die Emirate weisen die meisten Vorwürfe zu ihren Einsätzen in Afrika zurück.",
+       "q": [
+        3,
+        13
+       ]
+      },
+      "gegner": null
+     }
+    ]
+   }
+  ],
+  "befunde": [
+   {
+    "zu": "Regierung in Mogadischu",
+    "text": "Er setzte den obersten Richter ab. Einen Tag später sagten fünf Richter: Seine Amtszeit ist vorbei. Im Dezember hob das Gericht dies wieder auf.",
+    "q": [
+     3,
+     9
+    ]
+   },
+   {
+    "zu": "Abgesetzter Regionalchef",
+    "text": "Seine Wiederwahl war umstritten. Ein Bericht der Vereinten Nationen sah Anzeichen, dass Islamisten und örtliche Gruppen zusammengearbeitet haben könnten.",
+    "q": [
+     1
+    ]
+   },
+   {
+    "zu": "Zwei andere Regionen",
+    "text": "Das höchste Gericht sah die Amtszeit ebenfalls als beendet an. Nach dem Tausch des Richters hob das Gericht sein Urteil wieder auf.",
+    "q": [
+     3,
+     9
+    ]
+   },
+   {
+    "zu": "Familien in Baidoa",
+    "text": "Die Vereinten Nationen warnen: Das Geld für Hilfe ist stark geschrumpft. Kinder sind schwer unterernährt.",
+    "q": [
+     6
+    ]
+   }
+  ],
+  "stimmen": [
+   {
+    "wer": "Familien in Baidoa",
+    "text": "Eine Helferin erzählt von einer jungen Mutter: Sie und ihre drei Kinder haben Hunger.",
+    "q": [
+     6
+    ]
+   },
+   {
+    "wer": "Familien in Baidoa",
+    "text": "Manche laufen Stunden oder sogar Wochen, um Hilfe zu finden.",
+    "q": [
+     6
+    ]
+   }
+  ],
+  "eckdaten": {
+   "beginn": {
+    "text": "1991",
+    "hinweis": "Der Staat bricht zusammen",
+    "q": [
+     3
+    ]
+   },
+   "rechte": [
+    {
+     "text": "Die meisten zivilen Opfer gehen auf Anschläge von al-Shabaab zurück.",
+     "q": [
+      "HSO"
+     ]
+    },
+    {
+     "text": "Die Regierung schränkt Berichte über Sicherheit stark ein, Clanmilizen rekrutieren Kinder.",
+     "q": [
+      "HSO"
+     ]
+    }
+   ],
+   "zivil": {
+    "text": "rund 7.900",
+    "von": 7871,
+    "bis": null,
+    "hinweis": "",
+    "q": [
+     "U"
+    ]
+   },
+   "soldaten": {
+    "text": "rund 30.000",
+    "von": 29843,
+    "bis": null,
+    "hinweis": "",
+    "q": [
+     "U"
+    ]
+   },
+   "unklar": {
+    "text": "rund 30.000",
+    "von": 30268,
+    "bis": null,
+    "hinweis": "",
+    "q": [
+     "U"
+    ]
+   },
+   "gezaehlt": {
+    "ab": "Januar 1991",
+    "bis": "November 2026",
+    "gebiet": "ganzes Land",
+    "gesamt": [
+     63057,
+     94623
+    ]
+   },
+   "anmerkung": "",
+   "quellen": {
+    "U": {
+     "hrsg": "UCDP, Universität Uppsala",
+     "titel": "Georeferenced Event Dataset 26.1 und Monatsdaten bis November 2026 (CC BY 4.0), eigene Auswertung",
+     "datum": "2026-11",
+     "url": "https://ucdp.uu.se/downloads/",
+     "kontext": "Forschungsprogramm in Schweden, das seit Jahrzehnten Kriegstote zählt."
+    },
+    "HSO": {
+     "hrsg": "Human Rights Watch",
+     "titel": "World Report 2026, Somalia",
+     "datum": "2026",
+     "url": "https://www.hrw.org/world-report/2026/country-chapters/somalia",
+     "kontext": ""
+    }
+   },
+   "stand": "2026-12-23"
+  },
+  "zuletzt": [
+   {
+    "d": "2026-12-20",
+    "ort": [
+     "Wajid",
+     1179,
+     469.7
+    ],
+    "q": [
+     {
+      "h": "AFP, veröffentlicht bei Arab News",
+      "d": "2026-12-20",
+      "k": "Agenturmeldung nach Polizei, Behörden und Augenzeugen; erschienen in einer saudischen Zeitung",
+      "u": "https://www.arabnews.com/world/somali-anti-government-forces-seize-strategic-town-3017206"
+     }
+    ],
+    "st": 6,
+    "satz": {
+     "$": "/text/verlauf/stationen/6/satz"
+    },
+    "mehr": "Sie gehören zu Laftagareen, den die Regierung abgesetzt hat. In Wajid sind auch äthiopische Soldaten einer Friedenstruppe stationiert.",
+    "offen": "Wer die Stadt hält. Die Regierung bestreitet den Verlust und macht al-Shabaab für den Angriff verantwortlich."
+   },
+   {
+    "d": "2026-12-22",
+    "ort": [
+     "Mogadischu",
+     1190.7,
+     483
+    ],
+    "q": [
+     {
+      "h": "Garowe Online",
+      "d": "2026-12-22",
+      "k": "Somalisches Onlinemedium; lehnt den Präsidenten ab und nennt seine Regierung verfassungswidrig",
+      "u": "https://www.garoweonline.com/en/news/somalia/politics/somalia-supreme-court-overturns-earlier-ruling-in-sharif-sheikh-ahmed-case"
+     },
+     {
+      "h": "Al Jazeera",
+      "d": "2026-11-19",
+      "k": "Analyse mit Stimmen beider Lager; der Sender wird vom Staat Katar finanziert",
+      "u": "https://www.aljazeera.com/news/2026/11/19/somalias-constitutional-overhaul-tests-its-fragile-federal-bargain"
+     }
+    ],
+    "satz": "Das Oberste Gericht hebt sein eigenes Urteil vom November auf und schließt den Fall.",
+    "mehr": "Damals hatte es entschieden, dass die Amtszeiten von Präsident und Parlament abgelaufen sind. Danach setzte die Regierung einen neuen Gerichtspräsidenten ein.",
+    "offen": "Ob Präsident und neue Verfassung rechtmäßig sind. Die Opposition bestreitet das."
+   }
+  ],
+  "vl": "Somalia"
+ },
+ "karte": {
+  "id": "somalia",
+  "name": {
+   "$": "/text/name"
+  },
+  "land": {
+   "$": "/text/land"
+  },
+  "region": {
+   "$": "/text/region"
+  },
+  "art": {
+   "$": "/text/art"
+  },
+  "art2": {
+   "$": "/text/art2"
+  },
+  "kurz": {
+   "$": "/text/kurz"
+  },
+  "stand_datum": {
+   "$": "/text/stand_datum"
+  },
+  "beginn_jahr": {
+   "$": "/text/beginn_jahr"
+  },
+  "x": 1184.3,
+  "y": 475,
+  "bekannt": false,
+  "krise": "krieg",
+  "karte": {
+   "wer": "Regierung VS Regionen VS al-Shabaab",
+   "seit": {
+    "$": "/text/eckdaten/beginn/text"
+   },
+   "warum": "1991 zerfiel der Staat, Regionen bauten eigene Truppen auf. 2026 gab sich die Regierung per Verfassung mehr Macht und vertrieb einen Regionalchef. Davon unabhängig hält die Miliz al-Shabaab große Gebiete.",
+   "tote": "Belegt: rund 7.900 Zivilisten, rund 30.000 Kämpfer. Bei rund 30.000 weiteren ist es unklar.",
+   "folgen": "Mehr als jeder vierte Mensch hat nicht genug zu essen. Baidoas Markt ist teils zerstört."
+  },
+  "folgen": [
+   "hunger",
+   "flucht"
+  ],
+  "neu": "2026-12-22",
+  "sb": 53,
+  "nz": {
+   "d": "2026-12-22",
+   "k": "Gericht hebt Urteil auf"
+  },
+  "vl": {
+   "$": "/text/vl"
+  }
+ },
+ "teilen": {
+  "id": "somalia",
+  "name": {
+   "$": "/text/name"
+  },
+  "land": {
+   "$": "/text/land"
+  },
+  "stand": {
+   "$": "/text/stand_datum"
+  },
+  "x": 1184.3,
+  "y": 475,
+  "seit": {
+   "$": "/text/eckdaten/beginn/text"
+  },
+  "wer": {
+   "$": "/karte/karte/wer"
+  },
+  "warum": {
+   "$": "/karte/karte/warum"
+  },
+  "worum": {
+   "$": "/text/verlauf/worum"
+  },
+  "q": [
+   "Al Jazeera",
+   "Asylagentur der Europäischen Union"
+  ],
+  "st": [
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/0/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/0/satz"
+    },
+    "q": [
+     "Al Jazeera"
+    ],
+    "f": {
+     "d": "somalia/0/0",
+     "cap": "Somalia, 1992: US-Soldaten an einem Stadttor.",
+     "von": "Monica's Dad",
+     "liz": "CC BY 2.0",
+     "a": 0
+    },
+    "p": [
+     [
+      1178.8,
+      413.7
+     ],
+     [
+      1182.3,
+      427
+     ],
+     [
+      1185.1,
+      423.5
+     ],
+     [
+      1185.8,
+      484.4
+     ],
+     [
+      1187.2,
+      485.8
+     ],
+     [
+      1190,
+      462.7
+     ],
+     [
+      1190.7,
+      483
+     ],
+     [
+      1199.8,
+      460.6
+     ],
+     [
+      1201.9,
+      447.3
+     ]
+    ]
+   },
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/1/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/1/satz"
+    },
+    "q": [
+     "Al Jazeera"
+    ],
+    "f": {
+     "d": "somalia/1/0",
+     "cap": "Ballidogle, 27. Oktober 2012: Soldaten aus Uganda in der Truppe der Afrikanischen Union.",
+     "von": "AMISOM Public Information",
+     "liz": "gemeinfrei",
+     "a": 0
+    },
+    "p": [
+     [
+      1166.9,
+      478.1
+     ],
+     [
+      1166.9,
+      490.7
+     ],
+     [
+      1166.9,
+      494.9
+     ],
+     [
+      1167.6,
+      506.8
+     ],
+     [
+      1168.3,
+      478.1
+     ],
+     [
+      1168.3,
+      499.8
+     ],
+     [
+      1169.7,
+      479.5
+     ],
+     [
+      1169.7,
+      506.1
+     ],
+     [
+      1170.4,
+      481.6
+     ],
+     [
+      1170.4,
+      496.3
+     ],
+     [
+      1171.1,
+      469
+     ],
+     [
+      1171.1,
+      481.6
+     ],
+     [
+      1171.1,
+      494.9
+     ],
+     [
+      1171.1,
+      507.5
+     ],
+     [
+      1171.8,
+      476
+     ],
+     [
+      1172.5,
+      480.2
+     ],
+     [
+      1172.5,
+      494.2
+     ],
+     [
+      1172.5,
+      498.4
+     ],
+     [
+      1173.2,
+      473.2
+     ],
+     [
+      1173.2,
+      495.6
+     ],
+     [
+      1173.9,
+      473.9
+     ],
+     [
+      1173.9,
+      480.9
+     ],
+     [
+      1175.3,
+      469.7
+     ],
+     [
+      1175.3,
+      471.1
+     ],
+     [
+      1175.3,
+      501.2
+     ],
+     [
+      1176,
+      469.7
+     ],
+     [
+      1176,
+      471.8
+     ],
+     [
+      1176.7,
+      494.2
+     ],
+     [
+      1176.7,
+      497.7
+     ],
+     [
+      1177.4,
+      476.7
+     ],
+     [
+      1177.4,
+      480.2
+     ],
+     [
+      1178.8,
+      473.9
+     ],
+     [
+      1180.2,
+      473.2
+     ],
+     [
+      1180.2,
+      474.6
+     ],
+     [
+      1180.2,
+      476
+     ],
+     [
+      1180.9,
+      462
+     ],
+     [
+      1181.6,
+      467.6
+     ],
+     [
+      1181.6,
+      471.8
+     ],
+     [
+      1181.6,
+      474.6
+     ],
+     [
+      1182.3,
+      467.6
+     ],
+     [
+      1183,
+      468.3
+     ],
+     [
+      1184.4,
+      466.9
+     ],
+     [
+      1185.8,
+      478.1
+     ],
+     [
+      1185.8,
+      484.4
+     ],
+     [
+      1186.5,
+      485.1
+     ],
+     [
+      1187.2,
+      473.9
+     ],
+     [
+      1187.2,
+      478.1
+     ],
+     [
+      1187.2,
+      485.1
+     ],
+     [
+      1187.2,
+      485.8
+     ],
+     [
+      1187.9,
+      478.1
+     ],
+     [
+      1188.6,
+      483
+     ],
+     [
+      1189.3,
+      482.3
+     ],
+     [
+      1189.3,
+      483
+     ],
+     [
+      1190,
+      461.3
+     ],
+     [
+      1190,
+      462.7
+     ],
+     [
+      1190,
+      482.3
+     ],
+     [
+      1190,
+      483
+     ],
+     [
+      1190.7,
+      480.9
+     ],
+     [
+      1190.7,
+      483
+     ],
+     [
+      1191.4,
+      476.7
+     ],
+     [
+      1191.4,
+      477.4
+     ],
+     [
+      1192.1,
+      469.7
+     ],
+     [
+      1194.2,
+      476
+     ],
+     [
+      1194.9,
+      463.4
+     ],
+     [
+      1194.9,
+      466.9
+     ],
+     [
+      1195.6,
+      436.8
+     ],
+     [
+      1195.6,
+      464.8
+     ],
+     [
+      1196.3,
+      457.1
+     ],
+     [
+      1197,
+      462
+     ],
+     [
+      1197.7,
+      455.7
+     ],
+     [
+      1197.7,
+      463.4
+     ],
+     [
+      1199.8,
+      428.4
+     ],
+     [
+      1199.8,
+      445.2
+     ],
+     [
+      1199.8,
+      460.6
+     ],
+     [
+      1199.8,
+      470.4
+     ],
+     [
+      1201.2,
+      434.7
+     ],
+     [
+      1201.9,
+      447.3
+     ],
+     [
+      1207.5,
+      435.4
+     ],
+     [
+      1208.9,
+      425.6
+     ],
+     [
+      1210.3,
+      414.4
+     ],
+     [
+      1210.3,
+      416.5
+     ],
+     [
+      1210.3,
+      427
+     ],
+     [
+      1211.7,
+      417.2
+     ],
+     [
+      1213.1,
+      421.4
+     ],
+     [
+      1218.7,
+      408.8
+     ],
+     [
+      1221.5,
+      410.2
+     ]
+    ]
+   },
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/2/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/2/satz"
+    },
+    "q": [
+     "Al Jazeera",
+     "Dawan Africa"
+    ],
+    "f": {
+     "d": "somalia/2/0",
+     "cap": "Somalia, Mai 2021: Soldat der Armee mit einer Panzerfaust im Einsatz gegen al-Schabab.",
+     "von": "Somali Armed Forces official Twitter",
+     "liz": "gemeinfrei",
+     "a": 1
+    },
+    "p": [
+     [
+      1166.9,
+      478.1
+     ],
+     [
+      1166.9,
+      485.8
+     ],
+     [
+      1166.9,
+      494.9
+     ],
+     [
+      1168.3,
+      499.8
+     ],
+     [
+      1169.7,
+      506.1
+     ],
+     [
+      1169.7,
+      508.2
+     ],
+     [
+      1170.4,
+      496.3
+     ],
+     [
+      1171.1,
+      469
+     ],
+     [
+      1171.8,
+      491.4
+     ],
+     [
+      1171.8,
+      503.3
+     ],
+     [
+      1172.5,
+      485.8
+     ],
+     [
+      1172.5,
+      492.8
+     ],
+     [
+      1172.5,
+      494.2
+     ],
+     [
+      1172.5,
+      498.4
+     ],
+     [
+      1173.2,
+      495.6
+     ],
+     [
+      1173.2,
+      496.3
+     ],
+     [
+      1173.2,
+      497
+     ],
+     [
+      1173.2,
+      499.8
+     ],
+     [
+      1173.2,
+      504.7
+     ],
+     [
+      1173.9,
+      480.9
+     ],
+     [
+      1173.9,
+      497.7
+     ],
+     [
+      1174.6,
+      485.8
+     ],
+     [
+      1175.3,
+      469.7
+     ],
+     [
+      1175.3,
+      479.5
+     ],
+     [
+      1175.3,
+      490
+     ],
+     [
+      1175.3,
+      499.8
+     ],
+     [
+      1175.3,
+      501.2
+     ],
+     [
+      1176,
+      490.7
+     ],
+     [
+      1176,
+      498.4
+     ],
+     [
+      1176,
+      499.1
+     ],
+     [
+      1176.7,
+      489.3
+     ],
+     [
+      1176.7,
+      494.2
+     ],
+     [
+      1176.7,
+      497
+     ],
+     [
+      1176.7,
+      497.7
+     ],
+     [
+      1177.4,
+      476.7
+     ],
+     [
+      1177.4,
+      480.2
+     ],
+     [
+      1177.4,
+      487.2
+     ],
+     [
+      1178.8,
+      467.6
+     ],
+     [
+      1178.8,
+      469.7
+     ],
+     [
+      1178.8,
+      473.9
+     ],
+     [
+      1178.8,
+      493.5
+     ],
+     [
+      1179.5,
+      473.9
+     ],
+     [
+      1180.2,
+      466.2
+     ],
+     [
+      1180.2,
+      473.2
+     ],
+     [
+      1180.2,
+      474.6
+     ],
+     [
+      1180.2,
+      476
+     ],
+     [
+      1180.2,
+      492.1
+     ],
+     [
+      1180.9,
+      462
+     ],
+     [
+      1180.9,
+      466.9
+     ],
+     [
+      1180.9,
+      475.3
+     ],
+     [
+      1180.9,
+      480.2
+     ],
+     [
+      1180.9,
+      482.3
+     ],
+     [
+      1181.6,
+      468.3
+     ],
+     [
+      1181.6,
+      474.6
+     ],
+     [
+      1181.6,
+      475.3
+     ],
+     [
+      1181.6,
+      488.6
+     ],
+     [
+      1181.6,
+      489.3
+     ],
+     [
+      1181.6,
+      490
+     ],
+     [
+      1182.3,
+      465.5
+     ],
+     [
+      1182.3,
+      467.6
+     ],
+     [
+      1182.3,
+      475.3
+     ],
+     [
+      1182.3,
+      488.6
+     ],
+     [
+      1183,
+      469
+     ],
+     [
+      1183.7,
+      477.4
+     ],
+     [
+      1183.7,
+      482.3
+     ],
+     [
+      1183.7,
+      490
+     ],
+     [
+      1184.4,
+      478.1
+     ],
+     [
+      1185.1,
+      486.5
+     ],
+     [
+      1185.8,
+      478.1
+     ],
+     [
+      1185.8,
+      484.4
+     ],
+     [
+      1186.5,
+      478.1
+     ],
+     [
+      1186.5,
+      482.3
+     ],
+     [
+      1186.5,
+      485.1
+     ],
+     [
+      1186.5,
+      485.8
+     ],
+     [
+      1187.2,
+      478.1
+     ],
+     [
+      1187.2,
+      484.4
+     ],
+     [
+      1187.2,
+      485.1
+     ],
+     [
+      1187.2,
+      485.8
+     ],
+     [
+      1187.9,
+      478.1
+     ],
+     [
+      1187.9,
+      483
+     ],
+     [
+      1187.9,
+      483.7
+     ],
+     [
+      1187.9,
+      484.4
+     ],
+     [
+      1188.6,
+      478.1
+     ],
+     [
+      1188.6,
+      480.2
+     ],
+     [
+      1188.6,
+      482.3
+     ],
+     [
+      1188.6,
+      483
+     ],
+     [
+      1188.6,
+      483.7
+     ],
+     [
+      1188.6,
+      485.1
+     ],
+     [
+      1189.3,
+      469
+     ],
+     [
+      1189.3,
+      481.6
+     ],
+     [
+      1189.3,
+      482.3
+     ],
+     [
+      1189.3,
+      483
+     ],
+     [
+      1189.3,
+      484.4
+     ],
+     [
+      1190,
+      462.7
+     ],
+     [
+      1190,
+      464.1
+     ],
+     [
+      1190,
+      467.6
+     ],
+     [
+      1190,
+      469.7
+     ],
+     [
+      1190,
+      475.3
+     ],
+     [
+      1190,
+      480.9
+     ],
+     [
+      1190,
+      481.6
+     ],
+     [
+      1190,
+      482.3
+     ],
+     [
+      1190,
+      483
+     ],
+     [
+      1190.7,
+      465.5
+     ],
+     [
+      1190.7,
+      472.5
+     ],
+     [
+      1190.7,
+      477.4
+     ],
+     [
+      1190.7,
+      478.8
+     ],
+     [
+      1190.7,
+      480.9
+     ],
+     [
+      1190.7,
+      483
+     ],
+     [
+      1191.4,
+      461.3
+     ],
+     [
+      1191.4,
+      467.6
+     ],
+     [
+      1191.4,
+      468.3
+     ],
+     [
+      1191.4,
+      469
+     ],
+     [
+      1191.4,
+      475.3
+     ],
+     [
+      1191.4,
+      477.4
+     ],
+     [
+      1191.4,
+      478.8
+     ],
+     [
+      1191.4,
+      479.5
+     ],
+     [
+      1191.4,
+      480.9
+     ],
+     [
+      1192.1,
+      466.2
+     ],
+     [
+      1192.1,
+      466.9
+     ],
+     [
+      1192.1,
+      467.6
+     ]
+    ]
+   },
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/3/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/3/satz"
+    },
+    "q": [
+     "FSNAU"
+    ],
+    "f": null,
+    "p": [
+     [
+      1166.9,
+      478.1
+     ],
+     [
+      1166.9,
+      494.9
+     ],
+     [
+      1169.7,
+      506.1
+     ],
+     [
+      1169.7,
+      508.2
+     ],
+     [
+      1171.8,
+      491.4
+     ],
+     [
+      1171.8,
+      503.3
+     ],
+     [
+      1172.5,
+      485.8
+     ],
+     [
+      1172.5,
+      492.8
+     ],
+     [
+      1172.5,
+      494.2
+     ],
+     [
+      1172.5,
+      498.4
+     ],
+     [
+      1173.2,
+      504.7
+     ],
+     [
+      1173.9,
+      480.9
+     ],
+     [
+      1174.6,
+      485.8
+     ],
+     [
+      1175.3,
+      479.5
+     ],
+     [
+      1175.3,
+      490
+     ],
+     [
+      1175.3,
+      499.8
+     ],
+     [
+      1175.3,
+      501.2
+     ],
+     [
+      1176,
+      490.7
+     ],
+     [
+      1176,
+      498.4
+     ],
+     [
+      1176.7,
+      494.2
+     ],
+     [
+      1176.7,
+      497
+     ],
+     [
+      1176.7,
+      497.7
+     ],
+     [
+      1177.4,
+      480.2
+     ],
+     [
+      1177.4,
+      487.2
+     ],
+     [
+      1178.8,
+      469.7
+     ],
+     [
+      1178.8,
+      493.5
+     ],
+     [
+      1180.2,
+      473.2
+     ],
+     [
+      1180.2,
+      476
+     ],
+     [
+      1180.2,
+      492.1
+     ],
+     [
+      1180.9,
+      475.3
+     ],
+     [
+      1180.9,
+      480.2
+     ],
+     [
+      1180.9,
+      482.3
+     ],
+     [
+      1181.6,
+      474.6
+     ],
+     [
+      1181.6,
+      475.3
+     ],
+     [
+      1181.6,
+      488.6
+     ],
+     [
+      1181.6,
+      489.3
+     ],
+     [
+      1181.6,
+      490
+     ],
+     [
+      1182.3,
+      467.6
+     ],
+     [
+      1182.3,
+      475.3
+     ],
+     [
+      1182.3,
+      488.6
+     ],
+     [
+      1183.7,
+      477.4
+     ],
+     [
+      1183.7,
+      490
+     ],
+     [
+      1184.4,
+      478.1
+     ],
+     [
+      1185.1,
+      486.5
+     ],
+     [
+      1185.8,
+      478.1
+     ],
+     [
+      1185.8,
+      484.4
+     ],
+     [
+      1186.5,
+      478.1
+     ],
+     [
+      1186.5,
+      482.3
+     ],
+     [
+      1186.5,
+      485.1
+     ],
+     [
+      1186.5,
+      485.8
+     ],
+     [
+      1187.2,
+      478.1
+     ],
+     [
+      1187.2,
+      484.4
+     ],
+     [
+      1187.2,
+      485.1
+     ],
+     [
+      1187.9,
+      478.1
+     ],
+     [
+      1187.9,
+      483.7
+     ],
+     [
+      1187.9,
+      484.4
+     ],
+     [
+      1188.6,
+      478.1
+     ],
+     [
+      1188.6,
+      480.2
+     ],
+     [
+      1188.6,
+      482.3
+     ],
+     [
+      1188.6,
+      483
+     ],
+     [
+      1188.6,
+      483.7
+     ],
+     [
+      1189.3,
+      482.3
+     ],
+     [
+      1189.3,
+      483
+     ],
+     [
+      1190,
+      462.7
+     ],
+     [
+      1190,
+      467.6
+     ],
+     [
+      1190,
+      469.7
+     ],
+     [
+      1190,
+      475.3
+     ],
+     [
+      1190,
+      480.9
+     ],
+     [
+      1190,
+      481.6
+     ],
+     [
+      1190,
+      483
+     ],
+     [
+      1190.7,
+      465.5
+     ],
+     [
+      1190.7,
+      472.5
+     ],
+     [
+      1190.7,
+      477.4
+     ],
+     [
+      1190.7,
+      480.9
+     ],
+     [
+      1190.7,
+      483
+     ],
+     [
+      1191.4,
+      461.3
+     ],
+     [
+      1191.4,
+      468.3
+     ],
+     [
+      1191.4,
+      477.4
+     ],
+     [
+      1191.4,
+      478.8
+     ],
+     [
+      1191.4,
+      480.9
+     ],
+     [
+      1192.1,
+      468.3
+     ],
+     [
+      1192.1,
+      477.4
+     ],
+     [
+      1192.8,
+      463.4
+     ],
+     [
+      1192.8,
+      467.6
+     ],
+     [
+      1192.8,
+      475.3
+     ],
+     [
+      1192.8,
+      478.1
+     ],
+     [
+      1192.8,
+      480.9
+     ],
+     [
+      1193.5,
+      467.6
+     ],
+     [
+      1193.5,
+      475.3
+     ],
+     [
+      1193.5,
+      476.7
+     ],
+     [
+      1193.5,
+      477.4
+     ],
+     [
+      1193.5,
+      479.5
+     ],
+     [
+      1193.5,
+      480.9
+     ],
+     [
+      1194.2,
+      464.8
+     ],
+     [
+      1194.2,
+      471.8
+     ],
+     [
+      1194.2,
+      476
+     ],
+     [
+      1194.2,
+      476.7
+     ],
+     [
+      1194.2,
+      478.1
+     ],
+     [
+      1194.9,
+      457.8
+     ],
+     [
+      1194.9,
+      465.5
+     ],
+     [
+      1194.9,
+      467.6
+     ],
+     [
+      1194.9,
+      470.4
+     ],
+     [
+      1195.6,
+      469.7
+     ],
+     [
+      1195.6,
+      473.2
+     ],
+     [
+      1195.6,
+      476
+     ],
+     [
+      1195.6,
+      476.7
+     ],
+     [
+      1196.3,
+      477.4
+     ],
+     [
+      1197,
+      474.6
+     ],
+     [
+      1197.7,
+      473.2
+     ],
+     [
+      1197.7,
+      474.6
+     ],
+     [
+      1198.4,
+      470.4
+     ],
+     [
+      1199.8,
+      433.3
+     ],
+     [
+      1199.8,
+      473.2
+     ],
+     [
+      1201.9,
+      447.3
+     ],
+     [
+      1203.3,
+      462
+     ],
+     [
+      1204.7,
+      445.9
+     ],
+     [
+      1204.7,
+      463.4
+     ],
+     [
+      1205.4,
+      460.6
+     ],
+     [
+      1205.4,
+      462
+     ],
+     [
+      1208.9,
+      416.5
+     ]
+    ]
+   },
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/4/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/4/satz"
+    },
+    "q": [
+     "Al Jazeera",
+     "Asylagentur der Europäischen Union"
+    ],
+    "f": {
+     "d": "somalia/4/0",
+     "cap": "Baidoa, 10. Oktober 2013: Frauen und Kinder warten vor einer Klinik der Afrikanischen Union.",
+     "von": "AMISOM Public Information",
+     "liz": "gemeinfrei",
+     "a": 1
+    },
+    "p": [
+     [
+      1166.9,
+      478.1
+     ],
+     [
+      1166.9,
+      494.9
+     ],
+     [
+      1169.7,
+      506.1
+     ],
+     [
+      1169.7,
+      508.2
+     ],
+     [
+      1171.8,
+      491.4
+     ],
+     [
+      1171.8,
+      503.3
+     ],
+     [
+      1172.5,
+      485.8
+     ],
+     [
+      1172.5,
+      492.8
+     ],
+     [
+      1172.5,
+      494.2
+     ],
+     [
+      1172.5,
+      498.4
+     ],
+     [
+      1173.2,
+      504.7
+     ],
+     [
+      1173.9,
+      480.9
+     ],
+     [
+      1174.6,
+      485.8
+     ],
+     [
+      1175.3,
+      479.5
+     ],
+     [
+      1175.3,
+      490
+     ],
+     [
+      1175.3,
+      499.8
+     ],
+     [
+      1175.3,
+      501.2
+     ],
+     [
+      1176,
+      490.7
+     ],
+     [
+      1176,
+      498.4
+     ],
+     [
+      1176.7,
+      494.2
+     ],
+     [
+      1176.7,
+      497
+     ],
+     [
+      1176.7,
+      497.7
+     ],
+     [
+      1177.4,
+      480.2
+     ],
+     [
+      1177.4,
+      487.2
+     ],
+     [
+      1178.8,
+      469.7
+     ],
+     [
+      1178.8,
+      493.5
+     ],
+     [
+      1180.2,
+      473.2
+     ],
+     [
+      1180.2,
+      476
+     ],
+     [
+      1180.2,
+      492.1
+     ],
+     [
+      1180.9,
+      475.3
+     ],
+     [
+      1180.9,
+      480.2
+     ],
+     [
+      1180.9,
+      482.3
+     ],
+     [
+      1181.6,
+      474.6
+     ],
+     [
+      1181.6,
+      475.3
+     ],
+     [
+      1181.6,
+      488.6
+     ],
+     [
+      1181.6,
+      489.3
+     ],
+     [
+      1181.6,
+      490
+     ],
+     [
+      1182.3,
+      467.6
+     ],
+     [
+      1182.3,
+      475.3
+     ],
+     [
+      1182.3,
+      488.6
+     ],
+     [
+      1183.7,
+      477.4
+     ],
+     [
+      1183.7,
+      490
+     ],
+     [
+      1184.4,
+      478.1
+     ],
+     [
+      1185.1,
+      486.5
+     ],
+     [
+      1185.8,
+      478.1
+     ],
+     [
+      1185.8,
+      484.4
+     ],
+     [
+      1186.5,
+      478.1
+     ],
+     [
+      1186.5,
+      482.3
+     ],
+     [
+      1186.5,
+      485.1
+     ],
+     [
+      1186.5,
+      485.8
+     ],
+     [
+      1187.2,
+      478.1
+     ],
+     [
+      1187.2,
+      484.4
+     ],
+     [
+      1187.2,
+      485.1
+     ],
+     [
+      1187.9,
+      478.1
+     ],
+     [
+      1187.9,
+      483.7
+     ],
+     [
+      1187.9,
+      484.4
+     ],
+     [
+      1188.6,
+      478.1
+     ],
+     [
+      1188.6,
+      480.2
+     ],
+     [
+      1188.6,
+      482.3
+     ],
+     [
+      1188.6,
+      483
+     ],
+     [
+      1188.6,
+      483.7
+     ],
+     [
+      1189.3,
+      482.3
+     ],
+     [
+      1189.3,
+      483
+     ],
+     [
+      1190,
+      462.7
+     ],
+     [
+      1190,
+      467.6
+     ],
+     [
+      1190,
+      469.7
+     ],
+     [
+      1190,
+      475.3
+     ],
+     [
+      1190,
+      480.9
+     ],
+     [
+      1190,
+      481.6
+     ],
+     [
+      1190,
+      483
+     ],
+     [
+      1190.7,
+      465.5
+     ],
+     [
+      1190.7,
+      472.5
+     ],
+     [
+      1190.7,
+      477.4
+     ],
+     [
+      1190.7,
+      480.9
+     ],
+     [
+      1190.7,
+      483
+     ],
+     [
+      1191.4,
+      461.3
+     ],
+     [
+      1191.4,
+      468.3
+     ],
+     [
+      1191.4,
+      477.4
+     ],
+     [
+      1191.4,
+      478.8
+     ],
+     [
+      1191.4,
+      480.9
+     ],
+     [
+      1192.1,
+      468.3
+     ],
+     [
+      1192.1,
+      477.4
+     ],
+     [
+      1192.8,
+      463.4
+     ],
+     [
+      1192.8,
+      467.6
+     ],
+     [
+      1192.8,
+      475.3
+     ],
+     [
+      1192.8,
+      478.1
+     ],
+     [
+      1192.8,
+      480.9
+     ],
+     [
+      1193.5,
+      467.6
+     ],
+     [
+      1193.5,
+      475.3
+     ],
+     [
+      1193.5,
+      476.7
+     ],
+     [
+      1193.5,
+      477.4
+     ],
+     [
+      1193.5,
+      479.5
+     ],
+     [
+      1193.5,
+      480.9
+     ],
+     [
+      1194.2,
+      464.8
+     ],
+     [
+      1194.2,
+      471.8
+     ],
+     [
+      1194.2,
+      476
+     ],
+     [
+      1194.2,
+      476.7
+     ],
+     [
+      1194.2,
+      478.1
+     ],
+     [
+      1194.9,
+      457.8
+     ],
+     [
+      1194.9,
+      465.5
+     ],
+     [
+      1194.9,
+      467.6
+     ],
+     [
+      1194.9,
+      470.4
+     ],
+     [
+      1195.6,
+      469.7
+     ],
+     [
+      1195.6,
+      473.2
+     ],
+     [
+      1195.6,
+      476
+     ],
+     [
+      1195.6,
+      476.7
+     ],
+     [
+      1196.3,
+      477.4
+     ],
+     [
+      1197,
+      474.6
+     ],
+     [
+      1197.7,
+      473.2
+     ],
+     [
+      1197.7,
+      474.6
+     ],
+     [
+      1198.4,
+      470.4
+     ],
+     [
+      1199.8,
+      433.3
+     ],
+     [
+      1199.8,
+      473.2
+     ],
+     [
+      1201.9,
+      447.3
+     ],
+     [
+      1203.3,
+      462
+     ],
+     [
+      1204.7,
+      445.9
+     ],
+     [
+      1204.7,
+      463.4
+     ],
+     [
+      1205.4,
+      460.6
+     ],
+     [
+      1205.4,
+      462
+     ],
+     [
+      1208.9,
+      416.5
+     ]
+    ]
+   },
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/5/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/5/satz"
+    },
+    "q": [
+     "Horseed Media",
+     "Al Jazeera",
+     "UN-Flüchtlingshilfswerk Somalia"
+    ],
+    "f": null,
+    "p": [
+     [
+      1166.9,
+      478.1
+     ],
+     [
+      1166.9,
+      494.9
+     ],
+     [
+      1169.7,
+      506.1
+     ],
+     [
+      1169.7,
+      508.2
+     ],
+     [
+      1171.8,
+      491.4
+     ],
+     [
+      1171.8,
+      503.3
+     ],
+     [
+      1172.5,
+      485.8
+     ],
+     [
+      1172.5,
+      492.8
+     ],
+     [
+      1172.5,
+      494.2
+     ],
+     [
+      1172.5,
+      498.4
+     ],
+     [
+      1173.2,
+      504.7
+     ],
+     [
+      1173.9,
+      480.9
+     ],
+     [
+      1174.6,
+      485.8
+     ],
+     [
+      1175.3,
+      479.5
+     ],
+     [
+      1175.3,
+      490
+     ],
+     [
+      1175.3,
+      499.8
+     ],
+     [
+      1175.3,
+      501.2
+     ],
+     [
+      1176,
+      490.7
+     ],
+     [
+      1176,
+      498.4
+     ],
+     [
+      1176.7,
+      494.2
+     ],
+     [
+      1176.7,
+      497
+     ],
+     [
+      1176.7,
+      497.7
+     ],
+     [
+      1177.4,
+      480.2
+     ],
+     [
+      1177.4,
+      487.2
+     ],
+     [
+      1178.8,
+      469.7
+     ],
+     [
+      1178.8,
+      493.5
+     ],
+     [
+      1180.2,
+      473.2
+     ],
+     [
+      1180.2,
+      476
+     ],
+     [
+      1180.2,
+      492.1
+     ],
+     [
+      1180.9,
+      475.3
+     ],
+     [
+      1180.9,
+      480.2
+     ],
+     [
+      1180.9,
+      482.3
+     ],
+     [
+      1181.6,
+      474.6
+     ],
+     [
+      1181.6,
+      475.3
+     ],
+     [
+      1181.6,
+      488.6
+     ],
+     [
+      1181.6,
+      489.3
+     ],
+     [
+      1181.6,
+      490
+     ],
+     [
+      1182.3,
+      467.6
+     ],
+     [
+      1182.3,
+      475.3
+     ],
+     [
+      1182.3,
+      488.6
+     ],
+     [
+      1183.7,
+      477.4
+     ],
+     [
+      1183.7,
+      490
+     ],
+     [
+      1184.4,
+      478.1
+     ],
+     [
+      1185.1,
+      486.5
+     ],
+     [
+      1185.8,
+      478.1
+     ],
+     [
+      1185.8,
+      484.4
+     ],
+     [
+      1186.5,
+      478.1
+     ],
+     [
+      1186.5,
+      482.3
+     ],
+     [
+      1186.5,
+      485.1
+     ],
+     [
+      1186.5,
+      485.8
+     ],
+     [
+      1187.2,
+      478.1
+     ],
+     [
+      1187.2,
+      484.4
+     ],
+     [
+      1187.2,
+      485.1
+     ],
+     [
+      1187.9,
+      478.1
+     ],
+     [
+      1187.9,
+      483.7
+     ],
+     [
+      1187.9,
+      484.4
+     ],
+     [
+      1188.6,
+      478.1
+     ],
+     [
+      1188.6,
+      480.2
+     ],
+     [
+      1188.6,
+      482.3
+     ],
+     [
+      1188.6,
+      483
+     ],
+     [
+      1188.6,
+      483.7
+     ],
+     [
+      1189.3,
+      482.3
+     ],
+     [
+      1189.3,
+      483
+     ],
+     [
+      1190,
+      462.7
+     ],
+     [
+      1190,
+      467.6
+     ],
+     [
+      1190,
+      469.7
+     ],
+     [
+      1190,
+      475.3
+     ],
+     [
+      1190,
+      480.9
+     ],
+     [
+      1190,
+      481.6
+     ],
+     [
+      1190,
+      483
+     ],
+     [
+      1190.7,
+      465.5
+     ],
+     [
+      1190.7,
+      472.5
+     ],
+     [
+      1190.7,
+      477.4
+     ],
+     [
+      1190.7,
+      480.9
+     ],
+     [
+      1190.7,
+      483
+     ],
+     [
+      1191.4,
+      461.3
+     ],
+     [
+      1191.4,
+      468.3
+     ],
+     [
+      1191.4,
+      477.4
+     ],
+     [
+      1191.4,
+      478.8
+     ],
+     [
+      1191.4,
+      480.9
+     ],
+     [
+      1192.1,
+      468.3
+     ],
+     [
+      1192.1,
+      477.4
+     ],
+     [
+      1192.8,
+      463.4
+     ],
+     [
+      1192.8,
+      467.6
+     ],
+     [
+      1192.8,
+      475.3
+     ],
+     [
+      1192.8,
+      478.1
+     ],
+     [
+      1192.8,
+      480.9
+     ],
+     [
+      1193.5,
+      467.6
+     ],
+     [
+      1193.5,
+      475.3
+     ],
+     [
+      1193.5,
+      476.7
+     ],
+     [
+      1193.5,
+      477.4
+     ],
+     [
+      1193.5,
+      479.5
+     ],
+     [
+      1193.5,
+      480.9
+     ],
+     [
+      1194.2,
+      464.8
+     ],
+     [
+      1194.2,
+      471.8
+     ],
+     [
+      1194.2,
+      476
+     ],
+     [
+      1194.2,
+      476.7
+     ],
+     [
+      1194.2,
+      478.1
+     ],
+     [
+      1194.9,
+      457.8
+     ],
+     [
+      1194.9,
+      465.5
+     ],
+     [
+      1194.9,
+      467.6
+     ],
+     [
+      1194.9,
+      470.4
+     ],
+     [
+      1195.6,
+      469.7
+     ],
+     [
+      1195.6,
+      473.2
+     ],
+     [
+      1195.6,
+      476
+     ],
+     [
+      1195.6,
+      476.7
+     ],
+     [
+      1196.3,
+      477.4
+     ],
+     [
+      1197,
+      474.6
+     ],
+     [
+      1197.7,
+      473.2
+     ],
+     [
+      1197.7,
+      474.6
+     ],
+     [
+      1198.4,
+      470.4
+     ],
+     [
+      1199.8,
+      433.3
+     ],
+     [
+      1199.8,
+      473.2
+     ],
+     [
+      1201.9,
+      447.3
+     ],
+     [
+      1203.3,
+      462
+     ],
+     [
+      1204.7,
+      445.9
+     ],
+     [
+      1204.7,
+      463.4
+     ],
+     [
+      1205.4,
+      460.6
+     ],
+     [
+      1205.4,
+      462
+     ],
+     [
+      1208.9,
+      416.5
+     ]
+    ]
+   },
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/6/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/6/satz"
+    },
+    "q": [
+     "AFP"
+    ],
+    "f": null,
+    "p": [
+     [
+      1166.9,
+      478.1
+     ],
+     [
+      1166.9,
+      494.9
+     ],
+     [
+      1169.7,
+      506.1
+     ],
+     [
+      1169.7,
+      508.2
+     ],
+     [
+      1171.8,
+      491.4
+     ],
+     [
+      1171.8,
+      503.3
+     ],
+     [
+      1172.5,
+      485.8
+     ],
+     [
+      1172.5,
+      492.8
+     ],
+     [
+      1172.5,
+      494.2
+     ],
+     [
+      1172.5,
+      498.4
+     ],
+     [
+      1173.2,
+      504.7
+     ],
+     [
+      1173.9,
+      480.9
+     ],
+     [
+      1174.6,
+      485.8
+     ],
+     [
+      1175.3,
+      479.5
+     ],
+     [
+      1175.3,
+      490
+     ],
+     [
+      1175.3,
+      499.8
+     ],
+     [
+      1175.3,
+      501.2
+     ],
+     [
+      1176,
+      490.7
+     ],
+     [
+      1176,
+      498.4
+     ],
+     [
+      1176.7,
+      494.2
+     ],
+     [
+      1176.7,
+      497
+     ],
+     [
+      1176.7,
+      497.7
+     ],
+     [
+      1177.4,
+      480.2
+     ],
+     [
+      1177.4,
+      487.2
+     ],
+     [
+      1178.8,
+      469.7
+     ],
+     [
+      1178.8,
+      493.5
+     ],
+     [
+      1180.2,
+      473.2
+     ],
+     [
+      1180.2,
+      476
+     ],
+     [
+      1180.2,
+      492.1
+     ],
+     [
+      1180.9,
+      475.3
+     ],
+     [
+      1180.9,
+      480.2
+     ],
+     [
+      1180.9,
+      482.3
+     ],
+     [
+      1181.6,
+      474.6
+     ],
+     [
+      1181.6,
+      475.3
+     ],
+     [
+      1181.6,
+      488.6
+     ],
+     [
+      1181.6,
+      489.3
+     ],
+     [
+      1181.6,
+      490
+     ],
+     [
+      1182.3,
+      467.6
+     ],
+     [
+      1182.3,
+      475.3
+     ],
+     [
+      1182.3,
+      488.6
+     ],
+     [
+      1183.7,
+      477.4
+     ],
+     [
+      1183.7,
+      490
+     ],
+     [
+      1184.4,
+      478.1
+     ],
+     [
+      1185.1,
+      486.5
+     ],
+     [
+      1185.8,
+      478.1
+     ],
+     [
+      1185.8,
+      484.4
+     ],
+     [
+      1186.5,
+      478.1
+     ],
+     [
+      1186.5,
+      482.3
+     ],
+     [
+      1186.5,
+      485.1
+     ],
+     [
+      1186.5,
+      485.8
+     ],
+     [
+      1187.2,
+      478.1
+     ],
+     [
+      1187.2,
+      484.4
+     ],
+     [
+      1187.2,
+      485.1
+     ],
+     [
+      1187.9,
+      478.1
+     ],
+     [
+      1187.9,
+      483.7
+     ],
+     [
+      1187.9,
+      484.4
+     ],
+     [
+      1188.6,
+      478.1
+     ],
+     [
+      1188.6,
+      480.2
+     ],
+     [
+      1188.6,
+      482.3
+     ],
+     [
+      1188.6,
+      483
+     ],
+     [
+      1188.6,
+      483.7
+     ],
+     [
+      1189.3,
+      482.3
+     ],
+     [
+      1189.3,
+      483
+     ],
+     [
+      1190,
+      462.7
+     ],
+     [
+      1190,
+      467.6
+     ],
+     [
+      1190,
+      469.7
+     ],
+     [
+      1190,
+      475.3
+     ],
+     [
+      1190,
+      480.9
+     ],
+     [
+      1190,
+      481.6
+     ],
+     [
+      1190,
+      483
+     ],
+     [
+      1190.7,
+      465.5
+     ],
+     [
+      1190.7,
+      472.5
+     ],
+     [
+      1190.7,
+      477.4
+     ],
+     [
+      1190.7,
+      480.9
+     ],
+     [
+      1190.7,
+      483
+     ],
+     [
+      1191.4,
+      461.3
+     ],
+     [
+      1191.4,
+      468.3
+     ],
+     [
+      1191.4,
+      477.4
+     ],
+     [
+      1191.4,
+      478.8
+     ],
+     [
+      1191.4,
+      480.9
+     ],
+     [
+      1192.1,
+      468.3
+     ],
+     [
+      1192.1,
+      477.4
+     ],
+     [
+      1192.8,
+      463.4
+     ],
+     [
+      1192.8,
+      467.6
+     ],
+     [
+      1192.8,
+      475.3
+     ],
+     [
+      1192.8,
+      478.1
+     ],
+     [
+      1192.8,
+      480.9
+     ],
+     [
+      1193.5,
+      467.6
+     ],
+     [
+      1193.5,
+      475.3
+     ],
+     [
+      1193.5,
+      476.7
+     ],
+     [
+      1193.5,
+      477.4
+     ],
+     [
+      1193.5,
+      479.5
+     ],
+     [
+      1193.5,
+      480.9
+     ],
+     [
+      1194.2,
+      464.8
+     ],
+     [
+      1194.2,
+      471.8
+     ],
+     [
+      1194.2,
+      476
+     ],
+     [
+      1194.2,
+      476.7
+     ],
+     [
+      1194.2,
+      478.1
+     ],
+     [
+      1194.9,
+      457.8
+     ],
+     [
+      1194.9,
+      465.5
+     ],
+     [
+      1194.9,
+      467.6
+     ],
+     [
+      1194.9,
+      470.4
+     ],
+     [
+      1195.6,
+      469.7
+     ],
+     [
+      1195.6,
+      473.2
+     ],
+     [
+      1195.6,
+      476
+     ],
+     [
+      1195.6,
+      476.7
+     ],
+     [
+      1196.3,
+      477.4
+     ],
+     [
+      1197,
+      474.6
+     ],
+     [
+      1197.7,
+      473.2
+     ],
+     [
+      1197.7,
+      474.6
+     ],
+     [
+      1198.4,
+      470.4
+     ],
+     [
+      1199.8,
+      433.3
+     ],
+     [
+      1199.8,
+      473.2
+     ],
+     [
+      1201.9,
+      447.3
+     ],
+     [
+      1203.3,
+      462
+     ],
+     [
+      1204.7,
+      445.9
+     ],
+     [
+      1204.7,
+      463.4
+     ],
+     [
+      1205.4,
+      460.6
+     ],
+     [
+      1205.4,
+      462
+     ],
+     [
+      1208.9,
+      416.5
+     ]
+    ]
+   }
+  ],
+  "tote": [
+   {
+    "k": "Zivilisten",
+    "t": {
+     "$": "/text/eckdaten/zivil/text"
+    },
+    "h": ""
+   },
+   {
+    "k": "Soldaten und Kämpfer",
+    "t": {
+     "$": "/text/eckdaten/soldaten/text"
+    },
+    "h": ""
+   },
+   {
+    "k": "Nicht zuzuordnen",
+    "t": {
+     "$": "/text/eckdaten/unklar/text"
+    },
+    "h": ""
+   }
+  ],
+  "totq": [
+   "UCDP"
+  ],
+  "zeitraum": "Januar 1991 bis November 2026, ganzes Land",
+  "anm": "",
+  "totst": {
+   "$": "/text/eckdaten/stand"
+  },
+  "narr": [
+   {
+    "n": {
+     "$": "/text/verlauf/gruppen/1/name"
+    },
+    "t": {
+     "$": "/text/narrative/0/konflikt/text"
+    },
+    "q": [
+     "Horseed Media",
+     "Al Jazeera"
+    ]
+   },
+   {
+    "n": {
+     "$": "/text/verlauf/gruppen/0/name"
+    },
+    "t": {
+     "$": "/text/narrative/1/konflikt/text"
+    },
+    "q": [
+     "Horseed Media",
+     "Al Jazeera"
+    ]
+   },
+   {
+    "n": {
+     "$": "/text/verlauf/gruppen/2/name"
+    },
+    "t": {
+     "$": "/text/narrative/2/konflikt/text"
+    },
+    "q": [
+     "Dawan Africa"
+    ]
+   }
+  ],
+  "n": [
+   [
+    "Mogadischu",
+    1190.7,
+    483
+   ],
+   [
+    "Kismayo",
+    1175.3,
+    500.9
+   ],
+   [
+    "Baidoa",
+    1181.3,
+    475
+   ]
+  ],
+  "vl": {
+   "$": "/text/vl"
+  }
+ },
+ "suche": {
+  "g": [
+   "Regierung in Mogadischu",
+   "Abgesetzter Regionalchef",
+   "Zwei andere Regionen"
+  ],
+  "w": "Abdiaziz Abgeordneten Abgesetzter Afrikanische Afrikanischen Amtszeiten Anzeichen Augenzeugen Auswahl Baidoa Brüssel Charterflug Chefs Clanbündnissen Clans Clanälteste Damals Davon Direkte Eingegangenes Erwartet Fachportal Fischfang Flughafen Gegners Gerichtspräsidenten Hassan Hauptmarkt Helferin Hungerprognose Hungerskala Jubaland Konferenz Küstenpolizei Laftagareen Laftagareens Marktstand Mogadischu Mohamud Nachrichtenseiten Oberste Palast Präsidentenpalast Puntland Regionalchef Regionalchefs Regionalführung Regionalverwaltungen Reihe Richters Rückfall Rückhalt Rücktritt Shabaab Sheikh Somalische Sonst Startplatz Stunden Südwest Südwesten Tausch Terrorangriff UN-Hilfsplan UN-Nothilfebüros Verhalten Vertreibungen Verträge Verwaltungen Wajid Wiederholung Wiederwahl Zerfall Ältesten Änderungen Ölsuche"
+ }
+}

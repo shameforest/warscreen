@@ -1,0 +1,1296 @@
+{
+ "id": "mexiko",
+ "text": {
+  "id": "mexiko",
+  "name": "Mexiko (Chiapas, Guerrero, Sinaloa)",
+  "land": "Mexiko",
+  "region": "Lateinamerika und Karibik",
+  "lat": 17.6,
+  "lon": -99.3,
+  "alltag_land": "Mexiko",
+  "art": "krieg",
+  "art2": "zuflucht",
+  "kurz": "In Teilen Mexikos vertreiben Kartelle ganze Dörfer, in Guerrero auch mit Drohnen. Ein landesweites Gesetz zum Schutz der Vertriebenen fehlt.",
+  "beginn_jahr": 2006,
+  "dauer_worte": "Wer zu Beginn geboren wurde, ist heute erwachsen",
+  "reichweite": "region",
+  "verlauf": {
+   "wo": "Mexiko liegt in Nordamerika, südlich der Vereinigten Staaten.",
+   "worum": "Bewaffnete Drogenbanden vertreiben Menschen aus ihren Dörfern.",
+   "menschen": "Familien fliehen vor Drohnen und Minen. Manche verlieren alles. Oft zählt sie niemand.",
+   "bleibt": "Die Banden verdienen an Drogen, Schutzgeld und Menschenhandel. Viele Politiker sind darin verwickelt.",
+   "gruppen": [
+    {
+     "k": "staat",
+     "typ": "regierung",
+     "name": "Mexikos Regierung",
+     "wer": "Präsidentin ist Claudia Sheinbaum. Sie setzt Armee und Polizei ein.",
+     "will": "Sie sagt, es gebe heute weniger Morde.",
+     "q": [
+      2,
+      3
+     ],
+     "helfer": [
+      {
+       "wer": "Vereinigte Staaten (USA)",
+       "womit": "Sie geben Geld, Ausbildung und Informationen. So wurden mehrere Bandenanführers gefasst.",
+       "grund": "Sie sagen: Mexikos Drogenbanden bedrohen ihre eigene Sicherheit.",
+       "eigen": "Sie wollen weniger Drogen und weniger Zuwanderung.",
+       "q": [
+        1,
+        12
+       ],
+       "kurz": "USA",
+       "ab": 2008
+      }
+     ],
+     "anders": {
+      "text": "Präsident Trump droht mit eigenen Angriffen in Mexiko und verknüpft den Handel damit. Mexiko lehnt Angriffe ab. Es will Hilfe, aber keine Befehle.",
+      "q": [
+       12,
+       13
+      ]
+     }
+    },
+    {
+     "k": "banden",
+     "typ": "bewaffnete",
+     "name": "Drogenbanden",
+     "wer": "Man nennt sie auch Kartelle. Eine Gruppe heißt Los Ardillos.",
+     "will": null,
+     "q": [
+      1,
+      3
+     ],
+     "helfer": [
+      {
+       "wer": "Bestechliche Politiker und Polizisten",
+       "womit": "Manche arbeiten mit den Banden zusammen. Wer sich weigert, lebt gefährlich.",
+       "grund": null,
+       "eigen": null,
+       "q": [
+        1
+       ],
+       "kurz": null
+      },
+      {
+       "wer": "Waffenschmuggler aus dem Norden",
+       "womit": "Sie bringen Waffen aus den Vereinigten Staaten zu den Banden.",
+       "grund": null,
+       "eigen": null,
+       "q": [
+        1
+       ],
+       "kurz": null
+      }
+     ],
+     "anders": null
+    },
+    {
+     "k": "familien",
+     "typ": "menschen",
+     "name": "Vertriebene Familien",
+     "wer": "Viele kommen aus Dörfern in den Bergen der Region Guerrero.",
+     "will": "Einem alten Ehepaar fehlt das Geld, sein Haus neu zu bauen.",
+     "q": [
+      3
+     ],
+     "helfer": [
+      {
+       "wer": "Mexikos Armee und Polizei",
+       "womit": "Sie begleiteten Familien und öffneten einen sicheren Weg für Hilfe.",
+       "grund": null,
+       "eigen": null,
+       "q": [
+        3
+       ],
+       "kurz": null
+      }
+     ],
+     "anders": null
+    },
+    {
+     "k": "priester",
+     "typ": "helfer",
+     "name": "Ein Priester",
+     "wer": "Filiberto Velázquez begleitet bedrohte Dörfer in Guerrero.",
+     "will": "Er sagt, der Schutz durch Soldaten reiche nicht.",
+     "q": [
+      6,
+      10
+     ],
+     "helfer": [
+      {
+       "wer": "Acht Botschaften aus Europa",
+       "womit": "Deutschland und sieben andere Länder verlangten Schutz für ihn.",
+       "grund": "Sie sagen: Wer bedrohten Dörfern hilft, muss ohne Angst arbeiten können.",
+       "eigen": null,
+       "q": [
+        10
+       ],
+       "kurz": "Europas Botschaften",
+       "ab": 2026
+      }
+     ],
+     "anders": null
+    }
+   ],
+   "stationen": [
+    {
+     "jahr": "2006",
+     "satz": "Der Präsident schickt die Armee gegen die Drogenbanden.",
+     "warum": null,
+     "q": [
+      1,
+      2
+     ],
+     "lage": [
+      [
+       "staat",
+       "kampf",
+       "banden"
+      ]
+     ],
+     "nr": "0",
+     "beginn": {
+      "$": "/text/eckdaten/beginn/hinweis"
+     },
+     "text": "2006 schickt Präsident Felipe Calderón die Armee gegen die Drogenkartelle. Damit beginnt, was in Mexiko Drogenkrieg heißt [1][2]."
+    },
+    {
+     "jahr": "2012",
+     "satz": "Ein Gesetz soll Vertriebene schützen. Es scheitert, und das passiert später wieder.",
+     "warum": null,
+     "q": [
+      5
+     ],
+     "lage": [
+      [
+       "staat",
+       "kampf",
+       "banden"
+      ]
+     ],
+     "nr": "1",
+     "text": "Banden vertreiben Menschen aus ihren Dörfern. 2012 soll ein Gesetz diese Vertriebenen schützen, doch der Anlauf scheitert, wie spätere auch [5]."
+    },
+    {
+     "jahr": "2015",
+     "satz": "In keinem Jahr seit 2006 sind hier mehr Tote durch Gewalt belegt: rund 880.",
+     "warum": null,
+     "q": [
+      "U"
+     ],
+     "lage": [],
+     "nr": "nu",
+     "text": "2015 ist das Jahr mit den meisten Toten, die in dieser Zählung seit 2006 belegt sind: rund 880."
+    },
+    {
+     "jahr": "2024",
+     "satz": "In der Region Sinaloa kämpfen zwei Teile derselben Bande gegeneinander.",
+     "warum": null,
+     "q": [
+      7
+     ],
+     "lage": [
+      [
+       "staat",
+       "kampf",
+       "banden"
+      ]
+     ],
+     "nr": "2",
+     "text": "Die Banden kämpfen auch untereinander. In Sinaloa bekriegen sich seit September 2024 zwei Flügel desselben Kartells [7]."
+    },
+    {
+     "jahr": "29. November 2026",
+     "satz": "In El Parotal in Guerrero fallen laut einem Priester Sprengsätze aus Drohnen auf Häuser.",
+     "warum": null,
+     "q": [
+      6
+     ],
+     "lage": [
+      [
+       "banden",
+       "gewalt",
+       "familien"
+      ]
+     ],
+     "nr": "n0",
+     "text": "In Guerrero setzen Bewaffnete Drohnen ein. Im November 2026 fallen in El Parotal laut einem Priester Sprengsätze auf Häuser [6]."
+    },
+    {
+     "jahr": "2026",
+     "satz": "Im Mai fliehen Familien in Guerrero vor Schüssen und Sprengsätzen. Der Staat schickt Soldaten.",
+     "warum": null,
+     "q": [
+      3,
+      2
+     ],
+     "lage": [
+      [
+       "banden",
+       "gewalt",
+       "familien"
+      ],
+      [
+       "staat",
+       "kampf",
+       "banden"
+      ]
+     ],
+     "nr": "3",
+     "text": "Schon im Mai fliehen dort Familien vor Schüssen und Sprengsätzen, der Staat schickt Soldaten [2][3]. Ein landesweites Register der Vertriebenen gibt es nicht [3]."
+    },
+    {
+     "jahr": "2026",
+     "satz": "Im Dezember schlagen Politiker aller Seiten ein Schutzgesetz vor. Beschlossen ist es noch nicht.",
+     "warum": "Bisher fehlt ein Gesetz, das Vertriebene im ganzen Land schützt.",
+     "q": [
+      5,
+      4,
+      6
+     ],
+     "lage": [
+      [
+       "banden",
+       "gewalt",
+       "familien"
+      ],
+      [
+       "staat",
+       "kampf",
+       "banden"
+      ],
+      [
+       "priester",
+       "hilfe",
+       "familien"
+      ]
+     ],
+     "nr": "4",
+     "text": "Im Dezember schlagen Politiker aller Seiten erneut ein Schutzgesetz für Vertriebene im ganzen Land vor. Beschlossen ist es noch nicht [4][5][6]."
+    },
+    {
+     "jahr": "11. Dezember 2026",
+     "satz": "Acht europäische Botschaften fordern Schutz für den Priester Filiberto Velázquez.",
+     "warum": null,
+     "q": [
+      10
+     ],
+     "lage": [],
+     "nr": "n1",
+     "text": "Auch wer hilft, lebt gefährlich: Acht europäische Botschaften fordern Schutz für den Priester Filiberto Velázquez [10]."
+    }
+   ]
+  },
+  "entstehung": "2006 schickte Präsident Felipe Calderón das Militär gegen die Drogenkartelle. Damit begann, was in Mexiko Drogenkrieg heißt [1][2]. Heute verdienen die Gruppen auch an Menschenhandel und Schutzgeld. Viele Politiker sind in ihre Geschäfte verwickelt [1]. Drei Bundesstaaten zeigen, was das für Bewohner heißt. In Chiapas im Süden beherrschen Banden Orte an der Grenze zu Guatemala, verlangen Abgaben und zwingen Menschen zum Mitmachen [8]. In den Bergen von Guerrero greifen Gruppen wie Los Ardillos indigene Dörfer an [3]. In Sinaloa bekämpfen sich seit September 2024 zwei Flügel desselben Kartells [7]. Wer flieht, wird meist nirgends erfasst, denn ein landesweites Register gibt es nicht [3]. Frühere Anläufe für ein Schutzgesetz seit 2012 scheiterten [5].",
+  "stand": "Am 16. Dezember 2026 berichtete das Recherchenetzwerk OCCRP aus Apatzingán in Michoacán. Drohnen und Landminen leeren dort Dörfer. Aus keiner anderen Gemeinde Mexikos flohen laut OCCRP mehr Menschen [4]. Am 11. Dezember forderten acht europäische Botschaften, darunter die deutsche, Schutz für den Priester Filiberto Velázquez [10]. Er begleitet bedrohte Dörfer in Guerrero. Am 29. November fielen dort nach seinen Angaben Sprengsätze aus Drohnen auf Häuser im Ort El Parotal. Er macht die Gruppe La Nueva Familia Michoacana verantwortlich [6]. Am 10. Dezember brachten alle Fraktionen im Senat ein Gesetz für Vertriebene ein, mit Frühwarnung und Soforthilfe [5]. In Sinaloa hält die Gewalt an [7]. In Chiapas meldete die Landesregierung für 2025 weniger Verbrechen. Ein Bündnis von Organisationen sieht dort weiter Vertreibung und Verschwindenlassen [8].",
+  "stand_datum": "2026-12-16",
+  "ausblick": "Der Gesetzentwurf liegt im Senat, beschlossen ist er noch nicht [5]. Ob er hilft, hängt auch davon ab, ob es dafür Geld gibt. In Guerrero wird am 6. Juni 2027 eine neue Regierung gewählt [6]. Besserung würde man daran erkennen, dass Familien in ihre Dörfer zurückkehren und dort sicher bleiben können. Schlechter wird es, wenn Angriffe mit Drohnen und Minen zunehmen und der Entwurf wie seine Vorgänger liegen bleibt.",
+  "umstritten": "Für die Angriffe in Guerrero im Mai 2026 nennt die Regierung 120 Vertriebene, eine indigene Organisation mindestens 800 [3]. Die 1,6 Millionen meinen alle Mitglieder betroffener Haushalte [9]. Flucht vor 2020 und in die USA fehlt darin [2]. Wer El Parotal angriff, wird noch ermittelt [6].",
+  "blickwinkel": [
+   {
+    "wer": "María Cabrera und Alejandro Venancio Bruno aus Tula, Guerrero",
+    "sicht": "Das Ehepaar, beide über 70, floh im Mai 2026 vor Sprengsätzen und Schüssen. Ihr Haus, in dem sie Jahrzehnte lebte, ist verloren, seine Ziegen auch. Für einen Wiederaufbau fehlt das Geld. Er kann sich ein Leben ohne sein Feld kaum vorstellen.",
+    "q": [
+     3
+    ]
+   },
+   {
+    "wer": "Regierung von Präsidentin Claudia Sheinbaum",
+    "sicht": "Sie verweist auf sinkende Mordzahlen und schickte nach den Angriffen in Guerrero im Mai 2026 rund 1.200 Soldaten und Polizisten. Die Zahl der Vertriebenen dort gab sie viel niedriger an als eine indigene Organisation. Die neuen Zahlen des Statistikamts zweifelte sie an und fragte nach der Methode.",
+    "q": [
+     2,
+     3
+    ]
+   },
+   {
+    "wer": "Filiberto Velázquez, Priester und Leiter des Zentrums Minerva Bello",
+    "sicht": "Er berichtet von mindestens drei Massenvertreibungen in einem Jahr in den Orten, die er begleitet. Das Aufgebot von Armee und Nationalgarde hält er für unzureichend. Örtliche Polizisten stünden unter dem Druck der Banden.",
+    "q": [
+     6
+    ]
+   },
+   {
+    "wer": "Arbeitsgruppe Grenzregion, Bündnis von Organisationen in Chiapas",
+    "sicht": "Das Bündnis widerspricht der Erzählung vom befriedeten Chiapas. Weniger gemeldete Verbrechen bedeuteten nicht mehr Sicherheit. Manche Familien kehren zurück, müssen wegen neuer Drohungen aber wieder gehen.",
+    "q": [
+     8
+    ]
+   }
+  ],
+  "groesse": [
+   {
+    "worte": "Etwa jeder achtzigste Mensch in Mexiko lebt in einem Haushalt, in dem jemand in den vergangenen fünf Jahren vor Gewalt fliehen musste. Zusammen sind das mehr Menschen, als in München leben.",
+    "beleg": {
+     "zahl": "1,6 Millionen Menschen in 510.000 Haushalten",
+     "bezug": "Oktober 2020 bis Oktober 2025. Zählt alle Mitglieder betroffener Haushalte, nicht nur die Vertriebenen selbst; 1,6 Mio. : 130,4 Mio. = 1,2 %. München hat rund 1,5 Mio. Einwohner.",
+     "stand": "2025-10",
+     "q": [
+      9
+     ]
+    }
+   },
+   {
+    "worte": "An mindestens einer Schule in Sinaloa fiel der Unterricht an mehr als jedem zweiten Schultag aus. In der Landeshauptstadt Culiacán fehlen den Kindern etwa zwei Monate Unterricht vor Ort.",
+    "beleg": {
+     "zahl": "105 von 185 Schultagen; in Culiacán und Navolato etwa zwei Monate",
+     "bezug": "105 : 185 = 57 %, Schuljahr 2025/26, erhoben von der Organisation Mexicanos Primero. Für die zwei Monate nennt der Artikel keinen genauen Zeitraum.",
+     "stand": "2026-11-28",
+     "q": [
+      7
+     ]
+    }
+   }
+  ],
+  "warum": {
+   "text": "Fachleute nennen die Vertreibung in Mexiko eine unsichtbare Krise, weil es kaum amtliche Zahlen gab. Es fehlt ein Register, und viele sagen aus Angst nicht, wohin sie gehen [3]. Erst seit September 2026 liegt eine landesweite Zahl vor [9]. In Deutschland läuft das Thema unter Drogenkrieg. Dann geht es meist um Kartellchefs, Festnahmen und Streit mit den USA, seltener um leere Dörfer. Es gibt einzelne Beiträge, etwa bei ZDFheute über Chiapas und in der Berliner Zeitung über Guerrero. Und weil die Gewalt seit zwanzig Jahren anhält, wirkt ein weiterer Angriff in den Bergen nicht wie etwas Neues.",
+   "gruende": [
+    "zahlen",
+    "benennung",
+    "dauer"
+   ],
+   "art": "einschätzung"
+  },
+  "deutschland": {
+   "text": "Von 2006 bis 2009 gelangten rund 4.700 Sturmgewehre samt Zubehör von Heckler & Koch in Unruheprovinzen, für die es keine Erlaubnis gab. Solche Waffen sollen 2014 in Guerrero bei der Entführung von Studenten benutzt worden sein. Der Bundesgerichtshof bestätigte die Urteile gegen zwei Ex-Mitarbeiter weitgehend [11]."
+  },
+  "deutsch_lesen": [
+   {
+    "medium": "ZDFheute",
+    "titel": "Kartell-Krieg vertreibt Tausende Mexikaner",
+    "datum": "2024-02-14",
+    "url": "https://www.zdfheute.de/video/mexiko-chiapas-kartelle-organisierte-kriminalitaet-100.html"
+   },
+   {
+    "medium": "Berliner Zeitung",
+    "titel": "Gewalt gegen indigene Gemeinden in Mexiko eskaliert: Hunderte fliehen vor Drohnenangriffen",
+    "datum": "2026-05-12",
+    "url": "https://www.berliner-zeitung.de/article/los-ardillos-greifen-doerfer-an-hunderte-fliehen-aus-chilapa-vor-drohnenangriffen-10035789"
+   }
+  ],
+  "echo": {
+   "bundestag": {
+    "n": 14,
+    "titel": "„Mexiko“"
+   },
+   "wiki": {
+    "n": 15515,
+    "titel": "Drogenkrieg in Mexiko"
+   }
+  },
+  "quellen": [
+   {
+    "n": 1,
+    "titel": "Mexiko (Konfliktporträt)",
+    "hrsg": "Bundeszentrale für politische Bildung (bpb)",
+    "datum": "2025-02-11",
+    "url": "https://www.bpb.de/themen/kriege-konflikte/dossier-kriege-konflikte/54652/mexiko/",
+    "typ": "forschung",
+    "kontext": "Überblick für die politische Bildung; der Autor bleibt ungenannt, ist der Redaktion aber bekannt"
+   },
+   {
+    "n": 2,
+    "titel": "Violence has displaced more than half a million Mexican households in past 5 years",
+    "hrsg": "Associated Press, veröffentlicht von PBS News",
+    "datum": "2026-09-25",
+    "url": "https://www.pbs.org/newshour/world/violence-has-displaced-more-than-half-a-million-mexican-households-in-past-5-years",
+    "typ": "medien",
+    "kontext": "Agenturbericht zu den ersten amtlichen Zahlen, mit Einordnung der Crisis Group"
+   },
+   {
+    "n": 3,
+    "titel": "Drones, bullets and cartel warfare fuel an invisible displacement crisis in Mexico",
+    "hrsg": "Associated Press, veröffentlicht von WTOP",
+    "datum": "2026-05-16",
+    "url": "https://wtop.com/world/2026/05/drones-bullets-and-cartel-warfare-fuel-an-invisible-displacement-crisis-in-mexico/",
+    "typ": "medien",
+    "kontext": "Reportage aus Guerrero; Gespräche mit Vertriebenen, indigenem Rat und Regierung"
+   },
+   {
+    "n": 4,
+    "titel": "In This Mexican Community, Even God Is Displaced by Drones and Landmines",
+    "hrsg": "OCCRP, Laura Jiménez",
+    "datum": "2026-12-16",
+    "url": "https://www.occrp.org/en/feature/in-this-mexican-community-even-god-is-displaced-by-drones-and-landmines",
+    "typ": "medien",
+    "kontext": "Internationales Recherchenetzwerk; Reportage mit Geistlichen, Forschern und einer örtlichen Beobachtungsstelle"
+   },
+   {
+    "n": 5,
+    "titel": "Senado impulsa ley de desplazamiento forzado interno tras intentos fallidos",
+    "hrsg": "Excélsior (Mexiko)",
+    "datum": "2026-12-14",
+    "url": "https://www.excelsior.com.mx/nacional/senado-impulsa-ley-desplazamiento-forzado-interno-tras-intentos-fallidos",
+    "typ": "medien",
+    "kontext": "Überregionale Tageszeitung; beschreibt den Entwurf und die gescheiterten Vorgänger"
+   },
+   {
+    "n": 6,
+    "titel": "Padre Fili entrega videos de ataque con drones en Guerrero a la FGR",
+    "hrsg": "Animal Político / Grupo Animal (Mexiko)",
+    "datum": "2026-12-08",
+    "url": "https://grupoanimal.mx/estados/padre-fili-guerrero-videos-ataque-drones-fgr",
+    "typ": "medien",
+    "kontext": "Unabhängiges Onlinemedium; beruht stark auf Angaben des Priesters, nennt auch die Landesregierung"
+   },
+   {
+    "n": 7,
+    "titel": "Informe ciudadano exhibe crisis tras dos años de violencia (Sinaloa)",
+    "hrsg": "UnoTV (Mexiko)",
+    "datum": "2026-11-28",
+    "url": "https://www.unotv.com/estados/sinaloa/mas-de-4-mil-homicidios-y-84-mil-personas-que-han-dejado-sinaloa-informe-ciudadano-exhibe-crisis-tras-dos-anos-de-violencia/",
+    "typ": "medien",
+    "kontext": "Bericht über einen Bürgerbericht von Unternehmern und Vereinen, die der Landesregierung misstrauen"
+   },
+   {
+    "n": 8,
+    "titel": "Informe SIPAZ, Juni 2026: Chiapas, la paz pendiente",
+    "hrsg": "Internationaler Friedensdienst SIPAZ",
+    "datum": "2026-06-02",
+    "url": "https://www.sipaz.org/wp-content/uploads/2026/06/INF_02JUN26_esp.pdf",
+    "typ": "ngo",
+    "kontext": "Seit Jahren in Chiapas tätige Organisation; fasst einen Bericht zusammen, an dem sie mitwirkte"
+   },
+   {
+    "n": 9,
+    "titel": "Encuesta Intercensal 2025: Reporte de resultados 37/26",
+    "hrsg": "Mexikanisches Statistikamt INEGI",
+    "datum": "2026-09-22",
+    "url": "https://www.inegi.org.mx/contenidos/saladeprensa/boletines/2026/ei/EIC2025-def_RR.pdf",
+    "typ": "staat",
+    "kontext": "Amtliche Großbefragung in Millionen Haushalten; fragte zum ersten Mal landesweit nach Vertreibung"
+   },
+   {
+    "n": 10,
+    "titel": "Embajadas Europeas Condenan Ataque contra el Padre Fili; Segob Reafirma Protección",
+    "hrsg": "N+ (Mexiko)",
+    "datum": "2026-12-11",
+    "url": "https://www.nmas.com.mx/seguridad/embajadas-europeas-condenan-ataque-contra-el-padre-fili-segob-reafirma-proteccion/",
+    "typ": "medien",
+    "kontext": "Großer Fernsehsender; gibt die Erklärung der Botschaften und die Antwort des Innenministeriums wieder"
+   },
+   {
+    "n": 11,
+    "titel": "Waffenexporte nach Mexiko: BGH bestätigt Verurteilung von H&K",
+    "hrsg": "evangelisch.de / epd",
+    "datum": "2021-03-30",
+    "url": "https://www.evangelisch.de/inhalte/184378/30-03-2021/waffenexporte-nach-mexiko-bgh-bestaetigt-verurteilung-von-hk",
+    "typ": "medien",
+    "kontext": "Agenturbericht des Evangelischen Pressedienstes vom Tag der Entscheidung"
+   },
+   {
+    "n": 12,
+    "titel": "Evolution of U.S.-Mexico Security Cooperation",
+    "hrsg": "Congressional Research Service",
+    "datum": "2026-12-04",
+    "url": "https://www.everycrsreport.com/files/2026-12-04_IF10578_dc62b50c341a2b08902c934397c3bb1f58000393.html",
+    "typ": "staat",
+    "kontext": "Forschungsdienst des amerikanischen Parlaments. Er berät Abgeordnete beider Parteien und schreibt aus amerikanischer Sicht."
+   },
+   {
+    "n": 13,
+    "titel": "U.S. and Mexico pledge ongoing joint security efforts during DHS Secretary Mullin visit",
+    "hrsg": "Associated Press, veröffentlicht von PBS News",
+    "datum": "2026-05-22",
+    "url": "https://www.pbs.org/newshour/world/us-and-mexico-pledge-ongoing-joint-security-efforts-during-dhs-secretary-mullin-visit",
+    "typ": "medien",
+    "kontext": "Große Nachrichtenagentur aus den Vereinigten Staaten. Der Bericht gibt vor allem die Worte der mexikanischen Regierung wieder."
+   }
+  ],
+  "opfer": null,
+  "narrative": [
+   {
+    "k": "banden",
+    "konflikt": null,
+    "ziele": null,
+    "gegner": null,
+    "unterstuetzer": []
+   },
+   {
+    "k": "staat",
+    "konflikt": {
+     "text": "Die Präsidentin sagt, es gebe weniger Morde.",
+     "q": [
+      3
+     ]
+    },
+    "ziele": {
+     "text": "Sie sagt, sie wolle Kämpfe vermeiden, die Bewohner treffen.",
+     "q": [
+      3
+     ]
+    },
+    "gegner": null,
+    "unterstuetzer": [
+     {
+      "wer": "Vereinigte Staaten (USA)",
+      "konflikt": null,
+      "ziele": {
+       "text": "Die USA sagen, Mexikos Drogenbanden bedrohten ihre eigene Sicherheit.",
+       "q": [
+        1,
+        12
+       ]
+      },
+      "gegner": null
+     }
+    ]
+   }
+  ],
+  "befunde": [
+   {
+    "zu": "Mexikos Regierung",
+    "text": "Es gibt weniger Morde. Laut einer Universität werden mehr Menschen vertrieben. Die Regierung nennt dabei viel kleinere Zahlen als örtliche Gruppen.",
+    "q": [
+     1,
+     3
+    ]
+   },
+   {
+    "zu": "Vertriebene Familien",
+    "text": "Das Statistikamt fand: Hunderttausende Haushalte mussten in fünf Jahren wegen Gewalt fliehen.",
+    "q": [
+     2
+    ]
+   },
+   {
+    "zu": "Ein Priester",
+    "text": "Trotz vieler Soldaten in der Gegend wurde im November 2026 ein Dorf aus der Luft angegriffen. Wer es war, wird noch ermittelt.",
+    "q": [
+     6
+    ]
+   }
+  ],
+  "stimmen": [
+   {
+    "wer": "Vertriebene Familien",
+    "text": "Ein altes Ehepaar erzählt: Es floh vor Bomben und Schüssen. Für ein neues Haus fehlt das Geld.",
+    "q": [
+     3
+    ]
+   },
+   {
+    "wer": "Ein Priester",
+    "text": "Er sagt: Soldaten allein reichen nicht. Manche Polizisten im Ort stünden unter dem Druck der Banden.",
+    "q": [
+     6
+    ]
+   },
+   {
+    "wer": "Ein Priester",
+    "text": "Er will zeigen, was in den Dörfern geschieht. Die Kirche spricht auch mit Bewaffneten, um Menschen zu schützen.",
+    "q": [
+     6
+    ]
+   }
+  ],
+  "eckdaten": {
+   "beginn": {
+    "text": "2006",
+    "hinweis": "Die Regierung schickt Soldaten gegen Kartelle",
+    "q": [
+     1,
+     2
+    ]
+   },
+   "rechte": [
+    {
+     "text": "In ganz Mexiko gelten mehr als 130.000 Menschen als verschwunden.",
+     "q": [
+      "HMX"
+     ]
+    },
+    {
+     "text": "Auch Soldaten werden Tötungen und Behinderung von Ermittlungen vorgeworfen.",
+     "q": [
+      "HMX"
+     ]
+    }
+   ],
+   "zivil": {
+    "text": "rund 160",
+    "von": 158,
+    "bis": null,
+    "hinweis": "",
+    "q": [
+     "U"
+    ]
+   },
+   "soldaten": {
+    "text": "rund 190",
+    "von": 191,
+    "bis": null,
+    "hinweis": "",
+    "q": [
+     "U"
+    ]
+   },
+   "unklar": {
+    "text": "rund 5.700",
+    "von": 5733,
+    "bis": null,
+    "hinweis": "",
+    "q": [
+     "U"
+    ]
+   },
+   "gezaehlt": {
+    "ab": "Dezember 2006",
+    "bis": "November 2026",
+    "gebiet": "Bundesstaat Guerrero",
+    "gesamt": [
+     4715,
+     6699
+    ]
+   },
+   "anmerkung": "Gezählt werden nur Kämpfe und Angriffe bekannter Gruppen. Viele Morde und Überfälle fehlen. Bei den meisten Toten ist unbekannt, ob sie gekämpft haben.",
+   "quellen": {
+    "U": {
+     "hrsg": "UCDP, Universität Uppsala",
+     "titel": "Georeferenced Event Dataset 26.1 und Monatsdaten bis November 2026 (CC BY 4.0), eigene Auswertung",
+     "datum": "2026-11",
+     "url": "https://ucdp.uu.se/downloads/",
+     "kontext": "Forschungsprogramm in Schweden, das seit Jahrzehnten Kriegstote zählt."
+    },
+    "HMX": {
+     "hrsg": "Human Rights Watch",
+     "titel": "World Report 2026, Mexiko",
+     "datum": "2026",
+     "url": "https://www.hrw.org/world-report/2026/country-chapters/mexico",
+     "kontext": ""
+    }
+   },
+   "stand": "2026-12-23"
+  },
+  "zuletzt": [
+   {
+    "d": "2026-11-29",
+    "ort": [
+     "El Parotal",
+     391.4,
+     369.1
+    ],
+    "q": [
+     {
+      "h": "Animal Político / Grupo Animal (Mexiko)",
+      "d": "2026-12-08",
+      "k": "Unabhängiges Onlinemedium; beruht stark auf Angaben des Priesters, nennt auch die Landesregierung",
+      "u": "https://grupoanimal.mx/estados/padre-fili-guerrero-videos-ataque-drones-fgr"
+     }
+    ],
+    "satz": "In Guerrero fallen Sprengsätze aus Drohnen auf Häuser. Ein Bewohner wird verletzt.",
+    "mehr": "Im Ort El Parotal bereiteten Menschen gerade einen Protest für einen vermissten Bauern vor. Der Priester Filiberto Velázquez übergab Ermittlern Videos.",
+    "offen": "Wer es war. Der Priester macht die Gruppe La Nueva Familia Michoacana verantwortlich."
+   },
+   {
+    "d": "2026-12-10",
+    "ort": [
+     "Mexiko-Stadt",
+     404.9,
+     354.3
+    ],
+    "q": [
+     {
+      "h": "Excélsior (Mexiko)",
+      "d": "2026-12-14",
+      "k": "Überregionale Tageszeitung; beschreibt den Entwurf und die gescheiterten Vorgänger",
+      "u": "https://www.excelsior.com.mx/nacional/senado-impulsa-ley-desplazamiento-forzado-interno-tras-intentos-fallidos"
+     }
+    ],
+    "st": 6,
+    "satz": "Alle Fraktionen im Senat bringen ein Gesetz für Menschen ein, die im eigenen Land vertrieben wurden.",
+    "mehr": "Es soll vorbeugen, schützen und entschädigen. Zwei frühere Anläufe scheiterten.",
+    "offen": "Ob und wann es beschlossen wird."
+   },
+   {
+    "d": "2026-12-11",
+    "ort": [
+     "Mexiko-Stadt",
+     404.9,
+     354.3
+    ],
+    "q": [
+     {
+      "h": "N+ (Mexiko)",
+      "d": "2026-12-11",
+      "k": "Großer Fernsehsender; gibt die Erklärung der Botschaften und die Antwort des Innenministeriums wieder",
+      "u": "https://www.nmas.com.mx/seguridad/embajadas-europeas-condenan-ataque-contra-el-padre-fili-segob-reafirma-proteccion/"
+     }
+    ],
+    "st": 7,
+    "satz": "Acht europäische Botschaften verurteilen den Angriff auf den Priester Filiberto Velázquez.",
+    "mehr": "Auch die deutsche ist dabei. Das Innenministerium sagt, sein Schutz sei nach dem Angriff verstärkt worden.",
+    "offen": "Ob jemand festgenommen wurde. Der Bericht nennt niemanden."
+   }
+  ],
+  "alt": "Chiapas, Guerrero, Sinaloa",
+  "vl": "Mexiko",
+  "vo": "Chiapas, Guerrero, Sinaloa"
+ },
+ "karte": {
+  "id": "mexiko",
+  "name": {
+   "$": "/text/name"
+  },
+  "land": {
+   "$": "/text/land"
+  },
+  "region": {
+   "$": "/text/region"
+  },
+  "art": {
+   "$": "/text/art"
+  },
+  "art2": {
+   "$": "/text/art2"
+  },
+  "kurz": {
+   "$": "/text/kurz"
+  },
+  "stand_datum": {
+   "$": "/text/stand_datum"
+  },
+  "beginn_jahr": {
+   "$": "/text/beginn_jahr"
+  },
+  "x": 401,
+  "y": 367.6,
+  "bekannt": false,
+  "krise": "krieg",
+  "banden": true,
+  "karte": {
+   "wer": "Kartelle VS Kartelle VS Staat",
+   "seit": {
+    "$": "/text/eckdaten/beginn/text"
+   },
+   "warum": "2006 schickte die Regierung das Militär gegen die Drogenkartelle. Die Gruppen verdienen heute auch an Schutzgeld und Menschenhandel, viele Politiker sind verwickelt. Dörfer geraten zwischen die Fronten.",
+   "tote": "Belegt: rund 160 Zivilisten, rund 190 Kämpfer. Bei rund 5.700 weiteren ist es unklar.",
+   "folgen": "1,6 Millionen Menschen verloren in fünf Jahren ihr Zuhause durch Gewalt."
+  },
+  "folgen": [
+   "flucht"
+  ],
+  "neu": "2026-12-16",
+  "sb": 38,
+  "nz": {
+   "d": "2026-12-11",
+   "k": "Botschaften verurteilen Angriff"
+  },
+  "alt": {
+   "$": "/text/alt"
+  },
+  "vl": {
+   "$": "/text/vl"
+  },
+  "vo": {
+   "$": "/text/vo"
+  }
+ },
+ "teilen": {
+  "id": "mexiko",
+  "name": {
+   "$": "/text/name"
+  },
+  "land": {
+   "$": "/text/land"
+  },
+  "stand": {
+   "$": "/text/stand_datum"
+  },
+  "x": 401,
+  "y": 367.6,
+  "seit": {
+   "$": "/text/eckdaten/beginn/text"
+  },
+  "wer": {
+   "$": "/karte/karte/wer"
+  },
+  "warum": {
+   "$": "/karte/karte/warum"
+  },
+  "worum": {
+   "$": "/text/verlauf/worum"
+  },
+  "q": [
+   "Bundeszentrale für politische Bildung",
+   "Associated Press",
+   "Internationaler Friedensdienst SIPAZ",
+   "UnoTV",
+   "Excélsior"
+  ],
+  "st": [
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/0/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/0/satz"
+    },
+    "q": [
+     "Bundeszentrale für politische Bildung",
+     "Associated Press"
+    ],
+    "f": {
+     "d": "mexiko/0/0",
+     "cap": "Naco in Sonora, 20. November 2009: Gewehre, die Soldaten beschlagnahmt haben.",
+     "von": "ATF",
+     "liz": "gemeinfrei",
+     "a": 1
+    },
+    "p": [
+     [
+      389.9,
+      368.2
+     ],
+     [
+      391.3,
+      368.9
+     ],
+     [
+      396.2,
+      372.4
+     ],
+     [
+      396.9,
+      373.1
+     ]
+    ]
+   },
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/1/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/1/satz"
+    },
+    "q": [
+     "Excélsior"
+    ],
+    "f": null,
+    "p": [
+     [
+      392.7,
+      370.3
+     ],
+     [
+      394.8,
+      362.6
+     ],
+     [
+      396.9,
+      373.1
+     ],
+     [
+      397.6,
+      366.8
+     ],
+     [
+      399,
+      361.9
+     ]
+    ]
+   },
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/2/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/2/satz"
+    },
+    "q": [
+     "UCDP"
+    ],
+    "f": null,
+    "p": [
+     [
+      396.9,
+      373.1
+     ],
+     [
+      397.6,
+      366.1
+     ],
+     [
+      397.6,
+      367.5
+     ],
+     [
+      397.6,
+      368.9
+     ],
+     [
+      399,
+      366.1
+     ],
+     [
+      399,
+      367.5
+     ],
+     [
+      400.4,
+      367.5
+     ],
+     [
+      401.1,
+      361.9
+     ],
+     [
+      401.1,
+      367.5
+     ],
+     [
+      401.8,
+      366.8
+     ],
+     [
+      401.8,
+      367.5
+     ],
+     [
+      401.8,
+      368.2
+     ],
+     [
+      402.5,
+      366.8
+     ]
+    ]
+   },
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/3/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/3/satz"
+    },
+    "q": [
+     "UnoTV"
+    ],
+    "f": null,
+    "p": [
+     [
+      388.5,
+      367.5
+     ],
+     [
+      389.9,
+      368.2
+     ],
+     [
+      390.6,
+      366.8
+     ],
+     [
+      392,
+      361.9
+     ],
+     [
+      396.2,
+      363.3
+     ],
+     [
+      396.2,
+      365.4
+     ],
+     [
+      396.9,
+      364.7
+     ],
+     [
+      396.9,
+      372.4
+     ],
+     [
+      396.9,
+      373.1
+     ],
+     [
+      397.6,
+      372.4
+     ],
+     [
+      397.6,
+      373.8
+     ],
+     [
+      398.3,
+      373.1
+     ],
+     [
+      399,
+      370.3
+     ],
+     [
+      399,
+      371
+     ],
+     [
+      399.7,
+      362.6
+     ],
+     [
+      399.7,
+      367.5
+     ],
+     [
+      399.7,
+      368.2
+     ],
+     [
+      400.4,
+      367.5
+     ],
+     [
+      400.4,
+      372.4
+     ],
+     [
+      401.1,
+      360.5
+     ],
+     [
+      401.1,
+      361.9
+     ],
+     [
+      401.1,
+      366.8
+     ],
+     [
+      401.8,
+      367.5
+     ],
+     [
+      403.2,
+      368.2
+     ],
+     [
+      404.6,
+      366.1
+     ],
+     [
+      404.6,
+      368.2
+     ],
+     [
+      404.6,
+      374.5
+     ],
+     [
+      405.3,
+      372.4
+     ]
+    ]
+   },
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/4/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/4/satz"
+    },
+    "q": [
+     "Animal Político / Grupo Animal"
+    ],
+    "f": null,
+    "p": [
+     [
+      396.9,
+      372.4
+     ],
+     [
+      396.9,
+      373.1
+     ],
+     [
+      399.7,
+      368.2
+     ],
+     [
+      400.4,
+      372.4
+     ]
+    ]
+   },
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/5/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/5/satz"
+    },
+    "q": [
+     "Associated Press"
+    ],
+    "f": null,
+    "p": [
+     [
+      396.9,
+      372.4
+     ],
+     [
+      396.9,
+      373.1
+     ],
+     [
+      399.7,
+      368.2
+     ],
+     [
+      400.4,
+      372.4
+     ]
+    ]
+   },
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/6/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/6/satz"
+    },
+    "q": [
+     "Excélsior",
+     "OCCRP",
+     "Animal Político / Grupo Animal"
+    ],
+    "f": null,
+    "p": [
+     [
+      396.9,
+      372.4
+     ],
+     [
+      396.9,
+      373.1
+     ],
+     [
+      399.7,
+      368.2
+     ],
+     [
+      400.4,
+      372.4
+     ]
+    ]
+   },
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/7/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/7/satz"
+    },
+    "q": [
+     "N+"
+    ],
+    "f": null,
+    "p": [
+     [
+      396.9,
+      372.4
+     ],
+     [
+      396.9,
+      373.1
+     ],
+     [
+      399.7,
+      368.2
+     ],
+     [
+      400.4,
+      372.4
+     ]
+    ]
+   }
+  ],
+  "tote": [
+   {
+    "k": "Zivilisten",
+    "t": {
+     "$": "/text/eckdaten/zivil/text"
+    },
+    "h": ""
+   },
+   {
+    "k": "Soldaten und Kämpfer",
+    "t": {
+     "$": "/text/eckdaten/soldaten/text"
+    },
+    "h": ""
+   },
+   {
+    "k": "Nicht zuzuordnen",
+    "t": {
+     "$": "/text/eckdaten/unklar/text"
+    },
+    "h": ""
+   }
+  ],
+  "totq": [
+   "UCDP"
+  ],
+  "zeitraum": "Dezember 2006 bis November 2026, Bundesstaat Guerrero",
+  "anm": {
+   "$": "/text/eckdaten/anmerkung"
+  },
+  "totst": {
+   "$": "/text/eckdaten/stand"
+  },
+  "narr": [
+   {
+    "n": {
+     "$": "/text/verlauf/gruppen/0/name"
+    },
+    "t": {
+     "$": "/text/narrative/1/konflikt/text"
+    },
+    "q": [
+     "Associated Press"
+    ]
+   }
+  ],
+  "n": [
+   [
+    "Morelia",
+    394.2,
+    352.3
+   ],
+   [
+    "Acapulco",
+    396.7,
+    373
+   ],
+   [
+    "Culiacán",
+    371.5,
+    315.7
+   ],
+   [
+    "Chilapa",
+    401.6,
+    367.6
+   ]
+  ],
+  "alt": {
+   "$": "/text/alt"
+  },
+  "vl": {
+   "$": "/text/vl"
+  },
+  "vo": {
+   "$": "/text/vo"
+  }
+ },
+ "suche": {
+  "g": [
+   "Mexikos Regierung",
+   "Drogenbanden",
+   "Ein Priester"
+  ],
+  "w": "Acht Alejandro Anläufe Apatzingán Arbeitsgruppe Ardillos Artikel Aufgebot Bande Bandenanführers Befehle Bello Berliner Beschlossen Bestechliche Bisher Botschaften Bruno Bundesgerichtshof Cabrera Calderón Chiapas Claudia Culiacán Drogenbanden Drogenkartelle Drogenkrieg Ehepaar Einem Entwurf Erzählung Ex-Mitarbeiter Familia Felipe Filiberto Fraktionen Frühwarnung Gemeinde Gesetzentwurf Guatemala Guerrero Heckler Jahrzehnte Kartellchefs Kartelle Kartells Kirche Koch Landeshauptstadt Landesregierung Landminen María Massenvertreibungen Menschenhandel Methode Mexicanos Mexiko Mexikos Michoacana Michoacán Minerva Mitmachen Mordzahlen München Nationalgarde Navolato Neues Nordamerika Nueva OCCRP Parotal Polizisten Priester Primero Präsidentin Recherchenetzwerk Register Schuljahr Schultag Schultagen Schutzgeld Schutzgesetz Schüssen Senat Sheinbaum Sinaloa Soforthilfe Solche Sprengsätze Sprengsätzen Statistikamt Statistikamts Studenten Sturmgewehre Trotz Tula Universität Unruheprovinzen Urteile Velázquez Venancio Verschwindenlassen Vorgänger Waffenschmuggler Zentrums Ziegen Zubehör Zusammen Zuwanderung Zählt"
+ }
+}

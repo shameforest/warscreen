@@ -1,0 +1,1601 @@
+{
+ "id": "indus",
+ "text": {
+  "id": "indus",
+  "name": "Indien und Pakistan, Indusbecken und Kaschmir",
+  "land": "Indien / Pakistan",
+  "region": "Zentral- und Südasien",
+  "lat": 33.8,
+  "lon": 74.6,
+  "alltag_land": "Pakistan",
+  "art": "schwebe",
+  "art2": null,
+  "kurz": "Indien hat den Vertrag über das Wasser des Indus ausgesetzt. Bauern in Pakistan wissen nicht, wann und wie viel Wasser bei ihnen ankommt.",
+  "beginn_jahr": 2025,
+  "dauer_worte": "Der Vertrag ist älter als viele Großeltern, ausgesetzt ist er seit dem Frühjahr 2025",
+  "reichweite": "grenzen",
+  "verlauf": {
+   "wo": "Der Indus ist ein großer Fluss in Südasien. Er fließt durch Indien nach Pakistan.",
+   "worum": "Indien und Pakistan streiten, wer wie viel Wasser aus gemeinsamen Flüssen bekommt.",
+   "menschen": "Bauern in Pakistan wissen nicht, wann und wie viel Wasser kommt. Davon hängt ihre Ernte ab.",
+   "bleibt": "Ein Gericht sagt, der Vertrag gilt. Indien erkennt das nicht an, und niemand kann es durchsetzen.",
+   "gruppen": [
+    {
+     "k": "indien",
+     "typ": "regierung",
+     "name": "Indien",
+     "wer": "Das Land, durch das die Flüsse zuerst fließen",
+     "will": "Es sagt, Pakistan müsse zuerst jede Hilfe für Terror beenden.",
+     "q": [
+      1,
+      6
+     ],
+     "helfer": [
+      {
+       "wer": "Russland",
+       "womit": "Es liefert Indien viele Waffen, aber weniger als früher.",
+       "grund": null,
+       "eigen": null,
+       "q": [
+        12
+       ],
+       "kurz": "Russland",
+       "ab": 2011
+      },
+      {
+       "wer": "Frankreich",
+       "womit": "Es liefert Indien viele Waffen. Damit ersetzt Indien zum Teil Waffen aus Russland.",
+       "grund": null,
+       "eigen": "Kein anderes Land kauft in Frankreich so viele Waffen.",
+       "q": [
+        12
+       ],
+       "kurz": "Frankreich",
+       "ab": 2021
+      }
+     ],
+     "anders": null
+    },
+    {
+     "k": "pakistan",
+     "typ": "regierung",
+     "name": "Pakistan",
+     "wer": "Das Nachbarland weiter unten an den Flüssen",
+     "will": "Es sagt, Verträge müssen gelten. Mit dem Anschlag habe es nichts zu tun.",
+     "q": [
+      3,
+      4
+     ],
+     "helfer": [
+      {
+       "wer": "China",
+       "womit": "Es bezahlt einen großen Staudamm und liefert die meisten Waffen.",
+       "grund": "Chinas Medien nennen den Damm ein Zeichen gegen Indiens Drohungen.",
+       "eigen": "Fachleute sagen: China wollte damit auch Indien warnen.",
+       "q": [
+        9,
+        12
+       ],
+       "kurz": "China",
+       "ab": 2016
+      },
+      {
+       "wer": "Saudi-Arabien",
+       "womit": "Beide Länder schlossen ein Bündnis zur Verteidigung. Fachleute erwarten Hilfe bei einem Streit mit Indien.",
+       "grund": null,
+       "eigen": null,
+       "q": [
+        9
+       ],
+       "kurz": "Saudi-Arabien",
+       "ab": 2025
+      }
+     ],
+     "anders": null
+    },
+    {
+     "k": "bauern",
+     "typ": "menschen",
+     "name": "Bauern in Pakistan",
+     "wer": "Sie brauchen das Wasser des Flusses für ihre Felder.",
+     "will": "Ein Weizenbauer fürchtet Hunger, wenn weniger Wasser kommt.",
+     "q": [
+      8
+     ],
+     "helfer": [],
+     "anders": null
+    }
+   ],
+   "stationen": [
+    {
+     "jahr": "1960",
+     "satz": "Ein Vertrag regelt nun, wer wie viel Wasser nutzen darf.",
+     "warum": null,
+     "q": [
+      6
+     ],
+     "lage": [
+      [
+       "indien",
+       "gespräch",
+       "pakistan"
+      ]
+     ],
+     "nr": "0",
+     "text": "Mehrere Flüsse fließen durch Indien und den indisch verwalteten Teil Kaschmirs weiter nach Pakistan. Seit 1960 regelt ein Vertrag, wer wie viel Wasser nutzen darf [6]."
+    },
+    {
+     "jahr": "2016",
+     "satz": "Pakistan beginnt ein Verfahren wegen indischer Wasserkraftwerke.",
+     "warum": "Beide Länder streiten schon länger über diese Kraftwerke.",
+     "q": [
+      1
+     ],
+     "lage": [
+      [
+       "pakistan",
+       "streit",
+       "indien"
+      ]
+     ],
+     "nr": "1",
+     "text": "Über indische Wasserkraftwerke an diesen Flüssen streiten beide Staaten seit Jahren. 2016 leitet Pakistan deshalb ein Verfahren ein [1]."
+    },
+    {
+     "jahr": "2025",
+     "satz": "Indien setzt den Vertrag aus. Kurz danach greifen sich beide mit Raketen an.",
+     "warum": "In Kaschmir gab es einen Anschlag. Indien beschuldigt Pakistan, Pakistan bestreitet das.",
+     "q": [
+      1,
+      3,
+      6
+     ],
+     "lage": [
+      [
+       "indien",
+       "kampf",
+       "pakistan"
+      ]
+     ],
+     "nr": "2",
+     "beginn": {
+      "$": "/text/eckdaten/beginn/hinweis"
+     },
+     "text": "Im April 2025 gibt es einen Anschlag in Kaschmir. Indien beschuldigt Pakistan und setzt den Vertrag aus, Pakistan bestreitet das. Im Mai greifen sich beide mit Drohnen und Raketen an [1][3][6]."
+    },
+    {
+     "jahr": "2025",
+     "satz": "Indien spült Stauseen, ohne zu warnen. Danach liegt ein Fluss in Pakistan stellenweise trocken.",
+     "warum": null,
+     "q": [
+      9
+     ],
+     "lage": [
+      [
+       "indien",
+       "druck",
+       "pakistan"
+      ]
+     ],
+     "nr": "3",
+     "text": "Im selben Monat spült Indien Stauräume ohne Vorwarnung. Danach liegt der Fluss Chenab in Pakistan stellenweise tagelang trocken [9]."
+    },
+    {
+     "jahr": "2026",
+     "satz": "Ein Gericht urteilt: Der Vertrag gilt weiter. Indien erkennt das nicht an.",
+     "warum": "Indien sagt, das Gericht dürfe darüber nicht entscheiden.",
+     "q": [
+      1,
+      5
+     ],
+     "lage": [
+      [
+       "indien",
+       "streit",
+       "pakistan"
+      ]
+     ],
+     "nr": "4",
+     "text": "2026 urteilt ein Gericht, dass der Vertrag weiter gilt. Indien erkennt das nicht an und sagt, das Gericht sei nicht zuständig [1][5]."
+    },
+    {
+     "jahr": "9. Dezember 2026",
+     "satz": "Pakistan verlangt auf einer UN-Konferenz: Kein Land soll einen Wasservertrag allein aussetzen dürfen.",
+     "warum": null,
+     "q": [
+      4
+     ],
+     "lage": [
+      [
+       "pakistan",
+       "streit",
+       "indien"
+      ]
+     ],
+     "nr": "n0",
+     "text": "Pakistan trägt den Streit vor die UN: Kein Land soll einen Wasservertrag allein aussetzen dürfen [4]."
+    }
+   ]
+  },
+  "entstehung": "Mehrere Flüsse fließen durch Indien und den indisch verwalteten Teil Kaschmirs weiter nach Pakistan [6]. Seit 1960 regelt ein Vertrag, wer wie viel Wasser nutzen darf [6]. Über indische Wasserkraftwerke wie Ratle streiten beide Staaten seit Jahren; Pakistan leitete 2016 ein Verfahren ein [1]. Am 23. April 2025, nach einem Anschlag im indisch verwalteten Kaschmir, setzte Indien den Vertrag aus. Es verlangt, dass Pakistan jede Unterstützung für grenzüberschreitenden Terror aufgibt [1]. Pakistan bestreitet, hinter dem Anschlag zu stehen [3]. Im Mai 2025 griffen sich beide Staaten mit Drohnen und Raketen an [6]. Im selben Monat spülte Indien Stauräume ohne Vorwarnung. Danach lagen Abschnitte des Flusses Chenab in Pakistan tagelang trocken [9].",
+  "stand": "Am 9. Dezember 2026 verlangte Pakistans Klimaminister auf der UN-Wasserkonferenz in Abu Dhabi eine Zusage aller Staaten: Kein Land soll einen Wasservertrag allein aussetzen dürfen [4]. Er stützt sich auf ein Urteil aus Den Haag. Dort entschied ein Schiedsgericht am 31. August 2026 einstimmig, dass der Vertrag weiter gilt und Indien ihn einhalten muss [1]. Am Damm Ratle darf Indien vorläufig nur bis zu einer bestimmten Höhe bauen [1]. Indien nahm an dem Verfahren nicht teil und erkennt das Gericht nicht an [1][5]. Eine Stelle, die das Urteil durchsetzen könnte, gibt es nicht [3]. Nach pakistanischen Angaben liefert Indien keine Daten zum Wasserstand mehr und lässt seit 2023 keine Kontrollen zu [3].",
+  "stand_datum": "2026-12-09",
+  "ausblick": "Ein zweites Verfahren läuft bei einem neutralen Fachgutachter. Bis 28. Dezember 2026 soll ein technischer Bericht vorliegen, die nächste Sitzung beginnt am 3. Februar 2027 [2]. Das Schiedsgericht erwartete die Entscheidung für Juli 2027 [1]. Der neue Zeitplan nennt dafür kein Datum [2]. Bis 90 Tage danach gelten die Auflagen für Ratle [1]. Besserung hieße: Die gemeinsame Kommission tagt wieder, und Indien schickt Flussdaten. Schlechter würde es, wenn Indien große Speicher oder Umleitungen baut. Das würde nach einem indischen Bericht noch Jahre dauern [11].",
+  "umstritten": "Ob der Vertrag gilt: Das Schiedsgericht sagt ja, Indien nein. Strittig ist auch die Gefahr: Indiens Wasserminister kündigte im Juni 2026 an, kein Tropfen werde mehr nach Pakistan fließen [6]. Ein pakistanischer Fachmann sieht keine unmittelbare Bedrohung, weil Indien die Speicher fehlen [3].",
+  "blickwinkel": [
+   {
+    "wer": "Ein Weizenbauer in Dera Ismail Khan, Pakistan",
+    "sicht": "Adnan Khan lebt vom Wasser des Indus. Führt der Fluss weniger, erntet er weniger Weizen. Dann fürchtet er mehr Hunger und Mangelernährung, vor allem bei Kindern und Müttern. Fällt das Wasser ganz aus, steht für ihn alles still.",
+    "q": [
+     8
+    ]
+   },
+   {
+    "wer": "Anwohner des geplanten Staudamms in Ramban, indisch verwaltetes Kaschmir",
+    "sicht": "Hunderte gingen im Juni 2026 wegen des geplanten Kraftwerks Sawalkote auf die Straße. Sie lehnen den Bau nicht grundsätzlich ab. Sie fordern faire Entschädigung, Arbeit für junge Leute aus der Gegend und offene Gespräche.",
+    "q": [
+     7
+    ]
+   },
+   {
+    "wer": "Indiens Regierung",
+    "sicht": "Der Vertrag bleibe ausgesetzt, wegen der nationalen Sicherheit und des fortgesetzten Terrors über die Grenze. Das Schiedsgericht sei nicht rechtmäßig eingesetzt und dürfe über Entscheidungen eines souveränen Staates nicht urteilen.",
+    "q": [
+     5
+    ]
+   },
+   {
+    "wer": "Pakistans Regierung",
+    "sicht": "Wenn Staaten Wasserabkommen einfach missachten könnten, habe kein Vertrag auf der Welt mehr Bestand. Urteile müssten gelten, und Flussdaten müssten zwischen Ober- und Unterlauf geteilt werden.",
+    "q": [
+     4
+    ]
+   }
+  ],
+  "groesse": [
+   {
+    "worte": "Etwa vier Fünftel der bewässerten Landwirtschaft in Pakistan hängen am Wasser dieses Flusssystems.",
+    "beleg": {
+     "zahl": "rund 80 Prozent",
+     "bezug": "Anteil der bewässerten Landwirtschaft Pakistans, der auf das Indusbecken angewiesen ist, nach dem Ecological Threat Report 2025 des Institute for Economics and Peace",
+     "stand": "2025-10-31",
+     "q": [
+      9
+     ]
+    }
+   },
+   {
+    "worte": "Bleibt das Wasser aus, reichen Pakistans Stauseen für ungefähr einen Monat.",
+    "beleg": {
+     "zahl": "etwa 30 Tage",
+     "bezug": "Speicherfähigkeit der pakistanischen Staudämme, gemessen am Durchfluss des Indus",
+     "stand": "2025-10-31",
+     "q": [
+      9
+     ]
+    }
+   },
+   {
+    "worte": "Die gemeinsame Kommission beider Länder hat sich seit mehr als vier Jahren nicht getroffen.",
+    "beleg": {
+     "zahl": "letzte Sitzung Mai 2022",
+     "bezug": "Permanent Indus Commission; Mai 2022 bis September 2026 sind vier Jahre und vier Monate",
+     "stand": "2026-09-01",
+     "q": [
+      3
+     ]
+    }
+   }
+  ],
+  "warum": {
+   "text": "Deutschsprachige Medien berichteten nach dem Anschlag im April 2025 und bei einzelnen Drohungen, etwa im Juni 2026. Dann ging es um zwei verfeindete Staaten und die Gefahr eines Krieges. Was der Streit für Bauern in Pakistan und für Dörfer an den Baustellen in Kaschmir bedeutet, kam in den gefundenen Beiträgen kaum vor. Der Schaden hat selten ein Datum: Das Wasser verschwindet nicht, es kommt zu früh, zu spät oder ohne Ankündigung [9]. Die Verfahren in Den Haag sind technisch, und ihr Ergebnis ändert am nächsten Tag wenig, weil niemand es durchsetzen kann [3].",
+   "gruende": [
+    "ueberlagerung",
+    "anlass"
+   ],
+   "art": "einschätzung"
+  },
+  "deutschland": {
+   "text": "Die Bundesrepublik half, den Vertrag möglich zu machen: 1960 sagte sie 126 Millionen Mark als Zuschuss für den Fonds zu, der neue Wasserbauten in Pakistan bezahlte [10]. Eine Stellungnahme der EU zum Urteil von 2026 war nicht auffindbar."
+  },
+  "deutsch_lesen": [
+   {
+    "medium": "ORF",
+    "titel": "Indien will kein Wasser mehr nach Pakistan fließen lassen",
+    "datum": "2026-06-10",
+    "url": "https://orf.at/stories/3432927/"
+   },
+   {
+    "medium": "taz",
+    "titel": "Anschlag in Kaschmir: Indus-Wasser als Waffe",
+    "datum": "2025-04-24",
+    "url": "https://taz.de/Anschlag-in-Kaschmir/!6080806/"
+   }
+  ],
+  "echo": {
+   "bundestag": {
+    "n": 0,
+    "titel": "„Kaschmir“"
+   },
+   "wiki": {
+    "n": 181,
+    "titel": "Indus-Wasservertrag"
+   }
+  },
+  "quellen": [
+   {
+    "n": 1,
+    "titel": "Pressemitteilung zum Schiedsspruch über den Status des Indus-Wasservertrags und zu vorläufigen Maßnahmen",
+    "hrsg": "Ständiger Schiedshof (PCA), bereitgestellt von italaw",
+    "datum": "2026-08-31",
+    "url": "https://www.italaw.com/sites/default/files/case-documents/pca/PCA-2023-01/italaw181268432%20-%20Pakistan%20v.%20India%20-%20PCA%20Press%20Release%20-%20Award%20on%20Status%20of%20Indus%20Waters%20Treaty%20and%20Order%20on%20Interim%20Measures%2C%20August%2031%2C%202026.pdf",
+    "typ": "gericht",
+    "kontext": "Mitteilung des Gerichts selbst; Pakistan hat geklagt, Indien blieb dem Verfahren fern"
+   },
+   {
+    "n": 2,
+    "titel": "Revised Work Programme, 24 September 2026",
+    "hrsg": "Neutraler Gutachter nach dem Indus-Wasservertrag, bereitgestellt von italaw",
+    "datum": "2026-09-24",
+    "url": "https://www.italaw.com/sites/default/files/case-documents/ca/N37954/italaw19600274%20-%20India%20v.%20Pakistan%20-%20Revised%20Work%20Programme%20dated%2024%20September%202026%20-%20September%2024%2C%202026.pdf",
+    "typ": "gericht",
+    "kontext": "Amtlicher Zeitplan des Verfahrens; Termine können sich noch verschieben"
+   },
+   {
+    "n": 3,
+    "titel": "Pakistan wins Indus waters battle at The Hague but India threat remains",
+    "hrsg": "Al Jazeera",
+    "datum": "2026-09-01",
+    "url": "https://www.aljazeera.com/news/2026/9/1/pakistan-wins-indus-waters-battle-at-the-hague-but-india-threat-remains",
+    "typ": "medien",
+    "kontext": "Analyse mit Fachleuten; Sender wird vom Staat Katar finanziert, viele pakistanische Stimmen"
+   },
+   {
+    "n": 4,
+    "titel": "Pakistan seeks global safeguards against unilateral suspension of water treaties",
+    "hrsg": "Arab News Pakistan",
+    "datum": "2026-12-09",
+    "url": "https://www.arabnews.pk/pakistan/pakistan-seeks-global-safeguards-against-unilateral-suspension-of-water-treaties-3009426",
+    "typ": "medien",
+    "kontext": "Bericht von der UN-Konferenz, gibt vor allem die Sicht der pakistanischen Regierung wieder"
+   },
+   {
+    "n": 5,
+    "titel": "New Delhi rejects Court of Arbitration award on Indus Water Treaty",
+    "hrsg": "News On AIR (staatlicher Rundfunk Indiens)",
+    "datum": "2026-09-01",
+    "url": "https://newsonair.gov.in/new-delhi-rejects-court-of-arbitration-award-on-indus-water-treaty/",
+    "typ": "staat",
+    "kontext": "Staatssender, verbreitet die amtliche Haltung der indischen Regierung"
+   },
+   {
+    "n": 6,
+    "titel": "Indien will kein Wasser mehr nach Pakistan fließen lassen",
+    "hrsg": "ORF",
+    "datum": "2026-06-10",
+    "url": "https://orf.at/stories/3432927/",
+    "typ": "medien",
+    "kontext": "Öffentlich-rechtlicher Sender aus Österreich, stützt sich auf Aussagen des indischen Wasserministers"
+   },
+   {
+    "n": 7,
+    "titel": "Hundreds Rally in Ramban Over Sawalkakote Hydroelectric Project",
+    "hrsg": "Kashmir Life",
+    "datum": "2026-06-04",
+    "url": "https://kashmirlife.net/hundreds-rally-in-ramban-over-sawalkakote-hydroelectric-project-438839/",
+    "typ": "medien",
+    "kontext": "Wochenmagazin aus Srinagar, berichtet vor Ort über Forderungen der Anwohner"
+   },
+   {
+    "n": 8,
+    "titel": "Water worries grip KP farmers amid Indus Treaty concerns",
+    "hrsg": "Dawn, mit Material der Agentur APP",
+    "datum": "2026-04-20",
+    "url": "https://www.dawn.com/news/1993394",
+    "typ": "medien",
+    "kontext": "Porträt eines Bauern mit Fachstimmen; APP ist die staatliche Nachrichtenagentur Pakistans"
+   },
+   {
+    "n": 9,
+    "titel": "‘Danger looms as India can manipulate Indus flows’",
+    "hrsg": "Dawn",
+    "datum": "2025-10-31",
+    "url": "https://www.dawn.com/news/amp/1952289",
+    "typ": "medien",
+    "kontext": "Pakistanische Zeitung fasst die Studie eines australischen Forschungsinstituts zusammen"
+   },
+   {
+    "n": 10,
+    "titel": "Indus Basin Development Fund Agreement Act 1960",
+    "hrsg": "Federal Register of Legislation, Australien",
+    "datum": "1960-12-14",
+    "url": "https://legislation.gov.au/C1960A00087/asmade/1960-12-14/text/original/word",
+    "typ": "staat",
+    "kontext": "Gesetzestext mit dem vollständigen Abkommen und den Beiträgen aller Geberländer"
+   },
+   {
+    "n": 11,
+    "titel": "India’s Indus Strategy Is Moving Beyond The Old Treaty",
+    "hrsg": "Outlook India",
+    "datum": "2026-09-30",
+    "url": "https://www.outlookindia.com/national/indias-indus-strategy-is-moving-beyond-the-old-treaty",
+    "typ": "medien",
+    "kontext": "Indisches Nachrichtenmagazin, erklärt Bauvorhaben und Rechtsstreit, stützt sich auf Behörden"
+   },
+   {
+    "n": 12,
+    "titel": "Pakistan’s arms imports ‘grow 66pc with Chinese help’",
+    "hrsg": "Dawn",
+    "datum": "2026-03-10",
+    "url": "https://www.dawn.com/news/1980396",
+    "typ": "medien",
+    "kontext": "Große Zeitung aus Pakistan. Die Zahlen stammen von einem Friedensforschungsinstitut in Stockholm."
+   }
+  ],
+  "opfer": null,
+  "narrative": [
+   {
+    "k": "indien",
+    "konflikt": {
+     "text": "Indien sagt, der Vertrag ruhe. Das Schiedsgericht dürfe darüber nicht urteilen.",
+     "q": [
+      1,
+      5
+     ]
+    },
+    "ziele": {
+     "text": "Es sagt, die eigene Sicherheit gehe vor.",
+     "q": [
+      1,
+      5
+     ]
+    },
+    "gegner": {
+     "text": "Es sagt, Pakistan unterstütze Terror und müsse das zuerst beenden.",
+     "q": [
+      1,
+      5
+     ]
+    },
+    "unterstuetzer": []
+   },
+   {
+    "k": "pakistan",
+    "konflikt": {
+     "text": "Pakistan sagt, Verträge müssten gelten. Mit dem Anschlag habe es nichts zu tun.",
+     "q": [
+      3,
+      4,
+      9
+     ]
+    },
+    "ziele": {
+     "text": "Es will wissen, wie viel Wasser kommt.",
+     "q": [
+      3,
+      4,
+      9
+     ]
+    },
+    "gegner": {
+     "text": "Es sagt, Wasser dürfe keine Waffe sein.",
+     "q": [
+      3,
+      4,
+      9
+     ]
+    },
+    "unterstuetzer": [
+     {
+      "wer": "China",
+      "konflikt": null,
+      "ziele": {
+       "text": {
+        "$": "/text/verlauf/gruppen/1/helfer/0/grund"
+       },
+       "q": [
+        9,
+        12
+       ]
+      },
+      "gegner": null
+     }
+    ]
+   }
+  ],
+  "befunde": [
+   {
+    "zu": "Indien",
+    "text": "Bei einem Anschlag 2025 starben viele Menschen. Pakistan bestreitet jede Beteiligung. Das Schiedsgericht sagt: Der Vertrag gilt weiter.",
+    "q": [
+     1,
+     3,
+     6
+    ]
+   },
+   {
+    "zu": "Pakistan",
+    "text": "Das Schiedsgericht gibt Pakistan beim Vertrag recht. Ein Fachmann aus Pakistan sieht zurzeit keine große Gefahr. Er kritisiert auch, wie das Land mit Wasser umgeht.",
+    "q": [
+     1,
+     3
+    ]
+   },
+   {
+    "zu": "Bauern in Pakistan",
+    "text": "Forscher bestätigen: Die meisten bewässerten Felder in Pakistan hängen von diesen Flüssen ab.",
+    "q": [
+     9
+    ]
+   }
+  ],
+  "stimmen": [
+   {
+    "wer": "Bauern in Pakistan",
+    "text": "Ein Bauer sagt: Weniger Wasser heißt weniger Weizen. Dann drohen Hunger und Not, vor allem für Kinder und Mütter.",
+    "q": [
+     8
+    ]
+   },
+   {
+    "wer": "Bauern in Pakistan",
+    "text": "Ohne den Fluss steht für ihn alles still.",
+    "q": [
+     8
+    ]
+   }
+  ],
+  "eckdaten": {
+   "beginn": {
+    "text": "2025",
+    "hinweis": "Indien setzt den Wasservertrag aus",
+    "q": [
+     1,
+     3,
+     6
+    ]
+   },
+   "rechte": [],
+   "zivil": {
+    "text": "55",
+    "von": 55,
+    "bis": null,
+    "hinweis": "",
+    "q": [
+     "U"
+    ]
+   },
+   "soldaten": {
+    "text": "rund 130",
+    "von": 133,
+    "bis": null,
+    "hinweis": "",
+    "q": [
+     "U"
+    ]
+   },
+   "unklar": {
+    "text": "43",
+    "von": 43,
+    "bis": null,
+    "hinweis": "",
+    "q": [
+     "U"
+    ]
+   },
+   "gezaehlt": {
+    "ab": "Januar 2025",
+    "bis": "November 2026",
+    "gebiet": "Kaschmir und Kämpfe zwischen Indien und Pakistan",
+    "gesamt": [
+     220,
+     323
+    ]
+   },
+   "anmerkung": "",
+   "quellen": {
+    "U": {
+     "hrsg": "UCDP, Universität Uppsala",
+     "titel": "Georeferenced Event Dataset 26.1 und Monatsdaten bis November 2026 (CC BY 4.0), eigene Auswertung",
+     "datum": "2026-11",
+     "url": "https://ucdp.uu.se/downloads/",
+     "kontext": "Forschungsprogramm in Schweden, das seit Jahrzehnten Kriegstote zählt."
+    }
+   },
+   "stand": "2026-12-23"
+  },
+  "zuletzt": [
+   {
+    "d": "2026-12-09",
+    "ort": [
+     "Indus",
+     1314.4,
+     279.2
+    ],
+    "q": [
+     {
+      "h": "Arab News Pakistan",
+      "d": "2026-12-09",
+      "k": "Bericht von der UN-Konferenz, gibt vor allem die Sicht der pakistanischen Regierung wieder",
+      "u": "https://www.arabnews.pk/pakistan/pakistan-seeks-global-safeguards-against-unilateral-suspension-of-water-treaties-3009426"
+     }
+    ],
+    "st": 5,
+    "satz": {
+     "$": "/text/verlauf/stationen/5/satz"
+    },
+    "mehr": "Pakistan beruft sich auf ein Schiedsgericht. Es entschied am 31. August, dass der Vertrag mit Indien weiter gilt.",
+    "offen": "Ob Indien den Vertrag wieder anwendet. Es erkennt das Gericht nicht an."
+   }
+  ],
+  "alt": "Indusbecken und Kaschmir",
+  "vl": "Indien und Pakistan",
+  "vo": "Indusbecken und Kaschmir"
+ },
+ "karte": {
+  "id": "indus",
+  "name": {
+   "$": "/text/name"
+  },
+  "land": {
+   "$": "/text/land"
+  },
+  "region": {
+   "$": "/text/region"
+  },
+  "art": {
+   "$": "/text/art"
+  },
+  "art2": null,
+  "kurz": {
+   "$": "/text/kurz"
+  },
+  "stand_datum": {
+   "$": "/text/stand_datum"
+  },
+  "beginn_jahr": {
+   "$": "/text/beginn_jahr"
+  },
+  "x": 1324.5,
+  "y": 253.1,
+  "bekannt": false,
+  "krise": "politik",
+  "unter": "Streit um Land und Macht",
+  "karte": {
+   "wer": "Indien VS Pakistan",
+   "seit": {
+    "$": "/text/eckdaten/beginn/text"
+   },
+   "warum": "Seit 1960 regelt ein Vertrag, wer wie viel Wasser aus den gemeinsamen Flüssen nutzt. Nach einem Anschlag in Kaschmir setzte Indien ihn 2025 aus. Es gibt Pakistan eine Mitschuld, Pakistan bestreitet das.",
+   "tote": "Belegt: 55 Zivilisten, rund 130 Kämpfer. Bei 43 weiteren ist es unklar.",
+   "folgen": "Rund 80 Prozent der bewässerten Felder Pakistans hängen an diesem Wasser."
+  },
+  "folgen": [],
+  "neu": "2026-12-09",
+  "sb": 19,
+  "nz": {
+   "d": "2026-12-09",
+   "k": "Pakistan fordert Wasserschutz",
+   "o": "Indien und Pakistan"
+  },
+  "alt": {
+   "$": "/text/alt"
+  },
+  "vl": {
+   "$": "/text/vl"
+  },
+  "vo": {
+   "$": "/text/vo"
+  }
+ },
+ "teilen": {
+  "id": "indus",
+  "name": {
+   "$": "/text/name"
+  },
+  "land": {
+   "$": "/text/land"
+  },
+  "stand": {
+   "$": "/text/stand_datum"
+  },
+  "x": 1324.5,
+  "y": 253.1,
+  "seit": {
+   "$": "/text/eckdaten/beginn/text"
+  },
+  "wer": {
+   "$": "/karte/karte/wer"
+  },
+  "warum": {
+   "$": "/karte/karte/warum"
+  },
+  "worum": {
+   "$": "/text/verlauf/worum"
+  },
+  "q": [
+   "ORF",
+   "Ständiger Schiedshof",
+   "Al Jazeera",
+   "Dawn"
+  ],
+  "st": [
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/0/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/0/satz"
+    },
+    "q": [
+     "ORF"
+    ],
+    "f": null,
+    "p": []
+   },
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/1/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/1/satz"
+    },
+    "q": [
+     "Ständiger Schiedshof"
+    ],
+    "f": {
+     "d": "indus/1/0",
+     "cap": "Baglihar, Juni 2010: Staudamm am Chenab im indisch verwalteten Teil Kaschmirs.",
+     "von": "Gtsenthilnath",
+     "liz": "CC BY 3.0",
+     "a": 1
+    },
+    "p": [
+     [
+      1306.9,
+      279.3
+     ],
+     [
+      1319.5,
+      247.1
+     ],
+     [
+      1319.5,
+      247.8
+     ],
+     [
+      1319.5,
+      249.2
+     ],
+     [
+      1320.2,
+      249.2
+     ],
+     [
+      1320.9,
+      248.5
+     ],
+     [
+      1320.9,
+      249.9
+     ],
+     [
+      1320.9,
+      251.3
+     ],
+     [
+      1321.6,
+      247.1
+     ],
+     [
+      1321.6,
+      248.5
+     ],
+     [
+      1321.6,
+      249.2
+     ],
+     [
+      1321.6,
+      249.9
+     ],
+     [
+      1321.6,
+      250.6
+     ],
+     [
+      1321.6,
+      253.4
+     ],
+     [
+      1321.6,
+      254.1
+     ],
+     [
+      1321.6,
+      255.5
+     ],
+     [
+      1322.3,
+      248.5
+     ],
+     [
+      1322.3,
+      249.2
+     ],
+     [
+      1322.3,
+      250.6
+     ],
+     [
+      1322.3,
+      252
+     ],
+     [
+      1322.3,
+      254.1
+     ],
+     [
+      1322.3,
+      254.8
+     ],
+     [
+      1322.3,
+      255.5
+     ],
+     [
+      1322.3,
+      256.2
+     ],
+     [
+      1323,
+      249.9
+     ],
+     [
+      1323,
+      251.3
+     ],
+     [
+      1323,
+      255.5
+     ],
+     [
+      1323,
+      256.2
+     ],
+     [
+      1323,
+      259
+     ],
+     [
+      1323.7,
+      249.2
+     ],
+     [
+      1323.7,
+      249.9
+     ],
+     [
+      1323.7,
+      256.9
+     ],
+     [
+      1323.7,
+      258.3
+     ],
+     [
+      1324.4,
+      248.5
+     ],
+     [
+      1325.1,
+      250.6
+     ],
+     [
+      1325.1,
+      251.3
+     ],
+     [
+      1325.1,
+      259.7
+     ],
+     [
+      1325.8,
+      251.3
+     ],
+     [
+      1325.8,
+      252
+     ],
+     [
+      1325.8,
+      252.7
+     ],
+     [
+      1325.8,
+      254.1
+     ],
+     [
+      1325.8,
+      254.8
+     ],
+     [
+      1325.8,
+      260.4
+     ],
+     [
+      1326.5,
+      252.7
+     ],
+     [
+      1326.5,
+      253.4
+     ],
+     [
+      1326.5,
+      254.1
+     ],
+     [
+      1326.5,
+      261.1
+     ],
+     [
+      1327.2,
+      252.7
+     ],
+     [
+      1327.2,
+      253.4
+     ],
+     [
+      1327.2,
+      254.1
+     ],
+     [
+      1327.2,
+      260.4
+     ],
+     [
+      1327.2,
+      261.1
+     ],
+     [
+      1327.2,
+      261.8
+     ],
+     [
+      1327.2,
+      262.5
+     ],
+     [
+      1327.9,
+      262.5
+     ],
+     [
+      1328.6,
+      254.8
+     ],
+     [
+      1328.6,
+      261.1
+     ],
+     [
+      1328.6,
+      261.8
+     ],
+     [
+      1329.3,
+      258.3
+     ],
+     [
+      1329.3,
+      261.8
+     ],
+     [
+      1330,
+      262.5
+     ],
+     [
+      1330,
+      263.9
+     ],
+     [
+      1332.1,
+      252.7
+     ]
+    ]
+   },
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/2/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/2/satz"
+    },
+    "q": [
+     "Ständiger Schiedshof",
+     "Al Jazeera",
+     "ORF"
+    ],
+    "f": null,
+    "p": [
+     [
+      1306.9,
+      279.3
+     ],
+     [
+      1307.6,
+      316.4
+     ],
+     [
+      1316,
+      283.5
+     ],
+     [
+      1317.4,
+      249.2
+     ],
+     [
+      1318.1,
+      249.2
+     ],
+     [
+      1319.5,
+      247.1
+     ],
+     [
+      1320.2,
+      251.3
+     ],
+     [
+      1320.2,
+      252
+     ],
+     [
+      1320.2,
+      252.7
+     ],
+     [
+      1320.9,
+      249.2
+     ],
+     [
+      1320.9,
+      251.3
+     ],
+     [
+      1321.6,
+      247.1
+     ],
+     [
+      1321.6,
+      249.2
+     ],
+     [
+      1321.6,
+      253.4
+     ],
+     [
+      1321.6,
+      254.1
+     ],
+     [
+      1322.3,
+      249.2
+     ],
+     [
+      1323,
+      249.9
+     ],
+     [
+      1323,
+      254.8
+     ],
+     [
+      1323,
+      256.2
+     ],
+     [
+      1323.7,
+      247.8
+     ],
+     [
+      1323.7,
+      249.9
+     ],
+     [
+      1323.7,
+      256.2
+     ],
+     [
+      1325.1,
+      253.4
+     ],
+     [
+      1325.1,
+      257.6
+     ],
+     [
+      1325.8,
+      250.6
+     ],
+     [
+      1325.8,
+      254.8
+     ],
+     [
+      1325.8,
+      266.7
+     ],
+     [
+      1326.5,
+      252
+     ],
+     [
+      1326.5,
+      254.1
+     ],
+     [
+      1326.5,
+      259.7
+     ],
+     [
+      1326.5,
+      261.1
+     ],
+     [
+      1327.2,
+      254.1
+     ],
+     [
+      1327.2,
+      261.8
+     ],
+     [
+      1327.9,
+      252
+     ],
+     [
+      1327.9,
+      262.5
+     ],
+     [
+      1328.6,
+      259
+     ],
+     [
+      1330,
+      255.5
+     ],
+     [
+      1330,
+      260.4
+     ],
+     [
+      1330.7,
+      259.7
+     ],
+     [
+      1330.7,
+      261.8
+     ],
+     [
+      1331.4,
+      261.1
+     ],
+     [
+      1331.4,
+      263.2
+     ],
+     [
+      1332.8,
+      278.6
+     ]
+    ]
+   },
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/3/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/3/satz"
+    },
+    "q": [
+     "Dawn"
+    ],
+    "f": null,
+    "p": [
+     [
+      1306.9,
+      279.3
+     ],
+     [
+      1307.6,
+      316.4
+     ],
+     [
+      1316,
+      283.5
+     ],
+     [
+      1317.4,
+      249.2
+     ],
+     [
+      1318.1,
+      249.2
+     ],
+     [
+      1319.5,
+      247.1
+     ],
+     [
+      1320.2,
+      251.3
+     ],
+     [
+      1320.2,
+      252
+     ],
+     [
+      1320.2,
+      252.7
+     ],
+     [
+      1320.9,
+      249.2
+     ],
+     [
+      1320.9,
+      251.3
+     ],
+     [
+      1321.6,
+      247.1
+     ],
+     [
+      1321.6,
+      249.2
+     ],
+     [
+      1321.6,
+      253.4
+     ],
+     [
+      1321.6,
+      254.1
+     ],
+     [
+      1322.3,
+      249.2
+     ],
+     [
+      1323,
+      249.9
+     ],
+     [
+      1323,
+      254.8
+     ],
+     [
+      1323,
+      256.2
+     ],
+     [
+      1323.7,
+      247.8
+     ],
+     [
+      1323.7,
+      249.9
+     ],
+     [
+      1323.7,
+      256.2
+     ],
+     [
+      1325.1,
+      253.4
+     ],
+     [
+      1325.1,
+      257.6
+     ],
+     [
+      1325.8,
+      250.6
+     ],
+     [
+      1325.8,
+      254.8
+     ],
+     [
+      1325.8,
+      266.7
+     ],
+     [
+      1326.5,
+      252
+     ],
+     [
+      1326.5,
+      254.1
+     ],
+     [
+      1326.5,
+      259.7
+     ],
+     [
+      1326.5,
+      261.1
+     ],
+     [
+      1327.2,
+      254.1
+     ],
+     [
+      1327.2,
+      261.8
+     ],
+     [
+      1327.9,
+      252
+     ],
+     [
+      1327.9,
+      262.5
+     ],
+     [
+      1328.6,
+      259
+     ],
+     [
+      1330,
+      255.5
+     ],
+     [
+      1330,
+      260.4
+     ],
+     [
+      1330.7,
+      259.7
+     ],
+     [
+      1330.7,
+      261.8
+     ],
+     [
+      1331.4,
+      261.1
+     ],
+     [
+      1331.4,
+      263.2
+     ],
+     [
+      1332.8,
+      278.6
+     ]
+    ]
+   },
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/4/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/4/satz"
+    },
+    "q": [
+     "Ständiger Schiedshof",
+     "News On AIR"
+    ],
+    "f": null,
+    "p": [
+     [
+      1319.5,
+      247.1
+     ],
+     [
+      1322.3,
+      254.8
+     ],
+     [
+      1324.4,
+      249.9
+     ],
+     [
+      1324.4,
+      252
+     ],
+     [
+      1325.8,
+      254.1
+     ],
+     [
+      1327.2,
+      254.1
+     ],
+     [
+      1329.3,
+      261.8
+     ],
+     [
+      1330,
+      255.5
+     ],
+     [
+      1330,
+      260.4
+     ],
+     [
+      1330.7,
+      259.7
+     ],
+     [
+      1331.4,
+      261.1
+     ],
+     [
+      1332.1,
+      254.8
+     ]
+    ]
+   },
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/5/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/5/satz"
+    },
+    "q": [
+     "Arab News Pakistan"
+    ],
+    "f": null,
+    "p": [
+     [
+      1319.5,
+      247.1
+     ],
+     [
+      1322.3,
+      254.8
+     ],
+     [
+      1324.4,
+      249.9
+     ],
+     [
+      1324.4,
+      252
+     ],
+     [
+      1325.8,
+      254.1
+     ],
+     [
+      1327.2,
+      254.1
+     ],
+     [
+      1329.3,
+      261.8
+     ],
+     [
+      1330,
+      255.5
+     ],
+     [
+      1330,
+      260.4
+     ],
+     [
+      1330.7,
+      259.7
+     ],
+     [
+      1331.4,
+      261.1
+     ],
+     [
+      1332.1,
+      254.8
+     ]
+    ]
+   }
+  ],
+  "tote": [
+   {
+    "k": "Zivilisten",
+    "t": {
+     "$": "/text/eckdaten/zivil/text"
+    },
+    "h": ""
+   },
+   {
+    "k": "Soldaten und Kämpfer",
+    "t": {
+     "$": "/text/eckdaten/soldaten/text"
+    },
+    "h": ""
+   },
+   {
+    "k": "Nicht zuzuordnen",
+    "t": {
+     "$": "/text/eckdaten/unklar/text"
+    },
+    "h": ""
+   }
+  ],
+  "totq": [
+   "UCDP"
+  ],
+  "zeitraum": "Januar 2025 bis November 2026, Kaschmir und Kämpfe zwischen Indien und Pakistan",
+  "anm": "",
+  "totst": {
+   "$": "/text/eckdaten/stand"
+  },
+  "narr": [
+   {
+    "n": "Indien",
+    "t": {
+     "$": "/text/narrative/0/konflikt/text"
+    },
+    "q": [
+     "Ständiger Schiedshof",
+     "News On AIR"
+    ]
+   },
+   {
+    "n": "Pakistan",
+    "t": {
+     "$": "/text/narrative/1/konflikt/text"
+    },
+    "q": [
+     "Al Jazeera",
+     "Arab News Pakistan",
+     "Dawn"
+    ]
+   }
+  ],
+  "n": [
+   [
+    "Kishanganga-Staudamm",
+    1323.8,
+    247.4
+   ],
+   [
+    "Baglihar-Staudamm",
+    1329.2,
+    257.5
+   ],
+   [
+    "Marala-Wehr am Chenab",
+    1325.6,
+    260.8
+   ],
+   [
+    "Mangla-Stausee",
+    1320.7,
+    257.6
+   ]
+  ],
+  "alt": {
+   "$": "/text/alt"
+  },
+  "vl": {
+   "$": "/text/vl"
+  },
+  "vo": {
+   "$": "/text/vo"
+  }
+ },
+ "suche": {
+  "g": [
+   "Indien",
+   "Pakistan"
+  ],
+  "w": "Abschnitte Adnan Ankündigung Anschlag Anwohner Auflagen Baustellen Beiträgen Bestand Bleibt Bundesrepublik Chenab Chinas Commission Damm Datum Davon Dera Dhabi Durchfluss Ecological Economics Entscheidungen Fachgutachter Flussdaten Flusses Flusssystems Flüssen Fällt Führt Großeltern Haag Höhe Indus Indusbecken Institute Ismail Kaschmir Kaschmirs Khan Klimaminister Kontrollen Kraftwerke Kraftwerks Landwirtschaft Mangelernährung Mark Mütter Müttern Ober- Peace Permanent Ramban Ratle Report Sawalkote Schaden Schiedsgericht Sitzung Speicher Speicherfähigkeit Staudamm Staudamms Staudämme Stauräume Stauseen Terrors Threat Tropfen UN-Konferenz UN-Wasserkonferenz Umleitungen Unterlauf Urteile Verträge Vorwarnung Waffe Wasserabkommen Wasserbauten Wasserkraftwerke Wasserminister Wasserstand Wasservertrag Weizen Weizenbauer Zeitplan Zusage Zuschuss"
+ }
+}

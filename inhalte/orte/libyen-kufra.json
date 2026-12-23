@@ -1,0 +1,975 @@
+{
+ "id": "libyen-kufra",
+ "text": {
+  "id": "libyen-kufra",
+  "name": "Libyen, Kufra",
+  "land": "Libyen",
+  "region": "Nordafrika",
+  "lat": 24.2,
+  "lon": 23.3,
+  "alltag_land": "Libyen",
+  "art": "zuflucht",
+  "art2": "versorgung",
+  "kurz": "In der libyschen Wüstenstadt Kufra suchen Zehntausende Schutz vor dem Krieg im Sudan. Über denselben Ort laufen nach UN-Berichten Waffen in diesen Krieg.",
+  "beginn_jahr": 2023,
+  "dauer_worte": "Länger, als ein Bachelorstudium dauert",
+  "reichweite": "grenzen",
+  "verlauf": {
+   "wo": "Wüstenstadt im Südosten von Libyen in Nordafrika, nahe der Grenze zum Sudan.",
+   "worum": "Menschen fliehen vor dem Krieg im Sudan hierher und sind auch hier nicht sicher.",
+   "menschen": "Ohne Papiere und Geld gibt es kaum Hilfe. Menschen können festgenommen und abgeschoben werden.",
+   "bleibt": "Der Krieg im Sudan geht weiter. In Libyen haben Geflüchtete kein eigenes Schutzrecht.",
+   "gruppen": [
+    {
+     "k": "gefl",
+     "typ": "menschen",
+     "name": "Geflüchtete in Kufra",
+     "wer": "Vor allem Familien aus dem Sudan.",
+     "will": "Eltern wünschen sich Sicherheit und Schule für ihre Kinder.",
+     "q": [
+      2,
+      7
+     ],
+     "helfer": [
+      {
+       "wer": "Hilfswerke der Vereinten Nationen",
+       "womit": "Sie erfassen Geflüchtete und helfen bei Gesundheit, Wasser und Schutz.",
+       "grund": "Das ist Auftrag der Vereinten Nationen: Ihre Charta verlangt, Frieden zu sichern und bei Not zusammenzuarbeiten.",
+       "eigen": null,
+       "q": [
+        4,
+        5,
+        12
+       ],
+       "kurz": "Vereinte Nationen",
+       "ab": 2026
+      },
+      {
+       "wer": "Schulen und Bewohner in Kufra",
+       "womit": "Libysche Lehrer öffneten ihre Schule für Hunderte Kinder aus dem Sudan.",
+       "grund": null,
+       "eigen": null,
+       "q": [
+        7
+       ],
+       "kurz": null
+      }
+     ],
+     "anders": {
+      "text": "Eine Hilfsgruppe aus Frankreich musste 2026 gehen. Die Vereinigten Staaten hatten Geld gestrichen.",
+      "q": [
+       7
+      ]
+     }
+    },
+    {
+     "k": "haftar",
+     "typ": "bewaffnete",
+     "name": "Führung in Ostlibyen",
+     "wer": "Die Familie Haftar und ihre Truppen. Sie beherrschen auch Kufra.",
+     "will": "Ihre Behörden bitten um Hilfe bei Abschiebungen.",
+     "q": [
+      9,
+      10
+     ],
+     "helfer": [
+      {
+       "wer": "Vereinigte Arabische Emirate",
+       "womit": "Sie helfen seit 2014 laut Fachleuten mit Waffen und bezahlten Kämpfern.",
+       "grund": "Die Emirate streiten die meisten dieser Vorwürfe ab.",
+       "eigen": "Fachleute nennen Rohstoffe, Häfen, Handelswege, Einfluss und den Kampf gegen politische Islamisten.",
+       "q": [
+        9
+       ],
+       "kurz": "Emirate (umstritten)",
+       "ab": 2014
+      },
+      {
+       "wer": "Russland",
+       "womit": "Es pflegt enge Beziehungen zu Haftar. Russische Kämpfer halfen ihm im Krieg um Tripolis.",
+       "grund": null,
+       "eigen": "Fachleute sagen: Libyen ist für Russland das Drehkreuz für Waffen und Soldaten nach Afrika.",
+       "q": [
+        9,
+        11
+       ],
+       "kurz": "Russland",
+       "ab": 2019
+      },
+      {
+       "wer": "Europäische Union",
+       "womit": "Sie gibt seit 2026 mehr Geld, um Boote nach Europa zu stoppen. Eine Rettungsstelle ist geplant.",
+       "grund": "Die EU sagt: Sie will weniger unerlaubte Einreisen und Leben auf dem Meer retten.",
+       "eigen": null,
+       "q": [
+        10
+       ],
+       "kurz": null
+      }
+     ],
+     "anders": {
+      "text": "Fachleute warnen: Haftar nutzt seine Rolle als Grenzwächter als Druckmittel gegen Europa. Einer nennt es eine Art Lösegeld.",
+      "q": [
+       10
+      ]
+     }
+    },
+    {
+     "k": "sudan",
+     "typ": "bewaffnete",
+     "name": "Kriegsparteien im Sudan",
+     "wer": "Die Armee des Sudan und die Miliz RSF kämpfen gegeneinander.",
+     "will": null,
+     "q": [
+      7
+     ],
+     "helfer": [
+      {
+       "wer": "Vereinigte Arabische Emirate",
+       "womit": "Sie gelten laut Fachleuten als wichtigster Helfer der Miliz. Es geht um Waffen und bezahlte ausländische Kämpfer.",
+       "grund": "Die Emirate bestreiten, dass sie der Miliz Waffen geben.",
+       "eigen": "Fachleute sagen: Sie verdienen am Gold aus dem Sudan und wollen Einfluss.",
+       "q": [
+        1,
+        9
+       ],
+       "kurz": "Emirate (umstritten)",
+       "ab": 2023
+      }
+     ],
+     "anders": {
+      "text": "Ein Bericht für die Vereinten Nationen nannte die Hinweise 2024 glaubhaft. In einem späteren Bericht fehlte das Thema.",
+      "q": [
+       9
+      ]
+     }
+    },
+    {
+     "k": "eu",
+     "typ": "ausland",
+     "name": "Europäische Union",
+     "wer": "Sie arbeitet mit den Behörden in Ostlibyen zusammen.",
+     "will": "Sie will, dass weniger Menschen einwandern.",
+     "q": [
+      5,
+      10
+     ],
+     "helfer": [
+      {
+       "wer": "Führung in Ostlibyen",
+       "womit": "Sie sollen Boote aufhalten, bevor sie Europa erreichen.",
+       "grund": null,
+       "eigen": "Fachleute sagen: Sie bekommen dafür Geld und Anerkennung.",
+       "q": [
+        10
+       ],
+       "kurz": null
+      }
+     ],
+     "anders": {
+      "text": "Die EU will weniger Ankommende. Diplomaten sagen: Sie fürchtet auch den Einfluss von Russland und der Türkei in Libyen.",
+      "q": [
+       10
+      ]
+     }
+    }
+   ],
+   "stationen": [
+    {
+     "jahr": "2023",
+     "satz": "Im Sudan beginnt ein Krieg. Viele Menschen fliehen nach Kufra.",
+     "warum": "Kufra ist die erste libysche Stadt hinter der Grenze.",
+     "q": [
+      4,
+      7
+     ],
+     "lage": [
+      [
+       "sudan",
+       "druck",
+       "gefl"
+      ]
+     ],
+     "nr": "0",
+     "beginn": {
+      "$": "/text/eckdaten/beginn/hinweis"
+     },
+     "text": "2023 beginnt im Sudan der Krieg zwischen der Armee und der Miliz RSF. Viele Menschen fliehen nach Kufra, die erste libysche Stadt hinter der Grenze [4][7]."
+    },
+    {
+     "jahr": "2025",
+     "satz": "Die Grenze zum Sudan wird geschlossen. Viele Frachtflüge landen in Kufra.",
+     "warum": "Forscher sehen darin Nachschub für den Krieg. Die Arabischen Emirate bestreiten Waffenhilfe.",
+     "q": [
+      7,
+      9
+     ],
+     "lage": [
+      [
+       "sudan",
+       "druck",
+       "gefl"
+      ]
+     ],
+     "nr": "1",
+     "text": "Seit Juli 2025 ist die Grenze zu, der Weg führt nun über den Tschad. Zugleich landen in Kufra viele Frachtflüge. Forscher sehen darin Nachschub für die RSF [7][9]."
+    },
+    {
+     "jahr": "Dezember 2025",
+     "satz": "UN-Fachleute listen Hunderte Frachtflüge aus den Emiraten nach Ostlibyen auf, gut die Hälfte davon nach Kufra.",
+     "warum": null,
+     "q": [
+      9
+     ],
+     "lage": [],
+     "nr": "n0",
+     "text": "UN-Fachleute zählen bis Ende 2025 Hunderte Flüge aus den Emiraten nach Ostlibyen, gut die Hälfte nach Kufra. Die Emirate bestreiten Waffenhilfe [9]."
+    },
+    {
+     "jahr": "11. November 2026",
+     "satz": "Behörden schieben Hunderte Menschen aus dem Tschad von Kufra aus ab, Dutzende auf offenen Ladeflächen.",
+     "warum": null,
+     "q": [
+      8
+     ],
+     "lage": [
+      [
+       "haftar",
+       "druck",
+       "gefl"
+      ]
+     ],
+     "nr": "n1",
+     "text": "Für Geflüchtete wird es enger. Im November 2026 schieben Behörden Hunderte Menschen aus dem Tschad von Kufra aus ab, Dutzende auf offenen Ladeflächen [8]."
+    },
+    {
+     "jahr": "2026",
+     "satz": "Behörden in Ostlibyen nehmen Tausende Menschen fest und schieben Menschen ab.",
+     "warum": "Wer sich anmelden will, braucht Papiere, Geld und einen libyschen Bürgen.",
+     "q": [
+      3,
+      4,
+      8
+     ],
+     "lage": [
+      [
+       "haftar",
+       "druck",
+       "gefl"
+      ]
+     ],
+     "nr": "2",
+     "text": "Wer sich anmelden will, braucht Papiere, Geld und einen libyschen Bürgen. Tausende werden in Ostlibyen festgenommen, Menschen werden abgeschoben [3][4][8]."
+    },
+    {
+     "jahr": "2026",
+     "satz": "Ein neuer Anführer übernimmt die Truppen in Ostlibyen. Für Geflüchtete bleibt es unsicher.",
+     "warum": "Er folgt auf seinen Vater. Europa zahlt weiter, damit weniger Menschen einwandern.",
+     "q": [
+      3,
+      5,
+      6,
+      10
+     ],
+     "lage": [
+      [
+       "haftar",
+       "druck",
+       "gefl"
+      ],
+      [
+       "eu",
+       "hilfe",
+       "haftar"
+      ],
+      [
+       "eu",
+       "hilfe",
+       "gefl"
+      ]
+     ],
+     "nr": "3",
+     "text": "In Ostlibyen übernimmt ein Sohn von seinem Vater die Truppen. Europa zahlt weiter, damit weniger Menschen einwandern. Für Geflüchtete bleibt es unsicher [3][5][6][10]."
+    }
+   ]
+  },
+  "entstehung": "Im April 2023 begann im Sudan der Krieg zwischen der Armee und der Miliz RSF, den „Rapid Support Forces“. Kufra ist die erste libysche Stadt hinter der Grenze [7]. Mehr als vier von fünf Geflüchteten aus dem Sudan kamen hier ins Land [4]. Das Gebiet beherrschen die Truppen der Familie Haftar [9]. Libyen hat die Genfer Flüchtlingskonvention nicht unterschrieben, sein Recht unterscheidet nicht zwischen Flucht und unerlaubter Einreise [2]. Die Behörden im Osten verlangen für die Anmeldung Papiere, einen libyschen Bürgen und 500 Dinar. Wer das nicht hat, kommt schwer an Hilfe und kann festgenommen und abgeschoben werden [4]. Seit Juli 2025 ist die Grenze zum Sudan zu, der Weg führt nun über den Tschad [7]. UN-Fachleute listeten bis Ende 2025 Hunderte Frachtflüge der Emirate nach Ostlibyen auf, gut die Hälfte nach Kufra. Die Stiftung Wissenschaft und Politik nennt den Ort ein Drehkreuz für Nachschub an die RSF [9].",
+  "stand": "Am 21. Dezember 2026 machte das Parlament in Ostlibyen Saddam Haftar zum Oberbefehlshaber der Truppen, die auch Kufra beherrschen. Er folgt auf seinen Vater Khalifa [6]. Zwei Tage zuvor warf eine libysche Menschenrechtsorganisation den Vereinigten Arabischen Emiraten vor, noch im Dezember Waffen über Bengasi und Kufra an die RSF geliefert zu haben [1]. Die Emirate bestreiten solche Hilfe [9]. Für die Geflüchteten wird das Bleiben unsicherer: Im September nahmen Behörden in Ostlibyen nach UN-Angaben Tausende Menschen fest, die meisten aus dem Sudan und dem Südsudan [3]. Am 11. November schoben Behörden Hunderte Menschen aus dem Tschad von Kufra aus ab, Dutzende davon auf offenen Ladeflächen durch die Wüste [8]. Auch die Versorgung ist brüchig: Im September fehlte im einzigen Diabeteszentrum das Insulin, und vier der sechs Krankenwagen standen still [5].",
+  "stand_datum": "2026-12-21",
+  "ausblick": "Ende Dezember soll Saddam Haftar sein Amt antreten [6]. Was das für Kufra heißt, ist offen. Eine Rückkehr hängt vom Krieg im Westen des Sudan ab. Eine Familie aus der Stadt El Fasher schließt sie derzeit aus [2]. Die Behörden im Osten baten die EU um Hilfe bei Abschiebungen auch in den Sudan. Seit November läuft ein von der EU bezahlter Versuch für Rückreisen, laut der UN-Organisation für Migration freiwillig [10]. Besserung hieße: Anmeldung ohne Bürgen und Gebühr, dazu Ärzte und Medikamente. Schlechter würde es mit weiteren Sammelabschiebungen oder neuen Klinikgebühren für Ausländer [5].",
+  "umstritten": "Wie viele Geflüchtete in Kufra leben, ist unklar. Viele ziehen weiter, und Stadt und UN schätzen verschieden [4][7]. Den Vorwurf der Waffenflüge im Dezember erhebt eine einzelne libysche Organisation [1]. Die Flugliste der UN-Fachleute reicht bis Ende 2025 [9].",
+  "blickwinkel": [
+   {
+    "wer": "Rasha und Hassan, Eltern aus El Fasher",
+    "sicht": "Sie flohen mit fünf Kindern und brauchten nach einer Panne acht Tage bis Kufra. Zurück können sie nicht, ihr Haus ist zerstört. In Libyen sehen sie keine Sicherheit. Hassan hofft auf Europa, damit die Kinder weiter lernen können.",
+    "q": [
+     2
+    ]
+   },
+   {
+    "wer": "Geflüchtete, die in Kufra arbeiten und lehren",
+    "sicht": "Nafissa Boubaker kocht in einem Café Kaffee wie zu Hause. Geflüchtete Lehrkräfte unterrichten nachmittags Hunderte sudanesische Kinder in einer libyschen Schule, die meisten ohne Lohn. Sie bitten um Bücher, Hefte und einen Schulbus.",
+    "q": [
+     7
+    ]
+   },
+   {
+    "wer": "Stadtverwaltung und Behörden unter Haftar",
+    "sicht": "Der Bürgermeister nennt die Geflüchteten Gäste und Brüder, für die man auf Anweisung Haftars sorge. Der damalige Leiter der ostlibyschen Migrationsbehörde sagte im Juli, Migranten würden menschlich behandelt. Zugleich bat er um Hilfe bei Abschiebungen.",
+    "q": [
+     7,
+     10
+    ]
+   },
+   {
+    "wer": "Vereinigte Arabische Emirate",
+    "sicht": "Die Regierung in Abu Dhabi weist zurück, die RSF militärisch zu unterstützen. Sie verweist auf einen veröffentlichten UN-Bericht, in dem der Vorwurf aus dem Vorjahr nicht mehr stand. In einem durchgesickerten Entwurf dieses Berichts war er noch enthalten.",
+    "q": [
+     9
+    ]
+   }
+  ],
+  "groesse": [
+   {
+    "worte": "Nach Schätzung der Stadt leben in Kufra fast so viele Geflüchtete aus dem Sudan, wie der Ort sonst Einwohner hat.",
+    "beleg": {
+     "zahl": "60.000 Geflüchtete laut Stadtverwaltung, 40.000 bis 45.000 laut UN-Flüchtlingshilfswerk",
+     "bezug": "Verglichen mit der üblichen Einwohnerzahl; der Vergleich stammt aus der Reportage. Nach UN-Schätzung ist das Verhältnis kleiner. Eine libysche Organisation nannte im Dezember 2026 ebenfalls rund 60.000.",
+     "stand": "2026-03-29",
+     "q": [
+      7,
+      4,
+      2
+     ]
+    }
+   },
+   {
+    "worte": "Nur etwa jeder siebte Mensch, der seit Kriegsbeginn aus dem Sudan nach Libyen kam, wurde beim UN-Flüchtlingshilfswerk registriert.",
+    "beleg": {
+     "zahl": "77.914 von geschätzt 569.702 Menschen",
+     "bezug": "Ganz Libyen, Ankünfte seit April 2023; 77.914 : 569.702 = 13,7 %",
+     "stand": "2026-10-31",
+     "q": [
+      3
+     ]
+    }
+   },
+   {
+    "worte": "In fast allen Stationen der medizinischen Grundversorgung arbeitet kein fester Arzt.",
+    "beleg": {
+     "zahl": "9 von 10 Stationen",
+     "bezug": "Einrichtungen der Grundversorgung in der Stadt Kufra, erhoben im August und September 2026. Ärzteteams der Weltgesundheitsorganisation helfen zeitweise aus.",
+     "stand": "2026-09-30",
+     "q": [
+      5
+     ]
+    }
+   }
+  ],
+  "warum": {
+   "text": "Wo Kufra in deutschen Medien auftaucht, geht es nach unserem Eindruck meist um Waffenflüge. Die Stadt fällt zwischen zwei Themen: Bei Libyen geht es hier um Boote auf dem Mittelmeer, beim Sudan um die Front. Wer in der Wüste dazwischen festsitzt, kommt in beiden Berichten kaum vor. Auch Geldgeber sehen wenig hin: Libyen gelte als stabil und sei deshalb unterfinanziert, sagt der Leiter einer Hilfsorganisation im Land [7]. Verlässliche Zahlen fehlen [3]. Und die EU baut die Zusammenarbeit mit den Behörden aus, die hier abschieben [10].",
+   "gruende": [
+    "ueberlagerung",
+    "zahlen",
+    "verstrickung"
+   ],
+   "art": "einschätzung"
+  },
+  "deutschland": {
+   "text": "Die EU bezahlt in Kufra ärztliche Hilfe mit, etwa gegen Tuberkulose [5]. Gleichzeitig arbeitet sie mit den Behörden der Familie Haftar zusammen, um Migration zu begrenzen. Im Oktober genehmigte sie dafür weitere 25 Millionen Euro [10]. Eine eigene deutsche Rolle in Kufra fanden wir nicht."
+  },
+  "deutsch_lesen": [
+   {
+    "medium": "ARD Weltspiegel",
+    "titel": "Libyen: Entkommen aus dem Sudan",
+    "datum": "2025-11-23",
+    "url": "https://www.ardmediathek.de/video/weltspiegel/libyen-entkommen-aus-dem-sudan/ard/Y3JpZDovL2Rhc2Vyc3RlLmRlL3dlbHRzcGllZ2VsL2U4NzA4ZDkwLTU1ZmEtNGRmYi04YmFmLWEzY2M1ZTY5NGZjYg"
+   },
+   {
+    "medium": "taz",
+    "titel": "Illegale Rüstungsexporte nach Sudan: Wie Waffen aus Europa nach Darfur gelangen",
+    "datum": "2025-12-07",
+    "url": "https://taz.de/Illegale-Ruestungsexporte-in-den-Sudan/!6127396/"
+   }
+  ],
+  "echo": {
+   "bundestag": {
+    "n": 67,
+    "titel": "„Libyen“"
+   },
+   "wiki": {
+    "n": null,
+    "text": "Einen eigenen Artikel zu diesem Konflikt haben wir in der deutschen Wikipedia nicht gefunden."
+   }
+  },
+  "quellen": [
+   {
+    "n": 1,
+    "titel": "Libyan human rights body accuses UAE of violating arms embargo, calls for international action",
+    "hrsg": "The Libya Observer",
+    "datum": "2026-12-20",
+    "url": "https://libyaobserver.ly/news/libyan-human-rights-body-accuses-uae-violating-arms-embargo-calls-international-action",
+    "typ": "medien",
+    "kontext": "Libysches Nachrichtenportal; gibt die Erklärung einer Menschenrechtsorganisation ohne Gegenprüfung wieder"
+   },
+   {
+    "n": 2,
+    "titel": "Sudanesen in Libyen: festsitzen ohne Rückkehr und ohne Rechtsschutz (arabisch)",
+    "hrsg": "Al Jazeera",
+    "datum": "2026-12-18",
+    "url": "https://www.aljazeera.net/news/2026/12/18/%d8%a7%d9%84%d8%b3%d9%88%d8%af%d8%a7%d9%86%d9%8a%d9%88%d9%86-%d9%81%d9%8a-%d9%84%d9%8a%d8%a8%d9%8a%d8%a7-%d8%ad%d9%83%d8%a7%d9%8a%d8%a7%d8%aa-%d8%b9%d8%a7%d9%84%d9%82%d8%a9-%d8%a8%d9%8a%d9%86",
+    "typ": "medien",
+    "kontext": "Sender aus Katar; Gespräche mit einer geflüchteten Familie und einer libyschen Organisation"
+   },
+   {
+    "n": 3,
+    "titel": "CORE Libya: Sudanese Refugees and Asylum-Seekers, October 2026",
+    "hrsg": "UN-Flüchtlingshilfswerk (UNHCR)",
+    "datum": "2026-11-15",
+    "url": "https://data.unhcr.org/en/documents/details/125199",
+    "typ": "un",
+    "kontext": "Monatliche Übersicht; Ankünfte sind geschätzt, weil Behörden Daten nur unregelmäßig teilen"
+   },
+   {
+    "n": 4,
+    "titel": "Sudan Regional Refugee Response Plan in Libya, January–December 2026",
+    "hrsg": "UNHCR und Partner",
+    "datum": "2026-03-08",
+    "url": "https://reliefweb.int/report/libya/sudan-regional-refugee-response-plan-libya-january-december-2026",
+    "typ": "un",
+    "kontext": "Hilfsplan mit Spendenaufruf; das Hilfswerk selbst registriert nur in Tripolis"
+   },
+   {
+    "n": 5,
+    "titel": "Al Kufra Health Response, 19 July – 30 September 2026",
+    "hrsg": "Weltgesundheitsorganisation (WHO) Libyen",
+    "datum": "2026-09-30",
+    "url": "https://www.emro.who.int/images/stories/libya/AlKufra_Health_Response-19-July-30-Sep-2026.pdf",
+    "typ": "un",
+    "kontext": "Einsatzbericht der WHO aus Kliniken in Kufra; wirbt zugleich für weitere Mittel"
+   },
+   {
+    "n": 6,
+    "titel": "Saddam Haftar Replaces Father as Eastern Libya’s Military Commander",
+    "hrsg": "The Defense Post",
+    "datum": "2026-12-22",
+    "url": "https://thedefensepost.com/2026/12/22/saddam-haftar-libya-commander/",
+    "typ": "medien",
+    "kontext": "Fachportal für Militärthemen; fasst Berichte anderer Medien und die Mitteilung der Truppen zusammen"
+   },
+   {
+    "n": 7,
+    "titel": "The Libyan desert oasis that welcomes thousands of Sudanese",
+    "hrsg": "El País",
+    "datum": "2026-03-29",
+    "url": "https://english.elpais.com/international/2026-03-29/the-libyan-desert-oasis-that-welcomes-thousands-of-sudanese-the-refugees-are-our-guests-they-are-our-brothers.html",
+    "typ": "medien",
+    "kontext": "Reportage aus Kufra mit Geflüchteten, Helfern und Bürgermeister"
+   },
+   {
+    "n": 8,
+    "titel": "Report: Human Rights Violations in Libya during November 2026",
+    "hrsg": "Libya Crimes Watch",
+    "datum": "2026-12-05",
+    "url": "https://lcw.ngo/en/blog/report-human-rights-violations-in-libya-during-november-2026/",
+    "typ": "ngo",
+    "kontext": "Libysche Menschenrechtsorganisation; sammelt Fälle aus beiden Landesteilen"
+   },
+   {
+    "n": 9,
+    "titel": "The Destabilising Role of the United Arab Emirates in African Conflicts",
+    "hrsg": "Stiftung Wissenschaft und Politik (SWP)",
+    "datum": "2026-05-13",
+    "url": "https://www.swp-berlin.org/10.18449/2026C19/",
+    "typ": "forschung",
+    "kontext": "Institut, das Bundestag und Bundesregierung berät; wertet Berichte von UN-Fachleuten aus"
+   },
+   {
+    "n": 10,
+    "titel": "How migration pushed Europe to cut deals with Libya's Haftars",
+    "hrsg": "Reuters, veröffentlicht bei Al-Monitor",
+    "datum": "2026-12-21",
+    "url": "https://www.al-monitor.com/originals/2026/12/how-migration-pushed-europe-cut-deals-libyas-haftars",
+    "typ": "medien",
+    "kontext": "Recherche einer Nachrichtenagentur mit EU-Vertretern und Migranten; Ostlibyens Behörden antworteten kaum"
+   },
+   {
+    "n": 11,
+    "titel": "Russia’s most important Middle East base is not where you think",
+    "hrsg": "Atlantic Council, Washington",
+    "datum": "2025-12-18",
+    "url": "https://www.atlanticcouncil.org/blogs/menasource/russias-most-important-middle-east-base-is-not-where-you-think/",
+    "typ": "forschung",
+    "kontext": "Denkfabrik aus Washington, tritt für enge Bindungen zwischen Amerika und Europa ein. Der Autor arbeitete früher im amerikanischen Außenministerium."
+   },
+   {
+    "n": 12,
+    "titel": "Charta der Vereinten Nationen, Kapitel I: Ziele und Grundsätze",
+    "hrsg": "Vereinte Nationen",
+    "datum": "1945-06-26",
+    "url": "https://www.un.org/en/about-us/un-charter/chapter-1",
+    "typ": "un",
+    "kontext": "Gründungsvertrag von 1945. Er nennt die Ziele der Vereinten Nationen, nicht diesen Ort."
+   }
+  ],
+  "opfer": null,
+  "narrative": [
+   {
+    "k": "eu",
+    "konflikt": {
+     "text": "Die EU sagt, sie müsse mit beiden Seiten in Libyen reden.",
+     "q": [
+      10
+     ]
+    },
+    "ziele": {
+     "text": "Sie sagt, so kämen weniger Menschen und Leben würden gerettet.",
+     "q": [
+      10
+     ]
+    },
+    "gegner": null,
+    "unterstuetzer": []
+   },
+   {
+    "k": "sudan",
+    "konflikt": null,
+    "ziele": null,
+    "gegner": null,
+    "unterstuetzer": [
+     {
+      "wer": "Vereinigte Arabische Emirate",
+      "konflikt": null,
+      "ziele": {
+       "text": {
+        "$": "/text/verlauf/gruppen/2/helfer/0/grund"
+       },
+       "q": [
+        1,
+        9
+       ]
+      },
+      "gegner": null
+     }
+    ]
+   },
+   {
+    "k": "haftar",
+    "konflikt": {
+     "text": "Der Bürgermeister sagt, Geflüchtete seien Gäste. Ein Beamter sagt, Migranten würden menschlich behandelt.",
+     "q": [
+      7,
+      10
+     ]
+    },
+    "ziele": {
+     "text": "Die Behörden bitten Europa um Hilfe beim Abschieben.",
+     "q": [
+      7,
+      10
+     ]
+    },
+    "gegner": null,
+    "unterstuetzer": [
+     {
+      "wer": "Vereinigte Arabische Emirate",
+      "konflikt": null,
+      "ziele": {
+       "text": "Die Emirate weisen die meisten dieser Vorwürfe zurück.",
+       "q": [
+        9
+       ]
+      },
+      "gegner": null
+     },
+     {
+      "wer": "Europäische Union",
+      "konflikt": null,
+      "ziele": {
+       "text": "Die EU sagt, sie wolle weniger unerlaubte Einreisen und Leben auf dem Meer retten.",
+       "q": [
+        10
+       ]
+      },
+      "gegner": null
+     }
+    ]
+   }
+  ],
+  "befunde": [
+   {
+    "zu": "Geflüchtete in Kufra",
+    "text": "Reuters konnte ihren Bericht nicht selbst prüfen. Menschenrechtler beschreiben solche Zustände immer wieder.",
+    "q": [
+     8,
+     10
+    ]
+   },
+   {
+    "zu": "Führung in Ostlibyen",
+    "text": "Kufra nahm viele auf. Tausende wurden verhaftet, und Menschen wurden auf offenen Lastwagen durch die Wüste gefahren.",
+    "q": [
+     3,
+     7,
+     8
+    ]
+   },
+   {
+    "zu": "Europäische Union",
+    "text": "Weniger Einwanderung ist das Hauptziel. Die Fahrten nach Kreta nahmen trotzdem zu. Viele Gerettete kommen in Haft. Menschenrechtler berichten dort von Gewalt.",
+    "q": [
+     8,
+     10
+    ]
+   }
+  ],
+  "stimmen": [
+   {
+    "wer": "Geflüchtete in Kufra",
+    "text": "Eine Frau aus dem Südsudan sagt aus einem Haftlager im Norden Libyens: Wir leiden hier. Erwachsene bekommen kaum Essen.",
+    "q": [
+     10
+    ]
+   },
+   {
+    "wer": "Geflüchtete in Kufra",
+    "text": "Sie fliehen vor dem Krieg im Sudan und suchen Schutz oder einen Weg nach Europa.",
+    "q": [
+     7,
+     10
+    ]
+   }
+  ],
+  "eckdaten": {
+   "beginn": {
+    "text": "2023",
+    "hinweis": "Flucht vor dem Krieg im Sudan",
+    "q": [
+     4,
+     7
+    ]
+   },
+   "rechte": [
+    {
+     "text": "Wer keine Papiere hat, kann festgenommen und abgeschoben werden.",
+     "q": [
+      4
+     ]
+    },
+    {
+     "text": "Tausende wurden verhaftet, Menschen auf offenen Lastwagen durch die Wüste gefahren.",
+     "q": [
+      3,
+      7,
+      8
+     ]
+    }
+   ],
+   "kein": {
+    "text": "Hier geht es nicht um einen Krieg vor Ort",
+    "hinweis": "Die Menschen flohen vor dem Krieg im Sudan."
+   },
+   "anmerkung": "",
+   "quellen": {},
+   "stand": "2026-12-23"
+  },
+  "zuletzt": [
+   {
+    "d": "2026-11-11",
+    "ort": [
+     "Kufra",
+     1065.5,
+     320.1
+    ],
+    "q": [
+     {
+      "h": "Libya Crimes Watch",
+      "d": "2026-12-05",
+      "k": "Libysche Menschenrechtsorganisation; sammelt Fälle aus beiden Landesteilen",
+      "u": "https://lcw.ngo/en/blog/report-human-rights-violations-in-libya-during-november-2026/"
+     }
+    ],
+    "st": 4,
+    "satz": "Behörden in Ostlibyen schieben 602 Menschen aus dem Tschad von Kufra aus durch die Wüste ab.",
+    "mehr": "Die Fahrt dauerte rund anderthalb Tage. Dutzende saßen laut Libya Crimes Watch dicht gedrängt auf offenen Ladeflächen.",
+    "offen": "Was aus ihnen wurde. Auch Kranke waren laut der Organisation dabei."
+   },
+   {
+    "d": "2026-12-21",
+    "ort": [
+     "Bengasi",
+     1046.7,
+     264.6
+    ],
+    "q": [
+     {
+      "h": "The Defense Post",
+      "d": "2026-12-22",
+      "k": "Fachportal für Militärthemen; fasst Berichte anderer Medien und die Mitteilung der Truppen zusammen",
+      "u": "https://thedefensepost.com/2026/12/22/saddam-haftar-libya-commander/"
+     }
+    ],
+    "st": 5,
+    "satz": "Das Parlament in Ostlibyen macht Saddam Haftar zum Oberbefehlshaber. Er folgt auf seinen Vater Khalifa.",
+    "mehr": "Seine Truppen beherrschen auch Kufra. Ein Berater des US-Präsidenten gratulierte und rief zum Gespräch zwischen den Lagern auf.",
+    "offen": "Was sich für Geflüchtete in Kufra ändert."
+   }
+  ],
+  "alt": "Kufra",
+  "vl": "Libyen",
+  "vo": "Kufra"
+ },
+ "karte": {
+  "id": "libyen-kufra",
+  "name": {
+   "$": "/text/name"
+  },
+  "land": {
+   "$": "/text/land"
+  },
+  "region": {
+   "$": "/text/region"
+  },
+  "art": {
+   "$": "/text/art"
+  },
+  "art2": {
+   "$": "/text/art2"
+  },
+  "kurz": {
+   "$": "/text/kurz"
+  },
+  "stand_datum": {
+   "$": "/text/stand_datum"
+  },
+  "beginn_jahr": {
+   "$": "/text/beginn_jahr"
+  },
+  "x": 1065.4,
+  "y": 320,
+  "bekannt": false,
+  "krise": "folgen",
+  "karte": {
+   "wer": "Sudans Armee VS RSF-Miliz;;Betroffen: Geflüchtete in Libyen",
+   "seit": {
+    "$": "/text/eckdaten/beginn/text"
+   },
+   "warum": "Im Sudan kämpfen seit April 2023 Armee und RSF um die Macht. Kufra ist die erste Stadt hinter der Grenze. Libyen unterscheidet nicht zwischen Flucht und verbotener Einreise, deshalb drohen Haft und Abschiebung.",
+   "tote": "Hier wird nicht gekämpft.",
+   "folgen": "40.000 bis 60.000 Geflüchtete leben in der Wüstenstadt."
+  },
+  "folgen": [
+   "flucht"
+  ],
+  "neu": "2026-12-22",
+  "sb": 34,
+  "nz": {
+   "d": "2026-12-21",
+   "k": "Neuer Chef der Truppen im Osten",
+   "o": {
+    "$": "/text/name"
+   }
+  },
+  "alt": {
+   "$": "/text/alt"
+  },
+  "vl": {
+   "$": "/text/vl"
+  },
+  "vo": {
+   "$": "/text/vo"
+  }
+ },
+ "teilen": {
+  "id": "libyen-kufra",
+  "name": {
+   "$": "/text/name"
+  },
+  "land": {
+   "$": "/text/land"
+  },
+  "stand": {
+   "$": "/text/stand_datum"
+  },
+  "x": 1065.4,
+  "y": 320,
+  "seit": {
+   "$": "/text/eckdaten/beginn/text"
+  },
+  "wer": {
+   "$": "/karte/karte/wer"
+  },
+  "warum": {
+   "$": "/karte/karte/warum"
+  },
+  "worum": {
+   "$": "/text/verlauf/worum"
+  },
+  "q": [
+   "El País",
+   "UNHCR und Partner",
+   "Stiftung Wissenschaft und Politik",
+   "Al Jazeera"
+  ],
+  "st": [
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/0/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/0/satz"
+    },
+    "q": [
+     "UNHCR und Partner",
+     "El País"
+    ],
+    "f": null,
+    "p": []
+   },
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/1/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/1/satz"
+    },
+    "q": [
+     "El País",
+     "Stiftung Wissenschaft und Politik"
+    ],
+    "f": null,
+    "p": []
+   },
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/2/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/2/satz"
+    },
+    "q": [
+     "Stiftung Wissenschaft und Politik"
+    ],
+    "f": null,
+    "p": []
+   },
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/3/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/3/satz"
+    },
+    "q": [
+     "Libya Crimes Watch"
+    ],
+    "f": null,
+    "p": []
+   },
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/4/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/4/satz"
+    },
+    "q": [
+     "UN-Flüchtlingshilfswerk",
+     "UNHCR und Partner",
+     "Libya Crimes Watch"
+    ],
+    "f": {
+     "d": "libyen-kufra/4/0",
+     "cap": "Sirte, 19. April 2026: libysche Soldaten bei einer Schießübung.",
+     "von": "U.S. Air Force photo by Staff Sgt. Dylan Murakami",
+     "liz": "gemeinfrei",
+     "a": 0
+    },
+    "p": []
+   },
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/5/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/5/satz"
+    },
+    "q": [
+     "UN-Flüchtlingshilfswerk",
+     "Weltgesundheitsorganisation Libyen",
+     "The Defense Post",
+     "Reuters"
+    ],
+    "f": {
+     "d": "libyen-kufra/5/0",
+     "cap": "Sirte, 14. April 2026: Soldat der libyschen Truppen bei einer Übung.",
+     "von": "U.S. Air Force photo by Staff Sgt. Dylan Murakami",
+     "liz": "gemeinfrei",
+     "a": 0
+    },
+    "p": []
+   }
+  ],
+  "tote": [],
+  "totq": [],
+  "zeitraum": "",
+  "anm": "",
+  "totst": {
+   "$": "/text/eckdaten/stand"
+  },
+  "narr": [
+   {
+    "n": {
+     "$": "/text/verlauf/gruppen/1/helfer/2/wer"
+    },
+    "t": {
+     "$": "/text/narrative/0/konflikt/text"
+    },
+    "q": [
+     "Reuters"
+    ]
+   },
+   {
+    "n": {
+     "$": "/text/verlauf/gruppen/1/name"
+    },
+    "t": {
+     "$": "/text/narrative/2/konflikt/text"
+    },
+    "q": [
+     "El País",
+     "Reuters"
+    ]
+   }
+  ],
+  "n": [
+   [
+    "Kufra",
+    1065.4,
+    320.1
+   ],
+   [
+    "Bengasi",
+    1046.7,
+    264.6
+   ]
+  ],
+  "alt": {
+   "$": "/text/alt"
+  },
+  "vl": {
+   "$": "/text/vl"
+  },
+  "vo": {
+   "$": "/text/vo"
+  }
+ },
+ "suche": {
+  "g": [
+   "Führung in Ostlibyen",
+   "Kriegsparteien im Sudan",
+   "Europäische Union"
+  ],
+  "w": "Abschieben Anerkennung Ankommende Ankünfte Anmeldung Anweisung Ausländer Bachelorstudium Bengasi Berichts Beziehungen Bleiben Boubaker Brüder Bücher Bürgen Bürgermeister Café Dhabi Diabeteszentrum Dinar Diplomaten Drehkreuz Druckmittel Einreise Einreisen Einrichtungen Einwanderung Entwurf Erwachsene Fahrten Fasher Flugliste Flüchtlingskonvention Forces Frachtflüge Ganz Gebühr Genfer Gerettete Gesundheit Gleichzeitig Grenzwächter Grundversorgung Gäste Haftar Haftars Haftlager Hassan Hauptziel Hefte Hilfsgruppe Hinweise Insulin Kaffee Khalifa Klinikgebühren Krankenwagen Kreta Kriegsbeginn Kufra Ladeflächen Lastwagen Lehrer Libyens Libysche Lohn Medikamente Migrationsbehörde Nafissa Nordafrika Oberbefehlshaber Ostlibyen Panne Papiere Rapid Rasha Rettungsstelle Rückreisen Saddam Sammelabschiebungen Schulbus Schutzrecht Stadtverwaltung Stationen Stiftung Support Themen Tripolis Tuberkulose UN-Angaben UN-Berichten UN-Schätzung Verglichen Verlässliche Versuch Waffenflüge Waffenhilfe Weltgesundheitsorganisation Wissenschaft Wüstenstadt Zurück Zustände Ärzteteams"
+ }
+}

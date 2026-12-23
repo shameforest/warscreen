@@ -1,0 +1,1151 @@
+{
+ "id": "irak-sindschar",
+ "text": {
+  "id": "irak-sindschar",
+  "name": "Irak, Sindschar",
+  "land": "Irak",
+  "region": "Naher Osten und Kaukasus",
+  "lat": 36.3,
+  "lon": 41.8,
+  "alltag_land": "Irak",
+  "art": "schwebe",
+  "art2": "zuflucht",
+  "kurz": "Zwölf Jahre nach dem Angriff des „Islamischen Staats“ (IS) sind die meisten Jesiden nicht nach Sindschar zurückgekehrt. Mehrere Mächte streiten, wer dort regiert.",
+  "beginn_jahr": 2014,
+  "dauer_worte": "Wer damals eingeschult wurde, ist heute erwachsen",
+  "reichweite": "region",
+  "verlauf": {
+   "wo": "Der Irak liegt im Nahen Osten. Sindschar ist ein Gebiet im Nordwesten, nahe Syrien.",
+   "worum": "Mehrere Seiten streiten, wer in Sindschar regieren und Waffen tragen darf.",
+   "menschen": "Viele Familien leben noch immer in Zelten. In manchen Heimatorten fehlen Wasser und Strom.",
+   "bleibt": "Die Regierung und die Kurden im Norden einigen sich nicht, wer bestimmt. Auch Geld für zerstörte Häuser fehlt.",
+   "gruppen": [
+    {
+     "k": "jesiden",
+     "typ": "menschen",
+     "name": "Jesidische Familien",
+     "wer": "Jesiden sind eine kleine religiöse Gruppe. In Sindschar leben vor allem sie.",
+     "will": "Sie wollen Entschädigung, Wasser, Strom und eine sichere Heimkehr.",
+     "q": [
+      2,
+      3,
+      5
+     ],
+     "helfer": [
+      {
+       "wer": "Vereinte Nationen",
+       "womit": "Sie geben Familien Geld, wenn sie aus den Lagern heimkehren.",
+       "grund": "Das ist Auftrag der Vereinten Nationen: Ihre Charta verlangt, Frieden zu sichern und bei Not zusammenzuarbeiten.",
+       "eigen": null,
+       "q": [
+        2,
+        11
+       ],
+       "kurz": "Vereinte Nationen",
+       "ab": 2026
+      },
+      {
+       "wer": "Kurdische Regierung",
+       "womit": "Viele Lager liegen in ihrem Gebiet. Überlebende bekommen seit 2024 Geld von ihr.",
+       "grund": null,
+       "eigen": null,
+       "q": [
+        2,
+        9
+       ],
+       "kurz": null,
+       "ab": 2024
+      },
+      {
+       "wer": "Deutschland",
+       "womit": "Es nahm mehr als tausend überlebende Frauen zur Behandlung auf. Der Bundestag nennt die Taten Völkermord.",
+       "grund": null,
+       "eigen": null,
+       "q": [
+        9,
+        8
+       ],
+       "kurz": null
+      }
+     ],
+     "anders": {
+      "text": "Ein Journalist aus Sindschar sagt: Den Mächten von außen geht es um eigene Ziele. Er nennt vor allem Iran und die Türkei.",
+      "q": [
+       3
+      ]
+     }
+    },
+    {
+     "k": "terror",
+     "typ": "bewaffnete",
+     "name": "„Islamischer Staat“ (IS)",
+     "wer": "Sie nennt sich „Islamischer Staat“. Aus Sindschar wurde sie vertrieben.",
+     "will": null,
+     "q": [
+      3,
+      9
+     ],
+     "helfer": [],
+     "anders": null
+    },
+    {
+     "k": "kaempfer",
+     "typ": "bewaffnete",
+     "name": "Jesidische Kämpfer",
+     "wer": "Ihre Miliz heißt YBS. Sie steht der kurdischen Gruppe PKK aus der Türkei nahe.",
+     "will": null,
+     "q": [
+      3
+     ],
+     "helfer": [
+      {
+       "wer": "Kurdische Kämpfer aus der Türkei",
+       "womit": "Sie retteten 2014 viele Jesiden und bildeten die Miliz aus. Die Miliz bestreitet, zu ihnen zu gehören.",
+       "grund": null,
+       "eigen": null,
+       "q": [
+        3,
+        6
+       ],
+       "kurz": "Kurdische Kämpfer",
+       "ab": 2014
+      },
+      {
+       "wer": "Dachverband irakischer Milizen",
+       "womit": "Über ihn bekam die Miliz lange ihr Gehalt. Der Staat bezahlt ihn. Viele Gruppen darin stehen Iran nahe.",
+       "grund": null,
+       "eigen": "Das Medium Middle East Eye schreibt: Für Iran war Sindschar ein möglicher Weg nach Syrien.",
+       "q": [
+        6,
+        3
+       ],
+       "kurz": null
+      }
+     ],
+     "anders": null
+    },
+    {
+     "k": "irak",
+     "typ": "regierung",
+     "name": "Regierung des Irak",
+     "wer": "Sie sitzt in der Hauptstadt Bagdad.",
+     "will": "Sie sagt, nur Armee und Polizei dürfen Waffen tragen.",
+     "q": [
+      3
+     ],
+     "helfer": [
+      {
+       "wer": "Türkei",
+       "womit": "Sie unterstützt, dass die Miliz in die Armee wechselt. Dafür will sie ein eigenes Lager im Irak übergeben.",
+       "grund": null,
+       "eigen": "Ein Forscher aus Ankara sagt: Sie will dort keine kurdischen Kämpfer aus der Türkei haben.",
+       "q": [
+        3,
+        6
+       ],
+       "kurz": "Türkei",
+       "ab": 2026
+      },
+      {
+       "wer": "Vereinte Nationen",
+       "womit": "Sie vermittelten 2020 das Abkommen mit den Kurden. Jetzt wollen sie beim Aufbau helfen.",
+       "grund": {
+        "$": "/text/verlauf/gruppen/0/helfer/0/grund"
+       },
+       "eigen": null,
+       "q": [
+        3,
+        1,
+        11
+       ],
+       "kurz": "Vereinte Nationen",
+       "ab": 2020
+      }
+     ],
+     "anders": {
+      "text": "Der Türkei geht es um ihre eigenen Gegner. Die Jesiden wollen vor allem Wasser, Strom und ihren gewählten Chef im Amt.",
+      "q": [
+       3,
+       5,
+       7
+      ]
+     }
+    },
+    {
+     "k": "kurden",
+     "typ": "regierung",
+     "name": "Kurdische Regierung",
+     "wer": "Die Kurden im Irak haben eine eigene Regionalregierung in der Stadt Erbil.",
+     "will": "Sie will, dass die Milizen aus Sindschar abziehen.",
+     "q": [
+      3
+     ],
+     "helfer": [
+      {
+       "wer": "Türkei",
+       "womit": "Sie stellte sich hinter das Abkommen von 2020.",
+       "grund": null,
+       "eigen": "Middle East Eye schreibt: Sie wollte die jesidische Miliz schwächen, weil diese ihrem Gegner nahesteht.",
+       "q": [
+        3
+       ],
+       "kurz": "Türkei",
+       "ab": 2020
+      }
+     ],
+     "anders": {
+      "text": "Die Türkei unterstützt heute auch den Weg der Regierung in Bagdad. Die kurdische Regierung fühlt sich dabei übergangen.",
+      "q": [
+       3
+      ]
+     }
+    }
+   ],
+   "stationen": [
+    {
+     "jahr": "August 2014",
+     "satz": "Die kurdischen Truppen ziehen ab. Der „Islamische Staat“ (IS) rückt auf Sindschar vor.",
+     "warum": null,
+     "q": [
+      3
+     ],
+     "lage": [
+      [
+       "terror",
+       "gewalt",
+       "jesiden"
+      ]
+     ],
+     "nr": "n0",
+     "beginn": {
+      "$": "/text/eckdaten/beginn/hinweis"
+     },
+     "text": "In Sindschar leben vor allem Jesiden, eine religiöse Minderheit. Im August 2014 ziehen die kurdischen Truppen ab, während der „Islamische Staat“ (IS) auf das Gebiet vorrückt [3]."
+    },
+    {
+     "jahr": "2014",
+     "satz": "Der „Islamische Staat“ (IS) greift Sindschar an. Er tötet und entführt viele Menschen.",
+     "warum": null,
+     "q": [
+      3,
+      9
+     ],
+     "lage": [
+      [
+       "terror",
+       "gewalt",
+       "jesiden"
+      ],
+      [
+       "kaempfer",
+       "kampf",
+       "terror"
+      ]
+     ],
+     "nr": "0",
+     "text": "Der IS greift Sindschar an, tötet Bewohner und entführt Frauen, Mädchen und Männer. Kämpfer der kurdischen PKK retten viele Menschen, auch die jesidische Miliz YBS kämpft gegen den IS [3][9]."
+    },
+    {
+     "jahr": "2020",
+     "satz": "Regierung und Kurden vereinbaren: Die Milizen sollen gehen. Jahrelang passiert das nicht.",
+     "warum": "Viele wollen in Sindschar mitbestimmen, auch die Türkei.",
+     "q": [
+      3
+     ],
+     "lage": [
+      [
+       "irak",
+       "gespräch",
+       "kurden"
+      ]
+     ],
+     "nr": "1",
+     "text": "Nach der Vertreibung des IS wollen viele mitbestimmen: Bagdad, die Kurdenregierung, Milizen, die Türkei. 2020 vereinbaren Bagdad und Erbil den Abzug der Milizen, doch jahrelang geschieht das nicht [3]."
+    },
+    {
+     "jahr": "2023",
+     "satz": "Der Deutsche Bundestag nennt die Taten des „Islamischen Staats“ an den Jesiden einen Völkermord.",
+     "warum": null,
+     "q": [
+      8
+     ],
+     "lage": [],
+     "nr": "n1",
+     "text": "Der Deutsche Bundestag nennt die Taten des IS an den Jesiden 2023 einen Völkermord [8]."
+    },
+    {
+     "jahr": "2025",
+     "satz": "Es gibt neue Kämpfe. Heimgekehrte Familien ziehen wieder in die Lager.",
+     "warum": null,
+     "q": [
+      6
+     ],
+     "lage": [],
+     "nr": "2",
+     "text": "In Sindschar bleibt die Lage unsicher. 2025 gibt es neue Kämpfe, und heimgekehrte Familien ziehen wieder in die Lager [6]."
+    },
+    {
+     "jahr": "2026",
+     "satz": "Die jesidischen Kämpfer geben erste Stellungen an die Armee ab.",
+     "warum": "Die Regierung will, dass nur Armee und Polizei Waffen haben.",
+     "q": [
+      3
+     ],
+     "lage": [
+      [
+       "irak",
+       "gespräch",
+       "kaempfer"
+      ],
+      [
+       "kurden",
+       "streit",
+       "irak"
+      ]
+     ],
+     "nr": "3",
+     "text": "Die Regierung will, dass nur Armee und Polizei Waffen tragen. 2026 geben die jesidischen Kämpfer erste Stellungen an die Armee ab [3]."
+    },
+    {
+     "jahr": "2026",
+     "satz": "Die Behörden planen den Wiederaufbau. Viele Familien warten weiter in Zelten.",
+     "warum": "Es fehlt an Sicherheit, Wohnungen, Arbeit und Entschädigung.",
+     "q": [
+      1,
+      2
+     ],
+     "lage": [
+      [
+       "kurden",
+       "streit",
+       "irak"
+      ]
+     ],
+     "nr": "4",
+     "text": "Nun planen die Behörden den Wiederaufbau. Viele Familien warten weiter in Zelten, weil Sicherheit, Wohnungen, Arbeit und Entschädigung fehlen [1][2]."
+    }
+   ]
+  },
+  "entstehung": "Sindschar liegt im Nordwesten des Irak. Dort leben vor allem Jesiden, eine religiöse Minderheit. Im August 2014 zogen die kurdischen Truppen ab, und der „Islamische Staat“ (IS) griff das Gebiet an. Er tötete Bewohner und entführte Frauen, Mädchen und Männer [3][9]. Der Bundestag nennt das seit 2023 einen Völkermord [8]. Kämpfer der PKK, einer bewaffneten kurdischen Organisation aus der Türkei, retteten viele Menschen. Auch die jesidische Miliz YBS, die der PKK nahesteht, kämpfte gegen den IS [3]. Seit dessen Vertreibung ringen die Regierung in Bagdad, die kurdische Regionalregierung in Erbil, vom Iran gestützte Milizen und die Türkei um Einfluss. Bagdad und Erbil vereinbarten 2020 mit Hilfe der UN eine neue Verwaltung und den Abzug der Milizen. Umgesetzt wurde das jahrelang nicht [3].",
+  "stand": "Am 20. Dezember 2026 kündigte die Provinz Ninive an, dass bald Familien in mehr als dreißig Dörfer im Westen der Provinz heimkehren. Ob Orte in Sindschar dazugehören, lässt die Meldung offen [4]. Eine Woche zuvor sagte der Gouverneur, mehr als zwanzig internationale Organisationen würden beim Wiederaufbau von Sindschar helfen. Geplant sind Schulen, Stromanlagen und die Sanierung der Altstadt. Der Ministerpräsident hatte einen Plan binnen fünf Tagen verlangt [1]. Ob dieser vorliegt, fanden wir nicht heraus. Ende Oktober übergab die YBS erste Stellungen an die irakische Armee. Ihre Kämpfer sollen in staatliche Einheiten wechseln [3]. Der Posten des Distriktchefs ist seit Jahren umstritten und nicht regulär besetzt [3][7]. Viele Vertriebene leben weiter in Zelten. Für die Rückkehr fehlt es an Sicherheit, Wohnungen, Arbeit und Entschädigung [2].",
+  "stand_datum": "2026-12-20",
+  "ausblick": "Der Ministerpräsident will, dass es 2027 im Irak keine Vertriebenen mehr gibt [4]. Bis zum 30. Juni 2027 sollen bewaffnete Gruppen ihre Waffen dem Staat unterstellen [6]. Ob die Rückkehr gelingt, hängt an drei Dingen: Entschädigung, eine anerkannte Verwaltung und eine Einigung zwischen Bagdad und Erbil. Besserung wäre daran zu erkennen, dass Geld ausgezahlt wird und Dörfer wieder Wasser und Strom haben. Schlechter würde es, wenn Lager schließen, bevor Häuser bewohnbar sind. Nach Kämpfen im März 2025 zogen Zurückgekehrte wieder in die Lager [6].",
+  "umstritten": "Zahlen zu den Lagern gehen auseinander: Die UN-Stellen IOM und UNHCR zählen im Raum Dohuk knapp 90.000 Menschen, die Behörde dort rund 110.000, die kurdische Regionalregierung in ihrem ganzen Gebiet rund 136.000 Jesiden [2][5][9]. Auch die Stärke der YBS ist unklar: 2.500 bis über 4.000 [3][6].",
+  "blickwinkel": [
+   {
+    "wer": "Vertriebene aus Sindschar in der Provinz Dohuk",
+    "sicht": "Hana Qasim will zurück, doch ihr Ort ist zerstört und hat weder Wasser noch Strom. Madschid Smo hofft auf die Zusage der Regierung, zweifelt aber, weil frühere Regierungen Ähnliches versprachen. Beide verlangen zuerst Entschädigung und eine funktionierende Versorgung.",
+    "q": [
+     5
+    ]
+   },
+   {
+    "wer": "Stammesrat von Sindschar",
+    "sicht": "Der jesidische Rat verlangt, dass der 2024 gewählte Distriktchef Saido Khairi Ahmadi endlich sein Amt antreten darf. Er begrüßt, dass die YBS in staatliche Kräfte eingegliedert wird, will aber auch die örtliche Sicherheitstruppe stärken. Hochschulen sollen wieder öffnen.",
+    "q": [
+     7
+    ]
+   },
+   {
+    "wer": "Kurdische Regionalregierung in Erbil",
+    "sicht": "Innenminister Reber Ahmed kritisiert, Bagdad handle in Sindschar ohne Absprache. Das bringe weder Ruhe noch die Vertriebenen zurück. Er will das Abkommen von 2020 umgesetzt sehen, nach dem die YBS und andere Milizen abziehen müssten.",
+    "q": [
+     3
+    ]
+   },
+   {
+    "wer": "Irakische Regierung in Bagdad",
+    "sicht": "Ihr Sprecher Sabah al-Numan sagt, für Sindschar sei allein Bagdad zuständig. Waffen gehörten nur in die Hand von Armee und Polizei. Die Regierung suche eine Verwaltung, die alle mittragen, und bereite eine sichere Rückkehr vor.",
+    "q": [
+     3
+    ]
+   }
+  ],
+  "groesse": [
+   {
+    "worte": "Von zehn Menschen, die vor dem Angriff in Sindschar lebten, sind weniger als drei zurück.",
+    "beleg": {
+     "zahl": "weniger als 30 % zurückgekehrt; nach kurdischen Angaben über 75 % weiter vertrieben",
+     "bezug": "Bevölkerung des Distrikts vor August 2014; erste Angabe für 2025, zweite vom November 2026",
+     "stand": "2026-11-13",
+     "q": [
+      6,
+      9
+     ]
+    }
+   },
+   {
+    "worte": "Mehr als neun von zehn Menschen in den irakischen Vertriebenenlagern leben im Raum Dohuk und Sacho. Die meisten sind Jesiden aus Sindschar und der Umgebung.",
+    "beleg": {
+     "zahl": "89.709 von 97.271 Lagerbewohnern",
+     "bezug": "Alle 18 Lager im Irak; 89.709 : 97.271 = 92 %",
+     "stand": "2026-06-30",
+     "q": [
+      2
+     ]
+    }
+   },
+   {
+    "worte": "Von den Menschen, die der IS entführte, fehlt von mehr als jedem dritten bis heute jede Spur.",
+    "beleg": {
+     "zahl": "2.526 von 6.417 Entführten",
+     "bezug": "Zählung der Regionalregierung Kurdistan-Irak; 2.526 : 6.417 = 39 %",
+     "stand": "2026-11-13",
+     "q": [
+      9
+     ]
+    }
+   }
+  ],
+  "warum": {
+   "text": "Die Verbrechen von 2014 sind in Deutschland bekannt, die Zeit danach kaum. Aufmerksam wurde das Land zu bestimmten Anlässen: zum zehnten Jahrestag und als der Bundestag den Völkermord anerkannte. Beim Gedenken im August 2026 in Hannover beklagte ein Redner, dass kein großes Medium gekommen sei [10]. Seither hängen Berichte nach unserem Eindruck an Prozessen und am Aufenthaltsrecht hier. Der zähe Streit um Häuser, Wasser und einen Distriktchef liefert keinen solchen Anlass. Er stellt zudem eine unbequeme Frage: Deutschland schiebt Jesiden in ein Land ab, in dem viele nicht in ihre Heimat zurückkönnen [8][10].",
+   "gruende": [
+    "anlass",
+    "dauer",
+    "verstrickung"
+   ],
+   "art": "belegt"
+  },
+  "deutschland": {
+   "text": "Der Bundestag erkannte die Verbrechen im Januar 2023 als Völkermord an. Nach Angaben eines geladenen Anwalts begannen im selben Jahr Abschiebungen in den Irak, auch von Jesiden. Im Februar 2026 hörte der Innenausschuss Fachleute zu einem Bleiberecht an [8]. Eine Entscheidung darüber fanden wir nicht."
+  },
+  "deutsch_lesen": [
+   {
+    "medium": "taz",
+    "titel": "Eziden in Niedersachsen: Anerkennen, gedenken, abschieben",
+    "datum": "2026-08-04",
+    "url": "https://taz.de/Eziden-in-Niedersachsen/!6201578/"
+   },
+   {
+    "medium": "taz",
+    "titel": "Bundeswehreinsatz im Irak: Klangloses Ende für den zweitgrößten Auslandseinsatz",
+    "datum": "2026-10-01",
+    "url": "https://taz.de/Bundeswehreinsatz-im-Irak/!6217820/"
+   }
+  ],
+  "echo": {
+   "bundestag": {
+    "n": 2,
+    "titel": "„Sindschar“"
+   },
+   "wiki": {
+    "n": 2681,
+    "titel": "Völkermord an den Jesiden"
+   }
+  },
+  "quellen": [
+   {
+    "n": 1,
+    "titel": "20+ international organizations to help rebuild Sinjar",
+    "hrsg": "Shafaq News",
+    "datum": "2026-12-13",
+    "url": "https://shafaq.com/en/society/20-international-organizations-to-help-rebuild-Sinjar",
+    "typ": "medien",
+    "kontext": "Irakische Nachrichtenagentur; gibt eine Pressekonferenz des Gouverneurs wieder, Zusagen ungeprüft"
+   },
+   {
+    "n": 2,
+    "titel": "IDP Update, Iraq, June 2026",
+    "hrsg": "IOM und UNHCR",
+    "datum": "2026-08",
+    "url": "https://www.ecoi.net/en/file/local/2143627/IOM%20UNHCR%20IDP%20update%20-%20June%202026.pdf",
+    "typ": "un",
+    "kontext": "Halbjahresbericht der UN-Stellen für Migration und Flucht; sie begleiten Lager und Rückkehr selbst"
+   },
+   {
+    "n": 3,
+    "titel": "Can Baghdad finally resolve the crisis in Sinjar?",
+    "hrsg": "Middle East Eye",
+    "datum": "2026-10-29",
+    "url": "https://www.middleeasteye.net/news/will-iraqs-latest-move-finally-resolve-sinjar-crisis",
+    "typ": "medien",
+    "kontext": "Onlinemagazin aus London; sprach mit Jesiden, Bagdad und einem türkischen Fachmann"
+   },
+   {
+    "n": 4,
+    "titel": "Nineveh plans return of up to 2K displaced families",
+    "hrsg": "Shafaq News",
+    "datum": "2026-12-20",
+    "url": "https://shafaq.com/en/society/Nineveh-plans-return-of-up-to-2K-displaced-families",
+    "typ": "medien",
+    "kontext": "Agenturmeldung zu einer Pressekonferenz der Provinz; Ankündigungen, unabhängig nicht geprüft"
+   },
+   {
+    "n": 5,
+    "titel": "Dohuk verlangt Entschädigung für Vertriebene vor ihrer Rückkehr (arabisch)",
+    "hrsg": "Shafaq News",
+    "datum": "2026-12-08",
+    "url": "https://shafaq.com/ar/%D9%83%D9%88%D8%B1%D8%AF%D8%B3%D9%80%D9%80%D8%AA%D8%A7%D9%86%D9%8A%D8%A7%D8%AA/%D8%AF%D9%87%D9%88%D9%83-%D8%AA%D8%B7%D8%A7%D9%84%D8%A8-%D8%A8%D8%AA%D8%B9%D9%88%D9%8A%D8%B6-%D8%A7%D9%84%D9%86%D8%A7%D8%B2%D8%AD%D9%8A%D9%86-%D9%82%D8%A8%D9%84-%D8%B9%D9%88%D8%AF%D8%AA%D9%87%D9%85-%D9%88%D8%AA%D8%AD%D8%B0%D8%B1-%D9%85%D9%86-%D8%B9%D8%AF%D9%85-%D8%A7%D9%84%D9%88%D9%81%D8%A7-%D8%A8%D8%A7%D9%84%D9%88%D8%B9%D9%88%D8%AF-%D8%B5%D9%88%D8%B1",
+    "typ": "medien",
+    "kontext": "Bericht mit Stimmen Vertriebener und der kurdischen Migrationsbehörde, die Geld aus Bagdad fordert"
+   },
+   {
+    "n": 6,
+    "titel": "YBŞ deal secures Sinjar’s mountain, leaves its administration unresolved",
+    "hrsg": "Shafaq News",
+    "datum": "2026-10-27",
+    "url": "https://shafaq.com/en/Report/Iraq-absorbs-PKK-linked-YB-on-Mount-Sinjar-with-Erbil-left-out",
+    "typ": "medien",
+    "kontext": "Hintergrundbericht zur Übergabefeier; Angaben zur Truppenstärke stammen von der YBS selbst"
+   },
+   {
+    "n": 7,
+    "titel": "Yazidi Tribal Council of Shengal calls for implementation of pending government decisions",
+    "hrsg": "Firat News Agency (ANF)",
+    "datum": "2026-12-08",
+    "url": "https://english.anf-news.com/kurdistan/yazidi-tribal-council-of-shengal-calls-for-implementation-of-pending-government-decisions-88545",
+    "typ": "betroffene",
+    "kontext": "Erklärung eines jesidischen Rats, verbreitet von einer PKK-nahen Agentur; Gegner in Erbil fehlen"
+   },
+   {
+    "n": 8,
+    "titel": "Vorstöße zum Aufenthaltsrecht für Jesiden (Bericht über eine Anhörung)",
+    "hrsg": "Deutscher Bundestag",
+    "datum": "2026-02-23",
+    "url": "https://www.bundestag.de/presse/hib/kurzmeldungen-1149546",
+    "typ": "staat",
+    "kontext": "Parlamentsbericht über geladene Fachleute; sie sprechen für Verbände, Kanzleien und Hochschulen"
+   },
+   {
+    "n": 9,
+    "titel": "KRG: Over 75% of Sinjar residents remain displaced",
+    "hrsg": "Shafaq News",
+    "datum": "2026-11-13",
+    "url": "https://shafaq.com/en/Kurdistan/KRG-Over-75-of-Sinjar-residents-remain-displaced",
+    "typ": "medien",
+    "kontext": "Gibt Zahlen der kurdischen Regionalregierung wieder; diese ist selbst Partei im Streit um Sindschar"
+   },
+   {
+    "n": 10,
+    "titel": "Eziden in Niedersachsen: Anerkennen, gedenken, abschieben",
+    "hrsg": "taz",
+    "datum": "2026-08-04",
+    "url": "https://taz.de/Eziden-in-Niedersachsen/!6201578/",
+    "typ": "medien",
+    "kontext": "Kommentar einer Reporterin vom Gedenken in Hannover; klar gegen Abschiebungen"
+   },
+   {
+    "n": 11,
+    "titel": "Charta der Vereinten Nationen, Kapitel I: Ziele und Grundsätze",
+    "hrsg": "Vereinte Nationen",
+    "datum": "1945-06-26",
+    "url": "https://www.un.org/en/about-us/un-charter/chapter-1",
+    "typ": "un",
+    "kontext": "Gründungsvertrag von 1945. Er nennt die Ziele der Vereinten Nationen, nicht diesen Ort."
+   }
+  ],
+  "opfer": null,
+  "narrative": [
+   {
+    "k": "kaempfer",
+    "konflikt": {
+     "text": "Ihr Sprecher sagt, sie seien keine eigene Truppe mehr. Das ehre die Opfer und mache den Irak stabiler.",
+     "q": [
+      3,
+      6
+     ]
+    },
+    "ziele": {
+     "text": "Die Miliz gibt als Zweck an, die Jesiden zu schützen.",
+     "q": [
+      3,
+      6
+     ]
+    },
+    "gegner": null,
+    "unterstuetzer": []
+   },
+   {
+    "k": "kurden",
+    "konflikt": {
+     "text": "Die kurdische Regierung sagt, das Vorgehen bringe weder Ruhe noch die Vertriebenen zurück.",
+     "q": [
+      3
+     ]
+    },
+    "ziele": {
+     "text": "Sie will das Abkommen von 2020. Danach müssen die Milizen gehen.",
+     "q": [
+      3
+     ]
+    },
+    "gegner": {
+     "text": "Sie sagt, Bagdad handle ohne Absprache.",
+     "q": [
+      3
+     ]
+    },
+    "unterstuetzer": []
+   },
+   {
+    "k": "irak",
+    "konflikt": {
+     "text": "Die Regierung sagt, für Sindschar sei allein Bagdad zuständig.",
+     "q": [
+      3
+     ]
+    },
+    "ziele": {
+     "text": "Sie will, dass nur Armee und Polizei Waffen tragen und die Familien sicher zurückkehren.",
+     "q": [
+      3
+     ]
+    },
+    "gegner": null,
+    "unterstuetzer": []
+   },
+   {
+    "k": "terror",
+    "konflikt": null,
+    "ziele": null,
+    "gegner": null,
+    "unterstuetzer": []
+   }
+  ],
+  "befunde": [
+   {
+    "zu": "Jesidische Familien",
+    "text": "Stellen der Vereinten Nationen bestätigen: Für die Rückkehr fehlen Sicherheit, Wohnungen und Arbeit.",
+    "q": [
+     2
+    ]
+   },
+   {
+    "zu": "Jesidische Kämpfer",
+    "text": "Sie kämpfte gegen den „Islamischen Staat“ (IS). Danach unterstand sie lange nicht dem Staat. Das Abkommen von 2020 lehnte sie ab.",
+    "q": [
+     3,
+     6
+    ]
+   },
+   {
+    "zu": "Regierung des Irak",
+    "text": "Die jesidischen Kämpfer geben Stellungen ab. Die kurdische Regierung fühlt sich übergangen. Ein Abkommen von 2020 blieb jahrelang liegen.",
+    "q": [
+     3
+    ]
+   },
+   {
+    "zu": "Kurdische Regierung",
+    "text": "Das Abkommen gibt es, umgesetzt wurde es jahrelang nicht. Zur Geschichte gehört auch: 2014 zogen kurdische Truppen ab. Dann kam der „Islamische Staat“ (IS).",
+    "q": [
+     3
+    ]
+   }
+  ],
+  "stimmen": [
+   {
+    "wer": "Jesidische Familien",
+    "text": "Eine Vertriebene sagt: Mein Ort ist zerstört, ohne Wasser und Strom. Sie will zurück, aber zuerst Entschädigung.",
+    "q": [
+     5
+    ]
+   },
+   {
+    "wer": "Jesidische Familien",
+    "text": "Frühere Regierungen versprachen schon Hilfe. Deshalb zweifeln manche an neuen Zusagen.",
+    "q": [
+     5
+    ]
+   }
+  ],
+  "eckdaten": {
+   "beginn": {
+    "text": "2014",
+    "hinweis": "Überfall des „Islamischen Staats“",
+    "q": [
+     3,
+     9
+    ]
+   },
+   "rechte": [
+    {
+     "text": "Der Bundestag nennt die Verbrechen an den Jesiden Völkermord.",
+     "q": [
+      8
+     ]
+    },
+    {
+     "text": "Von 6.417 Verschleppten fehlen 2.526 bis heute.",
+     "q": [
+      9
+     ]
+    }
+   ],
+   "zivil": {
+    "text": "rund 720",
+    "von": 723,
+    "bis": null,
+    "hinweis": "",
+    "q": [
+     "U"
+    ]
+   },
+   "soldaten": {
+    "text": "rund 1.100",
+    "von": 1080,
+    "bis": null,
+    "hinweis": "",
+    "q": [
+     "U"
+    ]
+   },
+   "gezaehlt": {
+    "ab": "August 2014",
+    "bis": "November 2026",
+    "gebiet": "Sindschar und Umgebung",
+    "gesamt": [
+     1842,
+     2346
+    ]
+   },
+   "anmerkung": "",
+   "quellen": {
+    "U": {
+     "hrsg": "UCDP, Universität Uppsala",
+     "titel": "Georeferenced Event Dataset 26.1 und Monatsdaten bis November 2026 (CC BY 4.0), eigene Auswertung",
+     "datum": "2026-11",
+     "url": "https://ucdp.uu.se/downloads/",
+     "kontext": "Forschungsprogramm in Schweden, das seit Jahrzehnten Kriegstote zählt."
+    }
+   },
+   "stand": "2026-12-23"
+  },
+  "zuletzt": [
+   {
+    "d": "2026-12-13",
+    "ort": [
+     "Sindschar",
+     1155.4,
+     236.2
+    ],
+    "q": [
+     {
+      "h": "Shafaq News",
+      "d": "2026-12-13",
+      "k": "Irakische Nachrichtenagentur; gibt eine Pressekonferenz des Gouverneurs wieder, Zusagen ungeprüft",
+      "u": "https://shafaq.com/en/society/20-international-organizations-to-help-rebuild-Sinjar"
+     }
+    ],
+    "st": 6,
+    "satz": "Der Gouverneur kündigt an, dass mehr als 20 internationale Organisationen beim Wiederaufbau von Sindschar helfen.",
+    "mehr": "Geplant sind zwölf Schulen, Stromanlagen, Häuser und die Sanierung der Altstadt.",
+    "offen": "Wann gebaut wird. Einen Termin nennt der Bericht nicht."
+   },
+   {
+    "d": "2026-12-20",
+    "ort": [
+     "Mossul",
+     1161.7,
+     236.1
+    ],
+    "q": [
+     {
+      "h": "Shafaq News",
+      "d": "2026-12-20",
+      "k": "Agenturmeldung zu einer Pressekonferenz der Provinz; Ankündigungen, unabhängig nicht geprüft",
+      "u": "https://shafaq.com/en/society/Nineveh-plans-return-of-up-to-2K-displaced-families"
+     }
+    ],
+    "satz": "Die Provinz Ninive will bis zu 2.000 vertriebene Familien in ihre Dörfer zurückbringen.",
+    "mehr": "Es geht um mehr als dreißig Dörfer im Westen der Provinz.",
+    "offen": "Ob Orte in Sindschar dazugehören. Die Meldung lässt das offen."
+   }
+  ],
+  "alt": "Sindschar",
+  "vl": "Irak",
+  "vo": "Sindschar"
+ },
+ "karte": {
+  "id": "irak-sindschar",
+  "name": {
+   "$": "/text/name"
+  },
+  "land": {
+   "$": "/text/land"
+  },
+  "region": {
+   "$": "/text/region"
+  },
+  "art": {
+   "$": "/text/art"
+  },
+  "art2": {
+   "$": "/text/art2"
+  },
+  "kurz": {
+   "$": "/text/kurz"
+  },
+  "stand_datum": {
+   "$": "/text/stand_datum"
+  },
+  "beginn_jahr": {
+   "$": "/text/beginn_jahr"
+  },
+  "x": 1155,
+  "y": 236.3,
+  "bekannt": false,
+  "krise": "folgen",
+  "karte": {
+   "wer": "„Islamischer Staat“ VS Jesiden;;Heute streiten Bagdad, die Kurden und Milizen",
+   "seit": {
+    "$": "/text/eckdaten/beginn/text"
+   },
+   "warum": "2014 griff der IS die jesidische Minderheit an, tötete und entführte viele. Der Bundestag nennt das Völkermord. Seit der IS vertrieben ist, streiten mehrere Mächte, wer dort regiert.",
+   "tote": "Belegt: rund 720 Zivilisten, rund 1.100 Kämpfer.",
+   "folgen": "Weniger als 30 Prozent der Bewohner sind zurück."
+  },
+  "folgen": [
+   "flucht"
+  ],
+  "neu": "2026-12-20",
+  "sb": 20,
+  "nz": {
+   "d": "2026-12-20",
+   "k": "Familien sollen heimkehren",
+   "o": {
+    "$": "/text/name"
+   }
+  },
+  "alt": {
+   "$": "/text/alt"
+  },
+  "vl": {
+   "$": "/text/vl"
+  },
+  "vo": {
+   "$": "/text/vo"
+  }
+ },
+ "teilen": {
+  "id": "irak-sindschar",
+  "name": {
+   "$": "/text/name"
+  },
+  "land": {
+   "$": "/text/land"
+  },
+  "stand": {
+   "$": "/text/stand_datum"
+  },
+  "x": 1155,
+  "y": 236.3,
+  "seit": {
+   "$": "/text/eckdaten/beginn/text"
+  },
+  "wer": {
+   "$": "/karte/karte/wer"
+  },
+  "warum": {
+   "$": "/karte/karte/warum"
+  },
+  "worum": {
+   "$": "/text/verlauf/worum"
+  },
+  "q": [
+   "Middle East Eye",
+   "Shafaq News",
+   "Deutscher Bundestag"
+  ],
+  "st": [
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/0/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/0/satz"
+    },
+    "q": [
+     "Middle East Eye"
+    ],
+    "f": null,
+    "p": [
+     [
+      1154.3,
+      235.2
+     ],
+     [
+      1155,
+      235.9
+     ],
+     [
+      1155,
+      237.3
+     ],
+     [
+      1155.7,
+      235.9
+     ],
+     [
+      1156.4,
+      235.9
+     ]
+    ]
+   },
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/1/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/1/satz"
+    },
+    "q": [
+     "Middle East Eye",
+     "Shafaq News"
+    ],
+    "f": null,
+    "p": [
+     [
+      1154.3,
+      235.2
+     ],
+     [
+      1155,
+      235.9
+     ],
+     [
+      1155,
+      237.3
+     ],
+     [
+      1155.7,
+      235.9
+     ],
+     [
+      1156.4,
+      235.9
+     ]
+    ]
+   },
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/2/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/2/satz"
+    },
+    "q": [
+     "Middle East Eye"
+    ],
+    "f": {
+     "d": "irak-sindschar/2/0",
+     "cap": "Sindschar, 30. April 2019: Trümmer im Zentrum der Stadt.",
+     "von": "Levi Clancy",
+     "liz": "gemeinfrei",
+     "a": 0
+    },
+    "p": [
+     [
+      1153.6,
+      235.2
+     ],
+     [
+      1154.3,
+      235.2
+     ],
+     [
+      1155,
+      235.2
+     ],
+     [
+      1155.7,
+      235.9
+     ],
+     [
+      1156.4,
+      235.9
+     ]
+    ]
+   },
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/3/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/3/satz"
+    },
+    "q": [
+     "Deutscher Bundestag"
+    ],
+    "f": null,
+    "p": [
+     [
+      1153.6,
+      235.2
+     ],
+     [
+      1155,
+      235.9
+     ],
+     [
+      1155.7,
+      235.9
+     ]
+    ]
+   },
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/4/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/4/satz"
+    },
+    "q": [
+     "Shafaq News"
+    ],
+    "f": {
+     "d": "irak-sindschar/4/0",
+     "cap": "Sindschar, Juli 2019: Ruinen nach dem Krieg gegen den IS.",
+     "von": "Levi Clancy",
+     "liz": "gemeinfrei",
+     "a": 1
+    },
+    "p": []
+   },
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/5/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/5/satz"
+    },
+    "q": [
+     "Middle East Eye"
+    ],
+    "f": {
+     "d": "irak-sindschar/5/0",
+     "cap": "Nahe Sinuni, Mai 2019: jesidische Kämpfer am Schrein Scharaf al-Din.",
+     "von": "Levi Clancy",
+     "liz": "gemeinfrei",
+     "a": 1
+    },
+    "p": [
+     [
+      1155,
+      238
+     ]
+    ]
+   },
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/6/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/6/satz"
+    },
+    "q": [
+     "Shafaq News",
+     "IOM und UNHCR"
+    ],
+    "f": {
+     "d": "irak-sindschar/6/0",
+     "cap": "Sindschar, April 2019: Reste zerstörter Häuser im Zentrum.",
+     "von": "Levi Clancy",
+     "liz": "gemeinfrei",
+     "a": 1
+    },
+    "p": [
+     [
+      1155,
+      238
+     ]
+    ]
+   }
+  ],
+  "tote": [
+   {
+    "k": "Zivilisten",
+    "t": {
+     "$": "/text/eckdaten/zivil/text"
+    },
+    "h": ""
+   },
+   {
+    "k": "Soldaten und Kämpfer",
+    "t": {
+     "$": "/text/eckdaten/soldaten/text"
+    },
+    "h": ""
+   }
+  ],
+  "totq": [
+   "UCDP"
+  ],
+  "zeitraum": "August 2014 bis November 2026, Sindschar und Umgebung",
+  "anm": "",
+  "totst": {
+   "$": "/text/eckdaten/stand"
+  },
+  "narr": [
+   {
+    "n": {
+     "$": "/text/verlauf/gruppen/2/name"
+    },
+    "t": {
+     "$": "/text/narrative/0/konflikt/text"
+    },
+    "q": [
+     "Middle East Eye",
+     "Shafaq News"
+    ]
+   },
+   {
+    "n": {
+     "$": "/text/verlauf/gruppen/0/helfer/1/wer"
+    },
+    "t": {
+     "$": "/text/narrative/1/konflikt/text"
+    },
+    "q": [
+     "Middle East Eye"
+    ]
+   },
+   {
+    "n": {
+     "$": "/text/verlauf/gruppen/3/name"
+    },
+    "t": {
+     "$": "/text/narrative/2/konflikt/text"
+    },
+    "q": [
+     "Middle East Eye"
+    ]
+   }
+  ],
+  "n": [
+   [
+    "Sindschar",
+    1155.4,
+    236.2
+   ],
+   [
+    "Sinuni",
+    1154.3,
+    235.4
+   ],
+   [
+    "Lager bei Scharya",
+    1160.4,
+    233.1
+   ]
+  ],
+  "alt": {
+   "$": "/text/alt"
+  },
+  "vl": {
+   "$": "/text/vl"
+  },
+  "vo": {
+   "$": "/text/vo"
+  }
+ },
+ "suche": {
+  "g": [
+   "„Islamischer Staat“ (IS)",
+   "Jesidische Kämpfer",
+   "Regierung des Irak",
+   "Kurdische Regierung"
+  ],
+  "w": "Ahmadi Ahmed Altstadt Ankara Anlässen Anwalts Aufenthaltsrecht Aufmerksam Bagdad Behandlung Bleiberecht Dachverband Dingen Distriktchef Distriktchefs Distrikts Dohuk East Einheiten Entführten Erbil Gedenken Gehalt Geplant Geschichte Hana Hand Hannover Heimatorten Heimgekehrte Hochschulen Innenausschuss Irak Irakische Jahrelang Jesiden Jesidische Journalist Khairi Kurden Kurdische Kurdistan-Irak Lagerbewohnern Madschid Mein Middle Ministerpräsident Mächte Mächten Mädchen Ninive Numan Prozessen Qasim Reber Redner Regionalregierung Sabah Sacho Saido Sanierung Sicherheitstruppe Sindschar Spur Stammesrat Stromanlagen Stärke UN-Stellen Umgesetzt Vertriebenenlagern Zurückgekehrte Zusage Zweck Zwölf Ähnliches"
+ }
+}

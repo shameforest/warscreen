@@ -1,0 +1,483 @@
+{
+ "id": "kolumbien-erdbeben",
+ "text": {
+  "id": "kolumbien-erdbeben",
+  "name": "Kolumbien, Chocó nach dem Erdbeben",
+  "land": "Kolumbien",
+  "region": "Lateinamerika und Karibik",
+  "lat": 5,
+  "lon": -76.2,
+  "alltag_land": "Kolumbien",
+  "art": "natur",
+  "art2": null,
+  "kurz": "Im August 2026 zerstörte ein Erdbeben im Westen Kolumbiens mehr als fünfzigtausend Wohnungen. Vier Monate später ist wenig vom Geld für den Wiederaufbau vergeben.",
+  "beginn_jahr": 2026,
+  "dauer_worte": "Seit gut vier Monaten",
+  "reichweite": "region",
+  "eckdaten": {
+   "beginn": {
+    "text": "2026",
+    "hinweis": "Schweres Erdbeben im August",
+    "q": [
+     1
+    ]
+   },
+   "zivil": {
+    "text": "358, dazu 98 Vermisste",
+    "von": 358,
+    "bis": 456,
+    "hinweis": "Angaben der Behörden vier Monate nach dem Beben. 4.238 Menschen wurden verletzt.",
+    "q": [
+     1
+    ]
+   },
+   "rechte": [
+    {
+     "text": "267 Notunterkünfte nahmen 7.668 Familien auf. Wie viele heute noch dort leben, geht aus unseren Quellen nicht hervor.",
+     "q": [
+      1
+     ]
+    },
+    {
+     "text": "5.309 Schulen wurden beschädigt, 547 müssen ganz neu gebaut werden.",
+     "q": [
+      1
+     ]
+    }
+   ],
+   "anmerkung": "",
+   "quellen": {},
+   "not": 1,
+   "stand": "2026-12-23"
+  },
+  "verlauf": {
+   "wo": "Betroffen ist der Westen Kolumbiens: Chocó am Pazifik und die Kaffeeregion um Pereira.",
+   "worum": "Ein Erdbeben hat Häuser und Schulen zerstört. Der Wiederaufbau kommt langsam voran.",
+   "menschen": "Viele verloren Haus und Einkommen zugleich. In Quibdó verkaufen sie Fisch oder Essen, um durchzukommen.",
+   "bleibt": "Geld ist zugesagt, aber wenig davon ist vergeben. Manche beschädigten Häuser stehen auf keiner Liste.",
+   "gruppen": [
+    {
+     "k": "regierung",
+     "typ": "regierung",
+     "name": "Regierung von Kolumbien",
+     "wer": "Sie leitet Nothilfe und Wiederaufbau.",
+     "will": "Sie plant neue Häuser und Reparaturen bis 2030.",
+     "q": [
+      1
+     ],
+     "helfer": [],
+     "sagt": null,
+     "anders": null,
+     "recht": null
+    },
+    {
+     "k": "menschen",
+     "typ": "menschen",
+     "name": "Familien nach dem Beben",
+     "wer": "Viele in Chocó lebten schon vorher von kleinen Geschäften auf der Straße.",
+     "will": null,
+     "q": [
+      2
+     ],
+     "helfer": [],
+     "sagt": {
+      "text": "Eine Frau wartet auf Essen und sagt: Wir leben immer im Vergessen.",
+      "q": [
+       2
+      ]
+     },
+     "anders": null,
+     "recht": null
+    }
+   ],
+   "stationen": [
+    {
+     "jahr": "August 2026",
+     "satz": "Am Morgen bebt die Erde im Süden von Chocó. Häuser stürzen bis nach Cali und Pereira ein.",
+     "warum": null,
+     "q": [
+      1,
+      2
+     ],
+     "lage": [],
+     "nr": "0",
+     "beginn": {
+      "$": "/text/eckdaten/beginn/hinweis"
+     },
+     "text": "Am 10. August 2026 bebt am Morgen im Süden von Chocó die Erde, mit Stärke 7,4. Bis nach Cali und Pereira stürzen Häuser ein. 51.778 Wohnungen werden zerstört [1]."
+    },
+    {
+     "jahr": "Herbst 2026",
+     "satz": "Helfer verteilen Güter. Familien ziehen in Notunterkünfte.",
+     "warum": null,
+     "q": [
+      1
+     ],
+     "lage": [
+      [
+       "regierung",
+       "hilfe",
+       "menschen"
+      ]
+     ],
+     "nr": "1",
+     "text": "Helfer verteilen Güter. 7.668 Familien kommen in 267 Notunterkünfte [1]."
+    },
+    {
+     "jahr": "Dezember 2026",
+     "satz": "Die ersten neuen Häuser werden übergeben. Viele Menschen warten weiter auf Hilfe.",
+     "warum": null,
+     "q": [
+      1,
+      2
+     ],
+     "lage": [
+      [
+       "regierung",
+       "hilfe",
+       "menschen"
+      ]
+     ],
+     "nr": "2",
+     "text": "Vier Monate später sind die ersten neuen Häuser übergeben [1]. Vom bewilligten Geld des Aufbaufonds war im November aber erst gut ein Prozent vergeben. Viele Familien warten weiter [2]."
+    }
+   ]
+  },
+  "entstehung": "Am 10. August 2026 um 7:34 Uhr bebte bei San José del Palmar im Süden von Chocó die Erde, Stärke 7,4 [1][4]. Der Geologische Dienst nennt es das stärkste Beben im Land seit zehn Jahren [4]. 409 Gemeinden in 16 Departamentos meldeten Schäden. 51.778 Wohnungen wurden zerstört, 203.301 beschädigt, die meisten im Valle del Cauca und in Risaralda [1]. In Chocó waren 30 von 31 Gemeinden betroffen. Das Departamento war schon vor dem Beben das ärmste des Landes: 65,3 Prozent der Menschen lebten in Armut [2].",
+  "stand": "Vier Monate nach dem Beben zählten die Behörden 358 Tote, 98 Vermisste und 778.281 Betroffene. Die Regierung plant bis 2030 Ausgaben von 58,29 Billionen Pesos [1]. Von dem Geld, das für den Wiederaufbaufonds Fondo Milagro bewilligt war, waren bis zum 20. November 1,19 Prozent vertraglich vergeben, vor allem für Abrisse in Pereira und Cali [2]. Im Valle del Cauca wurden 25 von 291 gespendeten Häusern übergeben, im Chocó sechs in San Roque. 3.399 Familien bewarben sich in einer ersten Runde um 1.575 angebotene Wohnungen [1].",
+  "ausblick": "Die Regierung sagt, das Geld werde weder gekürzt noch für anderes verwendet. Am 11. Dezember begann die zweite Runde für neue Wohnungen [1]. El Espectador beziffert den Bedarf auf rund 54 Billionen Pesos, etwa 15,3 Billionen waren eingeplant oder verfügbar [2].",
+  "umstritten": "Unklar ist, wie vollständig die Schäden erfasst sind. Im September passten laut dem UN-Büro für humanitäre Hilfe die Erhebungen im Chocó nicht zueinander [3]. In Quibdó räumt der zuständige Stadtsekretär ein, die Erhebung unter Straßenhändlern sei nicht so gemacht worden wie nötig [2]. Ein Freiwilliger schätzt, dass der größte Teil der Hilfe für Chocó in der Hauptstadt Quibdó bleibt. Eine amtliche Zahl dazu nennt der Bericht nicht [2].",
+  "blickwinkel": [
+   {
+    "wer": "Darío Mena, Uhrmacher in Quibdó",
+    "sicht": "Sein Haus ist beschädigt, steht aber nicht auf der Liste der Prüfer. Deshalb wohnt er weiter darin.",
+    "q": [
+     2
+    ]
+   },
+   {
+    "wer": "Carlos Mena, 34, aus Quibdó",
+    "sicht": "Sein dreistöckiges Haus ist weg. Ihm blieb, was er am Leib trug. Vom Staat bekam er eine Zahlung, danach nichts mehr.",
+    "q": [
+     2
+    ]
+   },
+   {
+    "wer": "Jaime Vélez, Wirtschaftssekretär der Stadt Quibdó",
+    "sicht": "Er verweist auf Kredite und Bürgschaften. Mehr als 500 kleine Betriebe seien als geschädigt erfasst.",
+    "q": [
+     2
+    ]
+   }
+  ],
+  "groesse": [
+   {
+    "worte": "Mehr als eine Dreiviertelmillion Menschen ist betroffen.",
+    "beleg": {
+     "zahl": "778.281 Betroffene",
+     "bezug": "409 Gemeinden in 16 Departamentos",
+     "stand": "2026-12-10",
+     "q": [
+      1
+     ]
+    }
+   },
+   {
+    "worte": "Vom bewilligten Geld des Fonds war im November nur ein winziger Teil vergeben.",
+    "beleg": {
+     "zahl": "1,19 Prozent",
+     "bezug": "Fondo Milagro, Stand 20. November",
+     "stand": "2026-12-05",
+     "q": [
+      2
+     ]
+    }
+   }
+  ],
+  "warum": {
+   "text": "Über das Beben wurde vor allem in den ersten Tagen berichtet. Wie langsam Geld und Häuser ankommen, beschreiben fast nur kolumbianische Medien auf Spanisch, etwa Semana und El Espectador [1][2]. Chocó war schon vorher das ärmste Departamento Kolumbiens [2]. Bewaffnete Gruppen, Flüsse und schlechte Verbindungen erschweren den Zugang zu Dörfern [3]. Zwei Notlagen am selben Ort lassen sich schwer in einer kurzen Meldung erklären.",
+   "gruende": [
+    "anlass",
+    "zugang",
+    "ueberlagerung"
+   ],
+   "art": "einschätzung"
+  },
+  "stand_datum": "2026-12-23",
+  "deutschland": null,
+  "deutsch_lesen": [],
+  "quellen": [
+   {
+    "n": 1,
+    "titel": "Se cumplen 4 meses del terremoto que sacudió a Colombia: ¿Qué ha pasado desde entonces?",
+    "hrsg": "Semana",
+    "datum": "2026-12-10",
+    "url": "https://www.semana.com/nacion/articulo/se-cumplen-4-meses-del-terremoto-que-sacudio-a-colombia-que-ha-pasado-desde-entonces/202636/",
+    "typ": "medien",
+    "kontext": "Kolumbianisches Nachrichtenmagazin, Zahlen der Behörden."
+   },
+   {
+    "n": 2,
+    "titel": "Terremoto en Chocó: el rebusque sostiene a las familias casi cuatro meses después",
+    "hrsg": "El Espectador",
+    "datum": "2026-12-05",
+    "url": "https://www.elespectador.com/economia/terremoto-en-choco-el-rebusque-sostiene-a-las-familias-casi-cuatro-meses-despues/",
+    "typ": "medien",
+    "kontext": "Kolumbianische Tageszeitung, Reportage aus Quibdó."
+   },
+   {
+    "n": 3,
+    "titel": "OCHA alerta vacíos de información y atención tras terremoto que deja 486.917 afectados en Colombia",
+    "hrsg": "Infobae",
+    "datum": "2026-09-25",
+    "url": "https://www.infobae.com/colombia/2026/09/25/ocha-alerta-vacios-de-informacion-y-atencion-tras-terremoto-que-deja-486917-afectados-en-colombia/",
+    "typ": "medien",
+    "kontext": "Fasst einen Lagebericht des UN-Büros für humanitäre Hilfe zusammen."
+   },
+   {
+    "n": 4,
+    "titel": "Informe de Situación 6: Colombia - Terremoto agosto 2026. 27 de agosto de 2026",
+    "hrsg": "Panamerikanische Gesundheitsorganisation",
+    "datum": "2026-08-27",
+    "url": "https://www.paho.org/es/documentos/informe-situacion-6-colombia-terremoto-agosto-2026-27-agosto-2026",
+    "typ": "un",
+    "kontext": "Lagebericht mit Angaben zum Beben."
+   }
+  ],
+  "narrative": [],
+  "befunde": [],
+  "stimmen": [],
+  "echo": [],
+  "zuletzt": [
+   {
+    "d": "2026-12-10",
+    "ort": [
+     "Quibdó",
+     514.2,
+     455.7
+    ],
+    "q": [
+     {
+      "h": "Semana",
+      "d": "2026-12-10",
+      "k": "Kolumbianisches Nachrichtenmagazin, Zahlen der Behörden.",
+      "u": "https://www.semana.com/nacion/articulo/se-cumplen-4-meses-del-terremoto-que-sacudio-a-colombia-que-ha-pasado-desde-entonces/202636/"
+     },
+     {
+      "h": "El Espectador",
+      "d": "2026-12-05",
+      "k": "Kolumbianische Tageszeitung, Reportage aus Quibdó.",
+      "u": "https://www.elespectador.com/economia/terremoto-en-choco-el-rebusque-sostiene-a-las-familias-casi-cuatro-meses-despues/"
+     }
+    ],
+    "st": 2,
+    "satz": "Vier Monate nach dem Beben sind im Valle del Cauca 25 gespendete Häuser übergeben, im Chocó sechs.",
+    "mehr": "51.778 Wohnungen sind zerstört. Am 11. Dezember beginnt die zweite Runde für neue Wohnungen.",
+    "offen": "Wann das bewilligte Geld ankommt. Vom Aufbaufonds war im November gut ein Prozent vergeben."
+   }
+  ],
+  "alt": "Chocó nach dem Erdbeben",
+  "vl": "Kolumbien",
+  "vo": "Chocó nach dem Erdbeben"
+ },
+ "karte": {
+  "id": "kolumbien-erdbeben",
+  "x": 516.4,
+  "y": 460.8,
+  "name": {
+   "$": "/text/name"
+  },
+  "land": {
+   "$": "/text/land"
+  },
+  "region": {
+   "$": "/text/region"
+  },
+  "art": {
+   "$": "/text/art"
+  },
+  "art2": null,
+  "kurz": {
+   "$": "/text/kurz"
+  },
+  "stand_datum": {
+   "$": "/text/stand_datum"
+  },
+  "beginn_jahr": {
+   "$": "/text/beginn_jahr"
+  },
+  "bekannt": false,
+  "krise": "natur",
+  "unter": "Erdbeben",
+  "karte": {
+   "wer": "Kein Kampf zweier Seiten;;Betroffen: Familien im Westen Kolumbiens",
+   "seit": {
+    "$": "/text/eckdaten/beginn/text"
+   },
+   "warum": "Am 10. August 2026 bebte im Süden von Chocó die Erde, mit Stärke 7,4. Chocó war schon vorher das ärmste Departamento des Landes. Der Wiederaufbau kommt langsam voran.",
+   "tote": "358, dazu 98 Vermisste.",
+   "folgen": "51.778 Wohnungen sind zerstört, 203.301 beschädigt."
+  },
+  "folgen": [],
+  "neu": "2026-12-10",
+  "sb": 82,
+  "nz": {
+   "d": "2026-12-10",
+   "k": "Erste neue Häuser übergeben",
+   "o": "Kolumbien, Chocó"
+  },
+  "alt": {
+   "$": "/text/alt"
+  },
+  "vl": {
+   "$": "/text/vl"
+  },
+  "vo": {
+   "$": "/text/vo"
+  }
+ },
+ "teilen": {
+  "id": "kolumbien-erdbeben",
+  "name": {
+   "$": "/text/name"
+  },
+  "land": {
+   "$": "/text/land"
+  },
+  "stand": {
+   "$": "/text/stand_datum"
+  },
+  "x": 516.4,
+  "y": 460.8,
+  "seit": {
+   "$": "/text/eckdaten/beginn/text"
+  },
+  "wer": {
+   "$": "/karte/karte/wer"
+  },
+  "warum": {
+   "$": "/karte/karte/warum"
+  },
+  "worum": {
+   "$": "/text/verlauf/worum"
+  },
+  "q": [
+   "Semana",
+   "Panamerikanische Gesundheitsorganisation",
+   "El Espectador"
+  ],
+  "st": [
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/0/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/0/satz"
+    },
+    "q": [
+     "Semana",
+     "El Espectador"
+    ],
+    "f": {
+     "d": "kolumbien-erdbeben/0/0",
+     "cap": "Pereira, August 2026: Menschen vor einem eingestürzten Haus.",
+     "von": "World Central Kitchen",
+     "liz": "CC BY 4.0",
+     "a": 0
+    },
+    "p": []
+   },
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/1/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/1/satz"
+    },
+    "q": [
+     "Semana"
+    ],
+    "f": {
+     "d": "kolumbien-erdbeben/1/0",
+     "cap": "Cali, August 2026: Helfer räumen Trümmer.",
+     "von": "World Central Kitchen",
+     "liz": "CC BY 4.0",
+     "a": 1
+    },
+    "p": []
+   },
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/2/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/2/satz"
+    },
+    "q": [
+     "Semana",
+     "El Espectador"
+    ],
+    "f": {
+     "d": "kolumbien-erdbeben/2/0",
+     "cap": "Quibdó, August 2026: ein Haus, das niemand mehr bewohnen darf.",
+     "von": "World Central Kitchen",
+     "liz": "CC BY 4.0",
+     "a": 1
+    },
+    "p": []
+   }
+  ],
+  "tote": [
+   {
+    "k": "Zivilisten",
+    "t": {
+     "$": "/text/eckdaten/zivil/text"
+    },
+    "h": {
+     "$": "/text/eckdaten/zivil/hinweis"
+    }
+   }
+  ],
+  "totq": [
+   "Semana"
+  ],
+  "zeitraum": "",
+  "anm": "",
+  "totst": {
+   "$": "/text/eckdaten/stand"
+  },
+  "narr": [],
+  "n": [
+   [
+    "San José del Palmar",
+    516.2,
+    461.6
+   ],
+   [
+    "Pereira",
+    519.2,
+    462.3
+   ],
+   [
+    "Quibdó",
+    514.2,
+    455.7
+   ]
+  ],
+  "alt": {
+   "$": "/text/alt"
+  },
+  "vl": {
+   "$": "/text/vl"
+  },
+  "vo": {
+   "$": "/text/vo"
+  }
+ },
+ "suche": {
+  "g": [
+   "Regierung von Kolumbien"
+  ],
+  "w": "Abrisse Ausgaben Beben Betriebe Billionen Bürgschaften Cali Carlos Cauca Chocó Darío Departamento Departamentos Dienst Dreiviertelmillion Erde Erhebungen Espectador Fisch Fondo Freiwilliger Geologische Geschäften Güter Jaime José Kaffeeregion Kolumbiens Kredite Leib Mena Milagro Morgen Notlagen Palmar Pereira Pesos Prüfer Quibdó Reparaturen Risaralda Roque Runde Semana Spanisch Stadtsekretär Straßenhändlern Stärke UN-Büro Uhrmacher Unklar Valle Verbindungen Vergessen Vélez Wiederaufbaufonds Wirtschaftssekretär Zahlung"
+ }
+}

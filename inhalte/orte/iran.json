@@ -1,0 +1,3097 @@
+{
+ "id": "iran",
+ "text": {
+  "id": "iran",
+  "bekannt": true,
+  "name": "Iran",
+  "land": "Iran",
+  "region": "Naher Osten und Kaukasus",
+  "lat": 32.6,
+  "lon": 54.3,
+  "alltag_land": null,
+  "art": "krieg",
+  "art2": null,
+  "kurz": "Am 28. Februar 2026 griffen die USA und Israel den Iran an. Eine Waffenruhe endete im Juli. Seitdem gibt es weitere Angriffe und eine Blockade iranischer Häfen.",
+  "beginn_jahr": 2026,
+  "dauer_worte": "Fast so lange wie ein Schuljahr",
+  "reichweite": "grenzen",
+  "stand_datum": "2026-12-23",
+  "eckdaten": {
+   "beginn": {
+    "text": "28. Februar 2026, mit Angriffen der USA und Israels auf den Iran. Schon im Juni 2025 hatten beide Ziele im Iran angegriffen.",
+    "q": [
+     1,
+     10
+    ]
+   },
+   "zivil": {
+    "text": "Iran: mindestens 1.701 bis zum 8. April. Israel: 22 durch iranische Raketen bis Mitte Juli.",
+    "von": null,
+    "bis": null,
+    "hinweis": "Für den Iran zählt die Organisation HRANA. Eine andere, Hengaw, kommt auf mindestens 1.030. Für die Zeit seit Juli gibt es keine vollständige Zählung.",
+    "q": [
+     4,
+     5,
+     6
+    ]
+   },
+   "soldaten": {
+    "text": "Iran: zwischen 1.221 und 6.620 bis zum 8. April. USA: 19 bis September.",
+    "von": null,
+    "bis": null,
+    "hinweis": "Die untere Zahl stammt von HRANA, die obere von Hengaw. Bei HRANA ist der Status von 714 weiteren Getöteten ungeklärt.",
+    "q": [
+     4,
+     5,
+     7
+    ]
+   },
+   "unklar": null,
+   "rechte": [
+    {
+     "text": "Eine UN-Untersuchungskommission wirft Irans Staat Verbrechen gegen die Menschlichkeit bei der Niederschlagung von Protesten vor. Auf ihre Anfragen antwortete er nicht.",
+     "q": [
+      1,
+      3
+     ]
+    },
+    {
+     "text": "Dieselbe Kommission sieht hinreichenden Verdacht auf Kriegsverbrechen der USA bei zwei Angriffen. Das Weiße Haus weist das zurück.",
+     "q": [
+      1,
+      2
+     ]
+    }
+   ],
+   "stand": "2026-12-23",
+   "anmerkung": "Die Datenbank UCDP ordnet Getötete im Iran, in Israel und in den Golfstaaten diesem Krieg zu.",
+   "gezaehlt": {
+    "ab": "Februar 2026",
+    "bis": "November 2026",
+    "gebiet": "Iran, Israel und Nachbarländer, nur dieser Krieg",
+    "gesamt": [
+     1572,
+     1866
+    ]
+   },
+   "quellen": {
+    "U": {
+     "hrsg": "UCDP, Universität Uppsala",
+     "titel": "Georeferenced Event Dataset 26.1 und Monatsdaten bis November 2026 (CC BY 4.0), eigene Auswertung",
+     "datum": "2026-11",
+     "url": "https://ucdp.uu.se/downloads/",
+     "kontext": "Forschungsprogramm in Schweden, das seit Jahrzehnten Kriegstote zählt."
+    }
+   }
+  },
+  "opfer": {
+   "titel": "Im Iran, in Israel und bei den US-Truppen seit Februar 2026",
+   "zeilen": [
+    {
+     "wer": "Getötete im Iran, gezählt von HRANA",
+     "was": "mindestens 3.636 Menschen vom 28. Februar bis 8. April",
+     "von": 3636,
+     "bis": null
+    },
+    {
+     "wer": "Getötete im Iran, gezählt von Hengaw",
+     "was": "mindestens 7.650 Menschen bis 8. April",
+     "von": 7650,
+     "bis": null
+    },
+    {
+     "wer": "Getötete in Israel durch iranische Raketen, gezählt von der Times of Israel",
+     "was": "22 Zivilisten und ausländische Staatsangehörige bis 15. Juli",
+     "von": 22,
+     "bis": 22
+    },
+    {
+     "wer": "Getötete US-Soldaten, gezählt vom US-Verteidigungsministerium",
+     "was": "19 bis 23. September",
+     "von": 19,
+     "bis": 19
+    }
+   ],
+   "satz": "Die beiden Zählungen für den Iran unterscheiden sich vor allem bei Soldaten. Für den 8. bis 17. Juli zählte HRANA 48 weitere Getötete. Tote im Libanon, im Irak und in den Golfstaaten sind hier nicht enthalten. Neuere vollständige Zahlen haben wir nicht gefunden.",
+   "stand": "2026-09-23",
+   "quellen": [
+    {
+     "titel": "US-Israeli Military Operations in Iran",
+     "hrsg": "Human Rights Activists (HRANA)",
+     "datum": "2026-05",
+     "url": "https://www.en-hrana.org/wp-content/uploads/2026/05/US-Israeli-Military-Operations-in-Iran-EN.pdf"
+    },
+    {
+     "titel": "Zählung der Getöteten in 40 Tagen Krieg",
+     "hrsg": "Hengaw",
+     "datum": "2026-04",
+     "url": "https://hengaw.org/en/content/article-40331"
+    },
+    {
+     "titel": "82-year-old man dies of wounds sustained in Iranian missile attack on Haifa in April",
+     "hrsg": "The Times of Israel",
+     "datum": "2026-07-15",
+     "url": "https://www.timesofisrael.com/82-year-old-man-dies-of-wounds-sustained-in-iranian-missile-attack-on-haifa-in-april/"
+    },
+    {
+     "titel": "Pentagon: 19 US service members killed, 820 wounded during conflict with Iran",
+     "hrsg": "APA",
+     "datum": "2026-09-23",
+     "url": "https://en.apa.az/america/pentagon-19-us-service-members-killed-820-wounded-during-conflict-with-iran-525725"
+    },
+    {
+     "titel": "Ten-Day Report on the New Wave of Attacks on Iran",
+     "hrsg": "Human Rights Activists (HRANA)",
+     "datum": "2026-07-18",
+     "url": "https://www.en-hrana.org/ten-day-report-on-the-new-wave-of-attacks-on-iran-human-casualties-and-disruption-of-critical-infrastructure/"
+    }
+   ]
+  },
+  "verlauf": {
+   "wo": "Der Iran liegt zwischen dem Kaspischen Meer und dem Persischen Golf. An seiner Küste liegt die Straße von Hormus.",
+   "worum": "Die USA und Israel führen Krieg gegen den Iran. Es geht um Irans Atomprogramm, seine Raketen und seine Verbündeten.",
+   "menschen": "Im Iran fällt oft der Strom aus, und Lebensmittel werden teurer. In Israel verloren Familien durch Raketen ihre Wohnungen.",
+   "bleibt": "Der Iran verlangt zuerst ein Ende der Blockade. Die USA wollen sie behalten, solange sie ihnen nötig scheint.",
+   "gruppen": [
+    {
+     "k": "iran",
+     "typ": "regierung",
+     "name": "Iran",
+     "wer": "Die Regierung, die Armee und die Revolutionsgarden. Seit 1979 ist der Iran eine Islamische Republik.",
+     "will": "Die USA sollen Angriffe, Blockade und Sanktionen beenden.",
+     "q": [
+      10,
+      11
+     ],
+     "helfer": [
+      {
+       "wer": "China",
+       "womit": "Firmen dort kaufen iranisches Öl. Das US-Militär sagt, sie lieferten auch Teile für die Luftabwehr.",
+       "grund": "China sagt, Gewalt löse keine Probleme, und fordert ein Ende der Angriffe.",
+       "eigen": null,
+       "q": [
+        32,
+        31
+       ],
+       "kurz": null
+      },
+      {
+       "wer": "Huthi aus dem Jemen",
+       "womit": "Die bewaffnete Gruppe erklärte im März ihre Unterstützung.",
+       "grund": "Ihr Anführer spricht von einem Krieg gegen den Islam.",
+       "eigen": null,
+       "q": [
+        33
+       ],
+       "kurz": "Huthi",
+       "ab": 2026
+      },
+      {
+       "wer": "Russland",
+       "womit": "Das US-Militär sagt, es liefere dem Iran Satellitenbilder.",
+       "grund": "Russland nennt die Angriffe auf den Iran nicht provoziert.",
+       "eigen": null,
+       "q": [
+        32,
+        31
+       ],
+       "kurz": null
+      },
+      {
+       "wer": "Hisbollah aus dem Libanon",
+       "womit": "Die bewaffnete Gruppe beschießt Israel seit dem 2. März 2026. Sie nannte es Rache für die Tötung von Ali Chamenei.",
+       "grund": null,
+       "eigen": null,
+       "q": [
+        34
+       ]
+      },
+      {
+       "wer": "Milizen aus dem Irak",
+       "womit": "Sie melden Angriffe mit Drohnen und Raketen auf Stützpunkte der USA im Irak.",
+       "grund": null,
+       "eigen": null,
+       "q": [
+        34
+       ]
+      }
+     ],
+     "anders": null,
+     "sagt": null,
+     "recht": null
+    },
+    {
+     "k": "israel",
+     "typ": "regierung",
+     "name": "Israel",
+     "wer": "Die Regierung und ihre Armee. Regierungschef ist seit Dezember 2026 Gadi Eisenkot.",
+     "will": "Der Iran soll keine Atomwaffen bekommen.",
+     "q": [
+      17,
+      14
+     ],
+     "helfer": [
+      {
+       "wer": "Vereinigte Staaten (USA)",
+       "womit": "Sie griffen den Iran gemeinsam mit Israel an und zahlen jedes Jahr Milliarden für Israels Militär.",
+       "grund": null,
+       "eigen": null,
+       "q": [
+        1,
+        17
+       ],
+       "kurz": null
+      }
+     ],
+     "anders": {
+      "text": "Israels früherer Regierungschef Netanjahu wollte den Sturz der Führung im Iran erleichtern. Sein Nachfolger Eisenkot nennt das als Kriegsziel einen Fehler.",
+      "q": [
+       19,
+       17
+      ]
+     },
+     "sagt": null,
+     "recht": null
+    },
+    {
+     "k": "usa",
+     "typ": "regierung",
+     "name": "Vereinigte Staaten",
+     "wer": "Die US-Regierung unter Präsident Donald Trump und ihr Militär in der Region",
+     "will": "Der Iran soll nie eine Atomwaffe haben. Die Blockade soll vorerst bleiben.",
+     "q": [
+      16,
+      13
+     ],
+     "helfer": [
+      {
+       "wer": "Großbritannien",
+       "womit": "Es lässt die USA britische Stützpunkte für begrenzte Einsätze nutzen und fängt Drohnen ab. An Angriffen beteilige es sich nicht, sagte die Regierung.",
+       "grund": null,
+       "eigen": null,
+       "q": [
+        35
+       ]
+      },
+      {
+       "wer": "Deutschland",
+       "womit": "Die USA steuern Einsätze in der Region über ihren Stützpunkt in Ramstein. Die Bundesregierung lässt das zu und sagt, Deutschland sei nicht Teil des Krieges.",
+       "grund": null,
+       "eigen": null,
+       "q": [
+        38
+       ]
+      },
+      {
+       "wer": "Italien",
+       "womit": "Hunderte US-Flugzeuge starteten laut NATO von Stützpunkten dort. Die Regierung spricht von technischer und logistischer Hilfe.",
+       "grund": null,
+       "eigen": null,
+       "q": [
+        37
+       ]
+      }
+     ],
+     "anders": null,
+     "sagt": null,
+     "recht": null
+    },
+    {
+     "k": "ira",
+     "typ": "menschen",
+     "name": "Menschen im Iran",
+     "wer": "Viele flohen zu Kriegsbeginn zeitweise aus Teheran und anderen großen Städten.",
+     "will": null,
+     "q": [
+      22
+     ],
+     "sagt": {
+      "text": "Ein Ingenieur sagt: Alle Preise steigen, und der Präsident ruft zum Sparen auf.",
+      "q": [
+       20
+      ]
+     },
+     "helfer": [
+      {
+       "wer": "Pakistan",
+       "womit": "Es vermittelt zwischen dem Iran und den USA. Im Juni unterschrieben beide in Islamabad eine Vereinbarung, die nicht hielt.",
+       "grund": null,
+       "eigen": null,
+       "q": [
+        36,
+        9
+       ]
+      },
+      {
+       "wer": "Katar",
+       "womit": "Es bietet an, zwischen dem Iran und den USA zu vermitteln.",
+       "grund": null,
+       "eigen": null,
+       "q": [
+        36
+       ]
+      }
+     ],
+     "anders": null,
+     "recht": null
+    },
+    {
+     "k": "isr",
+     "typ": "menschen",
+     "name": "Menschen in Israel",
+     "wer": "Vor allem Familien in Städten, die von iranischen Raketen getroffen wurden",
+     "will": null,
+     "q": [
+      21
+     ],
+     "sagt": {
+      "text": "Eine Frau aus Dimona sagt: Niemand erinnert sich an uns.",
+      "q": [
+       21
+      ]
+     },
+     "helfer": [],
+     "anders": null,
+     "recht": null
+    }
+   ],
+   "stationen": [
+    {
+     "jahr": "1953–1979",
+     "satz": "Die USA helfen 1953 beim Sturz des Regierungschefs. 1979 endet die Herrschaft des Schahs mit einer Revolution.",
+     "warum": "1953 geht es um die Kontrolle über das Öl des Landes.",
+     "q": [
+      10
+     ],
+     "lage": [
+      [
+       "usa",
+       "streit",
+       "iran"
+      ]
+     ],
+     "nr": "0",
+     "text": "1953 geht es um die Kontrolle über Irans Öl: Der US-Geheimdienst hilft, den Regierungschef zu stürzen. 1979 beendet eine Revolution die Herrschaft des Schahs [10]."
+    },
+    {
+     "jahr": "November 1979",
+     "satz": "Studenten besetzen die US-Botschaft in Teheran. Sie halten 52 Amerikaner 444 Tage lang fest.",
+     "warum": null,
+     "q": [
+      10
+     ],
+     "lage": [
+      [
+       "iran",
+       "streit",
+       "usa"
+      ]
+     ],
+     "nr": "n0",
+     "text": "Im selben Jahr besetzen Studenten die US-Botschaft in Teheran und halten 52 Amerikaner 444 Tage lang fest [10]."
+    },
+    {
+     "jahr": "2015–2018",
+     "satz": "Der Iran begrenzt 2015 sein Atomprogramm in einem Abkommen. Die USA steigen 2018 aus.",
+     "warum": "Danach hält sich auch der Iran nicht mehr an die Grenzen.",
+     "q": [
+      10
+     ],
+     "lage": [
+      [
+       "usa",
+       "druck",
+       "iran"
+      ]
+     ],
+     "nr": "1",
+     "text": "Später wird das Atomprogramm zum Streitpunkt. 2015 begrenzt der Iran es in einem Abkommen. 2018 steigen die USA aus, danach hält sich auch der Iran nicht mehr an die Grenzen [10]."
+    },
+    {
+     "jahr": "2025",
+     "satz": "Im Juni greifen erst Israel und dann die USA Atomanlagen im Iran an.",
+     "warum": "Israel und die USA sagen, der Iran strebe nach Atomwaffen. Der Iran bestreitet das.",
+     "q": [
+      10,
+      24
+     ],
+     "lage": [
+      [
+       "israel",
+       "kampf",
+       "iran"
+      ],
+      [
+       "usa",
+       "kampf",
+       "iran"
+      ]
+     ],
+     "nr": "2",
+     "text": "Israel und die USA sagen, der Iran strebe nach Atomwaffen, der Iran bestreitet das. Im Juni 2025 greifen erst Israel, dann die USA iranische Atomanlagen an [10][24]."
+    },
+    {
+     "jahr": "Januar 2026",
+     "satz": "Irans Staat geht gegen landesweite Proteste vor. Dabei werden Tausende Menschen getötet.",
+     "warum": null,
+     "q": [
+      20
+     ],
+     "lage": [
+      [
+       "iran",
+       "gewalt",
+       "ira"
+      ]
+     ],
+     "nr": "n1",
+     "text": "Im Winter 2025/26 protestieren Menschen im ganzen Iran. Der Staat geht gegen sie vor und tötet dabei Tausende [20]."
+    },
+    {
+     "jahr": "Februar 2026",
+     "satz": "Die USA und Israel beginnen den Krieg und töten Irans Staatsoberhaupt. Der Iran beschießt Israel und Golfstaaten.",
+     "warum": "Die USA sprechen von einer unmittelbaren Bedrohung. Der Iran spricht von Selbstverteidigung.",
+     "q": [
+      9,
+      15,
+      18,
+      12
+     ],
+     "lage": [
+      [
+       "usa",
+       "kampf",
+       "iran"
+      ],
+      [
+       "israel",
+       "kampf",
+       "iran"
+      ]
+     ],
+     "nr": "3",
+     "beginn": "Angriffe der USA und Israels auf den Iran",
+     "text": "Am 28. Februar 2026 beginnen die USA und Israel den Krieg und töten Irans Obersten Führer Ali Chamenei. Der Iran beschießt Israel und Golfstaaten. Die USA sprechen von einer unmittelbaren Bedrohung, der Iran von Selbstverteidigung [9][12][15][18]."
+    },
+    {
+     "jahr": "Juli bis Dezember 2026",
+     "satz": "Die Waffenruhe endet. Die USA blockieren iranische Häfen, der Iran behindert die Schifffahrt.",
+     "warum": "Beide Seiten werfen einander vor, Zusagen gebrochen zu haben.",
+     "q": [
+      9,
+      13,
+      11,
+      15
+     ],
+     "lage": [
+      [
+       "usa",
+       "kampf",
+       "iran"
+      ],
+      [
+       "usa",
+       "druck",
+       "ira"
+      ]
+     ],
+     "nr": "4",
+     "text": "Auf eine Waffenruhe im April folgt im Juni eine Vereinbarung, doch im Juli endet die Waffenruhe [4][9]. Seither blockieren die USA iranische Häfen, der Iran behindert die Schifffahrt. Beide werfen einander gebrochene Zusagen vor [11][13][15]."
+    }
+   ]
+  },
+  "entstehung": "1953 half der US-Geheimdienst, Irans Regierungschef Mossadegh zu stürzen. Nach der Revolution von 1979 besetzten Studenten die US-Botschaft in Teheran und hielten 52 Amerikaner 444 Tage fest. 2015 begrenzte der Iran sein Atomprogramm in einem Abkommen, 2018 stiegen die USA aus. Im Juni 2025 griffen Israel und die USA Atomanlagen an [10]. Im Winter 2025/26 schlug Irans Staat landesweite Proteste nieder und tötete dabei Tausende Menschen [20]. Am 28. Februar 2026 begannen die USA und Israel den Krieg. Dabei wurde Irans Oberster Führer Ali Chamenei getötet [9]. Der Iran beschoss Israel sowie US-Stützpunkte und Verbündete der USA am Golf [15]. Im April begann eine Waffenruhe [4], im Juni unterschrieben beide Seiten eine Vereinbarung. Im Juli endete die Waffenruhe [9].",
+  "stand": "Am 22. Dezember sagte US-Präsident Trump, es gebe keinen unmittelbaren Plan für neue Angriffe [16]. Eine Waffenruhe gilt nicht [8]. Kurz zuvor griff der Iran Kuwait mit Raketen und Drohnen an. Als Grund nannte er einen gescheiterten US-Angriff im Süden des Landes. Im Irak wurden bei einem mutmaßlichen US-Angriff drei Iraner und ein Kommandeur einer verbündeten Miliz getötet [14]. Die USA blockieren seit dem 14. Juli wieder iranische Häfen und wiesen bis zum 3. Dezember 163 Schiffe ab [13]. In der Straße von Hormus wurden am 20. Dezember zwei Handelsschiffe getroffen, von wem, ist offen [23]. Wegen Energiemangels schloss der Iran landesweit Behörden und Schulen für einen Tag [15].",
+  "ausblick": "Außenminister Araghtschi sagt, ernsthafte Verhandlungen gebe es derzeit nicht, nur Botschaften über Vermittler [11]. Israels Regierungschef Eisenkot sagte vor seinem Treffen mit Trump, er würde in Abstimmung mit ihm eine neue Offensive unterstützen [14]. Laut israelischen und US-Beamten wird über neue größere Angriffe im kommenden Jahr beraten [23]. In den USA übernehmen die Demokraten im Januar den Kongress. Sie wollen den Krieg per Beschluss beenden, Trump kann ein Veto einlegen [8]. Deutschland und sieben weitere Staaten wollen sich Anfang 2027 erneut treffen und fordern ein Ende der Angriffe auf Schiffe [29].",
+  "umstritten": "Wie viele Menschen im Iran getötet wurden, ist offen: HRANA zählt bis zum 8. April mindestens 3.636 [4], Hengaw 7.650 [5]. Strittig ist auch, wer die Waffenruhe im Juli brach: Die USA verweisen auf iranische Angriffe auf drei Schiffe, der Iran nannte seine Angriffe eine Antwort auf US-Schläge [9]. Der Iran erklärt Schäden an Schiffen oft mit Seeminen. Das US-Militär widerspricht, und die Agentur AFP fand in rund 200 Vorfällen keinen Beleg für einen Minentreffer [23]. Ob der Iran Atomwaffen anstrebt, ist ebenfalls strittig: Er nennt sein Programm friedlich, die Atomenergiebehörde kann das zurzeit nicht prüfen [24].",
+  "befunde": [
+   {
+    "text": "Die UN-Untersuchungskommission kam zu dem Schluss, dass Irans Staat bei der Niederschlagung der Proteste Verbrechen gegen die Menschlichkeit beging, darunter Tötungen, Folter und Haft. Ihre Anfragen ließ der Iran laut der Agentur AP unbeantwortet.",
+    "q": [
+     1,
+     3
+    ]
+   },
+   {
+    "text": "Dieselbe Kommission hat hinreichende Gründe für den Verdacht, dass die USA in Minab und Lamerd Kriegsverbrechen begingen. In einer Schule und einer Sportanlage starben mindestens 178 Zivilisten. Das Weiße Haus weist das zurück und sagt, nur der Iran habe Kriegsverbrechen begangen.",
+    "q": [
+     1,
+     2
+    ]
+   },
+   {
+    "text": "Die Internationale Atomenergiebehörde sagt, sie könne den Verbleib von rund 440 Kilogramm hoch angereichertem Uran nicht prüfen. Der Iran nennt sein Programm friedlich.",
+    "q": [
+     24
+    ]
+   },
+   {
+    "text": "Vertreter des US-Verteidigungsministeriums sagten laut Al Jazeera vor Abgeordneten, es habe keine Hinweise gegeben, dass der Iran einen Angriff auf US-Truppen plante oder Atomwaffen baute. Trump hatte den Krieg mit einer unmittelbaren Bedrohung begründet.",
+    "q": [
+     8,
+     18
+    ]
+   }
+  ],
+  "narrative": [
+   {
+    "k": "iran",
+    "konflikt": {
+     "text": "Irans Regierung sagt, sie habe den Krieg nicht begonnen und verteidige sich. Sie spricht von einer Aggression der USA und Israels.",
+     "q": [
+      12
+     ]
+    },
+    "ziele": {
+     "text": "Sie nennt als Ziele das Ende von Angriffen, Blockade und Sanktionen. Dann werde sie die Straße von Hormus öffnen und wieder verhandeln.",
+     "q": [
+      11,
+      12
+     ]
+    },
+    "gegner": {
+     "text": "Sie wirft den USA vor, die Region beherrschen zu wollen. Der Sturz der Führung und die Teilung des Landes seien das Ziel gewesen und gescheitert.",
+     "q": [
+      11,
+      12
+     ]
+    },
+    "unterstuetzer": [
+     {
+      "wer": "China (nennt sich neutral)",
+      "konflikt": {
+       "text": "China sagt, es lehne die Angriffe der USA und Israels auf den Iran ab.",
+       "q": [
+        31
+       ]
+      },
+      "ziele": {
+       "text": "Es fordert ein sofortiges Ende der Kämpfe. Gewalt schaffe nur neue Probleme.",
+       "q": [
+        31
+       ]
+      },
+      "gegner": null
+     },
+     {
+      "wer": "Huthi (Jemen)",
+      "konflikt": {
+       "text": "Der Anführer der Gruppe nennt die Angriffe einen Krieg gegen den Islam und die Muslime.",
+       "q": [
+        33
+       ]
+      },
+      "ziele": {
+       "text": "Die Gruppe sagt, sie stehe an der Seite des Iran und sei auf alles vorbereitet.",
+       "q": [
+        33
+       ]
+      },
+      "gegner": {
+       "text": "Er spricht von einer Aggression der USA und Israels.",
+       "q": [
+        33
+       ]
+      }
+     },
+     {
+      "wer": "Russland (nennt sich neutral)",
+      "konflikt": {
+       "text": "Das Außenministerium nannte die Angriffe geplant und nicht provoziert.",
+       "q": [
+        31
+       ]
+      },
+      "ziele": null,
+      "gegner": {
+       "text": "Es sagt, die USA und Israel hätten hinter Verhandlungen versteckt, dass sie die Führung in Teheran stürzen wollten.",
+       "q": [
+        31
+       ]
+      }
+     }
+    ]
+   },
+   {
+    "k": "israel",
+    "konflikt": {
+     "text": "Der damalige Regierungschef Netanjahu sagte im Februar, der Krieg solle die Bedrohung durch Irans Führung beenden. Wer nicht handle, stehe bald einem Iran mit Atomwaffen gegenüber.",
+     "q": [
+      19
+     ]
+    },
+    "ziele": {
+     "text": "Netanjahu wollte auch Bedingungen für einen Sturz der Führung durch die Iraner schaffen. Sein Nachfolger Eisenkot nennt das als Kriegsziel einen strategischen Fehler. Der Iran dürfe aber keine Atomwaffen bekommen.",
+     "q": [
+      19,
+      17,
+      14
+     ]
+    },
+    "gegner": {
+     "text": "Netanjahu nannte Irans Führung ein mörderisches Regime, das Israel und Amerika den Tod wünsche und eigene Bürger töte.",
+     "q": [
+      19
+     ]
+    },
+    "unterstuetzer": [
+     {
+      "wer": "Deutschland",
+      "konflikt": {
+       "text": "Die Bundesregierung sagte im März, sie teile die Ziele der USA und Israels. Ein endloser Krieg sei aber nicht in ihrem Interesse.",
+       "q": [
+        28
+       ]
+      },
+      "ziele": {
+       "text": "Irans militärisches Atomprogramm und sein Raketenprogramm sollten überprüfbar enden. Danach solle es einen politischen Dialog geben.",
+       "q": [
+        28
+       ]
+      },
+      "gegner": {
+       "text": "Kanzler Merz nannte Irans Führung ein Terrorregime, das Israels Existenz bedrohe.",
+       "q": [
+        27
+       ]
+      }
+     }
+    ]
+   },
+   {
+    "k": "usa",
+    "konflikt": {
+     "text": "Präsident Trump sagte zu Kriegsbeginn, die USA schützten ihre Bevölkerung vor einer unmittelbaren Bedrohung durch Irans Führung.",
+     "q": [
+      18
+     ]
+    },
+    "ziele": {
+     "text": "Der Iran dürfe nie eine Atomwaffe haben, sagt Trump. Im Dezember sagte er, ein Abkommen brauche man nicht mehr. Die Blockade bleibe, solange sie nötig sei.",
+     "q": [
+      16,
+      8,
+      13
+     ]
+    },
+    "gegner": {
+     "text": "Trump nannte Irans Führung ein Terrorregime und den weltweit größten staatlichen Förderer von Terror. Hätte sie eine Atomwaffe, würde sie diese einsetzen.",
+     "q": [
+      18,
+      16
+     ]
+    },
+    "unterstuetzer": [
+     {
+      "wer": "Deutschland",
+      "konflikt": {
+       "text": {
+        "$": "/text/narrative/1/unterstuetzer/0/konflikt/text"
+       },
+       "q": [
+        28
+       ]
+      },
+      "ziele": {
+       "text": {
+        "$": "/text/narrative/1/unterstuetzer/0/ziele/text"
+       },
+       "q": [
+        28
+       ]
+      },
+      "gegner": {
+       "text": {
+        "$": "/text/narrative/1/unterstuetzer/0/gegner/text"
+       },
+       "q": [
+        27
+       ]
+      }
+     }
+    ]
+   }
+  ],
+  "blickwinkel": [
+   {
+    "wer": "Manijeh Fazeli, Teheran",
+    "sicht": "Die 39-Jährige hat zwei Kinder. Milch, Butter und Käse kosteten mehr als in den Monaten davor, sagt sie.",
+    "q": [
+     20
+    ]
+   },
+   {
+    "wer": "Ein Ingenieur aus dem Iran, 55 Jahre, ohne Namen",
+    "sicht": "Alle Preise stiegen, sagt er, und der Präsident fordere die Menschen auf, weniger zu verbrauchen.",
+    "q": [
+     20
+    ]
+   },
+   {
+    "wer": "Ziva Abuaziz, Dimona in Israel",
+    "sicht": "Das Haus der 47-Jährigen wurde im März getroffen und soll abgerissen werden. Niemand erinnere sich an sie und ihre Nachbarn, sagt sie.",
+    "q": [
+     21
+    ]
+   },
+   {
+    "wer": "Tal Aharonovitch, Haifa in Israel",
+    "sicht": "Eine Rakete traf das Haus, in dem er mit seiner Frau und dem kleinen Sohn lebte. Ihnen fehlten die Ruhe, das Grün und die Nachbarn, sagt er.",
+    "q": [
+     21
+    ]
+   }
+  ],
+  "groesse": [
+   {
+    "worte": "In den ersten zwei Wochen verließen Millionen Menschen im Iran zeitweise ihren Wohnort.",
+    "beleg": {
+     "zahl": "bis zu 3,2 Millionen Menschen",
+     "bezug": "Vorläufige Schätzung des UN-Flüchtlingswerks, neuere Zahlen fehlen hier",
+     "stand": "2026-03-12",
+     "q": [
+      22
+     ]
+    }
+   },
+   {
+    "worte": "Durch die Straße von Hormus kommt deutlich weniger Rohöl als vor dem Krieg.",
+    "beleg": {
+     "zahl": "8,6 Millionen Barrel am Tag, etwa 60 Prozent des früheren Werts",
+     "bezug": "Daten der Firma Vortexa für Anfang Dezember, im Oktober waren es etwa 85 Prozent",
+     "stand": "2026-12",
+     "q": [
+      23
+     ]
+    }
+   }
+  ],
+  "warum": {
+   "text": "Im Iran brauchen Reporter eine Genehmigung. Trotzdem wurden einige angehalten und befragt [26]. Das Internet war 88 Tage fast ganz abgeschaltet. Gespräche mit Medien, die der Staat als feindlich einstuft, können bestraft werden [25]. In Israel dürfen Einschläge bei militärischen Orten nicht gefilmt werden, und das Militär macht Vorgaben für Berichte. Auch Golfstaaten nahmen Menschen fest, die Bilder von Angriffen teilten [26]. Schäden und Opferzahlen lassen sich deshalb auf allen Seiten nur schwer prüfen.",
+   "gruende": [
+    "zugang"
+   ],
+   "art": "belegt"
+  },
+  "deutschland": {
+   "text": "Die Bundesregierung teilte im März die Ziele der USA und Israels, warnte aber vor einem langen Krieg. Im April bot sie Minenjagdboote für die Straße von Hormus an, aber erst nach dem Ende der Kämpfe. Im Dezember lud Außenminister Wadephul sieben Staaten nach Berlin ein. Er sagte, der Iran nehme dort den Welthandel in Geiselhaft.",
+   "q": [
+    28,
+    30,
+    29
+   ]
+  },
+  "deutsch_lesen": [
+   {
+    "medium": "taz",
+    "titel": "Neue Spannungen im Nahen Osten: Der Irankrieg meldet sich zurück",
+    "datum": "2026-12-22",
+    "url": "https://taz.de/Neue-Spannungen-im-Nahen-Osten/!6240523"
+   },
+   {
+    "medium": "taz",
+    "titel": "Energieknappheit im Irankrieg: Teheran muss für einen Tag Behörden und Schulen schließen",
+    "datum": "2026-12-21",
+    "url": "https://taz.de/Energie-Knappheit-im-Iran-Krieg/!6240202/"
+   }
+  ],
+  "quellen": [
+   {
+    "n": 1,
+    "titel": "Iran: Civilians trapped between extreme State repression and violations arising from devastating conflict",
+    "hrsg": "UN-Untersuchungskommission zum Iran",
+    "datum": "2026-09-17",
+    "url": "https://www.ohchr.org/en/press-releases/2026/09/iran-civilians-trapped-between-extreme-state-repression-and-violations",
+    "typ": "un",
+    "kontext": "Unabhängige Ermittler im Auftrag des UN-Menschenrechtsrats."
+   },
+   {
+    "n": 2,
+    "titel": "White House Rejects UN Report Alleging US War Crimes In Iran",
+    "hrsg": "Radio Free Europe über GlobalSecurity",
+    "datum": "2026-09-18",
+    "url": "https://www.globalsecurity.org/military/library/news/2026/09/mil-260918-rferl04.htm",
+    "typ": "medien",
+    "kontext": "Vom US-Staat finanzierter Sender, gibt die Antwort des Weißen Hauses wieder."
+   },
+   {
+    "n": 3,
+    "titel": "U.N.-backed experts cite possible U.S. war crimes in Iran, including a school attack",
+    "hrsg": "AP über NPR",
+    "datum": "2026-09-17",
+    "url": "https://www.npr.org/2026/09/17/nx-s1-5972934/us-iran-war-un-report-alleged-war-crimes",
+    "typ": "medien",
+    "kontext": "Bericht der Agentur AP über die UN-Ermittler und ausgebliebene Antworten beider Staaten."
+   },
+   {
+    "n": 4,
+    "titel": "US-Israeli Military Operations in Iran",
+    "hrsg": "Human Rights Activists (HRANA)",
+    "datum": "2026-05",
+    "url": "https://www.en-hrana.org/wp-content/uploads/2026/05/US-Israeli-Military-Operations-in-Iran-EN.pdf",
+    "typ": "ngo",
+    "kontext": "Iranische Menschenrechtsorganisation in den USA. Zählt nur Fälle mit mindestens zwei Quellen."
+   },
+   {
+    "n": 5,
+    "titel": "Zählung der Getöteten in 40 Tagen Krieg",
+    "hrsg": "Hengaw",
+    "datum": "2026-04",
+    "url": "https://hengaw.org/en/content/article-40331",
+    "typ": "ngo",
+    "kontext": "Kurdisch-iranische Menschenrechtsorganisation mit Sitz in Norwegen. Zählt deutlich mehr getötete Soldaten."
+   },
+   {
+    "n": 6,
+    "titel": "82-year-old man dies of wounds sustained in Iranian missile attack on Haifa in April",
+    "hrsg": "The Times of Israel",
+    "datum": "2026-07-15",
+    "url": "https://www.timesofisrael.com/82-year-old-man-dies-of-wounds-sustained-in-iranian-missile-attack-on-haifa-in-april/",
+    "typ": "medien",
+    "kontext": "Israelische Zeitung. Zählt Zivilisten und ausländische Staatsangehörige."
+   },
+   {
+    "n": 7,
+    "titel": "Pentagon: 19 US service members killed, 820 wounded during conflict with Iran",
+    "hrsg": "APA",
+    "datum": "2026-09-23",
+    "url": "https://en.apa.az/america/pentagon-19-us-service-members-killed-820-wounded-during-conflict-with-iran-525725",
+    "typ": "medien",
+    "kontext": "Agentur aus Aserbaidschan, gibt Zahlen des US-Verteidigungsministeriums wieder."
+   },
+   {
+    "n": 8,
+    "titel": "Does the US have an exit strategy for the Iran war?",
+    "hrsg": "Al Jazeera",
+    "datum": "2026-12-07",
+    "url": "https://www.aljazeera.com/news/2026/12/7/does-the-us-have-an-exit-strategy-for-the-iran-war",
+    "typ": "medien",
+    "kontext": "Sender aus Katar. Das Land vermittelt und wurde selbst angegriffen."
+   },
+   {
+    "n": 9,
+    "titel": "Trump says ceasefire over after US, Iran trade attacks",
+    "hrsg": "Al Jazeera",
+    "datum": "2026-07-08",
+    "url": "https://www.aljazeera.com/news/2026/7/8/trump-says-ceasefire-over-after-us-iran-trade-attacks",
+    "typ": "medien",
+    "kontext": "Bericht über das Ende der Waffenruhe."
+   },
+   {
+    "n": 10,
+    "titel": "History of US-Iran relations: From the 1953 regime change to Trump strikes",
+    "hrsg": "Al Jazeera",
+    "datum": "2025-06-23",
+    "url": "https://aljazeera.com/news/2025/6/23/history-of-us-iran-relations-from-the-1953-regime-change-to-trump-strikes",
+    "typ": "medien",
+    "kontext": "Überblick über die Geschichte beider Staaten."
+   },
+   {
+    "n": 11,
+    "titel": "Araghchi: No serious US talks until Iran’s conditions met",
+    "hrsg": "Kurdistan24",
+    "datum": "2026-12-18",
+    "url": "https://www.kurdistan24.net/en/story/961140/araghchi-no-serious-us-talks-until-irans-conditions-met",
+    "typ": "medien",
+    "kontext": "Kurdischer Sender im Irak, fasst ein Interview im iranischen Staatsfernsehen zusammen."
+   },
+   {
+    "n": 12,
+    "titel": "US must end aggression, honor commitments for Strait of Hormuz to reopen",
+    "hrsg": "Jamaran",
+    "datum": "2026-12",
+    "url": "https://www.jamaran.news/Section-news-2/1741480-us-must-end-aggression-honor-commitments-for-strait-of-hormuz-to-reopen-iran-fm",
+    "typ": "medien",
+    "kontext": "Nachrichtenseite aus dem Iran. Genutzt für Worte des Außenministers."
+   },
+   {
+    "n": 13,
+    "titel": "US Forces, November 29 – December 6",
+    "hrsg": "INSS",
+    "datum": "2026-12",
+    "url": "https://www.inss.org.il/publication/us-forces-november-29-december-6/",
+    "typ": "forschung",
+    "kontext": "Israelische Denkfabrik, stützt sich auf Angaben des US-Militärs und auf US-Zeitungen."
+   },
+   {
+    "n": 14,
+    "titel": "Neue Spannungen im Nahen Osten: Der Irankrieg meldet sich zurück",
+    "hrsg": "taz",
+    "datum": "2026-12-22",
+    "url": "https://taz.de/Neue-Spannungen-im-Nahen-Osten/!6240523",
+    "typ": "medien",
+    "kontext": "Deutsche Zeitung mit Material von AFP und Reuters."
+   },
+   {
+    "n": 15,
+    "titel": "Energieknappheit im Irankrieg: Teheran muss für einen Tag Behörden und Schulen schließen",
+    "hrsg": "taz",
+    "datum": "2026-12-21",
+    "url": "https://taz.de/Energie-Knappheit-im-Iran-Krieg/!6240202/",
+    "typ": "medien",
+    "kontext": "Deutsche Zeitung mit Material von AFP und Reuters."
+   },
+   {
+    "n": 16,
+    "titel": "In first meeting, Trump lauds Eisenkot’s ‘tremendous victory,’ says no immediate plan to attack Iran",
+    "hrsg": "The Times of Israel",
+    "datum": "2026-12-23",
+    "url": "https://www.timesofisrael.com/in-first-meeting-trump-lauds-eisenkots-tremendous-victory-says-no-immediate-plan-to-attack-iran",
+    "typ": "medien",
+    "kontext": "Israelische Zeitung, Bericht über das Treffen von Trump und Eisenkot."
+   },
+   {
+    "n": 17,
+    "titel": "Israel’s Eisenkot Says Regime Change Is the Wrong War Aim in Iran",
+    "hrsg": "The Defense Post",
+    "datum": "2026-12-23",
+    "url": "https://thedefensepost.com/2026/12/23/eisenkot-regime-change-iran/",
+    "typ": "medien",
+    "kontext": "Fachmedium für Militär, zitiert Eisenkot nach dem Treffen."
+   },
+   {
+    "n": 18,
+    "titel": "Read Trump’s full statement on Iran attack",
+    "hrsg": "PBS",
+    "datum": "2026-02-28",
+    "url": "https://www.pbs.org/newshour/world/read-trumps-full-statement-on-iran-attack",
+    "typ": "medien",
+    "kontext": "Wortlaut der Rede zu Kriegsbeginn."
+   },
+   {
+    "n": 19,
+    "titel": "Read Netanyahu’s full statement on Iran attacks",
+    "hrsg": "PBS",
+    "datum": "2026-02-28",
+    "url": "https://www.pbs.org/newshour/world/read-netanyahus-full-statement-on-iran-attacks",
+    "typ": "medien",
+    "kontext": "Wortlaut der Rede zu Kriegsbeginn."
+   },
+   {
+    "n": 20,
+    "titel": "Iranians feel the pain of the U.S. military blockade, enduring electricity cuts as winter arrives",
+    "hrsg": "AP über PBS",
+    "datum": "2026-11-30",
+    "url": "https://www.pbs.org/newshour/world/iranians-feel-the-pain-of-the-u-s-military-blockade-enduring-electricity-cuts-as-winter-arrives",
+    "typ": "medien",
+    "kontext": "Agenturbericht aus Teheran mit Stimmen von dort."
+   },
+   {
+    "n": 21,
+    "titel": "‘We’ve lost everything’: Israelis displaced by Iran war fear another round of fighting",
+    "hrsg": "Ynet",
+    "datum": "2026-10-21",
+    "url": "https://www.ynetnews.com/article/sk00kp2unmx",
+    "typ": "medien",
+    "kontext": "Israelisches Nachrichtenportal, Gespräche mit Menschen, deren Wohnungen zerstört wurden."
+   },
+   {
+    "n": 22,
+    "titel": "Up to 3.2 million people displaced in Iran by war – UNHCR",
+    "hrsg": "Iran International",
+    "datum": "2026-03-12",
+    "url": "https://www.iranintl.com/en/202603126483",
+    "typ": "medien",
+    "kontext": "Exilsender, der Irans Regierung ablehnt. Gibt eine Schätzung des UN-Flüchtlingswerks wieder."
+   },
+   {
+    "n": 23,
+    "titel": "Bericht über Angriffe auf Schiffe in der Straße von Hormus",
+    "hrsg": "Iran International",
+    "datum": "2026-12-21",
+    "url": "https://www.iranintl.com/en/202612212278",
+    "typ": "medien",
+    "kontext": "Exilsender, der Irans Regierung ablehnt. Stützt sich hier auf AFP, CNN und das US-Militär."
+   },
+   {
+    "n": 24,
+    "titel": "Radioactive material in Iran poses troubling mystery, UN nuclear chief warns",
+    "hrsg": "Fox News über WWBL",
+    "datum": "2026-12-09",
+    "url": "https://www.wwbl.com/2026/12/09/radioactive-material-in-iran-poses-troubling-mystery-as-trump-seeks-deal-un-nuclear-chief-warns/",
+    "typ": "medien",
+    "kontext": "Interview eines konservativen US-Senders mit dem Chef der Atomenergiebehörde."
+   },
+   {
+    "n": 25,
+    "titel": "The cost of truth: Inside Iran’s mounting media crackdown",
+    "hrsg": "Komitee zum Schutz von Journalisten",
+    "datum": "2026-08-27",
+    "url": "https://cpj.org/2026/08/the-cost-of-truth-inside-irans-mounting-media-crackdown/",
+    "typ": "ngo",
+    "kontext": "Organisation für Pressefreiheit mit Sitz in New York."
+   },
+   {
+    "n": 26,
+    "titel": "Tightened restrictions stifle press across Middle East, fogging coverage of war",
+    "hrsg": "AFP über The Times of Israel",
+    "datum": "2026-03-10",
+    "url": "https://www.timesofisrael.com/tightened-restrictions-stifle-press-across-middle-east-fogging-coverage-of-war/",
+    "typ": "medien",
+    "kontext": "Vergleich der Regeln für Reporter in mehreren Ländern."
+   },
+   {
+    "n": 27,
+    "titel": "Kanzler Merz zur Lage im Nahen Osten",
+    "hrsg": "Bundeskanzleramt",
+    "datum": "2026-03-02",
+    "url": "https://www.bundeskanzler.de/bk-de/aktuelles/kanzler-statement-naher-osten-2409172",
+    "typ": "staat",
+    "kontext": "Mitschrift einer Erklärung vom 1. März."
+   },
+   {
+    "n": 28,
+    "titel": "Bundeskanzler Friedrich Merz erklärt zur Krise in Nahost",
+    "hrsg": "Bundesregierung",
+    "datum": "2026-03-06",
+    "url": "https://www.bundesregierung.de/breg-de/aktuelles/bundeskanzler-friedrich-merz-erklaert-zur-krise-in-nahost-2409874?view=renderNewsletterHtml",
+    "typ": "staat",
+    "kontext": "Pressemitteilung mit den Zielen der Bundesregierung."
+   },
+   {
+    "n": 29,
+    "titel": "Eight Nations Call for End to Attacks on Commercial Shipping",
+    "hrsg": "Asharq Al-Awsat",
+    "datum": "2026-12-19",
+    "url": "https://english.aawsat.com/world/5354429-eight-nations-call-end-attacks-commercial-shipping",
+    "typ": "medien",
+    "kontext": "Zeitung in saudischem Besitz, Bericht über das Treffen in Berlin."
+   },
+   {
+    "n": 30,
+    "titel": "Iran-Krieg: So will sich Deutschland an einer Marinemission beteiligen",
+    "hrsg": "Handelsblatt",
+    "datum": "2026-04-16",
+    "url": "https://www.handelsblatt.com/politik/international/iran-krieg-so-will-sich-deutschland-an-einer-marinemission-beteiligen/100217533.html",
+    "typ": "medien",
+    "kontext": "Deutsche Zeitung, stützt sich auf Regierungskreise."
+   },
+   {
+    "n": 31,
+    "titel": "Russia, China raise diplomatic voices against US-Israeli attacks on Iran",
+    "hrsg": "Al Jazeera",
+    "datum": "2026-03-04",
+    "url": "https://www.aljazeera.com/news/2026/3/4/russia-china-raise-diplomatic-voices-against-us-israeli-attacks-on-iran",
+    "typ": "medien",
+    "kontext": "Zitiert Erklärungen beider Außenministerien."
+   },
+   {
+    "n": 32,
+    "titel": "Despite Neutrality Claims, Beijing And Moscow Support Iran’s War",
+    "hrsg": "Indo-Pacific Defense Forum über Eurasia Review",
+    "datum": "2026-11-09",
+    "url": "https://www.eurasiareview.com/09112026-despite-neutrality-claims-beijing-and-moscow-support-irans-war-inflicting-collateral-costs-on-indo-pacific/",
+    "typ": "staat",
+    "kontext": "Zeitschrift des US-Militärs, also einer Kriegspartei. Eine Antwort aus China oder Russland fehlt darin."
+   },
+   {
+    "n": 33,
+    "titel": "Yemen’s Houthi leader declares support for Iran against US-Israeli attacks",
+    "hrsg": "Anadolu",
+    "datum": "2026-03-13",
+    "url": "https://www.aa.com.tr/en/middle-east/yemen-s-houthi-leader-declares-support-for-iran-against-us-israeli-attacks/3862466",
+    "typ": "medien",
+    "kontext": "Staatliche Nachrichtenagentur der Türkei."
+   },
+   {
+    "n": 34,
+    "titel": "Iran’s Shi’ite allies step up strikes despite weakened hand",
+    "hrsg": "Reuters über Al-Monitor",
+    "datum": "2026-03-12",
+    "url": "https://www.al-monitor.com/originals/2026/03/irans-shiite-allies-step-strikes-despite-weakened-hand",
+    "typ": "medien",
+    "kontext": "Bericht einer Nachrichtenagentur über Gruppen, die dem Iran nahestehen."
+   },
+   {
+    "n": 35,
+    "titel": "Prime Minister’s oral statement on Iran",
+    "hrsg": "Britische Regierung",
+    "datum": "2026-03-02",
+    "url": "https://www.gov.uk/government/speeches/prime-ministers-oral-statement-on-iran-2-march-2026",
+    "typ": "staat",
+    "kontext": "Rede des damaligen Premierministers im Parlament."
+   },
+   {
+    "n": 36,
+    "titel": "Can Pakistan keep US-Iran diplomacy alive as mistrust deepens?",
+    "hrsg": "Al Jazeera",
+    "datum": "2026-08-04",
+    "url": "https://www.aljazeera.com/news/2026/8/4/can-pakistan-keep-us-iran-diplomacy-alive-as-mistrust-deepens",
+    "typ": "medien",
+    "kontext": "Überblick über die Vermittlung."
+   },
+   {
+    "n": 37,
+    "titel": "Iran accuses NATO of ‘complicity’ in US war: What role did EU nations play?",
+    "hrsg": "Al Jazeera",
+    "datum": "2026-06-25",
+    "url": "https://www.aljazeera.com/news/2026/6/25/iran-accuses-nato-of-complicity-in-us-war-what-role-did-eu-nations-play",
+    "typ": "medien",
+    "kontext": "Überblick, welches Land in Europa was erlaubte."
+   },
+   {
+    "n": 38,
+    "titel": "What role does the US base in Germany’s Ramstein play in Iran war?",
+    "hrsg": "Euronews",
+    "datum": "2026-03-10",
+    "url": "https://www.euronews.com/2026/03/10/what-role-does-the-us-base-in-germanys-ramstein-play-in-iran-war",
+    "typ": "medien",
+    "kontext": "Bericht über den Stützpunkt und die Haltung der Bundesregierung."
+   }
+  ],
+  "zuletzt": [
+   {
+    "d": "2026-12-20",
+    "ort": [
+     "Straße von Hormus",
+     1239.4,
+     303.2
+    ],
+    "q": [
+     {
+      "h": "Iran International",
+      "d": "2026-12-21",
+      "k": "Exilsender, der Irans Regierung ablehnt. Stützt sich hier auf AFP, CNN und das US-Militär.",
+      "u": "https://www.iranintl.com/en/202612212278"
+     }
+    ],
+    "satz": "In der Straße von Hormus werden zwei Handelsschiffe getroffen.",
+    "mehr": "Durch diese Meerenge fährt ein großer Teil des Öls der Welt. Laut der Datenfirma Vortexa wurde etwa jeder fünfte Tanker, der sie nutzte, schon mindestens einmal getroffen.",
+    "offen": "Wer geschossen hat. Irans Revolutionsgarden sprechen von Seeminen. Die Agentur AFP fand dafür bei rund 200 Fällen keine Belege, das US-Militär bestreitet Minentreffer."
+   },
+   {
+    "d": "2026-12-21",
+    "ort": [
+     "Provinz Dhi Qar",
+     1182.3,
+     271.9
+    ],
+    "q": [
+     {
+      "h": "taz",
+      "d": "2026-12-22",
+      "k": "Deutsche Zeitung mit Material von AFP und Reuters.",
+      "u": "https://taz.de/Neue-Spannungen-im-Nahen-Osten/!6240523"
+     }
+    ],
+    "satz": "Bei einem Luftangriff im Irak sterben drei Iraner und ein Kommandeur einer Miliz, die zum Iran hält.",
+    "mehr": "Der Angriff wird den USA zugeschrieben. Der Regierungschef des Irak spricht von einer „eklatanten Verletzung“ des Völkerrechts, Irans Sicherheitsrat kündigt Vergeltung an. Der Iran griff außerdem Kuwait erneut mit Raketen und Drohnen an.",
+    "offen": "Ob die USA es waren. Die taz schreibt von einem mutmaßlichen US-Angriff."
+   },
+   {
+    "d": "2026-12-22",
+    "ort": [
+     "Iran",
+     1219.2,
+     261.3
+    ],
+    "q": [
+     {
+      "h": "The Times of Israel",
+      "d": "2026-12-23",
+      "k": "Israelische Zeitung, Bericht über das Treffen von Trump und Eisenkot.",
+      "u": "https://www.timesofisrael.com/in-first-meeting-trump-lauds-eisenkots-tremendous-victory-says-no-immediate-plan-to-attack-iran"
+     },
+     {
+      "h": "Al Jazeera",
+      "d": "2026-12-07",
+      "k": "Sender aus Katar. Das Land vermittelt und wurde selbst angegriffen.",
+      "u": "https://www.aljazeera.com/news/2026/12/7/does-the-us-have-an-exit-strategy-for-the-iran-war"
+     }
+    ],
+    "satz": "US-Präsident Trump sagt, es gebe keinen unmittelbaren Plan für einen neuen Angriff auf den Iran.",
+    "mehr": "Er sagte das beim ersten Treffen mit Israels Regierungschef Eisenkot in Florida. Über einen Angriff werde er entscheiden, wenn der Iran nicht nachgibt.",
+    "offen": "Ob es ein Abkommen gibt. Der Iran verlangt ein Ende des Krieges, der Sanktionen und der Seeblockade. Die USA lehnten das im November ab."
+   }
+  ],
+  "vl": "Iran"
+ },
+ "karte": {
+  "id": "iran",
+  "x": 1222.2,
+  "y": 261.3,
+  "name": {
+   "$": "/text/name"
+  },
+  "land": {
+   "$": "/text/land"
+  },
+  "region": {
+   "$": "/text/region"
+  },
+  "art": {
+   "$": "/text/art"
+  },
+  "art2": null,
+  "kurz": {
+   "$": "/text/kurz"
+  },
+  "stand_datum": {
+   "$": "/text/stand_datum"
+  },
+  "beginn_jahr": {
+   "$": "/text/beginn_jahr"
+  },
+  "bekannt": {
+   "$": "/text/bekannt"
+  },
+  "krise": "krieg",
+  "karte": {
+   "wer": "USA und Israel VS Iran",
+   "seit": "28. Februar 2026",
+   "warum": "Seit der Revolution von 1979 stehen sich die USA und der Iran als Gegner gegenüber. 2015 begrenzte ein Abkommen Irans Atomprogramm, 2018 stiegen die USA aus. Israel und die USA sagen, der Iran strebe nach Atomwaffen, der Iran bestreitet das. Im Februar 2026 griffen sie ihn an. Eine Waffenruhe endete im Juli, seitdem blockieren die USA iranische Häfen.",
+   "tote": "Im Iran mindestens 3.636 oder 7.650 bis 8. April, je nach Zählung. In Israel 22. Dazu 19 US-Soldaten.",
+   "folgen": "Bis zu 3,2 Millionen Menschen verließen im Iran in den ersten zwei Wochen zeitweise ihren Wohnort."
+  },
+  "folgen": [
+   "flucht"
+  ],
+  "neu": "2026-12-23",
+  "sb": 72,
+  "nz": {
+   "d": "2026-12-22",
+   "k": "Trump nennt keinen Angriffsplan"
+  },
+  "vl": {
+   "$": "/text/vl"
+  }
+ },
+ "teilen": {
+  "id": "iran",
+  "name": {
+   "$": "/text/name"
+  },
+  "land": {
+   "$": "/text/land"
+  },
+  "stand": {
+   "$": "/text/stand_datum"
+  },
+  "x": 1222.2,
+  "y": 261.3,
+  "seit": "28. Februar 2026",
+  "wer": {
+   "$": "/karte/karte/wer"
+  },
+  "warum": {
+   "$": "/karte/karte/warum"
+  },
+  "worum": {
+   "$": "/text/verlauf/worum"
+  },
+  "q": [
+   "Al Jazeera",
+   "AP über PBS",
+   "taz",
+   "Human Rights Activists"
+  ],
+  "st": [
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/0/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/0/satz"
+    },
+    "q": [
+     "Al Jazeera"
+    ],
+    "f": null,
+    "p": []
+   },
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/1/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/1/satz"
+    },
+    "q": [
+     "Al Jazeera"
+    ],
+    "f": null,
+    "p": []
+   },
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/2/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/2/satz"
+    },
+    "q": [
+     "Al Jazeera"
+    ],
+    "f": {
+     "d": "iran/2/0",
+     "cap": "Wien, 14. Juli 2015: Die Außenminister stellen das Atomabkommen vor.",
+     "von": "Bundesministerium für Europa, Integration und Äusseres",
+     "liz": "CC BY 2.0",
+     "a": 0
+    },
+    "p": [
+     [
+      1126.3,
+      243.6
+     ],
+     [
+      1127.7,
+      257.6
+     ],
+     [
+      1128.4,
+      244.3
+     ],
+     [
+      1129.1,
+      256.2
+     ],
+     [
+      1130.5,
+      244.3
+     ],
+     [
+      1131.9,
+      237.3
+     ],
+     [
+      1135.4,
+      248.5
+     ],
+     [
+      1136.8,
+      245
+     ],
+     [
+      1141,
+      255.5
+     ]
+    ]
+   },
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/3/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/3/satz"
+    },
+    "q": [
+     "Al Jazeera",
+     "Fox News über WWBL"
+    ],
+    "f": null,
+    "p": [
+     [
+      1122.1,
+      264.6
+     ],
+     [
+      1122.1,
+      265.3
+     ],
+     [
+      1122.8,
+      259.7
+     ],
+     [
+      1122.8,
+      264.6
+     ],
+     [
+      1122.8,
+      266
+     ],
+     [
+      1122.8,
+      270.2
+     ],
+     [
+      1124.2,
+      255.5
+     ],
+     [
+      1124.2,
+      259.7
+     ],
+     [
+      1169.7,
+      228.2
+     ],
+     [
+      1170.4,
+      228.2
+     ],
+     [
+      1176,
+      224.7
+     ],
+     [
+      1176,
+      248.5
+     ],
+     [
+      1177.4,
+      248.5
+     ],
+     [
+      1178.1,
+      240.1
+     ],
+     [
+      1178.1,
+      241.5
+     ],
+     [
+      1178.8,
+      243.6
+     ],
+     [
+      1179.5,
+      255.5
+     ],
+     [
+      1183.7,
+      249.9
+     ],
+     [
+      1188.6,
+      233.8
+     ],
+     [
+      1189.3,
+      242.2
+     ],
+     [
+      1190.7,
+      246.4
+     ],
+     [
+      1190.7,
+      255.5
+     ],
+     [
+      1199.1,
+      242.9
+     ],
+     [
+      1201.9,
+      239.4
+     ],
+     [
+      1202.6,
+      247.8
+     ],
+     [
+      1204,
+      240.1
+     ],
+     [
+      1206.8,
+      261.1
+     ],
+     [
+      1215.9,
+      265.3
+     ]
+    ]
+   },
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/4/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/4/satz"
+    },
+    "q": [
+     "AP über PBS"
+    ],
+    "f": {
+     "d": "iran/4/0",
+     "cap": "Kaschmar, 8. Januar 2026: Menschen protestieren gegen die Regierung.",
+     "von": "POS78",
+     "liz": "CC BY 4.0",
+     "a": 0
+    },
+    "p": [
+     [
+      1122.1,
+      264.6
+     ],
+     [
+      1122.8,
+      259.7
+     ],
+     [
+      1122.8,
+      263.2
+     ],
+     [
+      1122.8,
+      264.6
+     ],
+     [
+      1122.8,
+      265.3
+     ],
+     [
+      1123.5,
+      267.4
+     ],
+     [
+      1123.5,
+      268.8
+     ],
+     [
+      1124.9,
+      252.7
+     ],
+     [
+      1124.9,
+      253.4
+     ],
+     [
+      1131.2,
+      260.4
+     ],
+     [
+      1169.7,
+      263.9
+     ],
+     [
+      1170.4,
+      228.2
+     ],
+     [
+      1171.1,
+      256.2
+     ],
+     [
+      1172.5,
+      221.2
+     ],
+     [
+      1172.5,
+      231.7
+     ],
+     [
+      1173.2,
+      224
+     ],
+     [
+      1173.9,
+      225.4
+     ],
+     [
+      1173.9,
+      226.8
+     ],
+     [
+      1174.6,
+      225.4
+     ],
+     [
+      1174.6,
+      226.8
+     ],
+     [
+      1174.6,
+      233.1
+     ],
+     [
+      1175.3,
+      225.4
+     ],
+     [
+      1176,
+      224.7
+     ],
+     [
+      1176,
+      238.7
+     ],
+     [
+      1176,
+      248.5
+     ],
+     [
+      1176.7,
+      231
+     ],
+     [
+      1176.7,
+      235.2
+     ],
+     [
+      1177.4,
+      229.6
+     ],
+     [
+      1178.1,
+      237.3
+     ],
+     [
+      1178.1,
+      240.8
+     ],
+     [
+      1178.1,
+      241.5
+     ],
+     [
+      1178.1,
+      247.1
+     ],
+     [
+      1178.8,
+      233.8
+     ],
+     [
+      1179.5,
+      226.8
+     ],
+     [
+      1179.5,
+      228.9
+     ],
+     [
+      1180.2,
+      252.7
+     ],
+     [
+      1180.2,
+      254.1
+     ],
+     [
+      1180.2,
+      256.9
+     ],
+     [
+      1180.2,
+      257.6
+     ],
+     [
+      1180.9,
+      247.1
+     ],
+     [
+      1180.9,
+      251.3
+     ],
+     [
+      1180.9,
+      254.1
+     ],
+     [
+      1181.6,
+      238.7
+     ],
+     [
+      1181.6,
+      249.2
+     ],
+     [
+      1182.3,
+      242.9
+     ],
+     [
+      1182.3,
+      246.4
+     ],
+     [
+      1183.7,
+      217
+     ],
+     [
+      1183.7,
+      228.9
+     ],
+     [
+      1183.7,
+      249.2
+     ],
+     [
+      1183.7,
+      249.9
+     ],
+     [
+      1185.1,
+      245.7
+     ],
+     [
+      1185.8,
+      254.8
+     ],
+     [
+      1186.5,
+      257.6
+     ],
+     [
+      1187.2,
+      234.5
+     ],
+     [
+      1187.2,
+      254.8
+     ],
+     [
+      1187.9,
+      248.5
+     ],
+     [
+      1188.6,
+      233.8
+     ],
+     [
+      1188.6,
+      246.4
+     ],
+     [
+      1189.3,
+      245
+     ],
+     [
+      1190,
+      247.8
+     ],
+     [
+      1190.7,
+      246.4
+     ],
+     [
+      1190.7,
+      255.5
+     ],
+     [
+      1191.4,
+      236.6
+     ],
+     [
+      1191.4,
+      249.2
+     ],
+     [
+      1191.4,
+      256.2
+     ],
+     [
+      1191.4,
+      260.4
+     ],
+     [
+      1192.1,
+      231
+     ],
+     [
+      1192.1,
+      242.2
+     ],
+     [
+      1192.1,
+      246.4
+     ],
+     [
+      1192.1,
+      256.2
+     ],
+     [
+      1192.1,
+      262.5
+     ],
+     [
+      1192.1,
+      275.8
+     ],
+     [
+      1192.8,
+      237.3
+     ],
+     [
+      1192.8,
+      252.7
+     ],
+     [
+      1192.8,
+      274.4
+     ],
+     [
+      1192.8,
+      283.5
+     ],
+     [
+      1193.5,
+      240.1
+     ],
+     [
+      1193.5,
+      276.5
+     ],
+     [
+      1194.2,
+      255.5
+     ],
+     [
+      1194.2,
+      270.2
+     ],
+     [
+      1194.2,
+      285.6
+     ],
+     [
+      1194.9,
+      235.2
+     ],
+     [
+      1194.9,
+      266
+     ],
+     [
+      1194.9,
+      270.2
+     ],
+     [
+      1194.9,
+      277.9
+     ],
+     [
+      1195.6,
+      228.9
+     ],
+     [
+      1196.3,
+      238
+     ],
+     [
+      1196.3,
+      239.4
+     ],
+     [
+      1197,
+      251.3
+     ],
+     [
+      1197.7,
+      250.6
+     ],
+     [
+      1197.7,
+      256.2
+     ],
+     [
+      1197.7,
+      275.1
+     ],
+     [
+      1198.4,
+      237.3
+     ],
+     [
+      1199.1,
+      232.4
+     ],
+     [
+      1199.1,
+      238
+     ],
+     [
+      1199.1,
+      238.7
+     ],
+     [
+      1199.1,
+      250.6
+     ],
+     [
+      1199.1,
+      254.1
+     ],
+     [
+      1199.1,
+      275.8
+     ],
+     [
+      1199.8,
+      254.1
+     ],
+     [
+      1200.5,
+      238.7
+     ],
+     [
+      1200.5,
+      239.4
+     ],
+     [
+      1201.2,
+      252.7
+     ],
+     [
+      1201.2,
+      270.9
+     ],
+     [
+      1201.9,
+      239.4
+     ],
+     [
+      1201.9,
+      240.1
+     ],
+     [
+      1202.6,
+      240.1
+     ],
+     [
+      1202.6,
+      240.8
+     ],
+     [
+      1202.6,
+      241.5
+     ],
+     [
+      1202.6,
+      247.1
+     ],
+     [
+      1202.6,
+      247.8
+     ],
+     [
+      1203.3,
+      240.8
+     ],
+     [
+      1203.3,
+      241.5
+     ],
+     [
+      1203.3,
+      246.4
+     ],
+     [
+      1203.3,
+      275.1
+     ],
+     [
+      1204,
+      240.1
+     ],
+     [
+      1204,
+      240.8
+     ],
+     [
+      1204,
+      242.9
+     ],
+     [
+      1204,
+      249.9
+     ],
+     [
+      1204.7,
+      238.7
+     ]
+    ]
+   },
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/5/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/5/satz"
+    },
+    "q": [
+     "Al Jazeera",
+     "taz",
+     "PBS",
+     "Jamaran"
+    ],
+    "f": null,
+    "p": [
+     [
+      1122.1,
+      264.6
+     ],
+     [
+      1122.8,
+      259.7
+     ],
+     [
+      1122.8,
+      263.2
+     ],
+     [
+      1122.8,
+      264.6
+     ],
+     [
+      1122.8,
+      265.3
+     ],
+     [
+      1123.5,
+      267.4
+     ],
+     [
+      1123.5,
+      268.8
+     ],
+     [
+      1124.9,
+      252.7
+     ],
+     [
+      1124.9,
+      253.4
+     ],
+     [
+      1131.2,
+      260.4
+     ],
+     [
+      1169.7,
+      263.9
+     ],
+     [
+      1170.4,
+      228.2
+     ],
+     [
+      1171.1,
+      256.2
+     ],
+     [
+      1172.5,
+      221.2
+     ],
+     [
+      1172.5,
+      231.7
+     ],
+     [
+      1173.2,
+      224
+     ],
+     [
+      1173.9,
+      225.4
+     ],
+     [
+      1173.9,
+      226.8
+     ],
+     [
+      1174.6,
+      225.4
+     ],
+     [
+      1174.6,
+      226.8
+     ],
+     [
+      1174.6,
+      233.1
+     ],
+     [
+      1175.3,
+      225.4
+     ],
+     [
+      1176,
+      224.7
+     ],
+     [
+      1176,
+      238.7
+     ],
+     [
+      1176,
+      248.5
+     ],
+     [
+      1176.7,
+      231
+     ],
+     [
+      1176.7,
+      235.2
+     ],
+     [
+      1177.4,
+      229.6
+     ],
+     [
+      1178.1,
+      237.3
+     ],
+     [
+      1178.1,
+      240.8
+     ],
+     [
+      1178.1,
+      241.5
+     ],
+     [
+      1178.1,
+      247.1
+     ],
+     [
+      1178.8,
+      233.8
+     ],
+     [
+      1179.5,
+      226.8
+     ],
+     [
+      1179.5,
+      228.9
+     ],
+     [
+      1180.2,
+      252.7
+     ],
+     [
+      1180.2,
+      254.1
+     ],
+     [
+      1180.2,
+      256.9
+     ],
+     [
+      1180.2,
+      257.6
+     ],
+     [
+      1180.9,
+      247.1
+     ],
+     [
+      1180.9,
+      251.3
+     ],
+     [
+      1180.9,
+      254.1
+     ],
+     [
+      1181.6,
+      238.7
+     ],
+     [
+      1181.6,
+      249.2
+     ],
+     [
+      1182.3,
+      242.9
+     ],
+     [
+      1182.3,
+      246.4
+     ],
+     [
+      1183.7,
+      217
+     ],
+     [
+      1183.7,
+      228.9
+     ],
+     [
+      1183.7,
+      249.2
+     ],
+     [
+      1183.7,
+      249.9
+     ],
+     [
+      1185.1,
+      245.7
+     ],
+     [
+      1185.8,
+      254.8
+     ],
+     [
+      1186.5,
+      257.6
+     ],
+     [
+      1187.2,
+      234.5
+     ],
+     [
+      1187.2,
+      254.8
+     ],
+     [
+      1187.9,
+      248.5
+     ],
+     [
+      1188.6,
+      233.8
+     ],
+     [
+      1188.6,
+      246.4
+     ],
+     [
+      1189.3,
+      245
+     ],
+     [
+      1190,
+      247.8
+     ],
+     [
+      1190.7,
+      246.4
+     ],
+     [
+      1190.7,
+      255.5
+     ],
+     [
+      1191.4,
+      236.6
+     ],
+     [
+      1191.4,
+      249.2
+     ],
+     [
+      1191.4,
+      256.2
+     ],
+     [
+      1191.4,
+      260.4
+     ],
+     [
+      1192.1,
+      231
+     ],
+     [
+      1192.1,
+      242.2
+     ],
+     [
+      1192.1,
+      246.4
+     ],
+     [
+      1192.1,
+      256.2
+     ],
+     [
+      1192.1,
+      262.5
+     ],
+     [
+      1192.1,
+      275.8
+     ],
+     [
+      1192.8,
+      237.3
+     ],
+     [
+      1192.8,
+      252.7
+     ],
+     [
+      1192.8,
+      274.4
+     ],
+     [
+      1192.8,
+      283.5
+     ],
+     [
+      1193.5,
+      240.1
+     ],
+     [
+      1193.5,
+      276.5
+     ],
+     [
+      1194.2,
+      255.5
+     ],
+     [
+      1194.2,
+      270.2
+     ],
+     [
+      1194.2,
+      285.6
+     ],
+     [
+      1194.9,
+      235.2
+     ],
+     [
+      1194.9,
+      266
+     ],
+     [
+      1194.9,
+      270.2
+     ],
+     [
+      1194.9,
+      277.9
+     ],
+     [
+      1195.6,
+      228.9
+     ],
+     [
+      1196.3,
+      238
+     ],
+     [
+      1196.3,
+      239.4
+     ],
+     [
+      1197,
+      251.3
+     ],
+     [
+      1197.7,
+      250.6
+     ],
+     [
+      1197.7,
+      256.2
+     ],
+     [
+      1197.7,
+      275.1
+     ],
+     [
+      1198.4,
+      237.3
+     ],
+     [
+      1199.1,
+      232.4
+     ],
+     [
+      1199.1,
+      238
+     ],
+     [
+      1199.1,
+      238.7
+     ],
+     [
+      1199.1,
+      250.6
+     ],
+     [
+      1199.1,
+      254.1
+     ],
+     [
+      1199.1,
+      275.8
+     ],
+     [
+      1199.8,
+      254.1
+     ],
+     [
+      1200.5,
+      238.7
+     ],
+     [
+      1200.5,
+      239.4
+     ],
+     [
+      1201.2,
+      252.7
+     ],
+     [
+      1201.2,
+      270.9
+     ],
+     [
+      1201.9,
+      239.4
+     ],
+     [
+      1201.9,
+      240.1
+     ],
+     [
+      1202.6,
+      240.1
+     ],
+     [
+      1202.6,
+      240.8
+     ],
+     [
+      1202.6,
+      241.5
+     ],
+     [
+      1202.6,
+      247.1
+     ],
+     [
+      1202.6,
+      247.8
+     ],
+     [
+      1203.3,
+      240.8
+     ],
+     [
+      1203.3,
+      241.5
+     ],
+     [
+      1203.3,
+      246.4
+     ],
+     [
+      1203.3,
+      275.1
+     ],
+     [
+      1204,
+      240.1
+     ],
+     [
+      1204,
+      240.8
+     ],
+     [
+      1204,
+      242.9
+     ],
+     [
+      1204,
+      249.9
+     ],
+     [
+      1204.7,
+      238.7
+     ]
+    ]
+   },
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/6/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/6/satz"
+    },
+    "q": [
+     "Al Jazeera",
+     "INSS",
+     "Kurdistan24",
+     "taz"
+    ],
+    "f": {
+     "d": "iran/6/0",
+     "cap": "Teheran, Anfang März 2026: Wohnsiedlung nach einem Luftangriff.",
+     "von": "حسین گلیار",
+     "liz": "CC BY 4.0",
+     "a": 0
+    },
+    "p": [
+     [
+      1122.1,
+      264.6
+     ],
+     [
+      1122.8,
+      259.7
+     ],
+     [
+      1122.8,
+      263.2
+     ],
+     [
+      1122.8,
+      264.6
+     ],
+     [
+      1122.8,
+      265.3
+     ],
+     [
+      1123.5,
+      267.4
+     ],
+     [
+      1123.5,
+      268.8
+     ],
+     [
+      1124.9,
+      252.7
+     ],
+     [
+      1124.9,
+      253.4
+     ],
+     [
+      1131.2,
+      260.4
+     ],
+     [
+      1169.7,
+      263.9
+     ],
+     [
+      1170.4,
+      228.2
+     ],
+     [
+      1171.1,
+      256.2
+     ],
+     [
+      1172.5,
+      221.2
+     ],
+     [
+      1172.5,
+      231.7
+     ],
+     [
+      1173.2,
+      224
+     ],
+     [
+      1173.9,
+      225.4
+     ],
+     [
+      1173.9,
+      226.8
+     ],
+     [
+      1174.6,
+      225.4
+     ],
+     [
+      1174.6,
+      226.8
+     ],
+     [
+      1174.6,
+      233.1
+     ],
+     [
+      1175.3,
+      225.4
+     ],
+     [
+      1176,
+      224.7
+     ],
+     [
+      1176,
+      238.7
+     ],
+     [
+      1176,
+      248.5
+     ],
+     [
+      1176.7,
+      231
+     ],
+     [
+      1176.7,
+      235.2
+     ],
+     [
+      1177.4,
+      229.6
+     ],
+     [
+      1178.1,
+      237.3
+     ],
+     [
+      1178.1,
+      240.8
+     ],
+     [
+      1178.1,
+      241.5
+     ],
+     [
+      1178.1,
+      247.1
+     ],
+     [
+      1178.8,
+      233.8
+     ],
+     [
+      1179.5,
+      226.8
+     ],
+     [
+      1179.5,
+      228.9
+     ],
+     [
+      1180.2,
+      252.7
+     ],
+     [
+      1180.2,
+      254.1
+     ],
+     [
+      1180.2,
+      256.9
+     ],
+     [
+      1180.2,
+      257.6
+     ],
+     [
+      1180.9,
+      247.1
+     ],
+     [
+      1180.9,
+      251.3
+     ],
+     [
+      1180.9,
+      254.1
+     ],
+     [
+      1181.6,
+      238.7
+     ],
+     [
+      1181.6,
+      249.2
+     ],
+     [
+      1182.3,
+      242.9
+     ],
+     [
+      1182.3,
+      246.4
+     ],
+     [
+      1183.7,
+      217
+     ],
+     [
+      1183.7,
+      228.9
+     ],
+     [
+      1183.7,
+      249.2
+     ],
+     [
+      1183.7,
+      249.9
+     ],
+     [
+      1185.1,
+      245.7
+     ],
+     [
+      1185.8,
+      254.8
+     ],
+     [
+      1186.5,
+      257.6
+     ],
+     [
+      1187.2,
+      234.5
+     ],
+     [
+      1187.2,
+      254.8
+     ],
+     [
+      1187.9,
+      248.5
+     ],
+     [
+      1188.6,
+      233.8
+     ],
+     [
+      1188.6,
+      246.4
+     ],
+     [
+      1189.3,
+      245
+     ],
+     [
+      1190,
+      247.8
+     ],
+     [
+      1190.7,
+      246.4
+     ],
+     [
+      1190.7,
+      255.5
+     ],
+     [
+      1191.4,
+      236.6
+     ],
+     [
+      1191.4,
+      249.2
+     ],
+     [
+      1191.4,
+      256.2
+     ],
+     [
+      1191.4,
+      260.4
+     ],
+     [
+      1192.1,
+      231
+     ],
+     [
+      1192.1,
+      242.2
+     ],
+     [
+      1192.1,
+      246.4
+     ],
+     [
+      1192.1,
+      256.2
+     ],
+     [
+      1192.1,
+      262.5
+     ],
+     [
+      1192.1,
+      275.8
+     ],
+     [
+      1192.8,
+      237.3
+     ],
+     [
+      1192.8,
+      252.7
+     ],
+     [
+      1192.8,
+      274.4
+     ],
+     [
+      1192.8,
+      283.5
+     ],
+     [
+      1193.5,
+      240.1
+     ],
+     [
+      1193.5,
+      276.5
+     ],
+     [
+      1194.2,
+      255.5
+     ],
+     [
+      1194.2,
+      270.2
+     ],
+     [
+      1194.2,
+      285.6
+     ],
+     [
+      1194.9,
+      235.2
+     ],
+     [
+      1194.9,
+      266
+     ],
+     [
+      1194.9,
+      270.2
+     ],
+     [
+      1194.9,
+      277.9
+     ],
+     [
+      1195.6,
+      228.9
+     ],
+     [
+      1196.3,
+      238
+     ],
+     [
+      1196.3,
+      239.4
+     ],
+     [
+      1197,
+      251.3
+     ],
+     [
+      1197.7,
+      250.6
+     ],
+     [
+      1197.7,
+      256.2
+     ],
+     [
+      1197.7,
+      275.1
+     ],
+     [
+      1198.4,
+      237.3
+     ],
+     [
+      1199.1,
+      232.4
+     ],
+     [
+      1199.1,
+      238
+     ],
+     [
+      1199.1,
+      238.7
+     ],
+     [
+      1199.1,
+      250.6
+     ],
+     [
+      1199.1,
+      254.1
+     ],
+     [
+      1199.1,
+      275.8
+     ],
+     [
+      1199.8,
+      254.1
+     ],
+     [
+      1200.5,
+      238.7
+     ],
+     [
+      1200.5,
+      239.4
+     ],
+     [
+      1201.2,
+      252.7
+     ],
+     [
+      1201.2,
+      270.9
+     ],
+     [
+      1201.9,
+      239.4
+     ],
+     [
+      1201.9,
+      240.1
+     ],
+     [
+      1202.6,
+      240.1
+     ],
+     [
+      1202.6,
+      240.8
+     ],
+     [
+      1202.6,
+      241.5
+     ],
+     [
+      1202.6,
+      247.1
+     ],
+     [
+      1202.6,
+      247.8
+     ],
+     [
+      1203.3,
+      240.8
+     ],
+     [
+      1203.3,
+      241.5
+     ],
+     [
+      1203.3,
+      246.4
+     ],
+     [
+      1203.3,
+      275.1
+     ],
+     [
+      1204,
+      240.1
+     ],
+     [
+      1204,
+      240.8
+     ],
+     [
+      1204,
+      242.9
+     ],
+     [
+      1204,
+      249.9
+     ],
+     [
+      1204.7,
+      238.7
+     ]
+    ]
+   }
+  ],
+  "tote": [
+   {
+    "k": "Zivilisten",
+    "t": {
+     "$": "/text/eckdaten/zivil/text"
+    },
+    "h": {
+     "$": "/text/eckdaten/zivil/hinweis"
+    }
+   },
+   {
+    "k": "Soldaten und Kämpfer",
+    "t": {
+     "$": "/text/eckdaten/soldaten/text"
+    },
+    "h": {
+     "$": "/text/eckdaten/soldaten/hinweis"
+    }
+   }
+  ],
+  "totq": [
+   "Human Rights Activists",
+   "Hengaw",
+   "The Times of Israel",
+   "APA"
+  ],
+  "zeitraum": "",
+  "anm": {
+   "$": "/text/eckdaten/anmerkung"
+  },
+  "totst": {
+   "$": "/text/eckdaten/stand"
+  },
+  "narr": [
+   {
+    "n": "Iran",
+    "t": {
+     "$": "/text/narrative/0/konflikt/text"
+    },
+    "q": [
+     "Jamaran"
+    ]
+   },
+   {
+    "n": "Israel",
+    "t": {
+     "$": "/text/narrative/1/konflikt/text"
+    },
+    "q": [
+     "PBS"
+    ]
+   },
+   {
+    "n": {
+     "$": "/text/verlauf/gruppen/2/name"
+    },
+    "t": {
+     "$": "/text/narrative/2/konflikt/text"
+    },
+    "q": [
+     "PBS"
+    ]
+   }
+  ],
+  "n": [
+   [
+    "Teheran",
+    1204,
+    240.4
+   ],
+   [
+    "Natanz",
+    1207.9,
+    253.7
+   ],
+   [
+    "Isfahan",
+    1208.7,
+    261
+   ],
+   [
+    "Bandar Abbas",
+    1238,
+    299.1
+   ]
+  ],
+  "vl": {
+   "$": "/text/vl"
+  }
+ },
+ "suche": {
+  "g": [
+   "Iran",
+   "Israel",
+   "Vereinigte Staaten"
+  ],
+  "w": "Abgeordneten Abuaziz Aggression Aharonovitch Amerikaner Anfragen Araghtschi Atomanlagen Atomenergiebehörde Atomprogramm Atomwaffe Atomwaffen Barrel Beleg Berlin Beschluss Botschaften Butter Chamenei Demokraten Dimona Donald Durch Einschläge Eisenkot Energiemangels Existenz Fazeli Fehler Förderer Führer Gadi Geiselhaft Golf Golfstaaten Grün HRANA Haifa Handelsschiffe Hengaw Hinweise Hormus Huthi Hätte Ihnen Ingenieur Interesse Irak Iraner Irans Islam Jazeera Jemen Jährige Jährigen Kanzler Kaspischen Kilogramm Kommandeur Kongress Kriegsbeginn Kriegsziel Kuwait Käse Lamerd Libanon Luftabwehr Manijeh Merz Milch Minab Minenjagdboote Minentreffer Mossadegh Nachfolger Netanjahu Neuere Niederschlagung Oberster Offensive Opferzahlen Persischen Preise Probleme Rakete Raketenprogramm Regierungschefs Regime Revolution Revolutionsgarden Rohöl Satellitenbilder Schahs Schiffen Schifffahrt Schuljahr Seeminen Selbstverteidigung Sparen Sportanlage Staatsangehörige Staatsoberhaupt Status Studenten Sturz Teheran Teilung Terrorregime Times UN-Flüchtlingswerks UN-Untersuchungskommission US-Angriff US-Beamten US-Botschaft US-Geheimdienst US-Militär US-Präsident US-Regierung US-Schläge US-Soldaten US-Stützpunkte US-Truppen US-Verteidigungsministerium US-Verteidigungsministeriums Uran Verbleib Vereinbarung Veto Vorfällen Vorgaben Vorläufige Vortexa Wadephul Weiße Welthandel Werts Wohnort Ziva Zählungen"
+ }
+}

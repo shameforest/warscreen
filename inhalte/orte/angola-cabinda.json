@@ -1,0 +1,758 @@
+{
+ "id": "angola-cabinda",
+ "text": {
+  "id": "angola-cabinda",
+  "name": "Angola, Cabinda",
+  "land": "Angola",
+  "region": "Zentralafrika",
+  "lat": -5,
+  "lon": 12.4,
+  "alltag_land": "Angola",
+  "art": "krieg",
+  "art2": null,
+  "kurz": "Cabinda gehört zu Angola, liegt aber getrennt davon. Von hier stammt ein großer Teil des angolanischen Öls. Seit den 1970er Jahren kämpft die Gruppe FLEC für die Unabhängigkeit.",
+  "beginn_jahr": 1975,
+  "dauer_worte": "Rund ein halbes Jahrhundert",
+  "reichweite": "region",
+  "eckdaten": {
+   "beginn": {
+    "text": "1975",
+    "hinweis": "Angola besetzt Cabinda",
+    "q": [
+     1
+    ]
+   },
+   "rechte": [
+    {
+     "text": "Human Rights Watch zählte von 2017 bis 2023 mehr als 100 Festnahmen von Menschen, die sich friedlich für Cabinda einsetzten.",
+     "q": [
+      6
+     ]
+    },
+    {
+     "text": "Die Bürgerrechtsorganisation Mpalabanda ist seit 2006 verboten.",
+     "q": [
+      7
+     ]
+    }
+   ],
+   "zivil": {
+    "text": "37",
+    "von": 37,
+    "bis": null,
+    "hinweis": "",
+    "q": [
+     "U"
+    ]
+   },
+   "soldaten": {
+    "text": "rund 150",
+    "von": 154,
+    "bis": null,
+    "hinweis": "",
+    "q": [
+     "U"
+    ]
+   },
+   "unklar": {
+    "text": "rund 420",
+    "von": 418,
+    "bis": null,
+    "hinweis": "",
+    "q": [
+     "U"
+    ]
+   },
+   "gezaehlt": {
+    "ab": "Januar 1989",
+    "bis": "November 2026",
+    "gebiet": "Provinz Cabinda",
+    "gesamt": [
+     197,
+     3382
+    ]
+   },
+   "anmerkung": "Die Datenbank beginnt 1989. Tote aus den Jahren 1975 bis 1988 fehlen. Die Zahlen sind sehr unsicher. Für viele Jahre steht in der Datenbank nur eine grobe Schätzung.",
+   "quellen": {
+    "U": {
+     "hrsg": "UCDP, Universität Uppsala",
+     "titel": "Georeferenced Event Dataset 26.1 und Monatsdaten bis November 2026 (CC BY 4.0), eigene Auswertung",
+     "datum": "2026-11",
+     "url": "https://ucdp.uu.se/downloads/",
+     "kontext": "Forschungsprogramm in Schweden, das seit Jahrzehnten Kriegstote zählt."
+    }
+   },
+   "stand": "2026-12-23"
+  },
+  "verlauf": {
+   "wo": "Cabinda liegt an der Küste Zentralafrikas. Ein Streifen der DR Kongo trennt es vom übrigen Angola.",
+   "worum": "Eine Gruppe will, dass Cabinda ein eigener Staat wird. Angola will es behalten, auch wegen des Öls.",
+   "menschen": "Viele Bewohner sind arm, obwohl hier Öl gefördert wird. Wer für Unabhängigkeit eintritt, kann festgenommen werden.",
+   "bleibt": "Die Gruppe schlägt eine Volksabstimmung vor. Angola sagt, es gebe in Cabinda keinen bewaffneten Konflikt.",
+   "gruppen": [
+    {
+     "k": "angola",
+     "typ": "regierung",
+     "name": "Angola",
+     "wer": "Die Regierung in Luanda und ihre Armee. Regiert wird das Land seit 1975 von der Partei MPLA.",
+     "will": "Sie will, dass Cabinda ein Teil Angolas bleibt.",
+     "q": [
+      1,
+      4
+     ],
+     "helfer": [],
+     "sagt": null,
+     "anders": null,
+     "recht": null
+    },
+    {
+     "k": "flec",
+     "typ": "bewaffnete",
+     "name": "Befreiungsfront für Cabinda",
+     "wer": "Bewaffnete Gruppe, gegründet 1963, kurz FLEC. Sie ist in mehrere Flügel gespalten.",
+     "will": "Sie will die Unabhängigkeit und den Abzug der angolanischen Armee.",
+     "q": [
+      1
+     ],
+     "helfer": [],
+     "sagt": null,
+     "anders": null,
+     "recht": null
+    },
+    {
+     "k": "menschen",
+     "typ": "menschen",
+     "name": "Menschen in Cabinda",
+     "wer": "Gut 900.000 Menschen leben hier.",
+     "will": null,
+     "q": [
+      1
+     ],
+     "helfer": [],
+     "sagt": null,
+     "anders": null,
+     "recht": null
+    }
+   ],
+   "stationen": [
+    {
+     "jahr": "1963",
+     "satz": "Mehrere Gruppen gründen die Befreiungsfront für Cabinda.",
+     "warum": "Cabinda wurde 1885 durch einen eigenen Vertrag portugiesisches Schutzgebiet.",
+     "q": [
+      1
+     ],
+     "lage": [
+      [
+       "flec",
+       "streit",
+       "angola"
+      ]
+     ],
+     "nr": "0",
+     "text": "Cabinda liegt getrennt vom übrigen Angola. 1885 stellten sich örtliche Herrscher per Vertrag unter den Schutz Portugals. 1963 gründen mehrere Gruppen die Befreiungsfront FLEC. Sie fordert einen eigenen Staat [1]."
+    },
+    {
+     "jahr": "1975",
+     "satz": "Die Front ruft einen eigenen Staat aus. Angolanische Truppen besetzen Cabinda.",
+     "warum": null,
+     "q": [
+      1
+     ],
+     "lage": [
+      [
+       "angola",
+       "kampf",
+       "flec"
+      ]
+     ],
+     "nr": "1",
+     "beginn": "Angola besetzt Cabinda",
+     "text": "1975 wird Angola unabhängig. Die FLEC ruft im August die Republik Cabinda aus. Danach besetzen Truppen der Partei MPLA das Gebiet, mit Hilfe aus Kuba [1]."
+    },
+    {
+     "jahr": "2006",
+     "satz": "Ein Teil der Gruppe schließt Frieden mit der Regierung. Andere kämpfen weiter.",
+     "warum": null,
+     "q": [
+      1,
+      8
+     ],
+     "lage": [
+      [
+       "flec",
+       "gespräch",
+       "angola"
+      ]
+     ],
+     "nr": "2",
+     "text": "Drei Jahrzehnte später schließt ein Teil der FLEC Frieden mit der Regierung. Andere Flügel lehnen das ab und kämpfen weiter [1][8]."
+    },
+    {
+     "jahr": "Januar 2010",
+     "satz": "Bewaffnete greifen in Cabinda den Bus der togoischen Fußballmannschaft an.",
+     "warum": null,
+     "q": [
+      8
+     ],
+     "lage": [
+      [
+       "flec",
+       "gewalt",
+       "menschen"
+      ]
+     ],
+     "nr": "n0",
+     "text": "Im Januar 2010 greifen Bewaffnete in Cabinda den Bus der togoischen Fußballmannschaft an [8]."
+    },
+    {
+     "jahr": "2025–2026",
+     "satz": "Beide Seiten kämpfen im Mai. Im Februar darauf erklärt die Gruppe erneut die Unabhängigkeit.",
+     "warum": null,
+     "q": [
+      3,
+      1
+     ],
+     "lage": [
+      [
+       "flec",
+       "kampf",
+       "angola"
+      ],
+      [
+       "angola",
+       "druck",
+       "menschen"
+      ]
+     ],
+     "nr": "3",
+     "text": "Im Mai 2025 wird wieder gekämpft. Die FLEC nennt sechs getötete Zivilisten und elf Soldaten, die Behörden schweigen dazu [3]. Im Februar 2026 erklärt sie Cabinda erneut für unabhängig [1]."
+    }
+   ]
+  },
+  "entstehung": "1885 stellten sich örtliche Herrscher im Vertrag von Simulambuco unter den Schutz Portugals. 1963 entstand die FLEC, die einen eigenen Staat forderte. Am 1. August 1975 rief sie die Republik Cabinda aus. Danach besetzten Truppen der MPLA mit kubanischer Hilfe das Gebiet [1]. 2006 schloss ein Teil der FLEC ein Friedensabkommen mit der Regierung, andere Flügel lehnten es ab [1][8]. Im Januar 2010 griffen Bewaffnete den Bus der togoischen Fußballmannschaft in Cabinda an [8]. Etwa 60 Prozent des angolanischen Öls kommen aus Cabinda [1], trotzdem ist die Armut groß [7].",
+  "stand": "Im Mai 2025 kam es zu Kämpfen. Die FLEC gab an, die Armee habe sechs Zivilisten und sie selbst elf Soldaten getötet. Die Behörden äußerten sich dazu nicht [3]. Am 2. Februar 2026 erklärte die FLEC Cabinda erneut für unabhängig. Die Regierung schwieg dazu weitgehend und verweist auf Investitionen, etwa in den Hafen Caio [1]. Im Dezember 2026 schlug die FLEC eine Volksabstimmung mit drei Möglichkeiten vor [2].",
+  "ausblick": "Ob es eine Volksabstimmung gibt, ist offen. Die FLEC bat im Dezember 2026 um Unterstützung dafür [2]. Die größte Oppositionspartei UNITA hatte 2025 eine Waffenruhe und Gespräche gefordert. Die Regierung nennt die Lage stabil [4].",
+  "umstritten": "Schon ob es einen bewaffneten Konflikt gibt, ist strittig: Die Regierung verneint das [4], die FLEC meldet Kämpfe [3]. Ihre Angaben zu Getöteten hat niemand unabhängig bestätigt. Umstritten ist auch die Bedeutung des Vertrags von 1885: Befürworter der Unabhängigkeit leiten daraus ab, dass Cabinda nie zu Angola gehörte [1].",
+  "narrative": [
+   {
+    "k": "angola",
+    "konflikt": {
+     "text": "Die Regierung sagt, die Lage in Cabinda sei stabil, einen bewaffneten Konflikt gebe es dort nicht.",
+     "q": [
+      4
+     ]
+    },
+    "ziele": null,
+    "gegner": {
+     "text": "Präsident Lourenço widersprach Berichten über Unsicherheit: Der Ölkonzern Chevron sei seit 70 Jahren in Cabinda und habe sich nie bedroht gefühlt.",
+     "q": [
+      5
+     ]
+    },
+    "unterstuetzer": []
+   },
+   {
+    "k": "flec",
+    "konflikt": {
+     "text": "Die FLEC sagt, Cabinda sei seit 1975 von Angola besetzt. Sie kämpfe, bis die angolanischen Truppen abziehen.",
+     "q": [
+      1
+     ]
+    },
+    "ziele": {
+     "text": "Der Wille des Volkes von Cabinda müsse sich frei ausdrücken können, sagt sie zu ihrem Vorschlag einer Volksabstimmung.",
+     "q": [
+      2
+     ]
+    },
+    "gegner": null,
+    "unterstuetzer": []
+   }
+  ],
+  "blickwinkel": [
+   {
+    "wer": "Alexandre Kwanga, Aktivist aus Cabinda",
+    "sicht": "Er saß länger als einen Monat in einer überfüllten Zelle.",
+    "q": [
+     6
+    ]
+   },
+   {
+    "wer": "Zenaida Machado, Human Rights Watch",
+    "sicht": "Sie untersucht für die Organisation die Festnahmen friedlicher Aktivisten in Cabinda.",
+    "q": [
+     6
+    ]
+   },
+   {
+    "wer": "UNITA, größte Oppositionspartei Angolas",
+    "sicht": "Sie forderte den Präsidenten auf, mit einer Waffenruhe und Gesprächen Frieden in Cabinda zu schaffen.",
+    "q": [
+     4
+    ]
+   }
+  ],
+  "groesse": [
+   {
+    "worte": "Aus dem kleinen Gebiet kommt mehr als die Hälfte des angolanischen Öls.",
+    "beleg": {
+     "zahl": "rund 60 Prozent",
+     "bezug": "Anteil an der Ölförderung Angolas",
+     "stand": "2026-03-13",
+     "q": [
+      1
+     ]
+    }
+   },
+   {
+    "worte": "Dort leben ungefähr so viele Menschen wie in einer Großstadt.",
+    "beleg": {
+     "zahl": "903.370 Einwohner",
+     "bezug": "Provinz Cabinda",
+     "stand": "2026-03-13",
+     "q": [
+      1
+     ]
+    }
+   }
+  ],
+  "warum": {
+   "text": "Die Regierung bestreitet, dass es in Cabinda einen bewaffneten Konflikt gibt [4]. Zu Kämpfen äußern sich die Behörden oft gar nicht, dann bleibt nur die Darstellung der FLEC [3]. Menschen, die in Cabinda öffentlich für Unabhängigkeit oder gegen Festnahmen eintreten, werden selbst festgenommen [6]. Für Ölfirmen und Käufer ist Cabinda vor allem ein Förderort. Unabhängige Zahlen zu Getöteten haben wir nicht gefunden.",
+   "gruende": [
+    "zugang",
+    "interesse"
+   ],
+   "art": "einschätzung"
+  },
+  "stand_datum": "2026-12-23",
+  "deutschland": null,
+  "deutsch_lesen": [],
+  "quellen": [
+   {
+    "n": 1,
+    "titel": "Cabinda sovereignty movement tries to keep half a century of struggle alive by declaring independence",
+    "hrsg": "Nationalia",
+    "datum": "2026-03-13",
+    "url": "https://www.nationalia.info/new/11749/cabinda-sovereignty-movement-tries-to-keep-half-a-century-of-struggle-alive-by-declaring-i",
+    "typ": "medien",
+    "kontext": "Katalanisches Onlinemedium über Völker ohne eigenen Staat."
+   },
+   {
+    "n": 2,
+    "titel": "Autodeterminação de Cabinda: FLEC propõe referendo com 3 opções",
+    "hrsg": "Lusa über Notícias LX",
+    "datum": "2026-12-09",
+    "url": "https://noticiaslx.pt/2026/12/09/autodeterminacao-de-cabinda-flec/",
+    "typ": "medien",
+    "kontext": "Portugiesische Nachrichtenagentur, gibt eine Erklärung der FLEC wieder."
+   },
+   {
+    "n": 3,
+    "titel": "World Report 2026: Angola",
+    "hrsg": "Human Rights Watch",
+    "datum": "2026",
+    "url": "https://www.hrw.org/world-report/2026/country-chapters/angola",
+    "typ": "ngo",
+    "kontext": "Jahresbericht einer internationalen Menschenrechtsorganisation."
+   },
+   {
+    "n": 4,
+    "titel": "UNITA pede ao Presidente angolano que promova paz em Cabinda",
+    "hrsg": "Lusa über Notícias ao Minuto",
+    "datum": "2025-04-23",
+    "url": "https://www.noticiasaominuto.com/mundo/2772695/unita-pede-ao-presidente-angolano-que-promova-paz-em-cabinda",
+    "typ": "medien",
+    "kontext": "Portugiesische Nachrichtenagentur, Forderung der größten Oppositionspartei."
+   },
+   {
+    "n": 5,
+    "titel": "JLo afirma que a FLEC não representa perigo para Angola",
+    "hrsg": "Lil Pasta News",
+    "datum": "2025-02-16",
+    "url": "https://www.lilpastanews.net/2025/02/jlo-afirma-que-flec-nao-representa.html",
+    "typ": "medien",
+    "kontext": "Angolanische Nachrichtenseite. Genutzt für Worte des Präsidenten."
+   },
+   {
+    "n": 6,
+    "titel": "Angola: No Letup in Crackdown On Cabinda Activists",
+    "hrsg": "Human Rights Watch über allAfrica",
+    "datum": "2023-05-16",
+    "url": "https://allafrica.com/stories/202305160099.html",
+    "typ": "ngo",
+    "kontext": "Bericht über Festnahmen von Aktivisten."
+   },
+   {
+    "n": 7,
+    "titel": "Bakongo and Cabindans in Angola",
+    "hrsg": "Minority Rights Group",
+    "datum": "2026",
+    "url": "https://minorityrights.org/communities/bakongo-and-cabindans/",
+    "typ": "ngo",
+    "kontext": "Organisation für Minderheitenrechte aus London."
+   },
+   {
+    "n": 8,
+    "titel": "Cabinda",
+    "hrsg": "GlobalSecurity.org",
+    "datum": "2026",
+    "url": "https://www.globalsecurity.org/military/world/war/cabinda.htm",
+    "typ": "forschung",
+    "kontext": "US-Informationsdienst, Überblick über den Verlauf."
+   }
+  ],
+  "befunde": [],
+  "stimmen": [],
+  "echo": [],
+  "zuletzt": [
+   {
+    "d": "2026-02-02",
+    "ort": [
+     "Cabinda",
+     1006.7,
+     539.7
+    ],
+    "q": [
+     {
+      "h": "Nationalia",
+      "d": "2026-03-13",
+      "k": "Katalanisches Onlinemedium über Völker ohne eigenen Staat.",
+      "u": "https://www.nationalia.info/new/11749/cabinda-sovereignty-movement-tries-to-keep-half-a-century-of-struggle-alive-by-declaring-i"
+     }
+    ],
+    "satz": "Die FLEC erklärt Cabinda erneut für unabhängig.",
+    "mehr": "Die Regierung schweigt dazu weitgehend. Sie verweist auf Investitionen, etwa in den Hafen Caio.",
+    "offen": "Kein Staat hat das nach unseren Quellen anerkannt."
+   },
+   {
+    "d": "2026-12-09",
+    "ort": [
+     "Cabinda",
+     1006.7,
+     539.7
+    ],
+    "q": [
+     {
+      "h": "Lusa über Notícias LX",
+      "d": "2026-12-09",
+      "k": "Portugiesische Nachrichtenagentur, gibt eine Erklärung der FLEC wieder.",
+      "u": "https://noticiaslx.pt/2026/12/09/autodeterminacao-de-cabinda-flec/"
+     },
+     {
+      "h": "Lusa über Notícias ao Minuto",
+      "d": "2025-04-23",
+      "k": "Portugiesische Nachrichtenagentur, Forderung der größten Oppositionspartei.",
+      "u": "https://www.noticiasaominuto.com/mundo/2772695/unita-pede-ao-presidente-angolano-que-promova-paz-em-cabinda"
+     }
+    ],
+    "satz": "Die FLEC schlägt eine Volksabstimmung mit drei Möglichkeiten vor.",
+    "mehr": "Sie bittet um Unterstützung dafür. Der Wille des Volkes von Cabinda müsse sich frei ausdrücken können, sagt sie.",
+    "offen": "Ob es eine Abstimmung gibt. Die Regierung sagt, in Cabinda gebe es keinen bewaffneten Konflikt."
+   }
+  ],
+  "alt": "Cabinda",
+  "vl": "Angola",
+  "vo": "Cabinda"
+ },
+ "karte": {
+  "id": "angola-cabinda",
+  "x": 1007.8,
+  "y": 535.6,
+  "name": {
+   "$": "/text/name"
+  },
+  "land": {
+   "$": "/text/land"
+  },
+  "region": {
+   "$": "/text/region"
+  },
+  "art": {
+   "$": "/text/art"
+  },
+  "art2": null,
+  "kurz": {
+   "$": "/text/kurz"
+  },
+  "stand_datum": {
+   "$": "/text/stand_datum"
+  },
+  "beginn_jahr": {
+   "$": "/text/beginn_jahr"
+  },
+  "bekannt": false,
+  "krise": "krieg",
+  "karte": {
+   "wer": "Angola VS Befreiungsfront (FLEC)",
+   "seit": {
+    "$": "/text/eckdaten/beginn/text"
+   },
+   "warum": "Cabinda liegt getrennt vom übrigen Angola und liefert den größten Teil des Öls. 1975 rief die FLEC dort einen eigenen Staat aus, Angolas Truppen besetzten das Gebiet. Ein Teil der Gruppe kämpft bis heute.",
+   "tote": "Belegt: 37 Zivilisten, rund 150 Kämpfer, gezählt ab 1989. Bei rund 420 weiteren ist es unklar.",
+   "folgen": "Wer friedlich für Cabinda eintritt, kann festgenommen werden."
+  },
+  "folgen": [],
+  "neu": "2026-12-09",
+  "sb": 73,
+  "nz": {
+   "d": "2026-12-09",
+   "k": "FLEC will eine Abstimmung",
+   "o": {
+    "$": "/text/name"
+   }
+  },
+  "alt": {
+   "$": "/text/alt"
+  },
+  "vl": {
+   "$": "/text/vl"
+  },
+  "vo": {
+   "$": "/text/vo"
+  }
+ },
+ "teilen": {
+  "id": "angola-cabinda",
+  "name": {
+   "$": "/text/name"
+  },
+  "land": {
+   "$": "/text/land"
+  },
+  "stand": {
+   "$": "/text/stand_datum"
+  },
+  "x": 1007.8,
+  "y": 535.6,
+  "seit": {
+   "$": "/text/eckdaten/beginn/text"
+  },
+  "wer": {
+   "$": "/karte/karte/wer"
+  },
+  "warum": {
+   "$": "/karte/karte/warum"
+  },
+  "worum": {
+   "$": "/text/verlauf/worum"
+  },
+  "q": [
+   "Nationalia",
+   "GlobalSecurity.org",
+   "Minority Rights Group"
+  ],
+  "st": [
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/0/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/0/satz"
+    },
+    "q": [
+     "Nationalia"
+    ],
+    "f": null,
+    "p": []
+   },
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/1/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/1/satz"
+    },
+    "q": [
+     "Nationalia"
+    ],
+    "f": null,
+    "p": []
+   },
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/2/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/2/satz"
+    },
+    "q": [
+     "Nationalia",
+     "GlobalSecurity.org"
+    ],
+    "f": null,
+    "p": [
+     [
+      1008,
+      534.1
+     ],
+     [
+      1008.7,
+      535.5
+     ],
+     [
+      1009.4,
+      534.1
+     ],
+     [
+      1010.8,
+      531.3
+     ],
+     [
+      1010.8,
+      532.7
+     ]
+    ]
+   },
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/3/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/3/satz"
+    },
+    "q": [
+     "GlobalSecurity.org"
+    ],
+    "f": null,
+    "p": [
+     [
+      1006.6,
+      535.5
+     ],
+     [
+      1008,
+      534.8
+     ],
+     [
+      1008,
+      535.5
+     ]
+    ]
+   },
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/4/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/4/satz"
+    },
+    "q": [
+     "Human Rights Watch",
+     "Nationalia"
+    ],
+    "f": null,
+    "p": [
+     [
+      1008.7,
+      535.5
+     ],
+     [
+      1010.1,
+      532.7
+     ],
+     [
+      1010.1,
+      533.4
+     ],
+     [
+      1011.5,
+      533.4
+     ],
+     [
+      1040.9,
+      591.5
+     ]
+    ]
+   }
+  ],
+  "tote": [
+   {
+    "k": "Zivilisten",
+    "t": {
+     "$": "/text/eckdaten/zivil/text"
+    },
+    "h": ""
+   },
+   {
+    "k": "Soldaten und Kämpfer",
+    "t": {
+     "$": "/text/eckdaten/soldaten/text"
+    },
+    "h": ""
+   },
+   {
+    "k": "Nicht zuzuordnen",
+    "t": {
+     "$": "/text/eckdaten/unklar/text"
+    },
+    "h": ""
+   }
+  ],
+  "totq": [
+   "UCDP"
+  ],
+  "zeitraum": "Januar 1989 bis November 2026, Provinz Cabinda",
+  "anm": {
+   "$": "/text/eckdaten/anmerkung"
+  },
+  "totst": {
+   "$": "/text/eckdaten/stand"
+  },
+  "narr": [
+   {
+    "n": "Angola",
+    "t": {
+     "$": "/text/narrative/0/konflikt/text"
+    },
+    "q": [
+     "Lusa über Notícias ao Minuto"
+    ]
+   },
+   {
+    "n": {
+     "$": "/text/verlauf/gruppen/1/name"
+    },
+    "t": {
+     "$": "/text/narrative/1/konflikt/text"
+    },
+    "q": [
+     "Nationalia"
+    ]
+   }
+  ],
+  "n": [
+   [
+    "Cabinda",
+    1006.7,
+    539.7
+   ],
+   [
+    "Namibe",
+    1006.3,
+    611.3
+   ],
+   [
+    "Buco-Zau",
+    1008.6,
+    533.9
+   ]
+  ],
+  "alt": {
+   "$": "/text/alt"
+  },
+  "vl": {
+   "$": "/text/vl"
+  },
+  "vo": {
+   "$": "/text/vo"
+  }
+ },
+ "suche": {
+  "g": [
+   "Angola",
+   "Befreiungsfront für Cabinda"
+  ],
+  "w": "Aktivist Aktivisten Alexandre Angola Angolanische Angolas Bedeutung Befreiungsfront Befürworter Bürgerrechtsorganisation Cabinda Caio Chevron Ebenfalls FLEC Fußballmannschaft Förderort Herrscher Investitionen Jahrhundert Konfliktpartei Kwanga Lourenço Luanda MPLA Machado Mpalabanda Möglichkeiten Oppositionspartei Portugals Regiert Schutzgebiet Simulambuco Streifen UNITA Unabhängige Unsicherheit Vertrags Volkes Volksabstimmung Vorschlag Wille Zelle Zenaida Zentralafrikas Ölfirmen Ölförderung Ölkonzern"
+ }
+}

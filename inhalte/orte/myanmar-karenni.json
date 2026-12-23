@@ -1,0 +1,1219 @@
+{
+ "id": "myanmar-karenni",
+ "text": {
+  "id": "myanmar-karenni",
+  "name": "Myanmar, Karenni (Kayah)",
+  "land": "Myanmar",
+  "region": "Südostasien und Pazifik",
+  "lat": 19.4,
+  "lon": 97.3,
+  "alltag_land": "Myanmar",
+  "art": "krieg",
+  "art2": "zuflucht",
+  "kurz": "Im kleinsten Bundesstaat Myanmars ist fast jeder zweite Mensch vertrieben. Bewaffnete Gruppen aus Karenni regieren große Teile selbst, das Militär greift aus der Luft an.",
+  "beginn_jahr": 2021,
+  "dauer_worte": "Länger, als ein Kind in die Grundschule geht. Der Streit um Selbstbestimmung ist so alt wie der Staat Myanmar.",
+  "reichweite": "region",
+  "verlauf": {
+   "wo": "Myanmar liegt in Südostasien. Karenni ist sein kleinster Bundesstaat, an der Grenze zu Thailand.",
+   "worum": "In Karenni regieren sich bewaffnete Gruppen selbst, doch die Armee will das Gebiet zurück.",
+   "menschen": "Fast die Hälfte der Menschen ist geflohen. Schulen ziehen mehrmals im Jahr um, weil Flugzeuge angreifen.",
+   "bleibt": "Beide Seiten wollen das Gebiet regieren. Bewaffnete Gruppen aus Karenni halten das meiste Land, die Armee greift aus der Luft an.",
+   "gruppen": [
+    {
+     "k": "armee",
+     "typ": "regierung",
+     "name": "Armee und Regierung",
+     "wer": "Soldaten und Regierung von Myanmar. Seit 2021 herrschen die Generäle.",
+     "will": "Die Armee sagt, sie greife nur militärische Ziele an.",
+     "q": [
+      2,
+      3,
+      9
+     ],
+     "helfer": [
+      {
+       "wer": "China",
+       "womit": "Es stützt die Regierung politisch und wirtschaftlich.",
+       "grund": "China sagt: Es steht fest zu Myanmars Unabhängigkeit und Sicherheit.",
+       "eigen": "Fachleute nennen Rohstoffe, Handelswege und Ruhe an der Grenze.",
+       "q": [
+        11
+       ],
+       "kurz": "China",
+       "ab": 2021
+      },
+      {
+       "wer": "Russland",
+       "womit": "Es liefert Waffen, Öl und Treibstoff für Flugzeuge. Die Machtübernahme von 2021 erkannte es sofort an.",
+       "grund": null,
+       "eigen": "Fachleute sagen: Es gewinnt einen treuen Partner und einen Käufer für Öl und Waffen.",
+       "q": [
+        12
+       ],
+       "kurz": "Russland",
+       "ab": 2021
+      },
+      {
+       "wer": "Thailand",
+       "womit": "Es sucht wieder engen Kontakt zur Regierung. Human Rights Watch hält das für falsch.",
+       "grund": "Thailand sagt: Das ist keine Anerkennung. Es will zum Frieden ermutigen.",
+       "eigen": "Der Außenminister nennt Sicherheit und Handel an der Grenze. Human Rights Watch nennt auch Geflohene und Bewaffnete Banden.",
+       "q": [
+        13,
+        14
+       ],
+       "kurz": null
+      }
+     ],
+     "anders": {
+      "text": "Thailand will Gespräche mit den Gruppen an seiner Grenze, auch mit den Karenni. Die Armee setzt dort weiter auf Luftangriffe.",
+      "q": [
+       9,
+       13
+      ]
+     }
+    },
+    {
+     "k": "widerstand",
+     "typ": "bewaffnete",
+     "name": "Bewaffnete Gruppen in Karenni",
+     "wer": "Er hat seit 2023 eine eigene Regierung mit Schulen und Kliniken. Sie heißt kurz IEC.",
+     "will": "Er will aus vielen Truppen eine gemeinsame Armee machen.",
+     "q": [
+      2
+     ],
+     "helfer": [
+      {
+       "wer": "Vereinigte Staaten (USA)",
+       "womit": "Ihr Geld half Vereinen und Kliniken. Als es plötzlich ausblieb, mussten viele Angebote schließen.",
+       "grund": null,
+       "eigen": null,
+       "q": [
+        2
+       ],
+       "kurz": "USA",
+       "ab": 2023,
+       "bis": 2025
+      },
+      {
+       "wer": "Andere Spender aus dem Ausland",
+       "womit": "Sie bezahlen einen großen Teil von Nothilfe, Medizin und Schule.",
+       "grund": "Viele Geber sahen in Karenni laut Fachleuten ein Vorbild für ein demokratisches Myanmar.",
+       "eigen": null,
+       "q": [
+        2
+       ],
+       "kurz": "Spender im Ausland",
+       "ab": 2023
+      }
+     ],
+     "anders": {
+      "text": "Die Gruppen brauchen lange Zeit Geld. Fachleute fürchten: Nachbarländer könnten sich wieder der Regierung zuwenden.",
+      "q": [
+       2
+      ]
+     }
+    },
+    {
+     "k": "familien",
+     "typ": "menschen",
+     "name": "Familien in Karenni",
+     "wer": "Viele leben nicht mehr zu Hause, manche wohnen in Lagern.",
+     "will": "Eine Mutter hat Angst, wenn ihre Kinder zum Unterricht gehen.",
+     "q": [
+      6,
+      9
+     ],
+     "helfer": [
+      {
+       "wer": "Vereinte Nationen und Partner",
+       "womit": "Sie bringen Nothilfe nach Myanmar. Kämpfe und Sperren halten sie oft auf.",
+       "grund": "Die Vereinten Nationen sagen: Sie wollen Leben retten und Menschen schützen.",
+       "eigen": null,
+       "q": [
+        8
+       ],
+       "kurz": "Vereinte Nationen",
+       "ab": 2026
+      },
+      {
+       "wer": "Deutschland",
+       "womit": "Es bezahlt 2026 Nothilfe für ganz Myanmar.",
+       "grund": "Deutschlands Regierung sagt allgemein: Helfen entspricht deutschen Werten und Interessen. Wer Hilfe hat, muss seltener fliehen.",
+       "eigen": null,
+       "q": [
+        10,
+        15
+       ],
+       "kurz": "Deutschland",
+       "ab": 2026
+      }
+     ],
+     "anders": null
+    }
+   ],
+   "stationen": [
+    {
+     "jahr": "1948",
+     "satz": "Polizisten töten einen Anführer der Karenni. Danach beginnt ein bewaffneter Kampf.",
+     "warum": "Nach der Verfassung durfte das Gebiet eigentlich aus dem Staat austreten.",
+     "q": [
+      3
+     ],
+     "lage": [
+      [
+       "widerstand",
+       "kampf",
+       "armee"
+      ]
+     ],
+     "nr": "0",
+     "text": "Karenni gehört nie förmlich zum britischen Burma und darf laut Verfassung sogar austreten. 1948 tötet die Polizei der Zentralregierung einen Anführer der Karenni, und der bewaffnete Kampf beginnt [3]."
+    },
+    {
+     "jahr": "1957",
+     "satz": "Die Partei KNPP führt den Kampf für die Rechte der Karenni an.",
+     "warum": null,
+     "q": [
+      3
+     ],
+     "lage": [
+      [
+       "widerstand",
+       "kampf",
+       "armee"
+      ]
+     ],
+     "nr": "n0",
+     "text": "Seit 1957 führt vor allem die Partei KNPP diesen Kampf an [3]."
+    },
+    {
+     "jahr": "2021",
+     "satz": "Generäle übernehmen die Macht. Alte und neue Gruppen in Karenni schließen sich zusammen.",
+     "warum": null,
+     "q": [
+      2
+     ],
+     "lage": [
+      [
+       "widerstand",
+       "kampf",
+       "armee"
+      ]
+     ],
+     "nr": "1",
+     "beginn": {
+      "$": "/text/eckdaten/beginn/hinweis"
+     },
+     "text": "2021 übernehmen Generäle in Myanmar die Macht. Alte und neue Gruppen in Karenni schließen sich gegen sie zusammen, mit gewählten Abgeordneten, Frauen- und Jugendverbänden [2]."
+    },
+    {
+     "jahr": "2023",
+     "satz": "Bewaffnete Gruppen gründen eine eigene Regierung. Sie nehmen große Teile des Gebiets ein.",
+     "warum": null,
+     "q": [
+      2
+     ],
+     "lage": [
+      [
+       "widerstand",
+       "kampf",
+       "armee"
+      ],
+      [
+       "widerstand",
+       "hilfe",
+       "familien"
+      ]
+     ],
+     "nr": "2",
+     "text": "2023 gründen sie eine eigene Regierung, die Kliniken und Schulen betreibt. Ihre Truppen erobern große Teile des Gebiets [2]."
+    },
+    {
+     "jahr": "2025",
+     "satz": "Die Armee beginnt, Städte zurückzuholen.",
+     "warum": null,
+     "q": [
+      2
+     ],
+     "lage": [
+      [
+       "widerstand",
+       "kampf",
+       "armee"
+      ]
+     ],
+     "nr": "3",
+     "text": "Ende 2025 dreht sich die Lage: Die Armee beginnt, Städte zurückzuholen [2]."
+    },
+    {
+     "jahr": "2026",
+     "satz": "Die Armee greift aus der Luft an. Geflohene sollen zurück, obwohl dort teils Minen liegen.",
+     "warum": null,
+     "q": [
+      1,
+      2,
+      8
+     ],
+     "lage": [
+      [
+       "widerstand",
+       "kampf",
+       "armee"
+      ],
+      [
+       "armee",
+       "gewalt",
+       "familien"
+      ],
+      [
+       "widerstand",
+       "hilfe",
+       "familien"
+      ]
+     ],
+     "nr": "4",
+     "text": "2026 greift sie aus der Luft an. Geflohene sollen zurückkehren, obwohl dort teils Minen liegen [1][2][8]."
+    }
+   ]
+  },
+  "entstehung": "Der Bundesstaat heißt amtlich Kayah. Bis 1951 hieß er Karenni, und die bewaffneten Gruppen dort nennen ihn weiter so. Er gehörte nie förmlich zum britischen Burma. Die Verfassung von 1947 gab ihm sogar ein Recht auf Austritt. 1948 tötete die Polizei der Zentralregierung einen Anführer der Karenni, und der bewaffnete Kampf begann. Seit 1957 führt ihn vor allem die Partei KNPP an. [3] Nach dem Militärputsch von 2021 taten sich alte und neue Gruppen, gewählte Abgeordnete, Frauen- und Jugendverbände zusammen. 2023 gründeten sie eine eigene Regierung, kurz IEC. Sie betreibt Kliniken und Schulen. Im November 2023 eroberten ihre Truppen große Teile des Gebiets. Ende 2025 begann das Militär, Städte zurückzuholen. [2]",
+  "stand": "Am 20. Dezember 2026 bombardierte ein Flugzeug des Militärs nach Angaben von Bewohnern ein Dorf in der Gegend von Maw Chi, in dem viele Familien Kardamom anbauen. Unter den Getöteten waren mehrere Kinder. [1] Ende November traf ein Kampfjet einen Ort für Hochzeitsfeiern im angrenzenden Shan-Staat, nahe bei Lagern von Vertriebenen. [9] Den größten Teil von Karenni hielt laut einer Studie vom Juli weiter die Regierungsgegner. Schulen und Kliniken ziehen wegen der Luftangriffe mehrmals im Jahr um, manche Eltern schicken ihre Kinder nicht mehr hin. [2] Zugleich werden Vertriebene gedrängt, in ihre Orte zurückzukehren. Die UN warnten im Juli, dass dort teils Minen liegen und es an Versorgung, Hilfe und Einkommen fehlt. [8]",
+  "stand_datum": "2026-12-20",
+  "ausblick": "Der IEC will die verschiedenen Truppen zu einer gemeinsamen Armee zusammenführen. Das ist seit 2025 geplant und noch nicht gelungen. Ob die eigene Verwaltung hält, hängt laut ISEAS an Geld, sicheren Wegen für Hilfe und weniger Luftangriffen. [2] Laut UN könnten weitere Sammelunterkünfte aufgelöst werden. [8] Ein gutes Zeichen wären Schulen, die an einem Ort bleiben können. Ein schlechtes Zeichen wäre, wenn Menschen in vermintes Gebiet zurückmüssen.",
+  "umstritten": "Die UN zählen 137.600 Vertriebene. [4] Die örtliche Gruppe KnHRG spricht von mindestens 220.000. [7] ISEAS nennt 60 bis 80 Prozent der Bevölkerung. Die bewaffneten Gruppen rechnen auch Teile des Shan-Staats zu Karenni. [2] Welche Zahl stimmt, ist offen. Die Einwohnerzahl stammt von 2014. [5]",
+  "blickwinkel": [
+   {
+    "wer": "Mutter aus Demoso",
+    "sicht": "Sie hat jedes Mal Angst, wenn ihre Kinder zum Unterricht gehen, weil Flugzeuge kommen könnten. Bleiben sie zu Hause, lernen sie nicht lesen und schreiben. Sicher sei es an keinem der beiden Orte.",
+    "q": [
+     6
+    ]
+   },
+   {
+    "wer": "Menschenrechtsgruppe KnHRG",
+    "sicht": "Sie fordert Schutz für die Bevölkerung und ein Ende der Straflosigkeit. Internationale Organisationen sollen nicht mehr mit dem Militär zusammenarbeiten, sondern mit der Karenni-Regierung IEC.",
+    "q": [
+     7
+    ]
+   },
+   {
+    "wer": "Karenni-Regierung IEC (Widerstand)",
+    "sicht": "Sie versteht sich als Übergangsregierung und nicht nur als Truppe. Sie verlangt, dass die Verantwortlichen für Angriffe auf Kinder und Schulen zur Rechenschaft gezogen werden.",
+    "q": [
+     2,
+     6
+    ]
+   },
+   {
+    "wer": "Militär",
+    "sicht": "Zum Angriff auf die Hochzeit äußerte es sich zunächst nicht. Allgemein erklärt es, nur rechtmäßige militärische Ziele anzugreifen. Den Widerstand bezeichnet es als Terroristen.",
+    "q": [
+     9
+    ]
+   }
+  ],
+  "groesse": [
+   {
+    "worte": "Fast jeder zweite Mensch in Karenni lebt nicht mehr zu Hause.",
+    "beleg": {
+     "zahl": "137.600 Vertriebene",
+     "bezug": "geteilt durch 286.627 Einwohner der Volkszählung 2014 ergibt 48 Prozent; örtliche Angaben liegen deutlich höher (siehe „umstritten“)",
+     "stand": "2026-12-07",
+     "q": [
+      4,
+      5
+     ]
+    }
+   },
+   {
+    "worte": "In der Umgebung einer bombardierten Schule östlich von Loikaw haben die meisten anderen Schulen ebenfalls geschlossen.",
+    "beleg": {
+     "zahl": "Angriff am 31. Oktober 2026, seither sind die meisten Schulen im Gebiet zu",
+     "bezug": "Angabe eines Verwaltungsmitarbeiters aus dem Osten des Landkreises Loikaw gegenüber einem örtlichen Medium; eine genaue Zahl der Schulen wird nicht genannt",
+     "stand": "2026-11-26",
+     "q": [
+      6
+     ]
+    }
+   },
+   {
+    "worte": "Nach Angaben der Gegenregierung in Karenni traf es mehr als die Hälfte der örtlichen Hilfsvereine, als die USA ihre Hilfsgelder strichen.",
+    "beleg": {
+     "zahl": "fast 60 Prozent der zivilgesellschaftlichen Organisationen",
+     "bezug": "Angabe der Karenni-Regierung IEC, wiedergegeben vom Forschungsinstitut ISEAS",
+     "stand": "2026-07-16",
+     "q": [
+      2
+     ]
+    }
+   }
+  ],
+  "warum": {
+   "text": "Nach dem Angriff auf die Hochzeit im November gab es auch auf Deutsch Meldungen. Sie nennen Tote und einen Ort in Myanmar. Dass hier ein ganzer Bundesstaat zur Hälfte vertrieben ist und sich zugleich selbst verwaltet, erfährt man daraus kaum. Karenni ist sehr klein und steht im Schatten des größeren Krieges im selben Land. Der Name führt zusätzlich in die Irre: Auf Karten steht Kayah, die Bewohner sagen oft Karenni, und verwechselt wird beides leicht mit den Karen im benachbarten Bundesstaat Kayin. Selbst über die Zahl der Vertriebenen gehen die Angaben weit auseinander.",
+   "gruende": [
+    "ueberlagerung",
+    "zahlen",
+    "benennung"
+   ],
+   "art": "einschätzung"
+  },
+  "deutschland": {
+   "text": "Deutschland bezahlt humanitäre Hilfe in Myanmar, unter anderem über Malteser International und die Welthungerhilfe. Wie viel davon Karenni erreicht, nennt die Bundesregierung nicht. Über Luftangriffe weiß sie nach eigener Aussage nur, was öffentlich berichtet wird. [10]"
+  },
+  "deutsch_lesen": [
+   {
+    "medium": "SRF",
+    "titel": "Blutiger Bürgerkrieg: In Myanmar ist die Militärjunta auf dem Vormarsch",
+    "datum": "2025-11-29",
+    "url": "https://www.srf.ch/news/international/blutiger-buergerkrieg-in-myanmar-ist-die-militaerjunta-auf-dem-vormarsch"
+   },
+   {
+    "medium": "APA / news.at",
+    "titel": "Tote bei Luftangriff auf Hochzeitseventlocation in Myanmar",
+    "datum": "2026-11-28",
+    "url": "https://www.news.at/politik/tote-bei-luftangriff-auf-hochzeitseventlocation-in-myanmar"
+   }
+  ],
+  "echo": {
+   "bundestag": {
+    "n": 6,
+    "titel": "„Myanmar“"
+   },
+   "wiki": {
+    "n": 60,
+    "titel": "Karenni Nationalities Defence Force"
+   }
+  },
+  "quellen": [
+   {
+    "n": 1,
+    "titel": "Junta airstrike in Maw Chi area kills eight civilians, including five children",
+    "hrsg": "Kantarawaddy Times / Burma News International",
+    "datum": "2026-12-21",
+    "url": "https://www.bnionline.net/en/news/junta-airstrike-maw-chi-area-kills-eight-civilians-including-five-children",
+    "typ": "medien",
+    "kontext": "Karenni-Medium, dem Widerstand nah; stützt sich auf Bewohner und Helfer vor Ort"
+   },
+   {
+    "n": 2,
+    "titel": "The “Karenni Model”: Wartime Governance in Contested Territory (Perspective 2026/51)",
+    "hrsg": "ISEAS – Yusof Ishak Institute, Singapur",
+    "datum": "2026-07-16",
+    "url": "https://www.iseas.edu.sg/wp-content/uploads/2026/07/ISEAS-Perspective_2026_51.pdf",
+    "typ": "forschung",
+    "kontext": "Staatlich gefördertes Institut in Singapur; wirbt für mehr Kontakt zu örtlichen Verwaltungen"
+   },
+   {
+    "n": 3,
+    "titel": "From War to Peace in Kayah (Karenni) State: A Land at the Crossroads in Myanmar",
+    "hrsg": "Transnational Institute, Amsterdam",
+    "datum": "2018-07",
+    "url": "https://www.tni.org/files/publication-downloads/tni-2018_karenni_eng_web_def.pdf",
+    "typ": "forschung",
+    "kontext": "Politisch linkes Forschungsinstitut mit langjährigen Kontakten zu ethnischen Gruppen"
+   },
+   {
+    "n": 4,
+    "titel": "Myanmar: Operational Data Portal",
+    "hrsg": "UNHCR",
+    "datum": "2026-12-07",
+    "url": "https://data.unhcr.org/en/country/mmr",
+    "typ": "un",
+    "kontext": "Laufende Schätzung der UN; Gebiete des Widerstands sind unsicher erfasst"
+   },
+   {
+    "n": 5,
+    "titel": "The 2014 Myanmar Population and Housing Census: The Union Report",
+    "hrsg": "Regierung von Myanmar, veröffentlicht bei der UN-Statistikabteilung",
+    "datum": "2015-05",
+    "url": "https://unstats.un.org/unsd/demographic/sources/census/wphc/Myanmar/MMR-2015-05.pdf",
+    "typ": "staat",
+    "kontext": "Amtliche Volkszählung aus der Zeit vor dem Putsch, mit Unterstützung der UN"
+   },
+   {
+    "n": 6,
+    "titel": "Myanmar junta attacks kill 30 children in Karenni State since January 2025, mostly in airstrikes",
+    "hrsg": "Kantarawaddy Times / Burma News International",
+    "datum": "2026-11-26",
+    "url": "https://www.bnionline.net/en/news/myanmar-junta-attacks-kill-30-children-karenni-state-january-2025-mostly-airstrikes",
+    "typ": "betroffene",
+    "kontext": "Karenni-Medium; Aussagen einer Mutter, von Schulpersonal und der Widerstandsverwaltung"
+   },
+   {
+    "n": 7,
+    "titel": "KnHRG calls for civilian protection on Human Rights Day",
+    "hrsg": "Kantarawaddy Times / Burma News International",
+    "datum": "2026-12-11",
+    "url": "https://www.bnionline.net/en/news/knhrg-calls-civilian-protection-human-rights-day",
+    "typ": "ngo",
+    "kontext": "Erklärung der Karenni Human Rights Group, die den Widerstand politisch unterstützt"
+   },
+   {
+    "n": 8,
+    "titel": "Myanmar: Humanitarian Update No. 52",
+    "hrsg": "UN-Nothilfebüro (OCHA)",
+    "datum": "2026-07-13",
+    "url": "https://myanmar.un.org/sites/default/files/2026-07/OCHA%20Myanmar%20-%20Humanitarian%20Update%20No.%2052_final.pdf",
+    "typ": "un",
+    "kontext": "Lagebericht der Hilfsorganisationen; beruht auf deren Meldungen und dient der Spendenwerbung"
+   },
+   {
+    "n": 9,
+    "titel": "Myanmar air raids kill at least 70 civilians, including children",
+    "hrsg": "Al Jazeera",
+    "datum": "2026-11-29",
+    "url": "https://www.aljazeera.com/news/2026/11/29/myanmar-air-raids-kill-at-least-70-civilians-including-children",
+    "typ": "medien",
+    "kontext": "Internationaler Sender aus Katar, mit Material von Nachrichtenagenturen"
+   },
+   {
+    "n": 10,
+    "titel": "Antwort der Bundesregierung: Lage in Myanmar nach den Scheinwahlen (Drucksache 21/9417)",
+    "hrsg": "Deutscher Bundestag",
+    "datum": "2026-11-25",
+    "url": "https://dserver.bundestag.de/btd/21/094/2109417.pdf",
+    "typ": "staat",
+    "kontext": "Antwort auf Fragen der Linken; die Regierung stellt ihr eigenes Handeln dar"
+   },
+   {
+    "n": 11,
+    "titel": "China deepens its foothold in post-coup Myanmar",
+    "hrsg": "East Asia Forum",
+    "datum": "2026-06-07",
+    "url": "https://eastasiaforum.org/2026/06/07/china-deepens-its-foothold-in-post-coup-myanmar/",
+    "typ": "forschung",
+    "kontext": "Fachzeitschrift der Australischen Nationaluniversität. Der Beitrag gibt die Einschätzung der Autoren wieder und nennt Chinas eigene Worte."
+   },
+   {
+    "n": 12,
+    "titel": "Oil, Arms, and Recognition: How Far Will Russia’s Partnership With Myanmar Go?",
+    "hrsg": "Carnegie Endowment for International Peace",
+    "datum": "2026-11-30",
+    "url": "https://carnegieendowment.org/russia-eurasia/politika/2026/11/russia-myanman-current-relationships",
+    "typ": "forschung",
+    "kontext": "Amerikanisches Forschungsinstitut mit einem eigenen Team zu Russland. Es sieht die russische Regierung kritisch."
+   },
+   {
+    "n": 13,
+    "titel": "Thailand Positions Itself as ‘Frontline State’ for Myanmar Peace Efforts",
+    "hrsg": "The Irrawaddy",
+    "datum": "2026-02-18",
+    "url": "https://irrawaddy.com/news/burma/thailand-positions-itself-as-frontline-state-for-myanmar-peace-efforts.html",
+    "typ": "medien",
+    "kontext": "Nachrichtenseite von Menschen aus Myanmar im Ausland. Sie steht der Militärregierung sehr kritisch gegenüber."
+   },
+   {
+    "n": 14,
+    "titel": "Who Benefits from Thai Foreign Minister’s Visit to Myanmar?",
+    "hrsg": "Human Rights Watch",
+    "datum": "2026-04-23",
+    "url": "https://www.hrw.org/news/2026/04/23/who-benefits-from-thai-foreign-ministers-visit-to-myanmar",
+    "typ": "ngo",
+    "kontext": "Internationale Organisation für Menschenrechte. Sie kritisiert Thailands neue Nähe zur Regierung von Myanmar."
+   },
+   {
+    "n": 15,
+    "titel": "Bericht der Bundesregierung über die deutsche humanitäre Hilfe im Ausland 2022 bis 2025 (Drucksache 21/6500)",
+    "hrsg": "Deutscher Bundestag",
+    "datum": "2026-06-10",
+    "url": "https://dserver.bundestag.de/btd/21/065/2106500.pdf",
+    "typ": "staat",
+    "kontext": "Die Bundesregierung beschreibt ihre eigene Hilfe. Es geht um Hilfe allgemein, nicht um diesen Ort."
+   },
+   {
+    "n": 16,
+    "titel": "World Report 2026: Myanmar",
+    "hrsg": "Human Rights Watch",
+    "datum": "2026-01-08",
+    "url": "https://www.hrw.org/world-report/2026/country-chapters/myanmar",
+    "typ": "ngo",
+    "kontext": "Jahresbericht einer Menschenrechtsorganisation über das Jahr 2025. Er wirft auch Rebellen Verbrechen vor."
+   }
+  ],
+  "opfer": null,
+  "narrative": [
+   {
+    "k": "armee",
+    "konflikt": {
+     "text": {
+      "$": "/text/verlauf/gruppen/0/will"
+     },
+     "q": [
+      9
+     ]
+    },
+    "ziele": null,
+    "gegner": {
+     "text": "Sie nennt die bewaffneten Gruppen Terroristen.",
+     "q": [
+      9
+     ]
+    },
+    "unterstuetzer": [
+     {
+      "wer": "China",
+      "konflikt": null,
+      "ziele": {
+       "text": "China sagt, es stehe fest zu Myanmars Unabhängigkeit und Sicherheit.",
+       "q": [
+        11
+       ]
+      },
+      "gegner": null
+     },
+     {
+      "wer": "Thailand",
+      "konflikt": null,
+      "ziele": {
+       "text": "Thailand sagt, das sei keine Anerkennung. Es wolle zum Frieden ermutigen.",
+       "q": [
+        13,
+        14
+       ]
+      },
+      "gegner": null
+     }
+    ]
+   },
+   {
+    "k": "widerstand",
+    "konflikt": {
+     "text": "Die Gruppen in Karenni sehen sich als Regierung auf Zeit.",
+     "q": [
+      2,
+      6
+     ]
+    },
+    "ziele": {
+     "text": "Sie verlangen, dass Angriffe auf Kinder und Schulen bestraft werden.",
+     "q": [
+      2,
+      6
+     ]
+    },
+    "gegner": null,
+    "unterstuetzer": []
+   }
+  ],
+  "befunde": [
+   {
+    "zu": "Armee und Regierung",
+    "text": "Human Rights Watch beschreibt viele Luftangriffe auf Wohnhäuser, Schulen und Kliniken in Myanmar. In Karenni traf es 2025 auch eine Vorschule. Dabei starben Kinder.",
+    "q": [
+     16,
+     6,
+     9
+    ]
+   },
+   {
+    "zu": "Bewaffnete Gruppen in Karenni",
+    "text": "Schulen, Kliniken und Räte gibt es. Das Geld ist knapp. Einen großen Teil der eigenen Einnahmen kostet der Kampf.",
+    "q": [
+     2
+    ]
+   },
+   {
+    "zu": "Familien in Karenni",
+    "text": "Eine örtliche Gruppe zählt viele getötete Kinder seit 2025. Die meisten starben bei Luftangriffen der Armee.",
+    "q": [
+     6
+    ]
+   }
+  ],
+  "stimmen": [
+   {
+    "wer": "Familien in Karenni",
+    "text": "Eine Mutter erzählt: Sie hat Angst vor Flugzeugen, wenn die Kinder zur Schule gehen. Ohne Schule lernen sie aber nicht lesen.",
+    "q": [
+     6
+    ]
+   }
+  ],
+  "eckdaten": {
+   "beginn": {
+    "text": "2021",
+    "hinweis": "Widerstand nach dem Putsch",
+    "q": [
+     2
+    ]
+   },
+   "rechte": [
+    {
+     "text": "Luftangriffe treffen Wohnhäuser, Schulen und Kliniken. 2025 traf es auch eine Vorschule, Kinder starben.",
+     "q": [
+      16
+     ]
+    }
+   ],
+   "zivil": {
+    "text": "rund 390",
+    "von": 385,
+    "bis": null,
+    "hinweis": "",
+    "q": [
+     "U"
+    ]
+   },
+   "soldaten": {
+    "text": "rund 190",
+    "von": 185,
+    "bis": null,
+    "hinweis": "",
+    "q": [
+     "U"
+    ]
+   },
+   "unklar": {
+    "text": "75",
+    "von": 75,
+    "bis": null,
+    "hinweis": "",
+    "q": [
+     "U"
+    ]
+   },
+   "gezaehlt": {
+    "ab": "Februar 2021",
+    "bis": "November 2026",
+    "gebiet": "Bundesstaat Kayah (Karenni)",
+    "gesamt": [
+     603,
+     2431
+    ]
+   },
+   "anmerkung": "Die Zahl der Kämpfer ist wahrscheinlich viel zu niedrig.",
+   "quellen": {
+    "U": {
+     "hrsg": "UCDP, Universität Uppsala",
+     "titel": "Georeferenced Event Dataset 26.1 und Monatsdaten bis November 2026 (CC BY 4.0), eigene Auswertung",
+     "datum": "2026-11",
+     "url": "https://ucdp.uu.se/downloads/",
+     "kontext": "Forschungsprogramm in Schweden, das seit Jahrzehnten Kriegstote zählt."
+    }
+   },
+   "stand": "2026-12-23"
+  },
+  "zuletzt": [
+   {
+    "d": "2026-11-28",
+    "ort": [
+     "Le Kyi Lone",
+     1463.5,
+     350.9
+    ],
+    "q": [
+     {
+      "h": "Al Jazeera",
+      "d": "2026-11-29",
+      "k": "Internationaler Sender aus Katar, mit Material von Nachrichtenagenturen",
+      "u": "https://www.aljazeera.com/news/2026/11/29/myanmar-air-raids-kill-at-least-70-civilians-including-children"
+     }
+    ],
+    "satz": "Ein Kampfjet trifft einen Ort für Hochzeitsfeiern im angrenzenden Shan-Staat. Örtliche Behörden zählen 21 Tote.",
+    "mehr": "Der Ort liegt nahe bei Lagern von Vertriebenen. In drei Tagen wurden im ganzen Land laut Berichten mehr als 70 Menschen bei Luftangriffen getötet.",
+    "offen": "Warum dort angegriffen wurde. Das Militär äußerte sich zunächst nicht. Unabhängig bestätigt sind die Zahlen nicht."
+   },
+   {
+    "d": "2026-12-20",
+    "ort": [
+     "Maw Chi",
+     1466.4,
+     358.9
+    ],
+    "q": [
+     {
+      "h": "Kantarawaddy Times / Burma News International",
+      "d": "2026-12-21",
+      "k": "Karenni-Medium, dem Widerstand nah; stützt sich auf Bewohner und Helfer vor Ort",
+      "u": "https://www.bnionline.net/en/news/junta-airstrike-maw-chi-area-kills-eight-civilians-including-five-children"
+     }
+    ],
+    "satz": "Ein Flugzeug des Militärs bombardiert ein Dorf bei Maw Chi. Bewohner melden acht Tote, darunter fünf Kinder.",
+    "mehr": "Viele Familien bauen dort Kardamom an. Vier weitere Menschen wurden verletzt.",
+    "offen": "Was das Ziel war. Eine Erklärung des Militärs und eine unabhängige Bestätigung fehlen."
+   }
+  ],
+  "alt": "Karenni (Kayah)",
+  "vl": "Myanmar",
+  "vo": "Karenni (Kayah)"
+ },
+ "karte": {
+  "id": "myanmar-karenni",
+  "name": {
+   "$": "/text/name"
+  },
+  "land": {
+   "$": "/text/land"
+  },
+  "region": {
+   "$": "/text/region"
+  },
+  "art": {
+   "$": "/text/art"
+  },
+  "art2": {
+   "$": "/text/art2"
+  },
+  "kurz": {
+   "$": "/text/kurz"
+  },
+  "stand_datum": {
+   "$": "/text/stand_datum"
+  },
+  "beginn_jahr": {
+   "$": "/text/beginn_jahr"
+  },
+  "x": 1466.4,
+  "y": 354.5,
+  "bekannt": false,
+  "krise": "krieg",
+  "karte": {
+   "wer": "Militär VS Gruppen der Karenni",
+   "seit": {
+    "$": "/text/eckdaten/beginn/text"
+   },
+   "warum": "Seit 1948 kämpfen Karenni für Selbstbestimmung. Nach dem Militärputsch von 2021 schlossen sich alte und neue Gruppen zusammen und gründeten eine eigene Regierung. Das Militär will das Gebiet zurück.",
+   "tote": "Belegt: rund 390 Zivilisten, rund 190 Kämpfer.",
+   "folgen": "Fast jeder zweite Mensch ist vertrieben. Schulen und Kliniken ziehen wegen Luftangriffen um."
+  },
+  "folgen": [
+   "hunger",
+   "flucht"
+  ],
+  "neu": "2026-12-21",
+  "sb": 41,
+  "nz": {
+   "d": "2026-12-20",
+   "k": "Luftangriff auf ein Dorf",
+   "o": "Myanmar, Karenni"
+  },
+  "alt": {
+   "$": "/text/alt"
+  },
+  "vl": {
+   "$": "/text/vl"
+  },
+  "vo": {
+   "$": "/text/vo"
+  }
+ },
+ "teilen": {
+  "id": "myanmar-karenni",
+  "name": {
+   "$": "/text/name"
+  },
+  "land": {
+   "$": "/text/land"
+  },
+  "stand": {
+   "$": "/text/stand_datum"
+  },
+  "x": 1466.4,
+  "y": 354.5,
+  "seit": {
+   "$": "/text/eckdaten/beginn/text"
+  },
+  "wer": {
+   "$": "/karte/karte/wer"
+  },
+  "warum": {
+   "$": "/karte/karte/warum"
+  },
+  "worum": {
+   "$": "/text/verlauf/worum"
+  },
+  "q": [
+   "Transnational Institute",
+   "ISEAS – Yusof Ishak Institute"
+  ],
+  "st": [
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/0/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/0/satz"
+    },
+    "q": [
+     "Transnational Institute"
+    ],
+    "f": null,
+    "p": []
+   },
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/1/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/1/satz"
+    },
+    "q": [
+     "Transnational Institute"
+    ],
+    "f": null,
+    "p": []
+   },
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/2/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/2/satz"
+    },
+    "q": [
+     "ISEAS – Yusof Ishak Institute"
+    ],
+    "f": {
+     "d": "myanmar-karenni/2/0",
+     "cap": "Karenni, Januar 2024: Marwi, Vizechef der Karenni-Truppe KNDF, in einem Interview.",
+     "von": "Myanmar Pressphoto Agency",
+     "liz": "CC BY 3.0",
+     "a": 1
+    },
+    "p": [
+     [
+      1465.1,
+      352.8
+     ],
+     [
+      1465.1,
+      353.5
+     ],
+     [
+      1465.1,
+      354.2
+     ],
+     [
+      1465.1,
+      355.6
+     ],
+     [
+      1465.8,
+      352.1
+     ],
+     [
+      1465.8,
+      352.8
+     ],
+     [
+      1465.8,
+      353.5
+     ],
+     [
+      1465.8,
+      355.6
+     ],
+     [
+      1466.5,
+      356.3
+     ],
+     [
+      1466.5,
+      357
+     ],
+     [
+      1467.9,
+      353.5
+     ],
+     [
+      1468.6,
+      358.4
+     ]
+    ]
+   },
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/3/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/3/satz"
+    },
+    "q": [
+     "ISEAS – Yusof Ishak Institute"
+    ],
+    "f": {
+     "d": "myanmar-karenni/3/0",
+     "cap": "Karenni, 16. Mai 2024: Kämpfer der KNPLF auf dem Weg in einen Einsatz.",
+     "von": "Voice of America Burmese",
+     "liz": "gemeinfrei",
+     "a": 0
+    },
+    "p": [
+     [
+      1465.1,
+      352.1
+     ],
+     [
+      1465.1,
+      353.5
+     ],
+     [
+      1465.1,
+      354.2
+     ],
+     [
+      1465.1,
+      355.6
+     ],
+     [
+      1465.8,
+      352.1
+     ],
+     [
+      1465.8,
+      352.8
+     ],
+     [
+      1465.8,
+      353.5
+     ],
+     [
+      1465.8,
+      354.2
+     ],
+     [
+      1466.5,
+      353.5
+     ],
+     [
+      1466.5,
+      354.2
+     ],
+     [
+      1466.5,
+      354.9
+     ],
+     [
+      1466.5,
+      356.3
+     ],
+     [
+      1466.5,
+      357
+     ],
+     [
+      1467.2,
+      355.6
+     ],
+     [
+      1467.2,
+      356.3
+     ],
+     [
+      1467.9,
+      353.5
+     ],
+     [
+      1467.9,
+      355.6
+     ],
+     [
+      1467.9,
+      359.1
+     ],
+     [
+      1468.6,
+      358.4
+     ],
+     [
+      1469.3,
+      356.3
+     ],
+     [
+      1469.3,
+      359.8
+     ]
+    ]
+   },
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/4/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/4/satz"
+    },
+    "q": [
+     "ISEAS – Yusof Ishak Institute"
+    ],
+    "f": {
+     "d": "myanmar-karenni/4/0",
+     "cap": "Karenni, 30. Mai 2024: Kämpfer der KNPLF auf einem Boot.",
+     "von": "Voice of America Burmese",
+     "liz": "gemeinfrei",
+     "a": 0
+    },
+    "p": [
+     [
+      1465.1,
+      352.1
+     ],
+     [
+      1465.1,
+      353.5
+     ],
+     [
+      1465.1,
+      355.6
+     ],
+     [
+      1466.5,
+      354.2
+     ],
+     [
+      1466.5,
+      359.1
+     ],
+     [
+      1467.2,
+      356.3
+     ],
+     [
+      1467.9,
+      355.6
+     ]
+    ]
+   },
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/5/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/5/satz"
+    },
+    "q": [
+     "Kantarawaddy Times / Burma News International",
+     "ISEAS – Yusof Ishak Institute",
+     "UN-Nothilfebüro"
+    ],
+    "f": null,
+    "p": [
+     [
+      1465.1,
+      352.8
+     ],
+     [
+      1465.1,
+      353.5
+     ],
+     [
+      1465.1,
+      354.2
+     ],
+     [
+      1465.1,
+      355.6
+     ],
+     [
+      1465.8,
+      352.1
+     ],
+     [
+      1466.5,
+      359.1
+     ],
+     [
+      1467.9,
+      355.6
+     ],
+     [
+      1469.3,
+      359.8
+     ]
+    ]
+   }
+  ],
+  "tote": [
+   {
+    "k": "Zivilisten",
+    "t": {
+     "$": "/text/eckdaten/zivil/text"
+    },
+    "h": ""
+   },
+   {
+    "k": "Soldaten und Kämpfer",
+    "t": {
+     "$": "/text/eckdaten/soldaten/text"
+    },
+    "h": ""
+   },
+   {
+    "k": "Nicht zuzuordnen",
+    "t": {
+     "$": "/text/eckdaten/unklar/text"
+    },
+    "h": ""
+   }
+  ],
+  "totq": [
+   "UCDP"
+  ],
+  "zeitraum": "Februar 2021 bis November 2026, Bundesstaat Kayah (Karenni)",
+  "anm": {
+   "$": "/text/eckdaten/anmerkung"
+  },
+  "totst": {
+   "$": "/text/eckdaten/stand"
+  },
+  "narr": [
+   {
+    "n": {
+     "$": "/text/verlauf/gruppen/0/name"
+    },
+    "t": {
+     "$": "/text/verlauf/gruppen/0/will"
+    },
+    "q": [
+     "Al Jazeera"
+    ]
+   },
+   {
+    "n": {
+     "$": "/text/verlauf/gruppen/1/name"
+    },
+    "t": {
+     "$": "/text/narrative/1/konflikt/text"
+    },
+    "q": [
+     "ISEAS – Yusof Ishak Institute",
+     "Kantarawaddy Times / Burma News International"
+    ]
+   }
+  ],
+  "n": [
+   [
+    "Loikaw",
+    1465.5,
+    352.5
+   ],
+   [
+    "Demoso",
+    1465.4,
+    353.4
+   ],
+   [
+    "Mobye",
+    1464.6,
+    352
+   ]
+  ],
+  "alt": {
+   "$": "/text/alt"
+  },
+  "vl": {
+   "$": "/text/vl"
+  },
+  "vo": {
+   "$": "/text/vo"
+  }
+ },
+ "suche": {
+  "g": [
+   "Armee und Regierung",
+   "Bewaffnete Gruppen in Karenni"
+  ],
+  "w": "Allgemein Anerkennung Angebote Austritt Bleiben Burma Demoso Flugzeug Flugzeugen Forschungsinstitut Frauen- Gegenregierung Hilfsgelder Hilfsvereine Hochzeit Hochzeitsfeiern ISEAS Irre Jugendverbände KNPP Kampfjet Kardamom Karen Karenni Karenni-Regierung Karten Kayah Kayin KnHRG Kontakt Landkreises Loikaw Malteser Menschenrechtsgruppe Militärputsch Polizisten Rechenschaft Regierungsgegner Räte Sammelunterkünfte Selbst Shan-Staat Shan-Staats Sicher Spender Straflosigkeit Verantwortlichen Vereinen Verwaltungsmitarbeiters Volkszählung Vorbild Vorschule Welthungerhilfe Widerstand Wohnhäuser Übergangsregierung"
+ }
+}

@@ -1,0 +1,2304 @@
+{
+ "id": "kaschmir",
+ "text": {
+  "id": "kaschmir",
+  "name": "Kaschmir",
+  "land": "Indien und Pakistan",
+  "region": "Zentral- und Südasien",
+  "lat": 34.9,
+  "lon": 75.8,
+  "alltag_land": "Indien",
+  "art": "krieg",
+  "art2": null,
+  "kurz": "Indien und Pakistan beanspruchen beide ganz Kaschmir und verwalten je einen Teil. Im pakistanischen Teil endete im Dezember 2026 ein Protest nach sechs Monaten.",
+  "beginn_jahr": 1947,
+  "dauer_worte": "So alt wie Indien und Pakistan selbst",
+  "reichweite": "grenzen",
+  "eckdaten": {
+   "beginn": {
+    "text": "1947",
+    "hinweis": "Indien und Pakistan beanspruchen das Gebiet",
+    "q": [
+     1
+    ]
+   },
+   "rechte": [
+    {
+     "text": "Im indischen Teil nahmen Sicherheitskräfte im Juli 2026 laut Outlook mehr als 2.500 junge Menschen mit und rissen Häuser von zwei gesuchten Männern ab.",
+     "q": [
+      5
+     ]
+    },
+    {
+     "text": "Im pakistanischen Teil wurden Mobilfunk und Internet abgeschaltet. Berichte über die Proteste waren verboten.",
+     "q": [
+      13
+     ]
+    }
+   ],
+   "zivil": {
+    "text": "rund 6.500",
+    "von": 6485,
+    "bis": null,
+    "hinweis": "",
+    "q": [
+     "U"
+    ]
+   },
+   "soldaten": {
+    "text": "rund 20.000",
+    "von": 20111,
+    "bis": null,
+    "hinweis": "",
+    "q": [
+     "U"
+    ]
+   },
+   "gezaehlt": {
+    "ab": "Januar 1989",
+    "bis": "November 2026",
+    "gebiet": "beide Teile Kaschmirs und Kämpfe zwischen Indien und Pakistan",
+    "gesamt": [
+     26914,
+     37054
+    ]
+   },
+   "mehr": [
+    7
+   ],
+   "anmerkung": "Die Datenbank beginnt 1989. Tote aus den Jahren 1947 bis 1988 fehlen. Bei den Protesten im pakistanischen Teil wurden seit Juni 2026 laut Bewohnern und Rechtsgruppen über 50 Menschen getötet, laut Aktionskomitee rund 100. Ein Teil der Zahlen steckt auch in der Zählung zum Ort „Indusbecken und Kaschmir“.",
+   "quellen": {
+    "U": {
+     "hrsg": "UCDP, Universität Uppsala",
+     "titel": "Georeferenced Event Dataset 26.1 und Monatsdaten bis November 2026 (CC BY 4.0), eigene Auswertung",
+     "datum": "2026-11",
+     "url": "https://ucdp.uu.se/downloads/",
+     "kontext": "Forschungsprogramm in Schweden, das seit Jahrzehnten Kriegstote zählt."
+    }
+   },
+   "stand": "2026-12-23"
+  },
+  "verlauf": {
+   "wo": "Kaschmir liegt im Himalaya zwischen Indien, Pakistan und China.",
+   "worum": "Indien und Pakistan wollen beide das ganze Gebiet. Viele Bewohner wollen selbst mehr entscheiden.",
+   "menschen": "Bewohner leben mit Kontrollen, Festnahmen und Angriffen. Bleiben Reisende aus, fehlt vielen das Einkommen.",
+   "bleibt": "Indien und Pakistan reden kaum miteinander. An der Grenze wurde Ende des Jahres wieder geschossen.",
+   "gruppen": [
+    {
+     "k": "komitee",
+     "typ": "menschen",
+     "name": "Aktionskomitee",
+     "wer": "Protestbewegung im pakistanischen Teil, gegründet 2023. Pakistan hat sie im Juni 2026 verboten.",
+     "will": "Es will zwölf Parlamentssitze für Flüchtlinge abschaffen.",
+     "q": [
+      7,
+      8
+     ],
+     "helfer": [],
+     "sagt": null,
+     "anders": null,
+     "recht": null
+    },
+    {
+     "k": "bewaffnete",
+     "typ": "bewaffnete",
+     "name": "Bewaffnete Gruppen",
+     "wer": "Mehrere Gruppen, die seit 1989 gegen indische Kräfte kämpfen. Indien sagt, Pakistan bewaffne sie.",
+     "will": null,
+     "q": [
+      1
+     ],
+     "helfer": [],
+     "sagt": null,
+     "anders": null,
+     "recht": null
+    },
+    {
+     "k": "indien",
+     "typ": "regierung",
+     "name": "Indien",
+     "wer": "Verwaltet den größeren Teil mit rund sieben Millionen Menschen.",
+     "will": "Es will, dass ganz Kaschmir zu Indien gehört.",
+     "q": [
+      2,
+      10
+     ],
+     "helfer": [],
+     "sagt": null,
+     "anders": null,
+     "recht": null
+    },
+    {
+     "k": "pakistan",
+     "typ": "regierung",
+     "name": "Pakistan",
+     "wer": "Verwaltet einen Teil im Westen und Norden.",
+     "will": "Es fordert, dass die Kaschmirer selbst über ihre Zugehörigkeit entscheiden.",
+     "q": [
+      1,
+      9
+     ],
+     "helfer": [],
+     "sagt": null,
+     "anders": null,
+     "recht": null
+    },
+    {
+     "k": "menschen",
+     "typ": "menschen",
+     "name": "Menschen in Kaschmir",
+     "wer": "Im indischen Teil sind fast sieben von zehn Bewohnern Muslime.",
+     "will": null,
+     "q": [
+      2
+     ],
+     "helfer": [],
+     "sagt": {
+      "text": "Ein junger Mann aus Ganderbal sagt: Für uns ist es ein offenes Gefängnis.",
+      "q": [
+       6
+      ]
+     },
+     "anders": null,
+     "recht": null
+    }
+   ],
+   "stationen": [
+    {
+     "jahr": "1947",
+     "satz": "Britisch-Indien wird geteilt. Beide neuen Staaten beanspruchen Kaschmir und führen Krieg.",
+     "warum": "Der Herrscher von Kaschmir schließt sich im Oktober Indien an.",
+     "q": [
+      1
+     ],
+     "lage": [
+      [
+       "indien",
+       "kampf",
+       "pakistan"
+      ]
+     ],
+     "nr": "0",
+     "beginn": {
+      "$": "/text/eckdaten/beginn/hinweis"
+     },
+     "text": "1947 wird Britisch-Indien geteilt. Kaschmir soll sich für Indien oder Pakistan entscheiden. Sein Herrscher wählt im Oktober Indien, und es kommt zum Krieg [1]."
+    },
+    {
+     "jahr": "1989",
+     "satz": "Im indischen Teil beginnt ein bewaffneter Aufstand.",
+     "warum": null,
+     "q": [
+      1
+     ],
+     "lage": [
+      [
+       "bewaffnete",
+       "kampf",
+       "indien"
+      ],
+      [
+       "indien",
+       "vorwurf",
+       "pakistan"
+      ]
+     ],
+     "nr": "1",
+     "text": "Seitdem verwaltet jeder Staat einen Teil. 1989 beginnt im indischen Teil ein bewaffneter Aufstand. Indien sagt, Pakistan bewaffne die Kämpfer. Pakistan spricht von moralischer und diplomatischer Hilfe [1]."
+    },
+    {
+     "jahr": "1999",
+     "satz": "Nach Kriegen 1965 und 1971 kämpfen beide Seiten 1999 bei Kargil.",
+     "warum": null,
+     "q": [
+      1
+     ],
+     "lage": [
+      [
+       "indien",
+       "kampf",
+       "pakistan"
+      ]
+     ],
+     "nr": "n0",
+     "text": "Nach Kriegen 1965 und 1971 kämpfen Indien und Pakistan 1999 bei Kargil. Eine Kontrolllinie trennt die beiden Teile [1]."
+    },
+    {
+     "jahr": "2000",
+     "satz": "In keinem Jahr seit 1989 sind hier mehr Tote durch Gewalt belegt: rund 3.300.",
+     "warum": null,
+     "q": [
+      "U"
+     ],
+     "lage": [],
+     "nr": "nu",
+     "text": "Auch der Aufstand geht weiter. 2000 ist das Jahr mit den meisten belegten Toten seit 1989: rund 3.300."
+    },
+    {
+     "jahr": "2019",
+     "satz": "Indien hebt den Sonderstatus seines Teils auf.",
+     "warum": null,
+     "q": [
+      1
+     ],
+     "lage": [
+      [
+       "indien",
+       "druck",
+       "menschen"
+      ]
+     ],
+     "nr": "2",
+     "text": "Im August 2019 hebt Indien den Sonderstatus seines Teils auf [1]."
+    },
+    {
+     "jahr": "2025",
+     "satz": "Bewaffnete töten 26 Menschen bei Pahalgam. Indien greift Ziele in Pakistan an.",
+     "warum": "Indien macht Pakistan verantwortlich. Pakistan weist das zurück.",
+     "q": [
+      1
+     ],
+     "lage": [
+      [
+       "bewaffnete",
+       "gewalt",
+       "menschen"
+      ],
+      [
+       "indien",
+       "kampf",
+       "pakistan"
+      ]
+     ],
+     "nr": "3",
+     "text": "Im April 2025 töten Bewaffnete bei Pahalgam 26 Menschen. Indien macht Pakistan verantwortlich, Pakistan weist das zurück. Am 7. Mai greift Indien Ziele in Pakistan und im pakistanischen Teil an [1]."
+    },
+    {
+     "jahr": "2026",
+     "satz": "Im pakistanischen Teil protestieren Menschen sechs Monate lang. Im Dezember endet der Protest.",
+     "warum": "Das Komitee und die Behörden treffen eine Absprache. Sie wurde nicht veröffentlicht.",
+     "q": [
+      8,
+      7
+     ],
+     "lage": [
+      [
+       "komitee",
+       "streit",
+       "pakistan"
+      ],
+      [
+       "pakistan",
+       "gewalt",
+       "menschen"
+      ]
+     ],
+     "nr": "4",
+     "text": "2026 protestieren im pakistanischen Teil Menschen sechs Monate lang. Die Regierung verbietet ihr Aktionskomitee. Mehr als 50 Menschen werden laut Bewohnern und Rechtsgruppen getötet [7]. Am 9. Dezember endet der Protest [8]."
+    }
+   ]
+  },
+  "entstehung": "Als Britisch-Indien 1947 geteilt wurde, sollte sich Kaschmir für Indien oder Pakistan entscheiden. Der Herrscher schloss sich im Oktober 1947 Indien an, es kam zum Krieg. Weitere Kriege folgten 1965 und 1971, 1999 kämpften beide Seiten bei Kargil. Seitdem trennt eine Kontrolllinie die Teile [1]. China kontrolliert das Gebiet Aksai Chin [2]. 1989 begann im indischen Teil ein bewaffneter Aufstand, Zehntausende Menschen wurden getötet. Indien wirft Pakistan vor, die Gruppen zu bewaffnen. Pakistan sagt, es leiste nur moralische und diplomatische Hilfe. Im August 2019 hob Indien den Sonderstatus seines Teils auf [1].",
+  "stand": "Im April 2025 töteten Bewaffnete im indischen Teil 26 Menschen. Am 7. Mai 2025 griff Indien Ziele in Pakistan und im pakistanischen Teil an [1]. Ende 2026 fielen wieder Schüsse an der Grenze, Handel und Luftraum sind geschlossen [3]. Im pakistanischen Teil verbot die Regierung im Juni 2026 das Aktionskomitee, seitdem wurden nach Angaben von Bewohnern und Rechtsgruppen mehr als 50 Menschen getötet [7]. Am 9. Dezember endete der Protest nach sechs Monaten. Die Leichen dreier Getöteter wurden zurückgegeben. Was sonst vereinbart wurde, ist nicht veröffentlicht [8].",
+  "ausblick": "Der Council on Foreign Relations sieht die Beziehungen beider Staaten auf einem Tiefpunkt [3]. Im pakistanischen Teil ist die Forderung nach Abschaffung von zwölf Parlamentssitzen für Flüchtlinge offen. Umar Nazir vom Aktionskomitee sagt, der Protest könne wieder beginnen [8].",
+  "umstritten": "Zu wem Kaschmir gehört, ist der Kern des Konflikts. Die Karte dieser Seite zeigt Grenzen aus einem freien Datensatz und legt nichts fest. Umstritten ist auch, wer bewaffnete Gruppen unterstützt: Indien beschuldigt Pakistan, Pakistan weist das zurück [1]. Bei den Protesten gehen die Zahlen der Getöteten auseinander, von über 50 bis rund 100 [7].",
+  "befunde": [
+   {
+    "text": "Der Regierungschef des indischen Teils, Omar Abdullah, sagte zu den Festnahmen und Abrissen, Bulldozer und Massenfestnahmen allein könnten Terrorismus nicht besiegen. Die Politikerin Mehbooba Mufti sprach von Kollektivstrafe.",
+    "q": [
+     5
+    ]
+   }
+  ],
+  "narrative": [
+   {
+    "k": "bewaffnete",
+    "konflikt": null,
+    "ziele": null,
+    "gegner": null,
+    "unterstuetzer": []
+   },
+   {
+    "k": "indien",
+    "konflikt": {
+     "text": "Indien nennt Kaschmir einen festen und unveräußerlichen Teil des Landes. Die Gewalt dort sei Terrorismus aus Pakistan.",
+     "q": [
+      10,
+      11
+     ]
+    },
+    "ziele": {
+     "text": "Indien kündigt an, fortgesetzter Terrorismus durch Pakistan werde Folgen haben. Freundschaft und Terrorismus passten nicht zusammen.",
+     "q": [
+      10,
+      11
+     ]
+    },
+    "gegner": {
+     "text": "Außenminister Jaishankar sprach von einem Serientäter des Terrorismus. Zum pakistanischen Teil sagt Indien, es verurteile die Gräueltaten dort.",
+     "q": [
+      11,
+      7
+     ]
+    },
+    "unterstuetzer": []
+   },
+   {
+    "k": "pakistan",
+    "konflikt": {
+     "text": "Premierminister Sharif nennt Kaschmir die Halsschlagader Pakistans. Die Kaschmirer hätten ein unveräußerliches Recht auf Selbstbestimmung.",
+     "q": [
+      9
+     ]
+    },
+    "ziele": {
+     "text": "Er fordert eine gerechte und faire Lösung für Kaschmir.",
+     "q": [
+      9
+     ]
+    },
+    "gegner": {
+     "text": "Pakistan wirft Indien vor, hinter einem Minenangriff in Belutschistan zu stehen.",
+     "q": [
+      3
+     ]
+    },
+    "unterstuetzer": [
+     {
+      "wer": "China",
+      "konflikt": {
+       "text": "China nennt Kaschmir in einer gemeinsamen Erklärung mit Pakistan einen Streit, der aus der Geschichte übrig sei.",
+       "q": [
+        12
+       ]
+      },
+      "ziele": {
+       "text": "Er solle friedlich nach der Charta der Vereinten Nationen gelöst werden.",
+       "q": [
+        12
+       ]
+      },
+      "gegner": {
+       "text": "China lehnt einseitige Schritte ab. Indien weist die Erklärung zurück.",
+       "q": [
+        12
+       ]
+      }
+     }
+    ]
+   }
+  ],
+  "blickwinkel": [
+   {
+    "wer": "Rameez Ahmad, 40, Taxifahrer im indischen Teil",
+    "sicht": "Er lebt vom Tourismus. Nach dem Angriff von Pahalgam fürchtete er um sein Einkommen.",
+    "q": [
+     6
+    ]
+   },
+   {
+    "wer": "Amir Ahmad, 26, aus Ganderbal, Name geändert",
+    "sicht": "Er beschreibt das Leben in Kaschmir als offenes Gefängnis.",
+    "q": [
+     6
+    ]
+   },
+   {
+    "wer": "Umar Nazir, Aktionskomitee im pakistanischen Teil",
+    "sicht": "Er sagt, der Protest sei beendet, könne aber wieder beginnen.",
+    "q": [
+     8
+    ]
+   }
+  ],
+  "groesse": [
+   {
+    "worte": "Im indischen Teil leben mehrere Millionen Menschen, die meisten sind Muslime.",
+    "beleg": {
+     "zahl": "rund 7 Millionen Einwohner",
+     "bezug": "indisch verwalteter Teil",
+     "stand": "2025-04-23",
+     "q": [
+      2
+     ]
+    }
+   },
+   {
+    "worte": "Ein halbes Jahr lang wurde im pakistanischen Teil protestiert.",
+    "beleg": {
+     "zahl": "sechs Monate, Ende am 9. Dezember",
+     "bezug": "Protest des Aktionskomitees",
+     "stand": "2026-12-15",
+     "q": [
+      8
+     ]
+    }
+   }
+  ],
+  "warum": {
+   "text": "Pakistan verlangt seit August 2026 eine Genehmigung für Reporter ausländischer Medien, die außerhalb von drei Großstädten arbeiten. Berichte über die Proteste im pakistanischen Teil waren verboten, Mobilfunk und Internet wurden abgeschaltet. Zwei Journalisten waren nach ihrer Festnahme zunächst verschwunden [13]. Für den indischen Teil stammen die Zahlen zu Getöteten meist von Sicherheitskreisen [4]. Über Kaschmir wird vor allem berichtet, wenn Indien und Pakistan aufeinander schießen. Der Alltag dazwischen kommt seltener vor.",
+   "gruende": [
+    "zugang",
+    "anlass"
+   ],
+   "art": "einschätzung"
+  },
+  "stand_datum": "2026-12-23",
+  "deutschland": null,
+  "deutsch_lesen": [],
+  "quellen": [
+   {
+    "n": 1,
+    "titel": "Kashmir, the Himalayan region at the heart of India-Pakistan enmity",
+    "hrsg": "Reuters über Malay Mail",
+    "datum": "2025-05-08",
+    "url": "https://www.malaymail.com/news/world/2025/05/08/kashmir-the-himalayan-region-at-the-heart-of-india-pakistan-enmity/175860",
+    "typ": "medien",
+    "kontext": "Agenturüberblick zur Geschichte des Konflikts."
+   },
+   {
+    "n": 2,
+    "titel": "Kashmir: A disputed region in focus after deadly militant attack",
+    "hrsg": "Reuters über bdnews24",
+    "datum": "2025-04-23",
+    "url": "https://bdnews24.com/neighbours/2b3c3b364982",
+    "typ": "medien",
+    "kontext": "Agenturüberblick, Zahlen zur Bevölkerung."
+   },
+   {
+    "n": 3,
+    "titel": "Conflict Between India and Pakistan",
+    "hrsg": "Council on Foreign Relations",
+    "datum": "2026-12-10",
+    "url": "https://www.cfr.org/interactive/global-conflict-tracker/conflict/conflict-between-india-and-pakistan",
+    "typ": "forschung",
+    "kontext": "US-Denkfabrik, laufend aktualisierte Übersicht."
+   },
+   {
+    "n": 4,
+    "titel": "Jammu and Kashmir Reported This Shocking Data of LOC Infiltration in 2026",
+    "hrsg": "Indian Masterminds",
+    "datum": "2026-11-03",
+    "url": "https://indianmasterminds.com/news/defence/jk-terror-violence-loc-infiltration-2026-247765/",
+    "typ": "medien",
+    "kontext": "Indisches Medium, Zahlen von Sicherheitskreisen und der Datenbank SATP."
+   },
+   {
+    "n": 5,
+    "titel": "Kashmir Crackdown Explained: Over 2,500 Youths Picked Up, Two Terrorists’ Homes Demolished",
+    "hrsg": "Outlook India",
+    "datum": "2026-07-23",
+    "url": "https://www.outlookindia.com/national/kashmir-crackdown-explained-over-2500-youths-picked-up-two-terrorists-homes-demolished",
+    "typ": "medien",
+    "kontext": "Indisches Nachrichtenmagazin."
+   },
+   {
+    "n": 6,
+    "titel": "‘Everyone lives in fear’: Voices of Kashmir after deadly Pahalgam attack",
+    "hrsg": "Al Jazeera",
+    "datum": "2025-05-02",
+    "url": "https://www.aljazeera.com/features/2025/5/2/everyone-lives-in-fear-voices-of-kashmir-after-deadly-pahalgam-attack",
+    "typ": "medien",
+    "kontext": "Sender aus Katar, Gespräche mit Bewohnern."
+   },
+   {
+    "n": 7,
+    "titel": "India weighs in on Pakistan-administered Kashmir protest movement",
+    "hrsg": "bne IntelliNews",
+    "datum": "2026-12-02",
+    "url": "https://www.intellinews.com/india-weighs-in-on-pakistan-administered-kashmir-protest-movement-490195/",
+    "typ": "medien",
+    "kontext": "Wirtschaftsnachrichtendienst, zitiert beide Regierungen."
+   },
+   {
+    "n": 8,
+    "titel": "Pakistani Kashmir protest ends, but apparent calm masks lingering tensions",
+    "hrsg": "Al Jazeera",
+    "datum": "2026-12-15",
+    "url": "https://www.aljazeera.com/news-analysis/2026/12/15/pakistani-kashmir-protest-ends-but-apparent-calm-masks-lingering-tensions",
+    "typ": "medien",
+    "kontext": "Analyse nach dem Ende der Proteste."
+   },
+   {
+    "n": 9,
+    "titel": "‘Arteries of global economy’: PM Shehbaz addresses United Nations General Assembly",
+    "hrsg": "Geo News",
+    "datum": "2026-09-25",
+    "url": "https://www.geo.tv/latest/683705-pm-shehbaz-addresses-united-nations-general-assembly",
+    "typ": "medien",
+    "kontext": "Pakistanischer Sender. Genutzt für Worte des Premierministers."
+   },
+   {
+    "n": 10,
+    "titel": "India Tells Pakistan at UN: ‘Terrorism by Pakistan Will Have Consequences’ After Sharif Raises Kashmir",
+    "hrsg": "Press of Asia",
+    "datum": "2026-09-27",
+    "url": "https://pressofasia.com/india-right-of-reply-pakistan-unga-sharif-kashmir-2026/",
+    "typ": "medien",
+    "kontext": "Genutzt für Indiens Antwort vor den Vereinten Nationen."
+   },
+   {
+    "n": 11,
+    "titel": "Jaishankar calls Pakistan ‘serial practitioner of terrorism’ at UN",
+    "hrsg": "Daily Sun",
+    "datum": "2026-09-27",
+    "url": "https://www.daily-sun.com/world/900102/jaishankar-calls-pakistan-serial-practitioner-of-terrorism-at-un",
+    "typ": "medien",
+    "kontext": "Zeitung aus Bangladesch. Genutzt für Worte des indischen Außenministers."
+   },
+   {
+    "n": 12,
+    "titel": "China, Pakistan rake up Kashmir in joint statement after Sharif visit",
+    "hrsg": "ThePrint",
+    "datum": "2026-05-26",
+    "url": "https://theprint.in/diplomacy/china-pakistan-rake-up-kashmir-in-joint-statement-after-sharif-visit-term-it-left-over-from-history/2941984/",
+    "typ": "medien",
+    "kontext": "Indisches Onlinemedium, gibt die gemeinsame Erklärung wieder."
+   },
+   {
+    "n": 13,
+    "titel": "Pakistan introduces sweeping rules to restrict foreign media amid Kashmir unrest",
+    "hrsg": "Committee to Protect Journalists",
+    "datum": "2026-08-06",
+    "url": "https://cpj.org/2026/08/pakistan-introduces-sweeping-rules-to-restrict-foreign-media-amid-kashmir-unrest/",
+    "typ": "ngo",
+    "kontext": "Organisation zum Schutz von Journalisten aus New York."
+   }
+  ],
+  "stimmen": [],
+  "echo": [],
+  "zuletzt": [
+   {
+    "d": "2026-12-09",
+    "ort": [
+     "Rawalakot",
+     1320.1,
+     252.7
+    ],
+    "q": [
+     {
+      "h": "Al Jazeera",
+      "d": "2026-12-15",
+      "k": "Analyse nach dem Ende der Proteste.",
+      "u": "https://www.aljazeera.com/news-analysis/2026/12/15/pakistani-kashmir-protest-ends-but-apparent-calm-masks-lingering-tensions"
+     },
+     {
+      "h": "bne IntelliNews",
+      "d": "2026-12-02",
+      "k": "Wirtschaftsnachrichtendienst, zitiert beide Regierungen.",
+      "u": "https://www.intellinews.com/india-weighs-in-on-pakistan-administered-kashmir-protest-movement-490195/"
+     }
+    ],
+    "st": 5,
+    "satz": "Im pakistanischen Teil endet der Protest nach sechs Monaten.",
+    "mehr": "Die Leichen dreier Getöteter werden zurückgegeben. Seit Juni wurden laut Bewohnern und Rechtsgruppen mehr als 50 Menschen getötet.",
+    "offen": "Was sonst vereinbart wurde, ist nicht veröffentlicht. Das Aktionskomitee sagt, der Protest könne wieder beginnen."
+   }
+  ],
+  "vl": "Kaschmir",
+  "vo": "zwischen Indien und Pakistan"
+ },
+ "karte": {
+  "id": "kaschmir",
+  "x": 1328.7,
+  "y": 245.7,
+  "name": {
+   "$": "/text/name"
+  },
+  "land": {
+   "$": "/text/land"
+  },
+  "region": {
+   "$": "/text/region"
+  },
+  "art": {
+   "$": "/text/art"
+  },
+  "art2": null,
+  "kurz": {
+   "$": "/text/kurz"
+  },
+  "stand_datum": {
+   "$": "/text/stand_datum"
+  },
+  "beginn_jahr": {
+   "$": "/text/beginn_jahr"
+  },
+  "bekannt": false,
+  "krise": "krieg",
+  "karte": {
+   "wer": "Indien VS Pakistan;;Pakistan VS Aktionskomitee",
+   "seit": {
+    "$": "/text/eckdaten/beginn/text"
+   },
+   "warum": "1947 beanspruchten Indien und Pakistan beide das ganze Gebiet, jeder verwaltet einen Teil. Seit 1989 kämpfen Bewaffnete gegen Indien. Im pakistanischen Teil protestierten Menschen 2026 sechs Monate lang.",
+   "tote": "Belegt: rund 6.500 Zivilisten, rund 20.000 Kämpfer, gezählt ab 1989.",
+   "folgen": "Handel und Luftraum zwischen beiden Staaten sind geschlossen."
+  },
+  "folgen": [],
+  "neu": "2026-12-15",
+  "sb": 75,
+  "nz": {
+   "d": "2026-12-09",
+   "k": "Protest endet nach sechs Monaten",
+   "o": "Kaschmir"
+  },
+  "vl": {
+   "$": "/text/vl"
+  },
+  "vo": {
+   "$": "/text/vo"
+  }
+ },
+ "teilen": {
+  "id": "kaschmir",
+  "name": {
+   "$": "/text/name"
+  },
+  "land": {
+   "$": "/text/land"
+  },
+  "stand": {
+   "$": "/text/stand_datum"
+  },
+  "x": 1328.7,
+  "y": 245.7,
+  "seit": {
+   "$": "/text/eckdaten/beginn/text"
+  },
+  "wer": {
+   "$": "/karte/karte/wer"
+  },
+  "warum": {
+   "$": "/karte/karte/warum"
+  },
+  "worum": {
+   "$": "/text/verlauf/worum"
+  },
+  "q": [
+   "Reuters über Malay Mail",
+   "Reuters über bdnews24"
+  ],
+  "st": [
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/0/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/0/satz"
+    },
+    "q": [
+     "Reuters über Malay Mail"
+    ],
+    "f": {
+     "d": "kaschmir/0/0",
+     "cap": "Srinagar, Dezember 1947: Indische Soldaten landen auf dem Flugfeld.",
+     "von": "Government of India",
+     "liz": "gemeinfrei",
+     "a": 0
+    },
+    "p": []
+   },
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/1/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/1/satz"
+    },
+    "q": [
+     "Reuters über Malay Mail"
+    ],
+    "f": null,
+    "p": [
+     [
+      1325.1,
+      251.3
+     ],
+     [
+      1327.2,
+      252.7
+     ],
+     [
+      1327.2,
+      261.1
+     ],
+     [
+      1327.2,
+      261.8
+     ],
+     [
+      1334.9,
+      252.7
+     ]
+    ]
+   },
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/2/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/2/satz"
+    },
+    "q": [
+     "Reuters über Malay Mail"
+    ],
+    "f": null,
+    "p": [
+     [
+      1319.5,
+      247.8
+     ],
+     [
+      1319.5,
+      249.2
+     ],
+     [
+      1320.2,
+      247.8
+     ],
+     [
+      1320.2,
+      248.5
+     ],
+     [
+      1320.2,
+      250.6
+     ],
+     [
+      1320.9,
+      248.5
+     ],
+     [
+      1320.9,
+      249.2
+     ],
+     [
+      1320.9,
+      249.9
+     ],
+     [
+      1320.9,
+      252.7
+     ],
+     [
+      1321.6,
+      245.7
+     ],
+     [
+      1321.6,
+      247.8
+     ],
+     [
+      1321.6,
+      248.5
+     ],
+     [
+      1321.6,
+      249.2
+     ],
+     [
+      1321.6,
+      249.9
+     ],
+     [
+      1321.6,
+      251.3
+     ],
+     [
+      1321.6,
+      253.4
+     ],
+     [
+      1322.3,
+      248.5
+     ],
+     [
+      1322.3,
+      249.2
+     ],
+     [
+      1322.3,
+      249.9
+     ],
+     [
+      1322.3,
+      250.6
+     ],
+     [
+      1322.3,
+      254.1
+     ],
+     [
+      1322.3,
+      255.5
+     ],
+     [
+      1323,
+      249.9
+     ],
+     [
+      1323,
+      250.6
+     ],
+     [
+      1323,
+      252.7
+     ],
+     [
+      1323,
+      253.4
+     ],
+     [
+      1323,
+      254.1
+     ],
+     [
+      1323,
+      254.8
+     ],
+     [
+      1323,
+      259
+     ],
+     [
+      1323.7,
+      249.2
+     ],
+     [
+      1323.7,
+      249.9
+     ],
+     [
+      1323.7,
+      250.6
+     ],
+     [
+      1323.7,
+      251.3
+     ],
+     [
+      1323.7,
+      254.1
+     ],
+     [
+      1323.7,
+      255.5
+     ],
+     [
+      1323.7,
+      256.9
+     ],
+     [
+      1323.7,
+      257.6
+     ],
+     [
+      1323.7,
+      258.3
+     ],
+     [
+      1324.4,
+      249.9
+     ],
+     [
+      1324.4,
+      250.6
+     ],
+     [
+      1324.4,
+      251.3
+     ],
+     [
+      1324.4,
+      252
+     ],
+     [
+      1324.4,
+      252.7
+     ],
+     [
+      1324.4,
+      255.5
+     ],
+     [
+      1324.4,
+      256.2
+     ],
+     [
+      1324.4,
+      256.9
+     ],
+     [
+      1324.4,
+      257.6
+     ],
+     [
+      1324.4,
+      258.3
+     ],
+     [
+      1325.1,
+      247.1
+     ],
+     [
+      1325.1,
+      250.6
+     ],
+     [
+      1325.1,
+      251.3
+     ],
+     [
+      1325.1,
+      252.7
+     ],
+     [
+      1325.1,
+      256.2
+     ],
+     [
+      1325.1,
+      257.6
+     ],
+     [
+      1325.1,
+      259.7
+     ],
+     [
+      1325.8,
+      251.3
+     ],
+     [
+      1325.8,
+      252.7
+     ],
+     [
+      1325.8,
+      253.4
+     ],
+     [
+      1326.5,
+      256.2
+     ],
+     [
+      1326.5,
+      261.8
+     ],
+     [
+      1327.2,
+      252
+     ],
+     [
+      1327.2,
+      252.7
+     ],
+     [
+      1327.2,
+      253.4
+     ],
+     [
+      1327.2,
+      254.1
+     ],
+     [
+      1327.2,
+      255.5
+     ],
+     [
+      1327.2,
+      256.2
+     ],
+     [
+      1327.2,
+      260.4
+     ],
+     [
+      1327.2,
+      261.1
+     ],
+     [
+      1327.2,
+      261.8
+     ],
+     [
+      1327.9,
+      248.5
+     ],
+     [
+      1327.9,
+      251.3
+     ],
+     [
+      1327.9,
+      253.4
+     ],
+     [
+      1327.9,
+      254.1
+     ],
+     [
+      1327.9,
+      254.8
+     ],
+     [
+      1327.9,
+      255.5
+     ],
+     [
+      1327.9,
+      256.2
+     ],
+     [
+      1328.6,
+      248.5
+     ],
+     [
+      1328.6,
+      249.2
+     ],
+     [
+      1328.6,
+      254.8
+     ],
+     [
+      1328.6,
+      258.3
+     ],
+     [
+      1328.6,
+      261.8
+     ],
+     [
+      1329.3,
+      248.5
+     ],
+     [
+      1329.3,
+      261.8
+     ],
+     [
+      1330,
+      248.5
+     ],
+     [
+      1330,
+      254.8
+     ],
+     [
+      1330,
+      257.6
+     ],
+     [
+      1330,
+      258.3
+     ],
+     [
+      1330.7,
+      257.6
+     ],
+     [
+      1331.4,
+      258.3
+     ],
+     [
+      1332.1,
+      247.1
+     ],
+     [
+      1332.1,
+      250.6
+     ],
+     [
+      1332.1,
+      258.3
+     ],
+     [
+      1332.8,
+      246.4
+     ],
+     [
+      1332.8,
+      247.1
+     ],
+     [
+      1332.8,
+      247.8
+     ],
+     [
+      1332.8,
+      257.6
+     ],
+     [
+      1333.5,
+      247.1
+     ],
+     [
+      1333.5,
+      256.2
+     ],
+     [
+      1334.9,
+      247.1
+     ],
+     [
+      1334.9,
+      252.7
+     ],
+     [
+      1335.6,
+      244.3
+     ],
+     [
+      1341.2,
+      252
+     ]
+    ]
+   },
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/3/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/3/satz"
+    },
+    "q": [
+     "UCDP"
+    ],
+    "f": null,
+    "p": [
+     [
+      1318.8,
+      249.2
+     ],
+     [
+      1319.5,
+      247.1
+     ],
+     [
+      1319.5,
+      247.8
+     ],
+     [
+      1319.5,
+      248.5
+     ],
+     [
+      1319.5,
+      249.2
+     ],
+     [
+      1320.2,
+      247.8
+     ],
+     [
+      1320.2,
+      248.5
+     ],
+     [
+      1320.2,
+      249.2
+     ],
+     [
+      1320.2,
+      249.9
+     ],
+     [
+      1320.2,
+      250.6
+     ],
+     [
+      1320.2,
+      251.3
+     ],
+     [
+      1320.2,
+      252.7
+     ],
+     [
+      1320.9,
+      247.1
+     ],
+     [
+      1320.9,
+      247.8
+     ],
+     [
+      1320.9,
+      248.5
+     ],
+     [
+      1320.9,
+      249.2
+     ],
+     [
+      1320.9,
+      249.9
+     ],
+     [
+      1320.9,
+      250.6
+     ],
+     [
+      1320.9,
+      251.3
+     ],
+     [
+      1320.9,
+      252
+     ],
+     [
+      1321.6,
+      245.7
+     ],
+     [
+      1321.6,
+      247.1
+     ],
+     [
+      1321.6,
+      247.8
+     ],
+     [
+      1321.6,
+      248.5
+     ],
+     [
+      1321.6,
+      249.2
+     ],
+     [
+      1321.6,
+      249.9
+     ],
+     [
+      1321.6,
+      250.6
+     ],
+     [
+      1321.6,
+      251.3
+     ],
+     [
+      1321.6,
+      253.4
+     ],
+     [
+      1321.6,
+      254.1
+     ],
+     [
+      1321.6,
+      254.8
+     ],
+     [
+      1322.3,
+      248.5
+     ],
+     [
+      1322.3,
+      249.2
+     ],
+     [
+      1322.3,
+      249.9
+     ],
+     [
+      1322.3,
+      250.6
+     ],
+     [
+      1322.3,
+      251.3
+     ],
+     [
+      1322.3,
+      252
+     ],
+     [
+      1322.3,
+      252.7
+     ],
+     [
+      1322.3,
+      253.4
+     ],
+     [
+      1322.3,
+      254.1
+     ],
+     [
+      1322.3,
+      254.8
+     ],
+     [
+      1322.3,
+      255.5
+     ],
+     [
+      1322.3,
+      256.2
+     ],
+     [
+      1323,
+      247.1
+     ],
+     [
+      1323,
+      248.5
+     ],
+     [
+      1323,
+      249.2
+     ],
+     [
+      1323,
+      249.9
+     ],
+     [
+      1323,
+      250.6
+     ],
+     [
+      1323,
+      251.3
+     ],
+     [
+      1323,
+      252
+     ],
+     [
+      1323,
+      252.7
+     ],
+     [
+      1323,
+      253.4
+     ],
+     [
+      1323,
+      254.1
+     ],
+     [
+      1323,
+      254.8
+     ],
+     [
+      1323,
+      255.5
+     ],
+     [
+      1323,
+      257.6
+     ],
+     [
+      1323,
+      259
+     ],
+     [
+      1323.7,
+      247.1
+     ],
+     [
+      1323.7,
+      247.8
+     ],
+     [
+      1323.7,
+      248.5
+     ],
+     [
+      1323.7,
+      249.2
+     ],
+     [
+      1323.7,
+      249.9
+     ],
+     [
+      1323.7,
+      250.6
+     ],
+     [
+      1323.7,
+      251.3
+     ],
+     [
+      1323.7,
+      252
+     ],
+     [
+      1323.7,
+      254.1
+     ],
+     [
+      1323.7,
+      254.8
+     ],
+     [
+      1323.7,
+      255.5
+     ],
+     [
+      1323.7,
+      256.2
+     ],
+     [
+      1323.7,
+      256.9
+     ],
+     [
+      1323.7,
+      257.6
+     ],
+     [
+      1323.7,
+      258.3
+     ],
+     [
+      1324.4,
+      249.2
+     ],
+     [
+      1324.4,
+      249.9
+     ],
+     [
+      1324.4,
+      250.6
+     ],
+     [
+      1324.4,
+      251.3
+     ],
+     [
+      1324.4,
+      252
+     ],
+     [
+      1324.4,
+      252.7
+     ],
+     [
+      1324.4,
+      254.8
+     ],
+     [
+      1324.4,
+      255.5
+     ],
+     [
+      1324.4,
+      256.2
+     ],
+     [
+      1324.4,
+      256.9
+     ],
+     [
+      1324.4,
+      257.6
+     ],
+     [
+      1324.4,
+      258.3
+     ],
+     [
+      1325.1,
+      247.1
+     ],
+     [
+      1325.1,
+      247.8
+     ],
+     [
+      1325.1,
+      249.9
+     ],
+     [
+      1325.1,
+      250.6
+     ],
+     [
+      1325.1,
+      251.3
+     ],
+     [
+      1325.1,
+      252
+     ],
+     [
+      1325.1,
+      252.7
+     ],
+     [
+      1325.1,
+      253.4
+     ],
+     [
+      1325.1,
+      255.5
+     ],
+     [
+      1325.1,
+      256.2
+     ],
+     [
+      1325.1,
+      257.6
+     ],
+     [
+      1325.1,
+      258.3
+     ],
+     [
+      1325.1,
+      259.7
+     ],
+     [
+      1325.8,
+      252
+     ],
+     [
+      1325.8,
+      252.7
+     ],
+     [
+      1325.8,
+      253.4
+     ],
+     [
+      1325.8,
+      254.1
+     ],
+     [
+      1325.8,
+      256.2
+     ],
+     [
+      1325.8,
+      256.9
+     ],
+     [
+      1326.5,
+      252
+     ],
+     [
+      1326.5,
+      252.7
+     ],
+     [
+      1326.5,
+      253.4
+     ],
+     [
+      1326.5,
+      254.1
+     ],
+     [
+      1326.5,
+      256.2
+     ],
+     [
+      1326.5,
+      256.9
+     ],
+     [
+      1326.5,
+      257.6
+     ],
+     [
+      1326.5,
+      258.3
+     ],
+     [
+      1326.5,
+      259
+     ],
+     [
+      1326.5,
+      259.7
+     ],
+     [
+      1326.5,
+      261.1
+     ],
+     [
+      1326.5,
+      261.8
+     ],
+     [
+      1326.5,
+      293.3
+     ],
+     [
+      1327.2,
+      250.6
+     ],
+     [
+      1327.2,
+      252
+     ],
+     [
+      1327.2,
+      252.7
+     ],
+     [
+      1327.2,
+      253.4
+     ]
+    ]
+   },
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/4/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/4/satz"
+    },
+    "q": [
+     "Reuters über Malay Mail"
+    ],
+    "f": null,
+    "p": [
+     [
+      1319.5,
+      247.8
+     ],
+     [
+      1319.5,
+      249.2
+     ],
+     [
+      1320.2,
+      247.1
+     ],
+     [
+      1320.2,
+      250.6
+     ],
+     [
+      1320.2,
+      251.3
+     ],
+     [
+      1320.2,
+      252.7
+     ],
+     [
+      1320.9,
+      249.9
+     ],
+     [
+      1320.9,
+      251.3
+     ],
+     [
+      1320.9,
+      252
+     ],
+     [
+      1320.9,
+      255.5
+     ],
+     [
+      1321.6,
+      247.1
+     ],
+     [
+      1321.6,
+      249.2
+     ],
+     [
+      1321.6,
+      249.9
+     ],
+     [
+      1321.6,
+      251.3
+     ],
+     [
+      1321.6,
+      252
+     ],
+     [
+      1321.6,
+      253.4
+     ],
+     [
+      1321.6,
+      254.1
+     ],
+     [
+      1321.6,
+      255.5
+     ],
+     [
+      1322.3,
+      249.2
+     ],
+     [
+      1322.3,
+      249.9
+     ],
+     [
+      1322.3,
+      250.6
+     ],
+     [
+      1322.3,
+      252
+     ],
+     [
+      1322.3,
+      255.5
+     ],
+     [
+      1322.3,
+      256.2
+     ],
+     [
+      1323,
+      249.2
+     ],
+     [
+      1323,
+      249.9
+     ],
+     [
+      1323,
+      251.3
+     ],
+     [
+      1323,
+      256.2
+     ],
+     [
+      1323.7,
+      247.8
+     ],
+     [
+      1323.7,
+      249.9
+     ],
+     [
+      1323.7,
+      256.9
+     ],
+     [
+      1323.7,
+      258.3
+     ],
+     [
+      1323.7,
+      259
+     ],
+     [
+      1324.4,
+      248.5
+     ],
+     [
+      1325.1,
+      249.2
+     ],
+     [
+      1325.1,
+      251.3
+     ],
+     [
+      1325.1,
+      252
+     ],
+     [
+      1325.1,
+      252.7
+     ],
+     [
+      1325.1,
+      253.4
+     ],
+     [
+      1325.1,
+      258.3
+     ],
+     [
+      1325.1,
+      259.7
+     ],
+     [
+      1325.8,
+      251.3
+     ],
+     [
+      1325.8,
+      252
+     ],
+     [
+      1325.8,
+      252.7
+     ],
+     [
+      1325.8,
+      253.4
+     ],
+     [
+      1325.8,
+      254.1
+     ],
+     [
+      1325.8,
+      254.8
+     ],
+     [
+      1326.5,
+      249.9
+     ],
+     [
+      1326.5,
+      252
+     ],
+     [
+      1326.5,
+      252.7
+     ],
+     [
+      1326.5,
+      253.4
+     ],
+     [
+      1326.5,
+      254.1
+     ],
+     [
+      1326.5,
+      259.7
+     ],
+     [
+      1327.2,
+      252
+     ],
+     [
+      1327.2,
+      252.7
+     ],
+     [
+      1327.2,
+      253.4
+     ],
+     [
+      1327.2,
+      254.1
+     ],
+     [
+      1327.2,
+      259.7
+     ],
+     [
+      1327.2,
+      261.1
+     ],
+     [
+      1327.2,
+      261.8
+     ],
+     [
+      1327.9,
+      254.1
+     ],
+     [
+      1327.9,
+      254.8
+     ],
+     [
+      1327.9,
+      261.8
+     ],
+     [
+      1327.9,
+      262.5
+     ],
+     [
+      1328.6,
+      254.8
+     ],
+     [
+      1329.3,
+      257.6
+     ],
+     [
+      1329.3,
+      262.5
+     ],
+     [
+      1330.7,
+      256.2
+     ]
+    ]
+   },
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/5/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/5/satz"
+    },
+    "q": [
+     "Reuters über Malay Mail"
+    ],
+    "f": null,
+    "p": [
+     [
+      1306.9,
+      279.3
+     ],
+     [
+      1307.6,
+      316.4
+     ],
+     [
+      1316,
+      283.5
+     ],
+     [
+      1317.4,
+      249.2
+     ],
+     [
+      1318.1,
+      249.2
+     ],
+     [
+      1319.5,
+      247.1
+     ],
+     [
+      1320.2,
+      251.3
+     ],
+     [
+      1320.2,
+      252
+     ],
+     [
+      1320.2,
+      252.7
+     ],
+     [
+      1320.9,
+      249.2
+     ],
+     [
+      1320.9,
+      251.3
+     ],
+     [
+      1321.6,
+      247.1
+     ],
+     [
+      1321.6,
+      249.2
+     ],
+     [
+      1321.6,
+      253.4
+     ],
+     [
+      1321.6,
+      254.1
+     ],
+     [
+      1322.3,
+      249.2
+     ],
+     [
+      1323,
+      249.9
+     ],
+     [
+      1323,
+      254.8
+     ],
+     [
+      1323,
+      256.2
+     ],
+     [
+      1323.7,
+      247.8
+     ],
+     [
+      1323.7,
+      249.9
+     ],
+     [
+      1323.7,
+      256.2
+     ],
+     [
+      1325.1,
+      253.4
+     ],
+     [
+      1325.1,
+      257.6
+     ],
+     [
+      1325.8,
+      250.6
+     ],
+     [
+      1325.8,
+      254.8
+     ],
+     [
+      1325.8,
+      266.7
+     ],
+     [
+      1326.5,
+      252
+     ],
+     [
+      1326.5,
+      254.1
+     ],
+     [
+      1326.5,
+      259.7
+     ],
+     [
+      1326.5,
+      261.1
+     ],
+     [
+      1327.2,
+      254.1
+     ],
+     [
+      1327.2,
+      261.8
+     ],
+     [
+      1327.9,
+      252
+     ],
+     [
+      1327.9,
+      262.5
+     ],
+     [
+      1328.6,
+      259
+     ],
+     [
+      1328.6,
+      266
+     ],
+     [
+      1328.6,
+      272.3
+     ],
+     [
+      1330,
+      255.5
+     ],
+     [
+      1330,
+      260.4
+     ],
+     [
+      1330.7,
+      259.7
+     ],
+     [
+      1330.7,
+      261.8
+     ],
+     [
+      1330.7,
+      263.9
+     ],
+     [
+      1331.4,
+      261.1
+     ],
+     [
+      1331.4,
+      263.2
+     ],
+     [
+      1332.8,
+      278.6
+     ],
+     [
+      1346.1,
+      289.1
+     ]
+    ]
+   },
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/6/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/6/satz"
+    },
+    "q": [
+     "Al Jazeera",
+     "bne IntelliNews"
+    ],
+    "f": null,
+    "p": [
+     [
+      1315.3,
+      240.8
+     ],
+     [
+      1319.5,
+      242.2
+     ],
+     [
+      1319.5,
+      247.1
+     ],
+     [
+      1322.3,
+      254.8
+     ],
+     [
+      1324.4,
+      249.9
+     ],
+     [
+      1324.4,
+      252
+     ],
+     [
+      1325.8,
+      254.1
+     ],
+     [
+      1327.2,
+      254.1
+     ],
+     [
+      1329.3,
+      261.8
+     ],
+     [
+      1329.3,
+      270.2
+     ],
+     [
+      1330,
+      255.5
+     ],
+     [
+      1330,
+      260.4
+     ],
+     [
+      1330.7,
+      259.7
+     ],
+     [
+      1330.7,
+      264.6
+     ],
+     [
+      1330.7,
+      265.3
+     ],
+     [
+      1331.4,
+      261.1
+     ],
+     [
+      1332.1,
+      254.8
+     ]
+    ]
+   }
+  ],
+  "tote": [
+   {
+    "k": "Zivilisten",
+    "t": {
+     "$": "/text/eckdaten/zivil/text"
+    },
+    "h": ""
+   },
+   {
+    "k": "Soldaten und Kämpfer",
+    "t": {
+     "$": "/text/eckdaten/soldaten/text"
+    },
+    "h": ""
+   }
+  ],
+  "totq": [
+   "UCDP",
+   "bne IntelliNews"
+  ],
+  "zeitraum": "Januar 1989 bis November 2026, beide Teile Kaschmirs und Kämpfe zwischen Indien und Pakistan",
+  "anm": {
+   "$": "/text/eckdaten/anmerkung"
+  },
+  "totst": {
+   "$": "/text/eckdaten/stand"
+  },
+  "narr": [
+   {
+    "n": "Indien",
+    "t": {
+     "$": "/text/narrative/1/konflikt/text"
+    },
+    "q": [
+     "Press of Asia",
+     "Daily Sun"
+    ]
+   },
+   {
+    "n": "Pakistan",
+    "t": {
+     "$": "/text/narrative/2/konflikt/text"
+    },
+    "q": [
+     "Geo News"
+    ]
+   }
+  ],
+  "n": [
+   [
+    "Srinagar",
+    1325,
+    251.2
+   ],
+   [
+    "Pahalgam",
+    1327.1,
+    251.7
+   ],
+   [
+    "Rawalakot",
+    1320.1,
+    252.7
+   ]
+  ],
+  "vl": {
+   "$": "/text/vl"
+  },
+  "vo": {
+   "$": "/text/vo"
+  }
+ },
+ "suche": {
+  "g": [
+   "Bewaffnete Gruppen",
+   "Indien",
+   "Pakistan"
+  ],
+  "w": "Abdullah Abrissen Abschaffung Ahmad Aksai Aktionskomitee Aktionskomitees Amir Belutschistan Beziehungen Bleiben Britisch-Indien Britisch-Indiens Bulldozer Chin Council Datenbank Datensatz Flüchtlinge Foreign Freundschaft Ganderbal Geschichte Getöteter Großstädten Gräueltaten Halsschlagader Herrscher Himalaya Jaishankar Kargil Kaschmir Kaschmirer Kern Kollektivstrafe Kontrollen Kontrolllinie Kriegen Leichen Luftraum Massenfestnahmen Mehbooba Minenangriff Mobilfunk Mufti Männern Nazir Omar Outlook Pahalgam Parlamentssitze Parlamentssitzen Politikerin Premierminister Protestbewegung Quelle Rameez Rechtsgruppen Reisende Relations SATP Serientäter Sharif Sicherheitskreise Sicherheitskreisen Sonderstatus Taxifahrer Teils Teilung Tiefpunkt Tourismus Umar Verwaltet Weitere Zugehörigkeit"
+ }
+}

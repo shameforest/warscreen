@@ -1,0 +1,1006 @@
+{
+ "id": "nicaragua",
+ "text": {
+  "id": "nicaragua",
+  "name": "Nicaragua",
+  "land": "Nicaragua / Costa Rica",
+  "region": "Lateinamerika und Karibik",
+  "lat": 12.6,
+  "lon": -85.2,
+  "alltag_land": "Nicaragua",
+  "art": "herrschaft",
+  "art2": "zuflucht",
+  "kurz": "In Nicaragua hat das Präsidentenpaar Opposition, Presse und Vereine ausgeschaltet. Viele flohen nach Costa Rica und warten dort lange auf Asyl.",
+  "beginn_jahr": 2018,
+  "dauer_worte": "Ein Kind, das zu Beginn geboren wurde, geht heute in die Grundschule",
+  "reichweite": "grenzen",
+  "verlauf": {
+   "wo": "Nicaragua liegt in Mittelamerika, zwischen Honduras und Costa Rica.",
+   "worum": "Ein Präsidentenpaar hat seine Gegner ausgeschaltet, und viele Menschen fliehen.",
+   "menschen": "Viele Vereine und Medien wurden geschlossen. Geflohene warten im Nachbarland lange auf einen Asyltermin.",
+   "bleibt": "Der Präsident will keine Wahlen mehr. Kritiker verloren sogar ihre Staatsbürgerschaft.",
+   "gruppen": [
+    {
+     "k": "paar",
+     "typ": "regierung",
+     "name": "Präsidentenpaar",
+     "wer": "Daniel Ortega regiert seit 2007. Seine Frau Rosario Murillo regiert mit.",
+     "will": "Es nennt die Proteste von 2018 einen versuchten Umsturz.",
+     "q": [
+      3,
+      9
+     ],
+     "helfer": [
+      {
+       "wer": "Russland",
+       "womit": "Es bildet Kräfte aus und tauscht Informationen aus. 2025 unterschrieben beide ein Abkommen für ihre Armeen.",
+       "grund": "Beide Regierungen sagen: Es ist ein Rahmen für Zusammenarbeit, kein Stützpunkt.",
+       "eigen": "Fachleute sagen: Es zeigt so günstig seinen Einfluss nahe den Vereinigten Staaten.",
+       "q": [
+        12,
+        13
+       ],
+       "kurz": "Russland",
+       "ab": 2011
+      },
+      {
+       "wer": "China",
+       "womit": "Fachleute nennen es den neuen Geldgeber der Regierung. Eine Bank der Region zieht sich gerade zurück.",
+       "grund": null,
+       "eigen": null,
+       "q": [
+        13
+       ],
+       "kurz": "China",
+       "ab": 2026
+      }
+     ],
+     "anders": {
+      "text": "Die Regierung will mit fremder Hilfe an der Macht bleiben. Russland geht es laut Fachleuten vor allem um ein Zeichen an die Vereinigten Staaten.",
+      "q": [
+       12
+      ]
+     }
+    },
+    {
+     "k": "gegner",
+     "typ": "menschen",
+     "name": "Gegner der Regierung",
+     "wer": "Kritiker, Parteien, Vereine und Medien in Nicaragua.",
+     "will": null,
+     "q": [
+      3,
+      4
+     ],
+     "helfer": [
+      {
+       "wer": "Europäische Union",
+       "womit": "Sie bestraft Verantwortliche und verlangt Gespräche mit der Opposition.",
+       "grund": "Die EU sagt: Sie unterstützt den Wunsch der Menschen nach Demokratie.",
+       "eigen": null,
+       "q": [
+        9
+       ],
+       "kurz": "Europäische Union",
+       "ab": 2019
+      },
+      {
+       "wer": "Vereinigte Staaten (USA)",
+       "womit": "Sie verhängen Strafen gegen führende Leute der Regierung.",
+       "grund": null,
+       "eigen": "Fachleute sagen: Sie achten auch auf Russlands und Chinas Einfluss im Land.",
+       "q": [
+        3,
+        13
+       ],
+       "kurz": "USA",
+       "ab": 2025
+      }
+     ],
+     "anders": {
+      "text": "Die Vereinigten Staaten strafen die Regierung. Zugleich beendeten sie 2025 einen Schutz für Menschen aus Nicaragua und schoben viele ab.",
+      "q": [
+       3
+      ]
+     }
+    },
+    {
+     "k": "exil",
+     "typ": "menschen",
+     "name": "Geflohene in Costa Rica",
+     "wer": "Menschen aus Nicaragua, die im Nachbarland Schutz suchen.",
+     "will": "Einer erzählt, Unbekannte seien ihm gefolgt.",
+     "q": [
+      1,
+      7,
+      8
+     ],
+     "helfer": [
+      {
+       "wer": "Costa Rica",
+       "womit": "Seit 2018 suchten dort sehr viele Schutz. Die Verfahren dauern oft lange.",
+       "grund": null,
+       "eigen": null,
+       "q": [
+        1,
+        7
+       ],
+       "kurz": null
+      },
+      {
+       "wer": "Vereinte Nationen",
+       "womit": "Ihr Flüchtlingswerk hilft bei der Krankenversicherung und bei den Anträgen. Die Versicherung endet Ende 2026.",
+       "grund": "Das ist Auftrag der Vereinten Nationen: Ihre Charta verlangt, Frieden zu sichern und bei Not zusammenzuarbeiten.",
+       "eigen": null,
+       "q": [
+        7,
+        14
+       ],
+       "kurz": "Vereinte Nationen",
+       "ab": 2026
+      }
+     ],
+     "anders": null
+    },
+    {
+     "k": "costarica",
+     "typ": "ausland",
+     "name": "Costa Rica",
+     "wer": "Das Nachbarland im Süden. Es nimmt Geflohene auf, entscheidet aber langsam.",
+     "will": null,
+     "q": [
+      7
+     ],
+     "helfer": [
+      {
+       "wer": "Vereinte Nationen und eine Bank",
+       "womit": "Sie bezahlen einen großen Teil der Leute, die Anträge auf Schutz bearbeiten.",
+       "grund": null,
+       "eigen": null,
+       "q": [
+        7
+       ],
+       "kurz": "Vereinte Nationen",
+       "ab": 2026
+      }
+     ],
+     "anders": {
+      "text": "Human Rights Watch verlangt besseren Schutz für Geflohene. Das heutige Programm zwingt manche, unterzutauchen und ihre Arbeit aufzugeben.",
+      "q": [
+       1
+      ]
+     }
+    }
+   ],
+   "stationen": [
+    {
+     "jahr": "2007",
+     "satz": "Daniel Ortega wird Präsident. Er regiert bis heute.",
+     "warum": null,
+     "q": [
+      3
+     ],
+     "lage": [
+      [
+       "paar",
+       "streit",
+       "gegner"
+      ]
+     ],
+     "nr": "n0",
+     "text": "Daniel Ortega wird 2007 Präsident von Nicaragua. Er regiert bis heute [3]."
+    },
+    {
+     "jahr": "2018",
+     "satz": "Viele Menschen protestieren gegen den Präsidenten. Sicherheitskräfte beenden die Proteste mit Gewalt.",
+     "warum": null,
+     "q": [
+      2,
+      3,
+      1
+     ],
+     "lage": [
+      [
+       "paar",
+       "gewalt",
+       "gegner"
+      ],
+      [
+       "costarica",
+       "hilfe",
+       "exil"
+      ]
+     ],
+     "nr": "0",
+     "beginn": {
+      "$": "/text/eckdaten/beginn/hinweis"
+     },
+     "text": "2018 gehen viele Menschen gegen ihn auf die Straße. Sicherheitskräfte beenden die Proteste mit Gewalt. Seitdem fliehen Menschen, sehr viele nach Costa Rica [1][2][3]."
+    },
+    {
+     "jahr": "2021",
+     "satz": "Im Nachbarland werden Geflohene mit Waffen angegriffen. Wer dahintersteckt, ist ungeklärt.",
+     "warum": null,
+     "q": [
+      1
+     ],
+     "lage": [],
+     "nr": "1",
+     "text": "Auch dort sind sie nicht immer sicher: Ab 2021 werden Geflohene in Costa Rica mit Waffen angegriffen. Wer dahintersteckt, ist ungeklärt [1]."
+    },
+    {
+     "jahr": "2025",
+     "satz": "Die Frau des Präsidenten wird laut Verfassung zweite Präsidentin.",
+     "warum": null,
+     "q": [
+      3
+     ],
+     "lage": [
+      [
+       "paar",
+       "druck",
+       "gegner"
+      ]
+     ],
+     "nr": "2",
+     "text": "In Nicaragua lässt die Regierung Tausende Vereine und Dutzende Medien schließen. 2025 kommt Ortegas Ehefrau Rosario Murillo als Ko-Präsidentin in die Verfassung [3]."
+    },
+    {
+     "jahr": "September 2026",
+     "satz": "Das Parlament beschließt in erster Lesung, Oppositionsparteien von Wahlen auszuschließen.",
+     "warum": null,
+     "q": [
+      6
+     ],
+     "lage": [
+      [
+       "paar",
+       "druck",
+       "gegner"
+      ]
+     ],
+     "nr": "n1",
+     "text": "Im September 2026 beschließt das Parlament in erster Lesung, Oppositionsparteien von Wahlen auszuschließen [6]."
+    },
+    {
+     "jahr": "2026",
+     "satz": "Der Präsident erklärt, es werde keine Wahlen mehr geben.",
+     "warum": "Er will nicht, dass seine Gegner an die Macht kommen. Das Parlament will sie von Wahlen ausschließen.",
+     "q": [
+      6
+     ],
+     "lage": [
+      [
+       "paar",
+       "druck",
+       "gegner"
+      ]
+     ],
+     "nr": "3",
+     "text": "Der Präsident geht noch weiter und erklärt, es werde keine Wahlen mehr geben. Er will nicht, dass seine Gegner an die Macht kommen [6]."
+    },
+    {
+     "jahr": "2026",
+     "satz": "Der Präsident ist seit Wochen nicht zu sehen. Die Regierung schweigt dazu.",
+     "warum": null,
+     "q": [
+      2,
+      5,
+      7
+     ],
+     "lage": [
+      [
+       "paar",
+       "druck",
+       "gegner"
+      ],
+      [
+       "costarica",
+       "hilfe",
+       "exil"
+      ]
+     ],
+     "nr": "4",
+     "text": "Am Jahresende ist der Präsident seit Wochen nicht zu sehen. Die Regierung schweigt dazu [2][5][7]."
+    }
+   ]
+  },
+  "entstehung": "Daniel Ortega regiert Nicaragua seit 2007 [3]. 2018 gingen viele Menschen gegen ihn auf die Straße. Die Regierung schlug die Proteste nieder [2]. Seitdem fliehen Menschen, sehr viele ins Nachbarland Costa Rica [1][7]. In Nicaragua ließ die Regierung Tausende Vereine und Dutzende Medien schließen [3]. Hunderten Kritikern nahm sie die Staatsangehörigkeit [4]. Seit Januar 2025 steht Ortegas Ehefrau Rosario Murillo als Ko-Präsidentin in der Verfassung [3]. UN-Fachleute schreiben, Unterdrückung und Korruption seien dort zur Regierungsmethode geworden. Sie werfen der Regierung vor, auch Geflohene im Ausland zu überwachen. Die Taten seit 2018 seien dem Anschein nach Verbrechen gegen die Menschlichkeit [4]. Aus mehreren UN-Organisationen ist Nicaragua ausgetreten, auch aus dem Flüchtlingshilfswerk [3].",
+  "stand": "Am 17. Dezember 2026 sagte die Regierung eine Feier der Polizei für den nächsten Tag ohne Begründung ab. Präsident Daniel Ortega, 81 Jahre alt, wurde seit dem 9. November nicht mehr öffentlich gesehen [2][5]. Exilmedien berichten, er liege im Militärkrankenhaus. Die Regierung schweigt dazu, unabhängig bestätigt ist es nicht [2]. Im Dezember nahm sie der Armee die Aufsicht über die Schifffahrt und einem pensionierten Oberst drei Posten im Flughafenwesen [5]. Anfang September hatte das Parlament in erster Lesung beschlossen, Oppositionsparteien von Wahlen auszuschließen und die Amtszeit auf sieben Jahre zu verlängern [6]. In Costa Rica sind Geflohene nicht sicher. Human Rights Watch berichtete am 15. Dezember von mindestens sechs bewaffneten Angriffen auf Exilierte seit 2021. Angeklagt wurde bisher kein Auftraggeber [1].",
+  "stand_datum": "2026-12-17",
+  "ausblick": "Ab dem 18. Januar 2027 soll das Parlament zum zweiten Mal über die neue Verfassungsregel abstimmen [6]. Stirbt Ortega, führt Murillo das Amt laut Verfassung zu Ende [5]. In Costa Rica endet am 31. Dezember 2026 eine Vereinbarung, mit der das UN-Flüchtlingshilfswerk Schutzsuchende krankenversichert [7]. Besserung würde man daran erkennen, dass politische Gefangene freikommen, Ausgebürgerte zurückkehren dürfen und Costa Rica schneller entscheidet. Schlechter wird es, wenn weitere Exilierte angegriffen werden und aus Costa Rica weiterfliehen müssen.",
+  "umstritten": "Ortegas Zustand ist unbestätigt. Exilmedien nennen mal ein Militärkrankenhaus, mal sein Zuhause als Ort der Behandlung [2][5]. Wie die Zahl der Ausgereisten zustande kam, ist nicht erklärt [10]. Wer die Angriffe in Costa Rica bestellte, ist ungeklärt. Im Fall Roberto Samcam ruht diese Ermittlung [1].",
+  "blickwinkel": [
+   {
+    "wer": "Henry Briceño, Oppositioneller im Exil",
+    "sicht": "Die Polizei setzte ihn und seine Familie Ende 2024 an der Grenze zu Costa Rica ab. Dort bekam er Asyl. Als ihm Unbekannte folgten und ein anderer Exilierter erschossen wurde, floh er mit Frau und Kindern weiter nach Europa. Das Land nennt er aus Angst nicht.",
+    "q": [
+     8
+    ]
+   },
+   {
+    "wer": "Regierung Ortega und Murillo",
+    "sicht": "Ortega erklärte im Juli 2026, es werde keine Wahlen mehr geben, damit die Opposition nicht an die Macht komme. Die Proteste von 2018 nennt die Regierung einen von den USA unterstützten Putschversuch. EU-Sanktionen wies sie früher als Zwangsmaßnahmen zurück.",
+    "q": [
+     6,
+     9
+    ]
+   },
+   {
+    "wer": "Asidehu, Hilfsorganisation in Costa Rica",
+    "sicht": "Wer Asyl beantragen will, wartet laut Asidehu bis zu zweieinhalb Jahre auf den ersten Termin. Mehr als 64.000 solche Termine sind schon vergeben, der letzte liegt im April 2029. Die meisten Befragten berichteten auch von Hürden bei der Arbeit.",
+    "q": [
+     7
+    ]
+   }
+  ],
+  "groesse": [
+   {
+    "worte": "Nach Zählung einer Exilorganisation hat etwa jeder achte Mensch das Land innerhalb von sieben Jahren verlassen.",
+    "beleg": {
+     "zahl": "mindestens 838.363 Menschen, von April 2018 bis Dezember 2024",
+     "bezug": "Angabe des Colectivo Nicaragua Nunca Más, laut Organisation fast 13 % der Bevölkerung. Nicht nur politisch Verfolgte; die Zählweise wird im Bericht nicht erklärt.",
+     "stand": "2024-12",
+     "q": [
+      10
+     ]
+    }
+   },
+   {
+    "worte": "Gut die Hälfte aller Asylanträge, die seit Beginn der Krise in Costa Rica gestellt wurden, ist bis heute nicht entschieden. Die meisten Anträge kommen von Menschen aus Nicaragua.",
+    "beleg": {
+     "zahl": "182.072 von 339.916 Anträgen, das sind 53,56 %",
+     "bezug": "Anträge aller Nationalitäten seit Januar 2018, Daten der Ausländerbehörde Costa Ricas. Rund 85 % der förmlich gestellten Anträge kommen von Menschen aus Nicaragua.",
+     "stand": "2026-10-31",
+     "q": [
+      7
+     ]
+    }
+   },
+   {
+    "worte": "Von fünf aktiven Vereinen und Organisationen in Nicaragua hat die Regierung etwa vier geschlossen.",
+    "beleg": {
+     "zahl": "mehr als 5.500 Organisationen, etwa 80 %",
+     "bezug": "Anteil an den zuvor aktiven Organisationen, geschlossen seit 2018, nach Angaben von Human Rights Watch",
+     "stand": "2025",
+     "q": [
+      3
+     ]
+    }
+   }
+  ],
+  "warum": {
+   "text": "Aus Nicaragua selbst kommen kaum unabhängige Berichte. Seit 2018 durfte kein internationales Beobachtungsgremium mehr ins Land. Mindestens 58 Medien wurden geschlossen, fast 300 Journalistinnen und Journalisten gingen ins Exil [3]. Die Flucht führt meist nach Costa Rica und nicht nach Europa. In deutschen Asyldebatten spielt sie deshalb kaum eine Rolle. In deutschen Medien trat Nicaragua 2026 auch als Kläger auf: Es wirft Deutschland vor dem Internationalen Gerichtshof Beihilfe zu einem möglichen Völkermord in Gaza vor [11]. Die Lage im Land steht dabei am Rand. Über die Geflohenen berichtete im Dezember der Evangelische Pressedienst.",
+   "gruende": [
+    "zugang",
+    "interesse",
+    "ueberlagerung"
+   ],
+   "art": "einschätzung"
+  },
+  "deutschland": {
+   "text": "Die EU hat ihre Sanktionen bis Oktober 2027 verlängert. Sie treffen 21 Personen, darunter Murillo und drei ihrer Kinder, sowie drei Einrichtungen [9]. Vor dem Internationalen Gerichtshof klagt Nicaragua gegen Deutschland wegen Waffen für Israel. Deutschland hält die Klage für unzulässig [11]."
+  },
+  "deutsch_lesen": [
+   {
+    "medium": "evangelisch.de / epd",
+    "titel": "Menschenrechtler: Exil-Nicaraguaner in Costa Rica besser schützen",
+    "datum": "2026-12-15",
+    "url": "https://www.evangelisch.de/inhalte/261991/15-12-2026/menschenrechtler-exil-nicaraguaner-costa-rica-besser-schuetzen"
+   }
+  ],
+  "echo": {
+   "bundestag": {
+    "n": 2,
+    "titel": "„Nicaragua“"
+   },
+   "wiki": {
+    "n": null,
+    "text": "Einen eigenen Artikel zu diesem Konflikt haben wir in der deutschen Wikipedia nicht gefunden."
+   }
+  },
+  "quellen": [
+   {
+    "n": 1,
+    "titel": "Costa Rica: Nicaraguans Left Unprotected",
+    "hrsg": "Human Rights Watch",
+    "datum": "2026-12-15",
+    "url": "https://www.hrw.org/news/2026/12/15/costa-rica-nicaraguans-left-unprotected",
+    "typ": "ngo",
+    "kontext": "Eigene Recherche einer internationalen Menschenrechtsorganisation, mit Forderungen an Costa Rica"
+   },
+   {
+    "n": 2,
+    "titel": "Silencio en Nicaragua sobre Daniel Ortega: la salud del líder sandinista está bajo reserva",
+    "hrsg": "AFP / Animal Político (Mexiko)",
+    "datum": "2026-12-13",
+    "url": "https://grupoanimal.mx/internacional/silencio-nicaragua-daniel-ortega-salud-lider-sandinista-reserva",
+    "typ": "medien",
+    "kontext": "Agenturbericht; sagt offen, dass die Angaben der Exilmedien nicht überprüfbar waren"
+   },
+   {
+    "n": 3,
+    "titel": "World Report 2026: Nicaragua",
+    "hrsg": "Human Rights Watch",
+    "datum": "2026-01",
+    "url": "https://www.hrw.org/world-report/2026/country-chapters/nicaragua",
+    "typ": "ngo",
+    "kontext": "Jahresbericht; stützt sich auf Exilorganisationen und UN-Daten, weil Zugang zum Land fehlt"
+   },
+   {
+    "n": 4,
+    "titel": "Nicaragua: Rights experts uncover State corruption fuelling repression, spying on exiles",
+    "hrsg": "UN News",
+    "datum": "2026-03-10",
+    "url": "https://news.un.org/en/story/2026/03/1167108",
+    "typ": "un",
+    "kontext": "Nachrichtendienst der UN über eine vom Menschenrechtsrat eingesetzte Gruppe ohne Zugang zum Land"
+   },
+   {
+    "n": 5,
+    "titel": "El régimen de Nicaragua le quita poder al Ejército en medio de la incertidumbre por la salud del dictador Daniel Ortega",
+    "hrsg": "Infobae, veröffentlicht von Diario Neuquino",
+    "datum": "2026-12-19",
+    "url": "https://diarioneuquino.com.ar/el-regimen-de-nicaragua-le-quita-poder-al-ejercito-en-medio-de-la-incertidumbre-por-la-salud-del-dictador-daniel-ortega/",
+    "typ": "medien",
+    "kontext": "Argentinisches Portal, klar regierungskritisch; wertet Gesetzestexte und Exilmedien aus"
+   },
+   {
+    "n": 6,
+    "titel": "Nicaragua aprueba reforma y excluye a opositores de comicios",
+    "hrsg": "Deutsche Welle, veröffentlicht von Teletica",
+    "datum": "2026-09-02",
+    "url": "https://www.teletica.com/deutsche-welle/nicaragua-aprueba-reforma-y-excluye-a-opositores-de-comicios_416526",
+    "typ": "medien",
+    "kontext": "Deutscher Auslandssender mit Agenturmaterial; gibt den Parlamentsbeschluss und Ortegas Rede wieder"
+   },
+   {
+    "n": 7,
+    "titel": "Solicitantes de refugio enfrentan esperas de hasta 30 meses para formalizar su trámite",
+    "hrsg": "Delfino.cr (Costa Rica)",
+    "datum": "2026-11-30",
+    "url": "https://delfino.cr/2026/11/solicitantes-de-refugio-enfrentan-esperas-de-hasta-30-meses-para-formalizar-su-tramite-senala-informe-de-ong",
+    "typ": "medien",
+    "kontext": "Costa-ricanisches Medium über einen Bericht von Asidehu; Zahlen von der Ausländerbehörde"
+   },
+   {
+    "n": 8,
+    "titel": "The hunted: Nicaraguan exiles try to outrun long arm of Ortega",
+    "hrsg": "Reuters, veröffentlicht von Yahoo News",
+    "datum": "2025-10-17",
+    "url": "https://www.yahoo.com/news/articles/hunted-nicaraguan-exiles-try-outrun-100232305.html",
+    "typ": "medien",
+    "kontext": "Reportage mit Interviews von Exilierten und Behörden in Costa Rica"
+   },
+   {
+    "n": 9,
+    "titel": "La UE prorroga las sanciones a Nicaragua hasta octubre de 2027 y pide diálogo con la oposición",
+    "hrsg": "Euronews (spanisch)",
+    "datum": "2026-10-09",
+    "url": "https://es.euronews.com/2026/10/09/ue-prorroga-sanciones-nicaragua-hasta-octubre-2027-pide-dialogo-con-oposicion",
+    "typ": "medien",
+    "kontext": "Meldung über den Beschluss des EU-Rats; nennt auch die Haltung der Regierung in Managua"
+   },
+   {
+    "n": 10,
+    "titel": "Más de 838 mil nicaragüenses obligados a abandonar su país desde 2018, alerta organización",
+    "hrsg": "Infobae",
+    "datum": "2026-06-21",
+    "url": "https://www.infobae.com/nicaragua/2026/06/21/mas-de-838-mil-nicaraguenses-obligados-a-abandonar-su-pais-desde-2018-alerta-organizacion/",
+    "typ": "medien",
+    "kontext": "Gibt Zahlen des Colectivo Nicaragua Nunca Más wieder, einer Organisation von Exilierten in Costa Rica"
+   },
+   {
+    "n": 11,
+    "titel": "Deutschland wehrt sich gegen Vorwurf der Beihilfe zum Völkermord in Gaza",
+    "hrsg": "Legal Tribune Online",
+    "datum": "2026-09-04",
+    "url": "https://www.lto.de/recht/hintergruende/h/igh-beihilfe-voelkermord-gaza-klage-nicaragua-deutschland-einwaende-zulaessigkeit",
+    "typ": "medien",
+    "kontext": "Juristisches Fachmagazin; erklärt die Klage und Deutschlands Einwände zur Anhörung im September"
+   },
+   {
+    "n": 12,
+    "titel": "What Nicaragua Gains From Russia’s Embrace",
+    "hrsg": "Americas Quarterly",
+    "datum": "2026-05-12",
+    "url": "https://www.americasquarterly.org/article/what-nicaragua-gains-from-russias-embrace/",
+    "typ": "medien",
+    "kontext": "Zeitschrift zur Politik in Amerika mit Sitz in New York. Der Text ist die Meinung eines Fachmanns und sieht die Regierung sehr kritisch."
+   },
+   {
+    "n": 13,
+    "titel": "How Nicaragua’s Deepening Ties to Russia and China Could Backfire Under Trump’s Donroe Doctrine",
+    "hrsg": "La Prensa (Nicaragua, im Exil)",
+    "datum": "2026-06-09",
+    "url": "https://www.laprensani.com/2026/06/09/english/3713622-how-nicaragua-deepening-ties-russia-china-could-backfire-under-trump",
+    "typ": "medien",
+    "kontext": "Älteste Zeitung Nicaraguas, die heute aus dem Ausland arbeitet. Die Regierung verfolgt sie, und sie schreibt klar gegen das Präsidentenpaar."
+   },
+   {
+    "n": 14,
+    "titel": "Charta der Vereinten Nationen, Kapitel I: Ziele und Grundsätze",
+    "hrsg": "Vereinte Nationen",
+    "datum": "1945-06-26",
+    "url": "https://www.un.org/en/about-us/un-charter/chapter-1",
+    "typ": "un",
+    "kontext": "Gründungsvertrag von 1945. Er nennt die Ziele der Vereinten Nationen, nicht diesen Ort."
+   }
+  ],
+  "opfer": null,
+  "narrative": [
+   {
+    "k": "costarica",
+    "konflikt": null,
+    "ziele": null,
+    "gegner": null,
+    "unterstuetzer": []
+   },
+   {
+    "k": "paar",
+    "konflikt": {
+     "text": "Das Präsidentenpaar nennt die Proteste von 2018 einen Umsturzversuch.",
+     "q": [
+      6
+     ]
+    },
+    "ziele": {
+     "text": "Ortega sagte 2026, es gebe keine Wahlen mehr. So solle die Opposition nicht wieder an die Macht kommen.",
+     "q": [
+      6
+     ]
+    },
+    "gegner": {
+     "text": "Es sagt, die Vereinigten Staaten hätten den Umsturzversuch gefördert.",
+     "q": [
+      6
+     ]
+    },
+    "unterstuetzer": [
+     {
+      "wer": "Russland",
+      "konflikt": null,
+      "ziele": {
+       "text": "Beide Regierungen sprechen von einem Rahmen für Zusammenarbeit, nicht von einem Stützpunkt.",
+       "q": [
+        12,
+        13
+       ]
+      },
+      "gegner": null
+     }
+    ]
+   }
+  ],
+  "befunde": [
+   {
+    "zu": "Präsidentenpaar",
+    "text": "Beweise dafür nennen unsere Quellen nicht. Der Staat schlug die Proteste nieder. Dabei starben laut den Vereinten Nationen viele Menschen.",
+    "q": [
+     4,
+     6
+    ]
+   },
+   {
+    "zu": "Gegner der Regierung",
+    "text": "Das Parlament stimmte 2026 in erster Runde zu, Parteien der Opposition auszuschließen. Die zweite Abstimmung steht aus. Ortega sagte selbst, sie sollten nicht an die Macht.",
+    "q": [
+     6
+    ]
+   },
+   {
+    "zu": "Geflohene in Costa Rica",
+    "text": "Angriffe sind belegt, auch tödliche. Wer sie befahl, ist nicht geklärt. Fachleute der Vereinten Nationen sprechen von einem Spitzelnetz der Regierung.",
+    "q": [
+     1,
+     4
+    ]
+   }
+  ],
+  "stimmen": [
+   {
+    "wer": "Gegner der Regierung",
+    "text": "Politiker im Exil sagen: Die Opposition wird ausgeschlossen, damit die Macht in der Familie Ortega bleibt.",
+    "q": [
+     6
+    ]
+   },
+   {
+    "wer": "Geflohene in Costa Rica",
+    "text": "Sie sagen: Auch in Costa Rica sind sie nicht sicher. Viele glauben, Nicaraguas Regierung stecke hinter den Angriffen.",
+    "q": [
+     1
+    ]
+   }
+  ],
+  "eckdaten": {
+   "beginn": {
+    "text": "2018",
+    "hinweis": "Proteste werden niedergeschlagen",
+    "q": [
+     2,
+     3,
+     1
+    ]
+   },
+   "rechte": [
+    {
+     "text": "Mehr als 5.500 Vereine wurden seit 2018 geschlossen.",
+     "q": [
+      3
+     ]
+    },
+    {
+     "text": "Kritiker verloren sogar ihre Staatsbürgerschaft.",
+     "q": [
+      4
+     ]
+    }
+   ],
+   "zivil": {
+    "text": "355 Tote insgesamt",
+    "von": null,
+    "bis": 355,
+    "hinweis": "bei den Protesten von April 2018 bis Juli 2019",
+    "q": [
+     "CIDH"
+    ]
+   },
+   "soldaten": {
+    "text": "22 Polizisten",
+    "von": 22,
+    "bis": null,
+    "hinweis": "laut Regierung, wohl in den 355 enthalten",
+    "q": [
+     "UNN"
+    ]
+   },
+   "anmerkung": "",
+   "quellen": {
+    "CIDH": {
+     "hrsg": "Interamerikanische Menschenrechtskommission",
+     "titel": "Verzeichnis der Todesopfer in Nicaragua",
+     "datum": "2019-07",
+     "url": "https://oas.org/en/iachr/MESENI/registro.asp",
+     "kontext": ""
+    },
+    "UNN": {
+     "hrsg": "UN-Menschenrechtsbüro",
+     "titel": "Bericht zu Nicaragua, A/HRC/42/18",
+     "datum": "2019",
+     "url": "https://digitallibrary.un.org/record/3855106/files/A_HRC_42_18-EN.pdf",
+     "kontext": ""
+    }
+   },
+   "stand": "2026-12-23"
+  },
+  "zuletzt": [
+   {
+    "d": "2026-12-13",
+    "ort": [
+     "Managua",
+     465.5,
+     407.8
+    ],
+    "q": [
+     {
+      "h": "AFP / Animal Político (Mexiko)",
+      "d": "2026-12-13",
+      "k": "Agenturbericht; sagt offen, dass die Angaben der Exilmedien nicht überprüfbar waren",
+      "u": "https://grupoanimal.mx/internacional/silencio-nicaragua-daniel-ortega-salud-lider-sandinista-reserva"
+     }
+    ],
+    "st": 6,
+    "satz": "Exilmedien berichten, Präsident Ortega liege im Krankenhaus. Die Regierung schweigt dazu.",
+    "mehr": "Ortega ist 81 Jahre alt und wurde seit dem 9. November nicht mehr öffentlich gesehen. Seine Frau Rosario Murillo regiert mit ihm.",
+    "offen": "Wie es ihm geht. Die Agentur AFP konnte die Berichte nicht prüfen."
+   },
+   {
+    "d": "2026-12-15",
+    "ort": [
+     "San José",
+     475.6,
+     424.1
+    ],
+    "q": [
+     {
+      "h": "Human Rights Watch",
+      "d": "2026-12-15",
+      "k": "Eigene Recherche einer internationalen Menschenrechtsorganisation, mit Forderungen an Costa Rica",
+      "u": "https://www.hrw.org/news/2026/12/15/costa-rica-nicaraguans-left-unprotected"
+     }
+    ],
+    "satz": "Human Rights Watch sagt, Geflohene aus Nicaragua seien auch in Costa Rica nicht sicher.",
+    "mehr": "Seit 2021 zählt die Organisation mindestens sechs bewaffnete Angriffe auf sie. Mehr als 300.000 Menschen haben dort seit 2018 Asyl beantragt.",
+    "offen": "Wer die Angriffe in Auftrag gab. In einem Mordfall setzte die Staatsanwaltschaft die Suche danach aus."
+   }
+  ],
+  "alt": "Nicaragua und Exil in Costa Rica",
+  "vl": "Nicaragua"
+ },
+ "karte": {
+  "id": "nicaragua",
+  "name": {
+   "$": "/text/name"
+  },
+  "land": {
+   "$": "/text/land"
+  },
+  "region": {
+   "$": "/text/region"
+  },
+  "art": {
+   "$": "/text/art"
+  },
+  "art2": {
+   "$": "/text/art2"
+  },
+  "kurz": {
+   "$": "/text/kurz"
+  },
+  "stand_datum": {
+   "$": "/text/stand_datum"
+  },
+  "beginn_jahr": {
+   "$": "/text/beginn_jahr"
+  },
+  "x": 471.7,
+  "y": 404.3,
+  "bekannt": false,
+  "krise": "politik",
+  "unter": "Unterdrückung",
+  "karte": {
+   "wer": "Präsidentenpaar VS Opposition",
+   "seit": {
+    "$": "/text/eckdaten/beginn/text"
+   },
+   "warum": "Daniel Ortega regiert seit 2007. 2018 gingen viele gegen ihn auf die Straße, die Regierung schlug das nieder. Seither schließt sie Vereine und Medien und nimmt Kritikern den Pass.",
+   "tote": "355 bei den Protesten 2018 und 2019, darunter 22 Polizisten.",
+   "folgen": "Mehr als 5.500 Vereine geschlossen. Über 838.000 Menschen gingen ins Ausland."
+  },
+  "folgen": [
+   "flucht"
+  ],
+  "neu": "2026-12-19",
+  "sb": 45,
+  "nz": {
+   "d": "2026-12-15",
+   "k": "Geflohene auch im Exil in Gefahr"
+  },
+  "alt": {
+   "$": "/text/alt"
+  },
+  "vl": {
+   "$": "/text/vl"
+  }
+ },
+ "teilen": {
+  "id": "nicaragua",
+  "name": {
+   "$": "/text/name"
+  },
+  "land": {
+   "$": "/text/land"
+  },
+  "stand": {
+   "$": "/text/stand_datum"
+  },
+  "x": 471.7,
+  "y": 404.3,
+  "seit": {
+   "$": "/text/eckdaten/beginn/text"
+  },
+  "wer": {
+   "$": "/karte/karte/wer"
+  },
+  "warum": {
+   "$": "/karte/karte/warum"
+  },
+  "worum": {
+   "$": "/text/verlauf/worum"
+  },
+  "q": [
+   "Human Rights Watch",
+   "AFP / Animal Político",
+   "Delfino.cr",
+   "UN News"
+  ],
+  "st": [
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/0/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/0/satz"
+    },
+    "q": [
+     "Human Rights Watch"
+    ],
+    "f": {
+     "d": "nicaragua/0/0",
+     "cap": "Managua, Juli 2017: Feier zum Jahrestag der Sandinistischen Revolution.",
+     "von": "Fotos Presidencia El Salvador",
+     "liz": "gemeinfrei",
+     "a": 1
+    },
+    "p": []
+   },
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/1/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/1/satz"
+    },
+    "q": [
+     "AFP / Animal Político",
+     "Human Rights Watch"
+    ],
+    "f": {
+     "d": "nicaragua/1/0",
+     "cap": "Nicaragua, 21. April 2018: Polizei bei den Protesten.",
+     "von": "Voice of America",
+     "liz": "gemeinfrei",
+     "a": 0
+    },
+    "p": []
+   },
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/2/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/2/satz"
+    },
+    "q": [
+     "Human Rights Watch"
+    ],
+    "f": null,
+    "p": []
+   },
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/3/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/3/satz"
+    },
+    "q": [
+     "Human Rights Watch"
+    ],
+    "f": null,
+    "p": []
+   },
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/4/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/4/satz"
+    },
+    "q": [
+     "Deutsche Welle"
+    ],
+    "f": null,
+    "p": []
+   },
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/5/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/5/satz"
+    },
+    "q": [
+     "Deutsche Welle"
+    ],
+    "f": {
+     "d": "nicaragua/5/0",
+     "cap": "Managua, Mai 2018: Menschen fordern Demokratie und den Rücktritt Ortegas.",
+     "von": "Jorge Mejía peralta",
+     "liz": "CC BY 2.0",
+     "a": 1
+    },
+    "p": []
+   },
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/6/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/6/satz"
+    },
+    "q": [
+     "AFP / Animal Político",
+     "Infobae",
+     "Delfino.cr"
+    ],
+    "f": {
+     "d": "nicaragua/6/0",
+     "cap": "Managua, Juli 2024: Präsident Daniel Ortega, links, mit dem russischen Parlamentschef Wolodin.",
+     "von": "State Duma of the Russian Federation",
+     "liz": "CC BY 4.0",
+     "a": 1
+    },
+    "p": []
+   }
+  ],
+  "tote": [
+   {
+    "k": "Zivilisten",
+    "t": {
+     "$": "/text/eckdaten/zivil/text"
+    },
+    "h": {
+     "$": "/text/eckdaten/zivil/hinweis"
+    }
+   },
+   {
+    "k": "Soldaten und Kämpfer",
+    "t": {
+     "$": "/text/eckdaten/soldaten/text"
+    },
+    "h": {
+     "$": "/text/eckdaten/soldaten/hinweis"
+    }
+   }
+  ],
+  "totq": [
+   "Interamerikanische Menschenrechtskommission",
+   "UN-Menschenrechtsbüro"
+  ],
+  "zeitraum": "",
+  "anm": "",
+  "totst": {
+   "$": "/text/eckdaten/stand"
+  },
+  "narr": [
+   {
+    "n": {
+     "$": "/text/verlauf/gruppen/0/name"
+    },
+    "t": {
+     "$": "/text/narrative/1/konflikt/text"
+    },
+    "q": [
+     "Deutsche Welle"
+    ]
+   }
+  ],
+  "n": [
+   [
+    "Managua",
+    465.5,
+    407.7
+   ],
+   [
+    "Upala",
+    471.2,
+    416.9
+   ],
+   [
+    "Masaya",
+    466.2,
+    409
+   ],
+   [
+    "León",
+    462.3,
+    405.5
+   ]
+  ],
+  "alt": {
+   "$": "/text/alt"
+  },
+  "vl": {
+   "$": "/text/vl"
+  }
+ },
+ "suche": {
+  "g": [
+   "Präsidentenpaar",
+   "Costa Rica"
+  ],
+  "w": "Angeklagt Anschein Anträge Anträgen Asidehu Asyl Asylanträge Asyldebatten Asyltermin Aufsicht Auftraggeber Ausgebürgerte Ausgereisten Ausländerbehörde Bank Begründung Behandlung Beihilfe Beobachtungsgremium Briceño Chinas Colectivo Costa Daniel Demokratie EU-Sanktionen Ehefrau Einrichtungen Ermittlung Evangelische Exilierte Exilierter Exilmedien Exilorganisation Feier Flughafenwesen Flüchtlingshilfswerk Flüchtlingswerk Gaza Henry Honduras Hunderten Hürden Journalistinnen Klage Kläger Ko-Präsidentin Korruption Krankenversicherung Kritikern Lesung Militärkrankenhaus Mittelamerika Murillo Nationalitäten Nicaragua Nicaraguas Nicht Nunca Oberst Oppositioneller Oppositionsparteien Ortega Ortegas Parteien Presse Pressedienst Präsidentenpaar Präsidentin Putschversuch Rahmen Regierungsmethode Rica Ricas Roberto Rosario Runde Samcam Schifffahrt Schutzsuchende Spitzelnetz Staatsangehörigkeit Staatsbürgerschaft Stirbt Stützpunkt Termine UN-Organisationen Umsturz Umsturzversuch Unbekannte Unterdrückung Verantwortliche Vereinbarung Vereine Vereinen Verfassungsregel Verfolgte Versicherung Zustand Zwangsmaßnahmen Zählweise"
+ }
+}

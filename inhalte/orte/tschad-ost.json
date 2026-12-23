@@ -1,0 +1,948 @@
+{
+ "id": "tschad-ost",
+ "text": {
+  "id": "tschad-ost",
+  "name": "Tschad, Osten",
+  "land": "Tschad",
+  "region": "Zentralafrika",
+  "lat": 13.5,
+  "lon": 21.6,
+  "alltag_land": "Tschad",
+  "art": "zuflucht",
+  "art2": "versorgung",
+  "kurz": "Der Osten des Tschad nimmt seit Jahren Menschen auf, die vor dem Krieg im Sudan fliehen. Wasser, Essen und Geld reichen nicht mehr.",
+  "beginn_jahr": 2003,
+  "dauer_worte": "Die ersten Lager sind so alt, dass dort Geborene heute selbst Eltern sein können",
+  "reichweite": "grenzen",
+  "verlauf": {
+   "wo": "Der Tschad liegt mitten in Afrika. Im Osten grenzt er an den Sudan.",
+   "worum": "Sehr viele Menschen fliehen aus dem Sudan hierher, aber es reicht nicht für alle.",
+   "menschen": "Wasser, Essen und Platz fehlen. Für die Einheimischen sind die Preise gestiegen.",
+   "bleibt": "Der Krieg im Sudan geht weiter. Für jeden Geflüchteten gibt es viel weniger Geld als früher.",
+   "gruppen": [
+    {
+     "k": "gefluechtete",
+     "typ": "menschen",
+     "name": "Geflüchtete",
+     "wer": "Menschen aus dem Sudan. Viele kommen aus der Region Darfur.",
+     "will": null,
+     "q": [
+      1,
+      5
+     ],
+     "helfer": [
+      {
+       "wer": "Tschad",
+       "womit": "Er nimmt seit Jahren Geflüchtete auf, seit Beginn des Krieges besonders viele.",
+       "grund": null,
+       "eigen": null,
+       "q": [
+        1,
+        6
+       ],
+       "kurz": null
+      },
+      {
+       "wer": "Flüchtlingshilfe der Vereinten Nationen",
+       "womit": "Schutz, Ärzte, Wasser und Hilfe für die Menschen in den Lagern.",
+       "grund": "Das ist Auftrag der Vereinten Nationen: Ihre Charta verlangt, Frieden zu sichern und bei Not zusammenzuarbeiten.",
+       "eigen": null,
+       "q": [
+        6,
+        15
+       ],
+       "kurz": null
+      }
+     ],
+     "anders": null
+    },
+    {
+     "k": "tschad",
+     "typ": "regierung",
+     "name": "Regierung des Tschad",
+     "wer": "Sie nimmt die Geflüchteten auf und lässt sie arbeiten.",
+     "will": "Sie sagt, sie sei im Krieg nebenan neutral.",
+     "q": [
+      1,
+      4
+     ],
+     "helfer": [
+      {
+       "wer": "Vereinigte Arabische Emirate",
+       "womit": "Große, sehr günstige Kredite seit 2023.",
+       "grund": null,
+       "eigen": "Fachleute sagen: So gewinnen sie Einfluss auf die Entscheidungen des Tschad.",
+       "q": [
+        13
+       ],
+       "kurz": "Arabische Emirate",
+       "ab": 2023
+      },
+      {
+       "wer": "Deutschland",
+       "womit": "Geld für Essen, Wasser, Schulen und Ämter.",
+       "grund": "Deutschland sagt: Der Tschad ist wichtig für mehr Ruhe in der ganzen Gegend.",
+       "eigen": "Er soll laut Ministerium auch ein Gegengewicht zum Einfluss Russlands sein.",
+       "q": [
+        10
+       ],
+       "kurz": "Deutschland",
+       "ab": 2025
+      }
+     ],
+     "anders": {
+      "text": "Fachleute warnen: Die Nähe zu den Emiraten kann dem Tschad schaden. Viele Zaghawa im Land halten im Krieg zur anderen Seite.",
+      "q": [
+       13
+      ]
+     }
+    },
+    {
+     "k": "sudan",
+     "typ": "ausland",
+     "name": "Sudan",
+     "wer": "Das Nachbarland. Dort kämpfen die Armee und die Miliz RSF gegeneinander.",
+     "will": null,
+     "q": [
+      1,
+      4
+     ],
+     "helfer": [
+      {
+       "wer": "Türkei",
+       "womit": "Kampfdrohnen für die Armee. Laut Tschad griff die Armee 2026 auch Ziele im Tschad an.",
+       "grund": null,
+       "eigen": "Eine Zeitung nennt die Küste am Roten Meer, Bodenschätze und den Wiederaufbau.",
+       "q": [
+        14
+       ],
+       "kurz": "Türkei",
+       "ab": 2024
+      }
+     ],
+     "anders": null
+    },
+    {
+     "k": "helfer",
+     "typ": "helfer",
+     "name": "Helfer und Geldgeber",
+     "wer": "Das UN-Flüchtlingswerk und Staaten, die Hilfe bezahlen.",
+     "will": "Das Flüchtlingswerk will, dass auch Einheimische etwas davon haben.",
+     "q": [
+      1,
+      6
+     ],
+     "helfer": [
+      {
+       "wer": "Vereinigte Staaten (USA)",
+       "womit": "Sie waren der größte Geldgeber, kürzten 2025 aber stark.",
+       "grund": null,
+       "eigen": null,
+       "q": [
+        1,
+        11
+       ],
+       "kurz": null
+      }
+     ],
+     "anders": {
+      "text": "Die Helfer bitten um mehr Geld, weil immer mehr Menschen kommen. Reiche Länder geben aber weniger.",
+      "q": [
+       1,
+       6,
+       11
+      ]
+     }
+    }
+   ],
+   "stationen": [
+    {
+     "jahr": "2003",
+     "satz": "Menschen aus dem Sudan fliehen in den Tschad. Ein Lager von damals gibt es heute noch.",
+     "warum": null,
+     "q": [
+      1
+     ],
+     "lage": [
+      [
+       "helfer",
+       "hilfe",
+       "gefluechtete"
+      ]
+     ],
+     "nr": "0",
+     "beginn": {
+      "$": "/text/eckdaten/beginn/hinweis"
+     },
+     "text": "2003 beginnt in Darfur, einer Region im Sudan, ein Krieg. Menschen fliehen über die Grenze in den Tschad. Das Lager Iridimi von damals gibt es bis heute [1]."
+    },
+    {
+     "jahr": "2004",
+     "satz": "Für jede geflüchtete Person zahlen Geber mehr als dreimal so viel wie heute.",
+     "warum": null,
+     "q": [
+      1
+     ],
+     "lage": [
+      [
+       "helfer",
+       "hilfe",
+       "gefluechtete"
+      ]
+     ],
+     "nr": "n0",
+     "text": "Damals ist viel Hilfe da: 2004 zahlen Geber für jede geflüchtete Person mehr als dreimal so viel wie heute [1]."
+    },
+    {
+     "jahr": "2023",
+     "satz": "Viel mehr Menschen fliehen hierher. Der Tschad lässt sie herein.",
+     "warum": "Im Sudan beginnt ein neuer Krieg.",
+     "q": [
+      1,
+      2,
+      3
+     ],
+     "lage": [
+      [
+       "tschad",
+       "hilfe",
+       "gefluechtete"
+      ]
+     ],
+     "nr": "1",
+     "text": "2023 beginnt im Sudan ein neuer Krieg zwischen Armee und RSF. Viel mehr Menschen als zuvor fliehen, und der Tschad lässt sie herein [1][2][3]."
+    },
+    {
+     "jahr": "2023–2026",
+     "satz": "In der Grenzstadt Adré leben jetzt mehr Geflüchtete als Einheimische. Es gibt Streit um Land.",
+     "warum": "Die Preise steigen, und das Geld für Hilfe reicht nicht.",
+     "q": [
+      1,
+      8
+     ],
+     "lage": [
+      [
+       "tschad",
+       "hilfe",
+       "gefluechtete"
+      ],
+      [
+       "helfer",
+       "hilfe",
+       "gefluechtete"
+      ]
+     ],
+     "nr": "2",
+     "text": "Per Gesetz dürfen sie arbeiten [1]. In der Grenzstadt Adré leben nun mehr Geflüchtete als Einheimische. Preise steigen, um Land wird gestritten, und das Geld für Hilfe reicht nicht [1][8]."
+    },
+    {
+     "jahr": "2026",
+     "satz": "Noch mehr Menschen kommen. Der Tschad wirft dem Sudan Drohnen über seinem Gebiet vor.",
+     "warum": "Die Menschen fliehen vor Gewalt und Dürre.",
+     "q": [
+      4,
+      5
+     ],
+     "lage": [
+      [
+       "tschad",
+       "streit",
+       "sudan"
+      ],
+      [
+       "tschad",
+       "hilfe",
+       "gefluechtete"
+      ],
+      [
+       "helfer",
+       "hilfe",
+       "gefluechtete"
+      ]
+     ],
+     "nr": "3",
+     "text": "2026 kommen noch mehr Menschen, die vor Gewalt und Dürre fliehen. Der Tschad wirft dem Sudan vor, Drohnen über sein Gebiet zu schicken [4][5]."
+    },
+    {
+     "jahr": "21. Dezember 2026",
+     "satz": "Der Tschad warnt den Sudan im UN-Sicherheitsrat.",
+     "warum": null,
+     "q": [
+      4
+     ],
+     "lage": [
+      [
+       "tschad",
+       "streit",
+       "sudan"
+      ]
+     ],
+     "nr": "n1",
+     "text": "So rückt der Krieg selbst näher. Im Dezember warnt der Tschad den Sudan im UN-Sicherheitsrat [4]."
+    }
+   ]
+  },
+  "entstehung": "Westlich des Sudan liegt der Tschad. Schon ab 2003 flohen Menschen aus der sudanesischen Region Darfur dorthin; das Lager Iridimi aus dieser Zeit besteht bis heute [1]. Im April 2023 begann im Sudan ein neuer Krieg. Die Armee kämpft gegen die RSF, eine Miliz, die aus den früheren Reitermilizen Darfurs hervorging [1]. Die meisten Sudanesen im Tschad kamen erst seitdem [2][3]. Der Tschad ließ sie herein und erlaubt ihnen heute per Gesetz, zu arbeiten und sich frei zu bewegen [1]. In der Grenzstadt Adré leben seither viel mehr Geflüchtete als Einheimische. Preise stiegen, um Land wird gestritten, zugleich wurde die ärztliche Versorgung besser [8]. Das Geld hielt nicht Schritt: Je geflüchteter Person zahlen Geber heute weniger als ein Drittel dessen, was sie 2004 gaben, hat Reuters berechnet [1].",
+  "stand": "Am 21. Dezember 2026 warnte der Tschad den Sudan im UN-Sicherheitsrat. Er wirft dem Nachbarn vor, sein Gebiet mit Drohnen verletzt zu haben, und behält sich Selbstverteidigung vor. Den Vorwurf, selbst einer Kriegspartei zu helfen, weist er zurück [4]. Amtlich ist die Grenze seit Februar 2026 geschlossen, humanitäre Ausnahmen brauchen eine Genehmigung [7]. Geflüchtete werden trotzdem aufgenommen, das UN-Flüchtlingshilfswerk lobt dafür die offene Grenze [6]. Seit September kommen mehr Menschen als zuvor. Sie fliehen vor Gewalt und auch vor der Dürre. Aus dem Durchgangslager Tiné ging es zuletzt über zwei Monate lang nicht weiter, weil Geld und Platz fehlen [5]. Manche Familien bekommen am Tag weniger als die Hälfte des Wassers, das in Notlagen als Minimum gilt [3]. Nur ein kleiner Teil erhält noch volle Essensrationen [1].",
+  "stand_datum": "2026-12-21",
+  "ausblick": "Bis Mai 2027 rechnet das Frühwarnsystem FEWS NET im Osten mit Hunger, im Gebiet Kimiti mit einer Notlage, weil die Ernte fast ausfiel. In vier weiteren Gebieten verhindert nur Lebensmittelhilfe Schlimmeres [9]. 2027 richtet der Tschad das Globale Flüchtlingsforum mit aus, dort könnten Staaten neue Zusagen machen [6]. Besser würde es, wenn Familien aus Tiné wieder in feste Lager gebracht werden und die Rationen steigen. Schlechter würde es, wenn der Tschad in den Krieg hineingezogen wird oder die Grenze wirklich schließt.",
+  "umstritten": "Die Gesamtzahl schwankt je nach Zählung: Al Jazeera nennt etwa 1,4 Millionen Sudanesen, die Regierung fast 1,5 Millionen. Zur Grenze heißt es amtlich, sie sei zu, laut UN steht sie Geflüchteten offen. Zum Flughafen Amdjarass stützen mehrere Untersuchungen den Vorwurf des Sudan, der Tschad bestreitet ihn. Andere Vorwürfe zwischen beiden Ländern sind nicht unabhängig geklärt.",
+  "blickwinkel": [
+   {
+    "wer": "Geflüchtete aus Darfur in Tiné",
+    "sicht": "Eine Mutter berichtete der Agentur AFP, die RSF habe ihr Ernte, Ochsen und Kamele genommen. Mitnehmen konnte sie nur eine Decke. Eine andere Frau kam nach einem Angriff auf ihren Ort und schlief die ersten Nächte ohne Dach.",
+    "q": [
+     5
+    ]
+   },
+   {
+    "wer": "Einheimische in Adré",
+    "sicht": "Ein Vertreter des örtlichen Kantonschefs hält es für erstaunlich, dass das Zusammenleben gelingt. Er berichtet von höheren Preisen, verlorenem Ackerland, ausstehender Entschädigung und enttäuschten Jugendlichen.",
+    "q": [
+     8
+    ]
+   },
+   {
+    "wer": "Regierung des Tschad",
+    "sicht": "Sie sieht sich als neutral und verweist auf die vielen Menschen, die das Land aufgenommen hat. Dem Sudan wirft sie Grenzverletzungen und gezielte Destabilisierung vor.",
+    "q": [
+     4
+    ]
+   },
+   {
+    "wer": "UN-Flüchtlingshilfswerk",
+    "sicht": "Es lobt den Tschad für seine Aufnahme und verlangt mehr als Nothilfe: Investitionen in Infrastruktur, öffentliche Dienste und Arbeitsplätze, die Geflüchteten und Einheimischen zugleich nützen.",
+    "q": [
+     6
+    ]
+   }
+  ],
+  "groesse": [
+   {
+    "worte": "Mehr als jeder dritte Mensch im Osten des Tschad ist aus dem Sudan geflohen.",
+    "beleg": {
+     "zahl": "über ein Drittel",
+     "bezug": "Anteil sudanesischer Geflüchteter an der Bevölkerung Osttschads, Angabe der Agentur AFP",
+     "stand": "2026-12-21",
+     "q": [
+      5
+     ]
+    }
+   },
+   {
+    "worte": "Seit Beginn des jüngsten Krieges sind etwa so viele Menschen neu gekommen, wie in Köln leben.",
+    "beleg": {
+     "zahl": "997.404 neue Geflüchtete seit April 2023",
+     "bezug": "Zählung des UN-Flüchtlingshilfswerks; Köln hat rund 1,0 Mio. Einwohner",
+     "stand": "2026-12-20",
+     "q": [
+      2
+     ]
+    }
+   },
+   {
+    "worte": "Im Durchgangslager Tiné leben zehnmal so viele Menschen, wie dort Platz haben sollten.",
+    "beleg": {
+     "zahl": "rund 15.000 Menschen",
+     "bezug": "Belegung im Verhältnis zur geplanten Aufnahmefähigkeit, Angabe der Agentur AFP",
+     "stand": "2026-12-21",
+     "q": [
+      5
+     ]
+    }
+   }
+  ],
+  "warum": {
+   "text": "Wenn hier über den Sudan berichtet wird, geht es meist um die Kämpfe. Der Tschad erscheint dann als Ort, an dem Reporter Geflüchtete treffen, selten als Land mit eigener Not. Dazu kommt die lange Dauer: Nach 2004 warben Prominente für Darfur, danach ließ die Aufmerksamkeit nach, beschreibt Reuters [1]. Die Menschen bleiben fast alle in der Region und kommen nicht in Europa an. Damit fehlt der Anlass, der Flucht hier zum Thema macht. Deutschsprachige Berichte gibt es, etwa bei SRF [11] und in der Fachzeitschrift E+Z [8]. Es sind einzelne Reportagen, keine laufende Berichterstattung.",
+   "gruende": [
+    "ueberlagerung",
+    "dauer",
+    "interesse"
+   ],
+   "art": "einschätzung"
+  },
+  "deutschland": {
+   "text": "Deutschland nahm die direkte Zusammenarbeit mit dem Tschad im November 2025 wieder auf, nach einer Pause seit 2008. Es fördert Infrastruktur im Osten, zahlt aber nicht an die Regierung in N'Djamena [10]. Zugleich hat Deutschland wie andere Geber seine Hilfe gekürzt [11]."
+  },
+  "deutsch_lesen": [
+   {
+    "medium": "Arab News Deutsch / AFP",
+    "titel": "„So viel Schrecken“: Sudanesen suchen im Tschad Zuflucht vor Krieg und Hungersnot",
+    "datum": "2026-12-21",
+    "url": "https://de.arabnews.com/middle-east/so-viel-schrecken-sudanesen-suchen-im-tschad-zuflucht-vor-krieg-und-hungersnot-2379"
+   },
+   {
+    "medium": "E+Z Entwicklung und Zusammenarbeit",
+    "titel": "Dass das Zusammenleben in Osttschad funktioniert, grenzt an ein Wunder",
+    "datum": "2026-03-04",
+    "url": "https://dandc.eu/de/article/gefluechtete-aus-sudan-veraenderung-infrastruktur-tschad"
+   }
+  ],
+  "echo": {
+   "bundestag": {
+    "n": 2,
+    "titel": "„Tschad“"
+   },
+   "wiki": {
+    "n": 46,
+    "titel": "Flüchtlingskrise im Sudan 2023"
+   }
+  },
+  "quellen": [
+   {
+    "n": 1,
+    "titel": "They sought temporary shelter from war. 20 years later, Sudan's refugees still can't go home",
+    "hrsg": "Reuters, hier bei TimesLIVE",
+    "datum": "2026-10-26",
+    "url": "https://www.timeslive.co.za/news/world/2026-10-26-special-report-they-sought-temporary-shelter-from-war-20-years-later-sudans-refugees-still-cant-go-home/",
+    "typ": "medien",
+    "kontext": "Reportage aus dem Lager Iridimi mit eigener Auswertung von UN-Finanzdaten"
+   },
+   {
+    "n": 2,
+    "titel": "Chad: CORE Sudan Emergency Situation, 21 December 2026",
+    "hrsg": "UNHCR",
+    "datum": "2026-12-22",
+    "url": "https://reliefweb.int/attachments/d861d62f-fc8a-5de8-afa9-8cf3ef34092e/tcd_core_en_20261221.pdf",
+    "typ": "un",
+    "kontext": "Wöchentliche Ankunftszahlen, Stand 20. Dezember; UNHCR wirbt zugleich um Geld für den Einsatz"
+   },
+   {
+    "n": 3,
+    "titel": "Sudanese find refuge in Chad again as war upturns West Darfur",
+    "hrsg": "Al Jazeera",
+    "datum": "2026-12-11",
+    "url": "https://www.aljazeera.com/features/2026/12/11/sudanese-find-refuge-in-chad-again-as-war-upturns-west-darfur",
+    "typ": "medien",
+    "kontext": "Aus Khartum verfasst, über Geflüchtete im Lager Aboutengué; der Sender wird vom Staat Katar finanziert"
+   },
+   {
+    "n": 4,
+    "titel": "Conseil de sécurité: le Tchad met en garde le Soudan et invoque son droit à la légitime défense",
+    "hrsg": "Tchadinfos",
+    "datum": "2026-12-22",
+    "url": "https://tchadinfos.com/2026/12/22/conseil-de-securite-le-tchad-met-en-garde-le-soudan-et-invoque-son-droit-a-la-legitime-defense/",
+    "typ": "medien",
+    "kontext": "Tschadisches Nachrichtenportal, gibt die Rede des eigenen UN-Botschafters wieder"
+   },
+   {
+    "n": 5,
+    "titel": "„So viel Schrecken“: Sudanesen suchen im Tschad Zuflucht vor Krieg und Hungersnot",
+    "hrsg": "AFP, hier bei Arab News Deutsch",
+    "datum": "2026-12-21",
+    "url": "https://de.arabnews.com/middle-east/so-viel-schrecken-sudanesen-suchen-im-tschad-zuflucht-vor-krieg-und-hungersnot-2379",
+    "typ": "medien",
+    "kontext": "Agenturreportage aus Tiné mit Aussagen von Geflüchteten"
+   },
+   {
+    "n": 6,
+    "titel": "UNHCR calls for urgent aid and investment as Chad continues welcoming Sudanese refugees",
+    "hrsg": "UNHCR",
+    "datum": "2026-12-18",
+    "url": "https://reliefweb.int/report/chad/unhcr-calls-urgent-aid-and-investment-chad-continues-welcoming-sudanese-refugees",
+    "typ": "un",
+    "kontext": "Pressemitteilung nach einem Besuch; braucht die Zustimmung der Regierung für seine Arbeit"
+   },
+   {
+    "n": 7,
+    "titel": "Tchad: le gouvernement annonce la fermeture immédiate de la frontière avec le Soudan",
+    "hrsg": "KOACI",
+    "datum": "2026-02-23",
+    "url": "https://www.koaci.com/article/2026/02/23/tchad/politique/tchad-le-gouvernement-annonce-la-fermeture-immediate-de-la-frontiere-avec-le-soudan_194600.html",
+    "typ": "medien",
+    "kontext": "Westafrikanisches Nachrichtenportal, gibt die Mitteilung des tschadischen Regierungssprechers wieder"
+   },
+   {
+    "n": 8,
+    "titel": "Dass das Zusammenleben in Osttschad funktioniert, grenzt an ein Wunder",
+    "hrsg": "E+Z Entwicklung und Zusammenarbeit",
+    "datum": "2026-03-04",
+    "url": "https://dandc.eu/de/article/gefluechtete-aus-sudan-veraenderung-infrastruktur-tschad",
+    "typ": "betroffene",
+    "kontext": "Interviews mit Einheimischen und Geflüchteten; die Zeitschrift wird vom BMZ finanziert"
+   },
+   {
+    "n": 9,
+    "titel": "Chad Key Message Update: El Niño impacts undermine livelihoods in Sahel and eastern provinces",
+    "hrsg": "FEWS NET",
+    "datum": "2026-12-08",
+    "url": "https://reliefweb.int/report/chad/chad-key-message-update-el-nino-impacts-undermine-livelihoods-sahel-and-eastern-provinces-november-2026-may-2027",
+    "typ": "forschung",
+    "kontext": "Von den USA finanziertes Frühwarnsystem; Prognose aus Ernte-, Preis- und Klimadaten"
+   },
+   {
+    "n": 10,
+    "titel": "Tschad: Länderseite",
+    "hrsg": "Bundesministerium für wirtschaftliche Zusammenarbeit und Entwicklung",
+    "datum": "2026-11",
+    "url": "https://www.bmz.de/de/laender/tschad",
+    "typ": "staat",
+    "kontext": "Selbstdarstellung des Ministeriums; Flüchtlingszahlen von November, übrige Seite von Mai 2026"
+   },
+   {
+    "n": 11,
+    "titel": "Hunger im Tschad: Immer mehr vertriebene Kinder sind unterernährt",
+    "hrsg": "SRF",
+    "datum": "2026-10-29",
+    "url": "https://www.srf.ch/news/international/humanitaere-krise-im-sudan-hunger-im-tschad-immer-mehr-vertriebene-kinder-sind-unterernaehrt",
+    "typ": "medien",
+    "kontext": "Schweizer öffentlicher Rundfunk, Bericht aus dem Lager Aboutengué"
+   },
+   {
+    "n": 12,
+    "titel": "Fuelling Sudan’s conflict: weapons, fighters and external support networks",
+    "hrsg": "UN-Untersuchungskommission für den Sudan (Kopie bei GlobalSecurity.org)",
+    "datum": "2026-09-01",
+    "url": "https://www.globalsecurity.org/military/library/report/2026/a-hrc-63-23_fueling-sudans-conflict_hrc_20260901.pdf",
+    "typ": "un",
+    "kontext": "Bericht unabhängiger Ermittler im Auftrag des UN-Menschenrechtsrats. Sudans Regierung arbeitete nicht mit; Angaben zu Lieferanten der Armee sind ausdrücklich vorläufig."
+   },
+   {
+    "n": 13,
+    "titel": "Chad Risks Greater Instability From Engagement in Sudan’s Conflict",
+    "hrsg": "Africa Center for Strategic Studies, über allAfrica",
+    "datum": "2026-03-09",
+    "url": "https://allafrica.com/stories/202603180003.html",
+    "typ": "forschung",
+    "kontext": "Analyse eines Forschungszentrums, das zum amerikanischen Verteidigungsministerium gehört."
+   },
+   {
+    "n": 14,
+    "titel": "The war in Sudan spills over into Chad and sparks a debate on Turkey’s role",
+    "hrsg": "Il Sole 24 Ore",
+    "datum": "2026-08-28",
+    "url": "https://en.ilsole24ore.com/art/the-war-in-sudan-spills-over-into-chad-sparking-debate-over-turkeys-role-AJBOOfw",
+    "typ": "medien",
+    "kontext": "Italienische Wirtschaftszeitung, maschinell übersetzt. Sie stützt sich auf eine Recherche der französischen Zeitung Le Monde."
+   },
+   {
+    "n": 15,
+    "titel": "Charta der Vereinten Nationen, Kapitel I: Ziele und Grundsätze",
+    "hrsg": "Vereinte Nationen",
+    "datum": "1945-06-26",
+    "url": "https://www.un.org/en/about-us/un-charter/chapter-1",
+    "typ": "un",
+    "kontext": "Gründungsvertrag von 1945. Er nennt die Ziele der Vereinten Nationen, nicht diesen Ort."
+   }
+  ],
+  "opfer": null,
+  "narrative": [
+   {
+    "k": "tschad",
+    "konflikt": {
+     "text": "Der Tschad sagt, er sei streng neutral. Seine Flughäfen dienten keiner Kriegsseite.",
+     "q": [
+      4
+     ]
+    },
+    "ziele": null,
+    "gegner": {
+     "text": "Er sagt, der Sudan wolle das Land unruhig machen.",
+     "q": [
+      4
+     ]
+    },
+    "unterstuetzer": [
+     {
+      "wer": "Deutschland",
+      "konflikt": null,
+      "ziele": {
+       "text": "Deutschland sagt, der Tschad sei wichtig für mehr Ruhe in der ganzen Gegend.",
+       "q": [
+        10
+       ]
+      },
+      "gegner": null
+     }
+    ]
+   },
+   {
+    "k": "sudan",
+    "konflikt": null,
+    "ziele": null,
+    "gegner": {
+     "text": "Der Sudan sagt, der Flughafen Amdjarass im Tschad diene dem Nachschub der RSF.",
+     "q": [
+      4
+     ]
+    },
+    "unterstuetzer": []
+   }
+  ],
+  "befunde": [
+   {
+    "zu": "Geflüchtete",
+    "text": "Auch das Flüchtlingswerk der Vereinten Nationen berichtet: 2026 flohen wieder Zehntausende vor dem Krieg in den Tschad.",
+    "q": [
+     6
+    ]
+   },
+   {
+    "zu": "Regierung des Tschad",
+    "text": "Die Aufnahme lobt auch die Vereinten Nationen. Ermittler der Vereinten Nationen fanden Wege für Nachschub und Kämpfer der Miliz durch den Tschad.",
+    "q": [
+     6,
+     12
+    ]
+   },
+   {
+    "zu": "Sudan",
+    "text": "Mehrere Untersuchungen stützen das mit Flugdaten und Satellitenbildern. Der Tschad streitet es ab und wirft Sudan selbst Angriffe vor.",
+    "q": [
+     4,
+     13
+    ]
+   },
+   {
+    "zu": "Helfer und Geldgeber",
+    "text": "Das Geld wird knapp. Die Vereinigten Staaten, Frankreich und Deutschland haben ihre Hilfe stark gekürzt.",
+    "q": [
+     1,
+     11
+    ]
+   }
+  ],
+  "stimmen": [
+   {
+    "wer": "Geflüchtete",
+    "text": "Eine Mutter erzählt: Kämpfer der Miliz nahmen uns Ernte, Ochsen und Kamele weg.",
+    "q": [
+     5
+    ]
+   },
+   {
+    "wer": "Geflüchtete",
+    "text": "Sie flohen, um zu überleben. Viele finden im Lager keine Arbeit und können nicht zurück.",
+    "q": [
+     1
+    ]
+   },
+   {
+    "wer": "Helfer und Geldgeber",
+    "text": "Das Flüchtlingswerk der Vereinten Nationen sagt: Der Tschad braucht dringend mehr Hilfe. Auch Einheimische sollen etwas davon haben.",
+    "q": [
+     6
+    ]
+   }
+  ],
+  "eckdaten": {
+   "beginn": {
+    "text": "2003",
+    "hinweis": "Flucht vor dem Krieg in Darfur",
+    "q": [
+     1
+    ]
+   },
+   "rechte": [
+    {
+     "text": "Oppositionsführer Succès Masra wurde 2025 zu 20 Jahren Haft verurteilt.",
+     "q": [
+      "HTD"
+     ]
+    },
+    {
+     "text": "Bei Gewalt zwischen Dörfern starben 2025 Dutzende Menschen.",
+     "q": [
+      "HTD"
+     ]
+    }
+   ],
+   "kein": {
+    "text": "Hier geht es nicht um einen Krieg vor Ort",
+    "hinweis": "Die Menschen flohen vor dem Krieg im Sudan."
+   },
+   "anmerkung": "",
+   "quellen": {
+    "HTD": {
+     "hrsg": "Human Rights Watch",
+     "titel": "World Report 2026, Tschad",
+     "datum": "2026",
+     "url": "https://www.hrw.org/world-report/2026/country-chapters/chad",
+     "kontext": ""
+    }
+   },
+   "stand": "2026-12-23"
+  },
+  "zuletzt": [
+   {
+    "d": "2026-12-21",
+    "ort": [
+     "Tiné",
+     1064.6,
+     386.4
+    ],
+    "q": [
+     {
+      "h": "Tchadinfos",
+      "d": "2026-12-22",
+      "k": "Tschadisches Nachrichtenportal, gibt die Rede des eigenen UN-Botschafters wieder",
+      "u": "https://tchadinfos.com/2026/12/22/conseil-de-securite-le-tchad-met-en-garde-le-soudan-et-invoque-son-droit-a-la-legitime-defense/"
+     },
+     {
+      "h": "Radio Dabanga",
+      "d": "2026-12-22",
+      "k": "Sudanesischer Exilsender; fasst die Sitzung des UN-Sicherheitsrats mit allen Rednern zusammen.",
+      "u": "https://www.dabangasudan.org/en/all-news/article/sharp-sudan-chad-exchange-as-unsc-warns-of-regional-escalation"
+     }
+    ],
+    "st": 5,
+    "satz": "Der Tschad warnt den Sudan im UN-Sicherheitsrat und beruft sich auf sein Recht, sich zu verteidigen.",
+    "mehr": "Er wirft dem Nachbarn vor, mit Drohnen sein Gebiet verletzt zu haben, zum Beispiel am 20. August.",
+    "offen": "Wer recht hat. Der Sudan wirft dem Tschad vor, der Miliz RSF zu helfen. Der Tschad bestreitet das und sagt, er habe Beweise gegen den Sudan. Gezeigt hat er sie bisher nicht."
+   }
+  ],
+  "alt": "Osttschad",
+  "vl": "Tschad",
+  "vo": "Osten"
+ },
+ "karte": {
+  "id": "tschad-ost",
+  "name": {
+   "$": "/text/name"
+  },
+  "land": {
+   "$": "/text/land"
+  },
+  "region": {
+   "$": "/text/region"
+  },
+  "art": {
+   "$": "/text/art"
+  },
+  "art2": {
+   "$": "/text/art2"
+  },
+  "kurz": {
+   "$": "/text/kurz"
+  },
+  "stand_datum": {
+   "$": "/text/stand_datum"
+  },
+  "beginn_jahr": {
+   "$": "/text/beginn_jahr"
+  },
+  "x": 1058.1,
+  "y": 397.7,
+  "bekannt": false,
+  "krise": "folgen",
+  "karte": {
+   "wer": "Sudans Armee VS RSF-Miliz;;Betroffen: Geflüchtete im Tschad",
+   "seit": {
+    "$": "/text/eckdaten/beginn/text"
+   },
+   "warum": "Schon ab 2003 flohen Menschen aus Darfur hierher. Seit April 2023 kämpfen im Sudan Armee und RSF um die Macht, seitdem kamen die meisten. Platz, Wasser und Geld reichen nicht.",
+   "tote": "Hier wird nicht gekämpft.",
+   "folgen": "Fast 1 Million neue Geflüchtete seit 2023, mehr als ein Drittel der Menschen dort."
+  },
+  "folgen": [
+   "hunger",
+   "flucht"
+  ],
+  "neu": "2026-12-22",
+  "sb": 62,
+  "nz": {
+   "d": "2026-12-21",
+   "k": "Tschad warnt den Sudan",
+   "o": {
+    "$": "/text/name"
+   }
+  },
+  "alt": {
+   "$": "/text/alt"
+  },
+  "vl": {
+   "$": "/text/vl"
+  },
+  "vo": {
+   "$": "/text/vo"
+  }
+ },
+ "teilen": {
+  "id": "tschad-ost",
+  "name": {
+   "$": "/text/name"
+  },
+  "land": {
+   "$": "/text/land"
+  },
+  "stand": {
+   "$": "/text/stand_datum"
+  },
+  "x": 1058.1,
+  "y": 397.7,
+  "seit": {
+   "$": "/text/eckdaten/beginn/text"
+  },
+  "wer": {
+   "$": "/karte/karte/wer"
+  },
+  "warum": {
+   "$": "/karte/karte/warum"
+  },
+  "worum": {
+   "$": "/text/verlauf/worum"
+  },
+  "q": [
+   "Reuters",
+   "UNHCR",
+   "Al Jazeera",
+   "E+Z Entwicklung und Zusammenarbeit"
+  ],
+  "st": [
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/0/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/0/satz"
+    },
+    "q": [
+     "Reuters"
+    ],
+    "f": null,
+    "p": []
+   },
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/1/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/1/satz"
+    },
+    "q": [
+     "Reuters"
+    ],
+    "f": null,
+    "p": []
+   },
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/2/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/2/satz"
+    },
+    "q": [
+     "Reuters",
+     "UNHCR",
+     "Al Jazeera"
+    ],
+    "f": {
+     "d": "tschad-ost/2/0",
+     "cap": "Grenze zum Sudan, Mai 2023: Soldaten des Tschad, während Menschen fliehen.",
+     "von": "Henry Wilkins and Arzouma Kompaoré (VOA)",
+     "liz": "gemeinfrei",
+     "a": 0
+    },
+    "p": []
+   },
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/3/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/3/satz"
+    },
+    "q": [
+     "Reuters",
+     "E+Z Entwicklung und Zusammenarbeit"
+    ],
+    "f": {
+     "d": "tschad-ost/3/0",
+     "cap": "Osten des Tschad, Mai 2023: Lager für Geflüchtete aus dem Sudan.",
+     "von": "Henry Wilkins/VOA",
+     "liz": "gemeinfrei",
+     "a": 0
+    },
+    "p": []
+   },
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/4/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/4/satz"
+    },
+    "q": [
+     "Tchadinfos",
+     "AFP"
+    ],
+    "f": {
+     "d": "tschad-ost/4/0",
+     "cap": "Sirte in Libyen, April 2026: Spezialkräfte des Tschad bei einer Übung.",
+     "von": "U.S. Air Force photo by Tech. Sgt. Katelynn Moeller",
+     "liz": "gemeinfrei",
+     "a": 0
+    },
+    "p": []
+   },
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/5/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/5/satz"
+    },
+    "q": [
+     "Tchadinfos"
+    ],
+    "f": null,
+    "p": []
+   }
+  ],
+  "tote": [],
+  "totq": [],
+  "zeitraum": "",
+  "anm": "",
+  "totst": {
+   "$": "/text/eckdaten/stand"
+  },
+  "narr": [
+   {
+    "n": {
+     "$": "/text/verlauf/gruppen/1/name"
+    },
+    "t": {
+     "$": "/text/narrative/0/konflikt/text"
+    },
+    "q": [
+     "Tchadinfos"
+    ]
+   }
+  ],
+  "n": [
+   [
+    "Lager Bredjing",
+    1060.8,
+    399.1
+   ],
+   [
+    "Adré",
+    1061.4,
+    397.9
+   ],
+   [
+    "Lager Aboutengue",
+    1060.5,
+    401.2
+   ]
+  ],
+  "alt": {
+   "$": "/text/alt"
+  },
+  "vl": {
+   "$": "/text/vl"
+  },
+  "vo": {
+   "$": "/text/vo"
+  }
+ },
+ "suche": {
+  "g": [
+   "Regierung des Tschad",
+   "Sudan",
+   "Helfer und Geldgeber"
+  ],
+  "w": "Adré Amdjarass Amtlich Arbeitsplätze Aufnahmefähigkeit Ausnahmen Belegung Berichterstattung Dach Darfur Darfurs Decke Destabilisierung Dienste Durchgangslager Einheimischen Entscheidungen Essensrationen Fachzeitschrift Flugdaten Flughafen Flughäfen Flüchtlingsforum Flüchtlingshilfe Flüchtlingswerk Geborene Geflüchteter Gegengewicht Globale Grenzverletzungen Infrastruktur Investitionen Iridimi Jazeera Jugendlichen Kamele Kantonschefs Kimiti Kredite Kriegsseite Lebensmittelhilfe Minimum Mitnehmen N'Djamena Noch Notlagen Nächte Ochsen Osttschad Osttschads Preise Preisen Prominente Rationen Reiche Reitermilizen Reportagen Satellitenbildern Schlimmeres Selbstverteidigung Sudanesen Tiné UN-Flüchtlingswerk Wassers Westlich Zaghawa Zusammenleben"
+ }
+}

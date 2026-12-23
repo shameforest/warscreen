@@ -1,0 +1,1185 @@
+{
+ "id": "nigeria-biafra",
+ "text": {
+  "id": "nigeria-biafra",
+  "name": "Nigeria, Südosten (Biafra)",
+  "land": "Nigeria",
+  "region": "Westafrika und Sahel",
+  "lat": 5.7,
+  "lon": 7.2,
+  "alltag_land": "Nigeria",
+  "art": "krieg",
+  "art2": null,
+  "kurz": "Im Südosten Nigerias fordert die Gruppe IPOB einen eigenen Staat Biafra. Armee, Bewaffnete und Banden töten dort seit 2021 Menschen. Oft bleibt unklar, wer es war.",
+  "beginn_jahr": 2021,
+  "dauer_worte": "Seit rund fünf Jahren",
+  "reichweite": "region",
+  "eckdaten": {
+   "beginn": {
+    "text": "2021",
+    "hinweis": "Die Gewalt im Südosten nimmt zu",
+    "q": [
+     1,
+     2
+    ]
+   },
+   "rechte": [
+    {
+     "text": "Amnesty wirft Armee und Polizei rechtswidrige Tötungen, Folter und das Verschwindenlassen von Menschen vor.",
+     "q": [
+      2
+     ]
+    },
+    {
+     "text": "Menschen, die sich nicht an das montägliche Ausgehverbot der IPOB hielten, wurden laut Amnesty geschlagen oder getötet.",
+     "q": [
+      2
+     ]
+    }
+   ],
+   "zivil": {
+    "text": "rund 140",
+    "von": 144,
+    "bis": null,
+    "hinweis": "",
+    "q": [
+     "U"
+    ]
+   },
+   "soldaten": {
+    "text": "rund 560",
+    "von": 558,
+    "bis": null,
+    "hinweis": "",
+    "q": [
+     "U"
+    ]
+   },
+   "gezaehlt": {
+    "ab": "Januar 2021",
+    "bis": "November 2026",
+    "gebiet": "Kämpfe und Angriffe der IPOB",
+    "gesamt": [
+     404,
+     1071
+    ]
+   },
+   "mehr": [
+    1
+   ],
+   "anmerkung": "Ein britischer Lagebericht nennt über 3.000 Tote von Januar 2021 bis Juli 2025. Darin stecken auch Taten von Banden und Unbekannten.",
+   "quellen": {
+    "U": {
+     "hrsg": "UCDP, Universität Uppsala",
+     "titel": "Georeferenced Event Dataset 26.1 und Monatsdaten bis November 2026 (CC BY 4.0), eigene Auswertung",
+     "datum": "2026-11",
+     "url": "https://ucdp.uu.se/downloads/",
+     "kontext": "Forschungsprogramm in Schweden, das seit Jahrzehnten Kriegstote zählt."
+    }
+   },
+   "stand": "2026-12-23"
+  },
+  "verlauf": {
+   "wo": "Betroffen sind die Bundesstaaten im Südosten Nigerias, vor allem Imo und Anambra.",
+   "worum": "Eine Bewegung will einen eigenen Staat Biafra. Der nigerianische Staat hat sie verboten.",
+   "menschen": "Bewohner fürchten Bewaffnete und Einsätze der Armee. Jahrelang blieben montags Märkte und Schulen zu.",
+   "bleibt": "Der Anführer der Bewegung sitzt lebenslang in Haft und wehrt sich vor Gericht. Die Kämpfe gehen weiter.",
+   "gruppen": [
+    {
+     "k": "ipob",
+     "typ": "bewaffnete",
+     "name": "Indigenous People of Biafra",
+     "wer": "Bewegung für die Unabhängigkeit, kurz IPOB, mit einem bewaffneten Arm. Nigeria hat sie 2017 verboten.",
+     "will": "Sie will einen eigenen Staat Biafra.",
+     "q": [
+      1,
+      3
+     ],
+     "helfer": [],
+     "sagt": null,
+     "anders": null,
+     "recht": null
+    },
+    {
+     "k": "nigeria",
+     "typ": "regierung",
+     "name": "Nigeria",
+     "wer": "Die Regierung, die Armee und von Gouverneuren gegründete Milizen.",
+     "will": "Sie will die Einheit des Landes erhalten und die Gruppe zerschlagen.",
+     "q": [
+      1,
+      2,
+      3
+     ],
+     "helfer": [],
+     "sagt": null,
+     "anders": null,
+     "recht": null
+    },
+    {
+     "k": "menschen",
+     "typ": "menschen",
+     "name": "Menschen im Südosten",
+     "wer": "Die meisten gehören zum Volk der Igbo.",
+     "will": null,
+     "q": [
+      5,
+      2
+     ],
+     "helfer": [],
+     "sagt": {
+      "text": "Ein Überlebender aus Ihiala erzählt, die Angreifer kamen mit Gewehren und Macheten.",
+      "q": [
+       2
+      ]
+     },
+     "anders": null,
+     "recht": null
+    }
+   ],
+   "stationen": [
+    {
+     "jahr": "1967–1970",
+     "satz": "Der Südosten ruft den Staat Biafra aus. Nach einem Krieg gehört er wieder zu Nigeria.",
+     "warum": null,
+     "q": [
+      9
+     ],
+     "lage": [
+      [
+       "ipob",
+       "streit",
+       "nigeria"
+      ]
+     ],
+     "nr": "0",
+     "text": "1967 ruft der Südosten Nigerias den Staat Biafra aus. Der Krieg endet 1970, Biafra gehört wieder zu Nigeria. Schätzungen sprechen von einer bis drei Millionen Toten [9]."
+    },
+    {
+     "jahr": "2017–2020",
+     "satz": "Nigeria verbietet die Bewegung. Sie gründet einen bewaffneten Arm.",
+     "warum": null,
+     "q": [
+      1
+     ],
+     "lage": [
+      [
+       "nigeria",
+       "druck",
+       "ipob"
+      ]
+     ],
+     "nr": "1",
+     "text": "Jahrzehnte später fordert die Bewegung IPOB erneut einen eigenen Staat. 2017 verbietet Nigeria sie. 2020 gründet sie einen bewaffneten Arm [1]."
+    },
+    {
+     "jahr": "2021",
+     "satz": "Ihr Anführer Nnamdi Kanu wird festgenommen. Die Gewalt nimmt zu.",
+     "warum": "Die Bewegung ruft die Menschen auf, montags zu Hause zu bleiben.",
+     "q": [
+      1,
+      2
+     ],
+     "lage": [
+      [
+       "ipob",
+       "kampf",
+       "nigeria"
+      ],
+      [
+       "ipob",
+       "druck",
+       "menschen"
+      ]
+     ],
+     "nr": "2",
+     "beginn": {
+      "$": "/text/eckdaten/beginn/hinweis"
+     },
+     "text": "Im Juni 2021 wird ihr Anführer Nnamdi Kanu festgenommen [1]. Die IPOB ruft dazu auf, montags zu Hause zu bleiben. Wer sich nicht daran hält, wird teils geschlagen oder getötet [2]."
+    },
+    {
+     "jahr": "2024",
+     "satz": "In keinem Jahr seit 2021 sind hier mehr Tote durch Gewalt belegt: rund 190.",
+     "warum": null,
+     "q": [
+      "U"
+     ],
+     "lage": [],
+     "nr": "nu",
+     "text": "Die Gewalt geht weiter. 2024 ist das Jahr mit den meisten belegten Toten seit 2021: rund 190."
+    },
+    {
+     "jahr": "2025–2026",
+     "satz": "Ein Gericht verurteilt Kanu zu lebenslanger Haft. Die Armee greift Lager in Imo an.",
+     "warum": null,
+     "q": [
+      1,
+      3
+     ],
+     "lage": [
+      [
+       "nigeria",
+       "kampf",
+       "ipob"
+      ]
+     ],
+     "nr": "3",
+     "text": "Im November 2025 verurteilt ein Gericht Kanu zu lebenslanger Haft [1]. Er legt Berufung ein [7]. Ende November 2026 greift die Armee Lager in Imo an [3]."
+    }
+   ]
+  },
+  "entstehung": "Am 30. Mai 1967 wurde im Südosten der Staat Biafra ausgerufen. Der Krieg endete im Januar 1970, Schätzungen sprechen von einer bis drei Millionen Toten [9]. Die Bewegung Indigenous People of Biafra (IPOB) greift die Forderung nach einem eigenen Staat wieder auf. 2017 wurde sie verboten, 2020 gründete sie den bewaffneten Arm Eastern Security Network. Im Juni 2021 wurde ihr Anführer Nnamdi Kanu festgenommen [1]. Ab August 2021 rief die IPOB dazu auf, montags zu Hause zu bleiben. Wer sich nicht daran hielt, wurde teils geschlagen oder getötet [2]. Neben ihr sind Banden, Milizen und unbekannte Bewaffnete aktiv [2].",
+  "stand": "Am 20. November 2025 verurteilte ein Gericht Kanu zu lebenslanger Haft [1]. Er legte Berufung ein und verlangt Freispruch [7]. Im Februar 2026 erklärte die IPOB das Ausgehverbot am Montag für beendet [5], kurz zuvor hatte der Gouverneur von Anambra den Markt in Onitsha schließen lassen, weil Händler montags nicht öffneten. Eine Abspaltung hatte das Verbot weiter durchgesetzt [6]. Im November 2026 meldete die IPOB einen großen Armeeeinsatz in Imo [4]. Die Armee gab an, vom 28. bis 30. November mehrere Kämpfer getötet und Lager zerstört zu haben [3].",
+  "ausblick": "Über Kanus Berufung wird noch entschieden. Die IPOB fordert, dass sich die Armee aus den betroffenen Gebieten zurückzieht, und verlangt eine Untersuchung unter Aufsicht der Vereinten Nationen [4]. Die Armee sieht die Gruppe geschwächt [3].",
+  "umstritten": "Für viele Angriffe ist niemand sicher als Täter bekannt, in der Region spricht man von „unbekannten Bewaffneten“. Die Behörden machen meist die IPOB verantwortlich, sie bestreitet das [2]. Die IPOB sprach im November 2026 von mehr als 3.000 Soldaten und Luftangriffen auf Zivilisten. Eine Stellungnahme der Armee dazu enthält der Bericht nicht [4].",
+  "befunde": [
+   {
+    "text": "Amnesty International sieht Verantwortung auf mehreren Seiten: bei Bewaffneten, Banden, der staatlich gestützten Miliz Ebube Agu sowie bei Armee und Polizei.",
+    "q": [
+     2
+    ]
+   }
+  ],
+  "narrative": [
+   {
+    "k": "ipob",
+    "konflikt": {
+     "text": "Die IPOB nennt den Einsatz in Imo eine politische Rache und die Fortsetzung eines Völkermords an den Menschen in Biafra.",
+     "q": [
+      4
+     ]
+    },
+    "ziele": {
+     "text": "Sie fordert eine friedliche Volksabstimmung unter internationaler Aufsicht über die politische Zukunft des Südostens.",
+     "q": [
+      8
+     ]
+    },
+    "gegner": {
+     "text": "Sie wirft der Regierung vor, friedliche Städte und Dörfer mit massiver Gewalt anzugreifen.",
+     "q": [
+      4
+     ]
+    },
+    "unterstuetzer": []
+   },
+   {
+    "k": "nigeria",
+    "konflikt": {
+     "text": "Die Armee spricht von Aufständischen, gegen die sie nach Hinweisen aus der Bevölkerung vorgehe.",
+     "q": [
+      3
+     ]
+    },
+    "ziele": {
+     "text": "Sie sagt, die Einsätze hätten die Fähigkeiten der Gruppe weiter geschwächt.",
+     "q": [
+      3
+     ]
+    },
+    "gegner": {
+     "text": "Die Behörden machen die IPOB und ihren bewaffneten Arm für die meisten tödlichen Angriffe verantwortlich.",
+     "q": [
+      2
+     ]
+    },
+    "unterstuetzer": []
+   }
+  ],
+  "blickwinkel": [
+   {
+    "wer": "Ebulie, überlebte einen Angriff in Ihiala",
+    "sicht": "Die „unbekannten Bewaffneten“ kämen mit Gewehren, Messern und Macheten.",
+    "q": [
+     2
+    ]
+   },
+   {
+    "wer": "Kenneth Ayogu, Schuhhändler in Onitsha",
+    "sicht": "Sein Laden soll beim Umbau des Marktes abgerissen werden. Dabei habe er immer Abgaben an den Staat gezahlt, sagt er.",
+    "q": [
+     6
+    ]
+   }
+  ],
+  "groesse": [
+   {
+    "worte": "In wenigen Jahren wurden Tausende Menschen getötet.",
+    "beleg": {
+     "zahl": "mehr als 3.000 Getötete",
+     "bezug": "Januar 2021 bis Juli 2025, alle Seiten",
+     "stand": "2026-04",
+     "q": [
+      1
+     ]
+    }
+   },
+   {
+    "worte": "Mehr als vier Jahre lang blieben montags viele Geschäfte zu.",
+    "beleg": {
+     "zahl": "August 2021 bis Februar 2026",
+     "bezug": "Aufruf der IPOB, montags zu Hause zu bleiben",
+     "stand": "2026-02-08",
+     "q": [
+      6,
+      5
+     ]
+    }
+   }
+  ],
+  "warum": {
+   "text": "Bei vielen Angriffen im Südosten ist nicht geklärt, wer sie verübt hat. Behörden und IPOB beschuldigen einander [2]. Das macht es schwer, den Konflikt in einem Satz zu erzählen. Aus Nigeria berichten internationale Medien zudem häufiger über Angriffe im Norden und in der Mitte des Landes. Der Krieg um Biafra in den 1960er Jahren ist in Deutschland vielen Älteren ein Begriff, der heutige Konflikt kaum.",
+   "gruende": [
+    "ueberlagerung",
+    "benennung"
+   ],
+   "art": "einschätzung"
+  },
+  "stand_datum": "2026-12-23",
+  "deutschland": null,
+  "deutsch_lesen": [],
+  "quellen": [
+   {
+    "n": 1,
+    "titel": "Country policy and information note: separatist groups in the South East, Nigeria, April 2026",
+    "hrsg": "Britisches Innenministerium",
+    "datum": "2026-04",
+    "url": "https://www.gov.uk/government/publications/nigeria-country-policy-and-information-notes/country-policy-and-information-note-separatist-groups-in-the-south-east-nigeria-april-2026-accessible",
+    "typ": "staat",
+    "kontext": "Lagebericht für Asylverfahren, wertet viele Quellen aus."
+   },
+   {
+    "n": 2,
+    "titel": "Nigeria: Thousands killed, hundreds forcibly disappeared in two years in South-East region",
+    "hrsg": "Amnesty International",
+    "datum": "2025-08-13",
+    "url": "https://www.amnesty.org/en/latest/news/2025/08/nigeria-thousands-killed-hundreds-forcibly-disappeared-two-years-south-east/",
+    "typ": "ngo",
+    "kontext": "Untersuchung mit 100 Gesprächen, benennt Taten aller Seiten."
+   },
+   {
+    "n": 3,
+    "titel": "Nigerian troops kill ‘several’ IPOB fighters, destroy camps – Official",
+    "hrsg": "Premium Times",
+    "datum": "2026-12-02",
+    "url": "https://www.premiumtimesng.com/news/top-news/929581-nigerian-troops-kill-several-ipob-fighters-destroy-camps-official.html",
+    "typ": "medien",
+    "kontext": "Nigerianische Zeitung, Angaben der Armee."
+   },
+   {
+    "n": 4,
+    "titel": "IPOB raises alarm over alleged unprovoked military siege in Imo, alerts international community",
+    "hrsg": "Parrot Nigeria",
+    "datum": "2026-11-17",
+    "url": "https://parrotnigeria.com/2026/11/17/ipob-raises-alarm-over-alleged-unprovoked-military-siege-in-imo-alerts-international-community/",
+    "typ": "medien",
+    "kontext": "Gibt eine Erklärung der IPOB wieder."
+   },
+   {
+    "n": 5,
+    "titel": "IPOB orders permanent cancellation of Monday sit-at-home, asks Soludo not to seal shops",
+    "hrsg": "Champion",
+    "datum": "2026-02-08",
+    "url": "https://championnews.com.ng/2026/02/08/ipob-orders-permanent-cancellation-of-monday-sit-at-home-asks-soludo-not-to-seal-shops/",
+    "typ": "medien",
+    "kontext": "Nigerianische Zeitung, zitiert die IPOB."
+   },
+   {
+    "n": 6,
+    "titel": "How Soludo Ended Monday Sit-At-Home, Pushed Onitsha Traders Into Sleepless Nights",
+    "hrsg": "Leadership",
+    "datum": "2026-02-07",
+    "url": "https://leadership.ng/how-soludo-ended-monday-sit-at-home-pushed-onitsha-traders-into-sleepless-nights/",
+    "typ": "medien",
+    "kontext": "Nigerianische Zeitung, Gespräche mit Händlern."
+   },
+   {
+    "n": 7,
+    "titel": "Nnamdi Kanu appeals against terrorism conviction, seeks acquittal from all charges",
+    "hrsg": "Premium Times",
+    "datum": "2026-02-04",
+    "url": "https://www.premiumtimesng.com/regional/ssouth-east/854363-nnamdi-kanu-appeals-against-terrorism-conviction-seeks-acquittal-from-all-charges.html",
+    "typ": "medien",
+    "kontext": "Bericht über die Berufung."
+   },
+   {
+    "n": 8,
+    "titel": "IPOB commends U.S. lawmakers, calls for referendum on Biafra",
+    "hrsg": "Vanguard",
+    "datum": "2026-03-26",
+    "url": "https://www.vanguardngr.com/2026/03/ipob-commends-u-s-lawmakers-calls-for-referendum-on-biafra/amp",
+    "typ": "medien",
+    "kontext": "Nigerianische Zeitung. Genutzt für die Ziele der IPOB."
+   },
+   {
+    "n": 9,
+    "titel": "Biafra War",
+    "hrsg": "GlobalSecurity.org",
+    "datum": "2026",
+    "url": "https://www.globalsecurity.org/military/world/war/biafra.htm",
+    "typ": "forschung",
+    "kontext": "US-Informationsdienst, Überblick über den Krieg von 1967 bis 1970."
+   }
+  ],
+  "stimmen": [],
+  "echo": [],
+  "zuletzt": [
+   {
+    "d": "2026-11-30",
+    "ort": [
+     "Orlu",
+     978.1,
+     454.9
+    ],
+    "q": [
+     {
+      "h": "Premium Times",
+      "d": "2026-12-02",
+      "k": "Nigerianische Zeitung, Angaben der Armee.",
+      "u": "https://www.premiumtimesng.com/news/top-news/929581-nigerian-troops-kill-several-ipob-fighters-destroy-camps-official.html"
+     },
+     {
+      "h": "Parrot Nigeria",
+      "d": "2026-11-17",
+      "k": "Gibt eine Erklärung der IPOB wieder.",
+      "u": "https://parrotnigeria.com/2026/11/17/ipob-raises-alarm-over-alleged-unprovoked-military-siege-in-imo-alerts-international-community/"
+     }
+    ],
+    "satz": "Die Armee meldet: In Imo hat sie mehrere Kämpfer der IPOB getötet und Lager zerstört.",
+    "mehr": "Der Einsatz lief vom 28. bis 30. November. Die IPOB hatte schon Mitte November von einem großen Armeeeinsatz berichtet und eine Untersuchung unter Aufsicht der UN verlangt.",
+    "offen": "Eine unabhängige Bestätigung fanden wir nicht. Über die Berufung des Anführers Nnamdi Kanu ist noch nicht entschieden."
+   }
+  ],
+  "alt": "Biafra (Südosten Nigerias)",
+  "vl": "Nigeria",
+  "vo": "Südosten (Biafra)"
+ },
+ "karte": {
+  "id": "nigeria-biafra",
+  "x": 978.9,
+  "y": 455.6,
+  "name": {
+   "$": "/text/name"
+  },
+  "land": {
+   "$": "/text/land"
+  },
+  "region": {
+   "$": "/text/region"
+  },
+  "art": {
+   "$": "/text/art"
+  },
+  "art2": null,
+  "kurz": {
+   "$": "/text/kurz"
+  },
+  "stand_datum": {
+   "$": "/text/stand_datum"
+  },
+  "beginn_jahr": {
+   "$": "/text/beginn_jahr"
+  },
+  "bekannt": false,
+  "krise": "krieg",
+  "karte": {
+   "wer": "Nigeria VS Biafra-Bewegung (IPOB)",
+   "seit": {
+    "$": "/text/eckdaten/beginn/text"
+   },
+   "warum": "Schon 1967 rief der Südosten einen eigenen Staat Biafra aus und verlor den Krieg. Die IPOB fordert ihn erneut. Nigeria verbot sie 2017 und nahm 2021 ihren Anführer fest.",
+   "tote": "Belegt: rund 140 Zivilisten, rund 560 Kämpfer.",
+   "folgen": "Montags blieben Märkte und Schulen mehr als vier Jahre lang oft zu."
+  },
+  "folgen": [],
+  "neu": "2026-12-02",
+  "sb": 78,
+  "nz": {
+   "d": "2026-11-30",
+   "k": "Armee meldet Einsatz in Imo",
+   "o": "Nigeria, Südosten"
+  },
+  "alt": {
+   "$": "/text/alt"
+  },
+  "vl": {
+   "$": "/text/vl"
+  },
+  "vo": {
+   "$": "/text/vo"
+  }
+ },
+ "teilen": {
+  "id": "nigeria-biafra",
+  "name": {
+   "$": "/text/name"
+  },
+  "land": {
+   "$": "/text/land"
+  },
+  "stand": {
+   "$": "/text/stand_datum"
+  },
+  "x": 978.9,
+  "y": 455.6,
+  "seit": {
+   "$": "/text/eckdaten/beginn/text"
+  },
+  "wer": {
+   "$": "/karte/karte/wer"
+  },
+  "warum": {
+   "$": "/karte/karte/warum"
+  },
+  "worum": {
+   "$": "/text/verlauf/worum"
+  },
+  "q": [
+   "GlobalSecurity.org",
+   "Britisches Innenministerium",
+   "Amnesty International"
+  ],
+  "st": [
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/0/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/0/satz"
+    },
+    "q": [
+     "GlobalSecurity.org"
+    ],
+    "f": {
+     "d": "nigeria-biafra/0/0",
+     "cap": "Calabar, 1968: Helfer laden Kisten mit Trockenfisch aus.",
+     "von": "CDC/ Dr. Lyle Conrad",
+     "liz": "gemeinfrei",
+     "a": 0
+    },
+    "p": []
+   },
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/1/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/1/satz"
+    },
+    "q": [
+     "Britisches Innenministerium"
+    ],
+    "f": null,
+    "p": []
+   },
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/2/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/2/satz"
+    },
+    "q": [
+     "Britisches Innenministerium",
+     "Amnesty International"
+    ],
+    "f": null,
+    "p": [
+     [
+      975.1,
+      453.6
+     ],
+     [
+      975.8,
+      462
+     ],
+     [
+      976.5,
+      452.2
+     ],
+     [
+      976.5,
+      452.9
+     ],
+     [
+      977.2,
+      451.5
+     ],
+     [
+      977.2,
+      452.9
+     ],
+     [
+      977.2,
+      454.3
+     ],
+     [
+      977.2,
+      455
+     ],
+     [
+      977.2,
+      455.7
+     ],
+     [
+      977.2,
+      456.4
+     ],
+     [
+      977.2,
+      457.8
+     ],
+     [
+      977.2,
+      459.9
+     ],
+     [
+      977.9,
+      448
+     ],
+     [
+      977.9,
+      450.8
+     ],
+     [
+      977.9,
+      451.5
+     ],
+     [
+      977.9,
+      452.9
+     ],
+     [
+      977.9,
+      454.3
+     ],
+     [
+      977.9,
+      455
+     ],
+     [
+      977.9,
+      455.7
+     ],
+     [
+      977.9,
+      457.1
+     ],
+     [
+      978.6,
+      452.9
+     ],
+     [
+      978.6,
+      454.3
+     ],
+     [
+      978.6,
+      456.4
+     ],
+     [
+      978.6,
+      457.1
+     ],
+     [
+      978.6,
+      462
+     ],
+     [
+      979.3,
+      457.1
+     ],
+     [
+      980,
+      446.6
+     ],
+     [
+      980,
+      457.1
+     ],
+     [
+      980,
+      459.9
+     ],
+     [
+      980.7,
+      449.4
+     ],
+     [
+      980.7,
+      450.1
+     ],
+     [
+      980.7,
+      450.8
+     ],
+     [
+      981.4,
+      452.9
+     ],
+     [
+      981.4,
+      459.9
+     ],
+     [
+      981.4,
+      460.6
+     ],
+     [
+      982.1,
+      452.9
+     ],
+     [
+      982.1,
+      453.6
+     ],
+     [
+      982.1,
+      458.5
+     ],
+     [
+      982.1,
+      459.9
+     ],
+     [
+      982.8,
+      452.9
+     ],
+     [
+      982.8,
+      454.3
+     ],
+     [
+      982.8,
+      457.8
+     ],
+     [
+      983.5,
+      451.5
+     ]
+    ]
+   },
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/3/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/3/satz"
+    },
+    "q": [
+     "UCDP"
+    ],
+    "f": null,
+    "p": [
+     [
+      975.1,
+      450.8
+     ],
+     [
+      976.5,
+      455.7
+     ],
+     [
+      977.2,
+      452.2
+     ],
+     [
+      977.2,
+      452.9
+     ],
+     [
+      977.2,
+      454.3
+     ],
+     [
+      977.2,
+      456.4
+     ],
+     [
+      977.9,
+      448
+     ],
+     [
+      977.9,
+      450.8
+     ],
+     [
+      977.9,
+      452.2
+     ],
+     [
+      977.9,
+      452.9
+     ],
+     [
+      977.9,
+      453.6
+     ],
+     [
+      977.9,
+      454.3
+     ],
+     [
+      977.9,
+      455.7
+     ],
+     [
+      977.9,
+      456.4
+     ],
+     [
+      977.9,
+      457.1
+     ],
+     [
+      978.6,
+      453.6
+     ],
+     [
+      978.6,
+      454.3
+     ],
+     [
+      978.6,
+      455.7
+     ],
+     [
+      978.6,
+      456.4
+     ],
+     [
+      978.6,
+      457.8
+     ],
+     [
+      979.3,
+      452.2
+     ],
+     [
+      979.3,
+      453.6
+     ],
+     [
+      979.3,
+      454.3
+     ],
+     [
+      979.3,
+      455
+     ],
+     [
+      980,
+      448
+     ],
+     [
+      980,
+      453.6
+     ],
+     [
+      980,
+      455
+     ],
+     [
+      980,
+      456.4
+     ],
+     [
+      980,
+      459.9
+     ],
+     [
+      980.7,
+      447.3
+     ],
+     [
+      980.7,
+      449.4
+     ],
+     [
+      980.7,
+      450.1
+     ],
+     [
+      980.7,
+      450.8
+     ],
+     [
+      981.4,
+      452.9
+     ],
+     [
+      981.4,
+      454.3
+     ],
+     [
+      982.1,
+      455.7
+     ],
+     [
+      982.1,
+      457.1
+     ],
+     [
+      982.8,
+      456.4
+     ],
+     [
+      984.2,
+      450.8
+     ],
+     [
+      984.9,
+      450.1
+     ],
+     [
+      985.6,
+      453.6
+     ]
+    ]
+   },
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/4/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/4/satz"
+    },
+    "q": [
+     "Britisches Innenministerium",
+     "Premium Times"
+    ],
+    "f": null,
+    "p": [
+     [
+      975.8,
+      450.8
+     ],
+     [
+      976.5,
+      453.6
+     ],
+     [
+      976.5,
+      454.3
+     ],
+     [
+      977.2,
+      452.9
+     ],
+     [
+      977.2,
+      454.3
+     ],
+     [
+      977.2,
+      455
+     ],
+     [
+      977.2,
+      455.7
+     ],
+     [
+      977.2,
+      457.8
+     ],
+     [
+      977.9,
+      452.9
+     ],
+     [
+      977.9,
+      454.3
+     ],
+     [
+      977.9,
+      455.7
+     ],
+     [
+      977.9,
+      456.4
+     ],
+     [
+      978.6,
+      451.5
+     ],
+     [
+      978.6,
+      452.9
+     ],
+     [
+      978.6,
+      453.6
+     ],
+     [
+      978.6,
+      454.3
+     ],
+     [
+      978.6,
+      455
+     ],
+     [
+      978.6,
+      455.7
+     ],
+     [
+      978.6,
+      457.1
+     ],
+     [
+      979.3,
+      453.6
+     ],
+     [
+      979.3,
+      454.3
+     ],
+     [
+      979.3,
+      455
+     ],
+     [
+      979.3,
+      461.3
+     ],
+     [
+      980,
+      447.3
+     ],
+     [
+      980,
+      453.6
+     ],
+     [
+      980,
+      454.3
+     ],
+     [
+      980,
+      455
+     ],
+     [
+      980,
+      460.6
+     ],
+     [
+      980.7,
+      449.4
+     ],
+     [
+      980.7,
+      450.1
+     ],
+     [
+      980.7,
+      450.8
+     ],
+     [
+      980.7,
+      451.5
+     ],
+     [
+      980.7,
+      452.9
+     ],
+     [
+      983.5,
+      423.5
+     ],
+     [
+      984.9,
+      450.1
+     ]
+    ]
+   }
+  ],
+  "tote": [
+   {
+    "k": "Zivilisten",
+    "t": {
+     "$": "/text/eckdaten/zivil/text"
+    },
+    "h": ""
+   },
+   {
+    "k": "Soldaten und Kämpfer",
+    "t": {
+     "$": "/text/eckdaten/soldaten/text"
+    },
+    "h": ""
+   }
+  ],
+  "totq": [
+   "UCDP",
+   "Britisches Innenministerium"
+  ],
+  "zeitraum": "Januar 2021 bis November 2026, Kämpfe und Angriffe der IPOB",
+  "anm": {
+   "$": "/text/eckdaten/anmerkung"
+  },
+  "totst": {
+   "$": "/text/eckdaten/stand"
+  },
+  "narr": [
+   {
+    "n": {
+     "$": "/text/verlauf/gruppen/0/name"
+    },
+    "t": {
+     "$": "/text/narrative/0/konflikt/text"
+    },
+    "q": [
+     "Parrot Nigeria"
+    ]
+   },
+   {
+    "n": "Nigeria",
+    "t": {
+     "$": "/text/narrative/1/konflikt/text"
+    },
+    "q": [
+     "Premium Times"
+    ]
+   }
+  ],
+  "n": [
+   [
+    "Enugu",
+    980.6,
+    450
+   ],
+   [
+    "Umuahia",
+    980.5,
+    456.9
+   ],
+   [
+    "Onitsha",
+    976.7,
+    452.3
+   ],
+   [
+    "Orlu",
+    978.1,
+    454.9
+   ]
+  ],
+  "alt": {
+   "$": "/text/alt"
+  },
+  "vl": {
+   "$": "/text/vl"
+  },
+  "vo": {
+   "$": "/text/vo"
+  }
+ },
+ "suche": {
+  "g": [
+   "Indigenous People of Biafra",
+   "Nigeria"
+  ],
+  "w": "Anambra Armeeeinsatz Aufruf Aufsicht Aufständischen Ausgehverbot Ayogu Begriff Berufung Biafra Eastern Ebube Ebulie Fortsetzung Freispruch Fähigkeiten Gewehren Gouverneuren Hinweisen IPOB Igbo Ihiala Indigenous Jahrelang Kanu Kanus Kenneth Laden Lagebericht Macheten Marktes Messern Montag Märkte Neben Network Nnamdi Onitsha People Rache Satz Schuhhändler Security Südostens Umbau Verschwindenlassen Volksabstimmung Völkermords Älteren Überlebender"
+ }
+}

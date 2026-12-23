@@ -1,0 +1,1103 @@
+{
+ "id": "armenien",
+ "text": {
+  "id": "armenien",
+  "name": "Armenien, Vertriebene aus Bergkarabach",
+  "land": "Armenien",
+  "region": "Naher Osten und Kaukasus",
+  "lat": 40.2,
+  "lon": 44.8,
+  "alltag_land": "Armenien",
+  "art": "zuflucht",
+  "art2": "schwebe",
+  "kurz": "Über hunderttausend Armenier flohen 2023 aus Bergkarabach nach Armenien. Sie suchen Wohnungen und kämpfen um Rechte, die im Friedensprozess kaum vorkommen.",
+  "beginn_jahr": 2023,
+  "dauer_worte": "Wer kurz vor der Flucht eingeschult wurde, geht heute in die vierte Klasse",
+  "reichweite": "land",
+  "verlauf": {
+   "wo": "Armenien ist ein kleines Land südlich des Kaukasus, zwischen der Türkei und Aserbaidschan.",
+   "worum": "Viele Armenier sind aus ihrer Heimat Bergkarabach geflohen und kämpfen um ihre Rechte.",
+   "menschen": "Sie suchen Wohnungen und Arbeit. Die monatliche Hilfe vom Staat läuft 2027 aus.",
+   "bleibt": "Armenien will Frieden mit Aserbaidschan. Die Rückkehr der Geflohenen kommt dabei kaum noch vor.",
+   "gruppen": [
+    {
+     "k": "geflohene",
+     "typ": "menschen",
+     "name": "Geflohene Armenier",
+     "wer": "Sie lebten in Bergkarabach, einem Gebiet in Aserbaidschan.",
+     "will": "Manche fürchten um ihr Recht auf Rückkehr und um ihren Besitz.",
+     "q": [
+      4,
+      8
+     ],
+     "helfer": [
+      {
+       "wer": "Regierung Armeniens",
+       "womit": "Sie hilft beim Hauskauf. Dafür muss man die armenische Staatsbürgerschaft haben.",
+       "grund": null,
+       "eigen": null,
+       "q": [
+        4
+       ],
+       "kurz": null,
+       "ab": 2023
+      },
+      {
+       "wer": "Europäische Union",
+       "womit": "Sie bezahlt Nothilfe und hilft beim Einleben in Armenien.",
+       "grund": "Die EU sagt: Die Menschen sollen versorgt sein und dazugehören.",
+       "eigen": null,
+       "q": [
+        12
+       ],
+       "kurz": "EU",
+       "ab": 2023
+      }
+     ],
+     "anders": {
+      "text": "Die Geflohenen wollen ihr Recht auf Rückkehr behalten. Ein Beamter der EU sagt: Darüber spricht sie lieber nicht. Das Parlament der EU fordert dieses Recht aber.",
+      "q": [
+       8,
+       7
+      ]
+     }
+    },
+    {
+     "k": "armenien",
+     "typ": "regierung",
+     "name": "Regierung Armeniens",
+     "wer": "Regierungschef ist Nikol Paschinjan.",
+     "will": "Sie hält eine Rückkehr nicht für möglich. Die Menschen sollen in Armenien bleiben.",
+     "q": [
+      4,
+      5
+     ],
+     "helfer": [
+      {
+       "wer": "Europäische Union",
+       "womit": "Sie gibt Geld für Wirtschaft, Straßen und Energie. Die Armee bekommt Ausrüstung, aber keine Waffen.",
+       "grund": "Die EU sagt: Armenien soll stärker werden und näher an die EU rücken.",
+       "eigen": null,
+       "q": [
+        12
+       ],
+       "kurz": "EU",
+       "ab": 2024
+      },
+      {
+       "wer": "Amerika (USA)",
+       "womit": "Es vermittelte 2025 ein Abkommen mit Aserbaidschan.",
+       "grund": null,
+       "eigen": "Die Regierung in Washington wirbt mit großen Geschäften in beiden Ländern.",
+       "q": [
+        13,
+        10
+       ],
+       "kurz": "USA",
+       "ab": 2025
+      }
+     ],
+     "anders": {
+      "text": "Einige in der EU verlangen, dass die Geflohenen zurückdürfen. Armeniens Regierung schweigt dazu, um den Frieden nicht zu gefährden.",
+      "q": [
+       5,
+       7
+      ]
+     }
+    },
+    {
+     "k": "aserbaidschan",
+     "typ": "ausland",
+     "name": "Aserbaidschan",
+     "wer": "Das Nachbarland. Bergkarabach gehört zu seinem Staatsgebiet.",
+     "will": "Es sagt, die Armenier seien freiwillig gegangen.",
+     "q": [
+      7,
+      8
+     ],
+     "helfer": [
+      {
+       "wer": "Türkei",
+       "womit": "Sie ist der engste Verbündete. Ihre Drohnen halfen im Krieg 2020 entscheidend.",
+       "grund": null,
+       "eigen": "Fachleute sagen: Sie will im Kaukasus mehr Einfluss.",
+       "q": [
+        13
+       ],
+       "kurz": "Türkei",
+       "ab": 2020
+      },
+      {
+       "wer": "Deutschland",
+       "womit": "Eine deutsche Staatsfirma kauft Gas aus Aserbaidschan. Das bringt dem Land Geld.",
+       "grund": "Die Firma sagt: So hat Europa sicher genug Gas.",
+       "eigen": null,
+       "q": [
+        9
+       ],
+       "kurz": null,
+       "ab": 2025
+      }
+     ],
+     "anders": {
+      "text": "Das Parlament der EU fordert, dass die Armenier zurückdürfen. Aserbaidschan weist das zurück. Gas aus Aserbaidschan fließt trotzdem nach Europa.",
+      "q": [
+       7,
+       9
+      ]
+     }
+    }
+   ],
+   "stationen": [
+    {
+     "jahr": "2023",
+     "satz": "Aserbaidschans Armee greift Bergkarabach an. Über hunderttausend Armenier fliehen.",
+     "warum": "Das Gebiet gehört zu Aserbaidschan. Dort lebten aber vor allem Armenier, lange mit eigener Führung.",
+     "q": [
+      4,
+      5,
+      8
+     ],
+     "lage": [
+      [
+       "aserbaidschan",
+       "gewalt",
+       "geflohene"
+      ],
+      [
+       "armenien",
+       "hilfe",
+       "geflohene"
+      ]
+     ],
+     "nr": "0",
+     "beginn": {
+      "$": "/text/eckdaten/beginn/hinweis"
+     },
+     "text": "Bergkarabach gehört zu Aserbaidschan, bewohnt wird es aber vor allem von Armeniern mit eigener Führung. 2023 greift Aserbaidschans Armee an und übernimmt die Kontrolle. Mehr als hunderttausend Menschen fliehen nach Armenien [4][5][8]."
+    },
+    {
+     "jahr": "2023",
+     "satz": "Das höchste Gericht der Vereinten Nationen verlangt, dass sie sicher zurückkehren dürfen.",
+     "warum": null,
+     "q": [
+      6
+     ],
+     "lage": [
+      [
+       "aserbaidschan",
+       "streit",
+       "geflohene"
+      ]
+     ],
+     "nr": "1",
+     "text": "Zwei Monate später ordnet das höchste Gericht der UN an, dass Aserbaidschan eine sichere Rückkehr ermöglichen muss [6]. Aserbaidschan sagt, die Menschen seien freiwillig gegangen [7]."
+    },
+    {
+     "jahr": "2025",
+     "satz": "Beide Länder verhandeln über Frieden. Armenien spricht die Rückkehr nicht mehr an.",
+     "warum": "Die Regierung will eine Einigung nicht gefährden.",
+     "q": [
+      5
+     ],
+     "lage": [
+      [
+       "armenien",
+       "gespräch",
+       "aserbaidschan"
+      ]
+     ],
+     "nr": "2",
+     "text": "Beide Länder verhandeln über Frieden. Armeniens Regierung spricht die Rückkehr dabei nicht mehr an, um eine Einigung nicht zu gefährden [5]."
+    },
+    {
+     "jahr": "2026",
+     "satz": "Im neuen Pass steht „Aserbaidschan“ als Geburtsort. Geflohene protestieren.",
+     "warum": "Die Regierung sagt, der Eintrag müsse zum Frieden mit Aserbaidschan passen.",
+     "q": [
+      2
+     ],
+     "lage": [
+      [
+       "geflohene",
+       "streit",
+       "armenien"
+      ],
+      [
+       "armenien",
+       "gespräch",
+       "aserbaidschan"
+      ]
+     ],
+     "nr": "3",
+     "text": "Das spüren die Geflohenen auch in ihren Papieren: Im neuen Pass steht „Aserbaidschan“ als Geburtsort. Sie protestieren, die Regierung verweist auf den Friedensprozess [2]."
+    },
+    {
+     "jahr": "2026",
+     "satz": "Der Staat hilft beim Hauskauf. Der Friedensvertrag ist noch nicht unterschrieben.",
+     "warum": "Aserbaidschan verlangt zuerst eine neue Verfassung in Armenien. Dafür fehlen Stimmen.",
+     "q": [
+      3,
+      5,
+      10
+     ],
+     "lage": [
+      [
+       "armenien",
+       "hilfe",
+       "geflohene"
+      ],
+      [
+       "armenien",
+       "gespräch",
+       "aserbaidschan"
+      ]
+     ],
+     "nr": "4",
+     "text": "Armenien hilft den Geflohenen beim Hauskauf. Der Friedensvertrag ist aber nicht unterschrieben, denn Aserbaidschan verlangt zuerst eine neue Verfassung in Armenien [3][5][10]."
+    },
+    {
+     "jahr": "Dezember 2026",
+     "satz": "Die Opposition lehnt eine Volksabstimmung über die neue Verfassung ab. Aserbaidschan macht sie zur Bedingung für den Friedensvertrag.",
+     "warum": null,
+     "q": [
+      10
+     ],
+     "lage": [
+      [
+       "armenien",
+       "gespräch",
+       "aserbaidschan"
+      ]
+     ],
+     "nr": "n0",
+     "text": "Dafür bräuchte es eine Volksabstimmung. Die Opposition lehnt sie im Dezember ab, deshalb bleibt auch der Friedensvertrag offen [10]."
+    }
+   ]
+  },
+  "entstehung": "Bergkarabach gehört zum Staatsgebiet Aserbaidschans, bewohnt war es aber vor allem von Armeniern [8]. Jahrzehntelang hielt sich dort mit Hilfe Armeniens ein eigenes Gebilde, das kein Staat anerkannte. Im ersten Krieg der beiden Länder mussten auch Aserbaidschaner aus Armenien fliehen [5]. Im September 2023 griff die aserbaidschanische Armee Bergkarabach an und übernahm die Kontrolle. Binnen weniger Tage flohen mehr als hunderttausend Menschen nach Armenien [4]. Der Internationale Gerichtshof, das höchste Gericht der UN, ordnete im November 2023 an, Aserbaidschan müsse eine sichere und ungehinderte Rückkehr ermöglichen [6]. Aserbaidschan sagt, die Menschen seien freiwillig gegangen [7]. In den Friedensgesprächen ließ die armenische Regierung das Thema Rückkehr fallen, um eine Einigung nicht zu gefährden [5].",
+  "stand": "Am 16. Dezember 2026 erklärten alle Abgeordneten der Opposition, dass sie eine Volksabstimmung über die neue Verfassung nicht mittragen. Ohne diese Verfassung will Aserbaidschan den Friedensvertrag nicht unterschreiben [10]. Am 13. Dezember wählten die letzten von mehreren Gemeinden neue Räte. In Masis fehlten laut Wahlbeobachtern Geflüchtete in den Wählerlisten. Mit der Einbürgerung hatte ihre Meldefrist neu begonnen [1]. Seit November steht in neuen Pässen bei Menschen aus Bergkarabach „Aserbaidschan“ als Geburtsort. Betroffene protestieren dagegen [2]. Beim Wohnen geht es voran: Der Staat bewilligt deutlich mehr Gutscheine für den Hauskauf als vor einem Jahr [3][5]. Bedingung ist die armenische Staatsbürgerschaft. Manche zögern, weil sie um ihr Recht auf Rückkehr und ihren Besitz fürchten. Oft reicht der Gutschein dort nicht, wo es Arbeit gibt [4].",
+  "stand_datum": "2026-12-16",
+  "ausblick": "Die monatliche Hilfe wird ab April 2027 halbiert und endet im Juli. Nur besonders Bedürftige bekommen bis Ende 2027 Geld [3]. Ministerpräsident Nikol Paschinjan will 2027 über die Verfassung abstimmen lassen. Dafür fehlen ihm sechs Stimmen im Parlament, auch Neuwahlen schließt er nicht aus [10]. Mit dem Friedensvertrag wollen beide Staaten ihre Klagen zurückziehen, auch die vor dem Internationalen Gerichtshof [5]. Gut wäre, wenn mehr Familien Wohnung und Arbeit finden. Schlecht wäre, wenn die Hilfe vorher ausläuft und mehr Menschen das Land verlassen.",
+  "umstritten": "Wie viele Geflüchtete Armenien wieder verlassen haben, ist offen: Amtliche Daten ergaben 2025 etwa 16.000, frühere Amtsträger aus Bergkarabach nannten mindestens 24.000 [5]. Die Zahl der Registrierten stammt von Ende 2024 [4]. Aserbaidschan sagt, die Armenier seien freiwillig gegangen [7]. Belegt ist: Fast alle flohen in wenigen Tagen nach dem Angriff.",
+  "blickwinkel": [
+   {
+    "wer": "Vertriebene aus Bergkarabach",
+    "sicht": "Gegham Stepanjan und Artak Beglarjan, früher Amtsträger in Bergkarabach, sehen im neuen Passeintrag eine Leugnung ihrer Herkunft. Im Pass soll der Ort aus der Geburtsurkunde stehen. Mit Krieg oder Frieden habe das nichts zu tun.",
+    "q": [
+     2
+    ]
+   },
+   {
+    "wer": "Armenische Regierung",
+    "sicht": "Paschinjan sagt, der Geburtsort im Pass müsse zum ausgehandelten Friedensabkommen passen, sonst drohten neue Kriegstote. Eine Rückkehr hält er für unrealistisch. Die Menschen sollen in Armenien bleiben und Staatsbürger werden.",
+    "q": [
+     2,
+     4,
+     5
+    ]
+   },
+   {
+    "wer": "Aserbaidschan",
+    "sicht": "Das Außenministerium erklärt, die Armenier hätten die Region freiwillig verlassen. Dass das Europäische Parlament 2026 ihr Recht auf Rückkehr bekräftigte, nannte es unbegründet und voreingenommen. Das Parlament in Baku verweist auf Aserbaidschaner, die durch die armenische Besatzung vertrieben wurden.",
+    "q": [
+     7
+    ]
+   },
+   {
+    "wer": "Menschenrechtskommissar des Europarats",
+    "sicht": "Er lobt die Aufnahme durch Armenien, vermisst aber einen Gesamtplan. Nach Angaben von Hilfsgruppen werden die Vertriebenen bei Entscheidungen über ihr Leben oft nicht gefragt. Das Recht auf Rückkehr bleibe für sie wichtig, sie sollten frei über ihre Zukunft entscheiden können.",
+    "q": [
+     4
+    ]
+   }
+  ],
+  "groesse": [
+   {
+    "worte": "Auf hundert Einwohner Armeniens kommen fast vier Menschen, die als Geflüchtete aus Bergkarabach registriert wurden.",
+    "beleg": {
+     "zahl": "115.388 Registrierte bei 3,097 Mio. Einwohnern",
+     "bezug": "115.388 : 3.096.900 = 3,7 %. Registrierte Ende 2024, Einwohner am 1. Januar 2026. Ein Teil ist seither weitergezogen.",
+     "stand": "2026-01-01",
+     "q": [
+      4,
+      11
+     ]
+    }
+   },
+   {
+    "worte": "Etwa jede fünfte berechtigte Familie hat mit staatlicher Hilfe ein Zuhause gekauft oder baut gerade eines.",
+    "beleg": {
+     "zahl": "5.372 Familien von rund 25.000",
+     "bezug": "Eingelöste Wohngutscheine im November 2026, gemessen an den berechtigten Familien (Angabe vom Dezember 2025); 5.372 : 25.000 = 21 %",
+     "stand": "2026-11-09",
+     "q": [
+      3,
+      5
+     ]
+    }
+   },
+   {
+    "worte": "Etwa drei von vier Geflüchteten wohnten bei der letzten UN-Erhebung in und um die Hauptstadt Jerewan.",
+    "beleg": {
+     "zahl": "rund 76 %",
+     "bezug": "Alle registrierten Vertriebenen; Jerewan und die umliegenden Provinzen, Angabe des UN-Flüchtlingshilfswerks",
+     "stand": "2024-12-18",
+     "q": [
+      4
+     ]
+    }
+   }
+  ],
+  "warum": {
+   "text": "Über die Rückkehr der Vertriebenen spricht in Europa kaum eine Regierung gern. Ein EU-Beamter nannte sie im Mai 2026 das heikelste Thema, über das die EU lieber nicht rede. Beglarjan meint, der Westen fürchte um den Friedensprozess [8]. Deutschland kauft zudem Gas in Aserbaidschan [9]. Die Flucht dauerte nur wenige Tage und stand schon damals im Schatten des Krieges in der Ukraine. Mieten, Pässe und Wählerlisten gelten seither als innere Sache Armeniens.",
+   "gruende": [
+    "verstrickung",
+    "ueberlagerung",
+    "anlass"
+   ],
+   "art": "belegt"
+  },
+  "deutschland": {
+   "text": "Der bundeseigene Energiekonzern SEFE schloss im Juni 2025 einen Vertrag über zehn Jahre Gas mit dem aserbaidschanischen Staatskonzern SOCAR [9]. Das Europäische Parlament bekräftigte dagegen 2026 das Recht der Vertriebenen auf eine sichere Rückkehr. Aserbaidschan bestellte daraufhin die EU-Botschafterin ein [7]."
+  },
+  "deutsch_lesen": [
+   {
+    "medium": "blue News / Keystone-SDA",
+    "titel": "Streit um Rückkehr belastet den Friedensprozess in Bergkarabach",
+    "datum": "2026-05-09",
+    "url": "https://www.bluewin.ch/de/news/streit-um-rueckkehr-belastet-den-friedensprozess-in-bergkarabach-li.3225697"
+   },
+   {
+    "medium": "Schwäbische Zeitung",
+    "titel": "Armenien nach Bergkarabach: Zwischen Verlust und Hoffnung",
+    "datum": "2026-05-21",
+    "url": "https://www.schwaebische.de/politik/zwischen-verlust-und-zukunft-4586350"
+   }
+  ],
+  "echo": {
+   "bundestag": {
+    "n": 1,
+    "titel": "„Bergkarabach“"
+   },
+   "wiki": {
+    "n": 5567,
+    "titel": "Bergkarabachkonflikt"
+   }
+  },
+  "quellen": [
+   {
+    "n": 1,
+    "titel": "Some Nagorno-Karabakh Armenians claim they were unable to vote as local elections conclude",
+    "hrsg": "OC Media",
+    "datum": "2026-12-14",
+    "url": "https://oc-media.org/some-nagorno-karabakh-armenians-claim-they-were-unable-to-vote-as-local-elections-conclude/",
+    "typ": "medien",
+    "kontext": "Unabhängiges Kaukasus-Portal; beruht auf der armenischen Beobachtergruppe Akanates"
+   },
+   {
+    "n": 2,
+    "titel": "‘I was not born in Azerbaijan’: Nagorno-Karabakh Armenians protest birthplace label in passports",
+    "hrsg": "OC Media",
+    "datum": "2026-12-02",
+    "url": "https://oc-media.org/i-was-not-born-in-azerbaijan-nagorno-karabakh-armenians-protest-birthplace-label-in-passports/",
+    "typ": "medien",
+    "kontext": "Eigenes Gespräch mit dem Gründer der Kampagne; zitiert auch den Ministerpräsidenten"
+   },
+   {
+    "n": 3,
+    "titel": "Armenian authorities announce changes to support programs for displaced Karabakh residents",
+    "hrsg": "Armenpress",
+    "datum": "2026-11-09",
+    "url": "https://armenpress.am/en/article/1265143",
+    "typ": "staat",
+    "kontext": "Staatliche Nachrichtenagentur; Pressekonferenz des Sozialministeriums, das seine Programme lobt"
+   },
+   {
+    "n": 4,
+    "titel": "Memorandum on the human rights of Karabakh Armenians displaced to Armenia, CommHR(2026)38",
+    "hrsg": "Menschenrechtskommissar des Europarats",
+    "datum": "2026-05-28",
+    "url": "https://www.ecoi.net/en/file/local/2142520/CommHR%282026%2938_Memorandum%20on%20the%20human%20rights%20of%20Karabakh%20Armenians%20displaced%20to%20Armenia_EN.docx.pdf",
+    "typ": "staat",
+    "kontext": "Bericht nach einem Besuch im Februar 2026; Gespräche mit Regierung, UN und Hilfsgruppen"
+   },
+   {
+    "n": 5,
+    "titel": "As Armenia Strives for Peace, Karabakh Refugees in Danger of Getting Left Behind",
+    "hrsg": "International Crisis Group",
+    "datum": "2025-12-22",
+    "url": "https://www.ecoi.net/de/dokument/2137683.html",
+    "typ": "forschung",
+    "kontext": "Denkfabrik zur Konfliktvorbeugung; Interviews mit Geflüchteten und Beamten, teils ohne Namen"
+   },
+   {
+    "n": 6,
+    "titel": "Summary of the Order of 17 November 2023 (Armenia v. Azerbaijan)",
+    "hrsg": "Internationaler Gerichtshof",
+    "datum": "2023-11-17",
+    "url": "https://icj-cij.org/node/203317",
+    "typ": "gericht",
+    "kontext": "Eilanordnung auf Antrag Armeniens; noch kein Urteil in der Hauptsache"
+   },
+   {
+    "n": 7,
+    "titel": "Azerbaijan severs ties with EU Parliament over Nagorno-Karabakh resolution",
+    "hrsg": "OC Media",
+    "datum": "2026-05-01",
+    "url": "https://oc-media.org/azerbaijan-severs-ties-with-eu-parliament-over-nagorno-karabakh-resolution/",
+    "typ": "medien",
+    "kontext": "Gibt Erklärungen des aserbaidschanischen Außenministeriums und den Text der Resolution wieder"
+   },
+   {
+    "n": 8,
+    "titel": "Streit um Rückkehr belastet den Friedensprozess in Bergkarabach",
+    "hrsg": "blue News / Keystone-SDA",
+    "datum": "2026-05-09",
+    "url": "https://www.bluewin.ch/de/news/streit-um-rueckkehr-belastet-den-friedensprozess-in-bergkarabach-li.3225697",
+    "typ": "medien",
+    "kontext": "Schweizer Agenturbericht aus Jerewan; der EU-Beamte sprach nur ohne Namensnennung"
+   },
+   {
+    "n": 9,
+    "titel": "10-year offtake contract for natural gas: SOCAR to import up to 15 TWh per year",
+    "hrsg": "SEFE Securing Energy for Europe",
+    "datum": "2025-06-10",
+    "url": "https://www.sefe.eu/en/media/newsroom/press-releases/press-release-detail_960.html",
+    "typ": "staat",
+    "kontext": "Pressemitteilung des bundeseigenen Konzerns; wirbt für das Geschäft, Karabach kommt nicht vor"
+   },
+   {
+    "n": 10,
+    "titel": "Explainer: What is Pashinyan’s offer to sway the opposition?",
+    "hrsg": "OC Media",
+    "datum": "2026-12-22",
+    "url": "https://oc-media.org/explainer-what-is-pashinyans-offer-to-sway-the-opposition/",
+    "typ": "medien",
+    "kontext": "Erklärstück eines unabhängigen Kaukasus-Portals; gibt Regierung und Opposition wieder"
+   },
+   {
+    "n": 11,
+    "titel": "Demographics: Population of Armenia",
+    "hrsg": "Regierung der Republik Armenien",
+    "datum": "2026-01-01",
+    "url": "https://gov.am/en/demographics-1",
+    "typ": "staat",
+    "kontext": "Amtliche Einwohnerzahl zum 1. Januar 2026; Fortschreibung, keine neue Volkszählung"
+   },
+   {
+    "n": 12,
+    "titel": "The European Union and Armenia",
+    "hrsg": "Europäischer Auswärtiger Dienst",
+    "datum": "2026-04-30",
+    "url": "https://www.eeas.europa.eu/sites/default/files/2026/documents/EU_Armenia_april2026_3004_V3.pdf",
+    "typ": "staat",
+    "kontext": "Faltblatt der EU über ihre eigene Hilfe. Es zeigt die Sicht der EU und nennt keine Kritik."
+   },
+   {
+    "n": 13,
+    "titel": "Tensions Between Armenia and Azerbaijan",
+    "hrsg": "Council on Foreign Relations",
+    "datum": "2026-09-01",
+    "url": "https://www.cfr.org/global-conflict-tracker/conflict/nagorno-karabakh-conflict",
+    "typ": "forschung",
+    "kontext": "Forschungsinstitut in Amerika. Die Seite wird laufend erneuert, zuletzt im September 2026."
+   }
+  ],
+  "opfer": null,
+  "narrative": [
+   {
+    "k": "aserbaidschan",
+    "konflikt": {
+     "text": "Aserbaidschan sagt, die Armenier seien freiwillig gegangen.",
+     "q": [
+      5,
+      7,
+      8
+     ]
+    },
+    "ziele": {
+     "text": "Es sagt, Bergkarabach gehöre zu seinem Staatsgebiet.",
+     "q": [
+      5,
+      7,
+      8
+     ]
+    },
+    "gegner": {
+     "text": "Es sagt, früher seien Aserbaidschaner von Armeniern vertrieben worden.",
+     "q": [
+      5,
+      7,
+      8
+     ]
+    },
+    "unterstuetzer": [
+     {
+      "wer": "Deutschland",
+      "konflikt": null,
+      "ziele": {
+       "text": "Die Firma sagt, so habe Europa sicher genug Gas.",
+       "q": [
+        9
+       ]
+      },
+      "gegner": null
+     }
+    ]
+   },
+   {
+    "k": "armenien",
+    "konflikt": {
+     "text": "Der Regierungschef sagt, eine Rückkehr nach Bergkarabach sei nicht möglich.",
+     "q": [
+      2,
+      4,
+      5
+     ]
+    },
+    "ziele": {
+     "text": "Er sagt, der Pass müsse zum Frieden passen, sonst drohten neue Kriegstote. Die Geflohenen sollen in Armenien ein Zuhause finden.",
+     "q": [
+      2,
+      4,
+      5
+     ]
+    },
+    "gegner": {
+     "text": "Vertreter der Regierung nennen unzufriedene Geflohene Werkzeuge Russlands.",
+     "q": [
+      2,
+      4,
+      5
+     ]
+    },
+    "unterstuetzer": [
+     {
+      "wer": "Europäische Union",
+      "konflikt": null,
+      "ziele": {
+       "text": "Die EU sagt, Armenien solle stärker werden und näher an die EU rücken.",
+       "q": [
+        12
+       ]
+      },
+      "gegner": null
+     }
+    ]
+   }
+  ],
+  "befunde": [
+   {
+    "zu": "Geflohene Armenier",
+    "text": "Das höchste Gericht der Vereinten Nationen verlangte 2023: Sie müssen sicher zurückkehren dürfen.",
+    "q": [
+     6
+    ]
+   },
+   {
+    "zu": "Regierung Armeniens",
+    "text": "Der Friedensvertrag ist noch nicht unterschrieben. Vertreter der Regierung warnen, Geflohene und Russland könnten ihn gefährden. Fachleute halten das für sehr unwahrscheinlich.",
+    "q": [
+     10,
+     5
+    ]
+   },
+   {
+    "zu": "Aserbaidschan",
+    "text": "Fast alle Armenier flohen 2023 in wenigen Tagen vor einem Angriff. Früher mussten auch Aserbaidschaner fliehen.",
+    "q": [
+     4,
+     5
+    ]
+   }
+  ],
+  "stimmen": [
+   {
+    "wer": "Geflohene Armenier",
+    "text": "Vertreter sagen: Der neue Pass leugnet unsere Herkunft. Manche fürchten um ihr Recht auf Rückkehr und ihren Besitz.",
+    "q": [
+     2,
+     4
+    ]
+   },
+   {
+    "wer": "Geflohene Armenier",
+    "text": "Sie sagen: Im Pass soll der Ort aus der Geburtsurkunde stehen. Mit Krieg oder Frieden hat das nichts zu tun.",
+    "q": [
+     2
+    ]
+   }
+  ],
+  "eckdaten": {
+   "beginn": {
+    "text": "2023",
+    "hinweis": "Aserbaidschan erobert Bergkarabach",
+    "q": [
+     4,
+     5,
+     8
+    ]
+   },
+   "rechte": [
+    {
+     "text": "Die Vertriebenen haben ein Recht auf Rückkehr. Bei Entscheidungen über ihr Leben werden sie laut Hilfsgruppen oft nicht gefragt.",
+     "q": [
+      4
+     ]
+    }
+   ],
+   "zivil": {
+    "text": "28",
+    "von": 28,
+    "bis": null,
+    "hinweis": "",
+    "q": [
+     "U"
+    ]
+   },
+   "soldaten": {
+    "text": "rund 400",
+    "von": 396,
+    "bis": null,
+    "hinweis": "",
+    "q": [
+     "U"
+    ]
+   },
+   "gezaehlt": {
+    "ab": "September 2023",
+    "bis": "September 2023",
+    "gebiet": "Bergkarabach, Angriff vom September 2023",
+    "gesamt": [
+     430,
+     430
+    ]
+   },
+   "anmerkung": "",
+   "quellen": {
+    "U": {
+     "hrsg": "UCDP, Universität Uppsala",
+     "titel": "Georeferenced Event Dataset 26.1 und Monatsdaten bis November 2026 (CC BY 4.0), eigene Auswertung",
+     "datum": "2026-11",
+     "url": "https://ucdp.uu.se/downloads/",
+     "kontext": "Forschungsprogramm in Schweden, das seit Jahrzehnten Kriegstote zählt."
+    }
+   },
+   "stand": "2026-12-23"
+  },
+  "zuletzt": [
+   {
+    "d": "2026-11-18",
+    "ort": [
+     "Eriwan",
+     1164.8,
+     210.9
+    ],
+    "q": [
+     {
+      "h": "OC Media",
+      "d": "2026-12-22",
+      "k": "Erklärstück eines unabhängigen Kaukasus-Portals; gibt Regierung und Opposition wieder",
+      "u": "https://oc-media.org/explainer-what-is-pashinyans-offer-to-sway-the-opposition/"
+     }
+    ],
+    "satz": "Regierungschef Paschinjan bietet seinen Rücktritt an, wenn die Opposition eine Abstimmung über die neue Verfassung ermöglicht.",
+    "mehr": "Ihm fehlen dafür sechs Stimmen im Parlament. Ohne neue Verfassung will Aserbaidschan den Friedensvertrag nicht unterschreiben.",
+    "offen": "Ob Aserbaidschan danach weitere Bedingungen stellt. Darüber streiten beide Lager."
+   },
+   {
+    "d": "2026-12-16",
+    "ort": [
+     "Eriwan",
+     1164.8,
+     210.9
+    ],
+    "q": [
+     {
+      "h": "OC Media",
+      "d": "2026-12-22",
+      "k": "Erklärstück eines unabhängigen Kaukasus-Portals; gibt Regierung und Opposition wieder",
+      "u": "https://oc-media.org/explainer-what-is-pashinyans-offer-to-sway-the-opposition/"
+     }
+    ],
+    "st": 5,
+    "satz": "Die Parteien der Opposition erklären gemeinsam, dass sie die neue Verfassung nicht unterstützen.",
+    "mehr": "Eine Abgeordnete sagt, dem Regierungschef sei nicht zu trauen.",
+    "offen": "Wann der Friedensvertrag kommt und ob es vorher Neuwahlen gibt."
+   }
+  ],
+  "alt": "Vertriebene aus Bergkarabach",
+  "vl": "Armenien",
+  "vo": "Vertriebene aus Bergkarabach"
+ },
+ "karte": {
+  "id": "armenien",
+  "name": {
+   "$": "/text/name"
+  },
+  "land": {
+   "$": "/text/land"
+  },
+  "region": {
+   "$": "/text/region"
+  },
+  "art": {
+   "$": "/text/art"
+  },
+  "art2": {
+   "$": "/text/art2"
+  },
+  "kurz": {
+   "$": "/text/kurz"
+  },
+  "stand_datum": {
+   "$": "/text/stand_datum"
+  },
+  "beginn_jahr": {
+   "$": "/text/beginn_jahr"
+  },
+  "x": 1166.2,
+  "y": 210.8,
+  "bekannt": false,
+  "krise": "folgen",
+  "karte": {
+   "wer": "Aserbaidschan VS Armenier aus Bergkarabach",
+   "seit": {
+    "$": "/text/eckdaten/beginn/text"
+   },
+   "warum": "Bergkarabach gehört zu Aserbaidschan, dort lebten aber vor allem Armenier mit eigener Verwaltung. 2023 nahm Aserbaidschan das Gebiet ein, fast alle flohen. Heute geht es um Rückkehr und Rechte.",
+   "tote": "Belegt: 28 Zivilisten, rund 400 Kämpfer.",
+   "folgen": "Rund 115.000 Menschen verloren ihre Heimat."
+  },
+  "folgen": [
+   "flucht"
+  ],
+  "neu": "2026-12-22",
+  "sb": 5,
+  "nz": {
+   "d": "2026-12-16",
+   "k": "Opposition lehnt Verfassung ab"
+  },
+  "alt": {
+   "$": "/text/alt"
+  },
+  "vl": {
+   "$": "/text/vl"
+  },
+  "vo": {
+   "$": "/text/vo"
+  }
+ },
+ "teilen": {
+  "id": "armenien",
+  "name": {
+   "$": "/text/name"
+  },
+  "land": {
+   "$": "/text/land"
+  },
+  "stand": {
+   "$": "/text/stand_datum"
+  },
+  "x": 1166.2,
+  "y": 210.8,
+  "seit": {
+   "$": "/text/eckdaten/beginn/text"
+  },
+  "wer": {
+   "$": "/karte/karte/wer"
+  },
+  "warum": {
+   "$": "/karte/karte/warum"
+  },
+  "worum": {
+   "$": "/text/verlauf/worum"
+  },
+  "q": [
+   "blue News / Keystone-SDA",
+   "International Crisis Group",
+   {
+    "$": "/text/blickwinkel/3/wer"
+   },
+   "Internationaler Gerichtshof",
+   "OC Media"
+  ],
+  "st": [
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/0/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/0/satz"
+    },
+    "q": [
+     {
+      "$": "/text/blickwinkel/3/wer"
+     },
+     "International Crisis Group",
+     "blue News / Keystone-SDA"
+    ],
+    "f": {
+     "d": "armenien/0/0",
+     "cap": "Stepanakert, 20. September 2023: Armenier fliehen, russische Soldaten helfen.",
+     "von": "Russisches Verteidigungsministerium",
+     "liz": "CC BY 4.0",
+     "a": 0
+    },
+    "p": [
+     [
+      1166.9,
+      213.5
+     ],
+     [
+      1170.4,
+      214.9
+     ],
+     [
+      1171.1,
+      210.7
+     ],
+     [
+      1171.8,
+      210.7
+     ],
+     [
+      1172.5,
+      211.4
+     ],
+     [
+      1175.3,
+      209.3
+     ],
+     [
+      1175.3,
+      212.1
+     ],
+     [
+      1175.3,
+      214.9
+     ],
+     [
+      1176,
+      213.5
+     ]
+    ]
+   },
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/1/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/1/satz"
+    },
+    "q": [
+     "Internationaler Gerichtshof"
+    ],
+    "f": {
+     "d": "armenien/1/0",
+     "cap": "Bergkarabach, 26. September 2023: Autokolonne auf der Flucht nach Armenien.",
+     "von": "VoA",
+     "liz": "gemeinfrei",
+     "a": 0
+    },
+    "p": [
+     [
+      1166.9,
+      213.5
+     ],
+     [
+      1170.4,
+      214.9
+     ],
+     [
+      1171.1,
+      210.7
+     ],
+     [
+      1171.8,
+      210.7
+     ],
+     [
+      1172.5,
+      211.4
+     ],
+     [
+      1175.3,
+      209.3
+     ],
+     [
+      1175.3,
+      212.1
+     ],
+     [
+      1175.3,
+      214.9
+     ],
+     [
+      1176,
+      213.5
+     ]
+    ]
+   },
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/2/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/2/satz"
+    },
+    "q": [
+     "International Crisis Group"
+    ],
+    "f": {
+     "d": "armenien/2/0",
+     "cap": "Washington, August 2025: Gemeinsame Erklärung.",
+     "von": "Presseamt des Präsidenten Aserbaidschans",
+     "liz": "CC BY 4.0",
+     "a": 0
+    },
+    "p": []
+   },
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/3/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/3/satz"
+    },
+    "q": [
+     "OC Media"
+    ],
+    "f": {
+     "d": "armenien/3/0",
+     "cap": "Bergkarabach, 21. September 2023: Familien werden aus ihren Häusern gebracht.",
+     "von": "Ministry of Defence of the Russian Federation",
+     "liz": "CC BY 4.0",
+     "a": 1
+    },
+    "p": []
+   },
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/4/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/4/satz"
+    },
+    "q": [
+     "Armenpress",
+     "International Crisis Group",
+     "OC Media"
+    ],
+    "f": null,
+    "p": []
+   },
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/5/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/5/satz"
+    },
+    "q": [
+     "OC Media"
+    ],
+    "f": null,
+    "p": []
+   }
+  ],
+  "tote": [
+   {
+    "k": "Zivilisten",
+    "t": {
+     "$": "/text/eckdaten/zivil/text"
+    },
+    "h": ""
+   },
+   {
+    "k": "Soldaten und Kämpfer",
+    "t": {
+     "$": "/text/eckdaten/soldaten/text"
+    },
+    "h": ""
+   }
+  ],
+  "totq": [
+   "UCDP"
+  ],
+  "zeitraum": "September 2023 bis September 2023, Bergkarabach, Angriff vom September 2023",
+  "anm": "",
+  "totst": {
+   "$": "/text/eckdaten/stand"
+  },
+  "narr": [
+   {
+    "n": {
+     "$": "/text/verlauf/gruppen/2/name"
+    },
+    "t": {
+     "$": "/text/narrative/0/konflikt/text"
+    },
+    "q": [
+     "International Crisis Group",
+     "OC Media",
+     "blue News / Keystone-SDA"
+    ]
+   },
+   {
+    "n": {
+     "$": "/text/verlauf/gruppen/0/helfer/0/wer"
+    },
+    "t": {
+     "$": "/text/narrative/1/konflikt/text"
+    },
+    "q": [
+     "OC Media",
+     {
+      "$": "/text/blickwinkel/3/wer"
+     },
+     "International Crisis Group"
+    ]
+   }
+  ],
+  "n": [
+   [
+    "Stepanakert",
+    1176.2,
+    213.2
+   ],
+   [
+    "Goris",
+    1174.5,
+    215.2
+   ],
+   [
+    "Jerewan",
+    1164.8,
+    210.9
+   ],
+   [
+    "Masis",
+    1164.5,
+    211.6
+   ]
+  ],
+  "alt": {
+   "$": "/text/alt"
+  },
+  "vl": {
+   "$": "/text/vl"
+  },
+  "vo": {
+   "$": "/text/vo"
+  }
+ },
+ "suche": {
+  "g": [
+   "Regierung Armeniens",
+   "Aserbaidschan"
+  ],
+  "w": "Abgeordneten Amtliche Amtsträger Armenien Armeniens Armenier Armeniern Armenische Artak Aserbaidschan Aserbaidschaner Aserbaidschans Baku Bedingung Bedürftige Beglarjan Belegt Bergkarabach Besatzung Binnen Darüber EU-Beamter EU-Botschafterin Einbürgerung Eingelöste Einleben Eintrag Energie Energiekonzern Entscheidungen Europarats Friedensgesprächen Friedensprozess Gebilde Geburtsort Geburtsurkunde Gegham Gesamtplan Geschäften Gutschein Gutscheine Hauskauf Herkunft Hilfsgruppen Jahrzehntelang Jerewan Klagen Kriegstote Leugnung Masis Meldefrist Menschenrechtskommissar Mieten Ministerpräsident Neuwahlen Nikol Paschinjan Pass Passeintrag Pässe Pässen Registrierte Registrierten Räte SEFE SOCAR Sache Schlecht Staatsbürger Staatsbürgerschaft Staatsfirma Staatsgebiet Staatskonzern Stepanjan UN-Erhebung Volksabstimmung Wahlbeobachtern Washington Werkzeuge Wohnen Wohngutscheine Wohnung Wählerlisten"
+ }
+}

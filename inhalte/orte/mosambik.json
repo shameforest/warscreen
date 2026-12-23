@@ -1,0 +1,2063 @@
+{
+ "id": "mosambik",
+ "text": {
+  "id": "mosambik",
+  "name": "Mosambik, Cabo Delgado",
+  "land": "Mosambik",
+  "region": "Südliches Afrika",
+  "lat": -12.3,
+  "lon": 39.6,
+  "alltag_land": "Mosambik",
+  "art": "krieg",
+  "art2": "zuflucht",
+  "kurz": "Im Norden Mosambiks greift eine islamistische Miliz Dörfer an, viele Familien fliehen zu Fuß, und Soldaten töteten Mitglieder einer Selbstschutzgruppe.",
+  "beginn_jahr": 2017,
+  "dauer_worte": "Wer zu Beginn geboren wurde, ist heute ein Schulkind",
+  "reichweite": "region",
+  "verlauf": {
+   "wo": "Land im Südosten von Afrika am Indischen Ozean. Gekämpft wird ganz im Norden.",
+   "worum": "Eine islamistische Miliz kämpft gegen den Staat und greift Dörfer an.",
+   "menschen": "Viele Familien fliehen zu Fuß. Wer flieht, kann seine Felder nicht bestellen.",
+   "bleibt": "Die Region wird seit der Kolonialzeit benachteiligt. Für große Gasprojekte verloren Familien ihr Land.",
+   "gruppen": [
+    {
+     "k": "miliz",
+     "typ": "bewaffnete",
+     "name": "Islamistische Miliz",
+     "wer": "Sie nennt sich al-Shabaab, ist aber eine andere Gruppe als die in Somalia. Man kennt sie auch als IS-Mosambik.",
+     "will": null,
+     "q": [
+      8
+     ],
+     "helfer": [
+      {
+       "wer": "Islamischer Staat",
+       "womit": "Der „Islamische Staat“ schickte laut Forschern Geld und schulte Kämpfer, vor allem über Somalia.",
+       "grund": null,
+       "eigen": "Sie nutzt die Angriffe für ihre eigene Werbung.",
+       "q": [
+        15
+       ],
+       "kurz": "Islamischer Staat",
+       "ab": 2020
+      }
+     ],
+     "anders": {
+      "text": "Forscher sagen: Der Aufstand entstand aus Streit vor Ort. Der Islamische Staat machte daraus einen Teil seines weltweiten Kampfes.",
+      "q": [
+       8,
+       15
+      ]
+     }
+    },
+    {
+     "k": "staat",
+     "typ": "regierung",
+     "name": "Regierung und Armee",
+     "wer": "Präsident ist Daniel Chapo.",
+     "will": "Er sagt, es brauche auch Straßen, Behörden und Arbeit.",
+     "q": [
+      1
+     ],
+     "helfer": [
+      {
+       "wer": "Ruanda",
+       "womit": "Mosambik bat 2021 um Hilfe. Ruandas Soldaten eroberten Städte zurück und schützen heute vor allem das Gasgebiet.",
+       "grund": null,
+       "eigen": "Fachleute sagen: Firmen nahe Ruandas Regierungspartei verdienen am Gas mit. Ruanda gewinnt auch Einfluss.",
+       "q": [
+        12,
+        13
+       ],
+       "kurz": "Ruanda",
+       "ab": 2021
+      },
+      {
+       "wer": "Europäische Union",
+       "womit": "Sie bildet Mosambiks Soldaten aus. Bis Mai 2026 bezahlte sie auch Ruandas Einsatz mit.",
+       "grund": null,
+       "eigen": "Fachleute sagen: Europa will Gas von dort, auch als Ersatz für russisches Gas.",
+       "q": [
+        5,
+        12,
+        13
+       ],
+       "kurz": "Europäische Union",
+       "ab": 2021
+      },
+      {
+       "wer": "TotalEnergies aus Frankreich",
+       "womit": "Der Gaskonzern schloss mit der Regierung ein Abkommen, damit Soldaten seine Anlage schützen.",
+       "grund": "Der Konzern bestreitet, von Verbrechen dieser Soldaten gewusst zu haben.",
+       "eigen": "Er steckt Milliarden in das Gas.",
+       "q": [
+        8,
+        10
+       ],
+       "kurz": "TotalEnergies",
+       "ab": 2021
+      }
+     ],
+     "anders": {
+      "text": "Ruanda drohte 2026 mit Abzug, falls das Geld fehlt. Fachleute sagen: So wollte es auch Strafen wegen des Kongo abwehren.",
+      "q": [
+       12,
+       13
+      ]
+     }
+    },
+    {
+     "k": "dorf",
+     "typ": "bewaffnete",
+     "name": "Dorfmiliz",
+     "wer": "Bauern, die sich selbst schützen wollen. Ihre Gruppe heißt Naparama.",
+     "will": null,
+     "q": [
+      6
+     ],
+     "helfer": [
+      {
+       "wer": "Bischof von Pemba",
+       "womit": "Er verlangt Respekt für die Männer, die ihre Dörfer verteidigen.",
+       "grund": null,
+       "eigen": null,
+       "q": [
+        6
+       ],
+       "kurz": null
+      }
+     ],
+     "anders": {
+      "text": "Beide kämpfen gegen dieselbe Miliz. Laut einer Zeitung hatte die EU einen Teil der Soldaten ausgebildet, die viele Dorfkämpfer töteten.",
+      "q": [
+       6,
+       7
+      ]
+     }
+    },
+    {
+     "k": "familien",
+     "typ": "menschen",
+     "name": "Familien im Norden",
+     "wer": "Menschen in den Dörfern der Provinz Cabo Delgado.",
+     "will": "Ein Bündnis vor Ort fordert Aufklärung und Hilfe.",
+     "q": [
+      6
+     ],
+     "helfer": [
+      {
+       "wer": "Vereinte Nationen",
+       "womit": "Sie zählen Vertriebene und verteilen Essen. Das Geld reicht aber nicht.",
+       "grund": "Das ist Auftrag der Vereinten Nationen: Ihre Charta verlangt, Frieden zu sichern und bei Not zusammenzuarbeiten.",
+       "eigen": null,
+       "q": [
+        3,
+        4,
+        16
+       ],
+       "kurz": "Vereinte Nationen",
+       "ab": 2026
+      }
+     ],
+     "anders": {
+      "text": "Viele Soldaten schützen die Gasanlage. Fachleute kritisieren, dass Menschen in den Dörfern weniger Schutz haben.",
+      "q": [
+       8,
+       12
+      ]
+     }
+    }
+   ],
+   "stationen": [
+    {
+     "jahr": "2017",
+     "satz": "Eine islamistische Gruppe greift Polizeistationen im Norden an.",
+     "warum": "Als Gründe gelten radikaler Glaube, alte Benachteiligung und Wut über verlorenes Land.",
+     "q": [
+      8
+     ],
+     "lage": [
+      [
+       "miliz",
+       "kampf",
+       "staat"
+      ]
+     ],
+     "nr": "0",
+     "beginn": "Angriffe von Islamisten",
+     "text": "2017 greift eine islamistische Gruppe in der Provinz Cabo Delgado Polizeistationen an. Als Ursachen gelten radikaler Glaube, alte Benachteiligung und Unmut über Land, das Familien für Gasprojekte verloren [8]."
+    },
+    {
+     "jahr": "2020–2021",
+     "satz": "Die Miliz erobert einen Hafen und kurz eine Stadt. Ausländische Soldaten helfen dem Staat.",
+     "warum": null,
+     "q": [
+      8
+     ],
+     "lage": [
+      [
+       "miliz",
+       "kampf",
+       "staat"
+      ],
+      [
+       "miliz",
+       "gewalt",
+       "familien"
+      ]
+     ],
+     "nr": "1",
+     "text": "2020 erobert die Gruppe den Hafen Mocímboa, 2021 kurz die Stadt Palma nahe der Gasbaustelle. Die Regierung holt Truppen aus Ruanda und dem südlichen Afrika [8]."
+    },
+    {
+     "jahr": "2026",
+     "satz": "Im Süden der Provinz nimmt die Gewalt zu. Dort tritt auch eine Dorfmiliz auf.",
+     "warum": "Die Armee achtet weiter vor allem auf die Küste.",
+     "q": [
+      5,
+      6
+     ],
+     "lage": [
+      [
+       "miliz",
+       "kampf",
+       "staat"
+      ],
+      [
+       "miliz",
+       "gewalt",
+       "familien"
+      ]
+     ],
+     "nr": "2",
+     "text": "Die Armee achtet vor allem auf die Küste. 2026 nimmt die Gewalt im Süden der Provinz zu, dort tritt auch eine Dorfmiliz auf [5][6]."
+    },
+    {
+     "jahr": "2026",
+     "satz": "Soldaten töten Mitglieder der Dorfmiliz. Die Islamisten greifen weiter Dörfer an.",
+     "warum": "Die Armee sagt, Gespräche seien gescheitert. Eine Kommission soll den Fall klären.",
+     "q": [
+      2,
+      7,
+      11
+     ],
+     "lage": [
+      [
+       "staat",
+       "gewalt",
+       "dorf"
+      ],
+      [
+       "miliz",
+       "kampf",
+       "staat"
+      ],
+      [
+       "miliz",
+       "gewalt",
+       "familien"
+      ]
+     ],
+     "nr": "3",
+     "text": "Soldaten töten Mitglieder dieser Dorfmiliz. Die Armee sagt, Gespräche seien gescheitert, eine Kommission soll den Fall klären. Die Islamisten greifen weiter Dörfer an [2][7][11]."
+    },
+    {
+     "jahr": "21. Dezember 2026",
+     "satz": "Präsident Chapo sagt, keine Distrikthauptstadt sei in der Hand der Miliz. Vereinzelte Angriffe gingen weiter.",
+     "warum": null,
+     "q": [
+      1
+     ],
+     "lage": [
+      [
+       "miliz",
+       "kampf",
+       "staat"
+      ]
+     ],
+     "nr": "n0",
+     "text": "Im Dezember sagt Präsident Chapo, keine Distrikthauptstadt sei in der Hand der Miliz. Vereinzelte Angriffe gingen weiter [1]."
+    }
+   ]
+  },
+  "entstehung": "Im Oktober 2017 griff eine islamistische Gruppe Polizeistationen in der Provinz Cabo Delgado an. Sie nennt sich al-Shabaab und ist auch als „IS-Mosambik“ bekannt [8]. Ein Beitrag der Rosa-Luxemburg-Stiftung nennt mehrere Ursachen: religiöse Radikalisierung, Spannungen zwischen Volksgruppen und eine Benachteiligung der Provinz, die schon in der Kolonialzeit begann. Große Gasvorkommen zogen Konzerne wie TotalEnergies an. Familien verloren dafür ihr Land, das verstärkte den Unmut [8]. 2020 nahm die Gruppe den Hafen Mocímboa ein, 2021 zeitweise die Stadt Palma nahe der Gasbaustelle [8]. Die Regierung holte erst private Militärfirmen, dann Truppen aus dem südlichen Afrika und aus Ruanda. Die EU bildete Soldaten aus [8].",
+  "stand": "Am 21. Dezember 2026 sagte Präsident Daniel Chapo im Parlament, keine Distrikthauptstadt sei in der Hand der Miliz, vereinzelte Angriffe gingen aber weiter [1]. In der Woche davor griff die islamistische Miliz Dörfer in den Distrikten Meluco und Namuno an. Auch in der Nachbarprovinz Niassa kam es zu Kämpfen [11]. Schon im November hatte die Gewalt im Süden von Cabo Delgado stark zugenommen, während die Armee sich weiter auf Macomia an der Küste konzentrierte [5]. Im Süden tritt auch die Naparama auf, eine bäuerliche Selbstschutzmiliz aus den 1980er Jahren [6]. Am 8. Dezember töteten Soldaten im Dorf N’Cumpe Mitglieder dieser Gruppe. Die Armee spricht von einem Gefecht nach gescheiterten Gesprächen. Das Portal MOZTIMES berichtet unter Berufung auf Militärkreise, von der EU ausgebildete Einheiten seien beteiligt gewesen [7].",
+  "stand_datum": "2026-12-21",
+  "ausblick": "Eine Regierungskommission soll klären, was in N’Cumpe geschah. Eine Frist ist nicht bekannt, und Teile des Ergebnisses könnten geheim bleiben [2]. Viele Familien konnten nicht aussäen, das Forschungsprojekt ACLED erwartet deshalb schlechtere Ernten [5]. Offen ist, ob sich die Miliz in Niassa festsetzt [11]. Die EU-Militärmission läuft bis Ende 2028 [5]. Besserung hieße: Familien kehren zur Feldarbeit zurück, Verantwortliche werden benannt. Verschlechterung hieße: Armee und Dorfmilizen kämpfen weiter gegeneinander, und die Angriffe erreichen weitere Provinzen.",
+  "umstritten": "Offen ist, wie viele Menschen in N’Cumpe starben. Örtliche Quellen von MOZTIMES nennen mehr als doppelt so viele Tote [7] wie der Staatssekretär der Provinz [6]. Die Regierung in Maputo bestätigte weder eine Totenzahl noch die Zahl der neu Vertriebenen [2]. Die EU sammelte zuletzt noch Informationen [7].",
+  "blickwinkel": [
+   {
+    "wer": "Menschen aus den überfallenen Dörfern in Meluco",
+    "sicht": "Örtliche Quellen erzählen, die Soldaten hätten ihre Stellung im Dorf Imbada in der Nacht des Angriffs verlassen. Als die Bewohner aus ihren Verstecken im Busch zurückkamen, war kein Soldat mehr da. Auf der Straße lag eine zurückgelassene Waffe.",
+    "q": [
+     11
+    ]
+   },
+   {
+    "wer": "FOCADE, Forum der Zivilgesellschaft in Cabo Delgado",
+    "sicht": "Das Forum nennt die Tötungen nicht hinnehmbar und verurteilt Schüsse auf Wehrlose. Gerson Malute verlangt für das Forum Aufklärung und Hilfe für die Familien, dazu eine Entschuldigung der Regierung. Interviews mit Geflohenen aus Balama und Namuno selbst fanden wir nicht.",
+    "q": [
+     6
+    ]
+   },
+   {
+    "wer": "Regierung in Maputo",
+    "sicht": "Präsident Chapo sagt, Waffen allein genügten nicht. Der Staat müsse auch mit Behörden, Straßen und Arbeit für junge Menschen zurückkehren. Er verweist auf neue Sicherheitsräte in den Gemeinden.",
+    "q": [
+     1
+    ]
+   },
+   {
+    "wer": "Führung der Armee",
+    "sicht": "Sie wirft der Naparama vor, Straßen gesperrt, Zivilisten und Soldaten angegriffen und Bergbauanlagen gestürmt zu haben. Vor dem Gefecht habe man versucht zu reden. Zur Rolle EU-geschulter Einheiten äußert sie sich nicht.",
+    "q": [
+     7
+    ]
+   }
+  ],
+  "groesse": [
+   {
+    "worte": "Im Norden Mosambiks haben fast so viele Menschen ihr Zuhause verlassen müssen, wie in München leben. Gut die Hälfte ist zurückgekehrt, oft zu beschädigten Häusern und ohne Einkommen.",
+    "beleg": {
+     "zahl": "rund 1,38 Mio. Menschen: 662.000 vertrieben, 722.000 zurückgekehrt",
+     "bezug": "Summe beider Gruppen laut OCHA für Cabo Delgado, verglichen mit München (rund 1,5 Mio.); Bericht vom August 2026, also vor der Fluchtwelle ab November",
+     "stand": "2026-08",
+     "q": [
+      4
+     ]
+    }
+   },
+   {
+    "worte": "Wer im Spätherbst vor den Angriffen im Süden der Provinz Cabo Delgado floh, ging fast immer zu Fuß. Mehr als die Hälfte der Geflohenen waren Kinder.",
+    "beleg": {
+     "zahl": "67.792 Menschen in gut zwei Wochen, 56 % davon Kinder, etwa 98 % zu Fuß",
+     "bezug": "Ankünfte, die die UN-Organisation für Migration vom 26.11. bis 11.12.2026 zählte",
+     "stand": "2026-12-11",
+     "q": [
+      3
+     ]
+    }
+   },
+   {
+    "worte": "In einigen Distrikten mit großem Mangel kommt Nahrungshilfe nur noch alle zwei Monate. Sie deckt deutlich weniger als die Hälfte dessen, was ein Mensch mindestens braucht.",
+    "beleg": {
+     "zahl": "39 % des täglichen Mindestbedarfs an Kalorien",
+     "bezug": "Umfang der gekürzten Nahrungshilfe, gemessen am Mindestbedarf",
+     "stand": "2026-08",
+     "q": [
+      4
+     ]
+    }
+   }
+  ],
+  "warum": {
+   "text": "Aus der Provinz zu berichten ist gefährlich. Das Reuters-Institut in Oxford beschreibt, dass Recherche dort vom Ermessen der Sicherheitskräfte abhängt. Zwei einheimische Journalisten sind verschwunden, einer hatte zuvor geschrieben, Soldaten umringten ihn. Ein neues Mediengesetz erlaubt nur noch zwei ausländische Korrespondenten je Medium [9]. Auf Deutsch fanden wir zum Dezember vor allem kirchliche Nachrichten über getötete Christen. Das ZDF blickte im Juni auf Gasprojekt und Siemens Energy [10].",
+   "gruende": [
+    "zugang",
+    "benennung"
+   ],
+   "art": "belegt"
+  },
+  "deutschland": {
+   "text": "Die EU hat schnelle Eingreiftruppen der Armee ausgebildet [7][8] und unterstützt sie bis Ende 2028 weiter [5]. Siemens Energy will Turbinen für das Gasprojekt von TotalEnergies liefern. Die Menschenrechtler vom ECCHR zeigten TotalEnergies an: mutmaßliche Beihilfe zu Verbrechen von Soldaten, die das Projekt 2021 bewachten. Der Konzern weist das zurück [10]."
+  },
+  "deutsch_lesen": [
+   {
+    "medium": "ZDFheute",
+    "titel": "Menschenrechtsverbrechen bei Gasprojekt in Mosambik?",
+    "datum": "2026-06-09",
+    "url": "https://www.zdfheute.de/politik/ausland/mosambik-geschaeft-siemens-total-energies-100.html"
+   },
+   {
+    "medium": "Vatican News",
+    "titel": "Mosambik: Erneut Christen enthauptet",
+    "datum": "2026-12-04",
+    "url": "https://www.vaticannews.va/de/welt/news/2026-12/mosambik-dschihadisten-terror-christen-enthauptet-gewalt-bischof.html"
+   }
+  ],
+  "echo": {
+   "bundestag": {
+    "n": 1,
+    "titel": "„Mosambik“"
+   },
+   "wiki": {
+    "n": null,
+    "text": "Einen eigenen Artikel zu diesem Konflikt haben wir in der deutschen Wikipedia nicht gefunden."
+   }
+  },
+  "quellen": [
+   {
+    "n": 1,
+    "titel": "Terrorismo continua a ameaçar Cabo Delgado, reconhece Chapo",
+    "hrsg": "O País",
+    "datum": "2026-12-21",
+    "url": "https://opais.co.mz/terrorismo-continua-a-ameacar-cabo-delgado-reconhece-chapo/",
+    "typ": "medien",
+    "kontext": "Private Zeitung aus Maputo; gibt die Rede des Präsidenten wieder, ohne sie zu prüfen"
+   },
+   {
+    "n": 2,
+    "titel": "Government sets up commission to investigate clashes between troops and Naparamas in Cabo Delgado",
+    "hrsg": "Club of Mozambique",
+    "datum": "2026-12-15",
+    "url": "https://clubofmozambique.com/news/mozambique-government-sets-up-commission-to-investigate-clashes-between-troops-and-naparamas-in-cabo-delgado/",
+    "typ": "medien",
+    "kontext": "Nachrichtenportal; gibt eine Pressekonferenz des Regierungssprechers wieder"
+   },
+   {
+    "n": 3,
+    "titel": "Mozambique: Nearly 68,000 people displaced in 16 days – IOM",
+    "hrsg": "Club of Mozambique / UN-Organisation für Migration (IOM)",
+    "datum": "2026-12-17",
+    "url": "https://clubofmozambique.com/news/mozambique-nearly-68000-people-displaced-in-16-days-iom/",
+    "typ": "un",
+    "kontext": "Zählung der IOM an den Ankunftsorten, von einem Portal zusammengefasst; schnelle, vorläufige Daten"
+   },
+   {
+    "n": 4,
+    "titel": "Mozambique: The Cost of Inaction, August 2026",
+    "hrsg": "UN-Nothilfebüro OCHA",
+    "datum": "2026-08",
+    "url": "https://clubofmozambique.com/wp-content/uploads/2026/09/Mozambique-Cost-of-Inaction-August-2026_FINAL-1.pdf",
+    "typ": "un",
+    "kontext": "Bericht, der Geber zu mehr Geld bewegen soll; Vertriebenenzahlen von der IOM"
+   },
+   {
+    "n": 5,
+    "titel": "Mozambique Conflict Monitor Update: December 2026",
+    "hrsg": "ACLED",
+    "datum": "2026-12-08",
+    "url": "https://acleddata.com/update/mozambique-conflict-monitor-update-december-2026",
+    "typ": "forschung",
+    "kontext": "Forschungsprojekt, das Gewaltereignisse aus Medien und örtlichen Quellen sammelt; deckt November ab"
+   },
+   {
+    "n": 6,
+    "titel": "FOCADE demands government apology over killing of Naparamas",
+    "hrsg": "AIM bei Club of Mozambique",
+    "datum": "2026-12-14",
+    "url": "https://clubofmozambique.com/news/mozambique-focade-demands-government-apology-over-killing-of-naparamas-aim-report/",
+    "typ": "betroffene",
+    "kontext": "Staatliche Agentur AIM gibt das Forum örtlicher Organisationen und den Staatssekretär wieder"
+   },
+   {
+    "n": 7,
+    "titel": "Mozambique’s military confirms killing of Naparama militia members in clash in Cabo Delgado",
+    "hrsg": "MOZTIMES",
+    "datum": "2026-12-12",
+    "url": "https://moztimes.com/en/mozambiques-military-confirms-killing-of-naparamamilitia-members-in-clash-in-cabo-delgado/",
+    "typ": "medien",
+    "kontext": "Unabhängiges Portal; nutzt Armeeerklärung, durchgesickerte Videos und anonyme Quellen"
+   },
+   {
+    "n": 8,
+    "titel": "Mosambik: Die Spirale der Gewalt",
+    "hrsg": "Rosa-Luxemburg-Stiftung",
+    "datum": "2024-07-18",
+    "url": "https://www.rosalux.de/news/id/52325/mosambik-die-spirale-der-gewalt",
+    "typ": "forschung",
+    "kontext": "Analyse der parteinahen Stiftung der Linken; kritisch gegenüber Militäreinsätzen und Konzernen"
+   },
+   {
+    "n": 9,
+    "titel": "In Mozambique, mounting obstacles to reporting threaten press freedom",
+    "hrsg": "Reuters Institute, Universität Oxford",
+    "datum": "2026-12-15",
+    "url": "https://reutersinstitute.politics.ox.ac.uk/news/mozambique-mounting-obstacles-reporting-threaten-press-freedom",
+    "typ": "forschung",
+    "kontext": "Institut für Journalismusforschung; Gespräche mit einem Reporter und einer Presseschützerin"
+   },
+   {
+    "n": 10,
+    "titel": "Menschenrechtsverbrechen bei Gasprojekt in Mosambik?",
+    "hrsg": "ZDFheute",
+    "datum": "2026-06-09",
+    "url": "https://www.zdfheute.de/politik/ausland/mosambik-geschaeft-siemens-total-energies-100.html",
+    "typ": "medien",
+    "kontext": "Öffentlich-rechtlicher Bericht; lässt Konzerne und ihre Kritiker zu Wort kommen"
+   },
+   {
+    "n": 11,
+    "titel": "Insurgent Attacks in Meluco Disrupt Traffic on the N380",
+    "hrsg": "MOZTIMES",
+    "datum": "2026-12-18",
+    "url": "https://moztimes.com/en/insurgent-attacks-in-meluco-disrupt-traffic-on-the-n380/",
+    "typ": "medien",
+    "kontext": "Unabhängiges Portal; stützt sich auf anonyme Bewohner und eine Polizeiquelle, nicht unabhängig bestätigt"
+   },
+   {
+    "n": 12,
+    "titel": "Lessons from Rwanda’s threat to withdraw from Cabo Delgado",
+    "hrsg": "Institute for Security Studies (ISS)",
+    "datum": "2026-04-01",
+    "url": "https://issafrica.org/iss-today/lessons-from-rwanda-s-threat-to-withdraw-from-cabo-delgado",
+    "typ": "forschung",
+    "kontext": "Afrikanisches Institut für Sicherheitsfragen. Der Text ist eine Einschätzung mehrerer Fachleute."
+   },
+   {
+    "n": 13,
+    "titel": "Rwanda says Mozambique has secured funds for it to continue Cabo Delgado mission",
+    "hrsg": "Reuters, veröffentlicht bei Engineering News",
+    "datum": "2026-05-20",
+    "url": "https://www.engineeringnews.co.za/article/rwanda-says-mozambique-has-secured-funds-for-it-to-continue-cabo-delgado-mission-2026-05-20",
+    "typ": "medien",
+    "kontext": "Nachrichtenagentur, gibt Aussagen von Ruandas Außenminister wieder. Mosambik antwortete zunächst nicht."
+   },
+   {
+    "n": 14,
+    "titel": "Preaching, coercion, and sectarianism: How the Islamic State is building a stronghold in Mozambique",
+    "hrsg": "ACLED",
+    "datum": "2026-06-26",
+    "url": "https://acleddata.com/report/preaching-coercion-and-sectarianism-how-islamic-state-building-stronghold-mozambique",
+    "typ": "forschung",
+    "kontext": "Forschungsgruppe, die Gewalt weltweit zählt. Wertet auch Videos und Schriften der Miliz aus."
+   },
+   {
+    "n": 15,
+    "titel": "Islamic State Mozambique (ISM)",
+    "hrsg": "ACLED",
+    "datum": "2023-10-30",
+    "url": "https://acleddata.com/report/islamic-state-mozambique-ism",
+    "typ": "forschung",
+    "kontext": "Porträt der Miliz von derselben Forschungsgruppe. Der Stand ist von 2023."
+   },
+   {
+    "n": 16,
+    "titel": "Charta der Vereinten Nationen, Kapitel I: Ziele und Grundsätze",
+    "hrsg": "Vereinte Nationen",
+    "datum": "1945-06-26",
+    "url": "https://www.un.org/en/about-us/un-charter/chapter-1",
+    "typ": "un",
+    "kontext": "Gründungsvertrag von 1945. Er nennt die Ziele der Vereinten Nationen, nicht diesen Ort."
+   }
+  ],
+  "opfer": null,
+  "narrative": [
+   {
+    "k": "dorf",
+    "konflikt": {
+     "text": "Die Dorfmiliz sagt, sie schütze ihre Dörfer selbst. Ihre Rituale machten sie unverwundbar.",
+     "q": [
+      2,
+      5,
+      6
+     ]
+    },
+    "ziele": null,
+    "gegner": null,
+    "unterstuetzer": []
+   },
+   {
+    "k": "miliz",
+    "konflikt": {
+     "text": "Die Miliz nennt Übergriffe der Soldaten und ausländische Ölfirmen als Gründe für ihren Kampf.",
+     "q": [
+      8,
+      14,
+      15
+     ]
+    },
+    "ziele": {
+     "text": "Sie sagt, religiöses Recht nach ihrer Auslegung solle herrschen.",
+     "q": [
+      8,
+      14,
+      15
+     ]
+    },
+    "gegner": {
+     "text": "Sie lehnt die Herrschaft des Staates ab.",
+     "q": [
+      8,
+      14,
+      15
+     ]
+    },
+    "unterstuetzer": []
+   },
+   {
+    "k": "staat",
+    "konflikt": {
+     "text": "Der Präsident sagt, keine Kreisstadt sei mehr besetzt. Es gebe nur noch einzelne Angriffe.",
+     "q": [
+      1
+     ]
+    },
+    "ziele": {
+     "text": "Er sagt, es brauche auch Schutz, Hilfe und Arbeit für junge Leute.",
+     "q": [
+      1
+     ]
+    },
+    "gegner": null,
+    "unterstuetzer": [
+     {
+      "wer": "TotalEnergies aus Frankreich",
+      "konflikt": null,
+      "ziele": {
+       "text": {
+        "$": "/text/verlauf/gruppen/1/helfer/2/grund"
+       },
+       "q": [
+        8,
+        10
+       ]
+      },
+      "gegner": null
+     }
+    ]
+   }
+  ],
+  "befunde": [
+   {
+    "zu": "Islamistische Miliz",
+    "text": "Armut, Landverlust und Gewalt von Soldaten gibt es. Sie tötet viele Dorfbewohner.",
+    "q": [
+     8,
+     11,
+     14
+    ]
+   },
+   {
+    "zu": "Regierung und Armee",
+    "text": "Von besetzten Kreisstädten melden unsere Quellen nichts. Forscher sahen im November 2026 deutlich mehr Gewalt im Süden der Provinz.",
+    "q": [
+     1,
+     5
+    ]
+   },
+   {
+    "zu": "Dorfmiliz",
+    "text": "Sie entstanden zum Schutz der Dörfer. Die Armee wirft ihnen Lynchmorde, Straßensperren und Angriffe auf Soldaten vor.",
+    "q": [
+     2,
+     6,
+     7
+    ]
+   },
+   {
+    "zu": "Familien im Norden",
+    "text": "Armee und Provinz bestätigen Tote. Die Regierung setzte eine Kommission ein. Ob Soldaten bestraft werden, ist offen.",
+    "q": [
+     2,
+     6,
+     7
+    ]
+   }
+  ],
+  "stimmen": [
+   {
+    "wer": "Familien im Norden",
+    "text": "Eine Gruppe aus der Region verlangt: Die Regierung soll sich für die Toten entschuldigen.",
+    "q": [
+     6
+    ]
+   },
+   {
+    "wer": "Familien im Norden",
+    "text": "Sie wollen, dass die Täter bestraft werden, egal wie es zu den Schüssen kam.",
+    "q": [
+     6
+    ]
+   }
+  ],
+  "eckdaten": {
+   "beginn": {
+    "text": "2017",
+    "hinweis": "Angriffe von Islamisten",
+    "q": [
+     8
+    ]
+   },
+   "rechte": [
+    {
+     "text": "Die Islamisten entführen Kinder und setzen sie als Träger und Kämpfer ein.",
+     "q": [
+      "HMZ"
+     ]
+    },
+    {
+     "text": "Soldaten sollen einen Journalisten verschleppt haben, seine Familie bestätigte seinen Tod.",
+     "q": [
+      "HMZ"
+     ]
+    }
+   ],
+   "zivil": {
+    "text": "rund 3.300",
+    "von": 3299,
+    "bis": null,
+    "hinweis": "",
+    "q": [
+     "U"
+    ]
+   },
+   "soldaten": {
+    "text": "rund 2.700",
+    "von": 2656,
+    "bis": null,
+    "hinweis": "",
+    "q": [
+     "U"
+    ]
+   },
+   "unklar": {
+    "text": "rund 430",
+    "von": 426,
+    "bis": null,
+    "hinweis": "",
+    "q": [
+     "U"
+    ]
+   },
+   "gezaehlt": {
+    "ab": "Oktober 2017",
+    "bis": "November 2026",
+    "gebiet": "Cabo Delgado, Niassa und Nampula",
+    "gesamt": [
+     4751,
+     8061
+    ]
+   },
+   "anmerkung": "",
+   "quellen": {
+    "HMZ": {
+     "hrsg": "Human Rights Watch",
+     "titel": "World Report 2026, Mosambik",
+     "datum": "2026",
+     "url": "https://www.hrw.org/world-report/2026/country-chapters/mozambique",
+     "kontext": ""
+    },
+    "U": {
+     "hrsg": "UCDP, Universität Uppsala",
+     "titel": "Georeferenced Event Dataset 26.1 und Monatsdaten bis November 2026 (CC BY 4.0), eigene Auswertung",
+     "datum": "2026-11",
+     "url": "https://ucdp.uu.se/downloads/",
+     "kontext": "Forschungsprogramm in Schweden, das seit Jahrzehnten Kriegstote zählt."
+    }
+   },
+   "stand": "2026-12-23"
+  },
+  "zuletzt": [
+   {
+    "d": "2026-12-08",
+    "ort": [
+     "N’Cumpe",
+     1153.5,
+     599.5
+    ],
+    "q": [
+     {
+      "h": "MOZTIMES",
+      "d": "2026-12-12",
+      "k": "Unabhängiges Portal; nutzt Armeeerklärung, durchgesickerte Videos und anonyme Quellen",
+      "u": "https://moztimes.com/en/mozambiques-military-confirms-killing-of-naparamamilitia-members-in-clash-in-cabo-delgado/"
+     },
+     {
+      "h": "Club of Mozambique",
+      "d": "2026-12-15",
+      "k": "Nachrichtenportal; gibt eine Pressekonferenz des Regierungssprechers wieder",
+      "u": "https://clubofmozambique.com/news/mozambique-government-sets-up-commission-to-investigate-clashes-between-troops-and-naparamas-in-cabo-delgado/"
+     }
+    ],
+    "satz": "Soldaten töten im Dorf N’Cumpe Mitglieder der Dorfmiliz Naparama. Das Portal MOZTIMES nennt 69 Tote, auch Kinder.",
+    "mehr": "Die Armee spricht von einem Gefecht. Die Miliz habe Straßen gesperrt und Menschen angegriffen. Das Portal beschreibt Videos, in denen Soldaten auf Menschen am Boden schießen.",
+    "offen": "Wie viele starben und was genau geschah. Die Regierung hat eine Kommission eingesetzt. Auch die EU prüft, sie hatte Einheiten der Armee ausgebildet."
+   },
+   {
+    "d": "2026-12-21",
+    "ort": [
+     "Cabo Delgado",
+     1156.6,
+     589.9
+    ],
+    "q": [
+     {
+      "h": "O País",
+      "d": "2026-12-21",
+      "k": "Private Zeitung aus Maputo; gibt die Rede des Präsidenten wieder, ohne sie zu prüfen",
+      "u": "https://opais.co.mz/terrorismo-continua-a-ameacar-cabo-delgado-reconhece-chapo/"
+     },
+     {
+      "h": "MOZTIMES",
+      "d": "2026-12-18",
+      "k": "Unabhängiges Portal; stützt sich auf anonyme Bewohner und eine Polizeiquelle, nicht unabhängig bestätigt",
+      "u": "https://moztimes.com/en/insurgent-attacks-in-meluco-disrupt-traffic-on-the-n380/"
+     }
+    ],
+    "st": 4,
+    "satz": {
+     "$": "/text/verlauf/stationen/4/satz"
+    },
+    "mehr": "Er sagte das im Parlament. In der Woche davor hatte die Miliz Dörfer in den Distrikten Meluco und Namuno angegriffen.",
+    "offen": "Wie viele Angriffe es gibt. Genaue Zahlen nannte er nicht."
+   }
+  ],
+  "alt": "Cabo Delgado",
+  "vl": "Mosambik",
+  "vo": "Cabo Delgado"
+ },
+ "karte": {
+  "id": "mosambik",
+  "name": {
+   "$": "/text/name"
+  },
+  "land": {
+   "$": "/text/land"
+  },
+  "region": {
+   "$": "/text/region"
+  },
+  "art": {
+   "$": "/text/art"
+  },
+  "art2": {
+   "$": "/text/art2"
+  },
+  "kurz": {
+   "$": "/text/kurz"
+  },
+  "stand_datum": {
+   "$": "/text/stand_datum"
+  },
+  "beginn_jahr": {
+   "$": "/text/beginn_jahr"
+  },
+  "x": 1157.1,
+  "y": 589.9,
+  "bekannt": false,
+  "krise": "krieg",
+  "karte": {
+   "wer": "Islamisten VS Armee und Ruandas Soldaten",
+   "seit": {
+    "$": "/text/eckdaten/beginn/text"
+   },
+   "warum": "Die Provinz fühlt sich seit der Kolonialzeit benachteiligt. Große Gasprojekte kosteten Familien ihr Land. Das verstärkte den Unmut, 2017 begann der Aufstand der Islamisten.",
+   "tote": "Belegt: rund 3.300 Zivilisten, rund 2.700 Kämpfer.",
+   "folgen": "Viele Häuser sind beschädigt. Rund 662.000 Vertriebene."
+  },
+  "folgen": [
+   "flucht"
+  ],
+  "neu": "2026-12-21",
+  "sb": 39,
+  "nz": {
+   "d": "2026-12-21",
+   "k": "Präsident nennt Lage im Norden"
+  },
+  "alt": {
+   "$": "/text/alt"
+  },
+  "vl": {
+   "$": "/text/vl"
+  },
+  "vo": {
+   "$": "/text/vo"
+  }
+ },
+ "teilen": {
+  "id": "mosambik",
+  "name": {
+   "$": "/text/name"
+  },
+  "land": {
+   "$": "/text/land"
+  },
+  "stand": {
+   "$": "/text/stand_datum"
+  },
+  "x": 1157.1,
+  "y": 589.9,
+  "seit": {
+   "$": "/text/eckdaten/beginn/text"
+  },
+  "wer": {
+   "$": "/karte/karte/wer"
+  },
+  "warum": {
+   "$": "/karte/karte/warum"
+  },
+  "worum": {
+   "$": "/text/verlauf/worum"
+  },
+  "q": [
+   "Rosa-Luxemburg-Stiftung"
+  ],
+  "st": [
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/0/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/0/satz"
+    },
+    "q": [
+     "Rosa-Luxemburg-Stiftung"
+    ],
+    "f": {
+     "d": "mosambik/0/0",
+     "cap": "Mocímboa da Praia, September 2013: Straße in der Küstenstadt.",
+     "von": "A Verdade",
+     "liz": "CC BY 2.0",
+     "a": 1
+    },
+    "p": [
+     [
+      1136.1,
+      604.1
+     ],
+     [
+      1161.3,
+      582.4
+     ]
+    ]
+   },
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/1/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/1/satz"
+    },
+    "q": [
+     "Rosa-Luxemburg-Stiftung"
+    ],
+    "f": {
+     "d": "mosambik/1/0",
+     "cap": "Mocímboa da Praia, Oktober 2021: Soldaten aus Ruanda auf Streife.",
+     "von": "Francisco Júnior (VOA)",
+     "liz": "gemeinfrei",
+     "a": 0
+    },
+    "p": [
+     [
+      1138.2,
+      592.2
+     ],
+     [
+      1145.9,
+      587.3
+     ],
+     [
+      1146.6,
+      588.7
+     ],
+     [
+      1148.7,
+      585.2
+     ],
+     [
+      1150.1,
+      583.1
+     ],
+     [
+      1153.6,
+      591.5
+     ],
+     [
+      1155,
+      582.4
+     ],
+     [
+      1155.7,
+      582.4
+     ],
+     [
+      1155.7,
+      584.5
+     ],
+     [
+      1156.4,
+      581.7
+     ],
+     [
+      1156.4,
+      594.3
+     ],
+     [
+      1157.1,
+      581
+     ],
+     [
+      1157.1,
+      581.7
+     ],
+     [
+      1157.1,
+      583.1
+     ],
+     [
+      1157.8,
+      581
+     ],
+     [
+      1157.8,
+      581.7
+     ],
+     [
+      1157.8,
+      582.4
+     ],
+     [
+      1157.8,
+      585.2
+     ],
+     [
+      1157.8,
+      585.9
+     ],
+     [
+      1157.8,
+      586.6
+     ],
+     [
+      1158.5,
+      581
+     ],
+     [
+      1158.5,
+      581.7
+     ],
+     [
+      1158.5,
+      582.4
+     ],
+     [
+      1158.5,
+      583.8
+     ],
+     [
+      1158.5,
+      584.5
+     ],
+     [
+      1158.5,
+      585.2
+     ],
+     [
+      1158.5,
+      585.9
+     ],
+     [
+      1158.5,
+      586.6
+     ],
+     [
+      1158.5,
+      587.3
+     ],
+     [
+      1158.5,
+      595
+     ],
+     [
+      1159.2,
+      579.6
+     ],
+     [
+      1159.2,
+      580.3
+     ],
+     [
+      1159.2,
+      581
+     ],
+     [
+      1159.2,
+      581.7
+     ],
+     [
+      1159.2,
+      583.8
+     ],
+     [
+      1159.2,
+      584.5
+     ],
+     [
+      1159.2,
+      585.2
+     ],
+     [
+      1159.2,
+      585.9
+     ],
+     [
+      1159.2,
+      586.6
+     ],
+     [
+      1159.2,
+      587.3
+     ],
+     [
+      1159.2,
+      588
+     ],
+     [
+      1159.2,
+      588.7
+     ],
+     [
+      1159.2,
+      592.2
+     ],
+     [
+      1159.2,
+      592.9
+     ],
+     [
+      1159.9,
+      579.6
+     ],
+     [
+      1159.9,
+      583.1
+     ],
+     [
+      1159.9,
+      583.8
+     ],
+     [
+      1159.9,
+      584.5
+     ],
+     [
+      1159.9,
+      585.2
+     ],
+     [
+      1159.9,
+      586.6
+     ],
+     [
+      1159.9,
+      587.3
+     ],
+     [
+      1159.9,
+      588
+     ],
+     [
+      1159.9,
+      588.7
+     ],
+     [
+      1159.9,
+      589.4
+     ],
+     [
+      1159.9,
+      590.1
+     ],
+     [
+      1159.9,
+      590.8
+     ],
+     [
+      1159.9,
+      591.5
+     ],
+     [
+      1159.9,
+      592.2
+     ],
+     [
+      1160.6,
+      577.5
+     ],
+     [
+      1160.6,
+      578.2
+     ],
+     [
+      1160.6,
+      583.8
+     ],
+     [
+      1160.6,
+      584.5
+     ],
+     [
+      1160.6,
+      585.2
+     ],
+     [
+      1160.6,
+      585.9
+     ],
+     [
+      1160.6,
+      588
+     ],
+     [
+      1160.6,
+      588.7
+     ],
+     [
+      1160.6,
+      589.4
+     ],
+     [
+      1160.6,
+      590.1
+     ],
+     [
+      1160.6,
+      590.8
+     ],
+     [
+      1160.6,
+      592.2
+     ],
+     [
+      1160.6,
+      592.9
+     ],
+     [
+      1161.3,
+      578.9
+     ],
+     [
+      1161.3,
+      579.6
+     ],
+     [
+      1161.3,
+      580.3
+     ],
+     [
+      1161.3,
+      581
+     ],
+     [
+      1161.3,
+      581.7
+     ],
+     [
+      1161.3,
+      582.4
+     ],
+     [
+      1161.3,
+      583.1
+     ],
+     [
+      1161.3,
+      585.2
+     ],
+     [
+      1161.3,
+      585.9
+     ],
+     [
+      1161.3,
+      588
+     ],
+     [
+      1161.3,
+      588.7
+     ],
+     [
+      1161.3,
+      590.1
+     ],
+     [
+      1161.3,
+      591.5
+     ],
+     [
+      1161.3,
+      592.2
+     ],
+     [
+      1161.3,
+      592.9
+     ],
+     [
+      1161.3,
+      593.6
+     ],
+     [
+      1161.3,
+      595
+     ],
+     [
+      1162,
+      577.5
+     ],
+     [
+      1162,
+      578.2
+     ],
+     [
+      1162,
+      578.9
+     ],
+     [
+      1162,
+      579.6
+     ],
+     [
+      1162,
+      580.3
+     ],
+     [
+      1162,
+      582.4
+     ],
+     [
+      1162,
+      583.1
+     ],
+     [
+      1162,
+      585.9
+     ],
+     [
+      1162,
+      586.6
+     ],
+     [
+      1162,
+      587.3
+     ],
+     [
+      1162,
+      588
+     ],
+     [
+      1162,
+      588.7
+     ],
+     [
+      1162,
+      589.4
+     ],
+     [
+      1162,
+      590.8
+     ],
+     [
+      1162,
+      591.5
+     ],
+     [
+      1162,
+      592.2
+     ],
+     [
+      1162,
+      595
+     ],
+     [
+      1162.7,
+      577.5
+     ],
+     [
+      1162.7,
+      578.9
+     ],
+     [
+      1162.7,
+      579.6
+     ],
+     [
+      1162.7,
+      581
+     ],
+     [
+      1162.7,
+      581.7
+     ],
+     [
+      1162.7,
+      583.1
+     ],
+     [
+      1162.7,
+      587.3
+     ],
+     [
+      1162.7,
+      588
+     ],
+     [
+      1162.7,
+      589.4
+     ],
+     [
+      1162.7,
+      590.1
+     ],
+     [
+      1162.7,
+      590.8
+     ],
+     [
+      1163.4,
+      578.2
+     ],
+     [
+      1163.4,
+      580.3
+     ]
+    ]
+   },
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/2/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/2/satz"
+    },
+    "q": [
+     "ACLED",
+     "AIM bei Club of Mozambique"
+    ],
+    "f": {
+     "d": "mosambik/2/0",
+     "cap": "Cabo Delgado, Oktober 2020: Präsident Filipe Nyusi besucht mit Soldaten die Provinz.",
+     "von": "VOA",
+     "liz": "gemeinfrei",
+     "a": 1
+    },
+    "p": [
+     [
+      1146.6,
+      594.3
+     ],
+     [
+      1150.1,
+      598.5
+     ],
+     [
+      1153.6,
+      591.5
+     ],
+     [
+      1153.6,
+      597.1
+     ],
+     [
+      1153.6,
+      597.8
+     ],
+     [
+      1153.6,
+      598.5
+     ],
+     [
+      1153.6,
+      599.2
+     ],
+     [
+      1153.6,
+      599.9
+     ],
+     [
+      1154.3,
+      598.5
+     ],
+     [
+      1155,
+      599.9
+     ],
+     [
+      1155.7,
+      595.7
+     ],
+     [
+      1156.4,
+      595
+     ],
+     [
+      1156.4,
+      596.4
+     ],
+     [
+      1157.1,
+      598.5
+     ],
+     [
+      1157.8,
+      581
+     ],
+     [
+      1157.8,
+      583.1
+     ],
+     [
+      1157.8,
+      595
+     ],
+     [
+      1157.8,
+      595.7
+     ],
+     [
+      1158.5,
+      581.7
+     ],
+     [
+      1158.5,
+      585.9
+     ],
+     [
+      1158.5,
+      587.3
+     ],
+     [
+      1158.5,
+      594.3
+     ],
+     [
+      1158.5,
+      595.7
+     ],
+     [
+      1159.2,
+      581.7
+     ],
+     [
+      1159.2,
+      585.9
+     ],
+     [
+      1159.2,
+      586.6
+     ],
+     [
+      1159.2,
+      588
+     ],
+     [
+      1159.9,
+      579.6
+     ],
+     [
+      1159.9,
+      585.9
+     ],
+     [
+      1159.9,
+      587.3
+     ],
+     [
+      1159.9,
+      588
+     ],
+     [
+      1160.6,
+      580.3
+     ],
+     [
+      1160.6,
+      585.2
+     ],
+     [
+      1160.6,
+      588
+     ],
+     [
+      1160.6,
+      588.7
+     ],
+     [
+      1162,
+      584.5
+     ],
+     [
+      1162,
+      585.9
+     ],
+     [
+      1162,
+      586.6
+     ],
+     [
+      1162,
+      587.3
+     ],
+     [
+      1162.7,
+      583.1
+     ],
+     [
+      1162.7,
+      588
+     ]
+    ]
+   },
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/3/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/3/satz"
+    },
+    "q": [
+     "Club of Mozambique",
+     "MOZTIMES"
+    ],
+    "f": {
+     "d": "mosambik/3/0",
+     "cap": "Palma, April 2021: ein Haus, zerstört in der Schlacht um die Stadt.",
+     "von": "VOA",
+     "liz": "gemeinfrei",
+     "a": 1
+    },
+    "p": [
+     [
+      1146.6,
+      594.3
+     ],
+     [
+      1150.1,
+      598.5
+     ],
+     [
+      1153.6,
+      591.5
+     ],
+     [
+      1153.6,
+      597.1
+     ],
+     [
+      1153.6,
+      597.8
+     ],
+     [
+      1153.6,
+      598.5
+     ],
+     [
+      1153.6,
+      599.2
+     ],
+     [
+      1153.6,
+      599.9
+     ],
+     [
+      1154.3,
+      598.5
+     ],
+     [
+      1155,
+      599.9
+     ],
+     [
+      1155.7,
+      595.7
+     ],
+     [
+      1156.4,
+      595
+     ],
+     [
+      1156.4,
+      596.4
+     ],
+     [
+      1157.1,
+      598.5
+     ],
+     [
+      1157.8,
+      581
+     ],
+     [
+      1157.8,
+      583.1
+     ],
+     [
+      1157.8,
+      595
+     ],
+     [
+      1157.8,
+      595.7
+     ],
+     [
+      1158.5,
+      581.7
+     ],
+     [
+      1158.5,
+      585.9
+     ],
+     [
+      1158.5,
+      587.3
+     ],
+     [
+      1158.5,
+      594.3
+     ],
+     [
+      1158.5,
+      595.7
+     ],
+     [
+      1159.2,
+      581.7
+     ],
+     [
+      1159.2,
+      585.9
+     ],
+     [
+      1159.2,
+      586.6
+     ],
+     [
+      1159.2,
+      588
+     ],
+     [
+      1159.9,
+      579.6
+     ],
+     [
+      1159.9,
+      585.9
+     ],
+     [
+      1159.9,
+      587.3
+     ],
+     [
+      1159.9,
+      588
+     ],
+     [
+      1160.6,
+      580.3
+     ],
+     [
+      1160.6,
+      585.2
+     ],
+     [
+      1160.6,
+      588
+     ],
+     [
+      1160.6,
+      588.7
+     ],
+     [
+      1162,
+      584.5
+     ],
+     [
+      1162,
+      585.9
+     ],
+     [
+      1162,
+      586.6
+     ],
+     [
+      1162,
+      587.3
+     ],
+     [
+      1162.7,
+      583.1
+     ],
+     [
+      1162.7,
+      588
+     ]
+    ]
+   },
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/4/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/4/satz"
+    },
+    "q": [
+     "O País"
+    ],
+    "f": null,
+    "p": [
+     [
+      1146.6,
+      594.3
+     ],
+     [
+      1150.1,
+      598.5
+     ],
+     [
+      1153.6,
+      591.5
+     ],
+     [
+      1153.6,
+      597.1
+     ],
+     [
+      1153.6,
+      597.8
+     ],
+     [
+      1153.6,
+      598.5
+     ],
+     [
+      1153.6,
+      599.2
+     ],
+     [
+      1153.6,
+      599.9
+     ],
+     [
+      1154.3,
+      598.5
+     ],
+     [
+      1155,
+      599.9
+     ],
+     [
+      1155.7,
+      595.7
+     ],
+     [
+      1156.4,
+      595
+     ],
+     [
+      1156.4,
+      596.4
+     ],
+     [
+      1157.1,
+      598.5
+     ],
+     [
+      1157.8,
+      581
+     ],
+     [
+      1157.8,
+      583.1
+     ],
+     [
+      1157.8,
+      595
+     ],
+     [
+      1157.8,
+      595.7
+     ],
+     [
+      1158.5,
+      581.7
+     ],
+     [
+      1158.5,
+      585.9
+     ],
+     [
+      1158.5,
+      587.3
+     ],
+     [
+      1158.5,
+      594.3
+     ],
+     [
+      1158.5,
+      595.7
+     ],
+     [
+      1159.2,
+      581.7
+     ],
+     [
+      1159.2,
+      585.9
+     ],
+     [
+      1159.2,
+      586.6
+     ],
+     [
+      1159.2,
+      588
+     ],
+     [
+      1159.9,
+      579.6
+     ],
+     [
+      1159.9,
+      585.9
+     ],
+     [
+      1159.9,
+      587.3
+     ],
+     [
+      1159.9,
+      588
+     ],
+     [
+      1160.6,
+      580.3
+     ],
+     [
+      1160.6,
+      585.2
+     ],
+     [
+      1160.6,
+      588
+     ],
+     [
+      1160.6,
+      588.7
+     ],
+     [
+      1162,
+      584.5
+     ],
+     [
+      1162,
+      585.9
+     ],
+     [
+      1162,
+      586.6
+     ],
+     [
+      1162,
+      587.3
+     ],
+     [
+      1162.7,
+      583.1
+     ],
+     [
+      1162.7,
+      588
+     ]
+    ]
+   }
+  ],
+  "tote": [
+   {
+    "k": "Zivilisten",
+    "t": {
+     "$": "/text/eckdaten/zivil/text"
+    },
+    "h": ""
+   },
+   {
+    "k": "Soldaten und Kämpfer",
+    "t": {
+     "$": "/text/eckdaten/soldaten/text"
+    },
+    "h": ""
+   },
+   {
+    "k": "Nicht zuzuordnen",
+    "t": {
+     "$": "/text/eckdaten/unklar/text"
+    },
+    "h": ""
+   }
+  ],
+  "totq": [
+   "UCDP"
+  ],
+  "zeitraum": "Oktober 2017 bis November 2026, Cabo Delgado, Niassa und Nampula",
+  "anm": "",
+  "totst": {
+   "$": "/text/eckdaten/stand"
+  },
+  "narr": [
+   {
+    "n": "Dorfmiliz",
+    "t": {
+     "$": "/text/narrative/0/konflikt/text"
+    },
+    "q": [
+     "Club of Mozambique",
+     "ACLED",
+     "AIM bei Club of Mozambique"
+    ]
+   },
+   {
+    "n": {
+     "$": "/text/verlauf/gruppen/0/name"
+    },
+    "t": {
+     "$": "/text/narrative/1/konflikt/text"
+    },
+    "q": [
+     "Rosa-Luxemburg-Stiftung",
+     "ACLED"
+    ]
+   },
+   {
+    "n": {
+     "$": "/text/verlauf/gruppen/1/name"
+    },
+    "t": {
+     "$": "/text/narrative/2/konflikt/text"
+    },
+    "q": [
+     "O País"
+    ]
+   }
+  ],
+  "n": [
+   [
+    "Mocímboa da Praia",
+    1161.5,
+    582.9
+   ],
+   [
+    "Palma",
+    1162.3,
+    578.7
+   ],
+   [
+    "Chiúre",
+    1158.2,
+    598.1
+   ],
+   [
+    "Macomia",
+    1160.1,
+    587.6
+   ]
+  ],
+  "alt": {
+   "$": "/text/alt"
+  },
+  "vl": {
+   "$": "/text/vl"
+  },
+  "vo": {
+   "$": "/text/vo"
+  }
+ },
+ "suche": {
+  "g": [
+   "Islamistische Miliz",
+   "Regierung und Armee",
+   "Dorfmiliz"
+  ],
+  "w": "Ankünfte Anlage Aufklärung Auslegung Ausländische Balama Beihilfe Bergbauanlagen Berufung Bischof Busch Cabo Chapo Daniel Delgado Distrikten Distrikthauptstadt Dorfkämpfer Dorfmiliz Dorfmilizen ECCHR EU-Militärmission EU-geschulter Eingreiftruppen Einheiten Energy Entschuldigung Ergebnisses Ermessen Ersatz FOCADE Feldarbeit Fluchtwelle Forschungsprojekt Forum Gasanlage Gasbaustelle Gasgebiet Gaskonzern Gasprojekt Gasprojekte Gasvorkommen Gefecht Gerson Glaube Hand IS-Mosambik Imbada Indischen Interviews Kalorien Kampfes Kolonialzeit Konzern Konzerne Korrespondenten Kreisstadt Kreisstädten Landverlust Lynchmorde MOZTIMES Macomia Malute Mangel Maputo Mediengesetz Meluco Militärfirmen Militärkreise Mindestbedarf Mindestbedarfs Mocímboa Mosambik Mosambiks München Nachbarprovinz Namuno Naparama Niassa N’Cumpe Oxford Ozean Palma Pemba Polizeistationen Portal Radikalisierung Regierungskommission Respekt Reuters-Institut Rituale Rosa-Luxemburg-Stiftung Ruandas Schulkind Schüssen Selbstschutzgruppe Selbstschutzmiliz Shabaab Sicherheitsräte Siemens Soldat Spätherbst Staatssekretär Stellung Straßensperren Summe Südliches TotalEnergies Totenzahl Turbinen Umfang Unmut Ursachen Verantwortliche Vereinzelte Verstecken Waffe Wehrlose Werbung Zivilgesellschaft Ölfirmen"
+ }
+}

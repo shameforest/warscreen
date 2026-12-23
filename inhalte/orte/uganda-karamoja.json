@@ -1,0 +1,993 @@
+{
+ "id": "uganda-karamoja",
+ "text": {
+  "id": "uganda-karamoja",
+  "name": "Uganda, Karamoja",
+  "land": "Uganda",
+  "region": "Ostafrika und Horn von Afrika",
+  "lat": 2.8,
+  "lon": 34.2,
+  "alltag_land": "Uganda",
+  "art": "versorgung",
+  "art2": null,
+  "kurz": "Eine Dürre hat im Nordosten Ugandas fast die ganze Ernte vernichtet. Viele Wasserspeicher sind unbrauchbar, die nächste größere Ernte wird erst für Juni 2027 erwartet.",
+  "beginn_jahr": 2026,
+  "dauer_worte": "akut seit der ausgefallenen Regenzeit 2026, doch Hunger kehrt hier seit Jahrzehnten wieder",
+  "reichweite": "region",
+  "verlauf": {
+   "wo": "Trockene Region im Nordosten von Uganda in Ostafrika, an der Grenze zu Kenia.",
+   "worum": "Nach einer Dürre fehlt Essen, und viele bezahlte Wasserspeicher funktionieren nicht.",
+   "menschen": "Fast die ganze Ernte ist verloren. Manche Kinder essen nur einmal am Tag oder gar nicht.",
+   "bleibt": "Arme Familien haben kaum noch Vieh und brauchen den Regen. Viele Wasserspeicher sind kaputt.",
+   "gruppen": [
+    {
+     "k": "familien",
+     "typ": "menschen",
+     "name": "Hirten und Bauern",
+     "wer": "Familien in Karamoja, die von Vieh und Feldern leben.",
+     "will": "Ein Autor aus der Region will Entwicklung statt Almosen.",
+     "q": [
+      6,
+      8
+     ],
+     "helfer": [
+      {
+       "wer": "Welternährungsprogramm",
+       "womit": "Es zahlte Familien schon Geld aus, bevor die Dürre am schlimmsten war.",
+       "grund": "Es sagt: Frühe Hilfe schützt Familien besser vor dem Hunger.",
+       "eigen": null,
+       "q": [
+        6
+       ],
+       "kurz": "Vereinte Nationen",
+       "ab": 2026
+      },
+      {
+       "wer": "Deutschland",
+       "womit": "Eine staatliche Bank bezahlt Wasserstellen und Weiden für Hirten.",
+       "grund": null,
+       "eigen": "Eine Firma aus Hamburg setzt das Projekt um.",
+       "q": [
+        9
+       ],
+       "kurz": "Deutschland",
+       "ab": 2026
+      },
+      {
+       "wer": "Vereinigte Staaten (USA)",
+       "womit": "Sie sagten 2026 Geld für Hilfe in Uganda zu.",
+       "grund": "Ein hoher Beamter sagt allgemein: Geld gibt es dort, wo es den Interessen der Vereinigten Staaten dient.",
+       "eigen": null,
+       "q": [
+        11,
+        12
+       ],
+       "kurz": "USA",
+       "ab": 2026
+      }
+     ],
+     "anders": null
+    },
+    {
+     "k": "regierung",
+     "typ": "regierung",
+     "name": "Regierung von Uganda",
+     "wer": "Sie sitzt in der Hauptstadt Kampala.",
+     "will": "Sie will Saatgut verteilen und Dämme reparieren.",
+     "q": [
+      4
+     ],
+     "helfer": [
+      {
+       "wer": "Deutschland",
+       "womit": "Es finanziert ein Projekt des Wasserministeriums gegen Dürre.",
+       "grund": "Das Projekt soll Viehhaltern helfen, Dürren besser zu überstehen.",
+       "eigen": null,
+       "q": [
+        9
+       ],
+       "kurz": "Deutschland",
+       "ab": 2026
+      }
+     ],
+     "anders": {
+      "text": "Die Regierung verspricht neue Bauten. Das Parlament will erst prüfen, wo das frühere Geld blieb.",
+      "q": [
+       4
+      ]
+     }
+    },
+    {
+     "k": "raeuber",
+     "typ": "bewaffnete",
+     "name": "Viehräuber",
+     "wer": "Bewaffnete Hirtengruppen aus Uganda und Kenia.",
+     "will": null,
+     "q": [
+      1,
+      5
+     ],
+     "helfer": [
+      {
+       "wer": "Kein Staat bekannt",
+       "womit": "Unsere Quellen nennen keinen Staat als Helfer. Gestohlene Tiere werden aber oft weiterverkauft.",
+       "grund": null,
+       "eigen": null,
+       "q": [
+        1
+       ],
+       "kurz": null
+      }
+     ],
+     "anders": null
+    },
+    {
+     "k": "briten",
+     "typ": "ausland",
+     "name": "Britische Herrscher",
+     "wer": "Großbritannien beherrschte Uganda früher als Kolonie.",
+     "will": null,
+     "q": [
+      1
+     ],
+     "helfer": [],
+     "anders": null
+    }
+   ],
+   "stationen": [
+    {
+     "jahr": "1921",
+     "satz": "Die Briten sperren die Region für Fremde. Grenzen zerschneiden die Weiden der Hirten.",
+     "warum": null,
+     "q": [
+      1,
+      2
+     ],
+     "lage": [
+      [
+       "briten",
+       "druck",
+       "familien"
+      ]
+     ],
+     "nr": "0",
+     "text": "In Karamoja leben Familien von Viehherden, die dem Regen folgen. Die britische Kolonialverwaltung zieht Grenzen durch die Weiden und sperrt die Region 1921 für Fremde ab [1][2]."
+    },
+    {
+     "jahr": "1979",
+     "satz": "Viele Gewehre kommen in die Dörfer. Beim Raub von Vieh sterben nun viel mehr Menschen.",
+     "warum": "Präsident Idi Amin wird gestürzt. Danach gelangen Waffen aus einer Kaserne ins Land.",
+     "q": [
+      1,
+      2
+     ],
+     "lage": [
+      [
+       "raeuber",
+       "gewalt",
+       "familien"
+      ]
+     ],
+     "nr": "1",
+     "text": "1979 wird Präsident Idi Amin gestürzt. Viele Gewehre gelangen aus einer Kaserne in die Dörfer, dadurch wird der alte Brauch des Viehraubs weit gewalttätiger [1][2]."
+    },
+    {
+     "jahr": "2001–2006",
+     "satz": "Die Armee nimmt den Hirten die Waffen mit Zwang ab. Familien verlieren Vieh.",
+     "warum": null,
+     "q": [
+      1
+     ],
+     "lage": [
+      [
+       "regierung",
+       "druck",
+       "familien"
+      ]
+     ],
+     "nr": "2",
+     "text": "2001 und ab 2006 nimmt die Armee den Hirten die Waffen mit Zwang ab. Dabei kommt es laut einer Forscherin zu Übergriffen, und Familien verlieren Vieh [1]."
+    },
+    {
+     "jahr": "2019",
+     "satz": "Nach ruhigeren Jahren beginnen die Angriffe wieder.",
+     "warum": null,
+     "q": [
+      1
+     ],
+     "lage": [
+      [
+       "raeuber",
+       "gewalt",
+       "familien"
+      ]
+     ],
+     "nr": "3",
+     "text": "Etwa zehn Jahre ist es ruhiger. 2019 kehren die Angriffe zurück [1]. Arme Familien besitzen nun wenig Vieh und hängen umso mehr am Regen [5]."
+    },
+    {
+     "jahr": "April 2026",
+     "satz": "Bis September bleibt der Regen weit unter dem Üblichen.",
+     "warum": null,
+     "q": [
+      5
+     ],
+     "lage": [],
+     "nr": "n0",
+     "beginn": "Dürre",
+     "text": "Genau dieser bleibt 2026 aus: Von April bis September regnet es weit weniger als üblich [5]."
+    },
+    {
+     "jahr": "2026",
+     "satz": "Fast die ganze Ernte geht verloren. Die Regierung bezahlt Essen für die Menschen.",
+     "warum": "Monatelang regnet es viel zu wenig. Laut Parlament funktionieren bezahlte Wasserspeicher nicht.",
+     "q": [
+      4,
+      5
+     ],
+     "lage": [
+      [
+       "regierung",
+       "hilfe",
+       "familien"
+      ]
+     ],
+     "nr": "4",
+     "text": "Fast die ganze Ernte geht verloren. Laut Parlament funktionieren viele bezahlte Wasserspeicher nicht. Die Regierung bezahlt Essen für die Menschen [4][5]."
+    },
+    {
+     "jahr": "November 2026",
+     "satz": "Das Parlament nimmt einen Bericht zur Hungerkrise an. Später Regen lässt wieder Gras wachsen.",
+     "warum": null,
+     "q": [
+      4,
+      5
+     ],
+     "lage": [],
+     "nr": "n1",
+     "text": "Im November nimmt das Parlament einen Bericht zur Hungerkrise an. Später Regen lässt wieder Gras für das Vieh wachsen [4][5]."
+    }
+   ]
+  },
+  "entstehung": "In Karamoja leben viele Familien von Viehherden, die dem Regen folgen. Die britische Kolonialverwaltung zog Grenzen durch ihre Weidegebiete, machte Land zu Schutzgebieten und sperrte die Region 1921 für Fremde ab [1][2]. Nach dem Sturz von Präsident Idi Amin 1979 gelangten viele Gewehre aus einer Kaserne in die Dörfer, und der alte Brauch des Viehraubs wurde weit gewalttätiger [1][2]. 2001 und ab 2006 nahm die Armee den Hirten die Waffen mit Zwang ab. Laut der Forscherin Elizabeth Stites kam es dabei zu vielen Übergriffen, Familien verloren Vieh [1]. Nach etwa zehn ruhigeren Jahren kehrten 2019 die Angriffe zurück [1]. Heute besitzen arme Familien nur noch wenig Vieh und hängen am Regen, und der blieb 2026 von April bis September weit unter dem Üblichen [5].",
+  "stand": "Am 18. Dezember 2026 verlangte die stellvertretende Leiterin des öffentlichen Dienstes in Kampala, Wasserbau vor immer neue Nahrungslieferungen zu setzen [3]. Im November hatte das Parlament einen Bericht zur Hungerkrise angenommen. Danach sind fast alle Feldfrüchte verloren, und von mehr als hundert bezahlten Wasserspeichern und fünf neuen Dämmen funktioniert keiner. Einige waren gar nicht zu finden [4]. Die Regierung gab weiteres Geld für Nahrung frei [4]. Später Regen lässt seit Ende Oktober Gras wachsen, nützt armen Familien ohne Vieh aber wenig [5]. Angriffe zwischen Hirtengruppen aus Uganda und Kenia hat die Polizei nach Einschätzung des Frühwarnsystems FEWS NET bisher im Griff [5].",
+  "stand_datum": "2026-12-18",
+  "ausblick": "FEWS NET erwartet, dass die Krise bis mindestens Mai 2027 anhält [5]. Die nächste größere Ernte kommt erst im Juni 2027 [4]. Es hängt viel davon ab, ob ab März Regen fällt, ob Saatgut rechtzeitig ankommt und ob verschlammte Wasserspeicher vorher ausgehoben werden, wie es das Parlament fordert [4]. Bis zur Regenzeit sind weitere Viehraube wahrscheinlich [5]. Der Hilfsplan der UN war beim Start im Oktober erst zu knapp einem Fünftel bezahlt [7]. Ein gutes Zeichen wäre, wenn die vom Parlament verlangte Prüfung der Wasserprojekte wirklich kommt.",
+  "umstritten": "Offen ist, was mit dem Geld für die Wasserspeicher geschah, das Parlament verlangt eine Prüfung. Sein Bericht wirft der Regierung auch vor, Tausende Haushalte bei der Nahrungshilfe übergangen zu haben, weil sie mit Daten von 2024 arbeitete. Die Regierung sagt weitere Hilfe zu [4].",
+  "blickwinkel": [
+   {
+    "wer": "Paulina Awii, Bäuerin und Mutter aus dem Distrikt Kotido",
+    "sicht": "Sie säte beim ersten Regen Hirse, dann blieb der Himmel trocken und die Pflanzen verdorrten. Dieses Jahr sei das schlimmste, sagt sie. Ihre Kinder aßen einmal am Tag, manchmal gab es gar nichts.",
+    "q": [
+     6
+    ]
+   },
+   {
+    "wer": "Joel Dengel, Autor aus Karamoja",
+    "sicht": "Er fragt, warum trotz großer Summen so wenig bei den Menschen ankommt und manche Dämme nur auf dem Papier stehen. Die Region wolle keine Almosen, sondern Entwicklung, Würde und Rechenschaft.",
+    "q": [
+     8
+    ]
+   },
+   {
+    "wer": "Regierung Ugandas",
+    "sicht": "Vizepremier Kiyonga räumt ein, es sei ihm peinlich, dass die seit 1986 regierende Bewegung das Problem nie gelöst habe. Bei Bedarf werde es mehr Geld geben. Die Regierung will Saatgut verteilen und Dämme instand setzen.",
+    "q": [
+     4
+    ]
+   }
+  ],
+  "groesse": [
+   {
+    "worte": "Mehr als zwei von fünf Menschen in der Region haben nicht verlässlich genug zu essen.",
+    "beleg": {
+     "zahl": "673.000 Menschen, 42 %",
+     "bezug": "IPC-Stufe 3 oder schlimmer in Karamoja, August bis Oktober 2026; höchster Wert dort seit 2018",
+     "stand": "2026-10-27",
+     "q": [
+      11,
+      7
+     ]
+    }
+   },
+   {
+    "worte": "Das sind mehr Menschen, als in Leipzig leben.",
+    "beleg": {
+     "zahl": "rund 679.000 Menschen",
+     "bezug": "Prognose für November 2026 bis Februar 2027, verglichen mit rund 0,6 Mio. Einwohnern in Leipzig",
+     "stand": "2026-11-25",
+     "q": [
+      4
+     ]
+    }
+   },
+   {
+    "worte": "Eine staatliche Ration Mais und Bohnen reichte einer Familie ungefähr zwei Wochen.",
+    "beleg": {
+     "zahl": "20 kg Maismehl und 10 kg Bohnen je Haushalt",
+     "bezug": "Familie mit sechs Personen, nach Angaben örtlicher Verantwortlicher im Bericht des Parlaments",
+     "stand": "2026-11-25",
+     "q": [
+      4
+     ]
+    }
+   }
+  ],
+  "warum": {
+   "text": "Karamoja kommt in deutschen Nachrichten vor allem dann vor, wenn ein Hilfswerk Alarm schlägt. Bei der Recherche fanden sich eine Meldung des Evangelischen Pressedienstes und ein Text der Comboni-Missionare, aber keine größere Reportage eines großen Mediums. Der Hunger kommt hier langsam und kehrt wieder, es fehlt der eine Tag, an dem etwas passiert. Die Region liegt am Rand eines Landes, das hierzulande eher als Zuflucht für Geflüchtete bekannt ist. Das Ausmaß steht in Fachberichten mit Stufen und Abkürzungen, die kaum jemand außerhalb der Hilfswelt einordnen kann.",
+   "gruende": [
+    "dauer",
+    "anlass",
+    "zahlen"
+   ],
+   "art": "einschätzung"
+  },
+  "deutschland": {
+   "text": "Die staatliche KfW Entwicklungsbank bezahlt ein Projekt für Wasserspeicher und Dämme für Viehhalter in Karamoja. Der Bau der zwei großen Erddämme stand im Oktober 2026 noch bevor [9]. Die Welthungerhilfe gab 185.000 Euro aus ihrem Nothilfefonds [10]."
+  },
+  "deutsch_lesen": [
+   {
+    "medium": "evangelisch.de (epd)",
+    "titel": "Welthungerhilfe warnt vor tödlicher Dürre in Uganda",
+    "datum": "2026-07-30",
+    "url": "https://www.evangelisch.de/inhalte/257684/30-07-2026/welthungerhilfe-warnt-vor-toedlicher-duerre-uganda"
+   },
+   {
+    "medium": "Comboni-Missionare",
+    "titel": "Uganda: Wegen der Dürre leiden Tausende Menschen an Hunger",
+    "datum": "2026-08-26",
+    "url": "https://comboni.de/uganda-wegen-der-duerre-leiden-tausende-menschen-an-hunger"
+   }
+  ],
+  "echo": {
+   "bundestag": {
+    "n": 8,
+    "titel": "„Uganda“"
+   },
+   "wiki": {
+    "n": null,
+    "text": "Einen eigenen Artikel zu diesem Konflikt haben wir in der deutschen Wikipedia nicht gefunden."
+   }
+  },
+  "quellen": [
+   {
+    "n": 1,
+    "titel": "Conflict in Karamoja: A Synthesis of Historical and Current Perspectives, 1920–2022 (Elizabeth Stites)",
+    "hrsg": "Tufts University / Karamoja Resilience Support Unit",
+    "datum": "2022-10",
+    "url": "https://fic.tufts.edu/wp-content/uploads/TUFTS_2254_KRSU_Conflict_knowledge_synthesis.pdf",
+    "typ": "forschung",
+    "kontext": "Forschungsüberblick, bezahlt von den Entwicklungsagenturen der USA und Irlands"
+   },
+   {
+    "n": 2,
+    "titel": "Violence and the State in Karamoja: Causes of Conflict, Initiative for Peace (Frank Emmanuel Muhereza)",
+    "hrsg": "Cultural Survival",
+    "datum": "2010-03-26",
+    "url": "https://www.culturalsurvival.org/node/3436",
+    "typ": "forschung",
+    "kontext": "Ugandischer Forscher in der Zeitschrift einer Organisation für Rechte indigener Völker"
+   },
+   {
+    "n": 3,
+    "titel": "Public service boss asks govt to prioritise Karamoja water needs",
+    "hrsg": "New Vision",
+    "datum": "2026-12-20",
+    "url": "https://www.newvision.co.ug/category/news/public-service-boss-asks-govt-to-prioritise-k-NV_246060_122026",
+    "typ": "medien",
+    "kontext": "Staatsnahe Tageszeitung in Kampala, berichtet von einer Amtsübergabe"
+   },
+   {
+    "n": 4,
+    "titel": "Parliament Adopts Karamoja Famine Report as Government Releases Shs50 Billion",
+    "hrsg": "Kalisho News",
+    "datum": "2026-11-25",
+    "url": "https://kalisho.info/parliament-adopts-karamoja-famine-report-as-government-releases-shs50-billion/",
+    "typ": "medien",
+    "kontext": "Ugandisches Nachrichtenportal, fasst Ausschussbericht und Parlamentsdebatte zusammen"
+   },
+   {
+    "n": 5,
+    "titel": "Uganda Key Message Update: Crisis (IPC Phase 3) persists in Karamoja, November 2026 – May 2027",
+    "hrsg": "FEWS NET, bei ReliefWeb",
+    "datum": "2026-12-02",
+    "url": "https://reliefweb.int/report/uganda/uganda-key-message-update-crisis-ipc-phase-3-persists-karamoja-despite-late-rains-improving-livestock-conditions-november-2026-may-2027",
+    "typ": "forschung",
+    "kontext": "Von den USA finanziertes Frühwarnsystem, beruht auf Wetter-, Preis- und Felddaten"
+   },
+   {
+    "n": 6,
+    "titel": "Drought in Uganda's Karamoja region: hunger peaks as El Niño arrives",
+    "hrsg": "Welternährungsprogramm (WFP)",
+    "datum": "2026-08-24",
+    "url": "https://www.wfp.org/stories/drought-ugandas-karamoja-region-hunger-peaks-el-nino-arrives",
+    "typ": "un",
+    "kontext": "Reportage der Hilfsorganisation mit Stimmen von Familien, wirbt zugleich für eigene Arbeit"
+   },
+   {
+    "n": 7,
+    "titel": "UN launches $50.19 million appeal for food crisis response in Uganda's Karamoja",
+    "hrsg": "fundsforNGOs News",
+    "datum": "2026-10-29",
+    "url": "https://news.fundsforngos.org/2026/10/29/un-5019-million-appeal-karamoja-uganda-food-crisis-560000/",
+    "typ": "medien",
+    "kontext": "Fachdienst für Hilfsorganisationen; 11,08 von 61,26 Mio. US-Dollar waren beim Start gesichert"
+   },
+   {
+    "n": 8,
+    "titel": "The question of accountability in Karamoja (Joel Dengel)",
+    "hrsg": "Daily Monitor",
+    "datum": "2026-12-18",
+    "url": "https://www.monitor.co.ug/uganda/oped/commentary/the-question-of-accountability-in-karamoja-11253896",
+    "typ": "betroffene",
+    "kontext": "Meinungsbeitrag eines Autors aus der Region in einer unabhängigen Zeitung"
+   },
+   {
+    "n": 9,
+    "titel": "Delegation from Hamburg visits KfW-funded drought resilience project in Uganda",
+    "hrsg": "GFA Consulting Group",
+    "datum": "2026-10-08",
+    "url": "https://www.gfa-group.de/news/KFW-FUNDED_DROUGHT_RESILIENCE_PROJECT_IN_UGADA_4156528.html",
+    "typ": "staat",
+    "kontext": "Beratungsfirma, die das deutsche Staatsprojekt umsetzt; Selbstdarstellung"
+   },
+   {
+    "n": 10,
+    "titel": "Welthungerhilfe warnt vor tödlicher Dürre in Uganda",
+    "hrsg": "evangelisch.de / epd",
+    "datum": "2026-07-30",
+    "url": "https://www.evangelisch.de/inhalte/257684/30-07-2026/welthungerhilfe-warnt-vor-toedlicher-duerre-uganda",
+    "typ": "medien",
+    "kontext": "Agenturmeldung auf Grundlage eines Gesprächs mit der Welthungerhilfe"
+   },
+   {
+    "n": 11,
+    "titel": "Uganda Food Insecurity: 3.6 Million in Crisis Hunger",
+    "hrsg": "The Rio Times",
+    "datum": "2026-10-27",
+    "url": "https://www.riotimesonline.com/uganda-food-insecurity-ipc-report-2026/",
+    "typ": "medien",
+    "kontext": "Zusammenfassung der IPC-Analyse von Regierung, UN und Hilfsorganisationen"
+   },
+   {
+    "n": 12,
+    "titel": "US pledges new humanitarian aid to UN, says it must align with Trump’s interests",
+    "hrsg": "Reuters, veröffentlicht von Internazionale",
+    "datum": "2026-05-14",
+    "url": "https://www.internazionale.it/ultime-notizie-reuters/2026/05/14/us-pledges-new-humanitarian-aid-to-un-says-it-must-align-with-trump-s-interests",
+    "typ": "medien",
+    "kontext": "Nachrichtenagentur, gibt den zuständigen Beamten im Außenministerium wieder. Es geht um Hilfe allgemein, nicht um diesen Ort."
+   }
+  ],
+  "opfer": null,
+  "narrative": [
+   {
+    "k": "briten",
+    "konflikt": {
+     "text": "Die britische Verwaltung hielt es nicht für nötig, die Gegend ganz zu verwalten.",
+     "q": [
+      1
+     ]
+    },
+    "ziele": {
+     "text": "Unruhe sollte nicht auf Gebiete übergreifen, die ihr politisch wichtiger waren.",
+     "q": [
+      1
+     ]
+    },
+    "gegner": null,
+    "unterstuetzer": []
+   },
+   {
+    "k": "regierung",
+    "konflikt": {
+     "text": "Ein Minister sagt, es sei ihm peinlich, dass das Problem in Karamoja noch nicht gelöst sei.",
+     "q": [
+      4
+     ]
+    },
+    "ziele": {
+     "text": "Die Regierung verspricht Saatgut, Bewässerung und reparierte Staubecken.",
+     "q": [
+      4
+     ]
+    },
+    "gegner": null,
+    "unterstuetzer": [
+     {
+      "wer": "Deutschland",
+      "konflikt": null,
+      "ziele": {
+       "text": "Deutschland nennt als Ziel, dass Viehhalter Dürren besser überstehen.",
+       "q": [
+        9
+       ]
+      },
+      "gegner": null
+     }
+    ]
+   },
+   {
+    "k": "raeuber",
+    "konflikt": null,
+    "ziele": null,
+    "gegner": null,
+    "unterstuetzer": []
+   }
+  ],
+  "befunde": [
+   {
+    "zu": "Hirten und Bauern",
+    "text": "Ein Ausschuss im Parlament fand: Bezahlte Wasserstellen funktionieren nicht, manche waren gar nicht zu finden.",
+    "q": [
+     4
+    ]
+   },
+   {
+    "zu": "Regierung von Uganda",
+    "text": "Das Parlament gibt ihm recht: Viel Geld floss in Wasserstellen, doch sie funktionieren nicht.",
+    "q": [
+     4
+    ]
+   },
+   {
+    "zu": "Britische Herrscher",
+    "text": "Angriffe auf Vieh gab es schon vorher. Neue Grenzen, Steuern und weggenommenes Vieh machten das Leben der Hirten schwerer.",
+    "q": [
+     1,
+     2
+    ]
+   }
+  ],
+  "stimmen": [
+   {
+    "wer": "Hirten und Bauern",
+    "text": "Ein Mann aus Karamoja schreibt: Wir wollen keine Almosen, sondern Entwicklung und Würde.",
+    "q": [
+     8
+    ]
+   },
+   {
+    "wer": "Hirten und Bauern",
+    "text": "Er verlangt, dass jemand für die Fehler Verantwortung übernimmt.",
+    "q": [
+     8
+    ]
+   }
+  ],
+  "klima": {
+   "stand": "offen",
+   "text": "Bis zum 23. Dezember 2026 fanden wir keine Studie, die den Einfluss auf genau diese Dürre untersucht.",
+   "q": []
+  },
+  "eckdaten": {
+   "beginn": {
+    "text": "2026",
+    "hinweis": "Dürre",
+    "q": [
+     4,
+     5
+    ]
+   },
+   "rechte": [],
+   "kein": {
+    "text": "Hier geht es nicht um einen Krieg vor Ort",
+    "hinweis": "Hier geht es um Dürre und Hunger."
+   },
+   "anmerkung": "",
+   "quellen": {},
+   "stand": "2026-12-23"
+  },
+  "zuletzt": [
+   {
+    "d": "2026-11-25",
+    "ort": [
+     "Karamoja",
+     1129.4,
+     477.3
+    ],
+    "q": [
+     {
+      "h": "Kalisho News",
+      "d": "2026-11-25",
+      "k": "Ugandisches Nachrichtenportal, fasst Ausschussbericht und Parlamentsdebatte zusammen",
+      "u": "https://kalisho.info/parliament-adopts-karamoja-famine-report-as-government-releases-shs50-billion/"
+     }
+    ],
+    "st": 6,
+    "satz": "Das Parlament nimmt einen Bericht zur Hungerkrise an. Die Regierung gibt Geld für Nahrung frei.",
+    "mehr": "Laut dem Bericht hat die Dürre fast die ganze Ernte zerstört. Viele bezahlte Wasserspeicher funktionieren nicht. Rund 679.000 Menschen haben bis Februar zu wenig zu essen.",
+    "offen": "Wo ein Teil des Geldes blieb. Die Verteilung stützte sich außerdem auf alte Zahlen von 2024."
+   }
+  ],
+  "alt": "Karamoja",
+  "vl": "Uganda",
+  "vo": "Karamoja"
+ },
+ "karte": {
+  "id": "uganda-karamoja",
+  "name": {
+   "$": "/text/name"
+  },
+  "land": {
+   "$": "/text/land"
+  },
+  "region": {
+   "$": "/text/region"
+  },
+  "art": {
+   "$": "/text/art"
+  },
+  "art2": null,
+  "kurz": {
+   "$": "/text/kurz"
+  },
+  "stand_datum": {
+   "$": "/text/stand_datum"
+  },
+  "beginn_jahr": {
+   "$": "/text/beginn_jahr"
+  },
+  "x": 1128.8,
+  "y": 477.3,
+  "bekannt": false,
+  "krise": "natur",
+  "unter": "Dürre und Hunger",
+  "karte": {
+   "wer": "Kein Kampf zweier Seiten;;Betroffen: Bewohner von Karamoja",
+   "seit": {
+    "$": "/text/eckdaten/beginn/text"
+   },
+   "warum": "Eine Dürre vernichtete 2026 fast die ganze Ernte. Viele Familien leben von Vieh und Regen. Bezahlte Wasserspeicher funktionieren oft nicht, und Viehraub macht viele arm.",
+   "tote": "Keine geprüfte Zahl.",
+   "folgen": "Fast die ganze Ernte ist verloren. Rund 673.000 Menschen haben nicht genug zu essen."
+  },
+  "folgen": [
+   "hunger"
+  ],
+  "neu": "2026-12-20",
+  "sb": 65,
+  "nz": {
+   "d": "2026-11-25",
+   "k": "Bericht zur Hungerkrise",
+   "o": {
+    "$": "/text/name"
+   }
+  },
+  "alt": {
+   "$": "/text/alt"
+  },
+  "vl": {
+   "$": "/text/vl"
+  },
+  "vo": {
+   "$": "/text/vo"
+  }
+ },
+ "teilen": {
+  "id": "uganda-karamoja",
+  "name": {
+   "$": "/text/name"
+  },
+  "land": {
+   "$": "/text/land"
+  },
+  "stand": {
+   "$": "/text/stand_datum"
+  },
+  "x": 1128.8,
+  "y": 477.3,
+  "seit": {
+   "$": "/text/eckdaten/beginn/text"
+  },
+  "wer": {
+   "$": "/karte/karte/wer"
+  },
+  "warum": {
+   "$": "/karte/karte/warum"
+  },
+  "worum": {
+   "$": "/text/verlauf/worum"
+  },
+  "q": [
+   "Tufts University / Karamoja Resilience Support Unit",
+   "Cultural Survival",
+   "FEWS NET"
+  ],
+  "st": [
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/0/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/0/satz"
+    },
+    "q": [
+     "Tufts University / Karamoja Resilience Support Unit",
+     "Cultural Survival"
+    ],
+    "f": null,
+    "p": []
+   },
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/1/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/1/satz"
+    },
+    "q": [
+     "Tufts University / Karamoja Resilience Support Unit",
+     "Cultural Survival"
+    ],
+    "f": null,
+    "p": []
+   },
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/2/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/2/satz"
+    },
+    "q": [
+     "Tufts University / Karamoja Resilience Support Unit"
+    ],
+    "f": {
+     "d": "uganda-karamoja/2/0",
+     "cap": "Kasenyi, 12. Februar 2008: ugandische Soldaten in Formation.",
+     "von": "TSgt. Jeremy T. Lock",
+     "liz": "gemeinfrei",
+     "a": 0
+    },
+    "p": [
+     [
+      1125.6,
+      478.1
+     ],
+     [
+      1125.6,
+      482.3
+     ],
+     [
+      1125.6,
+      483
+     ],
+     [
+      1125.6,
+      485.1
+     ],
+     [
+      1126.3,
+      478.1
+     ],
+     [
+      1126.3,
+      483
+     ],
+     [
+      1126.3,
+      484.4
+     ],
+     [
+      1127,
+      473.9
+     ],
+     [
+      1127,
+      480.9
+     ],
+     [
+      1127,
+      483.7
+     ],
+     [
+      1127,
+      485.8
+     ],
+     [
+      1127.7,
+      471.1
+     ],
+     [
+      1127.7,
+      473.2
+     ],
+     [
+      1127.7,
+      476
+     ],
+     [
+      1128.4,
+      472.5
+     ],
+     [
+      1128.4,
+      480.2
+     ],
+     [
+      1128.4,
+      482.3
+     ],
+     [
+      1129.1,
+      471.1
+     ],
+     [
+      1129.1,
+      479.5
+     ],
+     [
+      1129.1,
+      481.6
+     ],
+     [
+      1129.1,
+      483
+     ],
+     [
+      1129.8,
+      479.5
+     ],
+     [
+      1130.5,
+      478.8
+     ],
+     [
+      1130.5,
+      486.5
+     ],
+     [
+      1131.2,
+      479.5
+     ],
+     [
+      1131.2,
+      480.9
+     ],
+     [
+      1131.2,
+      483.7
+     ],
+     [
+      1131.2,
+      485.1
+     ],
+     [
+      1131.9,
+      484.4
+     ],
+     [
+      1132.6,
+      484.4
+     ]
+    ]
+   },
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/3/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/3/satz"
+    },
+    "q": [
+     "Tufts University / Karamoja Resilience Support Unit"
+    ],
+    "f": {
+     "d": "uganda-karamoja/3/0",
+     "cap": "Osten von Karamoja, November 2022: eine Siedlung von Viehhirten.",
+     "von": "Tusk media",
+     "liz": "gemeinfrei",
+     "a": 1
+    },
+    "p": []
+   },
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/4/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/4/satz"
+    },
+    "q": [
+     "FEWS NET"
+    ],
+    "f": null,
+    "p": []
+   },
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/5/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/5/satz"
+    },
+    "q": [
+     "Kalisho News",
+     "FEWS NET"
+    ],
+    "f": null,
+    "p": []
+   },
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/6/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/6/satz"
+    },
+    "q": [
+     "Kalisho News",
+     "FEWS NET"
+    ],
+    "f": null,
+    "p": []
+   }
+  ],
+  "tote": [],
+  "totq": [],
+  "zeitraum": "",
+  "anm": "",
+  "totst": {
+   "$": "/text/eckdaten/stand"
+  },
+  "narr": [
+   {
+    "n": {
+     "$": "/text/verlauf/gruppen/3/name"
+    },
+    "t": {
+     "$": "/text/narrative/0/konflikt/text"
+    },
+    "q": [
+     "Tufts University / Karamoja Resilience Support Unit"
+    ]
+   },
+   {
+    "n": {
+     "$": "/text/verlauf/gruppen/1/name"
+    },
+    "t": {
+     "$": "/text/narrative/1/konflikt/text"
+    },
+    "q": [
+     "Kalisho News"
+    ]
+   }
+  ],
+  "n": [
+   [
+    "Kotido",
+    1128.3,
+    475.7
+   ],
+   [
+    "Moroto",
+    1131.4,
+    479.3
+   ],
+   [
+    "Kaabong",
+    1128.3,
+    472
+   ]
+  ],
+  "alt": {
+   "$": "/text/alt"
+  },
+  "vl": {
+   "$": "/text/vl"
+  },
+  "vo": {
+   "$": "/text/vo"
+  }
+ },
+ "suche": {
+  "g": [
+   "Regierung von Uganda",
+   "Viehräuber",
+   "Britische Herrscher"
+  ],
+  "w": "Abkürzungen Alarm Almosen Amin Arme Autor Awii Bank Bauten Bewässerung Bezahlte Bohnen Brauch Briten Britische Bäuerin Comboni-Missionare Dengel Dienstes Dieses Dämme Dämmen Dürren Elizabeth Entwicklungsbank Erddämme Evangelischen Fachberichten Fehler Feldfrüchte Fremde Frühe Frühwarnsystems Gestohlene Gewehre Gras Griff Herrscher Hilfswelt Himmel Hirse Hirtengruppen Hungerkrise Joel Kampala Karamoja Kaserne Kiyonga Kolonialverwaltung Kotido Leipzig Leiterin Mais Maismehl Mediums Monatelang Nahrungslieferungen Nothilfefonds Papier Parlaments Paulina Pflanzen Pressedienstes Ration Raub Rechenschaft Regenzeit Saatgut Schutzgebieten Start Staubecken Steuern Stites Stufen Sturz Summen Text Tiere Trockene Ugandas Unruhe Verantwortlicher Viehhalter Viehhaltern Viehherden Viehraube Viehraubs Viehräuber Vizepremier Wasserbau Wasserministeriums Wasserprojekte Wasserspeicher Wasserspeichern Wasserstellen Weidegebiete Weiden Welthungerhilfe Würde Zwang Übergriffen Üblichen"
+ }
+}

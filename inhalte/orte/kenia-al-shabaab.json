@@ -1,0 +1,1250 @@
+{
+ "id": "kenia-al-shabaab",
+ "text": {
+  "id": "kenia-al-shabaab",
+  "name": "Kenia, Nordosten und Küste",
+  "land": "Kenia",
+  "region": "Ostafrika und Horn von Afrika",
+  "lat": -0.9,
+  "lon": 40.3,
+  "alltag_land": "Kenia",
+  "art": "krieg",
+  "art2": null,
+  "kurz": "Die somalische Gruppe al-Shabaab greift Dörfer, Straßen und Sicherheitskräfte im Osten Kenias an. Anfang Dezember 2026 wurden bei Lamu drei Menschen in Bussen getötet.",
+  "beginn_jahr": 2011,
+  "dauer_worte": "Seit rund fünfzehn Jahren",
+  "reichweite": "grenzen",
+  "eckdaten": {
+   "beginn": {
+    "text": "2011",
+    "hinweis": "Kenia schickt Soldaten nach Somalia",
+    "q": [
+     7,
+     8
+    ]
+   },
+   "rechte": [
+    {
+     "text": "Human Rights Watch dokumentierte 2016 34 Menschen, die nach ihrer Festnahme durch Sicherheitskräfte verschwanden, und elf Tote, die zuvor festgenommen worden waren. Die Behörden bestritten, vom Verbleib zu wissen.",
+     "q": [
+      11
+     ]
+    }
+   ],
+   "zivil": {
+    "text": "rund 680",
+    "von": 676,
+    "bis": null,
+    "hinweis": "",
+    "q": [
+     "U"
+    ]
+   },
+   "soldaten": {
+    "text": "rund 830",
+    "von": 827,
+    "bis": null,
+    "hinweis": "",
+    "q": [
+     "U"
+    ]
+   },
+   "unklar": {
+    "text": "82",
+    "von": 82,
+    "bis": null,
+    "hinweis": "",
+    "q": [
+     "U"
+    ]
+   },
+   "gezaehlt": {
+    "ab": "Oktober 2011",
+    "bis": "November 2026",
+    "gebiet": "Kämpfe und Angriffe von al-Shabaab in Kenia",
+    "gesamt": [
+     1528,
+     2330
+    ]
+   },
+   "anmerkung": "",
+   "quellen": {
+    "U": {
+     "hrsg": "UCDP, Universität Uppsala",
+     "titel": "Georeferenced Event Dataset 26.1 und Monatsdaten bis November 2026 (CC BY 4.0), eigene Auswertung",
+     "datum": "2026-11",
+     "url": "https://ucdp.uu.se/downloads/",
+     "kontext": "Forschungsprogramm in Schweden, das seit Jahrzehnten Kriegstote zählt."
+    }
+   },
+   "stand": "2026-12-23"
+  },
+  "verlauf": {
+   "wo": "Betroffen sind Orte nahe der Grenze zu Somalia: Mandera, Wajir, Garissa und Lamu an der Küste.",
+   "worum": "Al-Shabaab will, dass Kenia seine Soldaten aus Somalia abzieht. Kenia will die Gruppe zurückdrängen.",
+   "menschen": "Bauern verlassen ihre Felder, Fahrten auf Landstraßen sind gefährlich. Zerstörte Funkmasten kappen Telefon und Internet.",
+   "bleibt": "Kenias Soldaten bleiben in Somalia. Die Angriffe gehen weiter.",
+   "gruppen": [
+    {
+     "k": "shabaab",
+     "typ": "bewaffnete",
+     "name": "Al-Shabaab",
+     "wer": "Bewaffnete islamistische Gruppe aus Somalia.",
+     "will": "Sie will Kenias Truppen aus Somalia vertreiben.",
+     "q": [
+      2,
+      7
+     ],
+     "helfer": [],
+     "sagt": null,
+     "anders": null,
+     "recht": null
+    },
+    {
+     "k": "kenia",
+     "typ": "regierung",
+     "name": "Kenia",
+     "wer": "Regierung, Armee und Polizei. Kenianische Soldaten stehen seit 2011 in Somalia.",
+     "will": "Es will die Grenze sichern und den Handel wieder öffnen.",
+     "q": [
+      7,
+      10
+     ],
+     "helfer": [],
+     "sagt": null,
+     "anders": null,
+     "recht": null
+    },
+    {
+     "k": "menschen",
+     "typ": "menschen",
+     "name": "Menschen im Grenzgebiet",
+     "wer": "Viele sind somalischsprachige Kenianer. An der Küste leben auch Boni, eine kleine Minderheit.",
+     "will": null,
+     "q": [
+      7,
+      6
+     ],
+     "helfer": [],
+     "sagt": {
+      "text": "Ein Bewohner von Jima sagt: Wir haben kein Essen, und auch Wasser ist schwer zu bekommen.",
+      "q": [
+       6
+      ]
+     },
+     "anders": null,
+     "recht": null
+    }
+   ],
+   "stationen": [
+    {
+     "jahr": "2011",
+     "satz": "Kenia schickt Soldaten nach Somalia.",
+     "warum": "Es will al-Shabaab von der Grenze vertreiben.",
+     "q": [
+      7,
+      8
+     ],
+     "lage": [
+      [
+       "kenia",
+       "kampf",
+       "shabaab"
+      ]
+     ],
+     "nr": "0",
+     "beginn": {
+      "$": "/text/eckdaten/beginn/hinweis"
+     },
+     "text": "Im Oktober 2011 rücken kenianische Soldaten in Somalia ein. Sie sollen die islamistische Gruppe al-Shabaab von der Grenze vertreiben [7][8]."
+    },
+    {
+     "jahr": "2013–2015",
+     "satz": "Al-Shabaab greift ein Einkaufszentrum in Nairobi und die Universität in Garissa an.",
+     "warum": "Die Gruppe nennt es Rache für den Einmarsch.",
+     "q": [
+      8,
+      7
+     ],
+     "lage": [
+      [
+       "shabaab",
+       "gewalt",
+       "menschen"
+      ]
+     ],
+     "nr": "1",
+     "text": "Al-Shabaab greift danach Ziele in Kenia an und nennt es Rache [7]. 2013 werden in einem Einkaufszentrum in Nairobi 67 Menschen getötet, 2015 an der Universität Garissa 148 [8]."
+    },
+    {
+     "jahr": "2020",
+     "satz": "Bei einem Angriff in Kenia werden auch Amerikaner getötet.",
+     "warum": null,
+     "q": [
+      8
+     ],
+     "lage": [
+      [
+       "shabaab",
+       "kampf",
+       "kenia"
+      ]
+     ],
+     "nr": "2",
+     "text": "Die Angriffe hören nicht auf. Im Januar 2020 werden in Kenia auch drei Amerikaner getötet [8]."
+    },
+    {
+     "jahr": "2023",
+     "satz": "In keinem Jahr seit 2011 sind hier mehr Tote durch Gewalt belegt: rund 220.",
+     "warum": null,
+     "q": [
+      "U"
+     ],
+     "lage": [],
+     "nr": "nu",
+     "text": "2023 ist das Jahr mit den meisten belegten Toten seit 2011: rund 220."
+    },
+    {
+     "jahr": "2026",
+     "satz": "Die Angriffe nehmen zu. Im November sterben acht Straßenbauer, im Dezember drei Reisende.",
+     "warum": null,
+     "q": [
+      3,
+      2,
+      1
+     ],
+     "lage": [
+      [
+       "shabaab",
+       "gewalt",
+       "menschen"
+      ],
+      [
+       "shabaab",
+       "kampf",
+       "kenia"
+      ]
+     ],
+     "nr": "3",
+     "text": "2026 zählen Fachleute im Sommer 25 Vorfälle in zwei Monaten [3]. Im November sterben acht Straßenbauer, im Dezember drei Reisende in Bussen bei Lamu. Behörden vermuten al-Shabaab [2][1]."
+    }
+   ]
+  },
+  "entstehung": "Im Oktober 2011 rückten kenianische Truppen in Somalia ein, um al-Shabaab zu bekämpfen [7][8]. Die Gruppe griff danach Ziele in Kenia an. 2013 wurden in einem Einkaufszentrum in Nairobi 67 Menschen getötet, 2015 an der Universität Garissa 148 [8]. Ein Sprecher sagte 2014, Kenia sei in muslimisches Land eingedrungen, Rache sei Pflicht [7]. Der Nordosten und die Küste sind seit langem benachteiligt, das machte es der Gruppe leichter, dort Anhänger zu finden [7]. Im Januar 2020 wurden bei einem Angriff in Kenia drei Amerikaner getötet [8].",
+  "stand": "Am 3. Dezember 2026 wurden auf der Straße zwischen Lamu und Witu zwei Busse beschossen und drei Zivilisten getötet, Behörden vermuten al-Shabaab. Bei Elwak tötete ein Sprengsatz drei Soldaten [1]. Am 10. November wurden acht Straßenbauer getötet, auch hier gilt die Gruppe als mutmaßlicher Täter [2]. Im Januar tötete sie laut Polizei einen örtlichen Vorsteher und einen Lehrer [4]. Das Projekt ACLED zählte im Juni und Juli mindestens 25 Vorfälle in vier Grenzbezirken [3]. In den Dörfern Pandanguo und Jima am Boni-Wald trauen sich Familien nicht mehr auf ihre Felder [6]. Dutzende Funkmasten wurden seit 2013 zerstört [5].",
+  "ausblick": "Präsident Ruto kündigte im Februar 2026 an, die Grenze zu Somalia nach rund fünfzehn Jahren wieder zu öffnen. Um die Kämpfer werde sich die Regierung kümmern [10]. Al-Shabaab drohte 2022 mit Angriffen im Herzen Kenias, solange kenianische Truppen in Somalia bleiben [9].",
+  "umstritten": "Nicht jeder Angriff wird von der Gruppe bestätigt, oft sprechen Behörden von mutmaßlichen Tätern [2]. Umstritten ist auch das Vorgehen des Staates. Human Rights Watch warf Sicherheitskräften 2016 vor, Verdächtige verschwinden zu lassen. Mehrere Behörden antworteten nicht [11].",
+  "narrative": [
+   {
+    "k": "shabaab",
+    "konflikt": {
+     "text": "Ein Sprecher sagte 2014, Kenia sei in das muslimische Land Somalia eingedrungen.",
+     "q": [
+      7
+     ]
+    },
+    "ziele": {
+     "text": "Die Gruppe drohte, nicht nur die Truppen in Somalia anzugreifen, sondern auch das Innere Kenias, bis die Soldaten abziehen.",
+     "q": [
+      9
+     ]
+    },
+    "gegner": {
+     "text": "Sie nennt Kenias Soldaten Besatzer. Rache zu nehmen, sei ihre Pflicht.",
+     "q": [
+      9,
+      7
+     ]
+    },
+    "unterstuetzer": []
+   },
+   {
+    "k": "kenia",
+    "konflikt": {
+     "text": "Präsident Ruto sagt, mit geschlossenen Grenzen könne man keinen Handel treiben. Die Öffnung solle trotz der Kämpfer kommen.",
+     "q": [
+      10
+     ]
+    },
+    "ziele": {
+     "text": "Die Grenze soll wieder offen sein und das Gebiet sicher werden.",
+     "q": [
+      10
+     ]
+    },
+    "gegner": {
+     "text": "Ruto nennt die Kämpfer Aufständische und sagt, die Regierung werde sich um sie kümmern.",
+     "q": [
+      10
+     ]
+    },
+    "unterstuetzer": []
+   }
+  ],
+  "blickwinkel": [
+   {
+    "wer": "Ali Sharuti, Ältester der Boni in Pandanguo",
+    "sicht": "Der häufige Beschuss zwischen Sicherheitskräften und Kämpfern lasse die Menschen in ständiger Angst leben.",
+    "q": [
+     6
+    ]
+   },
+   {
+    "wer": "Said Toto, aus dem Dorf Jima",
+    "sicht": "Es gebe kein Essen, und auch Wasser sei kaum noch zu bekommen.",
+    "q": [
+     6
+    ]
+   },
+   {
+    "wer": "Adan, Angehöriger eines Verschwundenen",
+    "sicht": "Sein Bruder Omar Yusuf verschwand. Die Familie wisse nicht, ob er lebt oder tot ist, sagte er 2016.",
+    "q": [
+     11
+    ]
+   }
+  ],
+  "groesse": [
+   {
+    "worte": "In zwei Dörfern am Boni-Wald sind einige Hundert Haushalte betroffen.",
+    "beleg": {
+     "zahl": "rund 400 Haushalte",
+     "bezug": "Pandanguo etwa 320, Jima etwa 80",
+     "stand": "2026-12",
+     "q": [
+      6
+     ]
+    }
+   },
+   {
+    "worte": "Im Sommer gab es im Schnitt alle zwei bis drei Tage einen Vorfall.",
+    "beleg": {
+     "zahl": "mindestens 25 Vorfälle",
+     "bezug": "Juni und Juli 2026, Zählung von ACLED",
+     "stand": "2026-11-14",
+     "q": [
+      3
+     ]
+    }
+   }
+  ],
+  "warum": {
+   "text": "Große Anschläge wie 2013 in Nairobi und 2015 in Garissa gingen um die Welt [8]. Die vielen kleineren Angriffe auf Straßen, Dörfer und Posten nahe der Grenze werden meist nur in Kenia und Somalia gemeldet. Dazu kommt, dass Dutzende Funkmasten im Nordosten zerstört wurden [5]. Ohne Netz dringen Nachrichten aus diesen Orten schwerer nach außen.",
+   "gruende": [
+    "anlass",
+    "zugang"
+   ],
+   "art": "einschätzung"
+  },
+  "stand_datum": "2026-12-23",
+  "deutschland": null,
+  "deutsch_lesen": [],
+  "quellen": [
+   {
+    "n": 1,
+    "titel": "Kenya: Three killed in suspected Al-Shabaab bus ambush in Lamu as border attacks rise",
+    "hrsg": "Somali Guardian",
+    "datum": "2026-12-05",
+    "url": "https://www.somaliguardian.com/news/africa/kenya-lamu-alshabaab-bus-ambush/",
+    "typ": "medien",
+    "kontext": "Somalisches Onlinemedium."
+   },
+   {
+    "n": 2,
+    "titel": "Eight killed in suspected al Shabaab attack in Kenya",
+    "hrsg": "Reuters über Sowetan",
+    "datum": "2026-11-10",
+    "url": "https://www.sowetan.co.za/news/africa/2026-11-10-eight-killed-in-suspected-al-shabaab-attack-in-kenya/",
+    "typ": "medien",
+    "kontext": "Agenturbericht mit Angaben der Polizei."
+   },
+   {
+    "n": 3,
+    "titel": "Mandera Ambush Adds to Rising Attacks",
+    "hrsg": "The Rio Times",
+    "datum": "2026-11-14",
+    "url": "https://www.riotimesonline.com/mandera-ambush-adds-to-rising-attacks-2026/",
+    "typ": "medien",
+    "kontext": "Onlinemedium, gibt Zählungen des Projekts ACLED wieder."
+   },
+   {
+    "n": 4,
+    "titel": "Al Shabaab kills local chief and teacher in northeast Kenya, police say",
+    "hrsg": "Reuters über WMBD",
+    "datum": "2026-01-26",
+    "url": "https://wmbdradio.com/2026/01/26/al-shabaab-kills-local-chief-and-teacher-in-northeast-kenya-police-say/",
+    "typ": "medien",
+    "kontext": "Agenturbericht mit Angaben der Polizei."
+   },
+   {
+    "n": 5,
+    "titel": "Why terrorists are targeting communication masts in North Eastern",
+    "hrsg": "Nation",
+    "datum": "2026-12-03",
+    "url": "https://nation.africa/kenya/counties/mandera/why-terrorists-are-targeting-communication-masts-in-north-eastern-11240864",
+    "typ": "medien",
+    "kontext": "Kenianische Tageszeitung."
+   },
+   {
+    "n": 6,
+    "titel": "Lamu families flee farms over militant attacks",
+    "hrsg": "Nation",
+    "datum": "2026-12",
+    "url": "https://nation.africa/kenya/counties/lamu/lamu-families-flee-farms-over-militant-attacks-11249652",
+    "typ": "medien",
+    "kontext": "Kenianische Tageszeitung, Gespräche mit Dorfbewohnern."
+   },
+   {
+    "n": 7,
+    "titel": "Why is Kenya an al-Shabab target?",
+    "hrsg": "Al Jazeera",
+    "datum": "2019-01-17",
+    "url": "https://www.aljazeera.com/news/2019/01/17/why-is-kenya-an-al-shabab-target/",
+    "typ": "medien",
+    "kontext": "Überblick mit Aussagen der Gruppe."
+   },
+   {
+    "n": 8,
+    "titel": "Al-Shabaab in East Africa",
+    "hrsg": "Council on Foreign Relations",
+    "datum": "2026",
+    "url": "https://www.cfr.org/articles/al-shabaab-in-east-africa",
+    "typ": "forschung",
+    "kontext": "US-Denkfabrik, Zeitleiste."
+   },
+   {
+    "n": 9,
+    "titel": "Al-Shabaab threatens attacks inside the heart of Kenya if KDF remains in Somalia",
+    "hrsg": "Somali Guardian",
+    "datum": "2022-08-28",
+    "url": "https://www.somaliguardian.com/news/somalia-news/al-shabaab-threatens-attacks-inside-the-heart-of-kenya-if-kdf-remains-in-somalia/",
+    "typ": "medien",
+    "kontext": "Genutzt für die Erklärung der Gruppe."
+   },
+   {
+    "n": 10,
+    "titel": "Kenya-Somalia border to reopen in April after 15 years, Ruto announces",
+    "hrsg": "Kenyans.co.ke",
+    "datum": "2026-02-12",
+    "url": "https://www.kenyans.co.ke/news/120736-kenya-somalia-border-reopen-april-after-15-years-ruto-announces",
+    "typ": "medien",
+    "kontext": "Kenianisches Onlinemedium. Genutzt für Worte des Präsidenten."
+   },
+   {
+    "n": 11,
+    "titel": "Deaths and Disappearances: Abuses in Counterterrorism Operations in Nairobi and in Northeastern Kenya",
+    "hrsg": "Human Rights Watch",
+    "datum": "2016-07-20",
+    "url": "https://www.hrw.org/report/2016/07/21/deaths-and-disappearances/abuses-counterterrorism-operations-nairobi-and",
+    "typ": "ngo",
+    "kontext": "Untersuchung einer internationalen Menschenrechtsorganisation."
+   }
+  ],
+  "befunde": [],
+  "stimmen": [],
+  "echo": [],
+  "zuletzt": [
+   {
+    "d": "2026-11-10",
+    "ort": [
+     "Hagarsu",
+     1160.5,
+     505.7
+    ],
+    "q": [
+     {
+      "h": "Reuters über Sowetan",
+      "d": "2026-11-10",
+      "k": "Agenturbericht mit Angaben der Polizei.",
+      "u": "https://www.sowetan.co.za/news/africa/2026-11-10-eight-killed-in-suspected-al-shabaab-attack-in-kenya/"
+     }
+    ],
+    "satz": "Bewaffnete töten im Osten Kenias acht Straßenbauer.",
+    "mehr": "Behörden vermuten al-Shabaab hinter dem Angriff.",
+    "offen": "Ob sich die Gruppe dazu bekannt hat, geht aus unserer Quelle nicht hervor."
+   },
+   {
+    "d": "2026-12-03",
+    "ort": [
+     "Witu",
+     1163.5,
+     516.1
+    ],
+    "q": [
+     {
+      "h": "Somali Guardian",
+      "d": "2026-12-05",
+      "k": "Somalisches Onlinemedium.",
+      "u": "https://www.somaliguardian.com/news/africa/kenya-lamu-alshabaab-bus-ambush/"
+     }
+    ],
+    "satz": "Zwischen Lamu und Witu werden zwei Busse beschossen. Drei Reisende sterben.",
+    "mehr": "Behörden vermuten al-Shabaab. Einen Tag zuvor tötete ein Sprengsatz bei Elwak drei Soldaten.",
+    "offen": "Wer den Sprengsatz bei Elwak legte. Die Quelle nennt keine Täter."
+   }
+  ],
+  "alt": "Nordosten und Küste Kenias",
+  "vl": "Kenia",
+  "vo": "Nordosten und Küste"
+ },
+ "karte": {
+  "id": "kenia-al-shabaab",
+  "x": 1162.8,
+  "y": 505,
+  "name": {
+   "$": "/text/name"
+  },
+  "land": {
+   "$": "/text/land"
+  },
+  "region": {
+   "$": "/text/region"
+  },
+  "art": {
+   "$": "/text/art"
+  },
+  "art2": null,
+  "kurz": {
+   "$": "/text/kurz"
+  },
+  "stand_datum": {
+   "$": "/text/stand_datum"
+  },
+  "beginn_jahr": {
+   "$": "/text/beginn_jahr"
+  },
+  "bekannt": false,
+  "krise": "krieg",
+  "karte": {
+   "wer": "Kenia VS Al-Shabaab",
+   "seit": {
+    "$": "/text/eckdaten/beginn/text"
+   },
+   "warum": "2011 schickte Kenia Soldaten nach Somalia, um al-Shabaab von der Grenze zu vertreiben. Seitdem greift die Gruppe auch in Kenia an und verlangt den Abzug.",
+   "tote": "Belegt: rund 680 Zivilisten, rund 830 Kämpfer.",
+   "folgen": "Familien verlassen ihre Felder, zerstörte Funkmasten kappen das Netz."
+  },
+  "folgen": [],
+  "neu": "2026-12-05",
+  "sb": 76,
+  "nz": {
+   "d": "2026-12-03",
+   "k": "Busse bei Lamu beschossen",
+   "o": "Kenia, Lamu"
+  },
+  "alt": {
+   "$": "/text/alt"
+  },
+  "vl": {
+   "$": "/text/vl"
+  },
+  "vo": {
+   "$": "/text/vo"
+  }
+ },
+ "teilen": {
+  "id": "kenia-al-shabaab",
+  "name": {
+   "$": "/text/name"
+  },
+  "land": {
+   "$": "/text/land"
+  },
+  "stand": {
+   "$": "/text/stand_datum"
+  },
+  "x": 1162.8,
+  "y": 505,
+  "seit": {
+   "$": "/text/eckdaten/beginn/text"
+  },
+  "wer": {
+   "$": "/karte/karte/wer"
+  },
+  "warum": {
+   "$": "/karte/karte/warum"
+  },
+  "worum": {
+   "$": "/text/verlauf/worum"
+  },
+  "q": [
+   "Al Jazeera",
+   "Council on Foreign Relations"
+  ],
+  "st": [
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/0/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/0/satz"
+    },
+    "q": [
+     "Al Jazeera",
+     "Council on Foreign Relations"
+    ],
+    "f": {
+     "d": "kenia-al-shabaab/0/0",
+     "cap": "Bei Garsale, Somalia, 22. September 2012: Kämpfer von al-Shabaab haben sich Truppen der Afrikanischen Union ergeben.",
+     "von": "AMISOM Public Information",
+     "liz": "gemeinfrei",
+     "a": 1
+    },
+    "p": [
+     [
+      1159.2,
+      501.9
+     ],
+     [
+      1171.1,
+      469
+     ]
+    ]
+   },
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/1/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/1/satz"
+    },
+    "q": [
+     "Council on Foreign Relations",
+     "Al Jazeera"
+    ],
+    "f": null,
+    "p": [
+     [
+      1143.1,
+      507.5
+     ],
+     [
+      1158.5,
+      530.6
+     ],
+     [
+      1159.2,
+      497
+     ],
+     [
+      1159.2,
+      501.9
+     ],
+     [
+      1159.2,
+      528.5
+     ],
+     [
+      1161.3,
+      485.1
+     ],
+     [
+      1161.3,
+      499.1
+     ],
+     [
+      1162,
+      515.2
+     ],
+     [
+      1162.7,
+      497.7
+     ],
+     [
+      1163.4,
+      515.9
+     ],
+     [
+      1164.8,
+      512.4
+     ],
+     [
+      1164.8,
+      514.5
+     ],
+     [
+      1164.8,
+      515.9
+     ],
+     [
+      1165.5,
+      513.8
+     ],
+     [
+      1165.5,
+      514.5
+     ],
+     [
+      1166.2,
+      477.4
+     ],
+     [
+      1166.2,
+      495.6
+     ],
+     [
+      1166.2,
+      504.7
+     ],
+     [
+      1166.2,
+      511
+     ],
+     [
+      1166.2,
+      515.2
+     ],
+     [
+      1166.9,
+      476
+     ],
+     [
+      1166.9,
+      511.7
+     ],
+     [
+      1167.6,
+      511
+     ],
+     [
+      1168.3,
+      511
+     ],
+     [
+      1169,
+      471.8
+     ],
+     [
+      1169,
+      473.2
+     ],
+     [
+      1169.7,
+      511
+     ],
+     [
+      1171.1,
+      469
+     ]
+    ]
+   },
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/2/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/2/satz"
+    },
+    "q": [
+     "Council on Foreign Relations"
+    ],
+    "f": {
+     "d": "kenia-al-shabaab/2/0",
+     "cap": "Manda Bay, Februar 2011: kenianische und amerikanische Soldaten.",
+     "von": "US Army Africa",
+     "liz": "CC BY 2.0",
+     "a": 1
+    },
+    "p": [
+     [
+      1158.5,
+      530.6
+     ],
+     [
+      1159.2,
+      501.9
+     ],
+     [
+      1159.2,
+      522.2
+     ],
+     [
+      1159.2,
+      528.5
+     ],
+     [
+      1159.9,
+      504
+     ],
+     [
+      1161.3,
+      485.1
+     ],
+     [
+      1162,
+      498.4
+     ],
+     [
+      1162,
+      499.8
+     ],
+     [
+      1162,
+      513.1
+     ],
+     [
+      1162.7,
+      499.1
+     ],
+     [
+      1162.7,
+      501.9
+     ],
+     [
+      1162.7,
+      515.9
+     ],
+     [
+      1163.4,
+      498.4
+     ],
+     [
+      1163.4,
+      504
+     ],
+     [
+      1164.1,
+      501.2
+     ],
+     [
+      1164.8,
+      469
+     ],
+     [
+      1164.8,
+      473.2
+     ],
+     [
+      1164.8,
+      513.8
+     ],
+     [
+      1165.5,
+      481.6
+     ],
+     [
+      1165.5,
+      488.6
+     ],
+     [
+      1166.2,
+      473.2
+     ],
+     [
+      1166.2,
+      477.4
+     ],
+     [
+      1166.2,
+      483
+     ],
+     [
+      1166.2,
+      502.6
+     ],
+     [
+      1166.2,
+      504.7
+     ],
+     [
+      1166.2,
+      514.5
+     ],
+     [
+      1167.6,
+      469
+     ],
+     [
+      1167.6,
+      474.6
+     ],
+     [
+      1168.3,
+      475.3
+     ],
+     [
+      1168.3,
+      511
+     ],
+     [
+      1170.4,
+      469.7
+     ],
+     [
+      1171.1,
+      469
+     ]
+    ]
+   },
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/3/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/3/satz"
+    },
+    "q": [
+     "UCDP"
+    ],
+    "f": null,
+    "p": [
+     [
+      1149.4,
+      509.6
+     ],
+     [
+      1153.6,
+      494.2
+     ],
+     [
+      1159.2,
+      501.9
+     ],
+     [
+      1159.2,
+      504.7
+     ],
+     [
+      1161.3,
+      485.1
+     ],
+     [
+      1161.3,
+      499.1
+     ],
+     [
+      1162,
+      498.4
+     ],
+     [
+      1162,
+      499.8
+     ],
+     [
+      1162,
+      504
+     ],
+     [
+      1162,
+      508.2
+     ],
+     [
+      1162.7,
+      497.7
+     ],
+     [
+      1162.7,
+      501.2
+     ],
+     [
+      1162.7,
+      501.9
+     ],
+     [
+      1162.7,
+      515.2
+     ],
+     [
+      1162.7,
+      515.9
+     ],
+     [
+      1163.4,
+      504
+     ],
+     [
+      1163.4,
+      515.2
+     ],
+     [
+      1163.4,
+      515.9
+     ],
+     [
+      1164.1,
+      473.9
+     ],
+     [
+      1164.1,
+      501.2
+     ],
+     [
+      1164.1,
+      515.9
+     ],
+     [
+      1164.8,
+      469
+     ],
+     [
+      1164.8,
+      471.1
+     ],
+     [
+      1164.8,
+      474.6
+     ],
+     [
+      1164.8,
+      510.3
+     ],
+     [
+      1164.8,
+      512.4
+     ],
+     [
+      1164.8,
+      514.5
+     ],
+     [
+      1164.8,
+      515.9
+     ],
+     [
+      1165.5,
+      471.1
+     ],
+     [
+      1165.5,
+      474.6
+     ],
+     [
+      1165.5,
+      506.8
+     ],
+     [
+      1165.5,
+      508.2
+     ],
+     [
+      1165.5,
+      513.8
+     ],
+     [
+      1166.2,
+      475.3
+     ],
+     [
+      1166.2,
+      479.5
+     ],
+     [
+      1166.2,
+      511
+     ],
+     [
+      1166.9,
+      469
+     ],
+     [
+      1166.9,
+      469.7
+     ],
+     [
+      1168.3,
+      511
+     ],
+     [
+      1169,
+      511
+     ],
+     [
+      1169.7,
+      469
+     ],
+     [
+      1169.7,
+      511
+     ],
+     [
+      1170.4,
+      469.7
+     ]
+    ]
+   },
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/4/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/4/satz"
+    },
+    "q": [
+     "The Rio Times",
+     "Reuters über Sowetan",
+     "Somali Guardian"
+    ],
+    "f": {
+     "d": "kenia-al-shabaab/4/0",
+     "cap": "Kenia, 6. März 2024: Kenianische Soldaten üben, einen Verletzten zu tragen.",
+     "von": "U.S. Department of Defense photo by Staff Sgt. Willie Reese IV",
+     "liz": "gemeinfrei",
+     "a": 1
+    },
+    "p": [
+     [
+      1159.2,
+      501.9
+     ],
+     [
+      1160.6,
+      506.1
+     ],
+     [
+      1162,
+      498.4
+     ],
+     [
+      1162,
+      499.8
+     ],
+     [
+      1162.7,
+      497.7
+     ],
+     [
+      1162.7,
+      501.2
+     ],
+     [
+      1162.7,
+      501.9
+     ],
+     [
+      1164.1,
+      510.3
+     ],
+     [
+      1164.8,
+      473.2
+     ],
+     [
+      1164.8,
+      510.3
+     ],
+     [
+      1166.2,
+      477.4
+     ],
+     [
+      1166.2,
+      480.9
+     ],
+     [
+      1166.2,
+      504.7
+     ],
+     [
+      1166.9,
+      475.3
+     ],
+     [
+      1166.9,
+      501.9
+     ],
+     [
+      1167.6,
+      474.6
+     ],
+     [
+      1167.6,
+      511
+     ],
+     [
+      1171.1,
+      469
+     ]
+    ]
+   }
+  ],
+  "tote": [
+   {
+    "k": "Zivilisten",
+    "t": {
+     "$": "/text/eckdaten/zivil/text"
+    },
+    "h": ""
+   },
+   {
+    "k": "Soldaten und Kämpfer",
+    "t": {
+     "$": "/text/eckdaten/soldaten/text"
+    },
+    "h": ""
+   },
+   {
+    "k": "Nicht zuzuordnen",
+    "t": {
+     "$": "/text/eckdaten/unklar/text"
+    },
+    "h": ""
+   }
+  ],
+  "totq": [
+   "UCDP"
+  ],
+  "zeitraum": "Oktober 2011 bis November 2026, Kämpfe und Angriffe von al-Shabaab in Kenia",
+  "anm": "",
+  "totst": {
+   "$": "/text/eckdaten/stand"
+  },
+  "narr": [
+   {
+    "n": "Al-Shabaab",
+    "t": {
+     "$": "/text/narrative/0/konflikt/text"
+    },
+    "q": [
+     "Al Jazeera"
+    ]
+   },
+   {
+    "n": "Kenia",
+    "t": {
+     "$": "/text/narrative/1/konflikt/text"
+    },
+    "q": [
+     "Kenyans.co.ke"
+    ]
+   }
+  ],
+  "n": [
+   [
+    "Liboi",
+    1166,
+    495.5
+   ],
+   [
+    "Garissa",
+    1159.2,
+    501.6
+   ],
+   [
+    "Manda Bay",
+    1166.5,
+    514.5
+   ],
+   [
+    "Witu",
+    1163.5,
+    516.1
+   ]
+  ],
+  "alt": {
+   "$": "/text/alt"
+  },
+  "vl": {
+   "$": "/text/vl"
+  },
+  "vo": {
+   "$": "/text/vo"
+  }
+ },
+ "suche": {
+  "g": [
+   "Al-Shabaab",
+   "Kenia"
+  ],
+  "w": "Adan Al-Shabaab Amerikaner Angehöriger Anhänger Armeefahrzeug Aufständische Besatzer Beschuss Boni Boni-Wald Bruder Busse Bussen Einkaufszentrum Elwak Fahrten Funkmasten Garissa Grenzbezirken Hagarsu Herzen Hundert Innere Jima Kenianer Kenianische Kenias Lamu Landstraßen Lehrer Mandera Nairobi Nicht Omar Pandanguo Pflicht Quelle Rache Reisende Ruto Said Schnitt Shabaab Sharuti Sprengsatz Straßenbauer Telefon Toto Tätern Universität Verbleib Verdächtige Vorfall Vorfälle Vorsteher Wajir Witu Yusuf Zerstörte Ältester Öffnung"
+ }
+}

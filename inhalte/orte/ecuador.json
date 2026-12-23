@@ -1,0 +1,1865 @@
+{
+ "id": "ecuador",
+ "text": {
+  "id": "ecuador",
+  "name": "Ecuador",
+  "land": "Ecuador",
+  "region": "Lateinamerika und Karibik",
+  "lat": -1.6,
+  "lon": -79.2,
+  "alltag_land": "Ecuador",
+  "art": "krieg",
+  "art2": "herrschaft",
+  "kurz": "Banden erpressen in Ecuador ganze Viertel und vertreiben Familien, und Angehörige suchen Menschen, die mutmaßlich das eigene Militär verschwinden ließ.",
+  "beginn_jahr": 2021,
+  "dauer_worte": "Mehr als fünf Jahre, länger als eine Grundschulzeit",
+  "reichweite": "land",
+  "verlauf": {
+   "wo": "Ecuador liegt im Westen von Südamerika, am Pazifik zwischen Kolumbien und Peru.",
+   "worum": "Banden erpressen ganze Stadtviertel, und der Staat schickt die Armee gegen sie.",
+   "menschen": "Viele schweigen aus Angst oder ziehen weg. Frauen suchen ihre verschwundenen Angehörigen.",
+   "bleibt": "Der Handel mit Kokain ist gewachsen. Werden Anführer gefasst, entstehen oft neue Gruppen.",
+   "gruppen": [
+    {
+     "k": "banden",
+     "typ": "bewaffnete",
+     "name": "Banden",
+     "wer": "Viele einzelne Gruppen. Die mächtige Bande Los Choneros ist zerfallen.",
+     "will": null,
+     "q": [
+      3
+     ],
+     "helfer": [],
+     "anders": null
+    },
+    {
+     "k": "staat",
+     "typ": "regierung",
+     "name": "Regierung und Armee",
+     "wer": "Präsident ist Daniel Noboa. Er setzt Soldaten gegen die Banden ein.",
+     "will": "Sie sagt, ihr Plan schwäche die Banden.",
+     "q": [
+      3,
+      5
+     ],
+     "helfer": [
+      {
+       "wer": "Vereinigte Staaten (USA)",
+       "womit": "Sie geben Ausrüstung, Ausbildung und Informationen. 2026 gingen beide Armeen gemeinsam gegen Banden vor.",
+       "grund": "Sie sagen: Es geht gegen Gruppen, die sie als Terroristen einstufen.",
+       "eigen": null,
+       "q": [
+        3,
+        11,
+        12
+       ],
+       "kurz": "USA",
+       "ab": 2025
+      }
+     ],
+     "anders": {
+      "text": "Die Vereinigten Staaten zerstörten auch Fischerboote aus Ecuador. Gerichte sprachen viele Fischer frei. Laut Medien setzten sie Ende 2026 gemeinsame Einsätze aus.",
+      "q": [
+       7,
+       8
+      ]
+     }
+    },
+    {
+     "k": "viertel",
+     "typ": "menschen",
+     "name": "Menschen in den Vierteln",
+     "wer": "Familien in der Stadt Guayaquil, wo Banden herrschen.",
+     "will": "Eine Bewohnerin sagt, wer redet, bringe sich in Gefahr.",
+     "q": [
+      5
+     ],
+     "helfer": [],
+     "anders": null
+    },
+    {
+     "k": "suchende",
+     "typ": "menschen",
+     "name": "Suchende Familien",
+     "wer": "Vor allem Frauen. Soldaten sollen ihre Angehörigen entführt haben.",
+     "will": "Sie drängen darauf, dass die Fälle aufgeklärt werden.",
+     "q": [
+      1
+     ],
+     "helfer": [
+      {
+       "wer": "Amnesty International",
+       "womit": "Die Organisation macht die Fälle bekannt. Sie verlangt, dass die Armee ihre Daten herausgibt.",
+       "grund": null,
+       "eigen": null,
+       "q": [
+        1
+       ],
+       "kurz": "Amnesty",
+       "ab": 2026
+      }
+     ],
+     "anders": null
+    }
+   ],
+   "stationen": [
+    {
+     "jahr": "2021",
+     "satz": "Die Gewalt nimmt stark zu. Vorher galt das Land lange als ruhig.",
+     "warum": "Der Drogenhandel wächst. Der Staat verliert die Kontrolle über die Gefängnisse.",
+     "q": [
+      9,
+      3
+     ],
+     "lage": [
+      [
+       "banden",
+       "gewalt",
+       "viertel"
+      ]
+     ],
+     "nr": "0",
+     "beginn": "Gewalt der Banden",
+     "text": "Ecuador gilt lange als ruhig. Ab 2021 nimmt die Gewalt stark zu [9], denn der Kokainhandel wächst, der Staat verliert die Kontrolle über die Gefängnisse, und Banden spalten sich [3]."
+    },
+    {
+     "jahr": "2023",
+     "satz": "In keinem Jahr seit 2021 sind hier mehr Tote durch Gewalt belegt: rund 540.",
+     "warum": null,
+     "q": [
+      "U"
+     ],
+     "lage": [],
+     "nr": "nu",
+     "text": "Die Gewalt hält an. 2023 ist das Jahr mit den meisten belegten Toten seit 2021: rund 540."
+    },
+    {
+     "jahr": "Januar 2024",
+     "satz": "Ein Bandenchef flieht aus der Haft. Bewaffnete einer anderen Bande dringen in eine laufende Fernsehsendung ein.",
+     "warum": null,
+     "q": [
+      3
+     ],
+     "lage": [
+      [
+       "banden",
+       "kampf",
+       "staat"
+      ]
+     ],
+     "nr": "n0",
+     "text": "Im Januar 2024 flieht ein Bandenchef aus der Haft. Bewaffnete einer anderen Bande dringen in eine laufende Fernsehsendung ein [3]."
+    },
+    {
+     "jahr": "2024",
+     "satz": "Der Präsident schickt die Armee in die Gefängnisse.",
+     "warum": "Ein Bandenanführer ist geflohen. Bewaffnete sind in eine laufende Fernsehsendung eingedrungen.",
+     "q": [
+      3
+     ],
+     "lage": [
+      [
+       "staat",
+       "kampf",
+       "banden"
+      ],
+      [
+       "banden",
+       "gewalt",
+       "viertel"
+      ]
+     ],
+     "nr": "1",
+     "text": "Präsident Daniel Noboa erklärt daraufhin einen internen bewaffneten Konflikt und schickt die Armee in die Gefängnisse [3]."
+    },
+    {
+     "jahr": "2025",
+     "satz": "Familien von Verschwundenen schließen sich zusammen. Ein Gericht verurteilt mehrere Soldaten.",
+     "warum": "Die Familien vermuten, dass Soldaten ihre Angehörigen entführt haben.",
+     "q": [
+      1,
+      6
+     ],
+     "lage": [
+      [
+       "suchende",
+       "streit",
+       "staat"
+      ],
+      [
+       "staat",
+       "kampf",
+       "banden"
+      ]
+     ],
+     "nr": "2",
+     "text": "Damit geraten auch Soldaten in die Kritik. Familien von Verschwundenen schließen sich zusammen. Sie vermuten, dass Soldaten ihre Angehörigen entführt haben. Ein Gericht verurteilt mehrere Soldaten [1][6]."
+    },
+    {
+     "jahr": "2026",
+     "satz": "Der Präsident spricht erneut von einem bewaffneten Konflikt. Richter hatten das mehrfach verworfen.",
+     "warum": null,
+     "q": [
+      4
+     ],
+     "lage": [
+      [
+       "staat",
+       "kampf",
+       "banden"
+      ]
+     ],
+     "nr": "3",
+     "text": "Das Verfassungsgericht verwirft die Begründung des Präsidenten mehrfach. 2026 spricht er trotzdem erneut von einem bewaffneten Konflikt [4]."
+    },
+    {
+     "jahr": "2026",
+     "satz": "In sieben Provinzen gelten Sonderrechte. Bei Gefahr sind Durchsuchungen ohne Richter erlaubt.",
+     "warum": "Der Präsident begründet das mit dem Kampf gegen den Drogenhandel.",
+     "q": [
+      2,
+      5,
+      1
+     ],
+     "lage": [
+      [
+       "staat",
+       "kampf",
+       "banden"
+      ],
+      [
+       "banden",
+       "gewalt",
+       "viertel"
+      ],
+      [
+       "suchende",
+       "streit",
+       "staat"
+      ]
+     ],
+     "nr": "4",
+     "text": "In sieben Provinzen gelten Sonderrechte, bei Gefahr sind Durchsuchungen ohne Richter erlaubt. Der Präsident begründet das mit dem Kampf gegen den Drogenhandel [1][2][5]."
+    },
+    {
+     "jahr": "Juni 2026",
+     "satz": "Der Präsident erklärt den bewaffneten Konflikt in neuer Form. Das Gericht prüft sie laut Juristen nicht mehr automatisch.",
+     "warum": null,
+     "q": [
+      4
+     ],
+     "lage": [
+      [
+       "staat",
+       "kampf",
+       "banden"
+      ]
+     ],
+     "nr": "n1",
+     "text": "Im Juni wählt er für den Konflikt eine neue rechtliche Form. Nach Ansicht von Juristen prüft das Gericht sie nicht mehr automatisch [4]."
+    }
+   ]
+  },
+  "entstehung": "Ecuador galt lange als ruhiges Land zwischen unruhigen Nachbarn. Seit 2021 verging dort laut der Hilfsorganisation Norwegian Refugee Council kein Tag ohne Mord [9]. Der Handel mit Kokain wuchs, Korruption blieb ungestraft, und der Staat verlor die Kontrolle über die Gefängnisse. Die mächtige Bande Los Choneros zerfiel, und andere Banden spalteten sich. Im Januar 2024 floh ein Anführer der Choneros aus der Haft, und Bewaffnete einer anderen Bande drangen in eine laufende Fernsehsendung ein. Präsident Daniel Noboa erklärte daraufhin einen internen bewaffneten Konflikt und schickte die Armee in die Gefängnisse [3]. Das Verfassungsgericht verwarf diese Begründung mehrfach. Im Juni 2026 erklärte Noboa den Konflikt erneut, in einer Form, die das Gericht nach Ansicht von Juristen nicht mehr automatisch prüft [4].",
+  "stand": "Am 18. Dezember 2026 warf Amnesty International den Behörden vor, Frauen allein zu lassen, die ihre mutmaßlich vom Militär entführten Angehörigen suchen. Die Staatsanwaltschaft ermittelt seit 2024, doch die meisten Vermissten sind nicht gefunden [1]. Im Fall von vier Jungen aus Guayaquil verurteilte ein Gericht Ende 2025 sechzehn Soldaten [6]. Seit dem 15. Dezember gilt auf Anordnung Noboas für 60 Tage der Ausnahmezustand in sieben Provinzen. Sicherheitskräfte dürfen dort bei akuter Gefahr Wohnungen ohne Richterbeschluss durchsuchen [2]. Es gab 2026 weniger Tötungen als im Jahr davor, aber weiterhin sehr viele [3]. Wer vor den Banden flieht, findet kaum Hilfe. Das Recht kennt Vertreibung durch Gewalt im eigenen Land nicht, und befragte Beamte wussten nicht, welche Stelle zuständig ist [5].",
+  "stand_datum": "2026-12-18",
+  "ausblick": "Der Ausnahmezustand endet Mitte Februar 2027, wenn Noboa ihn nicht verlängert [2]. Offen ist, ob Gerichte die Armee wirksam kontrollieren können [4]. Laut US-Medien vom November hat Washington gemeinsame Militäreinsätze ausgesetzt und prüft mögliche Verstöße. Wann sie weitergehen, ist unklar [8]. Besser würde es, wenn Vermisste gefunden werden und Vertriebene ein Recht auf Hilfe bekommen. Schlechter würde es, wenn Festnahmen von Anführern weiter Splittergruppen hervorbringen, die um dieselben Viertel kämpfen. So war es laut InSight Crime bisher [3].",
+  "umstritten": "Die Regierung spricht von einem internen bewaffneten Konflikt. Das Verfassungsgericht sah die Bedingungen dafür mehrfach nicht erfüllt [4]. Unklar ist auch, wie viele Menschen verschwanden: Staatsanwaltschaft und Menschenrechtler zählen verschieden [1].",
+  "blickwinkel": [
+   {
+    "wer": "Frauen, die Angehörige suchen",
+    "sicht": "Betroffene Familien gründeten 2025 ein Komitee für Wahrheit und Gerechtigkeit, in dem vor allem Frauen arbeiten. Sie tauschen Hinweise aus und drängen auf Ermittlungen. Einige berichten, dass Soldaten sie einschüchtern, damit sie die Suche aufgeben.",
+    "q": [
+     1
+    ]
+   },
+   {
+    "wer": "Menschen in den Vierteln von Guayaquil",
+    "sicht": "Eine Bewohnerin sagt, man müsse schweigen, weil sonst das eigene Leben in Gefahr sei. Wer kann, zieht zu Verwandten in andere Viertel oder Städte. Andere bleiben, weil ihnen Geld fehlt oder sie um ihren Besitz fürchten.",
+    "q": [
+     5
+    ]
+   },
+   {
+    "wer": "Die Regierung von Präsident Noboa",
+    "sicht": "Sie sagt, ihre Strategie schwäche die Banden Schritt für Schritt, und verweist auf sinkende Tötungszahlen. Die meisten Toten gehörten nach ihrer Darstellung zu den Banden. Sonderrechte für Polizei und Armee begründet sie mit dem Kampf gegen den Drogenhandel.",
+    "q": [
+     5,
+     2
+    ]
+   },
+   {
+    "wer": "Fischer und Human Rights Watch",
+    "sicht": "Das US-Militär zerstörte acht Fischerboote und erklärte, sie hätten Drogenschmuggler mit Treibstoff versorgt. Gerichte in Ecuador sprachen viele der Männer frei. In Manta fahren Fischer auch aus Angst seltener hinaus. Human Rights Watch vermisst eine offengelegte Rechtsgrundlage.",
+    "q": [
+     7,
+     8
+    ]
+   }
+  ],
+  "groesse": [
+   {
+    "worte": "Fast so viele Menschen, wie in Bonn leben, haben innerhalb von drei Jahren wegen der Gewalt ihr Zuhause verlassen.",
+    "beleg": {
+     "zahl": "mehr als 300.000 Menschen",
+     "bezug": "Angabe des UN-Flüchtlingshilfswerks und der staatlichen Ombudsstelle, zitiert von Reuters; Bonn hat rund 330.000 Einwohner, 300.000 geteilt durch 330.000 = 91 Prozent. Menschenrechtsgruppen halten eine höhere Zahl für möglich",
+     "stand": "2026-09-08",
+     "q": [
+      5
+     ]
+    }
+   },
+   {
+    "worte": "In Nueva Prosperina, einem Stadtbezirk von Guayaquil, wurde nach Schätzung der Polizei jede zweite Familie erpresst.",
+    "beleg": {
+     "zahl": "die Hälfte der Familien im Bezirk",
+     "bezug": "Schätzung der örtlichen Polizei gegenüber der Agentur Reuters, keine Zählung",
+     "stand": "2026-09-08",
+     "q": [
+      5
+     ]
+    }
+   },
+   {
+    "worte": "Von den Fischern, deren Boote das US-Militär zerstörte, sind mehr als zwei von dreien wieder frei und ohne Anklage.",
+    "beleg": {
+     "zahl": "110 von 160 Besatzungsmitgliedern",
+     "bezug": "110 geteilt durch 160 = 69 Prozent; acht Boote zwischen dem 28. August und dem 16. September 2026, weitere 50 Männer warten auf ihren Prozess",
+     "stand": "2026-11-16",
+     "q": [
+      7
+     ]
+    }
+   }
+  ],
+  "warum": {
+   "text": "Der Norwegian Refugee Council, eine Hilfsorganisation für Vertriebene, nennt Gründe: Ecuador stand lange im Schatten der Krisen seiner Nachbarn und gilt als stabiles Land der Galápagos-Inseln. Viele Taten werden aus Misstrauen nicht angezeigt, eine amtliche Zahl der Hilfsbedürftigen fehlt [9]. Deutsche Medien wertet die Organisation nicht aus. Auf Deutsch wurde im Januar 2024 viel berichtet, als Bewaffnete ein Fernsehstudio besetzten. Danach fanden wir vor allem Meldungen über Drogen und Bandenanführers. Vertriebene und Verschwundene kommen meist nur bei Menschenrechtsorganisationen und Fachportalen zu Lateinamerika vor.",
+   "gruende": [
+    "ueberlagerung",
+    "benennung",
+    "zahlen"
+   ],
+   "art": "einschätzung"
+  },
+  "deutschland": {
+   "text": "Kokain aus Ecuador kommt in Containern auch nach Deutschland. 2025 meldete Europol einen Schlag gegen eine Bande, deren Zellen in Deutschland und Spanien den Transport in Europa regelten. Das Landeskriminalamt Baden-Württemberg und Stuttgarter Zollfahnder waren beteiligt [10]."
+  },
+  "deutsch_lesen": [
+   {
+    "medium": "Human Rights Watch",
+    "titel": "USA/Ecuador: Mehr Sicherheitskooperation – mehr Rechtsverletzungen",
+    "datum": "2026-07-21",
+    "url": "https://www.hrw.org/de/news/2026/07/21/usa/ecuador-mehr-sicherheitskooperation-mehr-rechtsverletzungen"
+   },
+   {
+    "medium": "amerika21",
+    "titel": "Internationale Organisationen warnen in Ecuador vor Repression",
+    "datum": "2026-10-15",
+    "url": "https://amerika21.de/2026/10/291140/ecuador-warnung-vor-repressionen"
+   }
+  ],
+  "echo": {
+   "bundestag": {
+    "n": 4,
+    "titel": "„Ecuador“"
+   },
+   "wiki": {
+    "n": 185,
+    "titel": "Ecuador-Konflikt 2024"
+   }
+  },
+  "quellen": [
+   {
+    "n": 1,
+    "titel": "Ecuador: Women searchers of missing persons face state abandonment",
+    "hrsg": "Amnesty International",
+    "datum": "2026-12-18",
+    "url": "https://amnesty.org/en/latest/news/2026/12/ecuador-mujeres-buscadoras-de-personas-desaparecidas-se-enfrentan-a-abandono-estatal/",
+    "typ": "ngo",
+    "kontext": "Menschenrechtsorganisation, stützt sich auf Gespräche mit suchenden Frauen und Behördenangaben"
+   },
+   {
+    "n": 2,
+    "titel": "Estado de excepción en Ecuador: ¿hay toque de queda y qué derechos se suspenden?",
+    "hrsg": "Primicias",
+    "datum": "2026-12-14",
+    "url": "https://www.primicias.ec/seguridad/estado-excepcion-derechos-suspendidos-guayas-manabi-esmeraldas-losrios-decreto558-comunicaciones-139419/",
+    "typ": "medien",
+    "kontext": "Ecuadorianisches Onlinemedium, erklärt den Text des Präsidentendekrets"
+   },
+   {
+    "n": 3,
+    "titel": "Why Ecuador Is Losing Its Fight Against Organized Crime",
+    "hrsg": "InSight Crime",
+    "datum": "2026-10-15",
+    "url": "https://insightcrime.org/news/why-ecuador-is-losing-its-fight-against-organized-crime/",
+    "typ": "forschung",
+    "kontext": "Fachredaktion für organisierte Kriminalität in Lateinamerika, durch Stiftungen und Spenden finanziert"
+   },
+   {
+    "n": 4,
+    "titel": "¿La Corte Constitucional puede revisar el nuevo decreto del conflicto armado del Gobierno?",
+    "hrsg": "Primicias",
+    "datum": "2026-06-19",
+    "url": "https://www.primicias.ec/politica/daniel-noboa-conflicto-armado-interno-control-corte-constitucional-militares-extranjeros-indultos-125779/",
+    "typ": "medien",
+    "kontext": "Rechtliche Einordnung mit Aussagen von Juristen kurz nach dem Dekret 424"
+   },
+   {
+    "n": 5,
+    "titel": "La violencia de las bandas desplaza a cientos de millas de ecuatorianos de sus hogares",
+    "hrsg": "Reuters, veröffentlicht in La República",
+    "datum": "2026-09-08",
+    "url": "https://www.larepublica.co/globoeconomia/la-violencia-de-las-bandas-desplaza-a-cientos-de-millas-de-ecuatorianos-de-sus-hogares-4476877",
+    "typ": "medien",
+    "kontext": "Reportage der Agentur Reuters mit Stimmen von Vertriebenen, Polizei und Helfern"
+   },
+   {
+    "n": 6,
+    "titel": "Dos años sin los cuatro niños de ‘Las Malvinas’",
+    "hrsg": "El Mercurio (Cuenca)",
+    "datum": "2026-12-08",
+    "url": "https://elmercurio.com.ec/ultimas-noticias/2026/12/08/dos-anos-sin-ninos-malvinas-guayaquil/",
+    "typ": "medien",
+    "kontext": "Regionalzeitung zum Jahrestag, stützt sich auf Gerichtsurteile und ein Menschenrechtskomitee"
+   },
+   {
+    "n": 7,
+    "titel": "Ecuadorian Courts Expose Flaws in US High-Seas Arrests",
+    "hrsg": "Human Rights Watch",
+    "datum": "2026-11-16",
+    "url": "https://www.hrw.org/news/2026/11/16/ecuadorian-courts-expose-flaws-in-us-high-seas-arrests",
+    "typ": "ngo",
+    "kontext": "Auswertung von Gerichtsurteilen; die Organisation lehnt die US-Einsätze in dieser Form ab"
+   },
+   {
+    "n": 8,
+    "titel": "Entre piratas, El Niño y bombardeos: la crisis que frena la pesca artesanal en Manabí",
+    "hrsg": "Primicias",
+    "datum": "2026-12-19",
+    "url": "https://www.primicias.ec/seguridad/manabi-manta-jaramijo-pescadores-bombardeos-elnino-piratas-138173/",
+    "typ": "medien",
+    "kontext": "Reportage aus den Häfen mit Fischern, Anwälten und Aussagen der zuständigen Minister"
+   },
+   {
+    "n": 9,
+    "titel": "The world’s most neglected displacement crises (Ausgabe 2025)",
+    "hrsg": "Norwegian Refugee Council",
+    "datum": "2026-06",
+    "url": "https://www.nrc.no/globalassets/pdf/reports/neglected-2025/the-worlds-most-neglected-displacement-crises.pdf",
+    "typ": "ngo",
+    "kontext": "Rangliste einer Hilfsorganisation nach Geld, Medien und Politik; wirbt um Aufmerksamkeit und Mittel"
+   },
+   {
+    "n": 10,
+    "titel": "Schmuggel von 73 Tonnen Kokain nach Europa aufgeflogen",
+    "hrsg": "ORF",
+    "datum": "2025-03-16",
+    "url": "https://orf.at/stories/3387816/",
+    "typ": "medien",
+    "kontext": "Agenturmeldung auf Grundlage einer Mitteilung von Europol"
+   },
+   {
+    "n": 11,
+    "titel": "Trump administration launches US military operation in Ecuador",
+    "hrsg": "Al Jazeera",
+    "datum": "2026-03-04",
+    "url": "https://www.aljazeera.com/news/2026/3/4/trump-administration-launches-us-military-operation-in-ecuador",
+    "typ": "medien",
+    "kontext": "Nachrichtensender aus Katar, den der Staat dort bezahlt. Der Bericht nennt die Begründung der amerikanischen Armee und kritische Fragen."
+   },
+   {
+    "n": 12,
+    "titel": "US/Ecuador: Abuses Proliferate as Security Cooperation Deepens",
+    "hrsg": "Human Rights Watch",
+    "datum": "2026-07-21",
+    "url": "https://www.hrw.org/news/2026/07/21/us/ecuador-abuses-proliferate-as-security-cooperation-deepens",
+    "typ": "ngo",
+    "kontext": "Internationale Organisation für Menschenrechte. Sie sprach mit Betroffenen und bekam von beiden Regierungen keine Antwort."
+   }
+  ],
+  "opfer": null,
+  "narrative": [
+   {
+    "k": "banden",
+    "konflikt": null,
+    "ziele": null,
+    "gegner": null,
+    "unterstuetzer": []
+   },
+   {
+    "k": "staat",
+    "konflikt": {
+     "text": "Präsident Noboa nennt die Gewalt einen bewaffneten Konflikt. 2026 habe es weniger Morde gegeben.",
+     "q": [
+      3,
+      4,
+      5
+     ]
+    },
+    "ziele": {
+     "text": "Die Regierung sagt, ihr Plan schwäche die Banden Schritt für Schritt.",
+     "q": [
+      3,
+      4,
+      5
+     ]
+    },
+    "gegner": null,
+    "unterstuetzer": [
+     {
+      "wer": "Vereinigte Staaten (USA)",
+      "konflikt": null,
+      "ziele": {
+       "text": "Die USA sagen, es gehe gegen Gruppen, die sie als Terroristen einstufen.",
+       "q": [
+        3,
+        11,
+        12
+       ]
+      },
+      "gegner": null
+     }
+    ]
+   }
+  ],
+  "befunde": [
+   {
+    "zu": "Regierung und Armee",
+    "text": "Die Zahl der Morde sank 2026 etwas und ist weiter sehr hoch. Das Verfassungsgericht verwarf die Begründung mit dem Konflikt mehrmals.",
+    "q": [
+     3,
+     4,
+     5,
+     6
+    ]
+   },
+   {
+    "zu": "Menschen in den Vierteln",
+    "text": "Das Flüchtlingswerk der Vereinten Nationen und eine staatliche Stelle für Bürgerrechte melden: Hunderttausende verließen in drei Jahren wegen der Gewalt ihr Zuhause.",
+    "q": [
+     5
+    ]
+   },
+   {
+    "zu": "Suchende Familien",
+    "text": "Ein Gericht verurteilte schon sechzehn Soldaten, weil vier Jungen verschwanden. Viele andere Fälle sind noch offen.",
+    "q": [
+     1,
+     6
+    ]
+   }
+  ],
+  "stimmen": [
+   {
+    "wer": "Menschen in den Vierteln",
+    "text": "Eine Bewohnerin sagt: Wer redet, bringt sich in Gefahr. Viele zahlen Schutzgeld oder ziehen weg.",
+    "q": [
+     5
+    ]
+   },
+   {
+    "wer": "Suchende Familien",
+    "text": "Sie sagen: Soldaten haben ihre Angehörigen entführt. Der Staat hilft bei der Suche kaum.",
+    "q": [
+     1
+    ]
+   },
+   {
+    "wer": "Suchende Familien",
+    "text": "Sie wollen wissen, was geschah. Wer schuld ist, soll vor Gericht.",
+    "q": [
+     1
+    ]
+   }
+  ],
+  "eckdaten": {
+   "beginn": {
+    "text": "2021",
+    "hinweis": "Gewalt der Banden",
+    "q": [
+     9,
+     3
+    ]
+   },
+   "rechte": [
+    {
+     "text": "Soldaten sollen Menschen verschleppt haben. Die meisten Vermissten sind nicht gefunden. Sechzehn Soldaten wurden schon verurteilt.",
+     "q": [
+      1,
+      6
+     ]
+    }
+   ],
+   "zivil": {
+    "text": "84",
+    "von": 84,
+    "bis": null,
+    "hinweis": "",
+    "q": [
+     "U"
+    ]
+   },
+   "soldaten": {
+    "text": "77",
+    "von": 77,
+    "bis": null,
+    "hinweis": "",
+    "q": [
+     "U"
+    ]
+   },
+   "unklar": {
+    "text": "rund 1.700",
+    "von": 1660,
+    "bis": null,
+    "hinweis": "",
+    "q": [
+     "U"
+    ]
+   },
+   "gezaehlt": {
+    "ab": "Januar 2021",
+    "bis": "November 2026",
+    "gebiet": "ganzes Land",
+    "gesamt": [
+     1291,
+     2292
+    ]
+   },
+   "anmerkung": "Gezählt werden nur Kämpfe und Angriffe bekannter Gruppen. Viele Morde und Überfälle fehlen. Bei den meisten Toten ist unbekannt, ob sie gekämpft haben.",
+   "quellen": {
+    "U": {
+     "hrsg": "UCDP, Universität Uppsala",
+     "titel": "Georeferenced Event Dataset 26.1 und Monatsdaten bis November 2026 (CC BY 4.0), eigene Auswertung",
+     "datum": "2026-11",
+     "url": "https://ucdp.uu.se/downloads/",
+     "kontext": "Forschungsprogramm in Schweden, das seit Jahrzehnten Kriegstote zählt."
+    }
+   },
+   "stand": "2026-12-23"
+  },
+  "zuletzt": [
+   {
+    "d": "2026-12-15",
+    "ort": [
+     "Guayaquil",
+     495.2,
+     514.6
+    ],
+    "q": [
+     {
+      "h": "Primicias",
+      "d": "2026-12-14",
+      "k": "Ecuadorianisches Onlinemedium, erklärt den Text des Präsidentendekrets",
+      "u": "https://www.primicias.ec/seguridad/estado-excepcion-derechos-suspendidos-guayas-manabi-esmeraldas-losrios-decreto558-comunicaciones-139419/"
+     }
+    ],
+    "st": 6,
+    "satz": "In sieben Provinzen gilt für 60 Tage der Ausnahmezustand. Bei Gefahr darf die Polizei ohne Richter in Wohnungen.",
+    "mehr": "Auch private Nachrichten dürfen Behörden dann einsehen. Der Präsident begründet das mit dem Kampf gegen Drogenhandel und Banden.",
+    "offen": "Ob das die Gewalt senkt. 2026 gab es weniger Tötungen als im Jahr davor, aber weiter sehr viele."
+   },
+   {
+    "d": "2026-12-18",
+    "ort": [
+     "Quito",
+     503,
+     499.6
+    ],
+    "q": [
+     {
+      "h": "Amnesty International",
+      "d": "2026-12-18",
+      "k": "Menschenrechtsorganisation, stützt sich auf Gespräche mit suchenden Frauen und Behördenangaben",
+      "u": "https://amnesty.org/en/latest/news/2026/12/ecuador-mujeres-buscadoras-de-personas-desaparecidas-se-enfrentan-a-abandono-estatal/"
+     }
+    ],
+    "satz": "Amnesty International sagt, der Staat lasse Frauen allein, die ihre verschwundenen Angehörigen suchen.",
+    "mehr": "Soldaten sollen die Vermissten entführt haben. Die Staatsanwaltschaft ermittelt seit 2024.",
+    "offen": "Wo die meisten Vermissten sind."
+   }
+  ],
+  "vl": "Ecuador"
+ },
+ "karte": {
+  "id": "ecuador",
+  "name": {
+   "$": "/text/name"
+  },
+  "land": {
+   "$": "/text/land"
+  },
+  "region": {
+   "$": "/text/region"
+  },
+  "art": {
+   "$": "/text/art"
+  },
+  "art2": {
+   "$": "/text/art2"
+  },
+  "kurz": {
+   "$": "/text/kurz"
+  },
+  "stand_datum": {
+   "$": "/text/stand_datum"
+  },
+  "beginn_jahr": {
+   "$": "/text/beginn_jahr"
+  },
+  "x": 499,
+  "y": 510.2,
+  "bekannt": false,
+  "krise": "krieg",
+  "banden": true,
+  "karte": {
+   "wer": "Armee und Polizei VS Banden",
+   "seit": {
+    "$": "/text/eckdaten/beginn/text"
+   },
+   "warum": "Der Handel mit Kokain wuchs, der Staat verlor die Kontrolle über die Gefängnisse, große Banden zerfielen in rivalisierende Gruppen. 2024 erklärte der Präsident ihnen den Krieg und schickte die Armee.",
+   "tote": "Belegt: 84 Zivilisten, 77 Kämpfer. Bei rund 1.700 weiteren ist es unklar.",
+   "folgen": "Mehr als 300.000 Menschen wurden vertrieben."
+  },
+  "folgen": [
+   "flucht"
+  ],
+  "neu": "2026-12-19",
+  "sb": 12,
+  "nz": {
+   "d": "2026-12-18",
+   "k": "Familien suchen Verschwundene"
+  },
+  "vl": {
+   "$": "/text/vl"
+  }
+ },
+ "teilen": {
+  "id": "ecuador",
+  "name": {
+   "$": "/text/name"
+  },
+  "land": {
+   "$": "/text/land"
+  },
+  "stand": {
+   "$": "/text/stand_datum"
+  },
+  "x": 499,
+  "y": 510.2,
+  "seit": {
+   "$": "/text/eckdaten/beginn/text"
+  },
+  "wer": {
+   "$": "/karte/karte/wer"
+  },
+  "warum": {
+   "$": "/karte/karte/warum"
+  },
+  "worum": {
+   "$": "/text/verlauf/worum"
+  },
+  "q": [
+   "Norwegian Refugee Council",
+   "InSight Crime",
+   "Primicias"
+  ],
+  "st": [
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/0/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/0/satz"
+    },
+    "q": [
+     "Norwegian Refugee Council",
+     "InSight Crime"
+    ],
+    "f": null,
+    "p": [
+     [
+      495.6,
+      514.5
+     ],
+     [
+      500.5,
+      520.1
+     ],
+     [
+      501.9,
+      505.4
+     ]
+    ]
+   },
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/1/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/1/satz"
+    },
+    "q": [
+     "UCDP"
+    ],
+    "f": {
+     "d": "ecuador/1/0",
+     "cap": "Quito, 11. September 2023: Die Armee übernimmt gepanzerte Fahrzeuge aus türkischer Fertigung.",
+     "von": "Presidencia de la República del Ecuador",
+     "liz": "gemeinfrei",
+     "a": 0
+    },
+    "p": [
+     [
+      489.3,
+      514.5
+     ],
+     [
+      489.3,
+      515.2
+     ],
+     [
+      490,
+      509.6
+     ],
+     [
+      490,
+      515.2
+     ],
+     [
+      490.7,
+      505.4
+     ],
+     [
+      490.7,
+      506.1
+     ],
+     [
+      490.7,
+      515.9
+     ],
+     [
+      491.4,
+      505.4
+     ],
+     [
+      491.4,
+      508.2
+     ],
+     [
+      491.4,
+      513.8
+     ],
+     [
+      492.1,
+      502.6
+     ],
+     [
+      492.1,
+      503.3
+     ],
+     [
+      492.1,
+      505.4
+     ],
+     [
+      492.1,
+      506.1
+     ],
+     [
+      492.1,
+      507.5
+     ],
+     [
+      492.1,
+      509.6
+     ],
+     [
+      492.1,
+      517.3
+     ],
+     [
+      492.8,
+      504
+     ],
+     [
+      492.8,
+      507.5
+     ],
+     [
+      492.8,
+      518
+     ],
+     [
+      493.5,
+      499.8
+     ],
+     [
+      493.5,
+      504.7
+     ],
+     [
+      493.5,
+      505.4
+     ],
+     [
+      493.5,
+      508.9
+     ],
+     [
+      493.5,
+      518.7
+     ],
+     [
+      494.2,
+      497.7
+     ],
+     [
+      494.2,
+      503.3
+     ],
+     [
+      494.9,
+      512.4
+     ],
+     [
+      494.9,
+      522.9
+     ],
+     [
+      494.9,
+      524.3
+     ],
+     [
+      495.6,
+      514.5
+     ],
+     [
+      496.3,
+      491.4
+     ],
+     [
+      496.3,
+      509.6
+     ],
+     [
+      496.3,
+      513.8
+     ],
+     [
+      497,
+      501.2
+     ],
+     [
+      497,
+      506.8
+     ],
+     [
+      497,
+      510.3
+     ],
+     [
+      497,
+      518
+     ],
+     [
+      497.7,
+      500.5
+     ],
+     [
+      497.7,
+      514.5
+     ],
+     [
+      498.4,
+      507.5
+     ],
+     [
+      502.6,
+      499.8
+     ]
+    ]
+   },
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/2/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/2/satz"
+    },
+    "q": [
+     "InSight Crime"
+    ],
+    "f": {
+     "d": "ecuador/2/0",
+     "cap": "Ecuador, 13. Januar 2024: Soldaten im Einsatz, nachdem der Präsident einen bewaffneten Konflikt erklärt hat.",
+     "von": "Ceibos",
+     "liz": "gemeinfrei",
+     "a": 0
+    },
+    "p": [
+     [
+      489.3,
+      515.2
+     ],
+     [
+      490,
+      511
+     ],
+     [
+      490.7,
+      505.4
+     ],
+     [
+      490.7,
+      506.1
+     ],
+     [
+      490.7,
+      509.6
+     ],
+     [
+      491.4,
+      505.4
+     ],
+     [
+      491.4,
+      508.2
+     ],
+     [
+      492.1,
+      502.6
+     ],
+     [
+      492.1,
+      503.3
+     ],
+     [
+      492.1,
+      505.4
+     ],
+     [
+      492.1,
+      506.1
+     ],
+     [
+      492.1,
+      507.5
+     ],
+     [
+      492.1,
+      509.6
+     ],
+     [
+      492.1,
+      517.3
+     ],
+     [
+      492.8,
+      504
+     ],
+     [
+      492.8,
+      518
+     ],
+     [
+      493.5,
+      518.7
+     ],
+     [
+      494.2,
+      503.3
+     ],
+     [
+      494.9,
+      512.4
+     ],
+     [
+      494.9,
+      522.9
+     ],
+     [
+      494.9,
+      524.3
+     ],
+     [
+      494.9,
+      525
+     ],
+     [
+      495.6,
+      511.7
+     ],
+     [
+      495.6,
+      514.5
+     ],
+     [
+      495.6,
+      515.2
+     ],
+     [
+      495.6,
+      522.9
+     ],
+     [
+      496.3,
+      509.6
+     ],
+     [
+      496.3,
+      521.5
+     ],
+     [
+      497,
+      501.2
+     ],
+     [
+      497,
+      504.7
+     ],
+     [
+      497,
+      508.9
+     ],
+     [
+      497,
+      509.6
+     ],
+     [
+      497,
+      511.7
+     ],
+     [
+      497.7,
+      502.6
+     ],
+     [
+      497.7,
+      503.3
+     ],
+     [
+      498.4,
+      511.7
+     ],
+     [
+      499.1,
+      499.8
+     ],
+     [
+      500.5,
+      520.1
+     ],
+     [
+      502.6,
+      499.8
+     ]
+    ]
+   },
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/3/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/3/satz"
+    },
+    "q": [
+     "InSight Crime"
+    ],
+    "f": {
+     "d": "ecuador/3/0",
+     "cap": "Durán, 1. August 2024: Soldaten nach Angriffen vom Vortag.",
+     "von": "Presidencia de la República del Ecuador",
+     "liz": "gemeinfrei",
+     "a": 0
+    },
+    "p": [
+     [
+      489.3,
+      515.2
+     ],
+     [
+      490,
+      511
+     ],
+     [
+      490.7,
+      505.4
+     ],
+     [
+      490.7,
+      506.1
+     ],
+     [
+      490.7,
+      509.6
+     ],
+     [
+      491.4,
+      505.4
+     ],
+     [
+      491.4,
+      508.2
+     ],
+     [
+      492.1,
+      502.6
+     ],
+     [
+      492.1,
+      503.3
+     ],
+     [
+      492.1,
+      505.4
+     ],
+     [
+      492.1,
+      506.1
+     ],
+     [
+      492.1,
+      507.5
+     ],
+     [
+      492.1,
+      509.6
+     ],
+     [
+      492.1,
+      517.3
+     ],
+     [
+      492.8,
+      504
+     ],
+     [
+      492.8,
+      518
+     ],
+     [
+      493.5,
+      518.7
+     ],
+     [
+      494.2,
+      503.3
+     ],
+     [
+      494.9,
+      512.4
+     ],
+     [
+      494.9,
+      522.9
+     ],
+     [
+      494.9,
+      524.3
+     ],
+     [
+      494.9,
+      525
+     ],
+     [
+      495.6,
+      511.7
+     ],
+     [
+      495.6,
+      514.5
+     ],
+     [
+      495.6,
+      515.2
+     ],
+     [
+      495.6,
+      522.9
+     ],
+     [
+      496.3,
+      509.6
+     ],
+     [
+      496.3,
+      521.5
+     ],
+     [
+      497,
+      501.2
+     ],
+     [
+      497,
+      504.7
+     ],
+     [
+      497,
+      508.9
+     ],
+     [
+      497,
+      509.6
+     ],
+     [
+      497,
+      511.7
+     ],
+     [
+      497.7,
+      502.6
+     ],
+     [
+      497.7,
+      503.3
+     ],
+     [
+      498.4,
+      511.7
+     ],
+     [
+      499.1,
+      499.8
+     ],
+     [
+      500.5,
+      520.1
+     ],
+     [
+      502.6,
+      499.8
+     ]
+    ]
+   },
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/4/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/4/satz"
+    },
+    "q": [
+     {
+      "$": "/text/verlauf/gruppen/3/helfer/0/wer"
+     },
+     "El Mercurio"
+    ],
+    "f": null,
+    "p": [
+     [
+      490.7,
+      505.4
+     ],
+     [
+      490.7,
+      506.1
+     ],
+     [
+      490.7,
+      509.6
+     ],
+     [
+      491.4,
+      505.4
+     ],
+     [
+      491.4,
+      508.2
+     ],
+     [
+      492.1,
+      502.6
+     ],
+     [
+      492.1,
+      503.3
+     ],
+     [
+      492.1,
+      506.1
+     ],
+     [
+      492.1,
+      507.5
+     ],
+     [
+      492.1,
+      509.6
+     ],
+     [
+      492.1,
+      517.3
+     ],
+     [
+      492.8,
+      504
+     ],
+     [
+      492.8,
+      507.5
+     ],
+     [
+      492.8,
+      518
+     ],
+     [
+      494.2,
+      497.7
+     ],
+     [
+      494.2,
+      503.3
+     ],
+     [
+      494.2,
+      504
+     ],
+     [
+      494.9,
+      512.4
+     ],
+     [
+      494.9,
+      522.9
+     ],
+     [
+      494.9,
+      524.3
+     ],
+     [
+      495.6,
+      504.7
+     ],
+     [
+      495.6,
+      514.5
+     ],
+     [
+      495.6,
+      524.3
+     ],
+     [
+      496.3,
+      491.4
+     ],
+     [
+      496.3,
+      506.1
+     ],
+     [
+      497,
+      501.2
+     ],
+     [
+      497.7,
+      500.5
+     ],
+     [
+      499.1,
+      499.8
+     ],
+     [
+      499.1,
+      505.4
+     ],
+     [
+      502.6,
+      499.8
+     ]
+    ]
+   },
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/5/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/5/satz"
+    },
+    "q": [
+     "Primicias"
+    ],
+    "f": null,
+    "p": [
+     [
+      490,
+      514.5
+     ],
+     [
+      490,
+      515.2
+     ],
+     [
+      490.7,
+      505.4
+     ],
+     [
+      490.7,
+      506.1
+     ],
+     [
+      492.1,
+      502.6
+     ],
+     [
+      492.1,
+      503.3
+     ],
+     [
+      492.1,
+      505.4
+     ],
+     [
+      492.1,
+      506.1
+     ],
+     [
+      493.5,
+      499.8
+     ],
+     [
+      494.2,
+      503.3
+     ],
+     [
+      494.2,
+      511
+     ],
+     [
+      494.9,
+      522.9
+     ],
+     [
+      495.6,
+      509.6
+     ],
+     [
+      495.6,
+      514.5
+     ],
+     [
+      495.6,
+      515.2
+     ],
+     [
+      495.6,
+      522.9
+     ],
+     [
+      497,
+      501.2
+     ],
+     [
+      497,
+      508.9
+     ],
+     [
+      497,
+      511.7
+     ],
+     [
+      499.1,
+      514.5
+     ],
+     [
+      501.9,
+      505.4
+     ],
+     [
+      502.6,
+      499.8
+     ]
+    ]
+   },
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/6/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/6/satz"
+    },
+    "q": [
+     "Primicias",
+     "Reuters",
+     {
+      "$": "/text/verlauf/gruppen/3/helfer/0/wer"
+     }
+    ],
+    "f": null,
+    "p": [
+     [
+      490,
+      514.5
+     ],
+     [
+      490,
+      515.2
+     ],
+     [
+      490.7,
+      505.4
+     ],
+     [
+      490.7,
+      506.1
+     ],
+     [
+      492.1,
+      502.6
+     ],
+     [
+      492.1,
+      503.3
+     ],
+     [
+      492.1,
+      505.4
+     ],
+     [
+      492.1,
+      506.1
+     ],
+     [
+      493.5,
+      499.8
+     ],
+     [
+      494.2,
+      503.3
+     ],
+     [
+      494.2,
+      511
+     ],
+     [
+      494.9,
+      522.9
+     ],
+     [
+      495.6,
+      509.6
+     ],
+     [
+      495.6,
+      514.5
+     ],
+     [
+      495.6,
+      515.2
+     ],
+     [
+      495.6,
+      522.9
+     ],
+     [
+      497,
+      501.2
+     ],
+     [
+      497,
+      508.9
+     ],
+     [
+      497,
+      511.7
+     ],
+     [
+      499.1,
+      514.5
+     ],
+     [
+      501.9,
+      505.4
+     ],
+     [
+      502.6,
+      499.8
+     ]
+    ]
+   },
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/7/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/7/satz"
+    },
+    "q": [
+     "Primicias"
+    ],
+    "f": null,
+    "p": [
+     [
+      490,
+      514.5
+     ],
+     [
+      490,
+      515.2
+     ],
+     [
+      490.7,
+      505.4
+     ],
+     [
+      490.7,
+      506.1
+     ],
+     [
+      492.1,
+      502.6
+     ],
+     [
+      492.1,
+      503.3
+     ],
+     [
+      492.1,
+      505.4
+     ],
+     [
+      492.1,
+      506.1
+     ],
+     [
+      493.5,
+      499.8
+     ],
+     [
+      494.2,
+      503.3
+     ],
+     [
+      494.2,
+      511
+     ],
+     [
+      494.9,
+      522.9
+     ],
+     [
+      495.6,
+      509.6
+     ],
+     [
+      495.6,
+      514.5
+     ],
+     [
+      495.6,
+      515.2
+     ],
+     [
+      495.6,
+      522.9
+     ],
+     [
+      497,
+      501.2
+     ],
+     [
+      497,
+      508.9
+     ],
+     [
+      497,
+      511.7
+     ],
+     [
+      499.1,
+      514.5
+     ],
+     [
+      501.9,
+      505.4
+     ],
+     [
+      502.6,
+      499.8
+     ]
+    ]
+   }
+  ],
+  "tote": [
+   {
+    "k": "Zivilisten",
+    "t": {
+     "$": "/text/eckdaten/zivil/text"
+    },
+    "h": ""
+   },
+   {
+    "k": "Soldaten und Kämpfer",
+    "t": {
+     "$": "/text/eckdaten/soldaten/text"
+    },
+    "h": ""
+   },
+   {
+    "k": "Nicht zuzuordnen",
+    "t": {
+     "$": "/text/eckdaten/unklar/text"
+    },
+    "h": ""
+   }
+  ],
+  "totq": [
+   "UCDP"
+  ],
+  "zeitraum": "Januar 2021 bis November 2026, ganzes Land",
+  "anm": {
+   "$": "/text/eckdaten/anmerkung"
+  },
+  "totst": {
+   "$": "/text/eckdaten/stand"
+  },
+  "narr": [
+   {
+    "n": {
+     "$": "/text/verlauf/gruppen/1/name"
+    },
+    "t": {
+     "$": "/text/narrative/1/konflikt/text"
+    },
+    "q": [
+     "InSight Crime",
+     "Primicias",
+     "Reuters"
+    ]
+   }
+  ],
+  "n": [
+   [
+    "Guayaquil",
+    495.2,
+    514.6
+   ],
+   [
+    "Esmeraldas",
+    496.4,
+    491.1
+   ],
+   [
+    "Manta",
+    490.5,
+    505.4
+   ],
+   [
+    "Machala",
+    495.1,
+    522.6
+   ]
+  ],
+  "vl": {
+   "$": "/text/vl"
+  }
+ },
+ "suche": {
+  "g": [
+   "Banden",
+   "Regierung und Armee"
+  ],
+  "w": "Anführern Anklage Anordnung Ansicht Baden-Württemberg Bande Bandenanführer Bandenanführers Bandenchef Begründung Besatzungsmitgliedern Bürgerrechte Choneros Containern Council Crime Daniel Drogenhandel Drogenschmuggler Durchsuchungen Ecuador Europol Fachportalen Fernsehsendung Fernsehstudio Fischer Fischerboote Fischern Flüchtlingswerk Form Galápagos-Inseln Gefängnisse Gerichte Grundschulzeit Guayaquil Hilfsbedürftigen Hinweise InSight Jungen Juristen Kokain Korruption Landeskriminalamt Manta Menschenrechtsorganisationen Misstrauen Mord Noboa Noboas Norwegian Nueva Ombudsstelle Peru Prosperina Rechtsgrundlage Refugee Richterbeschluss Schlag Schutzgeld Sonderrechte Splittergruppen Staatsanwaltschaft Stadtbezirk Stadtviertel Strategie Stuttgarter Suchende Transport Tötungszahlen US-Medien US-Militär Unklar Verfassungsgericht Verschwundene Verstöße Vierteln Wahrheit Washington Werden Zellen Zollfahnder"
+ }
+}

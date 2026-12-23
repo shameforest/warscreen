@@ -1,0 +1,1045 @@
+{
+ "id": "cht",
+ "text": {
+  "id": "cht",
+  "name": "Bangladesch, Chittagong Hill Tracts",
+  "land": "Bangladesch",
+  "region": "Zentral- und Südasien",
+  "lat": 22.8,
+  "lon": 92.3,
+  "alltag_land": "Bangladesch",
+  "art": "herrschaft",
+  "art2": "krieg",
+  "kurz": "Im Bergland von Bangladesch ist ein Friedensvertrag von 1997 bis heute nicht erfüllt. Bergvölker verlieren Land, und neue Kämpfe treffen auch Unbeteiligte.",
+  "beginn_jahr": 1997,
+  "dauer_worte": "Seit fast drei Jahrzehnten wartet der Friedensvertrag auf seine Erfüllung, der Streit ist noch älter",
+  "reichweite": "region",
+  "verlauf": {
+   "wo": "Bangladesch liegt in Südasien neben Indien. Das Bergland liegt ganz im Südosten.",
+   "worum": "Die Völker in den Bergen streiten mit dem Staat um Land und Selbstbestimmung.",
+   "menschen": "Familien verlieren Land. Manche fürchten, für Taten einer bewaffneten Gruppe bestraft zu werden.",
+   "bleibt": "Ein Friedensvertrag ist nur zum Teil erfüllt. Die Stelle, die Landstreit lösen soll, arbeitet kaum.",
+   "gruppen": [
+    {
+     "k": "berg",
+     "typ": "menschen",
+     "name": "Bergvölker",
+     "wer": "Mehrere kleine Völker, zum Beispiel die Mro und die Bawm",
+     "will": "Manche Bawm wollen, dass Unschuldige in Ruhe gelassen werden.",
+     "q": [
+      2,
+      4,
+      7
+     ],
+     "helfer": [
+      {
+       "wer": "Menschenrechtsgruppen",
+       "womit": "Human Rights Watch und Amnesty machen Festnahmen und Gewalt bekannt.",
+       "grund": null,
+       "eigen": null,
+       "q": [
+        9,
+        10
+       ],
+       "kurz": "Menschenrechtler",
+       "ab": 2024
+      }
+     ],
+     "anders": {
+      "text": "Deutschland beobachtet die Lage der Bawm. Die Bundesregierung sagt aber: Eigene Projekte für sie gibt es nicht.",
+      "q": [
+       9
+      ]
+     }
+    },
+    {
+     "k": "siedler",
+     "typ": "menschen",
+     "name": "Zugezogene Familien",
+     "wer": "Bengalische Familien aus dem Flachland. Der Staat siedelte sie an, viele sind arm.",
+     "will": "Ein Sprecher sagt, sie seien besonders benachteiligt.",
+     "q": [
+      2,
+      6
+     ],
+     "helfer": [
+      {
+       "wer": "Staat Bangladesch",
+       "womit": "Er siedelte sie ab 1979 im Bergland an.",
+       "grund": null,
+       "eigen": null,
+       "q": [
+        2
+       ],
+       "kurz": null,
+       "ab": 1979
+      }
+     ],
+     "anders": {
+      "text": "Forscher sagen: Der Staat brachte die Familien mitten in den Streit um Land. Viele leben heute schlechter als andere dort.",
+      "q": [
+       2
+      ]
+     }
+    },
+    {
+     "k": "staat",
+     "typ": "regierung",
+     "name": "Staat Bangladesch",
+     "wer": "Die Regierung, die Armee und andere Sicherheitskräfte",
+     "will": "Der Innenminister will ein neues Gesetz für das Bergland.",
+     "q": [
+      3,
+      4
+     ],
+     "helfer": [],
+     "anders": null
+    },
+    {
+     "k": "kaempfer",
+     "typ": "bewaffnete",
+     "name": "Bewaffnete Gruppe",
+     "wer": "Sie heißt Kuki-Chin National Front, kurz KNF.",
+     "will": "Sie will, dass gefangene Bawm freikommen.",
+     "q": [
+      5,
+      8
+     ],
+     "helfer": [
+      {
+       "wer": "Zwei andere Länder (Vorwurf)",
+       "womit": "Der Innenminister sagt: Sie helfen mit Waffen und Ausbildung. Beweise und Namen nennt er nicht.",
+       "grund": null,
+       "eigen": null,
+       "q": [
+        7
+       ],
+       "kurz": null
+      }
+     ],
+     "anders": null
+    }
+   ],
+   "stationen": [
+    {
+     "jahr": "1947",
+     "satz": "Bangladesch gibt es noch nicht. Im Bergland leben fast nur Angehörige der Bergvölker.",
+     "warum": null,
+     "q": [
+      2
+     ],
+     "lage": [],
+     "nr": "n0",
+     "text": "Im Bergland im Südosten des heutigen Bangladesch leben 1947 fast nur Angehörige der Bergvölker [2]."
+    },
+    {
+     "jahr": "1979",
+     "satz": "Der Staat siedelt Familien aus dem Flachland an. Nun wollen oft zwei Seiten dasselbe Land.",
+     "warum": null,
+     "q": [
+      1,
+      2
+     ],
+     "lage": [
+      [
+       "berg",
+       "streit",
+       "siedler"
+      ]
+     ],
+     "nr": "0",
+     "text": "Ab 1979 siedelt der Staat bengalische Familien aus dem Flachland an, viele davon selbst arm. Seither beanspruchen oft zwei Seiten dasselbe Land [1][2]."
+    },
+    {
+     "jahr": "1989",
+     "satz": "Distrikträte entstehen. Neu gewählt wurden sie seither nicht, der Staat ernennt die Mitglieder.",
+     "warum": null,
+     "q": [
+      6
+     ],
+     "lage": [
+      [
+       "staat",
+       "streit",
+       "berg"
+      ]
+     ],
+     "nr": "n1",
+     "text": "Während die Bergvölker bewaffnet kämpfen, entstehen 1989 Distrikträte. Neu gewählt werden sie seither nicht, der Staat ernennt die Mitglieder [1][6]."
+    },
+    {
+     "jahr": "1997",
+     "satz": "Nach langem Kampf schließen Staat und Bergvölker einen Friedensvertrag.",
+     "warum": "Er soll Selbstverwaltung bringen und den Streit um Land lösen.",
+     "q": [
+      1
+     ],
+     "lage": [
+      [
+       "staat",
+       "gespräch",
+       "berg"
+      ]
+     ],
+     "nr": "1",
+     "beginn": {
+      "$": "/text/eckdaten/beginn/hinweis"
+     },
+     "text": "Nach mehr als zwei Jahrzehnten Kampf schließen Regierung und Bergvölker 1997 einen Friedensvertrag. Er soll Selbstverwaltung bringen und den Streit um Land lösen, wird aber nur teilweise umgesetzt [1]."
+    },
+    {
+     "jahr": "2024",
+     "satz": "Der Staat nimmt viele Menschen aus einem Bergvolk fest. Familien fliehen.",
+     "warum": "Vorher gab es Angriffe auf Banken.",
+     "q": [
+      7
+     ],
+     "lage": [
+      [
+       "staat",
+       "druck",
+       "berg"
+      ]
+     ],
+     "nr": "2",
+     "text": "Der Konflikt lebt wieder auf: Nach Angriffen auf Banken nimmt der Staat 2024 viele Menschen aus einem Bergvolk fest. Familien fliehen [7]."
+    },
+    {
+     "jahr": "2026",
+     "satz": "Eine bewaffnete Gruppe greift Sicherheitskräfte an und nimmt Geiseln.",
+     "warum": "Sie will, dass Gefangene aus einem Bergvolk freikommen.",
+     "q": [
+      4,
+      5
+     ],
+     "lage": [
+      [
+       "kaempfer",
+       "kampf",
+       "staat"
+      ]
+     ],
+     "nr": "3",
+     "text": "2026 greift eine bewaffnete Gruppe Sicherheitskräfte an und nimmt Geiseln. Sie will erreichen, dass Gefangene aus einem Bergvolk freikommen [4][5]."
+    },
+    {
+     "jahr": "2026",
+     "satz": "Der Innenminister stellt den Friedensvertrag infrage. Er plant ein neues Gesetz.",
+     "warum": "Er sagt, der Vertrag sei von der Verfassung nicht gedeckt.",
+     "q": [
+      3
+     ],
+     "lage": [
+      [
+       "staat",
+       "streit",
+       "berg"
+      ],
+      [
+       "kaempfer",
+       "kampf",
+       "staat"
+      ]
+     ],
+     "nr": "4",
+     "text": "Nun steht der Vertrag selbst infrage. Der Innenminister sagt, er sei von der Verfassung nicht gedeckt, und plant ein neues Gesetz [3]."
+    }
+   ]
+  },
+  "entstehung": "Die Chittagong Hill Tracts sind das Bergland im Südosten Bangladeschs. 1947 lebten dort fast nur Angehörige der Bergvölker [2]. Ab 1979 siedelte der Staat bengalische Familien aus dem Flachland an, viele davon selbst arm [2]. Seither beanspruchen oft zwei Seiten dasselbe Land [1]. Nach mehr als zwei Jahrzehnten bewaffneten Kampfes schlossen die Regierung und die PCJSS, eine Partei der Bergvölker, am 2. Dezember 1997 einen Friedensvertrag [1]. Er regelt Selbstverwaltung, eine Kommission für Landstreit und den Umgang mit Militärlagern [1]. Umgesetzt ist er nur teilweise. Die Landkommission arbeitet kaum wirksam [1]. Die Distrikträte wurden seit ihrer Gründung 1989 nicht neu gewählt, ihre Mitglieder werden ernannt [6].",
+  "stand": "Am 22. Dezember 2026 verlangte der Rat der Mro, eines Bergvolks in Bandarban, eine unabhängige Untersuchung. Sicherheitskräfte hatten am 15. Dezember einen Mann erschossen. Das Militär nennt ihn einen Kämpfer der Kuki-Chin National Front (KNF), der Rat einen Bauern auf dem Heimweg von der Jagd [4]. Die KNF ist eine bewaffnete Gruppe. Am 3. Dezember griff sie Sicherheitskräfte an, tötete mehrere und entführte einen Grenzschützer und zwei Fahrer [4][5]. Sie fordert dafür die Freilassung inhaftierter Bawm, eines kleinen, mehrheitlich christlichen Bergvolks [5][8]. Drei Gebiete sind seit dem 19. Dezember für Auswärtige gesperrt [5]. Der Innenminister erklärte am 10. Dezember, der Friedensvertrag sei von der Verfassung nicht gedeckt und nur eine politische Absprache [3].",
+  "stand_datum": "2026-12-22",
+  "ausblick": "Die Regierung will die Regeln für das Bergland, die aus dem Jahr 1900 stammen, durch ein neues Gesetz ersetzen. Den Bewohnern verspricht sie alle Bürgerrechte [3]. Offen ist, ob die Bergvölker am Gesetz mitwirken dürfen. Besserung hieße: Die Geiseln kommen frei, die inhaftierten Bawm erhalten ein Verfahren oder die Freiheit, die Landkommission entscheidet den ersten Fall. Schlechter würde es, wenn wie 2024 wieder viele Bawm festgenommen werden. Die Armee versichert, keine Gemeinschaft hafte für die Taten einer bewaffneten Gruppe [7].",
+  "umstritten": "Die frühere Regierung hielt 65 von 72 Punkten des Vertrags für erfüllt. Die Partei der Bergvölker, die ihn unterschrieb, zählt 25 [11]. Bengalische Verbände wollen Quoten für Bergvölker abschaffen, einer ihrer Sprecher hält die Bengalen für besonders benachteiligt [6]. Wo die Geiseln sind, ist unklar. Sicherheitskreise sagen, sie seien im Ausland [5].",
+  "blickwinkel": [
+   {
+    "wer": "Bawm in Bandarban",
+    "sicht": "Sie fürchten, für die KNF mitbestraft zu werden. Nach Banküberfällen im Jahr 2024 gab es viele Festnahmen, Familien flohen. Auch Hetze im Netz macht ihnen Angst. Ein Jugendverband verlangt, Unschuldige in Ruhe zu lassen.",
+    "q": [
+     7
+    ]
+   },
+   {
+    "wer": "Milinda Marma, indigener Autor",
+    "sicht": "Er widerspricht der früheren Regierung, die den Vertrag fast erfüllt sah. Nach Zählung der PCJSS sei nur gut ein Drittel der Punkte umgesetzt. Die Räte hätten kaum Befugnisse über Land, Polizei und Wald bekommen.",
+    "q": [
+     11
+    ]
+   },
+   {
+    "wer": "Bangladeschs Innenminister",
+    "sicht": "Der Vertrag von 1997 sei nur eine Absprache zwischen einem Parlamentsausschuss und einer Gruppe gewesen. Das Bergland brauche ein zeitgemäßes Gesetz. Verhandlungen über Geiseln dürften sich nicht endlos hinziehen.",
+    "q": [
+     3
+    ]
+   },
+   {
+    "wer": "Kuki-Chin National Front (KNF)",
+    "sicht": "Sie wirft Sicherheitskräften vor, Bawm-Zivilisten zu bedrohen, und setzte deshalb die Gespräche aus. Verhandeln will sie nur, wenn das Internationale Komitee vom Roten Kreuz vermittelt.",
+    "q": [
+     8
+    ]
+   }
+  ],
+  "groesse": [
+   {
+    "worte": "Vor rund drei Generationen gehörten fast alle Menschen im Bergland zu den Bergvölkern, heute ist es noch etwa jeder zweite.",
+    "beleg": {
+     "zahl": "98 Prozent im Jahr 1947, rund 49 Prozent im Jahr 2022",
+     "bezug": "Der Anteil der Bengalen stieg von unter 2 auf etwa 51 Prozent; 100 minus 51 ergibt 49",
+     "stand": "2022-12-31",
+     "q": [
+      2
+     ]
+    }
+   },
+   {
+    "worte": "Zehntausende Anträge auf Rückgabe von Land liegen vor, entschieden ist nach Angaben eines indigenen Autors kein einziger.",
+    "beleg": {
+     "zahl": "rund 26.000 Anträge, 0 Entscheidungen",
+     "bezug": "Anträge bei der staatlichen Landkommission für das Bergland",
+     "stand": "2025-07-30",
+     "q": [
+      11
+     ]
+    }
+   }
+  ],
+  "warum": {
+   "text": "Von außen darf hier kaum jemand frei recherchieren. Ausländische Besucher müssen sich beim Ministerium anmelden, Menschenrechtler bekommen einen staatlich geprüften Begleiter. Betroffene können so kaum offen sprechen, schrieb Human Rights Watch Anfang 2025 [10]. Bangladeschs Regierung erkennt die Bergvölker nicht als Indigene an [9]. Hinzu kommt: Wer in Deutschland auf diese Gegend schaut, sieht die Lager der Rohingya im Nachbardistrikt. Zum Bergland fanden sich auf Deutsch vor allem ein Amnesty-Aufruf und eine Meldung aus dem Bundestag.",
+   "gruende": [
+    "zugang",
+    "ueberlagerung",
+    "benennung"
+   ],
+   "art": "einschätzung"
+  },
+  "deutschland": {
+   "text": "Deutschland empfahl Bangladesch, die Rechte indigener Völker anzuerkennen. Die Regierung nahm das nur zur Kenntnis. Eigene Projekte mit den Bawm hat das Auswärtige Amt nicht, es unterstützt in der Region die Lager der Rohingya [9]."
+  },
+  "deutsch_lesen": [
+   {
+    "medium": "Amnesty International Deutschland",
+    "titel": "Bangladesch: Indigene weiterhin willkürlich in Haft",
+    "datum": "2025-12-12",
+    "url": "https://www.amnesty.de/mitmachen/urgent-action/bangladesch-indigene-weiterhin-willkuerlich-haft-2025-12-15"
+   },
+   {
+    "medium": "Deutscher Bundestag, Kurzmeldungen",
+    "titel": "Lage indigener Bawm in Bangladesch (hib 422/2026)",
+    "datum": "2026-05-20",
+    "url": "https://www.bundestag.de/presse/hib/kurzmeldungen-1179234"
+   }
+  ],
+  "echo": {
+   "bundestag": {
+    "n": 17,
+    "titel": "„Bangladesch“"
+   },
+   "wiki": {
+    "n": 185,
+    "titel": "Chittagong Hill Tracts"
+   }
+  },
+  "quellen": [
+   {
+    "n": 1,
+    "titel": "Indigenous Land Rights and Democratic Inclusion in Bangladesh",
+    "hrsg": "International IDEA",
+    "datum": "2026-09",
+    "url": "https://www.idea.int/sites/default/files/2026-10/indigenous-land-rights-bangladesh.pdf",
+    "typ": "forschung",
+    "kontext": "Kurzstudie einer zwischenstaatlichen Organisation für Demokratie, wertet Gesetze und Studien aus"
+   },
+   {
+    "n": 2,
+    "titel": "The Position of Bengali Settlers in Development Dynamics: The Case of the Chittagong Hill Tracts, Bangladesh",
+    "hrsg": "Asia Social Issues (Md Anwar Hossain, Universität Chittagong)",
+    "datum": "2025-10-22",
+    "url": "https://so06.tci-thaijo.org/index.php/asi/article/download/285525/191504",
+    "typ": "forschung",
+    "kontext": "Fachaufsatz aus Bangladesch, nutzt Volkszählungen und ältere Forschung"
+   },
+   {
+    "n": 3,
+    "titel": "CHT peace accord was not valid, home minister says urging kidnappers to return abductees unharmed",
+    "hrsg": "bdnews24",
+    "datum": "2026-12-10",
+    "url": "https://bdnews24.com/bangladesh/3xu6o0rvna",
+    "typ": "medien",
+    "kontext": "Nachrichtenportal aus Dhaka, gibt die Aussagen des Ministers wieder"
+   },
+   {
+    "n": 4,
+    "titel": "KNF's actions must not define Mro community, leaders urge",
+    "hrsg": "The Business Standard",
+    "datum": "2026-12-22",
+    "url": "https://tbsnews.net/bangladesh/knfs-actions-must-not-define-mro-community-leaders-urge-1640071",
+    "typ": "medien",
+    "kontext": "Wirtschaftszeitung aus Dhaka, gibt vor allem die Erklärung des Mro-Rates wieder"
+   },
+   {
+    "n": 5,
+    "titel": "Travel ban imposed on Ruma, Rowangchhari and Thanchi in Bandarban amid security concerns",
+    "hrsg": "The Business Standard",
+    "datum": "2026-12-19",
+    "url": "https://tbsnews.net/bangladesh/travel-ban-imposed-ruma-rowangchhari-and-thanchi-bandarban-amid-security-concerns-1637266",
+    "typ": "medien",
+    "kontext": "Wirtschaftszeitung aus Dhaka, beruht auf der amtlichen Bekanntmachung"
+   },
+   {
+    "n": 6,
+    "titel": "CHT Peace Accord implementation faces fresh complications",
+    "hrsg": "Prothom Alo",
+    "datum": "2025-12-02",
+    "url": "https://en.prothomalo.com/amp/story/bangladesh/8fuc6p08lp",
+    "typ": "medien",
+    "kontext": "Tageszeitung aus Dhaka, zieht Bilanz mit Stimmen aus Räten und Kommissionen"
+   },
+   {
+    "n": 7,
+    "titel": "Bawm residents fear another sweeping crackdown despite return to normal life in Bandarban",
+    "hrsg": "bdnews24",
+    "datum": "2026-12-10",
+    "url": "https://bdnews24.com/bangladesh/v252wtqafu",
+    "typ": "betroffene",
+    "kontext": "Reportage mit Gesprächen in Bawm-Dörfern, auch das Militär kommt zu Wort"
+   },
+   {
+    "n": 8,
+    "titel": "In letter to home minister, KNF suspends talks on hostage release over threats to Bawm community",
+    "hrsg": "United News of Bangladesh",
+    "datum": "2026-12-12",
+    "url": "https://unb.com.bd/category/Bangladesh/in-letter-to-home-minister-knf-suspends-talks-on-hostage-release-over-threats-to-bawm-community/202652",
+    "typ": "medien",
+    "kontext": "Nachrichtenagentur, fasst einen Brief der bewaffneten Gruppe zusammen; Vorwürfe ungeprüft"
+   },
+   {
+    "n": 9,
+    "titel": "Lage indigener Bawm in Bangladesch (hib 422/2026)",
+    "hrsg": "Deutscher Bundestag",
+    "datum": "2026-05-20",
+    "url": "https://www.bundestag.de/presse/hib/kurzmeldungen-1179234",
+    "typ": "staat",
+    "kontext": "Kurzbericht aus dem Ausschuss, gibt die Unterrichtung durch das Auswärtige Amt wieder"
+   },
+   {
+    "n": 10,
+    "titel": "When will the revolution reach Bangladesh’s hills?",
+    "hrsg": "The Daily Star (Julia Bleckner, Human Rights Watch)",
+    "datum": "2025-01-23",
+    "url": "https://www.thedailystar.net/node/3806476",
+    "typ": "ngo",
+    "kontext": "Meinungsbeitrag einer Menschenrechtlerin, beschreibt die Regeln unter der Übergangsregierung"
+   },
+   {
+    "n": 11,
+    "titel": "Let's not stall the implementation of the CHT Accord any longer",
+    "hrsg": "The Daily Star (Milinda Marma)",
+    "datum": "2025-07-30",
+    "url": "https://www.thedailystar.net/opinion/views/news/lets-not-stall-the-implementation-cht-accord-any-longer-3950631",
+    "typ": "betroffene",
+    "kontext": "Meinungsbeitrag eines indigenen Autors, nennt Zahlen der Regierung und der PCJSS"
+   }
+  ],
+  "opfer": null,
+  "narrative": [
+   {
+    "k": "kaempfer",
+    "konflikt": {
+     "text": "Die Gruppe sagt, sie rede nur weiter, wenn das Rote Kreuz vermittelt.",
+     "q": [
+      5,
+      8
+     ]
+    },
+    "ziele": {
+     "text": {
+      "$": "/text/verlauf/gruppen/3/will"
+     },
+     "q": [
+      5,
+      8
+     ]
+    },
+    "gegner": {
+     "text": "Sie sagt, Soldaten bedrohten unschuldige Bawm.",
+     "q": [
+      5,
+      8
+     ]
+    },
+    "unterstuetzer": []
+   },
+   {
+    "k": "staat",
+    "konflikt": {
+     "text": "Der Innenminister sagt, der Friedensvertrag sei nur eine Absprache gewesen.",
+     "q": [
+      3,
+      7
+     ]
+    },
+    "ziele": {
+     "text": "Er sagt, Bangladesch sei ein einziger Staat. Das Bergland brauche ein neues Gesetz.",
+     "q": [
+      3,
+      7
+     ]
+    },
+    "gegner": {
+     "text": "Er sagt, die Kämpfer bekämen Waffen aus zwei anderen Ländern.",
+     "q": [
+      3,
+      7
+     ]
+    },
+    "unterstuetzer": []
+   }
+  ],
+  "befunde": [
+   {
+    "zu": "Bergvölker",
+    "text": "Das Militär sagt: Der Tote war ein Kämpfer. Das ist noch offen. Dass viele Bawm ohne Prozess in Haft sitzen, ist belegt.",
+    "q": [
+     4,
+     9
+    ]
+   },
+   {
+    "zu": "Zugezogene Familien",
+    "text": "Viele zugezogene Familien sind arm. Auch Bergvölker verlieren Land und kommen schlechter an Schulen.",
+    "q": [
+     2,
+     9
+    ]
+   },
+   {
+    "zu": "Staat Bangladesch",
+    "text": "Er nannte weder die Länder noch Beweise. Den Vertrag gibt es, umgesetzt wurde er nur zum Teil.",
+    "q": [
+     7,
+     1
+    ]
+   },
+   {
+    "zu": "Bewaffnete Gruppe",
+    "text": "Bawm sitzen ohne Prozess in Haft. Die Gruppe tötete mehrere Sicherheitskräfte und entführte drei Menschen. Viele Bawm fürchten nun, mitbestraft zu werden.",
+    "q": [
+     9,
+     7
+    ]
+   }
+  ],
+  "stimmen": [
+   {
+    "wer": "Bergvölker",
+    "text": "Der Rat der Mro sagt: Soldaten erschossen einen Bauern. Viele Bawm fürchten, für die Kämpfer mitbestraft zu werden.",
+    "q": [
+     4,
+     7
+    ]
+   },
+   {
+    "wer": "Bergvölker",
+    "text": "Ein Autor aus den Bergvölkern sagt: Vom Friedensvertrag ist nur wenig erfüllt. Die Räte haben kaum Macht.",
+    "q": [
+     11
+    ]
+   },
+   {
+    "wer": "Zugezogene Familien",
+    "text": "Ein Sprecher sagt: Am schlechtesten geht es heute den Bengalen im Bergland.",
+    "q": [
+     6
+    ]
+   },
+   {
+    "wer": "Zugezogene Familien",
+    "text": "Er will Stellen nur nach Leistung vergeben. Feste Plätze für Bergvölker lehnt er ab.",
+    "q": [
+     6
+    ]
+   }
+  ],
+  "eckdaten": {
+   "beginn": {
+    "text": "1997",
+    "hinweis": "Friedensvertrag, der bis heute nicht ganz umgesetzt ist",
+    "q": [
+     1
+    ]
+   },
+   "rechte": [
+    {
+     "text": "Viele Angehörige des Bergvolks der Bawm sitzen ohne Prozess in Haft. Die Gruppe KNF tötete Sicherheitskräfte und verschleppte drei Menschen.",
+     "q": [
+      9,
+      4,
+      5
+     ]
+    }
+   ],
+   "zivil": {
+    "text": "6",
+    "von": 6,
+    "bis": null,
+    "hinweis": "",
+    "q": [
+     "U"
+    ]
+   },
+   "soldaten": {
+    "text": "11",
+    "von": 11,
+    "bis": null,
+    "hinweis": "",
+    "q": [
+     "U"
+    ]
+   },
+   "gezaehlt": {
+    "ab": "Dezember 1997",
+    "bis": "November 2026",
+    "gebiet": "die drei Bezirke der Hügelgebiete",
+    "gesamt": [
+     20,
+     21
+    ]
+   },
+   "anmerkung": "",
+   "quellen": {
+    "U": {
+     "hrsg": "UCDP, Universität Uppsala",
+     "titel": "Georeferenced Event Dataset 26.1 und Monatsdaten bis November 2026 (CC BY 4.0), eigene Auswertung",
+     "datum": "2026-11",
+     "url": "https://ucdp.uu.se/downloads/",
+     "kontext": "Forschungsprogramm in Schweden, das seit Jahrzehnten Kriegstote zählt."
+    }
+   },
+   "stand": "2026-12-23"
+  },
+  "zuletzt": [
+   {
+    "d": "2026-12-03",
+    "ort": [
+     "Bandarban",
+     1436.3,
+     335.4
+    ],
+    "q": [
+     {
+      "h": "The Business Standard",
+      "d": "2026-12-22",
+      "k": "Wirtschaftszeitung aus Dhaka, gibt vor allem die Erklärung des Mro-Rates wieder",
+      "u": "https://tbsnews.net/bangladesh/knfs-actions-must-not-define-mro-community-leaders-urge-1640071"
+     },
+     {
+      "h": "United News of Bangladesh",
+      "d": "2026-12-12",
+      "k": "Nachrichtenagentur, fasst einen Brief der bewaffneten Gruppe zusammen; Vorwürfe ungeprüft",
+      "u": "https://unb.com.bd/category/Bangladesh/in-letter-to-home-minister-knf-suspends-talks-on-hostage-release-over-threats-to-bawm-community/202652"
+     }
+    ],
+    "st": 5,
+    "satz": "Eine bewaffnete Gruppe greift Sicherheitskräfte an, tötet vier und nimmt drei Geiseln.",
+    "mehr": "Die Gruppe heißt KNF. Sie verlangt, dass inhaftierte Bawm freikommen, ein kleines, meist christliches Bergvolk.",
+    "offen": "Wann die Geiseln freikommen. Die KNF hat die Gespräche am 12. Dezember ausgesetzt."
+   },
+   {
+    "d": "2026-12-10",
+    "ort": [
+     "Dhaka",
+     1423.1,
+     322.8
+    ],
+    "q": [
+     {
+      "h": "bdnews24",
+      "d": "2026-12-10",
+      "k": "Nachrichtenportal aus Dhaka, gibt die Aussagen des Ministers wieder",
+      "u": "https://bdnews24.com/bangladesh/3xu6o0rvna"
+     }
+    ],
+    "st": 6,
+    "satz": "Der Innenminister stellt den Friedensvertrag von 1997 infrage. Er plant ein neues Gesetz.",
+    "mehr": "Der Vertrag sei rechtlich nicht gültig, sondern nur eine politische Verständigung.",
+    "offen": "Was in dem neuen Gesetz steht und was es für die Rechte der Bergvölker bedeutet."
+   }
+  ],
+  "alt": "Chittagong Hill Tracts",
+  "vl": "Bangladesch",
+  "vo": "Chittagong Hill Tracts"
+ },
+ "karte": {
+  "id": "cht",
+  "name": {
+   "$": "/text/name"
+  },
+  "land": {
+   "$": "/text/land"
+  },
+  "region": {
+   "$": "/text/region"
+  },
+  "art": {
+   "$": "/text/art"
+  },
+  "art2": {
+   "$": "/text/art2"
+  },
+  "kurz": {
+   "$": "/text/kurz"
+  },
+  "stand_datum": {
+   "$": "/text/stand_datum"
+  },
+  "beginn_jahr": {
+   "$": "/text/beginn_jahr"
+  },
+  "x": 1434.7,
+  "y": 330,
+  "bekannt": false,
+  "krise": "politik",
+  "unter": "Streit um Land und Macht",
+  "karte": {
+   "wer": "Bergvölker VS Staat Bangladesch",
+   "seit": {
+    "$": "/text/eckdaten/beginn/text"
+   },
+   "warum": "Ab 1979 siedelte der Staat bengalische Familien im Bergland an. Seither beanspruchen oft zwei Seiten dasselbe Land. Der Friedensvertrag von 1997 versprach Selbstverwaltung, ist aber nur zum Teil umgesetzt.",
+   "tote": "Belegt: 6 Zivilisten, 11 Kämpfer.",
+   "folgen": "Rund 26.000 Anträge auf Rückgabe von Land, keiner ist entschieden."
+  },
+  "folgen": [],
+  "neu": "2026-12-22",
+  "sb": 11,
+  "nz": {
+   "d": "2026-12-10",
+   "k": "Minister zweifelt Vertrag an",
+   "o": {
+    "$": "/text/name"
+   }
+  },
+  "alt": {
+   "$": "/text/alt"
+  },
+  "vl": {
+   "$": "/text/vl"
+  },
+  "vo": {
+   "$": "/text/vo"
+  }
+ },
+ "teilen": {
+  "id": "cht",
+  "name": {
+   "$": "/text/name"
+  },
+  "land": {
+   "$": "/text/land"
+  },
+  "stand": {
+   "$": "/text/stand_datum"
+  },
+  "x": 1434.7,
+  "y": 330,
+  "seit": {
+   "$": "/text/eckdaten/beginn/text"
+  },
+  "wer": {
+   "$": "/karte/karte/wer"
+  },
+  "warum": {
+   "$": "/karte/karte/warum"
+  },
+  "worum": {
+   "$": "/text/verlauf/worum"
+  },
+  "q": [
+   "Asia Social Issues",
+   "International IDEA",
+   "Prothom Alo"
+  ],
+  "st": [
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/0/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/0/satz"
+    },
+    "q": [
+     "Asia Social Issues"
+    ],
+    "f": null,
+    "p": []
+   },
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/1/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/1/satz"
+    },
+    "q": [
+     "International IDEA",
+     "Asia Social Issues"
+    ],
+    "f": null,
+    "p": []
+   },
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/2/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/2/satz"
+    },
+    "q": [
+     "Prothom Alo"
+    ],
+    "f": null,
+    "p": [
+     [
+      1432.2,
+      327.6
+     ],
+     [
+      1432.2,
+      329.7
+     ],
+     [
+      1432.9,
+      326.9
+     ],
+     [
+      1432.9,
+      329
+     ],
+     [
+      1433.6,
+      327.6
+     ],
+     [
+      1433.6,
+      329
+     ],
+     [
+      1434.3,
+      331.1
+     ],
+     [
+      1437.1,
+      337.4
+     ]
+    ]
+   },
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/3/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/3/satz"
+    },
+    "q": [
+     "International IDEA"
+    ],
+    "f": null,
+    "p": [
+     [
+      1432.2,
+      327.6
+     ],
+     [
+      1435,
+      334.6
+     ],
+     [
+      1435.7,
+      334.6
+     ]
+    ]
+   },
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/4/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/4/satz"
+    },
+    "q": [
+     "bdnews24"
+    ],
+    "f": null,
+    "p": [
+     [
+      1436.4,
+      341.6
+     ]
+    ]
+   },
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/5/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/5/satz"
+    },
+    "q": [
+     "The Business Standard"
+    ],
+    "f": null,
+    "p": [
+     [
+      1427.3,
+      324.8
+     ],
+     [
+      1431.5,
+      326.2
+     ],
+     [
+      1431.5,
+      329
+     ],
+     [
+      1433.6,
+      326.9
+     ],
+     [
+      1437.1,
+      339.5
+     ]
+    ]
+   },
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/6/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/6/satz"
+    },
+    "q": [
+     "bdnews24"
+    ],
+    "f": {
+     "d": "cht/6/0",
+     "cap": "Bangladesch, 27. Juli 2026: Soldat der Armee bei einer Übung.",
+     "von": "U.S. Army photo by Sgt. Arianna Cox",
+     "liz": "gemeinfrei",
+     "a": 0
+    },
+    "p": [
+     [
+      1427.3,
+      324.8
+     ],
+     [
+      1431.5,
+      326.2
+     ],
+     [
+      1431.5,
+      329
+     ],
+     [
+      1433.6,
+      326.9
+     ],
+     [
+      1437.1,
+      339.5
+     ]
+    ]
+   }
+  ],
+  "tote": [
+   {
+    "k": "Zivilisten",
+    "t": {
+     "$": "/text/eckdaten/zivil/text"
+    },
+    "h": ""
+   },
+   {
+    "k": "Soldaten und Kämpfer",
+    "t": {
+     "$": "/text/eckdaten/soldaten/text"
+    },
+    "h": ""
+   }
+  ],
+  "totq": [
+   "UCDP"
+  ],
+  "zeitraum": "Dezember 1997 bis November 2026, die drei Bezirke der Hügelgebiete",
+  "anm": "",
+  "totst": {
+   "$": "/text/eckdaten/stand"
+  },
+  "narr": [
+   {
+    "n": {
+     "$": "/text/verlauf/gruppen/3/name"
+    },
+    "t": {
+     "$": "/text/narrative/0/konflikt/text"
+    },
+    "q": [
+     "The Business Standard",
+     "United News of Bangladesh"
+    ]
+   },
+   {
+    "n": {
+     "$": "/text/verlauf/gruppen/1/helfer/0/wer"
+    },
+    "t": {
+     "$": "/text/narrative/1/konflikt/text"
+    },
+    "q": [
+     "bdnews24"
+    ]
+   }
+  ],
+  "n": [
+   [
+    "Rangamati",
+    1434.3,
+    331.1
+   ],
+   [
+    "Ruma",
+    1436.4,
+    335.4
+   ],
+   [
+    "Bandarban",
+    1435.2,
+    334.3
+   ],
+   [
+    "Khagrachhari",
+    1432.5,
+    327.8
+   ]
+  ],
+  "alt": {
+   "$": "/text/alt"
+  },
+  "vl": {
+   "$": "/text/vl"
+  },
+  "vo": {
+   "$": "/text/vo"
+  }
+ },
+ "suche": {
+  "g": [
+   "Staat Bangladesch",
+   "Bewaffnete Gruppe"
+  ],
+  "w": "Amnesty-Aufruf Anträge Ausländische Autor Autors Bandarban Bangladesch Bangladeschs Banken Banküberfällen Bawm Bawm-Zivilisten Befugnisse Begleiter Bengalen Bengalische Bergland Bergvolk Bergvolks Bergvölker Bergvölkern Besucher Bürgerrechte Chittagong Distrikträte Entscheidungen Erfüllung Fahrer Feste Flachland Freiheit Geiseln Generationen Grenzschützer Gründung Heimweg Hetze Hill Hinzu Indigene Jagd Jugendverband Kampfes Kenntnis Kuki-Chin Landkommission Landstreit Leistung Marma Milinda Militärlagern Nachbardistrikt National PCJSS Parlamentsausschuss Punkte Punkten Quoten Rohingya Rote Räte Rückgabe Sicherheitskreise Tracts Umgang Umgesetzt Unschuldige Verbände Verhandeln Vertrags Völker Wald Zugezogene"
+ }
+}

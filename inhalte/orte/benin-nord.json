@@ -1,0 +1,1200 @@
+{
+ "id": "benin-nord",
+ "text": {
+  "id": "benin-nord",
+  "name": "Benin, Norden",
+  "land": "Benin",
+  "region": "Westafrika und Sahel",
+  "lat": 11.3,
+  "lon": 2.6,
+  "alltag_land": "Benin",
+  "art": "krieg",
+  "art2": "zuflucht",
+  "kurz": "Im Norden Benins greifen islamistische Gruppen Soldaten und Dörfer an. Zehntausende Beniner leben als Vertriebene im eigenen Land.",
+  "beginn_jahr": 2021,
+  "dauer_worte": "So lange, wie ein Kind vom ersten Wort bis zur Einschulung braucht",
+  "reichweite": "grenzen",
+  "verlauf": {
+   "wo": "Benin ist ein kleines Land in Westafrika, westlich von Nigeria.",
+   "worum": "Islamistische Kämpfer greifen im Norden Soldaten und Dörfer an.",
+   "menschen": "Zehntausende mussten ihr Zuhause verlassen. Einige Schulen an der Grenze sind zu.",
+   "bleibt": "Die Kämpfer nutzen große Naturparks als Versteck. Viele Menschen sagen, der Staat kümmere sich nicht um sie.",
+   "gruppen": [
+    {
+     "k": "familien",
+     "typ": "menschen",
+     "name": "Familien im Norden",
+     "wer": "Menschen in Dörfern nahe der Grenze.",
+     "will": null,
+     "q": [
+      1,
+      6
+     ],
+     "helfer": [
+      {
+       "wer": "Kinderhilfswerk und Essenshilfe der Vereinten Nationen",
+       "womit": "Geld für Vertriebene und für Familien, die sie aufnehmen.",
+       "grund": "Das ist Auftrag der Vereinten Nationen: Ihre Charta verlangt, Frieden zu sichern und bei Not zusammenzuarbeiten.",
+       "eigen": null,
+       "q": [
+        9,
+        13
+       ],
+       "kurz": "UN-Hilfswerke",
+       "ab": 2026
+      }
+     ],
+     "anders": null
+    },
+    {
+     "k": "kaempfer",
+     "typ": "bewaffnete",
+     "name": "Islamistische Kämpfer",
+     "wer": "Sie heißen JNIM und sind mit al-Qaida verbunden.",
+     "will": "Sie wollen in den Dörfern eigene Regeln durchsetzen.",
+     "q": [
+      1
+     ],
+     "helfer": [
+      {
+       "wer": "Dieselbe Gruppe in den Nachbarländern",
+       "womit": "Lager in Burkina Faso und Niger. Von dort werden Einheiten gelenkt.",
+       "grund": null,
+       "eigen": null,
+       "q": [
+        1,
+        7
+       ],
+       "kurz": null
+      }
+     ],
+     "anders": null
+    },
+    {
+     "k": "staat",
+     "typ": "regierung",
+     "name": "Regierung und Armee",
+     "wer": "Präsident Romuald Wadagni und Benins Soldaten.",
+     "will": "Der Präsident verspricht Härte, aber auch Schulen und Arbeit.",
+     "q": [
+      1,
+      5
+     ],
+     "helfer": [
+      {
+       "wer": "Europäische Union",
+       "womit": "Ein Flugzeug und Ausrüstung, meist ohne Waffen. Dazu kommen Munition und kleine Waffen.",
+       "grund": "Die EU sagt: Wir helfen Benin, Gefahren zu erkennen und sich zu schützen.",
+       "eigen": null,
+       "q": [
+        8
+       ],
+       "kurz": null
+      },
+      {
+       "wer": "Frankreich",
+       "womit": "Soldaten halfen im Dezember 2025 gegen einen Putschversuch.",
+       "grund": "Frankreich sagt: Der damalige Präsident von Benin hat uns darum gebeten.",
+       "eigen": null,
+       "q": [
+        12
+       ],
+       "kurz": "Frankreich",
+       "ab": 2025
+      }
+     ],
+     "anders": {
+      "text": "Die EU verlangt vor jeder Lieferung Unterricht über Menschenrechte. Benins Armee werden aber Übergriffe auf Zivilisten vorgeworfen.",
+      "q": [
+       1,
+       8
+      ]
+     }
+    },
+    {
+     "k": "europa",
+     "typ": "ausland",
+     "name": "Europäische Union",
+     "wer": "Deutschland und andere Staaten in Europa. Sie rüsten Benins Armee mit aus.",
+     "will": null,
+     "q": [
+      8
+     ],
+     "helfer": [],
+     "anders": null
+    }
+   ],
+   "stationen": [
+    {
+     "jahr": "2019",
+     "satz": "Bewaffnete entführen Touristen aus Frankreich und töten ihren Reiseführer.",
+     "warum": null,
+     "q": [
+      1
+     ],
+     "lage": [],
+     "nr": "0",
+     "text": "Im Norden Benins, an der Grenze zum Sahel, entführen Bewaffnete 2019 französische Touristen und töten ihren Reiseführer [1]."
+    },
+    {
+     "jahr": "2021",
+     "satz": "Kämpfer greifen einen Posten der Armee an der Grenze an.",
+     "warum": null,
+     "q": [
+      1
+     ],
+     "lage": [
+      [
+       "kaempfer",
+       "kampf",
+       "staat"
+      ]
+     ],
+     "nr": "1",
+     "beginn": "Angriffe von Islamisten",
+     "text": "Ende 2021 greifen Kämpfer einen Armeeposten an der Grenze zu Burkina Faso an. Dazu bekennt sich JNIM, ein mit Al-Kaida verbundenes Bündnis, das große Naturparks als Rückzugsraum nutzt [1][5]."
+    },
+    {
+     "jahr": "2022",
+     "satz": "Die Regierung schickt Soldaten. Die Kämpfer gehen jetzt auch gegen Dörfer vor.",
+     "warum": "Die Kämpfer nutzen Streit um Land und Wasser aus.",
+     "q": [
+      1
+     ],
+     "lage": [
+      [
+       "kaempfer",
+       "kampf",
+       "staat"
+      ],
+      [
+       "kaempfer",
+       "gewalt",
+       "familien"
+      ]
+     ],
+     "nr": "2",
+     "text": "Die Regierung schickt mehrere Tausend Soldaten. JNIM geht nun auch gegen Dörfer vor und knüpft dabei an Streit um Land und Wasser und an Enttäuschung über den Staat an [1]."
+    },
+    {
+     "jahr": "2025",
+     "satz": "Europa gibt Benins Armee ein Flugzeug und Geld für Waffen.",
+     "warum": null,
+     "q": [
+      8
+     ],
+     "lage": [
+      [
+       "europa",
+       "hilfe",
+       "staat"
+      ],
+      [
+       "kaempfer",
+       "kampf",
+       "staat"
+      ],
+      [
+       "kaempfer",
+       "gewalt",
+       "familien"
+      ]
+     ],
+     "nr": "3",
+     "text": "Um Benins Armee zu stärken, gibt die EU 2025 ein Flugzeug und Geld für Waffen [8]."
+    },
+    {
+     "jahr": "2026",
+     "satz": "Kämpfer greifen wieder die Armee an. Auch weiter südlich gibt es einen ersten Angriff.",
+     "warum": null,
+     "q": [
+      3,
+      5
+     ],
+     "lage": [
+      [
+       "kaempfer",
+       "kampf",
+       "staat"
+      ],
+      [
+       "kaempfer",
+       "gewalt",
+       "familien"
+      ],
+      [
+       "europa",
+       "hilfe",
+       "staat"
+      ]
+     ],
+     "nr": "4",
+     "text": "Die Angriffe auf die Armee gehen dennoch weiter. Erstmals trifft ein Angriff auch ein Gebiet weiter südlich [3][5]."
+    },
+    {
+     "jahr": "Mai 2026",
+     "satz": "Kämpfer greifen die Armee in Kourou an, zwei Tage nach dem Amtsantritt des neuen Präsidenten.",
+     "warum": null,
+     "q": [
+      5
+     ],
+     "lage": [
+      [
+       "kaempfer",
+       "kampf",
+       "staat"
+      ]
+     ],
+     "nr": "n0",
+     "text": "Im Mai 2026 tritt ein neuer Präsident sein Amt an. Zwei Tage später greifen Kämpfer die Armee in Kourou an [5]."
+    },
+    {
+     "jahr": "September 2026",
+     "satz": "Die Regierung bestätigt: Mehrere Schulen an der Nordgrenze sind geschlossen, die Kinder wurden verlegt.",
+     "warum": null,
+     "q": [
+      6
+     ],
+     "lage": [],
+     "nr": "n1",
+     "text": "Das verändert den Alltag: Im September bestätigt die Regierung, dass Schulen an der Nordgrenze geschlossen sind und die Kinder verlegt wurden [6]."
+    },
+    {
+     "jahr": "Dezember 2026",
+     "satz": "Ein Sondergericht verhandelt gegen sechzehn Menschen. Mehrere sagen, sie hätten in dem Dorf nur eingekauft.",
+     "warum": null,
+     "q": [
+      11
+     ],
+     "lage": [
+      [
+       "staat",
+       "druck",
+       "familien"
+      ]
+     ],
+     "nr": "n2",
+     "text": "Auch die Justiz geht gegen mutmaßliche Helfer vor. Sechzehn Menschen stehen vor einem Sondergericht. Mehrere sagen, sie hätten in dem Dorf nur eingekauft [11]."
+    }
+   ]
+  },
+  "entstehung": "2019 entführten Bewaffnete im Norden Benins französische Touristen und töteten ihren Reiseführer [1]. Ende 2021 griffen Kämpfer einen Armeeposten in Porga an der Grenze zu Burkina Faso an. Zu dem Angriff bekannte sich JNIM, ein mit Al-Kaida verbundenes Bündnis islamistischer Gruppen aus dem Sahel [1]. Es nutzt große Naturparks im Grenzgebiet als Rückzugsraum [5]. Seit 2022 geht die Gruppe auch gegen Dorfbewohner vor. Sie entführt und tötet gezielt und will eigene Regeln durchsetzen [1]. Dabei knüpft sie an Streit um Land und Wasser an und an den Eindruck vieler Menschen, der Staat habe sie vergessen [1]. Die Regierung schickte Anfang 2022 mehrere Tausend Soldaten in den Norden. Der Einsatz heißt Operation Mirador [1].",
+  "stand": "Am 21. Dezember 2026 verhandelte Benins Sondergericht für Terrorfälle, die Criet, gegen sechzehn Menschen aus Benin und Burkina Faso. Sie waren in einem Dorf im Kampfgebiet festgenommen worden. Mehrere sagten, sie hätten dort nur eingekauft. Einen Anwalt hatten sie nicht. Das Gericht vertagte sich, um das prüfen zu lassen [11]. Am 15. Dezember forderte Parlamentspräsident Joseph Djogbénou mehr Geld für Schulen und Gesundheitsstationen in den bedrohten Grenzorten. Der Haushalt für 2027 war da schon beschlossen [4]. Im September bestätigte die Regierung, dass mehrere Schulen an der Nordgrenze geschlossen und die Kinder verlegt wurden [6]. Im Mai griffen Kämpfer die Armee in Kourou an, zwei Tage nach dem Amtsantritt von Präsident Romuald Wadagni. JNIM bekannte sich dazu [5]. Auch weiter südlich, im Departement Donga, gab es einen ersten Angriff [3]. Aus November und Dezember fanden wir keine Berichte über einzelne Angriffe.",
+  "stand_datum": "2026-12-21",
+  "ausblick": "Das Verfahren gegen die sechzehn Festgenommenen geht weiter, ein Termin ist nicht bekannt [11]. Offen ist, ob 2027 zusätzliches Geld in die Grenzorte fließt. Bisher ist das nur eine Forderung des Parlamentspräsidenten [4]. Präsident Wadagni verspricht Härte gegen die Gruppen und zugleich mehr staatliche Dienste und Arbeit [5]. Besserung wäre daran zu erkennen, dass verlegte Schulen zurückkehren und Vertriebene wieder auf ihre Felder können. Ein schlechtes Zeichen wären weitere Angriffe in Donga und neue Hindernisse für Helfer in Borgou, also außerhalb der bisher am stärksten betroffenen Gebiete [3].",
+  "umstritten": "Wie viele Soldaten und Dorfbewohner sterben, lässt sich kaum prüfen. Ein Offizier wollte im Mai 2026 keine Verluste nennen [5]. Auch der Armee werden Übergriffe auf Zivilisten vorgeworfen [1]. Bei den Vertriebenen weichen die Zahlen je nach Stelle und Monat voneinander ab [1][2][3].",
+  "blickwinkel": [
+   {
+    "wer": "Idrissou Bio, nimmt in Kalalé Verwandte auf",
+    "sicht": "Er hat seine Neffen bei sich aufgenommen, nachdem Bewaffnete ihr Dorf jenseits der Grenze in Nigeria angezündet hatten. Für alle reichte der Platz nicht. Mit einer kleinen Geldhilfe will er kaufen, was er für sein Feld braucht, und die Familie ernähren.",
+    "q": [
+     9
+    ]
+   },
+   {
+    "wer": "Präsident Romuald Wadagni",
+    "sicht": "Er kündigt an, dass der Staat hart gegen jede Bedrohung vorgeht. Sicherheit entstehe aber auch durch Schulen, Gesundheitsversorgung, Arbeit und Behörden, die überall im Land erreichbar sind.",
+    "q": [
+     5
+    ]
+   },
+   {
+    "wer": "JNIM, bewaffnete Gruppe",
+    "sicht": "Die Gruppe bekennt sich zu Angriffen auf die Armee. In den Dörfern will sie nach Angaben europäischer Asylbehörden Regeln durchsetzen, die sie aus der Scharia ableitet, und bestraft Menschen, die mit dem Staat zusammenarbeiten.",
+    "q": [
+     1
+    ]
+   },
+   {
+    "wer": "Mouhamadou Adam aus dem Dorf Tobre, Atacora",
+    "sicht": "Er sagte 2024, sein Dorf sei bisher verschont geblieben. In den Dörfern an der Grenze stürben aber Menschen. Er rechnet damit, dass Bewaffnete eines Tages auch zu ihm kommen, und will, dass andere diese Lage kennen.",
+    "q": [
+     10
+    ]
+   }
+  ],
+  "groesse": [
+   {
+    "worte": "In knapp zwei Jahren hat sich die Zahl der erfassten Vertriebenen im eigenen Land mehr als verdreifacht. Zum Teil liegt das daran, dass inzwischen an mehr Orten gezählt wird.",
+    "beleg": {
+     "zahl": "von knapp 12.500 (Februar 2024) auf 39.899 (November 2025) Binnenvertriebene",
+     "bezug": "Zählung der UN-Organisation für Migration in den zwölf Gemeinden des Nordens; 39.899 / 12.500 = 3,2; das Zählgebiet wurde ausgeweitet",
+     "stand": "2025-11",
+     "q": [
+      1
+     ]
+    }
+   },
+   {
+    "worte": "Fast jeder zweite Geflohene in Benin ist nicht über eine Grenze gekommen, sondern wurde im eigenen Land vertrieben.",
+    "beleg": {
+     "zahl": "42.409 Binnenvertriebene neben 35.154 registrierten und 9.672 noch nicht registrierten Schutzsuchenden",
+     "bezug": "42.409 / (42.409 + 35.154 + 9.672) = 49 Prozent",
+     "stand": "2026-10-31",
+     "q": [
+      2
+     ]
+    }
+   },
+   {
+    "worte": "Drei von vier registrierten Geflüchteten aus dem Ausland sind Frauen oder Kinder.",
+    "beleg": {
+     "zahl": "77 Prozent Frauen und Kinder",
+     "bezug": "Anteil an 35.154 registrierten Flüchtlingen und Asylsuchenden in Benin",
+     "stand": "2026-10-31",
+     "q": [
+      2
+     ]
+    }
+   }
+  ],
+  "warum": {
+   "text": "Eine Studie der Konrad-Adenauer-Stiftung stellt fest, dass sich die Gewalt im Norden Benins weitgehend unbemerkt ausgebreitet hat. Sie kam langsam und Schritt für Schritt [7]. Wir vermuten, dass auch fehlende Angaben eine Rolle spielen: Nach den Angriffen vom Mai 2026 wollte ein Offizier keine Verluste nennen [5]. Ohne Zahlen und Bilder entsteht selten eine Nachricht. Auf Deutsch fanden wir vor allem kurze Agenturmeldungen nach besonders schweren Angriffen, dazu einzelne Reportagen der taz. Eine laufende Berichterstattung fanden wir nicht. Mehrere große deutsche Medien konnten wir nicht durchsuchen.",
+   "gruende": [
+    "anlass",
+    "zahlen"
+   ],
+   "art": "einschätzung"
+  },
+  "deutschland": {
+   "text": "Die EU rüstet Benins Armee aus. 2025 übergab sie ein Mehrzweckflugzeug, dazu kommen Mittel für Munition und Handfeuerwaffen [8]. Deutsche Entwicklungsprojekte in Benin sollen auch verhindern, dass sich bewaffnete islamistische Gruppen ausbreiten. 2024 besuchte die damalige Entwicklungsministerin Svenja Schulze das Land [10]."
+  },
+  "deutsch_lesen": [
+   {
+    "medium": "evangelisch.de (epd)",
+    "titel": "Benin: 54 Soldaten bei islamistischem Anschlag getötet",
+    "datum": "2025-04-24",
+    "url": "https://www.evangelisch.de/inhalte/242149/24-04-2025/benin-54-soldaten-bei-islamistischem-anschlag-getoetet"
+   },
+   {
+    "medium": "taz",
+    "titel": "Mit Jobs gegen den Terror",
+    "datum": "2024-03-08",
+    "url": "https://taz.de/Bundesentwicklungsministerin-in-Benin/!5994462/"
+   }
+  ],
+  "echo": {
+   "bundestag": {
+    "n": 1,
+    "titel": "„Benin“"
+   },
+   "wiki": {
+    "n": null,
+    "text": "Einen eigenen Artikel zu diesem Konflikt haben wir in der deutschen Wikipedia nicht gefunden."
+   }
+  },
+  "quellen": [
+   {
+    "n": 1,
+    "titel": "Bénin: situation sécuritaire (gemeinsamer Bericht)",
+    "hrsg": "CGRA/CEDOCA (Belgien) und OFPRA/DIDR (Frankreich)",
+    "datum": "2026-06-25",
+    "url": "https://www.cgrs.be/sites/default/files/rapporten/rapport_commun_cedoca_didr_benin_situation_securitaire_20260625.pdf",
+    "typ": "staat",
+    "kontext": "Lagebericht zweier Asylbehörden aus offenen Quellen; dient Entscheidungen über Asylanträge"
+   },
+   {
+    "n": 2,
+    "titel": "Bénin: statistiques mensuelles au 31 octobre 2026",
+    "hrsg": "UNHCR",
+    "datum": "2026-11-06",
+    "url": "https://www.ecoi.net/en/file/local/2147855/FR-Monthly%20Statistics%20Dashboard%20BENIN_October2026.pdf",
+    "typ": "un",
+    "kontext": "Registrierungsdaten von UN und Behörden; das UNHCR wirbt damit auch um Spenden"
+   },
+   {
+    "n": 3,
+    "titel": "Benin: country overview",
+    "hrsg": "ACAPS",
+    "datum": "2026-12-15",
+    "url": "https://www.acaps.org/en/countries/benin",
+    "typ": "forschung",
+    "kontext": "Unabhängige Analysestelle für Hilfsorganisationen; wertet fremde Daten aus"
+   },
+   {
+    "n": 4,
+    "titel": "Benin: Djogbénou urges increased investment in schools and health centers in border areas",
+    "hrsg": "Benin Web TV",
+    "datum": "2026-12-16",
+    "url": "https://beninwebtv.bj/en/benin-djogbenou-urges-increased-investment-in-schools-and-health-centers-in-border-areas/",
+    "typ": "medien",
+    "kontext": "Beninisches Onlinemedium; gibt die Rede des Parlamentspräsidenten wieder"
+   },
+   {
+    "n": 5,
+    "titel": "Nord du Bénin: plusieurs soldats tués dans deux attaques jihadistes",
+    "hrsg": "AFP bei Seneweb",
+    "datum": "2026-05-27",
+    "url": "https://www.seneweb.com/fr/news/Afrique/nord-du-benin-plusieurs-soldats-tues-dans-deux-attaques-jihadistes_n_493709.html",
+    "typ": "medien",
+    "kontext": "Agenturbericht; stützt sich auf anonyme Militärs, die kein genaues Bild geben wollen"
+   },
+   {
+    "n": 6,
+    "titel": "Bénin: Léandre Houngbédji justifie la fermeture d'écoles dans les zones frontalières",
+    "hrsg": "La Nouvelle Tribune",
+    "datum": "2026-09-11",
+    "url": "https://lanouvelletribune.info/2026/09/benin-leandre-houngbedji-justifie-la-fermeture-decoles-dans-les-zones-frontalieres/",
+    "typ": "medien",
+    "kontext": "Beninische Zeitung; gibt Aussagen des Regierungssprechers wieder und nennt keine Zahl der Kinder"
+   },
+   {
+    "n": 7,
+    "titel": "Eine Frontlinie im Sand: Wie sich der Dschihadismus nach Nordbenin und Nordtogo ausbreitet",
+    "hrsg": "Konrad-Adenauer-Stiftung",
+    "datum": "2025-03-19",
+    "url": "https://www.kas.de/de/web/sipodi-west/publikationen/einzeltitel/-/content/eine-frontlinie-im-sand-wie-sich-der-dschihadismus-nach-nordbenin-und-nordtogo-ausbreitet",
+    "typ": "forschung",
+    "kontext": "CDU-nahe Stiftung; Studie beruht auf Interviews vor Ort"
+   },
+   {
+    "n": 8,
+    "titel": "Delivery of a multipurpose plane to the Beninese Armed Forces",
+    "hrsg": "EU-Kommission, Dienst für außenpolitische Instrumente",
+    "datum": "2025-09-26",
+    "url": "https://fpi.ec.europa.eu/news/delivery-multipurpose-plane-beninese-armed-forces-2025-09-26_en",
+    "typ": "staat",
+    "kontext": "Mitteilung der EU über eigene Militärhilfe; stellt sie als Erfolg dar"
+   },
+   {
+    "n": 9,
+    "titel": "Familles déplacées et ménages hôtes tentent de se reconstruire après les violences subies",
+    "hrsg": "UNICEF Benin",
+    "datum": "2026-05-18",
+    "url": "https://www.unicef.org/benin/recits/familles-d%C3%A9plac%C3%A9es-et-m%C3%A9nages-h%C3%B4tes-tentent-de-se-reconstruire-apr%C3%A8s-les-violences-subies",
+    "typ": "betroffene",
+    "kontext": "Gespräche mit Familien in Kalalé; UNICEF zeigt zugleich die eigene Hilfe"
+   },
+   {
+    "n": 10,
+    "titel": "Bundesentwicklungsministerin in Benin: Mit Jobs gegen den Terror",
+    "hrsg": "taz",
+    "datum": "2024-03-08",
+    "url": "https://taz.de/Bundesentwicklungsministerin-in-Benin/!5994462/",
+    "typ": "medien",
+    "kontext": "Reportage von einer Ministerreise im Süden des Landes; ein Gast aus dem Norden erzählt"
+   },
+   {
+    "n": 11,
+    "titel": "Bénin: seize prévenus arrêtés en « zone rouge » plaident leur innocence devant la Criet",
+    "hrsg": "Benin Web TV",
+    "datum": "2026-12-22",
+    "url": "https://beninwebtv.bj/benin-seize-prevenus-arretes-en-zone-rouge-plaident-leur-innocence-devant-la-criet/",
+    "typ": "gericht",
+    "kontext": "Bericht eines beninischen Onlinemediums aus der Verhandlung; zitiert zwei der Angeklagten"
+   },
+   {
+    "n": 12,
+    "titel": "Cadre juridique de l’engagement de forces armées françaises au Bénin",
+    "hrsg": "Französische Nationalversammlung",
+    "datum": "2026-05-12",
+    "url": "https://www.assemblee-nationale.fr/dyn/17/questions/QANR5L17QE11895.pdf",
+    "typ": "staat",
+    "kontext": "Frage eines Abgeordneten und Antwort des Verteidigungsministeriums. Die Antwort ist die Sicht der französischen Regierung."
+   },
+   {
+    "n": 13,
+    "titel": "Charta der Vereinten Nationen, Kapitel I: Ziele und Grundsätze",
+    "hrsg": "Vereinte Nationen",
+    "datum": "1945-06-26",
+    "url": "https://www.un.org/en/about-us/un-charter/chapter-1",
+    "typ": "un",
+    "kontext": "Gründungsvertrag von 1945. Er nennt die Ziele der Vereinten Nationen, nicht diesen Ort."
+   }
+  ],
+  "opfer": null,
+  "narrative": [
+   {
+    "k": "europa",
+    "konflikt": {
+     "text": "Die EU spricht von einer wachsenden Gefahr im Norden Benins.",
+     "q": [
+      8
+     ]
+    },
+    "ziele": {
+     "text": "Sie sagt, sie stärke Benins Armee.",
+     "q": [
+      8
+     ]
+    },
+    "gegner": null,
+    "unterstuetzer": []
+   },
+   {
+    "k": "kaempfer",
+    "konflikt": {
+     "text": "Die Kämpfer bekennen sich zu Angriffen auf die Armee.",
+     "q": [
+      1
+     ]
+    },
+    "ziele": {
+     "text": "Sie wollen strenge religiöse Regeln durchsetzen.",
+     "q": [
+      1
+     ]
+    },
+    "gegner": {
+     "text": "Sie sagen, der Staat habe die Dörfer vergessen.",
+     "q": [
+      1
+     ]
+    },
+    "unterstuetzer": []
+   },
+   {
+    "k": "staat",
+    "konflikt": {
+     "text": "Präsident Wadagni sagt, das Land bleibe hart gegen jede Gefahr. Sicherheit brauche auch Schulen, Ärzte und Arbeit.",
+     "q": [
+      5
+     ]
+    },
+    "ziele": {
+     "text": "Er sagt, der Staat müsse überall im Land wirklich da sein.",
+     "q": [
+      5
+     ]
+    },
+    "gegner": null,
+    "unterstuetzer": [
+     {
+      "wer": "Europäische Union",
+      "konflikt": null,
+      "ziele": {
+       "text": "Die EU sagt, sie helfe Benin, Gefahren zu erkennen und sich zu schützen.",
+       "q": [
+        8
+       ]
+      },
+      "gegner": null
+     },
+     {
+      "wer": "Frankreich",
+      "konflikt": null,
+      "ziele": {
+       "text": "Frankreich sagt, der damalige Präsident von Benin habe darum gebeten.",
+       "q": [
+        12
+       ]
+      },
+      "gegner": null
+     }
+    ]
+   }
+  ],
+  "befunde": [
+   {
+    "zu": "Familien im Norden",
+    "text": "Seit 2021 greifen Kämpfer Orte im Norden an. Sie töten und entführen auch Zivilisten.",
+    "q": [
+     1
+    ]
+   },
+   {
+    "zu": "Islamistische Kämpfer",
+    "text": "Viele im Norden fühlen sich vom Staat vergessen. Die Kämpfer töten und entführen selbst Bewohner.",
+    "q": [
+     1
+    ]
+   },
+   {
+    "zu": "Regierung und Armee",
+    "text": "Fachleute sagen: Die Hilfe für vergessene Gegenden war bisher klein. Auch Soldaten werden Übergriffe auf Zivilisten vorgeworfen.",
+    "q": [
+     1
+    ]
+   },
+   {
+    "zu": "Europäische Union",
+    "text": "Die Hilfe kam an. 2025 war für Benins Armee trotzdem das Jahr mit den meisten Toten.",
+    "q": [
+     5,
+     8
+    ]
+   }
+  ],
+  "stimmen": [
+   {
+    "wer": "Familien im Norden",
+    "text": "Ein Mann nahe der Grenze sagte 2024: In den Dörfern sterben Menschen. Bald kommen sie auch zu uns.",
+    "q": [
+     10
+    ]
+   }
+  ],
+  "eckdaten": {
+   "beginn": {
+    "text": "2021",
+    "hinweis": "Angriffe von Islamisten",
+    "q": [
+     1
+    ]
+   },
+   "rechte": [
+    {
+     "text": "Die Islamisten töten und entführen Bewohner. Auch der Armee werden Übergriffe vorgeworfen.",
+     "q": [
+      1
+     ]
+    }
+   ],
+   "zivil": {
+    "text": "52",
+    "von": 52,
+    "bis": null,
+    "hinweis": "",
+    "q": [
+     "U"
+    ]
+   },
+   "soldaten": {
+    "text": "rund 300",
+    "von": 300,
+    "bis": null,
+    "hinweis": "",
+    "q": [
+     "U"
+    ]
+   },
+   "gezaehlt": {
+    "ab": "Januar 2021",
+    "bis": "November 2026",
+    "gebiet": "Norden Benins",
+    "gesamt": [
+     344,
+     442
+    ]
+   },
+   "anmerkung": "",
+   "quellen": {
+    "U": {
+     "hrsg": "UCDP, Universität Uppsala",
+     "titel": "Georeferenced Event Dataset 26.1 und Monatsdaten bis November 2026 (CC BY 4.0), eigene Auswertung",
+     "datum": "2026-11",
+     "url": "https://ucdp.uu.se/downloads/",
+     "kontext": "Forschungsprogramm in Schweden, das seit Jahrzehnten Kriegstote zählt."
+    }
+   },
+   "stand": "2026-12-23"
+  },
+  "zuletzt": [
+   {
+    "d": "2026-12-21",
+    "ort": [
+     "Porto-Novo",
+     953.5,
+     449.6
+    ],
+    "q": [
+     {
+      "h": "Benin Web TV",
+      "d": "2026-12-22",
+      "k": "Bericht eines beninischen Onlinemediums aus der Verhandlung; zitiert zwei der Angeklagten",
+      "u": "https://beninwebtv.bj/benin-seize-prevenus-arretes-en-zone-rouge-plaident-leur-innocence-devant-la-criet/"
+     }
+    ],
+    "st": 7,
+    "satz": {
+     "$": "/text/verlauf/stationen/7/satz"
+    },
+    "mehr": "Sie wurden in einem gesperrten Kampfgebiet im Norden festgenommen und sitzen seit Monaten in Haft. Einen Anwalt hatten sie nicht.",
+    "offen": "Ob die Vorwürfe stimmen. Das Gericht vertagte sich, um das prüfen zu lassen."
+   }
+  ],
+  "alt": "Nordbenin",
+  "vl": "Benin",
+  "vo": "Norden"
+ },
+ "karte": {
+  "id": "benin-nord",
+  "name": {
+   "$": "/text/name"
+  },
+  "land": {
+   "$": "/text/land"
+  },
+  "region": {
+   "$": "/text/region"
+  },
+  "art": {
+   "$": "/text/art"
+  },
+  "art2": {
+   "$": "/text/art2"
+  },
+  "kurz": {
+   "$": "/text/kurz"
+  },
+  "stand_datum": {
+   "$": "/text/stand_datum"
+  },
+  "beginn_jahr": {
+   "$": "/text/beginn_jahr"
+  },
+  "x": 953.8,
+  "y": 414,
+  "bekannt": false,
+  "krise": "krieg",
+  "karte": {
+   "wer": "Benins Armee VS Islamisten (JNIM)",
+   "seit": {
+    "$": "/text/eckdaten/beginn/text"
+   },
+   "warum": "Die JNIM kam aus Burkina Faso und nutzt Naturparks an der Grenze als Versteck. Sie will eigene Regeln durchsetzen. Dabei hilft ihr, dass viele sich vom Staat vergessen fühlen und um Land und Wasser streiten.",
+   "tote": "Belegt: 52 Zivilisten, rund 300 Kämpfer.",
+   "folgen": "Mehrere Schulen an der Grenze sind zu. Rund 42.000 Vertriebene."
+  },
+  "folgen": [
+   "flucht"
+  ],
+  "neu": "2026-12-22",
+  "sb": 7,
+  "nz": {
+   "d": "2026-12-21",
+   "k": "Gericht verhandelt gegen 16",
+   "o": {
+    "$": "/text/name"
+   }
+  },
+  "alt": {
+   "$": "/text/alt"
+  },
+  "vl": {
+   "$": "/text/vl"
+  },
+  "vo": {
+   "$": "/text/vo"
+  }
+ },
+ "teilen": {
+  "id": "benin-nord",
+  "name": {
+   "$": "/text/name"
+  },
+  "land": {
+   "$": "/text/land"
+  },
+  "stand": {
+   "$": "/text/stand_datum"
+  },
+  "x": 953.8,
+  "y": 414,
+  "seit": {
+   "$": "/text/eckdaten/beginn/text"
+  },
+  "wer": {
+   "$": "/karte/karte/wer"
+  },
+  "warum": {
+   "$": "/karte/karte/warum"
+  },
+  "worum": {
+   "$": "/text/verlauf/worum"
+  },
+  "q": [
+   "CGRA/CEDOCA und OFPRA/DIDR",
+   "AFP bei Seneweb"
+  ],
+  "st": [
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/0/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/0/satz"
+    },
+    "q": [
+     "CGRA/CEDOCA und OFPRA/DIDR"
+    ],
+    "f": null,
+    "p": [
+     [
+      947.8,
+      415.8
+     ]
+    ]
+   },
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/1/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/1/satz"
+    },
+    "q": [
+     "CGRA/CEDOCA und OFPRA/DIDR"
+    ],
+    "f": null,
+    "p": [
+     [
+      945,
+      415.8
+     ],
+     [
+      945,
+      417.9
+     ],
+     [
+      945.7,
+      419.3
+     ],
+     [
+      946.4,
+      419.3
+     ],
+     [
+      952,
+      413.7
+     ],
+     [
+      954.8,
+      415.8
+     ]
+    ]
+   },
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/2/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/2/satz"
+    },
+    "q": [
+     "CGRA/CEDOCA und OFPRA/DIDR"
+    ],
+    "f": {
+     "d": "benin-nord/2/0",
+     "cap": "Benin, 17. März 2024: Soldat sichert einen Besuch bei Bewohnern.",
+     "von": "U.S. Air Force photo by Senior Airman Tyler McQuiston",
+     "liz": "gemeinfrei",
+     "a": 1
+    },
+    "p": [
+     [
+      945,
+      416.5
+     ],
+     [
+      945.7,
+      417.9
+     ],
+     [
+      947.8,
+      415.8
+     ],
+     [
+      949.9,
+      415.8
+     ],
+     [
+      955.5,
+      406.7
+     ],
+     [
+      956.2,
+      408.8
+     ]
+    ]
+   },
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/3/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/3/satz"
+    },
+    "q": [
+     "EU-Kommission"
+    ],
+    "f": null,
+    "p": [
+     [
+      945,
+      415.8
+     ],
+     [
+      946.4,
+      419.3
+     ],
+     [
+      947.1,
+      417.9
+     ],
+     [
+      947.8,
+      415.8
+     ],
+     [
+      952,
+      410.9
+     ],
+     [
+      952.7,
+      409.5
+     ],
+     [
+      952.7,
+      413.7
+     ],
+     [
+      956.2,
+      408.8
+     ],
+     [
+      956.9,
+      408.1
+     ],
+     [
+      956.9,
+      408.8
+     ],
+     [
+      956.9,
+      410.2
+     ],
+     [
+      958.3,
+      409.5
+     ],
+     [
+      958.3,
+      420.7
+     ],
+     [
+      958.3,
+      421.4
+     ],
+     [
+      959,
+      420.7
+     ],
+     [
+      959.7,
+      415.1
+     ],
+     [
+      959.7,
+      420
+     ]
+    ]
+   },
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/4/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/4/satz"
+    },
+    "q": [
+     "ACAPS",
+     "AFP bei Seneweb"
+    ],
+    "f": {
+     "d": "benin-nord/4/0",
+     "cap": "Bembèrèkè, Juni 2009: Soldaten der Armee Benins bei einer Übung.",
+     "von": "Master Sgt. Michael Q. Retana, USMC",
+     "liz": "gemeinfrei",
+     "a": 1
+    },
+    "p": [
+     [
+      947.8,
+      413.7
+     ],
+     [
+      948.5,
+      420.7
+     ],
+     [
+      956.2,
+      408.8
+     ]
+    ]
+   },
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/5/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/5/satz"
+    },
+    "q": [
+     "AFP bei Seneweb"
+    ],
+    "f": {
+     "d": "benin-nord/5/0",
+     "cap": "Côte d’Ivoire, 18. April 2026: Soldat aus Benin bei einer Übung.",
+     "von": "Staff Sgt. Austin Baker",
+     "liz": "gemeinfrei",
+     "a": 0
+    },
+    "p": [
+     [
+      947.8,
+      413.7
+     ],
+     [
+      948.5,
+      420.7
+     ],
+     [
+      956.2,
+      408.8
+     ]
+    ]
+   },
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/6/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/6/satz"
+    },
+    "q": [
+     "La Nouvelle Tribune"
+    ],
+    "f": null,
+    "p": [
+     [
+      947.8,
+      413.7
+     ],
+     [
+      948.5,
+      420.7
+     ],
+     [
+      956.2,
+      408.8
+     ]
+    ]
+   },
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/7/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/7/satz"
+    },
+    "q": [
+     "Benin Web TV"
+    ],
+    "f": null,
+    "p": [
+     [
+      947.8,
+      413.7
+     ],
+     [
+      948.5,
+      420.7
+     ],
+     [
+      956.2,
+      408.8
+     ]
+    ]
+   }
+  ],
+  "tote": [
+   {
+    "k": "Zivilisten",
+    "t": {
+     "$": "/text/eckdaten/zivil/text"
+    },
+    "h": ""
+   },
+   {
+    "k": "Soldaten und Kämpfer",
+    "t": {
+     "$": "/text/eckdaten/soldaten/text"
+    },
+    "h": ""
+   }
+  ],
+  "totq": [
+   "UCDP"
+  ],
+  "zeitraum": "Januar 2021 bis November 2026, Norden Benins",
+  "anm": "",
+  "totst": {
+   "$": "/text/eckdaten/stand"
+  },
+  "narr": [
+   {
+    "n": {
+     "$": "/text/verlauf/gruppen/2/helfer/0/wer"
+    },
+    "t": {
+     "$": "/text/narrative/0/konflikt/text"
+    },
+    "q": [
+     "EU-Kommission"
+    ]
+   },
+   {
+    "n": {
+     "$": "/text/verlauf/gruppen/1/name"
+    },
+    "t": {
+     "$": "/text/narrative/1/konflikt/text"
+    },
+    "q": [
+     "CGRA/CEDOCA und OFPRA/DIDR"
+    ]
+   },
+   {
+    "n": {
+     "$": "/text/verlauf/gruppen/2/name"
+    },
+    "t": {
+     "$": "/text/narrative/2/konflikt/text"
+    },
+    "q": [
+     "AFP bei Seneweb"
+    ]
+   }
+  ],
+  "n": [
+   [
+    "Pendjari-Park",
+    947.8,
+    415.8
+   ],
+   [
+    "Porga",
+    944.8,
+    416
+   ],
+   [
+    "Banikoara",
+    952.9,
+    414
+   ],
+   [
+    "Kandi",
+    955.6,
+    415.2
+   ]
+  ],
+  "alt": {
+   "$": "/text/alt"
+  },
+  "vl": {
+   "$": "/text/vl"
+  },
+  "vo": {
+   "$": "/text/vo"
+  }
+ },
+ "suche": {
+  "g": [
+   "Islamistische Kämpfer",
+   "Regierung und Armee",
+   "Europäische Union"
+  ],
+  "w": "Adam Agenturmeldungen Al-Kaida Amtsantritt Anwalt Armeeposten Asylbehörden Asylsuchenden Atacora Bald Benin Beniner Benins Berichterstattung Bisher Borgou Criet Departement Dienste Djogbénou Donga Einheiten Einschulung Entwicklungsministerin Entwicklungsprojekte Essenshilfe Festgenommenen Flugzeug Flüchtlingen Gefahren Geldhilfe Gesundheitsstationen Gesundheitsversorgung Grenzorte Grenzorten Handfeuerwaffen Hindernisse Härte Idrissou Kalalé Kampfgebiet Kinderhilfswerk Konrad-Adenauer-Stiftung Kourou Lieferung Mehrzweckflugzeug Mirador Mouhamadou Munition Naturparks Neffen Nordbenin Nordens Nordgrenze Offizier Operation Parlamentspräsident Parlamentspräsidenten Porga Putschversuch Qaida Reiseführer Reportagen Romuald Rückzugsraum Scharia Schulze Schutzsuchenden Sondergericht Svenja Tages Tausend Terrorfälle Tobre Touristen UN-Hilfswerke Versteck Verwandte Wadagni Zählgebiet"
+ }
+}

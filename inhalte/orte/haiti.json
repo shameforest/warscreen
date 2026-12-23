@@ -1,0 +1,1437 @@
+{
+ "id": "haiti",
+ "text": {
+  "id": "haiti",
+  "name": "Haiti",
+  "land": "Haiti",
+  "region": "Lateinamerika und Karibik",
+  "lat": 18.8,
+  "lon": -72.5,
+  "alltag_land": "Haiti",
+  "art": "krieg",
+  "art2": "zuflucht",
+  "kurz": "Bewaffnete Gruppen beherrschen große Teile der Hauptstadt. Polizei, Soldaten aus El Salvador und eine Privatfirma greifen sie an, Zehntausende fliehen.",
+  "beginn_jahr": 2021,
+  "dauer_worte": "Gut fünf Jahre: Ein Kind, das damals geboren wurde, kommt bald in die Schule",
+  "reichweite": "land",
+  "verlauf": {
+   "wo": "Haiti liegt in der Karibik, auf derselben Insel wie die Dominikanische Republik.",
+   "worum": "Bewaffnete Banden beherrschen große Teile der Hauptstadt, und der Staat will sie zurückdrängen.",
+   "menschen": "Familien fliehen zu Fuß oder mit Booten. Essen wird knapp. Ein Krankenhaus musste schließen.",
+   "bleibt": "Die letzten Wahlen sind rund zehn Jahre her. Waffen kommen trotz Verbot weiter ins Land.",
+   "gruppen": [
+    {
+     "k": "staat",
+     "typ": "regierung",
+     "name": "Regierung und Polizei",
+     "wer": "Haitis Behörden. Einen gewählten Präsidenten gibt es seit 2021 nicht.",
+     "will": "Sie sagt, der neue Einsatz mache vielen Menschen Hoffnung.",
+     "q": [
+      1,
+      5
+     ],
+     "helfer": [
+      {
+       "wer": "Vereinigte Staaten (USA)",
+       "womit": "Sie stützen den Regierungschef. Zusammen mit Panama schlugen sie die internationale Truppe vor.",
+       "grund": "Die Truppe soll laut ihrem Auftrag die Banden bekämpfen, abriegeln und abschrecken.",
+       "eigen": "Fachleute sagen: Über Haiti kommen Drogen in die Vereinigten Staaten.",
+       "q": [
+        1
+       ],
+       "kurz": "USA",
+       "ab": 2025
+      },
+      {
+       "wer": "Kanada und Deutschland",
+       "womit": "Sie gaben bis Mai 2026 das meiste Geld für die internationale Truppe.",
+       "grund": null,
+       "eigen": null,
+       "q": [
+        1
+       ],
+       "kurz": "Kanada, Deutschland",
+       "ab": 2026
+      },
+      {
+       "wer": "Internationale Truppe und El Salvador",
+       "womit": "Sie schicken Soldaten gegen die Banden. Eine private Firma hilft mit Drohnen.",
+       "grund": null,
+       "eigen": null,
+       "q": [
+        1,
+        5,
+        6
+       ],
+       "kurz": null
+      }
+     ],
+     "anders": {
+      "text": "Viele Waffen der Banden kommen trotz Verbot aus den Vereinigten Staaten. Fachleute wollen auch mächtige Haitianer hinter den Banden bestrafen. Dazu fehlt der Wille.",
+      "q": [
+       1
+      ]
+     }
+    },
+    {
+     "k": "banden",
+     "typ": "bewaffnete",
+     "name": "Bewaffnete Banden",
+     "wer": "Die größten haben sich verbündet. Sie nennen sich Viv Ansanm.",
+     "will": "Sie sagen, sie kämpfen für die Armen. Fachleute bezweifeln das.",
+     "q": [
+      1
+     ],
+     "helfer": [
+      {
+       "wer": "Politiker und Reiche in Haiti",
+       "womit": "Früher gaben sie den Banden Geld, Waffen und Schutz.",
+       "grund": null,
+       "eigen": "Fachleute sagen: Ihre Geschäfte sind eng mit denen der Banden verbunden.",
+       "q": [
+        1
+       ],
+       "kurz": null
+      }
+     ],
+     "anders": null
+    },
+    {
+     "k": "soldaten",
+     "typ": "ausland",
+     "name": "Soldaten aus dem Ausland",
+     "wer": "Eine Truppe mit Erlaubnis der Vereinten Nationen und Soldaten aus El Salvador.",
+     "will": null,
+     "q": [
+      1,
+      2,
+      6
+     ],
+     "helfer": [
+      {
+       "wer": "Vereinigte Staaten (USA)",
+       "womit": "Präsident Trump lobte El Salvadors Einsatz. Für die internationale Truppe zahlen sie mit.",
+       "grund": null,
+       "eigen": {
+        "$": "/text/verlauf/gruppen/0/helfer/0/eigen"
+       },
+       "q": [
+        1,
+        13
+       ],
+       "kurz": "USA",
+       "ab": 2026
+      },
+      {
+       "wer": "Kanada und Deutschland",
+       "womit": {
+        "$": "/text/verlauf/gruppen/0/helfer/1/womit"
+       },
+       "grund": null,
+       "eigen": null,
+       "q": [
+        1
+       ],
+       "kurz": "Kanada, Deutschland",
+       "ab": 2026
+      }
+     ],
+     "anders": {
+      "text": "Es sind zwei getrennte Einsätze. Ein hoher Beamter der Vereinigten Staaten warnte: Salvadors Soldaten hätten fast Kräfte der anderen Truppe getötet.",
+      "q": [
+       13
+      ]
+     }
+    },
+    {
+     "k": "familien",
+     "typ": "menschen",
+     "name": "Familien in der Hauptstadt",
+     "wer": "Viele wohnen in Carrefour, einer großen Vorstadt.",
+     "will": "Ein Vater erzählt, er sei nachts mit Frau und Kind geflohen.",
+     "q": [
+      4,
+      9
+     ],
+     "helfer": [
+      {
+       "wer": "Vereinte Nationen und Partner",
+       "womit": "Sie geben Unterkunft, Wasser und warmes Essen. Für alle reicht es nicht.",
+       "grund": "Das ist Auftrag der Vereinten Nationen: Ihre Charta verlangt, Frieden zu sichern und bei Not zusammenzuarbeiten.",
+       "eigen": null,
+       "q": [
+        4,
+        8,
+        14
+       ],
+       "kurz": "Vereinte Nationen",
+       "ab": 2026
+      }
+     ],
+     "anders": null
+    }
+   ],
+   "stationen": [
+    {
+     "jahr": "2021",
+     "satz": "Bewaffnete töten den Präsidenten. Einen gewählten Nachfolger gibt es bis heute nicht.",
+     "warum": null,
+     "q": [
+      1
+     ],
+     "lage": [],
+     "nr": "0",
+     "beginn": {
+      "$": "/text/eckdaten/beginn/hinweis"
+     },
+     "text": "Ein Kommando tötet 2021 Präsident Jovenel Moïse. Einen gewählten Nachfolger gibt es bis heute nicht, die letzten Wahlen liegen rund zehn Jahre zurück [1]."
+    },
+    {
+     "jahr": "2024",
+     "satz": "Die größten Banden verbünden sich. Sie greifen Polizei, Gefängnisse und den Flughafen an.",
+     "warum": "Fachleute sagen: Früher bezahlten Mächtige die Banden. Nun haben sie eigene Ziele.",
+     "q": [
+      1
+     ],
+     "lage": [
+      [
+       "banden",
+       "kampf",
+       "staat"
+      ]
+     ],
+     "nr": "1",
+     "text": "Politiker und andere Mächtige hatten Banden laut Fachleuten lange bezahlt und geschützt. Nun verfolgen diese eigene Ziele. 2024 verbünden sich die größten und greifen Polizei, Gefängnisse und den Flughafen an [1]."
+    },
+    {
+     "jahr": "2025",
+     "satz": "In keinem Jahr seit 2021 sind hier mehr Tote durch Gewalt belegt: rund 2.400.",
+     "warum": null,
+     "q": [
+      "U"
+     ],
+     "lage": [],
+     "nr": "nu",
+     "text": "Die Banden beherrschen große Teile der Hauptstadt. 2025 ist das Jahr mit den meisten belegten Toten seit 2021: rund 2.400."
+    },
+    {
+     "jahr": "2026",
+     "satz": "Eine größere Truppe aus dem Ausland soll der Polizei helfen.",
+     "warum": "Die Truppe davor war zu klein.",
+     "q": [
+      1,
+      2
+     ],
+     "lage": [
+      [
+       "soldaten",
+       "hilfe",
+       "staat"
+      ],
+      [
+       "banden",
+       "kampf",
+       "staat"
+      ]
+     ],
+     "nr": "2",
+     "text": "Eine Polizeitruppe unter Führung Kenias blieb zu klein. Im April 2026 ersetzt sie eine größere internationale Truppe, die der UN-Sicherheitsrat erlaubt hat [1][2]."
+    },
+    {
+     "jahr": "2026",
+     "satz": "Polizei und Soldaten greifen Banden in einer Vorstadt an. Sehr viele Familien fliehen.",
+     "warum": "Dort herrschten die Banden mehr als zwei Jahre lang.",
+     "q": [
+      4,
+      5,
+      9
+     ],
+     "lage": [
+      [
+       "staat",
+       "kampf",
+       "banden"
+      ],
+      [
+       "soldaten",
+       "hilfe",
+       "staat"
+      ],
+      [
+       "banden",
+       "gewalt",
+       "familien"
+      ]
+     ],
+     "nr": "3",
+     "text": "Polizei und Soldaten greifen nun Banden in der Vorstadt Carrefour an, die dort mehr als zwei Jahre herrschten. Sehr viele Familien fliehen [4][5][9]."
+    },
+    {
+     "jahr": "15. Dezember 2026",
+     "satz": "Der UN-Menschenrechtschef verlangt eine unabhängige Untersuchung zu den Kämpfen in der Vorstadt Carrefour.",
+     "warum": null,
+     "q": [
+      5
+     ],
+     "lage": [
+      [
+       "staat",
+       "kampf",
+       "banden"
+      ]
+     ],
+     "nr": "n0",
+     "text": "Der UN-Menschenrechtschef verlangt eine unabhängige Untersuchung zu diesen Kämpfen [5]."
+    },
+    {
+     "jahr": "22. Dezember 2026",
+     "satz": "Die Regierung kündigt sichere Wege für fliehende Menschen an. Mehr als 30.000 sind seit Ende November geflohen.",
+     "warum": null,
+     "q": [
+      3,
+      4
+     ],
+     "lage": [
+      [
+       "staat",
+       "kampf",
+       "banden"
+      ]
+     ],
+     "nr": "n1",
+     "text": "Mehr als 30.000 Menschen sind seit Ende November geflohen. Die Regierung kündigt sichere Wege für sie an [3][4]."
+    }
+   ]
+  },
+  "entstehung": "Die letzten Wahlen liegen rund zehn Jahre zurück [1]. Im Juli 2021 tötete ein Kommando Präsident Jovenel Moïse, einen gewählten Nachfolger gibt es nicht [1]. Laut Stiftung Wissenschaft und Politik versorgten Politiker, Polizisten und andere Mächtige bewaffnete Gruppen mit Geld und Waffen und schützten sie vor Strafe. Inzwischen verfolgen diese Gruppen eigene Ziele [1]. Anfang 2024 verbündeten sich die größten unter dem Namen Viv Ansanm. Sie griffen Polizeiwachen, Gefängnisse und den Flughafen an, der Regierungschef konnte nicht heimkehren und trat zurück [1]. Waffen kommen trotz UN-Embargo aus den USA [1]. Eine Polizeitruppe unter Führung Kenias blieb zu klein. Im April 2026 wurde sie durch eine größere internationale Truppe ersetzt, die der UN-Sicherheitsrat erlaubt hat [1][2].",
+  "stand": "Am 22. Dezember 2026 teilte die Regierung mit, dass in den Kampfgebieten von Carrefour sichere Wege für fliehende Menschen entstehen [3]. In dieser Vorstadt mit rund 500.000 Einwohnern gehen Polizei und Soldaten aus El Salvador seit dem 2. Dezember gegen bewaffnete Gruppen vor, die dort über zwei Jahre herrschten [4]. Die private Sicherheitsfirma Vectus Global ist beteiligt, bewaffnete Drohnen und Hubschrauber werden eingesetzt [5]. Mehr als 30.000 Menschen sind seit Ende November geflohen, ein Teil mit Booten, die Behörden organisieren [4]. Ein Krankenhaus stellte den Betrieb ein, weil Treibstoff und Sauerstoff fehlten [4]. UN-Menschenrechtschef Volker Türk verlangte am 15. Dezember eine unabhängige Untersuchung [5]. Die meisten Soldaten aus El Salvador gehören nicht zur internationalen Truppe, die Regeln für ihren Einsatz sind nicht öffentlich [6].",
+  "stand_datum": "2026-12-22",
+  "ausblick": "Im Januar 2027 entscheidet sich, ob das politische UN-Büro in Haiti bleibt [6]. Am 31. März endet das Mandat der internationalen Truppe [2]. Gewählt werden soll am 18. Juli, die Stichwahl ist für den 4. Oktober geplant [2]. Viel hängt davon ab, ob Polizei in den Vierteln bleibt und ob Bewaffnete aussteigen können. Dafür gibt es eine nationale Strategie, aber noch keine gesicherte Finanzierung [2]. Besserung hieße: Busse fahren wieder in den Süden, Schulen öffnen, Familien kehren heim. Ein schlechtes Zeichen wäre ein weiterer verschobener Wahltermin.",
+  "umstritten": "Ob die internationale Truppe in Carrefour mitkämpft, ist unklar: Ein Agenturbericht vom 15. Dezember verneint es im Text, seine Bildunterschriften bejahen es [5]. Unbekannt ist, wie viele Getötete unbeteiligt waren. Das Abkommen zwischen Haiti und El Salvador ist nicht veröffentlicht [5].",
+  "blickwinkel": [
+   {
+    "wer": "Simon, Familienvater aus Carrefour",
+    "sicht": "Er floh nachts zu Fuß mit seiner Frau und dem einjährigen Kind. Lebensmittel wurden knapp, die Banken waren zu, Bewaffnete schickten Fliehende zurück, aus der Luft wurde geschossen. Eine Unbekannte gab ihnen Wasser und zeigte ihnen den Weg.",
+    "q": [
+     9
+    ]
+   },
+   {
+    "wer": "Haitis Regierung",
+    "sicht": "Ihr UN-Botschafter Pierre Ericq Pierre dankt El Salvadors Präsident Nayib Bukele für die Soldaten. Der Einsatz habe dem Kampf gegen die Gruppen neuen Schwung gegeben und im Land wie bei Haitianern im Ausland Hoffnung geweckt.",
+    "q": [
+     5
+    ]
+   },
+   {
+    "wer": "Viv Ansanm, das Bündnis der bewaffneten Gruppen",
+    "sicht": "Das Bündnis stellt seinen Kampf als Aufstand der Armen gegen die Oberschicht dar. Im November bat Wilson Joseph, Anführer der Mitgliedsgruppe 400 Mawozo, die UN um Vermittlung. Fachleute halten das eine für Inszenierung und das andere womöglich für einen Versuch, Zeit zu gewinnen.",
+    "q": [
+     1,
+     6
+    ]
+   },
+   {
+    "wer": "UN-Menschenrechtsbüro",
+    "sicht": "Die hohe Zahl der Opfer werfe Fragen auf, wie die Einsätze geführt werden. Die Behörden müssten die Menschen schützen und Hilfe ermöglichen. Das Büro kommt in manche Gegenden nur schwer hinein und hält seine Zählung für unvollständig.",
+    "q": [
+     5
+    ]
+   }
+  ],
+  "groesse": [
+   {
+    "worte": "Etwa jeder zweite Mensch im Land hat nicht genug zu essen.",
+    "beleg": {
+     "zahl": "5,94 Millionen Menschen in akuter Ernährungsunsicherheit (IPC-Stufe 3 und höher)",
+     "bezug": "gemessen an 11,2 Millionen untersuchten Menschen: 5,94 ÷ 11,2 = 53 Prozent; gilt für September 2026 bis Februar 2027",
+     "stand": "2026-10-28",
+     "q": [
+      8
+     ]
+    }
+   },
+   {
+    "worte": "Ungefähr so viele Menschen, wie in München leben, mussten ihr Zuhause verlassen und sind anderswo im Land untergekommen.",
+    "beleg": {
+     "zahl": "knapp 1,5 Millionen Binnenvertriebene",
+     "bezug": "Angabe der UN für das ganze Land, noch ohne die jüngste Flucht aus Carrefour; München hat rund 1,5 Millionen Einwohner",
+     "stand": "2026-12-16",
+     "q": [
+      4
+     ]
+    }
+   },
+   {
+    "worte": "In der umkämpften Vorstadt Carrefour sind neun von zehn Schulen geschlossen.",
+    "beleg": {
+     "zahl": "rund 90 Prozent der Schulen zu, betroffen sind mehr als 127.000 Kinder",
+     "bezug": "Anteil an allen Schulen in Carrefour am 14. Dezember 2026",
+     "stand": "2026-12-14",
+     "q": [
+      4
+     ]
+    }
+   }
+  ],
+  "warum": {
+   "text": "Tagesschau und Deutschlandfunk berichten über Haiti, aber in großen Abständen. Auf der Haiti-Seite der Tagesschau stand am 22. Dezember kein Beitrag zur Flucht aus Carrefour, der neueste war vier Wochen alt. Meist geht es um Banden und Polizei. Das klingt nach Kriminalität und verdeckt, dass hier um Straßen, Häfen und die Macht im Staat gekämpft wird [1]. Dazu kommt die Gewöhnung: Die internationale Truppe ist schon die zwölfte Mission seit 1990 [1]. Und aus den umkämpften Vierteln dringt wenig nach außen, selbst die UN kommen dort nur schwer hinein [5].",
+   "gruende": [
+    "benennung",
+    "dauer",
+    "zugang"
+   ],
+   "art": "einschätzung"
+  },
+  "deutschland": {
+   "text": "Deutschland zahlte bis Mai 2026 gut ein Viertel des Geldes im Fonds für die internationale Truppe, mehr gab nur Kanada [1]. Die Bundeswehr sagte im August Lufttransporte zu, hilft bei der Ausbildung und liefert Schutzausrüstung [7]. Die EU setzte am 16. November 2026 vier der Gruppen auf ihre Sanktionsliste für Menschenrechtsverletzungen [10]."
+  },
+  "deutsch_lesen": [
+   {
+    "medium": "Stiftung Wissenschaft und Politik",
+    "titel": "Kampfansage an Bandenkriminalität in Haiti",
+    "datum": "2026-05-11",
+    "url": "https://www.swp-berlin.org/10.18449/2026A23/"
+   },
+   {
+    "medium": "tagesschau.de",
+    "titel": "El Salvadors Präsident Bukele in Haiti gefeiert",
+    "datum": "2026-11-24",
+    "url": "https://www.tagesschau.de/ausland/amerika/el-salvador-haiti-100.html"
+   }
+  ],
+  "echo": {
+   "bundestag": {
+    "n": 1,
+    "titel": "„Haiti“"
+   },
+   "wiki": {
+    "n": 2043,
+    "titel": "Krise in Haiti seit 2018"
+   }
+  },
+  "quellen": [
+   {
+    "n": 1,
+    "titel": "Kampfansage an Bandenkriminalität in Haiti (SWP-Aktuell 2026/A 23)",
+    "hrsg": "Stiftung Wissenschaft und Politik",
+    "datum": "2026-05-11",
+    "url": "https://www.swp-berlin.org/10.18449/2026A23/",
+    "typ": "forschung",
+    "kontext": "Analyse eines Instituts, das Bundestag und Regierung berät und vom Bund bezahlt wird"
+   },
+   {
+    "n": 2,
+    "titel": "A model for peace operations? Lessons from the Gang Suppression Force in Haiti",
+    "hrsg": "Global Initiative Against Transnational Organized Crime",
+    "datum": "2026-11",
+    "url": "https://globalinitiative.net/wp-content/uploads/2026/11/Sophie-Rutenbar-A-model-for-peace-operations-Lessons-from-the-Gang-Suppression-Force-in-Haiti-GI-TOC-November-2026.pdf",
+    "typ": "forschung",
+    "kontext": "Studie mit Gesprächen vor Ort; die Organisation forscht zu organisierter Kriminalität"
+   },
+   {
+    "n": 3,
+    "titel": "Humanitarian corridors being established in Carrefour to facilitate the evacuation of civilians, informs Emmanuel Ménard",
+    "hrsg": "Le Nouvelliste",
+    "datum": "2026-12-22",
+    "url": "https://lenouvelliste.com/en/article/275150/humanitarian-corridors-being-established-in-carrefour-to-facilitate-the-evacuation-of-civilians-informs-emmanuel-menard",
+    "typ": "medien",
+    "kontext": "Kurzmeldung einer Tageszeitung aus Port-au-Prince, gibt einen Minister der Regierung wieder"
+   },
+   {
+    "n": 4,
+    "titel": "Haiti: Over 30,000 displaced in two weeks as violence grips the capital",
+    "hrsg": "UN News",
+    "datum": "2026-12-16",
+    "url": "https://news.un.org/en/story/2026/12/1169018",
+    "typ": "un",
+    "kontext": "Nachrichtendienst der UN, fasst Angaben eigener Hilfswerke zusammen und wirbt um Hilfe"
+   },
+   {
+    "n": 5,
+    "titel": "UN rights chief denounces killings in anti-gang offensive as thousands of Haitians flee",
+    "hrsg": "CP24 / AFP",
+    "datum": "2026-12-15",
+    "url": "https://www.cp24.com/news/world/2026/12/15/nearly-300-killed-in-nine-days-in-haiti-gangs-crackdown-un/",
+    "typ": "medien",
+    "kontext": "Agenturbericht, stützt sich auf das UN-Menschenrechtsbüro, Behörden und Geflohene"
+   },
+   {
+    "n": 6,
+    "titel": "El Salvador’s Presence and a Gang’s Offer Test Haiti’s Security",
+    "hrsg": "Americas Quarterly",
+    "datum": "2026-11-09",
+    "url": "https://americasquarterly.org/article/el-salvadors-presence-and-a-gangs-offer-test-haitis-security/",
+    "typ": "medien",
+    "kontext": "Analyse einer Politikzeitschrift aus den USA; der Autor warnt vor Verhandlungen ohne Bedingungen"
+   },
+   {
+    "n": 7,
+    "titel": "Verteidigungsministerium unterstützt das VN-Engagement in Haiti",
+    "hrsg": "Bundesministerium der Verteidigung",
+    "datum": "2026-08-16",
+    "url": "https://www.bmvg.de/de/presse/vn-engagement-verteidigungsministerium-unterstuetzt-in-haiti-6142924",
+    "typ": "staat",
+    "kontext": "Pressemitteilung des Ministeriums über den eigenen Beitrag"
+   },
+   {
+    "n": 8,
+    "titel": "Haiti: Acute Food Insecurity Snapshot, September 2026 – June 2027",
+    "hrsg": "IPC (Verbund aus UN, Behörden und Hilfsorganisationen)",
+    "datum": "2026-10-28",
+    "url": "https://fscluster.org/sites/default/files/documents/IPC_Haiti_Acute_Food_Insecurity_Sept2026_June2027_Snapshot.pdf",
+    "typ": "un",
+    "kontext": "Gemeinsame Auswertung nach festem Verfahren; Grundlage für die Verteilung von Hilfe"
+   },
+   {
+    "n": 9,
+    "titel": "Leaving Carrefour, a high-risk operation",
+    "hrsg": "Le Nouvelliste",
+    "datum": "2026-12-09",
+    "url": "https://lenouvelliste.com/en/article/274726/leaving-carrefour-a-high-risk-operation",
+    "typ": "betroffene",
+    "kontext": "Tageszeitung aus Port-au-Prince, lässt einen Geflohenen seine Flucht erzählen"
+   },
+   {
+    "n": 10,
+    "titel": "EU sanctions four Haitian gangs over serious human rights violations",
+    "hrsg": "The Star / Reuters",
+    "datum": "2026-11-17",
+    "url": "https://www.thestar.com.my/news/world/2026/11/17/eu-sanctions-four-haitian-gangs-over-serious-human-rights-violations",
+    "typ": "medien",
+    "kontext": "Agenturmeldung über einen Beschluss der EU-Staaten"
+   },
+   {
+    "n": 11,
+    "titel": "Nayib Bukele aclara que operación salvadoreña en Haití no es una invasión",
+    "hrsg": "Deutsche Welle, veröffentlicht von Teletica",
+    "datum": "2026-10-29",
+    "url": "https://www.teletica.com/deutsche-welle/nayib-bukele-aclara-que-operacion-salvadorena-en-haiti-no-es-una-invasion_420187",
+    "typ": "medien",
+    "kontext": "Deutscher Auslandssender, bezahlt vom deutschen Staat. Der Text gibt die Worte von El Salvadors Präsident wieder."
+   },
+   {
+    "n": 12,
+    "titel": "El Salvador’s Bukele touts military intervention in Haiti",
+    "hrsg": "Al Jazeera",
+    "datum": "2026-11-05",
+    "url": "https://aljazeera.com/news/2026/11/5/el-salvadors-bukele-touts-military-intervention-in-haiti",
+    "typ": "medien",
+    "kontext": "Nachrichtensender aus Katar, den der Staat dort bezahlt. Der Bericht nennt Bukeles Begründung und Kritik daran."
+   },
+   {
+    "n": 13,
+    "titel": "El Salvador put soldiers on the streets of Haiti’s capital. It’s not clear how long they’ll stay.",
+    "hrsg": "The Christian Science Monitor",
+    "datum": "2026-11-23",
+    "url": "https://csmonitor.com/World/Americas/2026/1123/haiti-salvador-gangs-bukele-security",
+    "typ": "medien",
+    "kontext": "Amerikanische Zeitung mit eigener Redaktion, getragen von einer Kirche. Sie ist für ausgewogene Berichte bekannt."
+   },
+   {
+    "n": 14,
+    "titel": "Charta der Vereinten Nationen, Kapitel I: Ziele und Grundsätze",
+    "hrsg": "Vereinte Nationen",
+    "datum": "1945-06-26",
+    "url": "https://www.un.org/en/about-us/un-charter/chapter-1",
+    "typ": "un",
+    "kontext": "Gründungsvertrag von 1945. Er nennt die Ziele der Vereinten Nationen, nicht diesen Ort."
+   }
+  ],
+  "opfer": null,
+  "narrative": [
+   {
+    "k": "banden",
+    "konflikt": {
+     "text": "Die Banden sagen, sie kämpften für die Armen gegen die Reichen.",
+     "q": [
+      1,
+      6
+     ]
+    },
+    "ziele": {
+     "text": "Sie wollen mit den ausländischen Truppen verhandeln.",
+     "q": [
+      1,
+      6
+     ]
+    },
+    "gegner": {
+     "text": "Sie nennen Haitis Politiker die Väter der Banden.",
+     "q": [
+      1,
+      6
+     ]
+    },
+    "unterstuetzer": []
+   },
+   {
+    "k": "staat",
+    "konflikt": {
+     "text": "Der Vertreter bei den Vereinten Nationen sagt, die Soldaten aus El Salvador brächten neuen Schwung und Hoffnung.",
+     "q": [
+      5
+     ]
+    },
+    "ziele": null,
+    "gegner": null,
+    "unterstuetzer": [
+     {
+      "wer": "Vereinigte Staaten (USA)",
+      "konflikt": null,
+      "ziele": {
+       "text": "Die USA nennen als Auftrag der Truppe, die Banden zu bekämpfen, abzuriegeln und abzuschrecken.",
+       "q": [
+        1
+       ]
+      },
+      "gegner": null
+     }
+    ]
+   },
+   {
+    "k": "soldaten",
+    "konflikt": {
+     "text": "El Salvadors Präsident sagt, der Einsatz sei kein Einmarsch. Es gehe nicht um Geld.",
+     "q": [
+      11,
+      12
+     ]
+    },
+    "ziele": {
+     "text": "Er sagt, seine Soldaten sollten den Haitianern helfen, sich zu befreien, und vier Landsleute heimholen.",
+     "q": [
+      11,
+      12
+     ]
+    },
+    "gegner": {
+     "text": "Er sagt, er wolle den Banden eine Lehre erteilen.",
+     "q": [
+      11,
+      12
+     ]
+    },
+    "unterstuetzer": []
+   }
+  ],
+  "befunde": [
+   {
+    "zu": "Regierung und Polizei",
+    "text": "Der Einsatz drängt gegen die Banden. Die Vereinten Nationen melden sehr viele Tote in wenigen Tagen. Sie fordern eine unabhängige Untersuchung.",
+    "q": [
+     1,
+     5
+    ]
+   },
+   {
+    "zu": "Bewaffnete Banden",
+    "text": "Politiker gaben Banden Geld und Waffen. Fachleute halten den Kampf für die Armen für vorgeschoben. Die EU wirft ihnen schwere Gewalt vor.",
+    "q": [
+     1,
+     10
+    ]
+   },
+   {
+    "zu": "Soldaten aus dem Ausland",
+    "text": "Viele Menschen in Haiti freuen sich über die Soldaten. Das Abkommen blieb geheim. Klare Regeln und ein Ende des Einsatzes fehlen.",
+    "q": [
+     5,
+     13
+    ]
+   }
+  ],
+  "stimmen": [
+   {
+    "wer": "Familien in der Hauptstadt",
+    "text": "Ein Vater erzählt: Er floh in der Nacht mit Frau und Kind aus seinem Viertel.",
+    "q": [
+     9
+    ]
+   }
+  ],
+  "eckdaten": {
+   "beginn": {
+    "text": "2021",
+    "hinweis": "Banden übernehmen immer mehr Gebiete",
+    "q": [
+     1
+    ]
+   },
+   "rechte": [
+    {
+     "text": "Fast alle Schulen im Vorort Carrefour sind zu. Das UN-Menschenrechtsbüro verlangt, dass auch die Behörden Menschen bei Einsätzen besser schützen.",
+     "q": [
+      4,
+      5
+     ]
+    }
+   ],
+   "zivil": {
+    "text": "rund 3.000",
+    "von": 3049,
+    "bis": null,
+    "hinweis": "",
+    "q": [
+     "U"
+    ]
+   },
+   "soldaten": {
+    "text": "rund 1.400",
+    "von": 1353,
+    "bis": null,
+    "hinweis": "",
+    "q": [
+     "U"
+    ]
+   },
+   "unklar": {
+    "text": "rund 460",
+    "von": 461,
+    "bis": null,
+    "hinweis": "",
+    "q": [
+     "U"
+    ]
+   },
+   "gezaehlt": {
+    "ab": "Januar 2021",
+    "bis": "November 2026",
+    "gebiet": "ganzes Land",
+    "gesamt": [
+     4579,
+     5111
+    ]
+   },
+   "anmerkung": "Gezählt werden nur Kämpfe und Angriffe bekannter Gruppen. Viele Morde und Überfälle fehlen.",
+   "quellen": {
+    "U": {
+     "hrsg": "UCDP, Universität Uppsala",
+     "titel": "Georeferenced Event Dataset 26.1 und Monatsdaten bis November 2026 (CC BY 4.0), eigene Auswertung",
+     "datum": "2026-11",
+     "url": "https://ucdp.uu.se/downloads/",
+     "kontext": "Forschungsprogramm in Schweden, das seit Jahrzehnten Kriegstote zählt."
+    }
+   },
+   "stand": "2026-12-23"
+  },
+  "zuletzt": [
+   {
+    "d": "2026-12-15",
+    "ort": [
+     "Carrefour",
+     548.2,
+     360.8
+    ],
+    "q": [
+     {
+      "h": "CP24 / AFP",
+      "d": "2026-12-15",
+      "k": "Agenturbericht, stützt sich auf das UN-Menschenrechtsbüro, Behörden und Geflohene",
+      "u": "https://www.cp24.com/news/world/2026/12/15/nearly-300-killed-in-nine-days-in-haiti-gangs-crackdown-un/"
+     },
+     {
+      "h": "UN News",
+      "d": "2026-12-16",
+      "k": "Nachrichtendienst der UN, fasst Angaben eigener Hilfswerke zusammen und wirbt um Hilfe",
+      "u": "https://news.un.org/en/story/2026/12/1169018"
+     }
+    ],
+    "st": 5,
+    "satz": "Die UN zählen in Carrefour 297 Tote in neun Tagen und verlangen eine unabhängige Untersuchung.",
+    "mehr": "Dort gehen Polizei, Soldaten aus El Salvador und die private Firma Vectus Global gegen Banden vor, auch mit bewaffneten Drohnen.",
+    "offen": "Wie viele Tote Zivilisten waren. Laut UN dürfte die Zahl höher liegen, weil manche Viertel kaum erreichbar sind."
+   },
+   {
+    "d": "2026-12-22",
+    "ort": [
+     "Carrefour",
+     548.2,
+     360.8
+    ],
+    "q": [
+     {
+      "h": "Le Nouvelliste",
+      "d": "2026-12-22",
+      "k": "Kurzmeldung einer Tageszeitung aus Port-au-Prince, gibt einen Minister der Regierung wieder",
+      "u": "https://lenouvelliste.com/en/article/275150/humanitarian-corridors-being-established-in-carrefour-to-facilitate-the-evacuation-of-civilians-informs-emmanuel-menard"
+     },
+     {
+      "h": "UN News",
+      "d": "2026-12-16",
+      "k": "Nachrichtendienst der UN, fasst Angaben eigener Hilfswerke zusammen und wirbt um Hilfe",
+      "u": "https://news.un.org/en/story/2026/12/1169018"
+     }
+    ],
+    "st": 6,
+    "satz": "Die Regierung kündigt sichere Wege an, auf denen Menschen die Kampfgebiete verlassen können.",
+    "mehr": "Polizei und Zivilschutz sollen sie einrichten. Seit Ende November sind nach UN-Angaben mehr als 30.000 Menschen geflohen.",
+    "offen": "Wo die Wege verlaufen und ob sie schon offen sind."
+   }
+  ],
+  "vl": "Haiti"
+ },
+ "karte": {
+  "id": "haiti",
+  "name": {
+   "$": "/text/name"
+  },
+  "land": {
+   "$": "/text/land"
+  },
+  "region": {
+   "$": "/text/region"
+  },
+  "art": {
+   "$": "/text/art"
+  },
+  "art2": {
+   "$": "/text/art2"
+  },
+  "kurz": {
+   "$": "/text/kurz"
+  },
+  "stand_datum": {
+   "$": "/text/stand_datum"
+  },
+  "beginn_jahr": {
+   "$": "/text/beginn_jahr"
+  },
+  "x": 548,
+  "y": 358.9,
+  "bekannt": false,
+  "krise": "krieg",
+  "banden": true,
+  "karte": {
+   "wer": "Banden VS Polizei und ausländische Truppen",
+   "seit": {
+    "$": "/text/eckdaten/beginn/text"
+   },
+   "warum": "Mächtige Haitianer versorgten Banden lange mit Geld und Waffen. Nach dem Mord am Präsidenten 2021 fehlte eine gewählte Regierung. 2024 verbündeten sich die größten Banden und griffen den Staat an.",
+   "tote": "Belegt: rund 3.000 Zivilisten, rund 1.400 Kämpfer.",
+   "folgen": "Im Vorort Carrefour sind 9 von 10 Schulen zu. Knapp 1,5 Millionen Vertriebene im Land."
+  },
+  "folgen": [
+   "hunger",
+   "flucht"
+  ],
+  "neu": "2026-12-22",
+  "sb": 17,
+  "nz": {
+   "d": "2026-12-22",
+   "k": "Sichere Wege aus dem Kampfgebiet"
+  },
+  "vl": {
+   "$": "/text/vl"
+  }
+ },
+ "teilen": {
+  "id": "haiti",
+  "name": {
+   "$": "/text/name"
+  },
+  "land": {
+   "$": "/text/land"
+  },
+  "stand": {
+   "$": "/text/stand_datum"
+  },
+  "x": 548,
+  "y": 358.9,
+  "seit": {
+   "$": "/text/eckdaten/beginn/text"
+  },
+  "wer": {
+   "$": "/karte/karte/wer"
+  },
+  "warum": {
+   "$": "/karte/karte/warum"
+  },
+  "worum": {
+   "$": "/text/verlauf/worum"
+  },
+  "q": [
+   "Stiftung Wissenschaft und Politik",
+   "Global Initiative Against Transnational Organized Crime"
+  ],
+  "st": [
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/0/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/0/satz"
+    },
+    "q": [
+     "Stiftung Wissenschaft und Politik"
+    ],
+    "f": {
+     "d": "haiti/0/0",
+     "cap": "Haiti, 7. Juli 2021, am Tag seiner Tötung: Der Leichnam des Präsidenten wird weggebracht.",
+     "von": "Leve Kanpe pou Haiti",
+     "liz": "CC BY 3.0",
+     "a": 0
+    },
+    "p": [
+     [
+      547.4,
+      350.7
+     ],
+     [
+      547.4,
+      356.3
+     ],
+     [
+      548.8,
+      356.3
+     ],
+     [
+      548.8,
+      358.4
+     ],
+     [
+      548.8,
+      360.5
+     ],
+     [
+      549.5,
+      360.5
+     ]
+    ]
+   },
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/1/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/1/satz"
+    },
+    "q": [
+     "Stiftung Wissenschaft und Politik"
+    ],
+    "f": {
+     "d": "haiti/1/0",
+     "cap": "Port-au-Prince, März 2024: Die USA verstärken den Schutz ihrer Botschaft.",
+     "von": "Diplomatischer Sicherheitsdienst der USA",
+     "liz": "gemeinfrei",
+     "a": 0
+    },
+    "p": [
+     [
+      540.4,
+      363.3
+     ],
+     [
+      546.7,
+      361.2
+     ],
+     [
+      547.4,
+      358.4
+     ],
+     [
+      547.4,
+      360.5
+     ],
+     [
+      547.4,
+      361.2
+     ],
+     [
+      548.1,
+      352.8
+     ],
+     [
+      548.1,
+      354.9
+     ],
+     [
+      548.1,
+      356.3
+     ],
+     [
+      548.1,
+      359.1
+     ],
+     [
+      548.1,
+      360.5
+     ],
+     [
+      548.1,
+      361.2
+     ],
+     [
+      548.8,
+      354.9
+     ],
+     [
+      548.8,
+      355.6
+     ],
+     [
+      548.8,
+      356.3
+     ],
+     [
+      548.8,
+      357.7
+     ],
+     [
+      548.8,
+      359.8
+     ],
+     [
+      548.8,
+      360.5
+     ],
+     [
+      548.8,
+      361.2
+     ],
+     [
+      549.5,
+      360.5
+     ],
+     [
+      550.2,
+      361.2
+     ]
+    ]
+   },
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/2/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/2/satz"
+    },
+    "q": [
+     "UCDP"
+    ],
+    "f": {
+     "d": "haiti/2/0",
+     "cap": "Haiti, 18. Juli 2025: Soldaten der Armee beim Besuch des Präsidenten von Kolumbien.",
+     "von": "Fotografía oficial de la Presidencia de Colombia",
+     "liz": "gemeinfrei",
+     "a": 0
+    },
+    "p": [
+     [
+      546.7,
+      361.2
+     ],
+     [
+      547.4,
+      351.4
+     ],
+     [
+      547.4,
+      360.5
+     ],
+     [
+      547.4,
+      361.2
+     ],
+     [
+      548.1,
+      352.8
+     ],
+     [
+      548.1,
+      354.9
+     ],
+     [
+      548.1,
+      356.3
+     ],
+     [
+      548.1,
+      359.1
+     ],
+     [
+      548.1,
+      361.2
+     ],
+     [
+      548.1,
+      361.9
+     ],
+     [
+      548.8,
+      356.3
+     ],
+     [
+      548.8,
+      357.7
+     ],
+     [
+      548.8,
+      360.5
+     ],
+     [
+      548.8,
+      361.2
+     ],
+     [
+      548.8,
+      361.9
+     ],
+     [
+      549.5,
+      359.1
+     ],
+     [
+      549.5,
+      360.5
+     ],
+     [
+      550.2,
+      358.4
+     ],
+     [
+      550.9,
+      357.7
+     ],
+     [
+      550.9,
+      358.4
+     ],
+     [
+      551.6,
+      359.1
+     ]
+    ]
+   },
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/3/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/3/satz"
+    },
+    "q": [
+     "Stiftung Wissenschaft und Politik",
+     "Global Initiative Against Transnational Organized Crime"
+    ],
+    "f": null,
+    "p": [
+     [
+      547.4,
+      356.3
+     ],
+     [
+      547.4,
+      361.2
+     ],
+     [
+      548.1,
+      352.8
+     ],
+     [
+      548.1,
+      356.3
+     ],
+     [
+      548.1,
+      359.1
+     ],
+     [
+      548.8,
+      356.3
+     ],
+     [
+      548.8,
+      360.5
+     ],
+     [
+      548.8,
+      361.2
+     ],
+     [
+      549.5,
+      354.9
+     ],
+     [
+      549.5,
+      360.5
+     ],
+     [
+      550.2,
+      358.4
+     ]
+    ]
+   },
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/4/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/4/satz"
+    },
+    "q": [
+     "UN News",
+     "CP24 / AFP",
+     "Le Nouvelliste"
+    ],
+    "f": null,
+    "p": [
+     [
+      547.4,
+      356.3
+     ],
+     [
+      547.4,
+      361.2
+     ],
+     [
+      548.1,
+      352.8
+     ],
+     [
+      548.1,
+      356.3
+     ],
+     [
+      548.1,
+      359.1
+     ],
+     [
+      548.8,
+      356.3
+     ],
+     [
+      548.8,
+      360.5
+     ],
+     [
+      548.8,
+      361.2
+     ],
+     [
+      549.5,
+      354.9
+     ],
+     [
+      549.5,
+      360.5
+     ],
+     [
+      550.2,
+      358.4
+     ]
+    ]
+   },
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/5/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/5/satz"
+    },
+    "q": [
+     "CP24 / AFP"
+    ],
+    "f": null,
+    "p": [
+     [
+      547.4,
+      356.3
+     ],
+     [
+      547.4,
+      361.2
+     ],
+     [
+      548.1,
+      352.8
+     ],
+     [
+      548.1,
+      356.3
+     ],
+     [
+      548.1,
+      359.1
+     ],
+     [
+      548.8,
+      356.3
+     ],
+     [
+      548.8,
+      360.5
+     ],
+     [
+      548.8,
+      361.2
+     ],
+     [
+      549.5,
+      354.9
+     ],
+     [
+      549.5,
+      360.5
+     ],
+     [
+      550.2,
+      358.4
+     ]
+    ]
+   },
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/6/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/6/satz"
+    },
+    "q": [
+     "Le Nouvelliste",
+     "UN News"
+    ],
+    "f": null,
+    "p": [
+     [
+      547.4,
+      356.3
+     ],
+     [
+      547.4,
+      361.2
+     ],
+     [
+      548.1,
+      352.8
+     ],
+     [
+      548.1,
+      356.3
+     ],
+     [
+      548.1,
+      359.1
+     ],
+     [
+      548.8,
+      356.3
+     ],
+     [
+      548.8,
+      360.5
+     ],
+     [
+      548.8,
+      361.2
+     ],
+     [
+      549.5,
+      354.9
+     ],
+     [
+      549.5,
+      360.5
+     ],
+     [
+      550.2,
+      358.4
+     ]
+    ]
+   }
+  ],
+  "tote": [
+   {
+    "k": "Zivilisten",
+    "t": {
+     "$": "/text/eckdaten/zivil/text"
+    },
+    "h": ""
+   },
+   {
+    "k": "Soldaten und Kämpfer",
+    "t": {
+     "$": "/text/eckdaten/soldaten/text"
+    },
+    "h": ""
+   },
+   {
+    "k": "Nicht zuzuordnen",
+    "t": {
+     "$": "/text/eckdaten/unklar/text"
+    },
+    "h": ""
+   }
+  ],
+  "totq": [
+   "UCDP"
+  ],
+  "zeitraum": "Januar 2021 bis November 2026, ganzes Land",
+  "anm": {
+   "$": "/text/eckdaten/anmerkung"
+  },
+  "totst": {
+   "$": "/text/eckdaten/stand"
+  },
+  "narr": [
+   {
+    "n": {
+     "$": "/text/verlauf/gruppen/1/name"
+    },
+    "t": {
+     "$": "/text/narrative/0/konflikt/text"
+    },
+    "q": [
+     "Stiftung Wissenschaft und Politik",
+     "Americas Quarterly"
+    ]
+   },
+   {
+    "n": {
+     "$": "/text/verlauf/gruppen/0/name"
+    },
+    "t": {
+     "$": "/text/narrative/1/konflikt/text"
+    },
+    "q": [
+     "CP24 / AFP"
+    ]
+   },
+   {
+    "n": {
+     "$": "/text/verlauf/gruppen/2/name"
+    },
+    "t": {
+     "$": "/text/narrative/2/konflikt/text"
+    },
+    "q": [
+     "Deutsche Welle",
+     "Al Jazeera"
+    ]
+   }
+  ],
+  "n": [
+   [
+    "Port-au-Prince",
+    548.6,
+    360.7
+   ],
+   [
+    "Croix-des-Bouquets",
+    549.2,
+    360.5
+   ]
+  ],
+  "vl": {
+   "$": "/text/vl"
+  }
+ },
+ "suche": {
+  "g": [
+   "Regierung und Polizei",
+   "Bewaffnete Banden",
+   "Soldaten aus dem Ausland"
+  ],
+  "w": "Abständen Agenturbericht Ansanm Armen Banken Betrieb Bildunterschriften Booten Bukele Busse Büro Carrefour Deutschlandfunk Dominikanische Einsatzes Ericq Ernährungsunsicherheit Familienvater Finanzierung Fliehende Flughafen Gefängnisse Gewählt Gewöhnung Global Haiti Haiti-Seite Haitianer Haitianern Haitis Hoffnung Hubschrauber Inszenierung Jovenel Kampfgebieten Kanada Kenias Klare Kommando Landsleute Lehre Lufttransporte Mawozo Meist Menschenrechtsverletzungen Mitgliedsgruppe Moïse Mächtige München Nachfolger Nayib Oberschicht Panama Pierre Polizeitruppe Polizeiwachen Polizisten Privatfirma Reiche Reichen Salvador Salvadors Sanktionsliste Sauerstoff Schutzausrüstung Schwung Sicherheitsfirma Simon Stichwahl Stiftung Strafe Strategie Text Türk UN-Botschafter UN-Büro UN-Embargo UN-Menschenrechtschef Unbekannt Unbekannte Ungefähr Vectus Versuch Vierteln Volker Vorstadt Väter Wahltermin Wille Wilson Wissenschaft Zusammen"
+ }
+}

@@ -1,0 +1,942 @@
+{
+ "id": "kuba",
+ "text": {
+  "id": "kuba",
+  "name": "Kuba",
+  "land": "Kuba",
+  "region": "Lateinamerika und Karibik",
+  "lat": 21.8,
+  "lon": -79,
+  "alltag_land": "Kuba",
+  "art": "versorgung",
+  "art2": "herrschaft",
+  "kurz": "Die USA schneiden Kuba weitgehend vom Öl ab, die Staatswirtschaft ist marode: Strom, Wasser, Medikamente und Essen fehlen. Wer protestiert, riskiert Haft.",
+  "beginn_jahr": 2026,
+  "dauer_worte": "Seit fast einem Jahr fehlt das Öl, die Wirtschaft schrumpft schon viel länger",
+  "reichweite": "land",
+  "verlauf": {
+   "wo": "Kuba ist eine Insel in der Karibik, südlich von Florida in den Vereinigten Staaten.",
+   "worum": "In Kuba fehlen Öl, Strom und Essen, und es gibt Streit, wer daran schuld ist.",
+   "menschen": "Strom und Wasser fallen oft aus. Familien lassen Mahlzeiten aus. Wer protestiert, riskiert Gefängnis.",
+   "bleibt": "Kubas Regierung und die Vereinigten Staaten geben sich gegenseitig die Schuld. Laut Kuba wird nicht verhandelt.",
+   "gruppen": [
+    {
+     "k": "kuba",
+     "typ": "regierung",
+     "name": "Kubas Regierung",
+     "wer": "Sie führt das Land und lenkt auch die Wirtschaft.",
+     "will": "Sie sagt, die Sperren aus Amerika seien schuld an der Not.",
+     "q": [
+      7,
+      6
+     ],
+     "helfer": [
+      {
+       "wer": "Russland",
+       "womit": "Es schickte 2026 ein Schiff mit Öl. Ein zweites drehte wieder um.",
+       "grund": "Russland sagt: Kuba ist ein enger Freund. Es darf ihn nicht im Stich lassen.",
+       "eigen": "Fachleute sagen: Es will in Lateinamerika einen Fuß in der Tür behalten.",
+       "q": [
+        11,
+        12
+       ],
+       "kurz": "Russland",
+       "ab": 2026
+      },
+      {
+       "wer": "China",
+       "womit": "Es liefert Solaranlagen und hat viel Reis versprochen.",
+       "grund": null,
+       "eigen": "Fachleute sagen: China denkt auch an die eigene Industrie und an Einfluss.",
+       "q": [
+        12,
+        13
+       ],
+       "kurz": "China",
+       "ab": 2026
+      },
+      {
+       "wer": "Venezuela und Mexiko",
+       "womit": "Sie lieferten lange das meiste Öl. Seit der Ölsperre vom Januar 2026 geht das nicht mehr.",
+       "grund": null,
+       "eigen": null,
+       "q": [
+        6
+       ],
+       "kurz": null
+      }
+     ],
+     "anders": {
+      "text": "Kuba braucht dringend viel Öl. Fachleute sagen: Russland hilft nur begrenzt. Es will wegen Kuba keinen offenen Streit mit den Vereinigten Staaten.",
+      "q": [
+       12
+      ]
+     }
+    },
+    {
+     "k": "usa",
+     "typ": "ausland",
+     "name": "Vereinigte Staaten",
+     "wer": "Das große Nachbarland im Norden, auch USA genannt. Präsident ist Donald Trump.",
+     "will": "Sie sagen, Kubas Führung sei selbst schuld.",
+     "q": [
+      7,
+      9
+     ],
+     "helfer": [
+      {
+       "wer": "Israel und 15 weitere Staaten",
+       "womit": "Sie stimmten 2026 mit den Vereinigten Staaten gegen ein Ende der Sperren. 25 Staaten enthielten sich.",
+       "grund": null,
+       "eigen": null,
+       "q": [
+        7,
+        8
+       ],
+       "kurz": null,
+       "ab": 2026
+      }
+     ],
+     "anders": {
+      "text": "Die EU ist oft ihr Partner, lehnt die Sperren aber ab. Sie schaden den Menschen und auch Firmen aus Europa. Deutschland enthielt sich 2026 der Stimme.",
+      "q": [
+       8,
+       10
+      ]
+     }
+    },
+    {
+     "k": "eu",
+     "typ": "helfer",
+     "name": "Europäische Union",
+     "wer": "Ein Bund vieler Länder in Europa. Er bezahlt Hilfe für Kuba.",
+     "will": "Sie sieht Fehler auf beiden Seiten.",
+     "q": [
+      10
+     ],
+     "helfer": [],
+     "anders": null
+    },
+    {
+     "k": "familien",
+     "typ": "menschen",
+     "name": "Familien auf Kuba",
+     "wer": "Menschen, denen Strom, Wasser, Essen und Medikamente fehlen.",
+     "will": "Eine Mutter wünscht sich ein besseres Kuba.",
+     "q": [
+      6,
+      4
+     ],
+     "helfer": [
+      {
+       "wer": "Vereinte Nationen",
+       "womit": "Sie brachten 2026 sehr vielen Menschen auf Kuba Hilfe.",
+       "grund": "Das ist Auftrag der Vereinten Nationen: Ihre Charta verlangt, Frieden zu sichern und bei Not zusammenzuarbeiten.",
+       "eigen": null,
+       "q": [
+        4,
+        14
+       ],
+       "kurz": "Vereinte Nationen",
+       "ab": 2026
+      },
+      {
+       "wer": "Europäische Union",
+       "womit": "Sie bezahlt Medizin, Essen, Wasser und Strom für die Schwächsten.",
+       "grund": "Die EU sagt: Hilfe für Menschen muss immer möglich sein.",
+       "eigen": null,
+       "q": [
+        10
+       ],
+       "kurz": null
+      }
+     ],
+     "anders": null
+    }
+   ],
+   "stationen": [
+    {
+     "jahr": "1990",
+     "satz": "Bis Anfang der 1990er-Jahre kommt billiges Öl aus der Sowjetunion. Danach verfällt vieles.",
+     "warum": "Menschenrechtler nennen zwei Gründe: schlechte Staatswirtschaft und Amerikas Handelsverbot.",
+     "q": [
+      6
+     ],
+     "lage": [
+      [
+       "usa",
+       "streit",
+       "kuba"
+      ]
+     ],
+     "nr": "0",
+     "text": "Bis Anfang der 1990er-Jahre lebt Kuba von billigem Öl aus der Sowjetunion. Danach verfällt vieles. Human Rights Watch nennt zwei Gründe: die staatlich gelenkte Wirtschaft und das Handelsverbot der USA [6]."
+    },
+    {
+     "jahr": "2025",
+     "satz": "Ein Hurrikan trifft die Insel. Es kommen auch weniger Urlauber, und Amerikas Strafen werden härter.",
+     "warum": null,
+     "q": [
+      4,
+      6
+     ],
+     "lage": [
+      [
+       "usa",
+       "streit",
+       "kuba"
+      ]
+     ],
+     "nr": "1",
+     "text": "Später kommen schärfere US-Sanktionen, weniger Tourismus und im Oktober 2025 ein Hurrikan dazu [4][6]."
+    },
+    {
+     "jahr": "Januar 2026",
+     "satz": "US-Soldaten nehmen Venezuelas Präsidenten fest. Damit fällt ein wichtiger Öllieferant für Kuba aus.",
+     "warum": null,
+     "q": [
+      9
+     ],
+     "lage": [
+      [
+       "usa",
+       "druck",
+       "kuba"
+      ]
+     ],
+     "nr": "n0",
+     "beginn": "Ölsperre der USA",
+     "text": "Im Januar 2026 nehmen US-Soldaten Venezuelas Präsidenten fest. Damit fällt ein wichtiger Öllieferant für Kuba aus [9]."
+    },
+    {
+     "jahr": "2026",
+     "satz": "Aus Venezuela und Mexiko kommt kein Öl mehr.",
+     "warum": "Amerika droht Ländern mit Zöllen, wenn sie Kuba Öl liefern.",
+     "q": [
+      9,
+      6
+     ],
+     "lage": [
+      [
+       "usa",
+       "druck",
+       "kuba"
+      ]
+     ],
+     "nr": "2",
+     "text": "Kurz darauf drohen die USA allen Ländern mit Zöllen, die Kuba Öl liefern. Auch aus Mexiko kommt keines mehr. Kuba fördert weniger als ein Drittel seines Bedarfs [6][9]."
+    },
+    {
+     "jahr": "2026",
+     "satz": "Tag und Nacht fällt der Strom aus. Medikamente und Essen fehlen.",
+     "warum": "Die Kraftwerke erzeugen zu wenig, denn es fehlt Treibstoff.",
+     "q": [
+      1,
+      3,
+      4,
+      6,
+      10
+     ],
+     "lage": [
+      [
+       "usa",
+       "druck",
+       "kuba"
+      ],
+      [
+       "kuba",
+       "druck",
+       "familien"
+      ],
+      [
+       "eu",
+       "hilfe",
+       "familien"
+      ]
+     ],
+     "nr": "3",
+     "text": "Ohne Treibstoff erzeugen die Kraftwerke zu wenig. Tag und Nacht fällt der Strom aus, Medikamente und Essen fehlen [1][3][4][6][10]."
+    },
+    {
+     "jahr": "15. Dezember 2026",
+     "satz": "Die Regierung begnadigt 709 Häftlinge. Menschenrechtsgruppen finden darunter 27 politische Gefangene.",
+     "warum": null,
+     "q": [
+      5
+     ],
+     "lage": [],
+     "nr": "n1",
+     "text": "Mitten in dieser Lage begnadigt die Regierung 709 Häftlinge. Menschenrechtsgruppen finden darunter 27 politische Gefangene [5]."
+    }
+   ]
+  },
+  "entstehung": "Bis Anfang der 1990er-Jahre lebte Kuba von billigem Treibstoff aus der Sowjetunion. Danach verfielen die öffentlichen Dienste. Human Rights Watch nennt zwei Gründe: die unproduktive, vom Staat gelenkte Wirtschaft und das jahrzehntelange Handelsverbot der USA [6]. Später kamen schärfere Sanktionen, der Einbruch des Tourismus und im Oktober 2025 ein Hurrikan hinzu [4][6]. Im Januar 2026 nahmen US-Soldaten Venezuelas Präsidenten fest, damit fiel ein wichtiger Öllieferant aus [9]. Ende Januar drohte US-Präsident Donald Trump allen Ländern mit Zöllen, die Kuba Öl liefern [9]. Auch aus Mexiko kam kein Öl mehr. Kuba selbst fördert weniger als ein Drittel seines Bedarfs [6]. Private Betriebe auf Kuba kaufen dagegen weiter Treibstoff in den USA [2].",
+  "stand": "Am 21. Dezember 2026 und in der Nacht danach gab es in Kuba rund um die Uhr Stromsperren, weil die Kraftwerke zu wenig erzeugten [1]. Drei Tage zuvor setzten die USA weitere Firmen und Personen auf ihre Sanktionsliste. Zwei der Firmen führen chinesische Solaranlagen ein, mit denen Kuba das fehlende Öl ersetzen will [2]. Regierungschef Manuel Marrero sagte Mitte Dezember, das Land habe zuletzt nur 7 Prozent des nötigen Treibstoffs gehabt [3]. Drei Viertel der wichtigsten Medikamente fehlen, Familien lassen Mahlzeiten aus [4]. Am 15. Dezember begnadigte die Regierung 709 Häftlinge. Menschenrechtsgruppen fanden darunter bis zum 17. Dezember 27 politische Gefangene. Im ganzen Land zählte die Organisation Prisoners Defenders Ende November 1.360 politische Gefangene [5]. US-Präsident Donald Trump bringt immer wieder einen Militäreinsatz ins Spiel, Kuba verstärkt seine Verteidigung [9].",
+  "stand_datum": "2026-12-22",
+  "ausblick": "Im Januar 2027 wollen die UN einen neuen Hilfsplan vorlegen. Der Bedarf könnte sich verdoppeln, der bisherige Plan ist nur zu etwa 60 Prozent bezahlt [4]. Für 2027 hat der Staat nach eigenen Angaben Geld für weniger als ein Zehntel der nötigen Lebensmitteleinfuhren [3]. Mit den USA wird laut Kubas Regierung nicht verhandelt, sie sei aber dazu bereit [9]. Entscheidend ist, ob wieder Öltanker anlegen und ob die Sanktionen die Solarenergie bremsen [2]. Gute Zeichen wären kürzere Stromsperren und gefüllte Apotheken, schlechte wären Festnahmen oder ein US-Angriff.",
+  "umstritten": "Strittig ist, wie viel der Not die Sperre der USA verursacht und wie viel die eigene Wirtschaftspolitik. Die Zahl der politischen Gefangenen reicht je nach Zählung von rund 800 [6] bis 1.360 [5]. Auch das Wort Blockade ist umkämpft [7]. Die Stromdaten stammen vom staatlichen Versorger.",
+  "blickwinkel": [
+   {
+    "wer": "Yisel, Reinigungskraft und Mutter von vier Kindern in Havanna",
+    "sicht": "Ein Karton Eier kostet sie fast einen Monatslohn, meist gibt es Reis. Das Wasser kommt manchmal erst um vier Uhr morgens. Mehrere Nachbarn, die mit Töpfen protestierten, wurden abgeholt. Auswandern will sie nicht, sie wünscht sich ein besseres Kuba.",
+    "q": [
+     6
+    ]
+   },
+   {
+    "wer": "Kubas Regierung",
+    "sicht": "Außenminister Bruno Rodríguez macht die Sperre der USA für die Not verantwortlich, vor allem in den Krankenhäusern. Operationen fielen aus, Krebsmittel kämen nicht ins Land. Kuba bedrohe niemanden und wolle in Ruhe gelassen werden.",
+    "q": [
+     7
+    ]
+   },
+   {
+    "wer": "US-Regierung",
+    "sicht": "UN-Botschafter Mike Waltz bestreitet, dass es eine Blockade gibt, und verweist auf US-Exporte nach Kuba. Schuld an der Not sei die eigene Führung, deren vom Militär geführte Firmen den Reichtum des Landes an sich zögen.",
+    "q": [
+     7
+    ]
+   },
+   {
+    "wer": "Europäische Union",
+    "sicht": "Das Handelsverbot der USA schade den Menschen, und seine Wirkung auf andere Länder verstoße gegen das Völkerrecht. Kubas Führung trage aber Mitverantwortung, weil sie schlecht wirtschafte und den Menschen Freiheiten vorenthalte.",
+    "q": [
+     10
+    ]
+   }
+  ],
+  "groesse": [
+   {
+    "worte": "Fast jeder zehnte Mensch im Land bekommt Lebensmittelhilfe.",
+    "beleg": {
+     "zahl": "knapp 1 Million Menschen",
+     "bezug": "laut UN rund 10 Prozent der Bevölkerung",
+     "stand": "2026-12-15",
+     "q": [
+      4
+     ]
+    }
+   },
+   {
+    "worte": "Mehr Menschen, als in Hamburg leben, haben mit Wasserausfällen zu tun, die länger als zwei Wochen dauern.",
+    "beleg": {
+     "zahl": "über 2,3 Millionen Menschen",
+     "bezug": "von Unterbrechungen der Wasserversorgung über mehr als zwei Wochen betroffen; Hamburg hat rund 1,9 Millionen Einwohner",
+     "stand": "2026-12-15",
+     "q": [
+      4
+     ]
+    }
+   },
+   {
+    "worte": "Am Abend, wenn die meisten kochen, fehlt mehr als die Hälfte des benötigten Stroms.",
+    "beleg": {
+     "zahl": "1.290 Megawatt verfügbar bei 2.750 Megawatt Bedarf",
+     "bezug": "Prognose des staatlichen Stromversorgers für die Abendspitze: 2.750 − 1.290 = 1.460 Megawatt Lücke, das sind 53 Prozent; am Vortag fehlten zeitweise 1.712 Megawatt",
+     "stand": "2026-12-22",
+     "q": [
+      1
+     ]
+    }
+   }
+  ],
+  "warum": {
+   "text": "Kuba ist in deutschen Medien kein unbekanntes Thema, die ARD zeigte im November auch den Alltag ohne Strom. In den Schlagzeilen steht aber meist der Machtkampf zwischen Washington und Havanna: Drohungen, Sanktionen, Flugblätter über der Hauptstadt. Dahinter verschwindet, was der Mangel täglich bedeutet. Schon das Wort ist umkämpft: Kuba spricht von Blockade, die USA bestreiten sie [7]. Wer berichtet, gerät schnell in eine Debatte über das System. Und die Krise kommt anders als ein Hurrikan schleichend, wie eine Kubanerin der Agentur APA sagte. So fehlt der eine Tag, an dem eine Meldung hängen könnte.",
+   "gruende": [
+    "ueberlagerung",
+    "benennung",
+    "anlass"
+   ],
+   "art": "einschätzung"
+  },
+  "deutschland": {
+   "text": "Früher stimmte Deutschland in der UN-Vollversammlung gegen das Handelsverbot der USA. Am 28. Oktober 2026 enthielt es sich, ebenso Italien. Die USA hatten zuvor um andere Staaten geworben, laut Kuba auch mit Drohungen [8]. Die EU erhöhte ihre humanitäre Hilfe für Kuba 2026 auf 16 Millionen Euro [10]."
+  },
+  "deutsch_lesen": [
+   {
+    "medium": "tagesschau.de",
+    "titel": "Wie die Kubaner die Krise aushalten",
+    "datum": "2026-11-15",
+    "url": "https://www.tagesschau.de/ausland/amerika/kuba-energiekrise-alltag-100.html"
+   },
+   {
+    "medium": "News (Österreich) / APA",
+    "titel": "Kubas stille Krise: Zwischen Stromausfällen und Mangel",
+    "datum": "2026-04-03",
+    "url": "https://www.news.at/wirtschaft/kuba-krise-2026"
+   }
+  ],
+  "echo": {
+   "bundestag": {
+    "n": 35,
+    "titel": "„Kuba“"
+   },
+   "wiki": {
+    "n": 226,
+    "titel": "Energiekrise in Kuba"
+   }
+  },
+  "quellen": [
+   {
+    "n": 1,
+    "titel": "Apagones en Cuba: prevén una afectación de 1 490 MW en el pico del 22 de diciembre",
+    "hrsg": "Directorio Cubano",
+    "datum": "2026-12-22",
+    "url": "https://www.directoriocubano.info/noticias/apagones-cuba-22-diciembre-2026-actualizacion-20261222/",
+    "typ": "medien",
+    "kontext": "Nachrichtenseite für Kubaner, gibt den Tagesbericht des staatlichen Stromversorgers wieder"
+   },
+   {
+    "n": 2,
+    "titel": "Nuevas sanciones de EE.UU. apuntan al suministro de paneles solares chinos a Cuba",
+    "hrsg": "Bloomberg Línea",
+    "datum": "2026-12-18",
+    "url": "https://www.bloomberglinea.com/latinoamerica/nuevas-sanciones-de-eeuu-apuntan-al-suministro-de-paneles-solares-chinos-a-cuba/",
+    "typ": "medien",
+    "kontext": "Wirtschaftsmedium aus den USA, wertet die Sanktionsliste des US-Finanzministeriums aus"
+   },
+   {
+    "n": 3,
+    "titel": "El régimen destinará menos del 10% de lo necesario para alimentar a los cubanos en 2027",
+    "hrsg": "Diario de Cuba",
+    "datum": "2026-12-18",
+    "url": "https://diariodecuba.com/cuba/1797592242_70321.html",
+    "typ": "medien",
+    "kontext": "Vom Staat unabhängige Onlinezeitung, der Regierung gegenüber sehr kritisch"
+   },
+   {
+    "n": 4,
+    "titel": "Cuba facing its ‘most difficult year’ in decades",
+    "hrsg": "UN News",
+    "datum": "2026-12-15",
+    "url": "https://news.un.org/en/story/2026/12/1169010",
+    "typ": "un",
+    "kontext": "Der UN-Koordinator arbeitet mit Kubas Behörden zusammen und wirbt um Geld für Hilfe"
+   },
+   {
+    "n": 5,
+    "titel": "Aumenta a 27 la cifra de presos políticos excarcelados en Cuba tras el indulto",
+    "hrsg": "Periódico Cubano",
+    "datum": "2026-12-17",
+    "url": "https://www.periodicocubano.com/aumenta-a-27-la-cifra-de-presos-politicos-excarcelados-en-cuba-tras-el-indulto/",
+    "typ": "medien",
+    "kontext": "Regierungskritische Onlinezeitung, fasst Zählungen mehrerer Menschenrechtsgruppen zusammen"
+   },
+   {
+    "n": 6,
+    "titel": "Buscando vida en La Habana",
+    "hrsg": "Human Rights Watch",
+    "datum": "2026-07-07",
+    "url": "https://www.hrw.org/es/feature/2026/07/07/buscando-vida-en-la-habana",
+    "typ": "ngo",
+    "kontext": "Gespräche mit Menschen in Havanna; die Organisation kritisiert Kuba und die USA"
+   },
+   {
+    "n": 7,
+    "titel": "Backing for UN call to end Cuba embargo falls to 20-year low",
+    "hrsg": "UN News",
+    "datum": "2026-10-28",
+    "url": "https://news.un.org/en/story/2026/10/1168694",
+    "typ": "un",
+    "kontext": "Bericht über Debatte und Abstimmung, gibt die Reden beider Seiten wieder"
+   },
+   {
+    "n": 8,
+    "titel": "UN votes to condemn embargo of Cuba despite US lobbying push",
+    "hrsg": "Al Jazeera",
+    "datum": "2026-10-28",
+    "url": "https://www.aljazeera.com/news/2026/10/28/un-votes-to-condemn-embargo-of-cuba-despite-us-lobbying-push",
+    "typ": "medien",
+    "kontext": "Sender aus Katar, vom dortigen Staat finanziert"
+   },
+   {
+    "n": 9,
+    "titel": "Cuba strengthens defences as US military pressure mounts",
+    "hrsg": "Al Jazeera",
+    "datum": "2026-12-18",
+    "url": "https://aljazeera.com/news/2026/12/18/cuba-strengthens-defences-as-us-military-pressure-mounts",
+    "typ": "medien",
+    "kontext": "Sender aus Katar, gibt vor allem Aussagen aus Kubas Parlament und Regierung wieder"
+   },
+   {
+    "n": 10,
+    "titel": "EU Explanation of Vote: Draft resolution A/81/L.5 on the embargo against Cuba",
+    "hrsg": "Europäischer Auswärtiger Dienst",
+    "datum": "2026-10-28",
+    "url": "https://www.eeas.europa.eu/delegations/un-new-york/eu-explanation-vote-un-general-assembly-draft-resolution-a81l5-embargo-imposed-united-states-america_en",
+    "typ": "staat",
+    "kontext": "Offizielle Erklärung der EU zur Abstimmung"
+   },
+   {
+    "n": 11,
+    "titel": "Russia says will continue helping Cuba after first oil shipment arrives",
+    "hrsg": "Al Jazeera",
+    "datum": "2026-04-01",
+    "url": "https://www.aljazeera.com/news/2026/4/1/russia-to-continue-helping-cuba-after-first-oil-shipment-arrives-diplomat",
+    "typ": "medien",
+    "kontext": "Nachrichtensender aus Katar, den der Staat dort bezahlt. Der Bericht gibt die Worte des russischen Außenministeriums wieder."
+   },
+   {
+    "n": 12,
+    "titel": "Could China and Russia Rescue Cuba’s Regime?",
+    "hrsg": "Center for European Policy Analysis (CEPA)",
+    "datum": "2026-10-21",
+    "url": "https://cepa.org/article/could-china-and-russia-rescue-cubas-regime/",
+    "typ": "forschung",
+    "kontext": "Forschungsinstitut in Washington, das für ein starkes Bündnis des Westens eintritt. Es sieht Russland und China kritisch."
+   },
+   {
+    "n": 13,
+    "titel": "Cuba thanks China for rice shipment amid worsening humanitarian conditions",
+    "hrsg": "Al Jazeera",
+    "datum": "2026-05-24",
+    "url": "https://www.aljazeera.com/news/2026/5/24/cuba-thanks-china-for-rice-shipment-amid-worsening-humanitarian-conditions",
+    "typ": "medien",
+    "kontext": "Nachrichtensender aus Katar, den der Staat dort bezahlt. Der Bericht beschreibt Chinas Hilfe und die Lage auf Kuba."
+   },
+   {
+    "n": 14,
+    "titel": "Charta der Vereinten Nationen, Kapitel I: Ziele und Grundsätze",
+    "hrsg": "Vereinte Nationen",
+    "datum": "1945-06-26",
+    "url": "https://www.un.org/en/about-us/un-charter/chapter-1",
+    "typ": "un",
+    "kontext": "Gründungsvertrag von 1945. Er nennt die Ziele der Vereinten Nationen, nicht diesen Ort."
+   }
+  ],
+  "opfer": null,
+  "narrative": [
+   {
+    "k": "eu",
+    "konflikt": {
+     "text": "Die EU sagt, die Sperren schadeten den Menschen. Auch Fehler der Führung hätten viel zur Krise beigetragen.",
+     "q": [
+      10
+     ]
+    },
+    "ziele": {
+     "text": "Sie will den Schwächsten helfen und Firmen aus Europa vor den amerikanischen Regeln schützen.",
+     "q": [
+      10
+     ]
+    },
+    "gegner": null,
+    "unterstuetzer": []
+   },
+   {
+    "k": "kuba",
+    "konflikt": {
+     "text": "Die Regierung sagt, die Sperren der Vereinigten Staaten seien schuld an der Not. Kuba bedrohe niemanden.",
+     "q": [
+      7,
+      9
+     ]
+    },
+    "ziele": {
+     "text": "Das Parlament sagt, Kuba entscheide selbst über sich. Streit solle durch Gespräche gelöst werden.",
+     "q": [
+      7,
+      9
+     ]
+    },
+    "gegner": {
+     "text": "Sie sagt, die Vereinigten Staaten sperrten das Land ab.",
+     "q": [
+      7,
+      9
+     ]
+    },
+    "unterstuetzer": [
+     {
+      "wer": "Russland",
+      "konflikt": null,
+      "ziele": {
+       "text": "Russland nennt Kuba einen engen Freund, den es nicht im Stich lassen dürfe.",
+       "q": [
+        11,
+        12
+       ]
+      },
+      "gegner": null
+     }
+    ]
+   },
+   {
+    "k": "usa",
+    "konflikt": {
+     "text": "Die Vereinigten Staaten sagen, es gebe keine Blockade.",
+     "q": [
+      7
+     ]
+    },
+    "ziele": null,
+    "gegner": {
+     "text": "Sie sagen, Kubas Führung sei selbst schuld. Firmen der Armee nähmen sich den Reichtum.",
+     "q": [
+      7
+     ]
+    },
+    "unterstuetzer": []
+   }
+  ],
+  "befunde": [
+   {
+    "zu": "Kubas Regierung",
+    "text": "Die Sperren verschärfen die Not. Das sagen auch die Vereinten Nationen. Die EU und Menschenrechtler sehen auch Fehler der eigenen Führung.",
+    "q": [
+     4,
+     6,
+     10
+    ]
+   },
+   {
+    "zu": "Vereinigte Staaten",
+    "text": "Es gibt Handel mit Kuba, und die Führung macht Fehler. Die Vereinigten Staaten bremsen seit Januar 2026 Öllieferungen. Das verschärft die Not.",
+    "q": [
+     4,
+     6,
+     7,
+     9
+    ]
+   },
+   {
+    "zu": "Europäische Union",
+    "text": "Auch Human Rights Watch nennt beides: die Sperren und die schlecht gelenkte Wirtschaft des Staates.",
+    "q": [
+     6
+    ]
+   }
+  ],
+  "stimmen": [
+   {
+    "wer": "Familien auf Kuba",
+    "text": "Eine Mutter erzählt: Essen gibt es, aber es ist sehr teuer. Sie weiß oft nicht, wie viel auf den Tisch kommt.",
+    "q": [
+     6
+    ]
+   }
+  ],
+  "eckdaten": {
+   "beginn": {
+    "text": "2026",
+    "hinweis": "Ölsperre der USA",
+    "q": [
+     9,
+     6
+    ]
+   },
+   "rechte": [
+    {
+     "text": "Je nach Zählung sitzen rund 800 bis 1.360 politische Gefangene in Haft.",
+     "q": [
+      6,
+      5
+     ]
+    }
+   ],
+   "kein": {
+    "text": "Hier geht es nicht um einen Krieg vor Ort",
+    "hinweis": "Hier geht es um Mangel und Unterdrückung."
+   },
+   "anmerkung": "",
+   "quellen": {},
+   "stand": "2026-12-23"
+  },
+  "zuletzt": [
+   {
+    "d": "2026-12-15",
+    "ort": [
+     "Havanna",
+     501.3,
+     327.8
+    ],
+    "q": [
+     {
+      "h": "Periódico Cubano",
+      "d": "2026-12-17",
+      "k": "Regierungskritische Onlinezeitung, fasst Zählungen mehrerer Menschenrechtsgruppen zusammen",
+      "u": "https://www.periodicocubano.com/aumenta-a-27-la-cifra-de-presos-politicos-excarcelados-en-cuba-tras-el-indulto/"
+     }
+    ],
+    "st": 5,
+    "satz": "Die Regierung begnadigt 709 Häftlinge. Unabhängige Gruppen finden darunter mindestens 27 politische Gefangene.",
+    "mehr": "Die Regierung nennt Weihnachten und ihr Verhältnis zum Vatikan als Grund.",
+    "offen": "Wer auf der Liste steht. Sie wurde nicht ganz veröffentlicht. Kuba bestreitet, auf Druck der USA zu handeln."
+   },
+   {
+    "d": "2026-12-18",
+    "ort": [
+     "Havanna",
+     501.3,
+     327.8
+    ],
+    "q": [
+     {
+      "h": "Bloomberg Línea",
+      "d": "2026-12-18",
+      "k": "Wirtschaftsmedium aus den USA, wertet die Sanktionsliste des US-Finanzministeriums aus",
+      "u": "https://www.bloomberglinea.com/latinoamerica/nuevas-sanciones-de-eeuu-apuntan-al-suministro-de-paneles-solares-chinos-a-cuba/"
+     },
+     {
+      "h": "Directorio Cubano",
+      "d": "2026-12-22",
+      "k": "Nachrichtenseite für Kubaner, gibt den Tagesbericht des staatlichen Stromversorgers wieder",
+      "u": "https://www.directoriocubano.info/noticias/apagones-cuba-22-diciembre-2026-actualizacion-20261222/"
+     }
+    ],
+    "satz": "Die USA setzen Firmen auf ihre Sanktionsliste, die chinesische Solaranlagen nach Kuba bringen.",
+    "mehr": "Die USA sagen, Kuba umgehe damit Strafen gegen seine Energieversorgung. Kubas Außenminister sagt, Druck ersetze kein Gespräch.",
+    "offen": "Wie stark das die Stromversorgung trifft. Schon jetzt fällt der Strom oft aus."
+   }
+  ],
+  "vl": "Kuba"
+ },
+ "karte": {
+  "id": "kuba",
+  "name": {
+   "$": "/text/name"
+  },
+  "land": {
+   "$": "/text/land"
+  },
+  "region": {
+   "$": "/text/region"
+  },
+  "art": {
+   "$": "/text/art"
+  },
+  "art2": {
+   "$": "/text/art2"
+  },
+  "kurz": {
+   "$": "/text/kurz"
+  },
+  "stand_datum": {
+   "$": "/text/stand_datum"
+  },
+  "beginn_jahr": {
+   "$": "/text/beginn_jahr"
+  },
+  "x": 517.2,
+  "y": 337.2,
+  "bekannt": false,
+  "krise": "politik",
+  "unter": "Wirtschaftskrise",
+  "karte": {
+   "wer": "USA VS Kubas Regierung",
+   "seit": {
+    "$": "/text/eckdaten/beginn/text"
+   },
+   "warum": "Kubas Staatswirtschaft ist schwach, dazu kommt das alte Handelsverbot der USA. Im Januar 2026 fiel Venezuela als Öllieferant aus. Dann drohten die USA allen mit Zöllen, die Kuba Öl liefern.",
+   "tote": "Keine geprüfte Zahl.",
+   "folgen": "Strom reicht am Abend nur für knapp die Hälfte des Bedarfs."
+  },
+  "folgen": [
+   "hunger"
+  ],
+  "neu": "2026-12-22",
+  "sb": 31,
+  "nz": {
+   "d": "2026-12-18",
+   "k": "USA strafen Solarfirmen"
+  },
+  "vl": {
+   "$": "/text/vl"
+  }
+ },
+ "teilen": {
+  "id": "kuba",
+  "name": {
+   "$": "/text/name"
+  },
+  "land": {
+   "$": "/text/land"
+  },
+  "stand": {
+   "$": "/text/stand_datum"
+  },
+  "x": 517.2,
+  "y": 337.2,
+  "seit": {
+   "$": "/text/eckdaten/beginn/text"
+  },
+  "wer": {
+   "$": "/karte/karte/wer"
+  },
+  "warum": {
+   "$": "/karte/karte/warum"
+  },
+  "worum": {
+   "$": "/text/verlauf/worum"
+  },
+  "q": [
+   "Human Rights Watch",
+   "UN News",
+   "Al Jazeera",
+   "Bloomberg Línea"
+  ],
+  "st": [
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/0/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/0/satz"
+    },
+    "q": [
+     "Human Rights Watch"
+    ],
+    "f": {
+     "d": "kuba/0/0",
+     "cap": "Havanna, Juli 2011: Straße in der Altstadt.",
+     "von": "Emmanuel Huybrechts",
+     "liz": "CC BY 2.0",
+     "a": 1
+    },
+    "p": []
+   },
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/1/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/1/satz"
+    },
+    "q": [
+     "UN News",
+     "Human Rights Watch"
+    ],
+    "f": null,
+    "p": []
+   },
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/2/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/2/satz"
+    },
+    "q": [
+     "Al Jazeera"
+    ],
+    "f": null,
+    "p": []
+   },
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/3/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/3/satz"
+    },
+    "q": [
+     "Al Jazeera",
+     "Human Rights Watch"
+    ],
+    "f": null,
+    "p": []
+   },
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/4/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/4/satz"
+    },
+    "q": [
+     "Directorio Cubano",
+     "Diario de Cuba",
+     "UN News",
+     "Human Rights Watch",
+     "Europäischer Auswärtiger Dienst"
+    ],
+    "f": null,
+    "p": []
+   },
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/5/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/5/satz"
+    },
+    "q": [
+     "Periódico Cubano"
+    ],
+    "f": null,
+    "p": []
+   }
+  ],
+  "tote": [],
+  "totq": [],
+  "zeitraum": "",
+  "anm": "",
+  "totst": {
+   "$": "/text/eckdaten/stand"
+  },
+  "narr": [
+   {
+    "n": {
+     "$": "/text/verlauf/gruppen/2/name"
+    },
+    "t": {
+     "$": "/text/narrative/0/konflikt/text"
+    },
+    "q": [
+     "Europäischer Auswärtiger Dienst"
+    ]
+   },
+   {
+    "n": {
+     "$": "/text/verlauf/gruppen/0/name"
+    },
+    "t": {
+     "$": "/text/narrative/1/konflikt/text"
+    },
+    "q": [
+     "UN News",
+     "Al Jazeera"
+    ]
+   },
+   {
+    "n": {
+     "$": "/text/verlauf/gruppen/1/name"
+    },
+    "t": {
+     "$": "/text/narrative/2/konflikt/text"
+    },
+    "q": [
+     "UN News"
+    ]
+   }
+  ],
+  "n": [
+   [
+    "Havanna",
+    501.3,
+    327.7
+   ],
+   [
+    "Santiago de Cuba",
+    531.7,
+    350
+   ],
+   [
+    "Hafen Matanzas",
+    505.6,
+    328.2
+   ]
+  ],
+  "vl": {
+   "$": "/text/vl"
+  }
+ },
+ "suche": {
+  "g": [
+   "Kubas Regierung",
+   "Vereinigte Staaten",
+   "Europäische Union"
+  ],
+  "w": "Abend Abendspitze Amerikas Apotheken Auswandern Bedarfs Betriebe Bruno Dahinter Debatte Defenders Dienste Donald Eier Einbruch Fehler Florida Flugblätter Freiheiten Freund Gefangenen Handelsverbot Havanna Hurrikan Häftlinge Industrie Italien Karton Kraftwerke Krankenhäusern Krebsmittel Kuba Kubanerin Kubas Lebensmitteleinfuhren Lebensmittelhilfe Lücke Machtkampf Mahlzeiten Mangel Manuel Marrero Medikamente Megawatt Mexiko Mike Militäreinsatz Mitverantwortung Monatslohn Operationen Prisoners Private Reichtum Reinigungskraft Rodríguez Sanktionsliste Schiff Schwächsten Solaranlagen Solarenergie Sowjetunion Sperre Spiel Staatswirtschaft Stich Stimme Stromdaten Stroms Stromsperren Stromversorgers System Tisch Tourismus Treibstoffs Töpfen UN-Botschafter UN-Vollversammlung US-Angriff US-Exporte US-Präsident US-Regierung US-Soldaten Unterbrechungen Urlauber Venezuela Venezuelas Versorger Vortag Völkerrecht Waltz Washington Wasserausfällen Wasserversorgung Wirkung Wirtschaftspolitik Yisel Zehntel Zöllen Öllieferant Öllieferungen Ölsperre Öltanker"
+ }
+}

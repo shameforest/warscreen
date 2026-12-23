@@ -1,0 +1,538 @@
+{
+ "id": "kongo-ebola",
+ "text": {
+  "id": "kongo-ebola",
+  "name": "DR Kongo, Ebola im Osten",
+  "land": "DR Kongo",
+  "region": "Zentralafrika",
+  "lat": 1.1,
+  "lon": 30,
+  "alltag_land": "DR Kongo",
+  "art": "natur",
+  "art2": "versorgung",
+  "kurz": "Seit Mai 2026 breitet sich im Osten der DR Kongo Ebola aus. Gegen diese Art des Virus ist kein Impfstoff zugelassen. Kämpfe und Misstrauen erschweren die Hilfe.",
+  "beginn_jahr": 2026,
+  "dauer_worte": "Seit gut sieben Monaten",
+  "reichweite": "grenzen",
+  "eckdaten": {
+   "beginn": {
+    "text": "2026",
+    "hinweis": "Ebola bricht im Mai aus",
+    "q": [
+     1
+    ]
+   },
+   "zivil": {
+    "text": "6.710 bestätigte Tote durch Ebola",
+    "von": 6710,
+    "bis": null,
+    "hinweis": "Stand 15. Dezember, bei 13.392 bestätigten Fällen. Die EU-Behörde ECDC hält die wahre Zahl für höher. Die Zahlen ändern sich täglich.",
+    "q": [
+     1,
+     4
+    ]
+   },
+   "rechte": [
+    {
+     "text": "125 Angriffe auf Gesundheitsdienste hat die Weltgesundheitsorganisation bestätigt. Dabei starben 7 Menschen, 42 wurden verletzt.",
+     "q": [
+      1
+     ]
+    },
+    {
+     "text": "Rund sechs von zehn Toten starben außerhalb der Behandlungszentren.",
+     "q": [
+      2
+     ]
+    }
+   ],
+   "anmerkung": "",
+   "quellen": {},
+   "not": 1,
+   "stand": "2026-12-23"
+  },
+  "verlauf": {
+   "wo": "Betroffen ist vor allem der Osten der Demokratischen Republik Kongo, an der Grenze zu Uganda.",
+   "worum": "Ein gefährliches Virus breitet sich aus. In der gleichen Gegend kämpfen bewaffnete Gruppen.",
+   "menschen": "Viele Familien haben mehrere Angehörige verloren. Manche sind zugleich vor Kämpfen geflohen.",
+   "bleibt": "Impfstoffe und Medikamente werden noch erprobt. Nicht alle Kontakte von Kranken werden gefunden.",
+   "gruppen": [
+    {
+     "k": "helfer",
+     "typ": "helfer",
+     "name": "Ärzte und Helfer",
+     "wer": "Kongolesische Teams, die Weltgesundheitsorganisation und Hilfsorganisationen.",
+     "will": "Sie wollen Kranke behandeln und Ansteckungen stoppen.",
+     "q": [
+      1,
+      3
+     ],
+     "helfer": [],
+     "sagt": null,
+     "anders": null,
+     "recht": null
+    },
+    {
+     "k": "bewaffnete",
+     "typ": "bewaffnete",
+     "name": "Bewaffnete Gruppen",
+     "wer": "Mehrere Gruppen kämpfen im Osten des Landes gegen den Staat und gegeneinander.",
+     "will": null,
+     "q": [
+      2,
+      3
+     ],
+     "helfer": [],
+     "sagt": null,
+     "anders": null,
+     "recht": null
+    },
+    {
+     "k": "menschen",
+     "typ": "menschen",
+     "name": "Menschen im Ostkongo",
+     "wer": "Sie leben mit dem Virus und mit den Kämpfen.",
+     "will": null,
+     "q": [
+      5
+     ],
+     "helfer": [],
+     "sagt": {
+      "text": "Ein Vater aus Bunia hat sechs Angehörige verloren. Er wünscht sich Frieden.",
+      "q": [
+       5
+      ]
+     },
+     "anders": null,
+     "recht": null
+    }
+   ],
+   "stationen": [
+    {
+     "jahr": "Mai 2026",
+     "satz": "Der Ausbruch wird bekannt. Die Hilfe läuft an.",
+     "warum": null,
+     "q": [
+      1
+     ],
+     "lage": [
+      [
+       "helfer",
+       "hilfe",
+       "menschen"
+      ]
+     ],
+     "nr": "0",
+     "beginn": "Ebola bricht im Mai aus",
+     "text": "Im Mai 2026 wird im Osten der DR Kongo ein Ausbruch von Ebola bekannt. Gegen diese seltene Art des Virus gibt es keinen zugelassenen Impfstoff [1]."
+    },
+    {
+     "jahr": "Herbst 2026",
+     "satz": "Das Virus erreicht immer mehr Gegenden. Helfer und Kliniken werden angegriffen.",
+     "warum": "Manche Menschen misstrauen den Helfern, es gibt viele Gerüchte.",
+     "q": [
+      1,
+      3
+     ],
+     "lage": [
+      [
+       "helfer",
+       "hilfe",
+       "menschen"
+      ]
+     ],
+     "nr": "1",
+     "text": "Das Virus erreicht immer mehr Gegenden. Dort kämpfen auch bewaffnete Gruppen. Manche Menschen misstrauen den Helfern [3]. 125 Angriffe auf Gesundheitsdienste sind bestätigt [1]."
+    },
+    {
+     "jahr": "Dezember 2026",
+     "satz": "Der Chef der Weltgesundheitsorganisation bittet um eine lange Waffenruhe.",
+     "warum": null,
+     "q": [
+      2
+     ],
+     "lage": [
+      [
+       "helfer",
+       "hilfe",
+       "menschen"
+      ]
+     ],
+     "nr": "2",
+     "text": "Mitte Dezember sind 13.392 Fälle und 6.710 Tote bestätigt [1]. Der Chef der Weltgesundheitsorganisation bittet alle Kämpfenden um mindestens sechs Monate Waffenruhe [2]."
+    }
+   ]
+  },
+  "entstehung": "Der Ausbruch begann im Mai 2026 [1]. Ursache ist das Bundibugyo-Virus, eine seltene Art von Ebola. Gegen sie gibt es weder einen zugelassenen Impfstoff noch ein zugelassenes Medikament, beides wird in Studien erprobt [1][5]. Am stärksten betroffen sind die Provinzen Ituri und Nord-Kivu, in denen seit Jahren gekämpft wird. Helfer berichten außerdem von Misstrauen und Gerüchten, von fehlender Schutzausrüstung und von gekürzten Hilfsgeldern. Ein Teil des Personals wurde nicht bezahlt und streikte [3].",
+  "stand": "Bis zum 15. Dezember 2026 zählte die Weltgesundheitsorganisation 13.392 bestätigte Fälle in acht Provinzen, 8.647 davon in Ituri und 3.982 in Nord-Kivu. 3.782 Erkrankte sind genesen [1]. In Uganda gab es 20 Fälle, in Kenia 9, in Nigeria einen. Nur 74,4 Prozent der bekannten Kontaktpersonen wurden beobachtet [4]. Rund 2.000 Betten stehen bereit [3]. In Beni sagt ein Pfleger, die Fälle gingen zurück, trotzdem müssten die Menschen wachsam bleiben [5].",
+  "ausblick": "Tedros Adhanom Ghebreyesus, Chef der Weltgesundheitsorganisation, bittet alle Kämpfenden um mindestens sechs Monate Waffenruhe. Waffenruhen allein würden die Epidemie aber nicht beenden [2]. Das Risiko für Menschen in der EU stuft die Behörde ECDC als sehr gering ein [4]. Die Weltgesundheitsorganisation rät von Reise- und Handelsbeschränkungen ab [1].",
+  "umstritten": "Unsicher ist das wahre Ausmaß: Die EU-Behörde ECDC geht von mehr Fällen aus als gemeldet, weil Daten fehlen und nicht alle Kontakte verfolgt werden [4]. Auch die Zahl der Angriffe auf Gesundheitsdienste schwankt: 125 sind bestätigt, 138 gemeldet [1][2].",
+  "blickwinkel": [
+   {
+    "wer": "Londjiringa Budhe, 45, aus Bunia",
+    "sicht": "Er floh vor Kämpfen und verlor in diesem Jahr sechs Angehörige, darunter seine Mutter und zwei Brüder. Er fragt, wie man so Weihnachten feiern soll.",
+    "q": [
+     5
+    ]
+   },
+   {
+    "wer": "Rachel Kahingi, 29, arbeitet in einer Apotheke in Beni",
+    "sicht": "Nach dem Tod von Verwandten und Bekannten spürt sie eine tiefe Leere.",
+    "q": [
+     5
+    ]
+   },
+   {
+    "wer": "Sandra Butoto, Hilfsorganisation Ugeafi",
+    "sicht": "Die Gesundheitseinrichtungen seien nicht vorbereitet.",
+    "q": [
+     3
+    ]
+   },
+   {
+    "wer": "Tedros Adhanom Ghebreyesus, Weltgesundheitsorganisation",
+    "sicht": "Frieden sei nötig, um das Virus zu besiegen. Er bittet um eine Waffenruhe von mindestens sechs Monaten.",
+    "q": [
+     2
+    ]
+   }
+  ],
+  "groesse": [
+   {
+    "worte": "Etwa die Hälfte der bestätigten Erkrankten ist gestorben.",
+    "beleg": {
+     "zahl": "6.710 von 13.392",
+     "bezug": "bestätigte Fälle in der DR Kongo",
+     "stand": "2026-12-15",
+     "q": [
+      1
+     ]
+    }
+   },
+   {
+    "worte": "Das Virus wurde in acht Provinzen nachgewiesen.",
+    "beleg": {
+     "zahl": "8 Provinzen, 69 Gesundheitszonen",
+     "bezug": "DR Kongo",
+     "stand": "2026-12-15",
+     "q": [
+      1
+     ]
+    }
+   }
+  ],
+  "deutschland": {
+   "text": "Einzelne Erkrankte wurden zur Behandlung nach Europa geflogen, auch nach Deutschland. Das Risiko für die Bevölkerung in der EU gilt als sehr gering [4]."
+  },
+  "warum": {
+   "text": "Über Ebola wird berichtet, wenn Zahlen steigen oder ein Fall in ein anderes Land kommt. Weniger sichtbar ist, dass sich das Virus in einem Kriegsgebiet ausbreitet und die Kämpfe die Hilfe bremsen [2][3]. Hinzu kommt, dass die Zahlen unsicher sind, weil nicht alle Kranken und Kontakte erfasst werden [4]. Den Krieg in der gleichen Gegend zeigen die Orte Ituri und Beni auf dieser Karte.",
+   "gruende": [
+    "ueberlagerung",
+    "zahlen",
+    "zugang"
+   ],
+   "art": "einschätzung"
+  },
+  "deutsch_lesen": [
+   {
+    "medium": "Deutsches Ärzteblatt",
+    "titel": "Ebolaepidemie in der DR Kongo: Kein Ende in Sicht",
+    "datum": "2026-12-10",
+    "url": "https://www.aerzteblatt.de/archiv/ebolaepidemie-in-der-dr-kongo-kein-ende-in-sicht-bc735ce7-b09f-4225-93d3-43491dc62c8a"
+   }
+  ],
+  "stand_datum": "2026-12-23",
+  "quellen": [
+   {
+    "n": 1,
+    "titel": "Ebola disease caused by Bundibugyo virus - Democratic Republic of the Congo",
+    "hrsg": "Weltgesundheitsorganisation",
+    "datum": "2026-12-18",
+    "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON636",
+    "typ": "un",
+    "kontext": "Lagebericht mit bestätigten Fällen, Stand 15. Dezember."
+   },
+   {
+    "n": 2,
+    "titel": "WHO Director-General returns to the Democratic Republic of the Congo to stress need for peace to support the fight against Ebola",
+    "hrsg": "Weltgesundheitsorganisation",
+    "datum": "2026-12-17",
+    "url": "https://www.who.int/news/item/17-12-2026-who-director-general-returns-to-the-democratic-republic-of-the-congo-to-stress-need-for-peace-to-support-the-fight-against-ebola",
+    "typ": "un",
+    "kontext": "Mitteilung zum Besuch des Generaldirektors."
+   },
+   {
+    "n": 3,
+    "titel": "Ebolaepidemie in der DR Kongo: Kein Ende in Sicht",
+    "hrsg": "Deutsches Ärzteblatt",
+    "datum": "2026-12-10",
+    "url": "https://www.aerzteblatt.de/archiv/ebolaepidemie-in-der-dr-kongo-kein-ende-in-sicht-bc735ce7-b09f-4225-93d3-43491dc62c8a",
+    "typ": "medien",
+    "kontext": "Fachzeitschrift für Ärztinnen und Ärzte, mit Stimmen von Helfern."
+   },
+   {
+    "n": 4,
+    "titel": "Ebola disease outbreak caused by Bundibugyo virus – Multi-country – 2026",
+    "hrsg": "Europäisches Zentrum für die Prävention und die Kontrolle von Krankheiten",
+    "datum": "2026-12-17",
+    "url": "https://www.ecdc.europa.eu/en/public-health-events/2026-eip-00026/2026-12-17",
+    "typ": "staat",
+    "kontext": "EU-Behörde, bewertet jede Woche das Risiko für Europa."
+   },
+   {
+    "n": 5,
+    "titel": "Families grieving Ebola deaths in Congo wish for a little Christmas joy",
+    "hrsg": "AP über ABC News",
+    "datum": "2026-12-22",
+    "url": "https://abcnews.com/Health/wireStory/families-grieving-ebola-deaths-congo-christmas-joy-139139490",
+    "typ": "medien",
+    "kontext": "Agenturreportage aus Bunia und Beni."
+   }
+  ],
+  "narrative": [],
+  "befunde": [],
+  "stimmen": [],
+  "echo": [],
+  "zuletzt": [
+   {
+    "d": "2026-12-15",
+    "ort": [
+     "Bunia",
+     1106.9,
+     486.5
+    ],
+    "q": [
+     {
+      "h": "Weltgesundheitsorganisation",
+      "d": "2026-12-18",
+      "k": "Lagebericht mit bestätigten Fällen, Stand 15. Dezember.",
+      "u": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON636"
+     },
+     {
+      "h": "Europäisches Zentrum für die Prävention und die Kontrolle von Krankheiten",
+      "d": "2026-12-17",
+      "k": "EU-Behörde, bewertet jede Woche das Risiko für Europa.",
+      "u": "https://www.ecdc.europa.eu/en/public-health-events/2026-eip-00026/2026-12-17"
+     }
+    ],
+    "st": 2,
+    "satz": "Die Weltgesundheitsorganisation zählt 13.392 bestätigte Ebola-Fälle und 6.710 Tote.",
+    "mehr": "Die meisten Fälle liegen in Ituri und Nord-Kivu. Die EU-Behörde ECDC hält die wahre Zahl für höher.",
+    "offen": "Ob alle Kontakte von Kranken gefunden werden. Zuletzt wurden drei Viertel der bekannten Kontaktpersonen beobachtet."
+   },
+   {
+    "d": "2026-12-17",
+    "ort": [
+     "Bunia",
+     1106.9,
+     486.5
+    ],
+    "q": [
+     {
+      "h": "Weltgesundheitsorganisation",
+      "d": "2026-12-17",
+      "k": "Mitteilung zum Besuch des Generaldirektors.",
+      "u": "https://www.who.int/news/item/17-12-2026-who-director-general-returns-to-the-democratic-republic-of-the-congo-to-stress-need-for-peace-to-support-the-fight-against-ebola"
+     }
+    ],
+    "satz": "Der Chef der Weltgesundheitsorganisation bittet alle Kämpfenden um mindestens sechs Monate Waffenruhe.",
+    "mehr": "Er besucht den Ostkongo erneut. Waffenruhen allein würden die Epidemie nicht beenden, sagt er. In der Gegend kämpfen mehrere bewaffnete Gruppen.",
+    "offen": "Ob die bewaffneten Gruppen darauf eingehen."
+   }
+  ],
+  "alt": "Ebola im Ostkongo",
+  "vl": "DR Kongo",
+  "vo": "Ebola im Osten"
+ },
+ "karte": {
+  "id": "kongo-ebola",
+  "x": 1105.5,
+  "y": 490,
+  "name": {
+   "$": "/text/name"
+  },
+  "land": {
+   "$": "/text/land"
+  },
+  "region": {
+   "$": "/text/region"
+  },
+  "art": {
+   "$": "/text/art"
+  },
+  "art2": {
+   "$": "/text/art2"
+  },
+  "kurz": {
+   "$": "/text/kurz"
+  },
+  "stand_datum": {
+   "$": "/text/stand_datum"
+  },
+  "beginn_jahr": {
+   "$": "/text/beginn_jahr"
+  },
+  "bekannt": false,
+  "krise": "natur",
+  "unter": "Seuche",
+  "karte": {
+   "wer": "Kein Kampf zweier Seiten;;Betroffen: Menschen im Ostkongo",
+   "seit": {
+    "$": "/text/eckdaten/beginn/text"
+   },
+   "warum": "Seit Mai 2026 breitet sich eine seltene Art von Ebola aus, gegen die kein Impfstoff zugelassen ist. In derselben Gegend kämpfen bewaffnete Gruppen. Viele Menschen misstrauen den Helfern.",
+   "tote": "6.710 bestätigte Tote durch Ebola bis 15. Dezember 2026, wahrscheinlich mehr.",
+   "folgen": "13.392 bestätigte Fälle in acht Provinzen, dazu einzelne in Nachbarländern."
+  },
+  "folgen": [],
+  "neu": "2026-12-22",
+  "sb": 81,
+  "nz": {
+   "d": "2026-12-17",
+   "k": "WHO bittet um Waffenruhe",
+   "o": "DR Kongo, Ebola"
+  },
+  "alt": {
+   "$": "/text/alt"
+  },
+  "vl": {
+   "$": "/text/vl"
+  },
+  "vo": {
+   "$": "/text/vo"
+  }
+ },
+ "teilen": {
+  "id": "kongo-ebola",
+  "name": {
+   "$": "/text/name"
+  },
+  "land": {
+   "$": "/text/land"
+  },
+  "stand": {
+   "$": "/text/stand_datum"
+  },
+  "x": 1105.5,
+  "y": 490,
+  "seit": {
+   "$": "/text/eckdaten/beginn/text"
+  },
+  "wer": {
+   "$": "/karte/karte/wer"
+  },
+  "warum": {
+   "$": "/karte/karte/warum"
+  },
+  "worum": {
+   "$": "/text/verlauf/worum"
+  },
+  "q": [
+   "Weltgesundheitsorganisation",
+   "AP über ABC News",
+   "Deutsches Ärzteblatt"
+  ],
+  "st": [
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/0/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/0/satz"
+    },
+    "q": [
+     "Weltgesundheitsorganisation"
+    ],
+    "f": {
+     "d": "kongo-ebola/0/0",
+     "cap": "Bunia, Hauptstadt der Provinz Ituri, 20. Dezember 2024: Kreuzung in der Stadt.",
+     "von": "DMSelenge",
+     "liz": "gemeinfrei",
+     "a": 1
+    },
+    "p": []
+   },
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/1/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/1/satz"
+    },
+    "q": [
+     "Weltgesundheitsorganisation",
+     "Deutsches Ärzteblatt"
+    ],
+    "f": null,
+    "p": []
+   },
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/2/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/2/satz"
+    },
+    "q": [
+     "Weltgesundheitsorganisation"
+    ],
+    "f": null,
+    "p": []
+   }
+  ],
+  "tote": [
+   {
+    "k": "Zivilisten",
+    "t": {
+     "$": "/text/eckdaten/zivil/text"
+    },
+    "h": {
+     "$": "/text/eckdaten/zivil/hinweis"
+    }
+   }
+  ],
+  "totq": [
+   "Weltgesundheitsorganisation",
+   "Europäisches Zentrum für die Prävention und die Kontrolle von Krankheiten"
+  ],
+  "zeitraum": "",
+  "anm": "",
+  "totst": {
+   "$": "/text/eckdaten/stand"
+  },
+  "narr": [],
+  "n": [
+   [
+    "Bunia",
+    1106.9,
+    486.5
+   ],
+   [
+    "Butembo",
+    1101.6,
+    497.2
+   ],
+   [
+    "Beni",
+    1102.6,
+    494.6
+   ]
+  ],
+  "alt": {
+   "$": "/text/alt"
+  },
+  "vl": {
+   "$": "/text/vl"
+  },
+  "vo": {
+   "$": "/text/vo"
+  }
+ },
+ "suche": {
+  "g": [
+   "Ärzte und Helfer",
+   "Bewaffnete Gruppen"
+  ],
+  "w": "Adhanom Ansteckungen Apotheke Ausbruch Behandlung Behandlungszentren Bekannten Beni Betten Brüder Budhe Bundibugyo-Virus Bunia Butoto ECDC EU-Behörde Ebola Ebola-Ausbruch Einzelne Epidemie Erkrankte Erkrankten Fällen Gerüchte Gerüchten Gesundheitsdienste Gesundheitseinrichtungen Gesundheitszonen Ghebreyesus Handelsbeschränkungen Helfern Hilfsgeldern Hinzu Impfstoff Impfstoffe Ituri Kahingi Kongolesische Kontakte Kontaktpersonen Kranke Kranken Kriegsgebiet Kämpfenden Leere Londjiringa Medikament Medikamente Misstrauen Nicht Nord-Kivu Ostkongo Personals Pfleger Rachel Reise- Risiko Sandra Schutzausrüstung Studien Teams Tedros Ugeafi Unsicher Virus Weltgesundheitsorganisation"
+ }
+}

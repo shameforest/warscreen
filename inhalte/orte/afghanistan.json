@@ -1,0 +1,3750 @@
+{
+ "id": "afghanistan",
+ "text": {
+  "id": "afghanistan",
+  "name": "Afghanistan",
+  "land": "Afghanistan",
+  "region": "Zentral- und Südasien",
+  "lat": 34.3,
+  "lon": 67.5,
+  "alltag_land": "Afghanistan",
+  "art": "zuflucht",
+  "art2": "herrschaft",
+  "kurz": "Iran und Pakistan drängen Millionen Afghaninnen und Afghanen zurück in ein armes Land, in dem die Taliban die Rechte von Frauen und Mädchen stark einschränken.",
+  "beginn_jahr": 2023,
+  "dauer_worte": "So lange, wie ein Kind in den Kindergarten geht",
+  "reichweite": "grenzen",
+  "verlauf": {
+   "wo": "Afghanistan liegt in Asien, zwischen dem Iran und Pakistan.",
+   "worum": "Der Iran und Pakistan drängen Millionen Afghanen zurück in ein armes Land.",
+   "menschen": "Viele finden keine Arbeit und kein festes Zuhause. Ältere Mädchen dürfen nicht zur Schule.",
+   "bleibt": "Der Iran und Pakistan haben keinen Stopp angekündigt. Und für die Hilfe fehlt viel Geld.",
+   "gruppen": [
+    {
+     "k": "familien",
+     "typ": "menschen",
+     "name": "Zurückgedrängte Familien",
+     "wer": "Viele ihrer Kinder kamen im Iran oder in Pakistan zur Welt.",
+     "will": "Abgeschobene berichten von Haft und verlorenem Besitz.",
+     "q": [
+      6,
+      9
+     ],
+     "helfer": [
+      {
+       "wer": "Vereinte Nationen",
+       "womit": "Sie geben an der Grenze Nothilfe, zum Beispiel Geld und Sachen für den Winter.",
+       "grund": "Sie sagen: Eine Rückkehr muss freiwillig sein.",
+       "eigen": null,
+       "q": [
+        4
+       ],
+       "kurz": "Vereinte Nationen",
+       "ab": 2025
+      }
+     ],
+     "anders": null
+    },
+    {
+     "k": "frauen",
+     "typ": "menschen",
+     "name": "Frauen und Mädchen",
+     "wer": "Für sie gelten in Afghanistan strenge Verbote bei Schule, Arbeit und Reisen.",
+     "will": null,
+     "q": [
+      9
+     ],
+     "helfer": [
+      {
+       "wer": "Vereinte Nationen",
+       "womit": "Sie befragen Frauengruppen und werben für ihre Rechte. Vielen Gruppen fehlt bald das Geld.",
+       "grund": "Sie sagen: Rechte von Frauen müssen bei jedem Gespräch zählen.",
+       "eigen": null,
+       "q": [
+        5
+       ],
+       "kurz": "Vereinte Nationen",
+       "ab": 2026
+      },
+      {
+       "wer": "Frankreich, Großbritannien und andere",
+       "womit": "Sie fordern gemeinsam, dass die Taliban die Verbote aufheben.",
+       "grund": null,
+       "eigen": null,
+       "q": [
+        5
+       ],
+       "kurz": null
+      }
+     ],
+     "anders": {
+      "text": "Viele Staaten fordern Rechte für Frauen. Zugleich wird Hilfsgeld gekürzt. Deutschland arbeitet bei Abschiebungen mit den Taliban zusammen.",
+      "q": [
+       5,
+       8
+      ]
+     }
+    },
+    {
+     "k": "taliban",
+     "typ": "regierung",
+     "name": "Regierung Afghanistans",
+     "wer": "Die Taliban, eine islamistische Bewegung, regieren seit 2021.",
+     "will": "Ihre Behörden sagen, sie seien mit der Aufnahme überfordert.",
+     "q": [
+      7,
+      9
+     ],
+     "helfer": [
+      {
+       "wer": "Russland und China",
+       "womit": "Russland erkannte die Taliban 2025 als erstes Land an. Beide fordern Hilfe ohne Bedingungen.",
+       "grund": "Beide wollen Gespräche statt mehr Druck.",
+       "eigen": null,
+       "q": [
+        12,
+        5
+       ],
+       "kurz": "Russland und China",
+       "ab": 2025
+      },
+      {
+       "wer": "Indien",
+       "womit": "Es öffnete 2025 seine Botschaft wieder und zahlte viel für Nothilfe und Bauten. Pakistan sagt: Die Taliban machen ihr Land zur Kolonie Indiens.",
+       "grund": null,
+       "eigen": null,
+       "q": [
+        12
+       ],
+       "kurz": "Indien",
+       "ab": 2025
+      },
+      {
+       "wer": "Deutschland",
+       "womit": "Es ließ 2025 zwei Beamte der Taliban zu. Mit ihnen bereitet es Abschiebungen vor.",
+       "grund": null,
+       "eigen": "Die Bundesregierung will mehr Menschen nach Afghanistan abschieben.",
+       "q": [
+        8
+       ],
+       "kurz": null,
+       "ab": 2025
+      }
+     ],
+     "anders": {
+      "text": "Russland und China wollen Hilfe nicht an Rechte für Frauen knüpfen. Viele westliche Länder verlangen genau das. Die Taliban halten an ihren Verboten fest.",
+      "q": [
+       5,
+       9
+      ]
+     }
+    },
+    {
+     "k": "nachbarn",
+     "typ": "ausland",
+     "name": "Iran und Pakistan",
+     "wer": "In beiden Nachbarländern leben viele Afghanen, manche seit Jahrzehnten.",
+     "will": "Pakistan sagte 2023, es gehe nur um Menschen ohne gültige Papiere.",
+     "q": [
+      4,
+      9,
+      10
+     ],
+     "helfer": [],
+     "anders": null
+    }
+   ],
+   "stationen": [
+    {
+     "jahr": "2021",
+     "satz": "Eine islamistische Bewegung übernimmt die Macht. Sie verbietet Mädchen die höhere Schule.",
+     "warum": null,
+     "q": [
+      9
+     ],
+     "lage": [
+      [
+       "taliban",
+       "druck",
+       "frauen"
+      ]
+     ],
+     "nr": "0",
+     "text": "Seit rund vierzig Jahren leben Millionen Afghanen in Pakistan [10]. 2021 übernehmen in Afghanistan die Taliban die Macht, eine islamistische Bewegung. Sie verbieten Mädchen die weiterführende Schule [9]."
+    },
+    {
+     "jahr": "2023",
+     "satz": "Pakistan fordert alle Ausländer ohne gültige Papiere auf zu gehen.",
+     "warum": "Es gab Anschläge. Pakistan machte zum Teil Afghanen dafür verantwortlich.",
+     "q": [
+      10
+     ],
+     "lage": [
+      [
+       "nachbarn",
+       "druck",
+       "familien"
+      ]
+     ],
+     "nr": "1",
+     "beginn": {
+      "$": "/text/eckdaten/beginn/hinweis"
+     },
+     "text": "2023 fordert Pakistan alle Ausländer ohne gültige Papiere auf, das Land zu verlassen. Das trifft vor allem Menschen aus Afghanistan [10]."
+    },
+    {
+     "jahr": "Oktober 2023",
+     "satz": "Pakistan begründet die Ausweisungen mit Anschlägen, für die es zum Teil Afghanen verantwortlich macht.",
+     "warum": null,
+     "q": [
+      10
+     ],
+     "lage": [
+      [
+       "nachbarn",
+       "druck",
+       "familien"
+      ]
+     ],
+     "nr": "n0",
+     "text": "Pakistan begründet die Ausweisungen mit Anschlägen, für die es zum Teil Afghanen verantwortlich macht [10]. Später verlieren auch Menschen mit langjährigen Registrierungskarten ihren Schutz [4]."
+    },
+    {
+     "jahr": "2025",
+     "satz": "Auch der Iran geht härter gegen Menschen ohne Papiere vor.",
+     "warum": "Die Behörden sagen teils, die Bevölkerung wolle das in der Wirtschaftskrise.",
+     "q": [
+      4
+     ],
+     "lage": [
+      [
+       "nachbarn",
+       "druck",
+       "familien"
+      ]
+     ],
+     "nr": "2",
+     "text": "Auch der Iran schiebt 2025 mehr Menschen ohne Papiere ab. Die Behörden stellen das teils als Wunsch der eigenen Bevölkerung in der Wirtschaftskrise dar [4]."
+    },
+    {
+     "jahr": "2026",
+     "satz": "Viele werden zur Rückkehr gezwungen. Mehr als die Hälfte hat danach kein Auskommen.",
+     "warum": "Hilfsgelder wurden gekürzt.",
+     "q": [
+      1,
+      2,
+      5
+     ],
+     "lage": [
+      [
+       "nachbarn",
+       "druck",
+       "familien"
+      ],
+      [
+       "taliban",
+       "druck",
+       "frauen"
+      ]
+     ],
+     "nr": "3",
+     "text": "So müssen viele in ein Land zurück, das manche nie gesehen haben [9]. Mehr als die Hälfte hat danach kein Auskommen, und Hilfsgelder wurden gekürzt [1][2][5]."
+    },
+    {
+     "jahr": "Dezember 2026",
+     "satz": "Pakistan bombardiert ein Ziel in der Provinz Nimroz. Die Taliban melden Gegenangriffe, Pakistan nennt das unbelegt.",
+     "warum": null,
+     "q": [
+      5
+     ],
+     "lage": [
+      [
+       "nachbarn",
+       "kampf",
+       "taliban"
+      ]
+     ],
+     "nr": "n1",
+     "text": "Zugleich wächst der Streit zwischen den Nachbarn: Pakistan bombardiert ein Ziel in der Provinz Nimroz. Die Taliban melden Gegenangriffe, Pakistan nennt das unbelegt [5]."
+    },
+    {
+     "jahr": "18. Dezember 2026",
+     "satz": "Die Taliban nehmen in Kabul eine Aktivistin fest, die Pakistan abgeschoben hatte. Das berichtet ihre Familie.",
+     "warum": null,
+     "q": [
+      11
+     ],
+     "lage": [
+      [
+       "taliban",
+       "druck",
+       "frauen"
+      ]
+     ],
+     "nr": "n2",
+     "text": "Was eine Rückkehr bedeuten kann, zeigt ein Fall aus Kabul: Die Taliban nehmen laut ihrer Familie eine Aktivistin fest, die Pakistan abgeschoben hatte [11]."
+    }
+   ]
+  },
+  "entstehung": "Pakistan nahm rund vierzig Jahre lang Millionen Menschen aus Afghanistan auf [10]. Viele Kinder von Geflüchteten wurden dort oder in Iran geboren und kannten Afghanistan nie [9]. Im Oktober 2023 forderte Pakistans damalige Übergangsregierung alle Ausländer ohne gültige Papiere zur Ausreise auf. Vorausgegangen waren Anschläge, für die sie zum Teil Afghanen verantwortlich machte [10]. Später verloren auch Menschen mit langjährigen Registrierungskarten ihren Schutz [4]. Iran verschärfte 2025 die Abschiebungen von Menschen ohne Papiere. Die Behörden stellten das teils als Wunsch der eigenen Bevölkerung in der Wirtschaftskrise dar [4]. In Afghanistan regieren seit August 2021 die Taliban, eine islamistische Bewegung. Sie verbieten Mädchen weiterführende Schulen und schränken Arbeit und Wege von Frauen stark ein [9].",
+  "stand": "Am 21. Dezember 2026 verlangte der UN-Sonderberichterstatter für Afghanistan Auskunft über eine Aktivistin. Nach Angaben ihrer Familie schob Pakistan sie vor etwa einem halben Jahr ab, und die Taliban nahmen sie am 18. Dezember in Kabul erneut fest [11]. Laut UN-Flüchtlingshilfswerk (UNHCR) wurde fast die Hälfte der Rückkehrenden dieses Jahres abgeschoben, aus Iran die große Mehrheit, aus Pakistan etwa jeder Zehnte [1]. Laut einer UN-Befragung hat weniger als die Hälfte ein Auskommen, mehr als drei Viertel wohnen in vorläufigen Unterkünften [2]. Weil Hilfsgelder gekürzt wurden, könnte bis April 2027 die Hälfte der von UN Women befragten Frauenorganisationen aufgeben oder pausieren [5]. An der Grenze bleibt es unsicher: In der Nacht zum 8. Dezember bombardierte Pakistan ein Ziel in der Provinz Nimroz. Die Taliban meldeten Gegenangriffe, Pakistan nannte das unbelegt [5].",
+  "stand_datum": "2026-12-21",
+  "ausblick": "Die UN rechnen für 2027 mit etwa so vielen Rückkehrenden wie in diesem Jahr. Weder Iran noch Pakistan haben einen Stopp angekündigt [2]. Der Hilfsplan für 2026 war im Oktober erst zu einem Drittel bezahlt [5]. Bis zum 31. März 2027 soll der UN-Generalsekretär einen Prüfbericht über die UN-Mission im Land vorlegen [5]. Besserung wäre zu erkennen, wenn weniger Menschen unter Zwang kommen und mehr von ihnen Arbeit finden. Neue Kämpfe an der Grenze zu Pakistan würden die Lage verschärfen.",
+  "umstritten": "Strittig ist, wie freiwillig jene gingen, die nicht abgeschoben wurden: Ein UN-Überblick nannte die Rückkehr des Jahres 2025 insgesamt erzwungen [4]. Dass 2027 weniger Menschen als hilfsbedürftig gelten, liegt laut UN an einer engeren Auswahl und nicht an einer besseren Lage [3].",
+  "blickwinkel": [
+   {
+    "wer": "Abgeschobene aus Pakistan",
+    "sicht": "Ein 35-Jähriger, in Pakistan geboren und aufgewachsen, berichtet dem afghanischen Exilsender Amu TV, er habe Fahrzeuge und Geschäft verloren. Andere erzählen von Haft, Schikanen und davon, dass sie ihre Sachen zurücklassen mussten.",
+    "q": [
+     6
+    ]
+   },
+   {
+    "wer": "Taliban-Behörden",
+    "sicht": "Sie räumen ein, dass sie mit der Aufnahme überfordert sind. Der Leiter der Registrierung sagt, Iran drohe allen, die nicht selbst gehen, mit Abschiebung und dem Verlust ihres Besitzes.",
+    "q": [
+     7
+    ]
+   },
+   {
+    "wer": "Regierung Pakistans",
+    "sicht": "Sie erklärte zum Start 2023, die Ausweisung gelte für alle Ausländer ohne Papiere, folge pakistanischem Recht und verstoße nicht gegen internationale Regeln. Registrierte seien nicht betroffen. Das Land habe jahrzehntelang Millionen aufgenommen.",
+    "q": [
+     10
+    ]
+   },
+   {
+    "wer": "UN-Flüchtlingshilfswerk",
+    "sicht": "Eine Rückkehr müsse eine freie Entscheidung sein und dürfe nicht aus Druck entstehen. Schon jetzt habe das Land große Mühe, die Ankommenden aufzunehmen.",
+    "q": [
+     2
+    ]
+   }
+  ],
+  "groesse": [
+   {
+    "worte": "Auf je acht Menschen, die im Land lebten, ist in gut drei Jahren ungefähr einer hinzugekommen, der aus Iran oder Pakistan zurückkehrte oder zurückgeschickt wurde.",
+    "beleg": {
+     "zahl": "rund 6,8 Millionen Rückkehrende, Bevölkerung dadurch etwa 12 Prozent größer",
+     "bezug": "Angabe der UN-Organisation für Migration (IOM) seit September 2023; 12 Prozent entsprechen etwa einem auf acht",
+     "stand": "2026-12-18",
+     "q": [
+      2
+     ]
+    }
+   },
+   {
+    "worte": "Im Schnitt kamen dieses Jahr jeden Tag so viele Menschen über die Grenze zurück, wie in einer kleinen Stadt leben. Fast die Hälfte wurde abgeschoben.",
+    "beleg": {
+     "zahl": "etwa 5.000 pro Tag, 48 Prozent abgeschoben",
+     "bezug": "UNHCR-Angabe für 2026; insgesamt rund 1,47 Millionen von Januar bis November, rechnerisch wären das etwa 4.400 pro Tag",
+     "stand": "2026-11-30",
+     "q": [
+      1
+     ]
+    }
+   },
+   {
+    "worte": "Mehr als jeder dritte Mensch im Land kann sich in diesem Winter nicht verlässlich satt essen.",
+    "beleg": {
+     "zahl": "19,2 Millionen Menschen, 38 Prozent der Bevölkerung",
+     "bezug": "akute Ernährungsunsicherheit nach der international üblichen IPC-Skala, Schätzung vom 13. Oktober für November 2026 bis April 2027",
+     "stand": "2026-10-13",
+     "q": [
+      3,
+      5
+     ]
+    }
+   }
+  ],
+  "warum": {
+   "text": "Über Afghanistan wird in Deutschland durchaus berichtet, aber vor allem zum Jahrestag der Machtübernahme, zu den Frauenverboten und zu Abschiebungen aus Deutschland. Ein Kommentar in der taz beschrieb dieses Muster 2025: Armut und Massenausweisungen aus den Nachbarländern gehen darin unter, während andere Krisen die Aufmerksamkeit binden [9]. Deutschland schiebt inzwischen selbst dorthin ab [8]. Das rückt in den Hintergrund, was Rückkehrende im Land erwartet. Auch Bilder sind schwer zu bekommen: An der iranischen Grenze untersagten Beamte der iranischen Tugendpolizei einem ZDF-Team, mit geflüchteten Frauen zu drehen [7].",
+   "gruende": [
+    "ueberlagerung",
+    "verstrickung",
+    "zugang"
+   ],
+   "art": "einschätzung"
+  },
+  "deutschland": {
+   "text": "Deutschland schiebt selbst nach Afghanistan ab: 219 Menschen von Januar bis Oktober 2026. Zur Vorbereitung befragen afghanische Vertreter die Betroffenen, um Ersatzpapiere auszustellen. Zwei von den Taliban entsandte Konsularbeamte sind seit 2025 in Deutschland zugelassen [8]."
+  },
+  "deutsch_lesen": [
+   {
+    "medium": "ZDFheute",
+    "titel": "Iran schiebt Afghanen ab: Flüchtlingskrise belastet Afghanistan",
+    "datum": "2026-06-22",
+    "url": "https://www.zdfheute.de/politik/ausland/iran-afghanistan-fluechtlinge-abschiebung-100.html"
+   },
+   {
+    "medium": "taz",
+    "titel": "Frauenrechtlerin in Afghanistan: „Wir haben uns dummerweise auf Deutschland verlassen“",
+    "datum": "2026-11-10",
+    "url": "https://taz.de/Frauenrechtlerin-in-Afghanistan/!6228560/"
+   }
+  ],
+  "echo": {
+   "bundestag": {
+    "n": 243,
+    "titel": "„Afghanistan“"
+   },
+   "wiki": {
+    "n": null,
+    "text": "Einen eigenen Artikel zu diesem Konflikt haben wir in der deutschen Wikipedia nicht gefunden."
+   }
+  },
+  "quellen": [
+   {
+    "n": 1,
+    "titel": "More than 6.7m people return to Afghanistan since 2023: UNHCR",
+    "hrsg": "Pajhwok Afghan News",
+    "datum": "2026-12-17",
+    "url": "https://pajhwok.com/2026/12/17/more-than-6-7m-people-return-to-afghanistan-since-2023-unhcr/",
+    "typ": "medien",
+    "kontext": "Afghanische Agentur mit Sitz in Kabul, arbeitet unter Taliban-Herrschaft; berichtet über eine UN-Pressekonferenz."
+   },
+   {
+    "n": 2,
+    "titel": "UNHCR tells VOA 1.5 million Afghans to return in 2027 as Afghanistan struggles to absorb returnees",
+    "hrsg": "Voice of America",
+    "datum": "2026-12-18",
+    "url": "https://www.voanews.com/a/unhcr-tells-voa-1-5-million-afghans-to-return-in-2027-as-afghanistan-struggles-to-absorb-returnees/8237652.html",
+    "typ": "medien",
+    "kontext": "Vom US-Staat finanzierter Sender; Interview mit dem UNHCR und Zahlen der IOM."
+   },
+   {
+    "n": 3,
+    "titel": "Afghanistan: Humanitarian Needs and Response Plan 2027 Summary",
+    "hrsg": "UN-Nothilfebüro OCHA",
+    "datum": "2026-12-14",
+    "url": "https://www.unocha.org/publications/report/afghanistan/afghanistan-humanitarian-needs-and-response-plan-2027-summary",
+    "typ": "un",
+    "kontext": "Hilfsplan der UN; dient auch dazu, bei Geberländern Geld einzuwerben."
+   },
+   {
+    "n": 4,
+    "titel": "Afghanistan Returnees Overview, 1–31 December 2025",
+    "hrsg": "Vereinte Nationen in Afghanistan",
+    "datum": "2026-01-15",
+    "url": "https://afghanistan.un.org/sites/default/files/2026-01/AFGHANISTANT%20Returnees%20Overview%201-31%20Dec%202025.pdf",
+    "typ": "un",
+    "kontext": "Jahresübersicht aus Grenzzählungen von UNHCR und IOM."
+   },
+   {
+    "n": 5,
+    "titel": "Afghanistan: Quarterly Meeting (What's in Blue)",
+    "hrsg": "Security Council Report",
+    "datum": "2026-12-09",
+    "url": "https://www.securitycouncilreport.org/whatsinblue/2026/12/afghanistan-quarterly-meeting-7.php",
+    "typ": "forschung",
+    "kontext": "Unabhängiges Institut in New York; fasst UN-Berichte vor der Sitzung des Sicherheitsrats zusammen."
+   },
+   {
+    "n": 6,
+    "titel": "Returnee leaves 'everything behind' when deported from Pakistan",
+    "hrsg": "Amu TV",
+    "datum": "2026-11-24",
+    "url": "https://amu.tv/257457/",
+    "typ": "betroffene",
+    "kontext": "Exilsender afghanischer Journalisten, Taliban-kritisch; Gespräche mit Abgeschobenen."
+   },
+   {
+    "n": 7,
+    "titel": "Iran schiebt Afghanen ab: Flüchtlingskrise belastet Afghanistan",
+    "hrsg": "ZDFheute",
+    "datum": "2026-06-22",
+    "url": "https://www.zdfheute.de/politik/ausland/iran-afghanistan-fluechtlinge-abschiebung-100.html",
+    "typ": "medien",
+    "kontext": "Eigene Reportage an der Grenze; iranische Beamte schränkten das Filmen ein."
+   },
+   {
+    "n": 8,
+    "titel": "Antwort der Bundesregierung, Bundestagsdrucksache 21/9346",
+    "hrsg": "Deutscher Bundestag",
+    "datum": "2026-11-23",
+    "url": "https://dserver.bundestag.de/btd/21/093/2109346.pdf",
+    "typ": "staat",
+    "kontext": "Amtliche Antwort auf Fragen aus der Opposition zu Abschiebungen."
+   },
+   {
+    "n": 9,
+    "titel": "Jahrestag der Taliban-Machtübernahme: Das vergessene Elend",
+    "hrsg": "taz",
+    "datum": "2025-08-15",
+    "url": "https://taz.de/Jahrestag-der-Taliban-Machtuebernahme/!6103299/",
+    "typ": "medien",
+    "kontext": "Meinungsbeitrag von Mina Jawad; kritisiert Taliban und westliche Politik."
+   },
+   {
+    "n": 10,
+    "titel": "Illegal foreigners repatriation compliant with international norms: Pakistan",
+    "hrsg": "The News International",
+    "datum": "2023-10-30",
+    "url": "https://thenews.com.pk/latest/1124276-illegal-foreigners-repatriation-compliant-with-international-norms-pakistan",
+    "typ": "medien",
+    "kontext": "Pakistanische Zeitung; gibt die Erklärung des Außenministeriums und die Kritik der UN wieder."
+   },
+   {
+    "n": 11,
+    "titel": "Bennett calls for release of Afghan activist Fereshta Talash",
+    "hrsg": "Amu TV",
+    "datum": "2026-12-22",
+    "url": "https://amu.tv/259325/",
+    "typ": "medien",
+    "kontext": "Exilsender, Taliban-kritisch; gibt den UN-Sonderberichterstatter und Angehörige der Festgenommenen wieder."
+   },
+   {
+    "n": 12,
+    "titel": "The Taliban in Afghanistan",
+    "hrsg": "Council on Foreign Relations",
+    "datum": "2026-02-27",
+    "url": "https://www.cfr.org/backgrounder/taliban-afghanistan",
+    "typ": "forschung",
+    "kontext": "Forschungsinstitut in Amerika. Der Text wurde im Februar 2026 erneuert und sieht die Taliban kritisch."
+   }
+  ],
+  "opfer": null,
+  "narrative": [
+   {
+    "k": "nachbarn",
+    "konflikt": {
+     "text": "Pakistan sagt, es gehe nur um Menschen ohne Papiere. Das Land habe jahrzehntelang Millionen aufgenommen.",
+     "q": [
+      4,
+      10
+     ]
+    },
+    "ziele": null,
+    "gegner": {
+     "text": "Pakistan verweist auf Anschläge. Der Iran verweist auf die Wirtschaftslage und den Wunsch der Bevölkerung.",
+     "q": [
+      4,
+      10
+     ]
+    },
+    "unterstuetzer": []
+   },
+   {
+    "k": "taliban",
+    "konflikt": {
+     "text": "Die Taliban-Regierung sagt, sie sei mit so vielen Rückkehrern überfordert.",
+     "q": [
+      7
+     ]
+    },
+    "ziele": null,
+    "gegner": {
+     "text": "Sie sagt, der Iran drohe allen, die nicht gehen, mit dem Verlust ihres Besitzes.",
+     "q": [
+      7
+     ]
+    },
+    "unterstuetzer": [
+     {
+      "wer": "Russland und China",
+      "konflikt": null,
+      "ziele": {
+       "text": "Beide sagen, sie wollten Gespräche statt mehr Druck.",
+       "q": [
+        12,
+        5
+       ]
+      },
+      "gegner": null
+     }
+    ]
+   }
+  ],
+  "befunde": [
+   {
+    "zu": "Zurückgedrängte Familien",
+    "text": "Die Vereinten Nationen sagen: Die Menschen wurden 2025 zur Rückkehr gezwungen.",
+    "q": [
+     4
+    ]
+   },
+   {
+    "zu": "Frauen und Mädchen",
+    "text": "Ein Fachmann der Vereinten Nationen verlangt Auskunft über sie. Dass Frauen und Mädchen vieles verboten ist, ist gut belegt.",
+    "q": [
+     11,
+     9
+    ]
+   },
+   {
+    "zu": "Regierung Afghanistans",
+    "text": "Auch die Vereinten Nationen sagen: Das Land schafft die Aufnahme kaum. Die Taliban verbieten Frauen viele Arbeiten.",
+    "q": [
+     2,
+     9
+    ]
+   },
+   {
+    "zu": "Iran und Pakistan",
+    "text": "Pakistan nahm Millionen auf. Später verloren auch Menschen mit gültigen Karten ihren Schutz.",
+    "q": [
+     10,
+     4
+    ]
+   }
+  ],
+  "stimmen": [
+   {
+    "wer": "Zurückgedrängte Familien",
+    "text": "Ein Abgeschobener sagt: Ich bin in Pakistan geboren. Dort verlor ich mein Geschäft und meine Autos.",
+    "q": [
+     6
+    ]
+   },
+   {
+    "wer": "Zurückgedrängte Familien",
+    "text": "Viele Kinder kamen in Pakistan oder im Iran zur Welt. Afghanistan kennen sie gar nicht.",
+    "q": [
+     9
+    ]
+   },
+   {
+    "wer": "Frauen und Mädchen",
+    "text": "Die Familie einer Aktivistin sagt: Pakistan schob sie ab. Nun nahmen die Taliban sie wieder fest.",
+    "q": [
+     11
+    ]
+   }
+  ],
+  "eckdaten": {
+   "beginn": {
+    "text": "2023",
+    "hinweis": "Massenhafte Rückkehr aus Iran und Pakistan",
+    "q": [
+     10
+    ]
+   },
+   "rechte": [
+    {
+     "text": "Die Taliban verbieten Mädchen weiterführende Schulen und schränken Arbeit und Wege von Frauen stark ein.",
+     "q": [
+      9
+     ]
+    },
+    {
+     "text": {
+      "$": "/text/verlauf/gruppen/0/will"
+     },
+     "q": [
+      6
+     ]
+    }
+   ],
+   "zivil": {
+    "text": "rund 660",
+    "von": 659,
+    "bis": null,
+    "hinweis": "",
+    "q": [
+     "U"
+    ]
+   },
+   "soldaten": {
+    "text": "rund 660",
+    "von": 656,
+    "bis": null,
+    "hinweis": "",
+    "q": [
+     "U"
+    ]
+   },
+   "unklar": {
+    "text": "rund 140",
+    "von": 135,
+    "bis": null,
+    "hinweis": "",
+    "q": [
+     "U"
+    ]
+   },
+   "gezaehlt": {
+    "ab": "Januar 2023",
+    "bis": "November 2026",
+    "gebiet": "Anschläge und Kämpfe im ganzen Land",
+    "gesamt": [
+     993,
+     3074
+    ]
+   },
+   "anmerkung": "",
+   "quellen": {
+    "U": {
+     "hrsg": "UCDP, Universität Uppsala",
+     "titel": "Georeferenced Event Dataset 26.1 und Monatsdaten bis November 2026 (CC BY 4.0), eigene Auswertung",
+     "datum": "2026-11",
+     "url": "https://ucdp.uu.se/downloads/",
+     "kontext": "Forschungsprogramm in Schweden, das seit Jahrzehnten Kriegstote zählt."
+    }
+   },
+   "stand": "2026-12-23"
+  },
+  "zuletzt": [
+   {
+    "d": "2026-12-08",
+    "ort": [
+     "Nimroz",
+     1266.4,
+     272.3
+    ],
+    "q": [
+     {
+      "h": "Security Council Report",
+      "d": "2026-12-09",
+      "k": "Unabhängiges Institut in New York; fasst UN-Berichte vor der Sitzung des Sicherheitsrats zusammen.",
+      "u": "https://www.securitycouncilreport.org/whatsinblue/2026/12/afghanistan-quarterly-meeting-7.php"
+     }
+    ],
+    "st": 5,
+    "satz": {
+     "$": "/text/verlauf/stationen/5/satz"
+    },
+    "mehr": "Pakistan sagt, es habe Leute getroffen, die am Überfall auf eine Mine in Belutschistan beteiligt waren.",
+    "offen": "Wie viele Menschen auf beiden Seiten starben. Keine der Zahlen ist bestätigt."
+   },
+   {
+    "d": "2026-12-18",
+    "ort": [
+     "Kabul",
+     1295.6,
+     248.2
+    ],
+    "q": [
+     {
+      "h": "Amu TV",
+      "d": "2026-12-22",
+      "k": "Exilsender, Taliban-kritisch; gibt den UN-Sonderberichterstatter und Angehörige der Festgenommenen wieder.",
+      "u": "https://amu.tv/259325/"
+     }
+    ],
+    "st": 6,
+    "satz": {
+     "$": "/text/verlauf/stationen/6/satz"
+    },
+    "mehr": "Der UN-Berichterstatter für Afghanistan fordert ihre Freilassung, falls es keinen rechtlichen Grund für die Haft gibt.",
+    "offen": "Was ihr vorgeworfen wird. Die Taliban antworteten nicht auf Anfragen."
+   }
+  ],
+  "vl": "Afghanistan"
+ },
+ "karte": {
+  "id": "afghanistan",
+  "name": {
+   "$": "/text/name"
+  },
+  "land": {
+   "$": "/text/land"
+  },
+  "region": {
+   "$": "/text/region"
+  },
+  "art": {
+   "$": "/text/art"
+  },
+  "art2": {
+   "$": "/text/art2"
+  },
+  "kurz": {
+   "$": "/text/kurz"
+  },
+  "stand_datum": {
+   "$": "/text/stand_datum"
+  },
+  "beginn_jahr": {
+   "$": "/text/beginn_jahr"
+  },
+  "x": 1287.5,
+  "y": 249.8,
+  "bekannt": false,
+  "krise": "folgen",
+  "unter": "Abschiebung und Vertreibung",
+  "karte": {
+   "wer": "Kein Kampf zweier Seiten;;Betroffen: Zurückgeschickte Afghanen",
+   "seit": {
+    "$": "/text/eckdaten/beginn/text"
+   },
+   "warum": "Pakistan nahm rund 40 Jahre lang Geflüchtete auf. Nach Anschlägen drängt es sie seit 2023 hinaus, der Iran schiebt seit 2025 mehr ab. Zu Hause regieren die Taliban, die Frauen und Mädchen stark einschränken.",
+   "tote": "Belegt: rund 660 Zivilisten, rund 660 Kämpfer.",
+   "folgen": "Mehr als jeder dritte Mensch hat nicht genug zu essen. 6,8 Millionen kehrten seit 2023 zurück."
+  },
+  "folgen": [
+   "hunger",
+   "flucht"
+  ],
+  "neu": "2026-12-22",
+  "sb": 4,
+  "nz": {
+   "d": "2026-12-18",
+   "k": "Aktivistin festgenommen"
+  },
+  "vl": {
+   "$": "/text/vl"
+  }
+ },
+ "teilen": {
+  "id": "afghanistan",
+  "name": {
+   "$": "/text/name"
+  },
+  "land": {
+   "$": "/text/land"
+  },
+  "stand": {
+   "$": "/text/stand_datum"
+  },
+  "x": 1287.5,
+  "y": 249.8,
+  "seit": {
+   "$": "/text/eckdaten/beginn/text"
+  },
+  "wer": {
+   "$": "/karte/karte/wer"
+  },
+  "warum": {
+   "$": "/karte/karte/warum"
+  },
+  "worum": {
+   "$": "/text/verlauf/worum"
+  },
+  "q": [
+   "The News International",
+   "taz",
+   "Vereinte Nationen in Afghanistan"
+  ],
+  "st": [
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/0/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/0/satz"
+    },
+    "q": [
+     "taz"
+    ],
+    "f": {
+     "d": "afghanistan/0/0",
+     "cap": "Kabul, 17. August 2021: Taliban auf der Straße.",
+     "von": "VOA",
+     "liz": "gemeinfrei",
+     "a": 0
+    },
+    "p": [
+     [
+      1254.4,
+      242.2
+     ],
+     [
+      1254.4,
+      247.1
+     ],
+     [
+      1255.1,
+      247.8
+     ],
+     [
+      1255.1,
+      250.6
+     ],
+     [
+      1255.8,
+      247.8
+     ],
+     [
+      1256.5,
+      244.3
+     ],
+     [
+      1256.5,
+      248.5
+     ],
+     [
+      1256.5,
+      249.2
+     ],
+     [
+      1257.2,
+      245.7
+     ],
+     [
+      1257.2,
+      248.5
+     ],
+     [
+      1257.2,
+      249.2
+     ],
+     [
+      1257.2,
+      258.3
+     ],
+     [
+      1257.9,
+      245
+     ],
+     [
+      1257.9,
+      249.2
+     ],
+     [
+      1258.6,
+      245.7
+     ],
+     [
+      1258.6,
+      249.2
+     ],
+     [
+      1258.6,
+      262.5
+     ],
+     [
+      1259.3,
+      243.6
+     ],
+     [
+      1259.3,
+      244.3
+     ],
+     [
+      1259.3,
+      248.5
+     ],
+     [
+      1259.3,
+      267.4
+     ],
+     [
+      1260,
+      244.3
+     ],
+     [
+      1260,
+      245
+     ],
+     [
+      1260,
+      245.7
+     ],
+     [
+      1260,
+      248.5
+     ],
+     [
+      1260,
+      249.2
+     ],
+     [
+      1260,
+      251.3
+     ],
+     [
+      1260,
+      254.1
+     ],
+     [
+      1260.7,
+      249.2
+     ],
+     [
+      1260.7,
+      249.9
+     ],
+     [
+      1260.7,
+      250.6
+     ],
+     [
+      1261.4,
+      249.2
+     ],
+     [
+      1261.4,
+      249.9
+     ],
+     [
+      1261.4,
+      253.4
+     ],
+     [
+      1261.4,
+      254.1
+     ],
+     [
+      1261.4,
+      254.8
+     ],
+     [
+      1261.4,
+      256.2
+     ],
+     [
+      1261.4,
+      256.9
+     ],
+     [
+      1262.1,
+      245.7
+     ],
+     [
+      1262.1,
+      248.5
+     ],
+     [
+      1262.1,
+      256.2
+     ],
+     [
+      1262.1,
+      256.9
+     ],
+     [
+      1262.1,
+      261.8
+     ],
+     [
+      1262.1,
+      262.5
+     ],
+     [
+      1262.1,
+      263.2
+     ],
+     [
+      1262.1,
+      263.9
+     ],
+     [
+      1262.8,
+      242.9
+     ],
+     [
+      1262.8,
+      248.5
+     ],
+     [
+      1262.8,
+      249.9
+     ],
+     [
+      1262.8,
+      250.6
+     ],
+     [
+      1262.8,
+      256.2
+     ],
+     [
+      1262.8,
+      256.9
+     ],
+     [
+      1262.8,
+      261.8
+     ],
+     [
+      1262.8,
+      262.5
+     ],
+     [
+      1262.8,
+      263.2
+     ],
+     [
+      1262.8,
+      263.9
+     ],
+     [
+      1262.8,
+      270.2
+     ],
+     [
+      1262.8,
+      272.3
+     ],
+     [
+      1263.5,
+      243.6
+     ],
+     [
+      1263.5,
+      245
+     ],
+     [
+      1263.5,
+      245.7
+     ],
+     [
+      1263.5,
+      246.4
+     ],
+     [
+      1263.5,
+      247.1
+     ],
+     [
+      1263.5,
+      247.8
+     ],
+     [
+      1263.5,
+      249.9
+     ],
+     [
+      1263.5,
+      250.6
+     ],
+     [
+      1264.2,
+      244.3
+     ],
+     [
+      1264.2,
+      245
+     ],
+     [
+      1264.2,
+      246.4
+     ],
+     [
+      1264.2,
+      249.9
+     ],
+     [
+      1264.2,
+      253.4
+     ],
+     [
+      1264.2,
+      256.9
+     ],
+     [
+      1264.2,
+      261.1
+     ],
+     [
+      1264.2,
+      261.8
+     ],
+     [
+      1264.9,
+      244.3
+     ],
+     [
+      1264.9,
+      245
+     ],
+     [
+      1264.9,
+      246.4
+     ],
+     [
+      1264.9,
+      247.1
+     ],
+     [
+      1264.9,
+      247.8
+     ],
+     [
+      1264.9,
+      249.2
+     ],
+     [
+      1264.9,
+      260.4
+     ],
+     [
+      1265.6,
+      249.2
+     ],
+     [
+      1265.6,
+      260.4
+     ],
+     [
+      1266.3,
+      245.7
+     ],
+     [
+      1266.3,
+      246.4
+     ],
+     [
+      1266.3,
+      253.4
+     ],
+     [
+      1266.3,
+      269.5
+     ],
+     [
+      1266.3,
+      272.3
+     ],
+     [
+      1267,
+      246.4
+     ],
+     [
+      1267,
+      252.7
+     ],
+     [
+      1267,
+      263.9
+     ],
+     [
+      1267.7,
+      245
+     ],
+     [
+      1267.7,
+      249.2
+     ],
+     [
+      1267.7,
+      263.9
+     ],
+     [
+      1267.7,
+      266.7
+     ],
+     [
+      1267.7,
+      267.4
+     ],
+     [
+      1267.7,
+      268.1
+     ],
+     [
+      1268.4,
+      249.9
+     ],
+     [
+      1268.4,
+      252
+     ],
+     [
+      1269.1,
+      238.7
+     ],
+     [
+      1269.1,
+      240.1
+     ],
+     [
+      1269.1,
+      240.8
+     ],
+     [
+      1269.1,
+      243.6
+     ],
+     [
+      1269.1,
+      244.3
+     ],
+     [
+      1269.1,
+      246.4
+     ],
+     [
+      1269.1,
+      248.5
+     ],
+     [
+      1269.1,
+      254.1
+     ],
+     [
+      1269.1,
+      265.3
+     ],
+     [
+      1269.8,
+      239.4
+     ],
+     [
+      1269.8,
+      241.5
+     ],
+     [
+      1269.8,
+      245
+     ],
+     [
+      1270.5,
+      231.7
+     ],
+     [
+      1270.5,
+      233.1
+     ],
+     [
+      1270.5,
+      234.5
+     ],
+     [
+      1270.5,
+      238
+     ],
+     [
+      1270.5,
+      239.4
+     ],
+     [
+      1270.5,
+      245
+     ],
+     [
+      1270.5,
+      257.6
+     ],
+     [
+      1271.2,
+      231
+     ],
+     [
+      1271.2,
+      235.2
+     ]
+    ]
+   },
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/1/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/1/satz"
+    },
+    "q": [
+     "The News International"
+    ],
+    "f": null,
+    "p": [
+     [
+      1259.3,
+      248.5
+     ],
+     [
+      1260,
+      249.2
+     ],
+     [
+      1260.7,
+      249.2
+     ],
+     [
+      1262.1,
+      263.2
+     ],
+     [
+      1262.8,
+      272.3
+     ],
+     [
+      1269.1,
+      238.7
+     ],
+     [
+      1270.5,
+      240.8
+     ],
+     [
+      1273.3,
+      238.7
+     ],
+     [
+      1274,
+      272.3
+     ],
+     [
+      1274.7,
+      233.8
+     ],
+     [
+      1275.4,
+      228.9
+     ],
+     [
+      1275.4,
+      248.5
+     ],
+     [
+      1275.4,
+      268.1
+     ],
+     [
+      1276.8,
+      258.3
+     ],
+     [
+      1278.2,
+      233.8
+     ],
+     [
+      1279.6,
+      233.1
+     ],
+     [
+      1279.6,
+      233.8
+     ],
+     [
+      1280.3,
+      233.1
+     ],
+     [
+      1281,
+      232.4
+     ],
+     [
+      1281,
+      254.8
+     ],
+     [
+      1281.7,
+      233.1
+     ],
+     [
+      1281.7,
+      233.8
+     ],
+     [
+      1282.4,
+      268.1
+     ],
+     [
+      1283.8,
+      247.1
+     ],
+     [
+      1284.5,
+      240.8
+     ],
+     [
+      1285.2,
+      258.3
+     ],
+     [
+      1287.3,
+      240.8
+     ],
+     [
+      1288,
+      232.4
+     ],
+     [
+      1290.1,
+      235.9
+     ],
+     [
+      1290.1,
+      239.4
+     ],
+     [
+      1290.1,
+      256.2
+     ],
+     [
+      1290.8,
+      238.7
+     ],
+     [
+      1290.8,
+      253.4
+     ],
+     [
+      1292.9,
+      231.7
+     ],
+     [
+      1292.9,
+      233.1
+     ],
+     [
+      1292.9,
+      240.1
+     ],
+     [
+      1292.9,
+      245
+     ],
+     [
+      1293.6,
+      233.1
+     ],
+     [
+      1293.6,
+      233.8
+     ],
+     [
+      1293.6,
+      235.9
+     ],
+     [
+      1293.6,
+      240.8
+     ],
+     [
+      1293.6,
+      245
+     ],
+     [
+      1293.6,
+      254.8
+     ],
+     [
+      1294.3,
+      228.9
+     ],
+     [
+      1294.3,
+      231
+     ],
+     [
+      1294.3,
+      240.8
+     ],
+     [
+      1294.3,
+      246.4
+     ],
+     [
+      1294.3,
+      260.4
+     ],
+     [
+      1295,
+      233.8
+     ],
+     [
+      1295,
+      239.4
+     ],
+     [
+      1295,
+      241.5
+     ],
+     [
+      1295,
+      242.9
+     ],
+     [
+      1295,
+      243.6
+     ],
+     [
+      1295,
+      244.3
+     ],
+     [
+      1295,
+      245
+     ],
+     [
+      1295,
+      246.4
+     ],
+     [
+      1295,
+      247.1
+     ],
+     [
+      1295,
+      258.3
+     ],
+     [
+      1295.7,
+      238.7
+     ],
+     [
+      1295.7,
+      239.4
+     ],
+     [
+      1295.7,
+      243.6
+     ],
+     [
+      1295.7,
+      244.3
+     ],
+     [
+      1295.7,
+      245
+     ],
+     [
+      1295.7,
+      245.7
+     ],
+     [
+      1295.7,
+      247.8
+     ],
+     [
+      1295.7,
+      248.5
+     ],
+     [
+      1295.7,
+      249.2
+     ],
+     [
+      1296.4,
+      235.2
+     ],
+     [
+      1296.4,
+      248.5
+     ],
+     [
+      1296.4,
+      262.5
+     ],
+     [
+      1297.1,
+      245
+     ],
+     [
+      1298.5,
+      231
+     ],
+     [
+      1298.5,
+      234.5
+     ],
+     [
+      1298.5,
+      247.8
+     ],
+     [
+      1299.2,
+      230.3
+     ],
+     [
+      1299.2,
+      260.4
+     ],
+     [
+      1299.2,
+      261.8
+     ],
+     [
+      1299.9,
+      229.6
+     ],
+     [
+      1299.9,
+      231.7
+     ],
+     [
+      1299.9,
+      242.2
+     ],
+     [
+      1300.6,
+      244.3
+     ],
+     [
+      1300.6,
+      246.4
+     ],
+     [
+      1300.6,
+      248.5
+     ],
+     [
+      1300.6,
+      256.2
+     ],
+     [
+      1301.3,
+      245.7
+     ],
+     [
+      1301.3,
+      256.2
+     ],
+     [
+      1302,
+      249.2
+     ],
+     [
+      1302.7,
+      243.6
+     ],
+     [
+      1302.7,
+      247.1
+     ],
+     [
+      1302.7,
+      247.8
+     ],
+     [
+      1302.7,
+      248.5
+     ],
+     [
+      1303.4,
+      246.4
+     ],
+     [
+      1303.4,
+      247.1
+     ],
+     [
+      1304.1,
+      247.1
+     ],
+     [
+      1304.8,
+      245.7
+     ],
+     [
+      1305.5,
+      246.4
+     ],
+     [
+      1306.2,
+      233.1
+     ],
+     [
+      1306.2,
+      242.9
+     ],
+     [
+      1306.2,
+      249.9
+     ],
+     [
+      1306.2,
+      251.3
+     ]
+    ]
+   },
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/2/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/2/satz"
+    },
+    "q": [
+     "The News International"
+    ],
+    "f": null,
+    "p": [
+     [
+      1259.3,
+      248.5
+     ],
+     [
+      1260,
+      249.2
+     ],
+     [
+      1260.7,
+      249.2
+     ],
+     [
+      1262.1,
+      263.2
+     ],
+     [
+      1262.8,
+      272.3
+     ],
+     [
+      1269.1,
+      238.7
+     ],
+     [
+      1270.5,
+      240.8
+     ],
+     [
+      1273.3,
+      238.7
+     ],
+     [
+      1274,
+      272.3
+     ],
+     [
+      1274.7,
+      233.8
+     ],
+     [
+      1275.4,
+      228.9
+     ],
+     [
+      1275.4,
+      248.5
+     ],
+     [
+      1275.4,
+      268.1
+     ],
+     [
+      1276.8,
+      258.3
+     ],
+     [
+      1278.2,
+      233.8
+     ],
+     [
+      1279.6,
+      233.1
+     ],
+     [
+      1279.6,
+      233.8
+     ],
+     [
+      1280.3,
+      233.1
+     ],
+     [
+      1281,
+      232.4
+     ],
+     [
+      1281,
+      254.8
+     ],
+     [
+      1281.7,
+      233.1
+     ],
+     [
+      1281.7,
+      233.8
+     ],
+     [
+      1282.4,
+      268.1
+     ],
+     [
+      1283.8,
+      247.1
+     ],
+     [
+      1284.5,
+      240.8
+     ],
+     [
+      1285.2,
+      258.3
+     ],
+     [
+      1287.3,
+      240.8
+     ],
+     [
+      1288,
+      232.4
+     ],
+     [
+      1290.1,
+      235.9
+     ],
+     [
+      1290.1,
+      239.4
+     ],
+     [
+      1290.1,
+      256.2
+     ],
+     [
+      1290.8,
+      238.7
+     ],
+     [
+      1290.8,
+      253.4
+     ],
+     [
+      1292.9,
+      231.7
+     ],
+     [
+      1292.9,
+      233.1
+     ],
+     [
+      1292.9,
+      240.1
+     ],
+     [
+      1292.9,
+      245
+     ],
+     [
+      1293.6,
+      233.1
+     ],
+     [
+      1293.6,
+      233.8
+     ],
+     [
+      1293.6,
+      235.9
+     ],
+     [
+      1293.6,
+      240.8
+     ],
+     [
+      1293.6,
+      245
+     ],
+     [
+      1293.6,
+      254.8
+     ],
+     [
+      1294.3,
+      228.9
+     ],
+     [
+      1294.3,
+      231
+     ],
+     [
+      1294.3,
+      240.8
+     ],
+     [
+      1294.3,
+      246.4
+     ],
+     [
+      1294.3,
+      260.4
+     ],
+     [
+      1295,
+      233.8
+     ],
+     [
+      1295,
+      239.4
+     ],
+     [
+      1295,
+      241.5
+     ],
+     [
+      1295,
+      242.9
+     ],
+     [
+      1295,
+      243.6
+     ],
+     [
+      1295,
+      244.3
+     ],
+     [
+      1295,
+      245
+     ],
+     [
+      1295,
+      246.4
+     ],
+     [
+      1295,
+      247.1
+     ],
+     [
+      1295,
+      258.3
+     ],
+     [
+      1295.7,
+      238.7
+     ],
+     [
+      1295.7,
+      239.4
+     ],
+     [
+      1295.7,
+      243.6
+     ],
+     [
+      1295.7,
+      244.3
+     ],
+     [
+      1295.7,
+      245
+     ],
+     [
+      1295.7,
+      245.7
+     ],
+     [
+      1295.7,
+      247.8
+     ],
+     [
+      1295.7,
+      248.5
+     ],
+     [
+      1295.7,
+      249.2
+     ],
+     [
+      1296.4,
+      235.2
+     ],
+     [
+      1296.4,
+      248.5
+     ],
+     [
+      1296.4,
+      262.5
+     ],
+     [
+      1297.1,
+      245
+     ],
+     [
+      1298.5,
+      231
+     ],
+     [
+      1298.5,
+      234.5
+     ],
+     [
+      1298.5,
+      247.8
+     ],
+     [
+      1299.2,
+      230.3
+     ],
+     [
+      1299.2,
+      260.4
+     ],
+     [
+      1299.2,
+      261.8
+     ],
+     [
+      1299.9,
+      229.6
+     ],
+     [
+      1299.9,
+      231.7
+     ],
+     [
+      1299.9,
+      242.2
+     ],
+     [
+      1300.6,
+      244.3
+     ],
+     [
+      1300.6,
+      246.4
+     ],
+     [
+      1300.6,
+      248.5
+     ],
+     [
+      1300.6,
+      256.2
+     ],
+     [
+      1301.3,
+      245.7
+     ],
+     [
+      1301.3,
+      256.2
+     ],
+     [
+      1302,
+      249.2
+     ],
+     [
+      1302.7,
+      243.6
+     ],
+     [
+      1302.7,
+      247.1
+     ],
+     [
+      1302.7,
+      247.8
+     ],
+     [
+      1302.7,
+      248.5
+     ],
+     [
+      1303.4,
+      246.4
+     ],
+     [
+      1303.4,
+      247.1
+     ],
+     [
+      1304.1,
+      247.1
+     ],
+     [
+      1304.8,
+      245.7
+     ],
+     [
+      1305.5,
+      246.4
+     ],
+     [
+      1306.2,
+      233.1
+     ],
+     [
+      1306.2,
+      242.9
+     ],
+     [
+      1306.2,
+      249.9
+     ],
+     [
+      1306.2,
+      251.3
+     ]
+    ]
+   },
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/3/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/3/satz"
+    },
+    "q": [
+     "Vereinte Nationen in Afghanistan"
+    ],
+    "f": null,
+    "p": [
+     [
+      1260,
+      251.3
+     ],
+     [
+      1260.7,
+      249.2
+     ],
+     [
+      1265.6,
+      247.1
+     ],
+     [
+      1266.3,
+      246.4
+     ],
+     [
+      1266.3,
+      269.5
+     ],
+     [
+      1267,
+      246.4
+     ],
+     [
+      1271.2,
+      238.7
+     ],
+     [
+      1271.9,
+      253.4
+     ],
+     [
+      1272.6,
+      255.5
+     ],
+     [
+      1274.7,
+      233.8
+     ],
+     [
+      1274.7,
+      239.4
+     ],
+     [
+      1275.4,
+      233.1
+     ],
+     [
+      1275.4,
+      268.1
+     ],
+     [
+      1276.1,
+      262.5
+     ],
+     [
+      1276.1,
+      282.8
+     ],
+     [
+      1276.8,
+      232.4
+     ],
+     [
+      1276.8,
+      258.3
+     ],
+     [
+      1281.7,
+      233.8
+     ],
+     [
+      1281.7,
+      267.4
+     ],
+     [
+      1282.4,
+      268.1
+     ],
+     [
+      1285.2,
+      272.3
+     ],
+     [
+      1286.6,
+      272.3
+     ],
+     [
+      1290.1,
+      235.9
+     ],
+     [
+      1290.8,
+      233.1
+     ],
+     [
+      1290.8,
+      233.8
+     ],
+     [
+      1290.8,
+      234.5
+     ],
+     [
+      1290.8,
+      237.3
+     ],
+     [
+      1290.8,
+      238.7
+     ],
+     [
+      1291.5,
+      233.8
+     ],
+     [
+      1292.2,
+      234.5
+     ],
+     [
+      1292.2,
+      238.7
+     ],
+     [
+      1292.9,
+      229.6
+     ],
+     [
+      1292.9,
+      230.3
+     ],
+     [
+      1292.9,
+      238
+     ],
+     [
+      1293.6,
+      233.8
+     ],
+     [
+      1294.3,
+      259.7
+     ],
+     [
+      1294.3,
+      267.4
+     ],
+     [
+      1295,
+      244.3
+     ],
+     [
+      1295,
+      245
+     ],
+     [
+      1295,
+      247.1
+     ],
+     [
+      1295.7,
+      242.9
+     ],
+     [
+      1295.7,
+      245
+     ],
+     [
+      1295.7,
+      245.7
+     ],
+     [
+      1295.7,
+      247.8
+     ],
+     [
+      1295.7,
+      248.5
+     ],
+     [
+      1296.4,
+      243.6
+     ],
+     [
+      1296.4,
+      250.6
+     ],
+     [
+      1296.4,
+      262.5
+     ],
+     [
+      1297.1,
+      243.6
+     ],
+     [
+      1297.1,
+      245
+     ],
+     [
+      1297.8,
+      259
+     ],
+     [
+      1297.8,
+      262.5
+     ],
+     [
+      1298.5,
+      223.3
+     ],
+     [
+      1299.2,
+      232.4
+     ],
+     [
+      1299.2,
+      257.6
+     ],
+     [
+      1299.2,
+      260.4
+     ],
+     [
+      1299.2,
+      261.8
+     ],
+     [
+      1300.6,
+      233.1
+     ],
+     [
+      1301.3,
+      231
+     ],
+     [
+      1301.3,
+      245.7
+     ],
+     [
+      1301.3,
+      250.6
+     ],
+     [
+      1301.3,
+      257.6
+     ],
+     [
+      1302,
+      247.1
+     ],
+     [
+      1302,
+      249.2
+     ],
+     [
+      1302,
+      254.1
+     ],
+     [
+      1302.7,
+      247.1
+     ],
+     [
+      1302.7,
+      256.2
+     ],
+     [
+      1303.4,
+      248.5
+     ],
+     [
+      1304.1,
+      245.7
+     ],
+     [
+      1304.1,
+      251.3
+     ],
+     [
+      1304.8,
+      251.3
+     ],
+     [
+      1305.5,
+      245.7
+     ],
+     [
+      1305.5,
+      246.4
+     ],
+     [
+      1306.2,
+      242.9
+     ],
+     [
+      1306.2,
+      245
+     ],
+     [
+      1306.2,
+      245.7
+     ],
+     [
+      1306.2,
+      251.3
+     ]
+    ]
+   },
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/4/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/4/satz"
+    },
+    "q": [
+     "Pajhwok Afghan News",
+     "Voice of America",
+     "Security Council Report"
+    ],
+    "f": null,
+    "p": [
+     [
+      1259.3,
+      248.5
+     ],
+     [
+      1260,
+      249.2
+     ],
+     [
+      1260.7,
+      249.2
+     ],
+     [
+      1261.4,
+      249.2
+     ],
+     [
+      1262.8,
+      272.3
+     ],
+     [
+      1268.4,
+      245
+     ],
+     [
+      1271.2,
+      238.7
+     ],
+     [
+      1271.2,
+      280
+     ],
+     [
+      1273.3,
+      257.6
+     ],
+     [
+      1274,
+      232.4
+     ],
+     [
+      1274,
+      250.6
+     ],
+     [
+      1275.4,
+      248.5
+     ],
+     [
+      1275.4,
+      252
+     ],
+     [
+      1281.7,
+      268.1
+     ],
+     [
+      1282.4,
+      268.1
+     ],
+     [
+      1283.1,
+      272.3
+     ],
+     [
+      1283.8,
+      253.4
+     ],
+     [
+      1283.8,
+      270.2
+     ],
+     [
+      1285.2,
+      272.3
+     ],
+     [
+      1286.6,
+      272.3
+     ],
+     [
+      1286.6,
+      273
+     ],
+     [
+      1286.6,
+      277.9
+     ],
+     [
+      1290.8,
+      233.8
+     ],
+     [
+      1290.8,
+      241.5
+     ],
+     [
+      1291.5,
+      240.8
+     ],
+     [
+      1292.2,
+      238
+     ],
+     [
+      1292.2,
+      238.7
+     ],
+     [
+      1292.9,
+      231.7
+     ],
+     [
+      1293.6,
+      242.9
+     ],
+     [
+      1293.6,
+      245
+     ],
+     [
+      1294.3,
+      228.9
+     ],
+     [
+      1294.3,
+      267.4
+     ],
+     [
+      1295.7,
+      238.7
+     ],
+     [
+      1295.7,
+      241.5
+     ],
+     [
+      1295.7,
+      243.6
+     ],
+     [
+      1295.7,
+      247.8
+     ],
+     [
+      1295.7,
+      248.5
+     ],
+     [
+      1295.7,
+      252
+     ],
+     [
+      1295.7,
+      259
+     ],
+     [
+      1296.4,
+      243.6
+     ],
+     [
+      1296.4,
+      247.8
+     ],
+     [
+      1296.4,
+      262.5
+     ],
+     [
+      1297.1,
+      222.6
+     ],
+     [
+      1297.1,
+      242.2
+     ],
+     [
+      1297.8,
+      231
+     ],
+     [
+      1297.8,
+      238
+     ],
+     [
+      1297.8,
+      254.1
+     ],
+     [
+      1298.5,
+      231
+     ],
+     [
+      1298.5,
+      231.7
+     ],
+     [
+      1298.5,
+      240.8
+     ],
+     [
+      1298.5,
+      247.8
+     ],
+     [
+      1298.5,
+      261.8
+     ],
+     [
+      1299.2,
+      222.6
+     ],
+     [
+      1299.2,
+      257.6
+     ],
+     [
+      1299.2,
+      260.4
+     ],
+     [
+      1299.2,
+      261.1
+     ],
+     [
+      1299.2,
+      261.8
+     ],
+     [
+      1299.9,
+      231.7
+     ],
+     [
+      1299.9,
+      253.4
+     ],
+     [
+      1299.9,
+      259
+     ],
+     [
+      1299.9,
+      261.1
+     ],
+     [
+      1300.6,
+      247.1
+     ],
+     [
+      1300.6,
+      252.7
+     ],
+     [
+      1300.6,
+      253.4
+     ],
+     [
+      1300.6,
+      257.6
+     ],
+     [
+      1301.3,
+      250.6
+     ],
+     [
+      1301.3,
+      254.1
+     ],
+     [
+      1301.3,
+      256.2
+     ],
+     [
+      1302,
+      238.7
+     ],
+     [
+      1302,
+      249.2
+     ],
+     [
+      1302,
+      255.5
+     ],
+     [
+      1302,
+      256.9
+     ],
+     [
+      1302.7,
+      256.2
+     ],
+     [
+      1303.4,
+      235.2
+     ],
+     [
+      1303.4,
+      242.2
+     ],
+     [
+      1303.4,
+      249.2
+     ],
+     [
+      1303.4,
+      249.9
+     ],
+     [
+      1303.4,
+      251.3
+     ],
+     [
+      1304.1,
+      245.7
+     ],
+     [
+      1304.8,
+      236.6
+     ],
+     [
+      1304.8,
+      241.5
+     ],
+     [
+      1304.8,
+      245.7
+     ],
+     [
+      1304.8,
+      246.4
+     ],
+     [
+      1304.8,
+      247.8
+     ],
+     [
+      1304.8,
+      250.6
+     ],
+     [
+      1305.5,
+      245
+     ],
+     [
+      1305.5,
+      245.7
+     ],
+     [
+      1305.5,
+      246.4
+     ],
+     [
+      1305.5,
+      249.2
+     ],
+     [
+      1305.5,
+      250.6
+     ],
+     [
+      1305.5,
+      251.3
+     ],
+     [
+      1306.2,
+      242.9
+     ],
+     [
+      1306.2,
+      243.6
+     ],
+     [
+      1306.2,
+      245
+     ],
+     [
+      1306.2,
+      246.4
+     ],
+     [
+      1306.2,
+      250.6
+     ]
+    ]
+   },
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/5/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/5/satz"
+    },
+    "q": [
+     "Security Council Report"
+    ],
+    "f": null,
+    "p": [
+     [
+      1259.3,
+      248.5
+     ],
+     [
+      1260,
+      249.2
+     ],
+     [
+      1260.7,
+      249.2
+     ],
+     [
+      1261.4,
+      249.2
+     ],
+     [
+      1262.8,
+      272.3
+     ],
+     [
+      1268.4,
+      245
+     ],
+     [
+      1271.2,
+      238.7
+     ],
+     [
+      1271.2,
+      280
+     ],
+     [
+      1273.3,
+      257.6
+     ],
+     [
+      1274,
+      232.4
+     ],
+     [
+      1274,
+      250.6
+     ],
+     [
+      1275.4,
+      248.5
+     ],
+     [
+      1275.4,
+      252
+     ],
+     [
+      1281.7,
+      268.1
+     ],
+     [
+      1282.4,
+      268.1
+     ],
+     [
+      1283.1,
+      272.3
+     ],
+     [
+      1283.8,
+      253.4
+     ],
+     [
+      1283.8,
+      270.2
+     ],
+     [
+      1285.2,
+      272.3
+     ],
+     [
+      1286.6,
+      272.3
+     ],
+     [
+      1286.6,
+      273
+     ],
+     [
+      1286.6,
+      277.9
+     ],
+     [
+      1290.8,
+      233.8
+     ],
+     [
+      1290.8,
+      241.5
+     ],
+     [
+      1291.5,
+      240.8
+     ],
+     [
+      1292.2,
+      238
+     ],
+     [
+      1292.2,
+      238.7
+     ],
+     [
+      1292.9,
+      231.7
+     ],
+     [
+      1293.6,
+      242.9
+     ],
+     [
+      1293.6,
+      245
+     ],
+     [
+      1294.3,
+      228.9
+     ],
+     [
+      1294.3,
+      267.4
+     ],
+     [
+      1295.7,
+      238.7
+     ],
+     [
+      1295.7,
+      241.5
+     ],
+     [
+      1295.7,
+      243.6
+     ],
+     [
+      1295.7,
+      247.8
+     ],
+     [
+      1295.7,
+      248.5
+     ],
+     [
+      1295.7,
+      252
+     ],
+     [
+      1295.7,
+      259
+     ],
+     [
+      1296.4,
+      243.6
+     ],
+     [
+      1296.4,
+      247.8
+     ],
+     [
+      1296.4,
+      262.5
+     ],
+     [
+      1297.1,
+      222.6
+     ],
+     [
+      1297.1,
+      242.2
+     ],
+     [
+      1297.8,
+      231
+     ],
+     [
+      1297.8,
+      238
+     ],
+     [
+      1297.8,
+      254.1
+     ],
+     [
+      1298.5,
+      231
+     ],
+     [
+      1298.5,
+      231.7
+     ],
+     [
+      1298.5,
+      240.8
+     ],
+     [
+      1298.5,
+      247.8
+     ],
+     [
+      1298.5,
+      261.8
+     ],
+     [
+      1299.2,
+      222.6
+     ],
+     [
+      1299.2,
+      257.6
+     ],
+     [
+      1299.2,
+      260.4
+     ],
+     [
+      1299.2,
+      261.1
+     ],
+     [
+      1299.2,
+      261.8
+     ],
+     [
+      1299.9,
+      231.7
+     ],
+     [
+      1299.9,
+      253.4
+     ],
+     [
+      1299.9,
+      259
+     ],
+     [
+      1299.9,
+      261.1
+     ],
+     [
+      1300.6,
+      247.1
+     ],
+     [
+      1300.6,
+      252.7
+     ],
+     [
+      1300.6,
+      253.4
+     ],
+     [
+      1300.6,
+      257.6
+     ],
+     [
+      1301.3,
+      250.6
+     ],
+     [
+      1301.3,
+      254.1
+     ],
+     [
+      1301.3,
+      256.2
+     ],
+     [
+      1302,
+      238.7
+     ],
+     [
+      1302,
+      249.2
+     ],
+     [
+      1302,
+      255.5
+     ],
+     [
+      1302,
+      256.9
+     ],
+     [
+      1302.7,
+      256.2
+     ],
+     [
+      1303.4,
+      235.2
+     ],
+     [
+      1303.4,
+      242.2
+     ],
+     [
+      1303.4,
+      249.2
+     ],
+     [
+      1303.4,
+      249.9
+     ],
+     [
+      1303.4,
+      251.3
+     ],
+     [
+      1304.1,
+      245.7
+     ],
+     [
+      1304.8,
+      236.6
+     ],
+     [
+      1304.8,
+      241.5
+     ],
+     [
+      1304.8,
+      245.7
+     ],
+     [
+      1304.8,
+      246.4
+     ],
+     [
+      1304.8,
+      247.8
+     ],
+     [
+      1304.8,
+      250.6
+     ],
+     [
+      1305.5,
+      245
+     ],
+     [
+      1305.5,
+      245.7
+     ],
+     [
+      1305.5,
+      246.4
+     ],
+     [
+      1305.5,
+      249.2
+     ],
+     [
+      1305.5,
+      250.6
+     ],
+     [
+      1305.5,
+      251.3
+     ],
+     [
+      1306.2,
+      242.9
+     ],
+     [
+      1306.2,
+      243.6
+     ],
+     [
+      1306.2,
+      245
+     ],
+     [
+      1306.2,
+      246.4
+     ],
+     [
+      1306.2,
+      250.6
+     ]
+    ]
+   },
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/6/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/6/satz"
+    },
+    "q": [
+     "Amu TV"
+    ],
+    "f": null,
+    "p": [
+     [
+      1259.3,
+      248.5
+     ],
+     [
+      1260,
+      249.2
+     ],
+     [
+      1260.7,
+      249.2
+     ],
+     [
+      1261.4,
+      249.2
+     ],
+     [
+      1262.8,
+      272.3
+     ],
+     [
+      1268.4,
+      245
+     ],
+     [
+      1271.2,
+      238.7
+     ],
+     [
+      1271.2,
+      280
+     ],
+     [
+      1273.3,
+      257.6
+     ],
+     [
+      1274,
+      232.4
+     ],
+     [
+      1274,
+      250.6
+     ],
+     [
+      1275.4,
+      248.5
+     ],
+     [
+      1275.4,
+      252
+     ],
+     [
+      1281.7,
+      268.1
+     ],
+     [
+      1282.4,
+      268.1
+     ],
+     [
+      1283.1,
+      272.3
+     ],
+     [
+      1283.8,
+      253.4
+     ],
+     [
+      1283.8,
+      270.2
+     ],
+     [
+      1285.2,
+      272.3
+     ],
+     [
+      1286.6,
+      272.3
+     ],
+     [
+      1286.6,
+      273
+     ],
+     [
+      1286.6,
+      277.9
+     ],
+     [
+      1290.8,
+      233.8
+     ],
+     [
+      1290.8,
+      241.5
+     ],
+     [
+      1291.5,
+      240.8
+     ],
+     [
+      1292.2,
+      238
+     ],
+     [
+      1292.2,
+      238.7
+     ],
+     [
+      1292.9,
+      231.7
+     ],
+     [
+      1293.6,
+      242.9
+     ],
+     [
+      1293.6,
+      245
+     ],
+     [
+      1294.3,
+      228.9
+     ],
+     [
+      1294.3,
+      267.4
+     ],
+     [
+      1295.7,
+      238.7
+     ],
+     [
+      1295.7,
+      241.5
+     ],
+     [
+      1295.7,
+      243.6
+     ],
+     [
+      1295.7,
+      247.8
+     ],
+     [
+      1295.7,
+      248.5
+     ],
+     [
+      1295.7,
+      252
+     ],
+     [
+      1295.7,
+      259
+     ],
+     [
+      1296.4,
+      243.6
+     ],
+     [
+      1296.4,
+      247.8
+     ],
+     [
+      1296.4,
+      262.5
+     ],
+     [
+      1297.1,
+      222.6
+     ],
+     [
+      1297.1,
+      242.2
+     ],
+     [
+      1297.8,
+      231
+     ],
+     [
+      1297.8,
+      238
+     ],
+     [
+      1297.8,
+      254.1
+     ],
+     [
+      1298.5,
+      231
+     ],
+     [
+      1298.5,
+      231.7
+     ],
+     [
+      1298.5,
+      240.8
+     ],
+     [
+      1298.5,
+      247.8
+     ],
+     [
+      1298.5,
+      261.8
+     ],
+     [
+      1299.2,
+      222.6
+     ],
+     [
+      1299.2,
+      257.6
+     ],
+     [
+      1299.2,
+      260.4
+     ],
+     [
+      1299.2,
+      261.1
+     ],
+     [
+      1299.2,
+      261.8
+     ],
+     [
+      1299.9,
+      231.7
+     ],
+     [
+      1299.9,
+      253.4
+     ],
+     [
+      1299.9,
+      259
+     ],
+     [
+      1299.9,
+      261.1
+     ],
+     [
+      1300.6,
+      247.1
+     ],
+     [
+      1300.6,
+      252.7
+     ],
+     [
+      1300.6,
+      253.4
+     ],
+     [
+      1300.6,
+      257.6
+     ],
+     [
+      1301.3,
+      250.6
+     ],
+     [
+      1301.3,
+      254.1
+     ],
+     [
+      1301.3,
+      256.2
+     ],
+     [
+      1302,
+      238.7
+     ],
+     [
+      1302,
+      249.2
+     ],
+     [
+      1302,
+      255.5
+     ],
+     [
+      1302,
+      256.9
+     ],
+     [
+      1302.7,
+      256.2
+     ],
+     [
+      1303.4,
+      235.2
+     ],
+     [
+      1303.4,
+      242.2
+     ],
+     [
+      1303.4,
+      249.2
+     ],
+     [
+      1303.4,
+      249.9
+     ],
+     [
+      1303.4,
+      251.3
+     ],
+     [
+      1304.1,
+      245.7
+     ],
+     [
+      1304.8,
+      236.6
+     ],
+     [
+      1304.8,
+      241.5
+     ],
+     [
+      1304.8,
+      245.7
+     ],
+     [
+      1304.8,
+      246.4
+     ],
+     [
+      1304.8,
+      247.8
+     ],
+     [
+      1304.8,
+      250.6
+     ],
+     [
+      1305.5,
+      245
+     ],
+     [
+      1305.5,
+      245.7
+     ],
+     [
+      1305.5,
+      246.4
+     ],
+     [
+      1305.5,
+      249.2
+     ],
+     [
+      1305.5,
+      250.6
+     ],
+     [
+      1305.5,
+      251.3
+     ],
+     [
+      1306.2,
+      242.9
+     ],
+     [
+      1306.2,
+      243.6
+     ],
+     [
+      1306.2,
+      245
+     ],
+     [
+      1306.2,
+      246.4
+     ],
+     [
+      1306.2,
+      250.6
+     ]
+    ]
+   }
+  ],
+  "tote": [
+   {
+    "k": "Zivilisten",
+    "t": {
+     "$": "/text/eckdaten/zivil/text"
+    },
+    "h": ""
+   },
+   {
+    "k": "Soldaten und Kämpfer",
+    "t": {
+     "$": "/text/eckdaten/soldaten/text"
+    },
+    "h": ""
+   },
+   {
+    "k": "Nicht zuzuordnen",
+    "t": {
+     "$": "/text/eckdaten/unklar/text"
+    },
+    "h": ""
+   }
+  ],
+  "totq": [
+   "UCDP"
+  ],
+  "zeitraum": "Januar 2023 bis November 2026, Anschläge und Kämpfe im ganzen Land",
+  "anm": "",
+  "totst": {
+   "$": "/text/eckdaten/stand"
+  },
+  "narr": [
+   {
+    "n": {
+     "$": "/text/verlauf/gruppen/3/name"
+    },
+    "t": {
+     "$": "/text/narrative/0/konflikt/text"
+    },
+    "q": [
+     "Vereinte Nationen in Afghanistan",
+     "The News International"
+    ]
+   },
+   {
+    "n": {
+     "$": "/text/verlauf/gruppen/2/name"
+    },
+    "t": {
+     "$": "/text/narrative/1/konflikt/text"
+    },
+    "q": [
+     "ZDFheute"
+    ]
+   }
+  ],
+  "n": [
+   [
+    "Torkham",
+    1306,
+    251
+   ],
+   [
+    "Islam Qala",
+    1254.3,
+    247.3
+   ],
+   [
+    "Kabul",
+    1295.6,
+    248.2
+   ]
+  ],
+  "vl": {
+   "$": "/text/vl"
+  }
+ },
+ "suche": {
+  "g": [
+   "Regierung Afghanistans",
+   "Iran und Pakistan"
+  ],
+  "w": "Abgeschobene Abgeschobener Abschiebung Afghanen Afghaninnen Afghanistans Aktivistin Ankommenden Anschlägen Arbeiten Asien Auskommen Auskunft Ausländer Ausreise Auswahl Ausweisung Ausweisungen Autos Bauten Besitzes Botschaft Ernährungsunsicherheit Ersatzpapiere Exilsender Fahrzeuge Frauengruppen Frauenorganisationen Frauenverboten Gegenangriffe Geschäft Gespräch Hilfsgelder Hintergrund IPC-Skala Jähriger Kabul Karten Kommentar Konsularbeamte Massenausweisungen Muster Mädchen Mühe Nimroz Papiere Prüfbericht Registrierte Registrierung Registrierungskarten Reisen Rückkehrende Rückkehrenden Rückkehrern Sachen Schikanen Schnitt Start Stopp Taliban Taliban-Behörden Taliban-Regierung Tugendpolizei UN-Befragung UN-Generalsekretär UN-Sonderberichterstatter UN-Überblick UNHCR-Angabe Verbote Verboten Verlust Vielen Vorausgegangen Vorbereitung Weder Wirtschaftskrise Wirtschaftslage Women ZDF-Team Zehnte Zurückgedrängte Zwang Ältere Übergangsregierung"
+ }
+}

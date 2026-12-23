@@ -1,0 +1,1821 @@
+{
+ "id": "philippinen-kommunisten",
+ "text": {
+  "id": "philippinen-kommunisten",
+  "name": "Philippinen, Negros und ländliche Gebiete",
+  "land": "Philippinen",
+  "region": "Südostasien und Pazifik",
+  "lat": 10.5,
+  "lon": 123.1,
+  "alltag_land": "Philippinen",
+  "art": "krieg",
+  "kurz": "Seit 1969 kämpft die kommunistische New People’s Army auf den Philippinen gegen den Staat. Über Weihnachten 2026 ruft sie eine Waffenruhe aus. Die Armee macht nicht mit.",
+  "beginn_jahr": 1969,
+  "dauer_worte": "Mehr als ein halbes Jahrhundert",
+  "reichweite": "land",
+  "eckdaten": {
+   "beginn": {
+    "text": "1969",
+    "hinweis": "Die New People’s Army entsteht",
+    "q": [
+     1
+    ]
+   },
+   "rechte": [
+    {
+     "text": "Laut Crisis Group bedrängen Behörden Menschen, denen sie Nähe zu den Kommunisten nachsagen. Die Regierung bestreitet das.",
+     "q": [
+      1
+     ]
+    },
+    {
+     "text": "Die New People’s Army erpresst Geld von Firmen und Bewohnern und nennt es Revolutionssteuer.",
+     "q": [
+      1
+     ]
+    }
+   ],
+   "zivil": {
+    "text": "rund 550",
+    "von": 546,
+    "bis": null,
+    "hinweis": "",
+    "q": [
+     "U"
+    ]
+   },
+   "soldaten": {
+    "text": "rund 8.700",
+    "von": 8657,
+    "bis": null,
+    "hinweis": "",
+    "q": [
+     "U"
+    ]
+   },
+   "gezaehlt": {
+    "ab": "Januar 1989",
+    "bis": "November 2026",
+    "gebiet": "Kämpfe und Angriffe der New People’s Army im ganzen Land",
+    "gesamt": [
+     9359,
+     12351
+    ]
+   },
+   "mehr": [
+    1
+   ],
+   "anmerkung": "Die Datenbank beginnt 1989. Tote aus den Jahren 1969 bis 1988 fehlen. Die Crisis Group schätzt mindestens 40.000 Tote seit 1969.",
+   "quellen": {
+    "U": {
+     "hrsg": "UCDP, Universität Uppsala",
+     "titel": "Georeferenced Event Dataset 26.1 und Monatsdaten bis November 2026 (CC BY 4.0), eigene Auswertung",
+     "datum": "2026-11",
+     "url": "https://ucdp.uu.se/downloads/",
+     "kontext": "Forschungsprogramm in Schweden, das seit Jahrzehnten Kriegstote zählt."
+    }
+   },
+   "stand": "2026-12-23"
+  },
+  "verlauf": {
+   "wo": "Gekämpft wird in ländlichen Gegenden der Philippinen, unter anderem auf der Insel Negros.",
+   "worum": "Die Kommunisten wollen eine Revolution und eine neue Verteilung der Macht. Der Staat will, dass sie aufgeben.",
+   "menschen": "Bewohner geraten zwischen Armee und Kämpfer. Angehörige von Getöteten verlangen Aufklärung.",
+   "bleibt": "Der Verteidigungsminister nennt Gespräche nutzlos. Die Gruppe ist viel kleiner als früher.",
+   "gruppen": [
+    {
+     "k": "npa",
+     "typ": "bewaffnete",
+     "name": "New People’s Army",
+     "wer": "Bewaffneter Arm der Kommunistischen Partei. Heute hat sie viel weniger Kämpfer als in den 1980er Jahren.",
+     "will": "Sie will mit einem langen Volkskrieg eine Revolution erreichen.",
+     "q": [
+      1
+     ],
+     "helfer": [],
+     "sagt": null,
+     "anders": null,
+     "recht": null
+    },
+    {
+     "k": "staat",
+     "typ": "regierung",
+     "name": "Philippinischer Staat",
+     "wer": "Die Regierung in Manila und ihre Armee.",
+     "will": "Er will, dass die Kämpfer ihre Waffen niederlegen.",
+     "q": [
+      3
+     ],
+     "helfer": [],
+     "sagt": null,
+     "anders": null,
+     "recht": null
+    },
+    {
+     "k": "menschen",
+     "typ": "menschen",
+     "name": "Menschen auf dem Land",
+     "wer": "Kleinbauern, Landarbeiter und ihre Familien.",
+     "will": null,
+     "q": [
+      1,
+      4
+     ],
+     "helfer": [
+      {
+       "wer": "Norwegen",
+       "womit": "Norwegen vermittelte 2023 zwischen beiden Seiten.",
+       "grund": null,
+       "eigen": null,
+       "q": [
+        5
+       ],
+       "ab": 2023,
+       "kurz": "Norwegen"
+      }
+     ],
+     "sagt": {
+      "text": "Drei Familien von Getöteten wenden sich mit Beschwerden an die Menschenrechtskommission.",
+      "q": [
+       4
+      ]
+     },
+     "anders": null,
+     "recht": null
+    }
+   ],
+   "stationen": [
+    {
+     "jahr": "1969",
+     "satz": "Die Kommunistische Partei gründet eine bewaffnete Gruppe.",
+     "warum": null,
+     "q": [
+      1
+     ],
+     "lage": [
+      [
+       "npa",
+       "kampf",
+       "staat"
+      ]
+     ],
+     "nr": "0",
+     "beginn": {
+      "$": "/text/eckdaten/beginn/hinweis"
+     },
+     "text": "1969 gründet die Kommunistische Partei eine bewaffnete Gruppe, die New People’s Army. Sie will mit einem langen Volkskrieg eine Revolution erreichen [1]."
+    },
+    {
+     "jahr": "1991",
+     "satz": "In keinem Jahr seit 1989 sind hier mehr Tote durch Gewalt belegt: rund 1.500.",
+     "warum": null,
+     "q": [
+      "U"
+     ],
+     "lage": [],
+     "nr": "nu",
+     "text": "In den 1980er Jahren hat sie rund 25.000 Kämpfer [1]. 1991 ist das Jahr mit den meisten belegten Toten, seit gezählt wird: rund 1.500."
+    },
+    {
+     "jahr": "2016–2017",
+     "satz": "Beide Seiten verhandeln. Die Gespräche scheitern.",
+     "warum": null,
+     "q": [
+      1
+     ],
+     "lage": [
+      [
+       "npa",
+       "gespräch",
+       "staat"
+      ]
+     ],
+     "nr": "1",
+     "text": "Die Gruppe wird kleiner. 2016 und 2017 verhandeln beide Seiten, doch die Gespräche scheitern [1]."
+    },
+    {
+     "jahr": "2023",
+     "satz": "Norwegen vermittelt. Beide Seiten wollen wieder reden.",
+     "warum": null,
+     "q": [
+      5
+     ],
+     "lage": [
+      [
+       "npa",
+       "gespräch",
+       "staat"
+      ]
+     ],
+     "nr": "2",
+     "text": "Im November 2023 vermittelt Norwegen. Beide Seiten vereinbaren, wieder zu reden [5]. Ein Abkommen gibt es bisher nicht."
+    },
+    {
+     "jahr": "2026",
+     "satz": "Soldaten töten auf Negros 19 Menschen. Zu Weihnachten ruft die Gruppe eine Waffenruhe aus.",
+     "warum": "Die Armee sagt, alle seien bewaffnet gewesen. Eine Rechtsgruppe widerspricht.",
+     "q": [
+      4,
+      2
+     ],
+     "lage": [
+      [
+       "staat",
+       "kampf",
+       "npa"
+      ],
+      [
+       "staat",
+       "gewalt",
+       "menschen"
+      ]
+     ],
+     "nr": "3",
+     "text": "Im April 2026 töten Soldaten auf Negros 19 Menschen. Die Armee nennt sie Bewaffnete, eine Rechtsgruppe sagt, neun seien Zivilisten gewesen [4]. Für Weihnachten und Neujahr ruft die Gruppe eine Waffenruhe aus [2]. Die Armee macht nicht mit [3]."
+    }
+   ]
+  },
+  "entstehung": "Die Kommunistische Partei der Philippinen gründete 1969 die New People’s Army (NPA). Ihr Ziel ist eine nationale demokratische Revolution durch einen langen Volkskrieg. In den 1980er Jahren hatte sie rund 25.000 Kämpfer, 2024 waren es nach Schätzung der Crisis Group noch etwa 1.500 [1]. Mindestens 40.000 Menschen wurden getötet. Verhandlungen 2016 und 2017 scheiterten [1]. Im November 2023 vereinbarten beide Seiten unter Vermittlung Norwegens, wieder zu reden [5].",
+  "stand": "Am 19. April 2026 töteten Soldaten in Toboso auf der Insel Negros 19 Menschen. Die Armee sagt, es sei ein Gefecht mit Bewaffneten gewesen. Karapatan sagt, neun der Getöteten seien Zivilisten gewesen. Drei Familien kündigten für den 9. Dezember Beschwerden bei der Menschenrechtskommission an [4]. Am 20. Dezember rief die Kommunistische Partei eine Waffenruhe für den 25. und 26. Dezember sowie den 31. Dezember und 1. Januar aus [2]. Die Armee setzt ihre Einsätze fort. Verteidigungsminister Teodoro nennt Gespräche nutzlos [3].",
+  "ausblick": "Die 2023 angekündigten Verhandlungen haben bisher kein Abkommen gebracht. Der Minister schließt Gespräche aus, die Armee fordert die Kämpfer auf, die Waffen niederzulegen [3]. Die Crisis Group empfahl 2024 Verhandlungen, vorher örtliche oder befristete Waffenruhen und Entwicklungshilfe, bei der Bewohner stärker mitreden [1].",
+  "umstritten": "Was am 19. April 2026 in Toboso geschah, ist umstritten. Karapatan zählt zehn Kämpfer und neun Zivilisten und beruft sich auf Untersuchungen der Leichen. Die Armee sagt, alle seien bewaffnet gewesen [4]. Wie viele Kämpfer die NPA noch hat, lässt sich nicht unabhängig prüfen.",
+  "narrative": [
+   {
+    "k": "npa",
+    "konflikt": {
+     "text": "Die Kommunistische Partei spricht von einem langen Volkskrieg für eine nationale demokratische Revolution.",
+     "q": [
+      1
+     ]
+    },
+    "ziele": {
+     "text": "Die Waffenruhe zu Weihnachten begründet sie mit Solidarität mit dem philippinischen Volk.",
+     "q": [
+      2
+     ]
+    },
+    "gegner": null,
+    "unterstuetzer": []
+   },
+   {
+    "k": "staat",
+    "konflikt": {
+     "text": "Die Armee sagt, sie schütze das philippinische Volk. Deshalb gingen die Einsätze auch während der Waffenruhe weiter.",
+     "q": [
+      3
+     ]
+    },
+    "ziele": {
+     "text": "Sie fordert die Kämpfer auf, die Waffen niederzulegen.",
+     "q": [
+      3
+     ]
+    },
+    "gegner": {
+     "text": "Verteidigungsminister Teodoro hält Gespräche mit der Gruppe für nutzlos.",
+     "q": [
+      3
+     ]
+    },
+    "unterstuetzer": []
+   }
+  ],
+  "blickwinkel": [
+   {
+    "wer": "Shiela Alano, Mutter der getöteten Studentin Alyssa Alano",
+    "sicht": "Sie gehört zu den Angehörigen, die sich im Dezember 2026 mit einer Beschwerde an die Menschenrechtskommission wenden.",
+    "q": [
+     4
+    ]
+   },
+   {
+    "wer": "Padilla, spricht für die Armee",
+    "sicht": "Die Armee sagt, sie schütze die Bevölkerung. Die Kämpfer sollten ihre Waffen niederlegen.",
+    "q": [
+     3
+    ]
+   }
+  ],
+  "groesse": [
+   {
+    "worte": "Von den Kämpfern der achtziger Jahre ist nur ein kleiner Teil übrig.",
+    "beleg": {
+     "zahl": "rund 1.500, früher 25.000",
+     "bezug": "Schätzung 2024, verglichen mit den 1980er Jahren",
+     "stand": "2024-04-19",
+     "q": [
+      1
+     ]
+    }
+   },
+   {
+    "worte": "Über Weihnachten und Neujahr sollen die Waffen der Gruppe einige Tage schweigen.",
+    "beleg": {
+     "zahl": "4 Tage Waffenruhe",
+     "bezug": "25. und 26. Dezember, 31. Dezember und 1. Januar",
+     "stand": "2026-12-20",
+     "q": [
+      2
+     ]
+    }
+   }
+  ],
+  "warum": {
+   "text": "Der Konflikt dauert seit 1969 und ist auf viele abgelegene Orte verteilt. Einzelne Gefechte sind klein und kommen selten in internationale Nachrichten. Wer darüber berichtet, kann selbst als Unterstützer der Kommunisten bezeichnet werden: Die Journalistin Frenchie Mae Cumpio wurde im Januar 2026 wegen Terrorismus verurteilt [6]. Laut Crisis Group haben solche Vorwürfe Aktivisten und Entwicklungshelfern geschadet [1].",
+   "gruende": [
+    "dauer",
+    "zugang"
+   ],
+   "art": "einschätzung"
+  },
+  "stand_datum": "2026-12-23",
+  "deutschland": null,
+  "deutsch_lesen": [],
+  "art2": null,
+  "quellen": [
+   {
+    "n": 1,
+    "titel": "Calming the Long War in the Philippine Countryside",
+    "hrsg": "International Crisis Group",
+    "datum": "2024-04-19",
+    "url": "https://www.crisisgroup.org/rpt/asia/south-east-asia/philippines/338-calming-long-war-philippine-countryside",
+    "typ": "forschung",
+    "kontext": "Unabhängige Organisation für Konfliktforschung, Grundlagenbericht."
+   },
+   {
+    "n": 2,
+    "titel": "CPP-NPA declares 4-day unilateral holiday ceasefire",
+    "hrsg": "PhilNews",
+    "datum": "2026-12-20",
+    "url": "https://philnews.ph/2026/12/20/cpp-npa-declares-4-day-unilateral-holiday-ceasefire-npa-units-told-to-halt-offensives-dec-25-26-dec-31-jan-1",
+    "typ": "medien",
+    "kontext": "Philippinische Nachrichtenseite, zitiert die Erklärung der Kommunistischen Partei."
+   },
+   {
+    "n": 3,
+    "titel": "AFP to sustain anti-insurgency operations despite CPP-NPA’s four-day holiday truce",
+    "hrsg": "Manila Bulletin",
+    "datum": "2026-12-21",
+    "url": "https://mb.com.ph/2026/12/21/tablado-afp-to-sustain-anti-insurgency-operations-despite-cpp-npas-four-day-holiday-truce",
+    "typ": "medien",
+    "kontext": "Philippinische Tageszeitung. Genutzt für Worte von Armee und Minister."
+   },
+   {
+    "n": 4,
+    "titel": "Negros 19 kin file complaints vs AFP on massacre of loved ones",
+    "hrsg": "Karapatan",
+    "datum": "2026-12-09",
+    "url": "https://www.karapatan.org/media_release/negros-19-kin-file-complaints-vs-afp-on-massacre-of-loved-ones/",
+    "typ": "ngo",
+    "kontext": "Linke Menschenrechtsorganisation. Die Armee widerspricht ihrer Darstellung."
+   },
+   {
+    "n": 5,
+    "titel": "Philippine government and communist rebels agree to resume talks to end a deadly protracted conflict",
+    "hrsg": "AP über The Star",
+    "datum": "2023-11-28",
+    "url": "https://www.thestar.com.my/aseanplus/aseanplus-news/2023/11/28/philippine-government-and-communist-rebels-agree-to-resume-talks-to-end-a-deadly-protracted-conflict",
+    "typ": "medien",
+    "kontext": "Agenturbericht über die Vermittlung Norwegens."
+   },
+   {
+    "n": 6,
+    "titel": "Journalist jailings rise to 341 in 2026",
+    "hrsg": "Committee to Protect Journalists",
+    "datum": "2026-12-16",
+    "url": "https://cpj.org/special-reports/journalist-jailings-rise-to-341-in-2026/",
+    "typ": "ngo",
+    "kontext": "Jährliche Zählung inhaftierter Journalisten."
+   }
+  ],
+  "befunde": [],
+  "stimmen": [],
+  "echo": [],
+  "zuletzt": [
+   {
+    "d": "2026-12-09",
+    "ort": [
+     "Toboso",
+     1619.9,
+     418.3
+    ],
+    "q": [
+     {
+      "h": "Karapatan",
+      "d": "2026-12-09",
+      "k": "Linke Menschenrechtsorganisation. Die Armee widerspricht ihrer Darstellung.",
+      "u": "https://www.karapatan.org/media_release/negros-19-kin-file-complaints-vs-afp-on-massacre-of-loved-ones/"
+     }
+    ],
+    "satz": "Drei Familien wollen Beschwerde einlegen, weil Soldaten ihre Angehörigen auf Negros töteten.",
+    "mehr": "Im April starben in Toboso 19 Menschen. Die Rechtsgruppe Karapatan sagt, neun seien Zivilisten gewesen. Die Armee sagt, alle seien bewaffnet gewesen.",
+    "offen": "Wie die Menschenrechtskommission entscheidet."
+   },
+   {
+    "d": "2026-12-20",
+    "ort": [
+     "Manila",
+     1601.5,
+     389.6
+    ],
+    "q": [
+     {
+      "h": "PhilNews",
+      "d": "2026-12-20",
+      "k": "Philippinische Nachrichtenseite, zitiert die Erklärung der Kommunistischen Partei.",
+      "u": "https://philnews.ph/2026/12/20/cpp-npa-declares-4-day-unilateral-holiday-ceasefire-npa-units-told-to-halt-offensives-dec-25-26-dec-31-jan-1"
+     },
+     {
+      "h": "Manila Bulletin",
+      "d": "2026-12-21",
+      "k": "Philippinische Tageszeitung. Genutzt für Worte von Armee und Minister.",
+      "u": "https://mb.com.ph/2026/12/21/tablado-afp-to-sustain-anti-insurgency-operations-despite-cpp-npas-four-day-holiday-truce"
+     }
+    ],
+    "satz": "Die Kommunistische Partei ruft für vier Feiertage eine Waffenruhe aus. Die Armee macht nicht mit.",
+    "mehr": "Die Waffenruhe gilt am 25. und 26. Dezember, am 31. Dezember und am 1. Januar. Verteidigungsminister Teodoro nennt Gespräche nutzlos.",
+    "offen": "Ob an diesen Tagen wirklich nicht geschossen wird."
+   }
+  ],
+  "alt": "Negros und ländliche Philippinen",
+  "vl": "Philippinen",
+  "vo": "Negros und ländliche Gebiete"
+ },
+ "karte": {
+  "id": "philippinen-kommunisten",
+  "x": 1617.8,
+  "y": 419.9,
+  "name": {
+   "$": "/text/name"
+  },
+  "land": {
+   "$": "/text/land"
+  },
+  "region": {
+   "$": "/text/region"
+  },
+  "art": {
+   "$": "/text/art"
+  },
+  "art2": null,
+  "kurz": {
+   "$": "/text/kurz"
+  },
+  "stand_datum": {
+   "$": "/text/stand_datum"
+  },
+  "beginn_jahr": {
+   "$": "/text/beginn_jahr"
+  },
+  "bekannt": false,
+  "krise": "krieg",
+  "karte": {
+   "wer": "Philippinischer Staat VS New People’s Army (NPA)",
+   "seit": {
+    "$": "/text/eckdaten/beginn/text"
+   },
+   "warum": "Die Kommunistische Partei will seit 1969 mit einem langen Volkskrieg die Macht neu verteilen. Der Staat verlangt, dass die Kämpfer aufgeben. Verhandlungen brachten bisher kein Abkommen.",
+   "tote": "Belegt: rund 550 Zivilisten, rund 8.700 Kämpfer, gezählt ab 1989.",
+   "folgen": "Bewohner geraten zwischen Armee und Kämpfer."
+  },
+  "folgen": [],
+  "neu": "2026-12-21",
+  "sb": 79,
+  "nz": {
+   "d": "2026-12-20",
+   "k": "Waffenruhe nur von einer Seite",
+   "o": "Philippinen"
+  },
+  "alt": {
+   "$": "/text/alt"
+  },
+  "vl": {
+   "$": "/text/vl"
+  },
+  "vo": {
+   "$": "/text/vo"
+  }
+ },
+ "teilen": {
+  "id": "philippinen-kommunisten",
+  "name": {
+   "$": "/text/name"
+  },
+  "land": {
+   "$": "/text/land"
+  },
+  "stand": {
+   "$": "/text/stand_datum"
+  },
+  "x": 1617.8,
+  "y": 419.9,
+  "seit": {
+   "$": "/text/eckdaten/beginn/text"
+  },
+  "wer": {
+   "$": "/karte/karte/wer"
+  },
+  "warum": {
+   "$": "/karte/karte/warum"
+  },
+  "worum": {
+   "$": "/text/verlauf/worum"
+  },
+  "q": [
+   "International Crisis Group",
+   "AP über The Star"
+  ],
+  "st": [
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/0/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/0/satz"
+    },
+    "q": [
+     "International Crisis Group"
+    ],
+    "f": null,
+    "p": []
+   },
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/1/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/1/satz"
+    },
+    "q": [
+     "UCDP"
+    ],
+    "f": null,
+    "p": [
+     [
+      1596,
+      380.1
+     ],
+     [
+      1596.7,
+      364.7
+     ],
+     [
+      1596.7,
+      367.5
+     ],
+     [
+      1597.4,
+      362.6
+     ],
+     [
+      1597.4,
+      371.7
+     ],
+     [
+      1597.4,
+      382.9
+     ],
+     [
+      1598.1,
+      366.1
+     ],
+     [
+      1598.1,
+      369.6
+     ],
+     [
+      1598.1,
+      371
+     ],
+     [
+      1598.1,
+      385
+     ],
+     [
+      1598.8,
+      366.1
+     ],
+     [
+      1598.8,
+      371.7
+     ],
+     [
+      1598.8,
+      385.7
+     ],
+     [
+      1598.8,
+      386.4
+     ],
+     [
+      1599.5,
+      361.9
+     ],
+     [
+      1599.5,
+      386.4
+     ],
+     [
+      1600.2,
+      387.1
+     ],
+     [
+      1601.6,
+      364
+     ],
+     [
+      1601.6,
+      364.7
+     ],
+     [
+      1602.3,
+      365.4
+     ],
+     [
+      1602.3,
+      389.9
+     ],
+     [
+      1603,
+      381.5
+     ],
+     [
+      1603.7,
+      392.7
+     ],
+     [
+      1604.4,
+      368.9
+     ],
+     [
+      1605.8,
+      401.1
+     ],
+     [
+      1609.3,
+      401.1
+     ],
+     [
+      1611.4,
+      415.1
+     ],
+     [
+      1612.1,
+      392.7
+     ],
+     [
+      1612.1,
+      410.9
+     ],
+     [
+      1612.8,
+      411.6
+     ],
+     [
+      1613.5,
+      415.1
+     ],
+     [
+      1614.2,
+      396.2
+     ],
+     [
+      1614.9,
+      438.9
+     ],
+     [
+      1614.9,
+      446.6
+     ],
+     [
+      1615.6,
+      396.2
+     ],
+     [
+      1615.6,
+      424.9
+     ],
+     [
+      1617,
+      420.7
+     ],
+     [
+      1617.7,
+      423.5
+     ],
+     [
+      1617.7,
+      438.2
+     ],
+     [
+      1619.1,
+      407.4
+     ],
+     [
+      1619.8,
+      402.5
+     ],
+     [
+      1620.5,
+      401.8
+     ],
+     [
+      1621.2,
+      396.9
+     ],
+     [
+      1622.6,
+      421.4
+     ],
+     [
+      1624.7,
+      406
+     ],
+     [
+      1626.8,
+      408.8
+     ],
+     [
+      1626.8,
+      410.2
+     ],
+     [
+      1626.8,
+      413
+     ],
+     [
+      1626.8,
+      416.5
+     ],
+     [
+      1628.2,
+      419.3
+     ],
+     [
+      1628.2,
+      420.7
+     ],
+     [
+      1628.9,
+      408.8
+     ],
+     [
+      1629.6,
+      415.1
+     ],
+     [
+      1629.6,
+      432.6
+     ],
+     [
+      1629.6,
+      444.5
+     ],
+     [
+      1630.3,
+      438.2
+     ],
+     [
+      1632.4,
+      445.9
+     ],
+     [
+      1632.4,
+      446.6
+     ],
+     [
+      1633.1,
+      443.8
+     ],
+     [
+      1633.8,
+      434.7
+     ],
+     [
+      1633.8,
+      447.3
+     ],
+     [
+      1634.5,
+      435.4
+     ],
+     [
+      1634.5,
+      441
+     ],
+     [
+      1635.2,
+      432.6
+     ],
+     [
+      1635.2,
+      433.3
+     ],
+     [
+      1635.9,
+      433.3
+     ],
+     [
+      1636.6,
+      431.9
+     ]
+    ]
+   },
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/2/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/2/satz"
+    },
+    "q": [
+     "International Crisis Group"
+    ],
+    "f": {
+     "d": "philippinen-kommunisten/2/0",
+     "cap": "Bei Davao, 8. März 2009: Kämpfer der New People’s Army lesen Zeitung.",
+     "von": "Keith Bacongco",
+     "liz": "CC BY 2.0",
+     "a": 1
+    },
+    "p": [
+     [
+      1596.7,
+      421.4
+     ],
+     [
+      1598.1,
+      368.2
+     ],
+     [
+      1598.8,
+      378.7
+     ],
+     [
+      1599.5,
+      379.4
+     ],
+     [
+      1600.2,
+      378.7
+     ],
+     [
+      1600.9,
+      393.4
+     ],
+     [
+      1601.6,
+      364.7
+     ],
+     [
+      1601.6,
+      393.4
+     ],
+     [
+      1602.3,
+      365.4
+     ],
+     [
+      1603,
+      375.2
+     ],
+     [
+      1603,
+      385
+     ],
+     [
+      1603,
+      401.1
+     ],
+     [
+      1603.7,
+      374.5
+     ],
+     [
+      1603.7,
+      396.2
+     ],
+     [
+      1605.1,
+      388.5
+     ],
+     [
+      1605.8,
+      392
+     ],
+     [
+      1605.8,
+      403.2
+     ],
+     [
+      1605.8,
+      406
+     ],
+     [
+      1609.3,
+      401.1
+     ],
+     [
+      1610,
+      392
+     ],
+     [
+      1610,
+      394.8
+     ],
+     [
+      1610,
+      395.5
+     ],
+     [
+      1612.1,
+      399
+     ],
+     [
+      1612.8,
+      394.8
+     ],
+     [
+      1612.8,
+      395.5
+     ],
+     [
+      1613.5,
+      414.4
+     ],
+     [
+      1613.5,
+      416.5
+     ],
+     [
+      1615.6,
+      395.5
+     ],
+     [
+      1615.6,
+      399
+     ],
+     [
+      1615.6,
+      413.7
+     ],
+     [
+      1616.3,
+      395.5
+     ],
+     [
+      1616.3,
+      424.9
+     ],
+     [
+      1617,
+      399.7
+     ],
+     [
+      1617,
+      403.2
+     ],
+     [
+      1617,
+      405.3
+     ],
+     [
+      1617.7,
+      394.8
+     ],
+     [
+      1617.7,
+      395.5
+     ],
+     [
+      1617.7,
+      397.6
+     ],
+     [
+      1617.7,
+      406
+     ],
+     [
+      1617.7,
+      423.5
+     ],
+     [
+      1618.4,
+      401.8
+     ],
+     [
+      1618.4,
+      406
+     ],
+     [
+      1618.4,
+      407.4
+     ],
+     [
+      1618.4,
+      420.7
+     ],
+     [
+      1619.1,
+      407.4
+     ],
+     [
+      1619.1,
+      417.9
+     ],
+     [
+      1619.1,
+      418.6
+     ],
+     [
+      1619.1,
+      422.8
+     ],
+     [
+      1619.1,
+      429.8
+     ],
+     [
+      1619.1,
+      437.5
+     ],
+     [
+      1619.8,
+      408.1
+     ],
+     [
+      1619.8,
+      408.8
+     ],
+     [
+      1619.8,
+      437.5
+     ],
+     [
+      1619.8,
+      439.6
+     ],
+     [
+      1620.5,
+      395.5
+     ],
+     [
+      1620.5,
+      401.8
+     ],
+     [
+      1620.5,
+      402.5
+     ],
+     [
+      1620.5,
+      403.9
+     ],
+     [
+      1620.5,
+      440.3
+     ],
+     [
+      1623.3,
+      406
+     ],
+     [
+      1626.1,
+      407.4
+     ],
+     [
+      1626.8,
+      408.8
+     ],
+     [
+      1626.8,
+      449.4
+     ],
+     [
+      1627.5,
+      406
+     ],
+     [
+      1627.5,
+      420
+     ],
+     [
+      1628.2,
+      431.2
+     ],
+     [
+      1628.2,
+      438.2
+     ],
+     [
+      1628.2,
+      451.5
+     ],
+     [
+      1628.9,
+      431.9
+     ],
+     [
+      1629.6,
+      432.6
+     ],
+     [
+      1629.6,
+      438.9
+     ],
+     [
+      1630.3,
+      432.6
+     ],
+     [
+      1631,
+      426.3
+     ],
+     [
+      1631,
+      431.2
+     ],
+     [
+      1631,
+      436.8
+     ],
+     [
+      1631,
+      437.5
+     ],
+     [
+      1631,
+      441
+     ],
+     [
+      1631,
+      442.4
+     ],
+     [
+      1631,
+      443.1
+     ],
+     [
+      1631,
+      445.9
+     ],
+     [
+      1631.7,
+      425.6
+     ],
+     [
+      1631.7,
+      434.7
+     ],
+     [
+      1631.7,
+      442.4
+     ],
+     [
+      1631.7,
+      444.5
+     ],
+     [
+      1631.7,
+      445.9
+     ],
+     [
+      1631.7,
+      446.6
+     ],
+     [
+      1632.4,
+      428.4
+     ],
+     [
+      1632.4,
+      431.2
+     ],
+     [
+      1632.4,
+      435.4
+     ],
+     [
+      1632.4,
+      441
+     ],
+     [
+      1632.4,
+      446.6
+     ],
+     [
+      1632.4,
+      447.3
+     ],
+     [
+      1632.4,
+      448
+     ],
+     [
+      1633.1,
+      439.6
+     ],
+     [
+      1633.1,
+      443.1
+     ],
+     [
+      1633.1,
+      443.8
+     ],
+     [
+      1633.8,
+      434.7
+     ],
+     [
+      1633.8,
+      443.8
+     ],
+     [
+      1633.8,
+      444.5
+     ],
+     [
+      1633.8,
+      445.9
+     ],
+     [
+      1633.8,
+      446.6
+     ],
+     [
+      1634.5,
+      438.9
+     ],
+     [
+      1634.5,
+      439.6
+     ],
+     [
+      1634.5,
+      443.1
+     ],
+     [
+      1634.5,
+      443.8
+     ],
+     [
+      1634.5,
+      445.2
+     ],
+     [
+      1634.5,
+      451.5
+     ],
+     [
+      1635.2,
+      438.2
+     ],
+     [
+      1635.2,
+      439.6
+     ],
+     [
+      1635.2,
+      441
+     ],
+     [
+      1635.9,
+      433.3
+     ],
+     [
+      1635.9,
+      443.8
+     ],
+     [
+      1635.9,
+      444.5
+     ],
+     [
+      1636.6,
+      439.6
+     ],
+     [
+      1636.6,
+      441.7
+     ],
+     [
+      1636.6,
+      442.4
+     ],
+     [
+      1636.6,
+      443.1
+     ],
+     [
+      1636.6,
+      445.2
+     ],
+     [
+      1637.3,
+      441
+     ],
+     [
+      1637.3,
+      441.7
+     ]
+    ]
+   },
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/3/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/3/satz"
+    },
+    "q": [
+     "AP über The Star"
+    ],
+    "f": null,
+    "p": [
+     [
+      1598.1,
+      368.2
+     ],
+     [
+      1600.9,
+      394.1
+     ],
+     [
+      1601.6,
+      382.2
+     ],
+     [
+      1602.3,
+      389.9
+     ],
+     [
+      1603,
+      397.6
+     ],
+     [
+      1604.4,
+      402.5
+     ],
+     [
+      1605.1,
+      394.8
+     ],
+     [
+      1606.5,
+      401.8
+     ],
+     [
+      1609.3,
+      401.1
+     ],
+     [
+      1610.7,
+      392.7
+     ],
+     [
+      1611.4,
+      393.4
+     ],
+     [
+      1612.1,
+      399
+     ],
+     [
+      1613.5,
+      417.2
+     ],
+     [
+      1613.5,
+      417.9
+     ],
+     [
+      1615.6,
+      396.2
+     ],
+     [
+      1616.3,
+      399.7
+     ],
+     [
+      1616.3,
+      426.3
+     ],
+     [
+      1617,
+      423.5
+     ],
+     [
+      1617,
+      424.2
+     ],
+     [
+      1617.7,
+      421.4
+     ],
+     [
+      1617.7,
+      422.1
+     ],
+     [
+      1617.7,
+      423.5
+     ],
+     [
+      1617.7,
+      425.6
+     ],
+     [
+      1618.4,
+      400.4
+     ],
+     [
+      1618.4,
+      407.4
+     ],
+     [
+      1618.4,
+      420.7
+     ],
+     [
+      1618.4,
+      421.4
+     ],
+     [
+      1618.4,
+      422.8
+     ],
+     [
+      1618.4,
+      424.2
+     ],
+     [
+      1619.1,
+      408.8
+     ],
+     [
+      1619.1,
+      417.9
+     ],
+     [
+      1619.1,
+      418.6
+     ],
+     [
+      1619.1,
+      421.4
+     ],
+     [
+      1619.1,
+      430.5
+     ],
+     [
+      1619.8,
+      408.8
+     ],
+     [
+      1620.5,
+      436.1
+     ],
+     [
+      1621.2,
+      435.4
+     ],
+     [
+      1622.6,
+      434.7
+     ],
+     [
+      1623.3,
+      406
+     ],
+     [
+      1623.3,
+      423.5
+     ],
+     [
+      1624,
+      406
+     ],
+     [
+      1624,
+      425.6
+     ],
+     [
+      1624.7,
+      406
+     ],
+     [
+      1625.4,
+      406.7
+     ],
+     [
+      1626.1,
+      434.7
+     ],
+     [
+      1626.8,
+      404.6
+     ],
+     [
+      1626.8,
+      406.7
+     ],
+     [
+      1627.5,
+      406
+     ],
+     [
+      1627.5,
+      438.2
+     ],
+     [
+      1627.5,
+      451.5
+     ],
+     [
+      1628.2,
+      413
+     ],
+     [
+      1628.2,
+      446.6
+     ],
+     [
+      1628.2,
+      450.8
+     ],
+     [
+      1628.9,
+      438.2
+     ],
+     [
+      1628.9,
+      445.2
+     ],
+     [
+      1628.9,
+      452.9
+     ],
+     [
+      1630.3,
+      438.2
+     ],
+     [
+      1630.3,
+      452.2
+     ],
+     [
+      1631,
+      436.1
+     ],
+     [
+      1631,
+      436.8
+     ],
+     [
+      1631,
+      437.5
+     ],
+     [
+      1631.7,
+      436.8
+     ],
+     [
+      1633.1,
+      431.2
+     ],
+     [
+      1633.8,
+      429.1
+     ],
+     [
+      1634.5,
+      431.9
+     ],
+     [
+      1634.5,
+      433.3
+     ],
+     [
+      1635.2,
+      429.1
+     ],
+     [
+      1635.9,
+      430.5
+     ]
+    ]
+   },
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/4/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/4/satz"
+    },
+    "q": [
+     "Karapatan",
+     "PhilNews"
+    ],
+    "f": {
+     "d": "philippinen-kommunisten/4/0",
+     "cap": "Toboso, Negros, 20. April 2026: Ein General und der Bürgermeister am Ort des Gefechts.",
+     "von": "Mayor Richard Jaojoco / Toboso Town Government",
+     "liz": "gemeinfrei",
+     "a": 0
+    },
+    "p": [
+     [
+      1596.7,
+      367.5
+     ],
+     [
+      1601.6,
+      399
+     ],
+     [
+      1603,
+      373.1
+     ],
+     [
+      1604.4,
+      399.7
+     ],
+     [
+      1605.1,
+      405.3
+     ],
+     [
+      1609.3,
+      401.1
+     ],
+     [
+      1614.2,
+      394.8
+     ],
+     [
+      1615.6,
+      399
+     ],
+     [
+      1616.3,
+      424.9
+     ],
+     [
+      1617,
+      422.8
+     ],
+     [
+      1617,
+      424.2
+     ],
+     [
+      1617.7,
+      401.8
+     ],
+     [
+      1617.7,
+      427
+     ],
+     [
+      1618.4,
+      422.1
+     ],
+     [
+      1619.1,
+      417.2
+     ],
+     [
+      1623.3,
+      423.5
+     ],
+     [
+      1626.1,
+      415.1
+     ],
+     [
+      1626.8,
+      417.2
+     ],
+     [
+      1627.5,
+      410.9
+     ],
+     [
+      1630.3,
+      452.2
+     ],
+     [
+      1633.1,
+      433.3
+     ],
+     [
+      1633.8,
+      437.5
+     ],
+     [
+      1635.2,
+      431.9
+     ],
+     [
+      1635.9,
+      429.1
+     ],
+     [
+      1636.6,
+      432.6
+     ],
+     [
+      1637.3,
+      436.8
+     ]
+    ]
+   }
+  ],
+  "tote": [
+   {
+    "k": "Zivilisten",
+    "t": {
+     "$": "/text/eckdaten/zivil/text"
+    },
+    "h": ""
+   },
+   {
+    "k": "Soldaten und Kämpfer",
+    "t": {
+     "$": "/text/eckdaten/soldaten/text"
+    },
+    "h": ""
+   }
+  ],
+  "totq": [
+   "UCDP",
+   "International Crisis Group"
+  ],
+  "zeitraum": "Januar 1989 bis November 2026, Kämpfe und Angriffe der New People’s Army im ganzen Land",
+  "anm": {
+   "$": "/text/eckdaten/anmerkung"
+  },
+  "totst": {
+   "$": "/text/eckdaten/stand"
+  },
+  "narr": [
+   {
+    "n": {
+     "$": "/text/verlauf/gruppen/0/name"
+    },
+    "t": {
+     "$": "/text/narrative/0/konflikt/text"
+    },
+    "q": [
+     "International Crisis Group"
+    ]
+   },
+   {
+    "n": {
+     "$": "/text/verlauf/gruppen/1/name"
+    },
+    "t": {
+     "$": "/text/narrative/1/konflikt/text"
+    },
+    "q": [
+     "Manila Bulletin"
+    ]
+   }
+  ],
+  "n": [
+   [
+    "Tarlac",
+    1598.3,
+    383.1
+   ],
+   [
+    "Manila",
+    1601.5,
+    389.6
+   ],
+   [
+    "Toboso",
+    1619.9,
+    418.3
+   ]
+  ],
+  "alt": {
+   "$": "/text/alt"
+  },
+  "vl": {
+   "$": "/text/vl"
+  },
+  "vo": {
+   "$": "/text/vo"
+  }
+ },
+ "suche": {
+  "g": [
+   "New People’s Army",
+   "Philippinischer Staat"
+  ],
+  "w": "Aktivisten Alano Alyssa Army Aufklärung Aufteilung Beschwerden Bewaffneter Cumpio Einzelne Entwicklungshelfern Entwicklungshilfe Frenchie Gefecht Gefechte Jahrhundert Journalistin Karapatan Kleinbauern Kommunisten Kommunistische Kommunistischen Landarbeiter Leichen Manila Negros Neujahr Norwegen Norwegens Padilla People’s Philippinen Philippinischer Rechtsgruppe Revolution Revolutionssteuer Shiela Solidarität Studentin Teodoro Toboso Unterstützer Verteilung Volkskrieg"
+ }
+}

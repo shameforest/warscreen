@@ -1,0 +1,1254 @@
+{
+ "id": "kambodscha-thailand",
+ "text": {
+  "id": "kambodscha-thailand",
+  "name": "Kambodscha und Thailand, Grenzgebiet",
+  "land": "Kambodscha / Thailand",
+  "region": "Südostasien und Pazifik",
+  "lat": 13.9,
+  "lon": 102.9,
+  "alltag_land": "Kambodscha",
+  "art": "schwebe",
+  "art2": "zuflucht",
+  "kurz": "Seit den Kämpfen von 2025 herrscht Waffenruhe. Thailands Armee hält aber weiter Dörfer, die Kambodscha als eigene sieht, und viele Familien können nicht zurück.",
+  "beginn_jahr": 2025,
+  "dauer_worte": "Offen gekämpft wurde vor einem Jahr; die Karte, um die es geht, ist mehr als hundert Jahre alt",
+  "reichweite": "grenzen",
+  "verlauf": {
+   "wo": "Kambodscha und Thailand sind Nachbarländer in Südostasien.",
+   "worum": "Beide Länder streiten, wo genau ihre Grenze verläuft und wem alte Tempel gehören.",
+   "menschen": "Viele Familien in Kambodscha können nicht nach Hause. Stacheldraht und Container sperren die Wege.",
+   "bleibt": "Eine alte Karte passt nicht zum alten Vertrag. Und in beiden Ländern macht Nationalstolz das Nachgeben schwer.",
+   "gruppen": [
+    {
+     "k": "kambodscha",
+     "typ": "regierung",
+     "name": "Kambodscha",
+     "wer": "Die Regierung in Phnom Penh und ihre Armee",
+     "will": "Es will, dass beide Länder die Grenze gemeinsam vermessen.",
+     "q": [
+      1,
+      7
+     ],
+     "helfer": [
+      {
+       "wer": "China",
+       "womit": "Es lieferte 2026 Panzer und ein Kriegsschiff. Es half auch bei der Waffenruhe.",
+       "grund": "China sagt: Das ist normale Zusammenarbeit und richtet sich gegen niemanden.",
+       "eigen": null,
+       "q": [
+        12,
+        4
+       ],
+       "kurz": "China",
+       "ab": 2025
+      },
+      {
+       "wer": "Malaysia und Amerika",
+       "womit": "Sie brachten beide Länder im Juli 2025 zu einer ersten Waffenruhe.",
+       "grund": null,
+       "eigen": null,
+       "q": [
+        4
+       ],
+       "kurz": "Malaysia, USA",
+       "ab": 2025,
+       "bis": 2025
+      },
+      {
+       "wer": "Europäische Union",
+       "womit": "Sie bezahlt in beiden Ländern die Suche nach Minen.",
+       "grund": "Die EU sagt: Das schützt Menschen und hilft Vertriebenen bei der Heimkehr.",
+       "eigen": null,
+       "q": [
+        9
+       ],
+       "kurz": "EU",
+       "ab": 2026
+      }
+     ],
+     "anders": {
+      "text": "China liefert Waffen an Kambodscha, arbeitet aber auch mit Thailands Armee zusammen. Fachleute sagen: Es will es sich mit keinem der beiden verderben.",
+      "q": [
+       12,
+       4
+      ]
+     }
+    },
+    {
+     "k": "thailand",
+     "typ": "regierung",
+     "name": "Thailand",
+     "wer": "Die Regierung in Bangkok und ihre Armee",
+     "will": "Es sagt, es habe die Kämpfe nicht begonnen.",
+     "q": [
+      4,
+      8
+     ],
+     "helfer": [
+      {
+       "wer": "Amerika (USA)",
+       "womit": "Es ist mit Thailand verbündet. 2025 drängte es beide Länder zur Waffenruhe.",
+       "grund": null,
+       "eigen": null,
+       "q": [
+        12,
+        4
+       ],
+       "kurz": "USA",
+       "ab": 2025
+      },
+      {
+       "wer": "Europäische Union",
+       "womit": {
+        "$": "/text/verlauf/gruppen/0/helfer/2/womit"
+       },
+       "grund": "Die EU sagt: Das schützt Menschen und macht die Gegend ruhiger.",
+       "eigen": null,
+       "q": [
+        9
+       ],
+       "kurz": "EU",
+       "ab": 2026
+      }
+     ],
+     "anders": {
+      "text": "Amerika drohte 2025, Gespräche über Handel zu stoppen. Erst danach verhandelte Thailand. Heute will Amerika dort laut Crisis Group nicht mehr vermitteln.",
+      "q": [
+       4
+      ]
+     }
+    },
+    {
+     "k": "familien",
+     "typ": "menschen",
+     "name": "Vertriebene Familien",
+     "wer": "Menschen aus kambodschanischen Dörfern nahe der Grenze",
+     "will": "Sie sagen, Stacheldraht und Soldaten halten sie von zu Hause fern.",
+     "q": [
+      3,
+      5
+     ],
+     "helfer": [
+      {
+       "wer": "Licadho",
+       "womit": "Die Gruppe aus Kambodscha sammelt Beweise für zerstörte Häuser.",
+       "grund": "Sie sagt: Häuser von Zivilisten darf man auch im Krieg nicht zerstören.",
+       "eigen": null,
+       "q": [
+        6
+       ],
+       "kurz": "Licadho",
+       "ab": 2026
+      },
+      {
+       "wer": "Europäische Union",
+       "womit": "Sie bezahlt die Suche nach Minen, damit Familien zurückkönnen.",
+       "grund": {
+        "$": "/text/verlauf/gruppen/1/helfer/1/grund"
+       },
+       "eigen": null,
+       "q": [
+        9
+       ],
+       "kurz": "EU",
+       "ab": 2026
+      }
+     ],
+     "anders": null
+    },
+    {
+     "k": "bauern",
+     "typ": "menschen",
+     "name": "Bauern in Thailand",
+     "wer": "Sie leben an der Grenze. Einige sind zurück auf ihren Feldern.",
+     "will": "Sie wollen, dass die Soldaten bleiben, weil sie neue Spannungen fürchten.",
+     "q": [
+      10
+     ],
+     "helfer": [
+      {
+       "wer": "Thailands Armee",
+       "womit": "Soldaten räumten Minen von den Feldern.",
+       "grund": null,
+       "eigen": null,
+       "q": [
+        10
+       ],
+       "kurz": null,
+       "ab": 2025
+      },
+      {
+       "wer": "Europäische Union",
+       "womit": "Sie gibt Geld und Geräte für die Suche nach Minen.",
+       "grund": {
+        "$": "/text/verlauf/gruppen/1/helfer/1/grund"
+       },
+       "eigen": null,
+       "q": [
+        9
+       ],
+       "kurz": "EU",
+       "ab": 2026
+      }
+     ],
+     "anders": null
+    }
+   ],
+   "stationen": [
+    {
+     "jahr": "1904–1908",
+     "satz": "Ein Vertrag legt die Grenze fest. Eine Karte zeigt sie aber anders.",
+     "warum": null,
+     "q": [
+      4
+     ],
+     "lage": [
+      [
+       "kambodscha",
+       "streit",
+       "thailand"
+      ]
+     ],
+     "nr": "0",
+     "text": "Frankreich und Siam, das heutige Thailand, vereinbaren eine Grenze entlang der Wasserscheide. Eine französische Karte von 1908 zeigt sie anders. Daran hängt der Streit um alte Tempel [4]."
+    },
+    {
+     "jahr": "1962",
+     "satz": "Ein Gericht spricht einen alten Tempel Kambodscha zu. Der Streit geht weiter.",
+     "warum": null,
+     "q": [
+      4
+     ],
+     "lage": [
+      [
+       "kambodscha",
+       "streit",
+       "thailand"
+      ]
+     ],
+     "nr": "1",
+     "text": "1962 spricht der Internationale Gerichtshof den Tempel Preah Vihear Kambodscha zu. Der Streit um das Land ringsum geht weiter [4]."
+    },
+    {
+     "jahr": "Mai 2025",
+     "satz": "Soldaten beider Länder schießen aufeinander. Jede Seite sagt, die andere habe begonnen.",
+     "warum": null,
+     "q": [
+      4
+     ],
+     "lage": [
+      [
+       "kambodscha",
+       "kampf",
+       "thailand"
+      ]
+     ],
+     "nr": "n0",
+     "beginn": "Kämpfe an der Grenze",
+     "text": "Im Mai 2025 schießen Soldaten beider Länder aufeinander. Jede Seite sagt, die andere habe begonnen [4]."
+    },
+    {
+     "jahr": "2025",
+     "satz": "Soldaten beider Länder kämpfen mehrmals. Im Dezember beginnt eine Waffenruhe.",
+     "warum": "Beide sagen, die andere Seite habe angefangen.",
+     "q": [
+      4
+     ],
+     "lage": [
+      [
+       "kambodscha",
+       "kampf",
+       "thailand"
+      ]
+     ],
+     "nr": "2",
+     "text": "Im Juli und im Dezember folgen schwere Kämpfe. Seit dem 27. Dezember 2025 gilt eine Waffenruhe [4]."
+    },
+    {
+     "jahr": "Februar 2026",
+     "satz": "In Thailand gewinnt Regierungschef Anutin die Wahl, auch mit Härte gegenüber Kambodscha.",
+     "warum": null,
+     "q": [
+      4
+     ],
+     "lage": [
+      [
+       "thailand",
+       "streit",
+       "kambodscha"
+      ]
+     ],
+     "nr": "n1",
+     "text": "Der Streit wirkt auch in Thailands Politik: Die Regierungschefin verliert ihr Amt. Ihr Nachfolger Anutin gewinnt im Februar 2026 die Wahl, auch mit Härte gegenüber Kambodscha [4]."
+    },
+    {
+     "jahr": "2026",
+     "satz": "Thailands Soldaten bleiben in umstrittenen Dörfern. Viele Familien können nicht zurück.",
+     "warum": "Thailand sagt, laut Waffenruhe dürfen die Truppen dort bleiben.",
+     "q": [
+      3,
+      4,
+      10
+     ],
+     "lage": [
+      [
+       "thailand",
+       "druck",
+       "familien"
+      ],
+      [
+       "thailand",
+       "hilfe",
+       "bauern"
+      ],
+      [
+       "kambodscha",
+       "streit",
+       "thailand"
+      ]
+     ],
+     "nr": "3",
+     "text": "Thailands Soldaten bleiben in umstrittenen Dörfern, viele Familien können nicht zurück. Thailand sagt, die Waffenruhe erlaube das [3][4][10]."
+    },
+    {
+     "jahr": "22. Dezember 2026",
+     "satz": "Kambodscha fordert Thailand erneut auf, die Grenze gemeinsam zu vermessen.",
+     "warum": null,
+     "q": [
+      7
+     ],
+     "lage": [
+      [
+       "kambodscha",
+       "streit",
+       "thailand"
+      ]
+     ],
+     "nr": "n2",
+     "text": "Damit ist die alte Frage weiter offen. Im Dezember 2026 fordert Kambodscha Thailand erneut auf, die Grenze gemeinsam zu vermessen [7]."
+    }
+   ]
+  },
+  "entstehung": "Frankreich und Siam, das heutige Thailand, vereinbarten 1904 und 1907 eine Grenze entlang der Wasserscheide im Gebirge. Eine französische Karte von 1908 wich davon ab. Daran hängt bis heute der Streit um alte Tempel und das Land ringsum [4]. Den Tempel Preah Vihear sprach der Internationale Gerichtshof 1962 Kambodscha zu [4]. Im Mai 2025 schossen Soldaten beider Länder aufeinander; jede Seite sagt, die andere habe begonnen. Im Juli und im Dezember 2025 folgten schwere Kämpfe [4]. Der Streit trug dazu bei, dass Thailands Regierungschefin Paetongtarn ihr Amt verlor. Ihr Nachfolger Anutin gewann die Wahl im Februar 2026 auch mit Härte gegenüber Kambodscha [4]. Seit dem 27. Dezember 2025 gilt eine Waffenruhe [4].",
+  "stand": "Am 22. Dezember 2026 forderte Kambodschas Verteidigungsministerium Thailand erneut auf, die Grenze wieder gemeinsam zu vermessen [7]. Kurz zuvor hatte das Kulturministerium protestiert: Thailändische Soldaten hätten Schulkinder am Tempel K’nar Bambus pflanzen lassen, um die Besetzung zu verfestigen [1]. Frachtcontainer und Stacheldraht versperren Straßen und Dörfer in der Provinz Banteay Meanchey, viele Familien leben weiter in Notunterkünften [3]. Thailand hält umstrittenes und laut der Forschungsorganisation Crisis Group auch eindeutig kambodschanisches Land. Bangkok beruft sich darauf, dass die Waffenruhe die Truppen dort belässt, wo sie standen [4]. Die kambodschanische Organisation Licadho wirft ihnen vor, danach Wohnhäuser abgerissen zu haben [6]. Thailands Regierungschef Anutin will die Übergänge geschlossen halten, bis es beim Grenzverlauf Fortschritte gibt [11].",
+  "stand_datum": "2026-12-22",
+  "ausblick": "Am 22. Januar 2027 geht in Den Haag die Schlichtung über die Seegrenze weiter. Dort geht es auch um Öl und Gas, der Abschlussbericht bindet niemanden [2]. Für die Landgrenze ist kein Termin bekannt; Anutin sagt, beide Regierungen wollten direkt verhandeln [11]. Crisis Group hält weitere Kämpfe für möglich, weil Nationalismus auf beiden Seiten Zugeständnisse erschwert [4]. Besserung hieße: Die gemeinsame Grenzkommission tagt wieder, Container verschwinden, Familien kehren zurück. Neue Stellungen und Bauten auf umstrittenem Land wären ein schlechtes Zeichen.",
+  "umstritten": "Beide Seiten geben einander die Schuld am Beginn der Kämpfe [4]. Thailand weist die Zahl der Vertriebenen zurück [8]. Angaben zur besetzten Fläche stammen von kambodschanischen Behörden [3]. Dieselben Orte tragen auf beiden Seiten verschiedene Namen, etwa Ban Nong Chan und Chouk Chey [10].",
+  "blickwinkel": [
+   {
+    "wer": "Vertriebene in Banteay Meanchey",
+    "sicht": "Dem UN-Sonderberichterstatter sagten sie, Stacheldraht und Container versperrten den Weg nach Hause. Einige berichten, Soldaten hätten sie mit Gewehren bedroht, als sie sich näherten. Ohne Handel und Arbeit an der Grenze reiche das Geld kaum für Essen und Kleidung.",
+    "q": [
+     5
+    ]
+   },
+   {
+    "wer": "Thailändische Bauern in Ban Nong Chan",
+    "sicht": "Die Ortsvorsteherin sagt, acht Bauern seien zurück auf ihren Feldern, nachdem Soldaten dort Minen geräumt haben. Die Bewohner sind froh über Land und Entschädigung. Sie bitten aber darum, dass die Soldaten bleiben, weil sie neue Spannungen fürchten.",
+    "q": [
+     10
+    ]
+   },
+   {
+    "wer": "Regierung Thailands",
+    "sicht": "Bangkok sagt, es habe die Kämpfe nicht begonnen. Ein Teil der als vertrieben Gezählten habe seit Jahrzehnten unerlaubt auf thailändischem Boden gelebt. Der UN-Experte übergehe zivile Opfer und beschädigte Schulen und Kliniken in Thailand.",
+    "q": [
+     8
+    ]
+   },
+   {
+    "wer": "Regierung Kambodschas",
+    "sicht": "Phnom Penh erkennt keine Grenze an, die mit Gewalt verändert wurde. Nur die gemeinsame Grenzkommission dürfe den Verlauf klären, nicht das Militär. Aktionen wie das Pflanzen am Tempel sollten Tatsachen schaffen, die sich später kaum noch ändern lassen.",
+    "q": [
+     1,
+     7
+    ]
+   }
+  ],
+  "groesse": [
+   {
+    "worte": "Auf dem Höhepunkt der Kämpfe waren auf beiden Seiten der Grenze zusammen etwa so viele Menschen vertrieben, wie in Köln leben.",
+    "beleg": {
+     "zahl": "rund 650.000 Vertriebene in Kambodscha und über 400.000 in Thailand",
+     "bezug": "Angaben der jeweiligen Regierung für Dezember 2025; zusammen rund 1,05 Mio., Crisis Group spricht von fast einer Million. Köln hat rund 1,0 Mio. Einwohner. Thailand bestreitet die kambodschanische Zahl.",
+     "stand": "2025-12-31",
+     "q": [
+      4,
+      5,
+      8
+     ]
+    }
+   },
+   {
+    "worte": "Von etwa dreißig Menschen, die in Kambodscha fliehen mussten, kann einer auch nach einem Jahr nicht nach Hause.",
+    "beleg": {
+     "zahl": "rund 20.000 von etwa 649.000",
+     "bezug": "Angaben des kambodschanischen Innenministeriums; 20.000 geteilt durch 649.000 ergibt 3,1 Prozent, also etwa eine von 32 Personen.",
+     "stand": "2026-12-16",
+     "q": [
+      3
+     ]
+    }
+   },
+   {
+    "worte": "Mehr kambodschanische Arbeitskräfte, als Frankfurt Einwohner hat, kehrten nach Beginn des Konflikts aus Thailand heim. Viele fanden keine neue Arbeit.",
+    "beleg": {
+     "zahl": "rund 900.000 Rückkehrende",
+     "bezug": "Angabe des UN-Sonderberichterstatters; Frankfurt hat rund 0,76 Mio. Einwohner. Thailand sagt, sie seien freiwillig gegangen.",
+     "stand": "2026-09-25",
+     "q": [
+      5
+     ]
+    }
+   }
+  ],
+  "warum": {
+   "text": "Über die Kämpfe im Juli und Dezember 2025 berichteten auch deutsche Medien. Mit der Waffenruhe riss der Faden weitgehend ab. Im Sommer 2026 ging es noch um Thailands neuen Grenzzaun. Über die Familien, die nicht zurückkönnen, schrieb im November Der Farang, eine deutschsprachige Zeitung in Thailand. In großen deutschen Medien fand sich dazu bei gezielter Suche nichts Aktuelles. Das Wort Grenzstreit lässt an Karten und Tempel denken, nicht an versperrte Dörfer. Dazu kommt: Laut UN droht unabhängigen Journalisten in Kambodscha Haft, besonders wenn sie über den Grenzkonflikt schreiben [5].",
+   "gruende": [
+    "anlass",
+    "benennung",
+    "zugang"
+   ],
+   "art": "einschätzung"
+  },
+  "deutschland": {
+   "text": "Die EU gibt drei Millionen Euro für Minenräumung und Vertrauensbildung in beiden Ländern [9]. In der Schlichtung über die Seegrenze sitzt der Deutsche Rüdiger Wolfrum, den Thailand benannt hat [4]. Eine eigene Vermittlung der Bundesregierung ließ sich nicht finden."
+  },
+  "deutsch_lesen": [
+   {
+    "medium": "Der Farang",
+    "titel": "Tausende Vertriebene an der Grenze",
+    "datum": "2026-11-05",
+    "url": "https://der-farang.com/de/pages/tausende-vertriebene-an-der-grenze"
+   },
+   {
+    "medium": "Volksstimme (dpa)",
+    "titel": "Thailand baut Grenzzaun nach Konflikt mit Kambodscha",
+    "datum": "2026-07-23",
+    "url": "https://www.volksstimme.de/deutschland-und-welt/politik/thailand-baut-grenzzaun-nach-konflikt-mit-kambodscha-4289931"
+   }
+  ],
+  "echo": {
+   "bundestag": {
+    "n": 3,
+    "titel": "„Kambodscha“"
+   },
+   "wiki": {
+    "n": 1318,
+    "titel": "Grenzkonflikt zwischen Kambodscha und Thailand"
+   }
+  },
+  "quellen": [
+   {
+    "n": 1,
+    "titel": "Cambodia warns Thailand attempting to create ‘fait accompli’ to consolidate occupation",
+    "hrsg": "The Star (Malaysia)",
+    "datum": "2026-12-18",
+    "url": "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/12/18/cambodia-warns-thailand-attempting-to-create-fait-accompli-to-consolidate-occupation",
+    "typ": "medien",
+    "kontext": "Malaysische Zeitung; gibt eine Erklärung des kambodschanischen Kulturministeriums wieder."
+   },
+   {
+    "n": 2,
+    "titel": "Thailand and Cambodia to resume UNCLOS talks in The Hague in January",
+    "hrsg": "The Nation (Thailand)",
+    "datum": "2026-12-18",
+    "url": "https://www.nationthailand.com/news/general/40074800",
+    "typ": "medien",
+    "kontext": "Private Zeitung aus Bangkok; beruft sich vor allem auf Thailands Außenministerium."
+   },
+   {
+    "n": 3,
+    "titel": "Behind the barriers: A year on from conflict, Cambodian border communities remain divided",
+    "hrsg": "Phnom Penh Post / Asia News Network",
+    "datum": "2026-12-16",
+    "url": "https://asianews.network/behind-the-barriers-a-year-on-from-conflict-cambodian-border-communities-remain-divided/",
+    "typ": "medien",
+    "kontext": "Fotobericht einer kambodschanischen Zeitung; Zahlen von kambodschanischen Behörden."
+   },
+   {
+    "n": 4,
+    "titel": "Toward a Thaw in the Cambodia-Thailand Border Conflict (Asia Report 359)",
+    "hrsg": "International Crisis Group",
+    "datum": "2026-10-09",
+    "url": "https://www.ecoi.net/en/file/local/2145939/359-cambodia-thailand-thaw.pdf",
+    "typ": "forschung",
+    "kontext": "Interviews in beiden Hauptstädten; wird auch vom deutschen Außenamt und der EU gefördert."
+   },
+   {
+    "n": 5,
+    "titel": "Situation of human rights in Cambodia (A/HRC/63/79)",
+    "hrsg": "UN-Sonderberichterstatter Tom Andrews",
+    "datum": "2026-09-25",
+    "url": "https://www.ecoi.net/en/file/local/2145377/a-hrc-63-79-auv.pdf",
+    "typ": "un",
+    "kontext": "Unabhängiger Experte; besuchte nur die kambodschanische Seite, Thailand widerspricht."
+   },
+   {
+    "n": 6,
+    "titel": "Post-Ceasefire Razing of Cambodian Villages Likely Violates International Law",
+    "hrsg": "Licadho",
+    "datum": "2026-01-20",
+    "url": "https://www.licadho-cambodia.org/articles/20260120/205/index.html",
+    "typ": "ngo",
+    "kontext": "Kambodschanische Menschenrechtsgruppe; wertete Satellitenbilder und Medienaufnahmen aus."
+   },
+   {
+    "n": 7,
+    "titel": "Cambodia Urges Thailand to Resume Joint Border Survey and Demarcation",
+    "hrsg": "AKP, staatliche Nachrichtenagentur Kambodschas",
+    "datum": "2026-12-22",
+    "url": "https://www.akp.gov.kh/post/detail/390234",
+    "typ": "staat",
+    "kontext": "Gibt eine Mitteilung des kambodschanischen Verteidigungsministeriums wieder."
+   },
+   {
+    "n": 8,
+    "titel": "UN Envoy Defends Cambodia Border Report Amid Thai Rebuttal",
+    "hrsg": "The Nation (Thailand)",
+    "datum": "2026-08-07",
+    "url": "https://www.nationthailand.com/news/asean/40069498",
+    "typ": "medien",
+    "kontext": "Thailändische Zeitung; stellt Einwände der Regierung und Antwort des UN-Experten dar."
+   },
+   {
+    "n": 9,
+    "titel": "The European Union supports humanitarian mine action in Thailand",
+    "hrsg": "EU-Delegation in Thailand",
+    "datum": "2026-10-28",
+    "url": "https://www.eeas.europa.eu/delegations/thailand/european-union-supports-humanitarian-mine-action-thailand_en",
+    "typ": "staat",
+    "kontext": "Pressemitteilung der EU über ihre eigene Hilfe."
+   },
+   {
+    "n": 10,
+    "titel": "Thai army reviews border security as Ban Nong Chan farmers return",
+    "hrsg": "The Nation (Thailand)",
+    "datum": "2026-12-07",
+    "url": "https://www.nationthailand.com/news/asean/40074370",
+    "typ": "medien",
+    "kontext": "Bericht über einen Truppenbesuch; Bewohner sprechen im Beisein der Armee."
+   },
+   {
+    "n": 11,
+    "titel": "Anutin rules out border reopening as Thailand pursues Cambodia talks",
+    "hrsg": "The Nation (Thailand)",
+    "datum": "2026-12-12",
+    "url": "https://www.nationthailand.com/news/politics/40074551",
+    "typ": "medien",
+    "kontext": "Zeitung aus Bangkok; fasst eine Sendung des Regierungschefs zusammen, ohne Gegenstimme."
+   },
+   {
+    "n": 12,
+    "titel": "Thailand raises alarm with China over tanks to Cambodia army",
+    "hrsg": "Bloomberg, bei The Star",
+    "datum": "2026-07-20",
+    "url": "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/07/20/thailand-raises-alarm-with-china-over-tanks-to-cambodia-army",
+    "typ": "medien",
+    "kontext": "Agentur aus Amerika, veröffentlicht in Malaysia. Der Bericht gibt vor allem Thailands Sorgen wieder."
+   }
+  ],
+  "opfer": null,
+  "narrative": [
+   {
+    "k": "kambodscha",
+    "konflikt": {
+     "text": "Kambodscha sagt, es erkenne keine Grenze an, die mit Gewalt verändert wurde.",
+     "q": [
+      7
+     ]
+    },
+    "ziele": {
+     "text": "Es sagt, nur die gemeinsame Kommission dürfe die Grenze klären, nicht das Militär.",
+     "q": [
+      7
+     ]
+    },
+    "gegner": null,
+    "unterstuetzer": [
+     {
+      "wer": "China",
+      "konflikt": null,
+      "ziele": {
+       "text": "China nennt das eine normale Zusammenarbeit, die sich gegen niemanden richte.",
+       "q": [
+        12,
+        4
+       ]
+      },
+      "gegner": null
+     },
+     {
+      "wer": "Europäische Union",
+      "konflikt": null,
+      "ziele": {
+       "text": "Die EU sagt, das schütze Menschen und helfe Vertriebenen bei der Heimkehr.",
+       "q": [
+        9
+       ]
+      },
+      "gegner": null
+     }
+    ]
+   },
+   {
+    "k": "thailand",
+    "konflikt": {
+     "text": "Thailand sagt, es habe nicht angefangen. Laut Waffenruhe blieben die Soldaten, wo sie standen.",
+     "q": [
+      4,
+      8,
+      11
+     ]
+    },
+    "ziele": {
+     "text": "Es sagt, es müsse sein Land schützen.",
+     "q": [
+      4,
+      8,
+      11
+     ]
+    },
+    "gegner": {
+     "text": "Es sagt, manche Vertriebene hätten ohne Erlaubnis auf thailändischem Boden gelebt.",
+     "q": [
+      4,
+      8,
+      11
+     ]
+    },
+    "unterstuetzer": [
+     {
+      "wer": "Europäische Union",
+      "konflikt": null,
+      "ziele": {
+       "text": "Die EU sagt, das schütze Menschen und mache die Gegend ruhiger.",
+       "q": [
+        9
+       ]
+      },
+      "gegner": null
+     }
+    ]
+   }
+  ],
+  "befunde": [
+   {
+    "zu": "Kambodscha",
+    "text": "Die Crisis Group sagt: Thailand hält auch Land, das klar zu Kambodscha gehört. Wer zuerst schoss, ist umstritten.",
+    "q": [
+     4
+    ]
+   },
+   {
+    "zu": "Thailand",
+    "text": "Auch in Thailand mussten viele fliehen. Thailand hält auch klar kambodschanisches Land. Laut Licadho riss es nach der Waffenruhe Häuser ab.",
+    "q": [
+     5,
+     4,
+     6
+    ]
+   },
+   {
+    "zu": "Vertriebene Familien",
+    "text": "Reporter zeigen Draht und Container vor den Dörfern. Ein Fachmann der Vereinten Nationen sprach mit Vertriebenen.",
+    "q": [
+     3,
+     5
+    ]
+   }
+  ],
+  "stimmen": [
+   {
+    "wer": "Vertriebene Familien",
+    "text": "Sie sagen: Stacheldraht und Soldaten halten uns von zu Hause fern. Manche wurden mit Gewehren bedroht.",
+    "q": [
+     5
+    ]
+   },
+   {
+    "wer": "Vertriebene Familien",
+    "text": "Ohne Handel und Arbeit an der Grenze reicht ihr Geld kaum für Essen und Kleidung.",
+    "q": [
+     5
+    ]
+   },
+   {
+    "wer": "Bauern in Thailand",
+    "text": "Ihre Ortsvorsteherin sagt: Einige sind zurück auf dem Feld. Die Soldaten sollen aber bleiben.",
+    "q": [
+     10
+    ]
+   },
+   {
+    "wer": "Bauern in Thailand",
+    "text": "Sie fürchten neue Spannungen an der Grenze.",
+    "q": [
+     10
+    ]
+   }
+  ],
+  "eckdaten": {
+   "beginn": {
+    "text": "2025",
+    "hinweis": "Kämpfe an der Grenze",
+    "q": [
+     4
+    ]
+   },
+   "rechte": [
+    {
+     "text": "Beide Seiten trafen Zivilisten. In Kambodscha droht Journalisten Haft, wenn sie über den Grenzkonflikt schreiben.",
+     "q": [
+      5,
+      "HKH"
+     ]
+    }
+   ],
+   "zivil": {
+    "text": "51",
+    "von": 51,
+    "bis": null,
+    "hinweis": "",
+    "q": [
+     "U"
+    ]
+   },
+   "soldaten": {
+    "text": "rund 200",
+    "von": 201,
+    "bis": null,
+    "hinweis": "",
+    "q": [
+     "U"
+    ]
+   },
+   "gezaehlt": {
+    "ab": "Mai 2025",
+    "bis": "November 2026",
+    "gebiet": "Kämpfe zwischen beiden Ländern",
+    "gesamt": [
+     249,
+     478
+    ]
+   },
+   "anmerkung": "",
+   "quellen": {
+    "HKH": {
+     "hrsg": "Human Rights Watch",
+     "titel": "World Report 2026, Kambodscha",
+     "datum": "2026",
+     "url": "https://www.hrw.org/world-report/2026/country-chapters/cambodia",
+     "kontext": ""
+    },
+    "U": {
+     "hrsg": "UCDP, Universität Uppsala",
+     "titel": "Georeferenced Event Dataset 26.1 und Monatsdaten bis November 2026 (CC BY 4.0), eigene Auswertung",
+     "datum": "2026-11",
+     "url": "https://ucdp.uu.se/downloads/",
+     "kontext": "Forschungsprogramm in Schweden, das seit Jahrzehnten Kriegstote zählt."
+    }
+   },
+   "stand": "2026-12-23"
+  },
+  "zuletzt": [
+   {
+    "d": "2026-12-18",
+    "ort": [
+     "Den Haag",
+     969.9,
+     138.4
+    ],
+    "q": [
+     {
+      "h": "The Nation (Thailand)",
+      "d": "2026-12-18",
+      "k": "Private Zeitung aus Bangkok; beruft sich vor allem auf Thailands Außenministerium.",
+      "u": "https://www.nationthailand.com/news/general/40074800"
+     }
+    ],
+    "satz": "Beide Länder verhandeln ab dem 22. Januar 2027 in Den Haag weiter über ihre Grenze im Meer.",
+    "mehr": "Eine Kommission vermittelt nach dem Seerecht der UN. Kambodscha will Rohstoffe teilen, Thailand erst die Grenze klären.",
+    "offen": "Ob es eine Einigung gibt. Der Bericht der Kommission ist nicht bindend."
+   },
+   {
+    "d": "2026-12-22",
+    "ort": [
+     "Battambang",
+     1501.4,
+     400.6
+    ],
+    "q": [
+     {
+      "h": "AKP, staatliche Nachrichtenagentur Kambodschas",
+      "d": "2026-12-22",
+      "k": "Gibt eine Mitteilung des kambodschanischen Verteidigungsministeriums wieder.",
+      "u": "https://www.akp.gov.kh/post/detail/390234"
+     }
+    ],
+    "st": 6,
+    "satz": "Kambodscha fordert Thailand auf, die Grenze an Land wieder gemeinsam zu vermessen.",
+    "mehr": "Anlass war ein Besuch von Beobachtern der Staatengruppe ASEAN am Grenzstein 61.",
+    "offen": "Wie Thailand antwortet. Der Bericht der staatlichen Agentur nennt keine Reaktion."
+   }
+  ],
+  "alt": "Grenzgebiet Kambodscha/Thailand",
+  "vl": "Kambodscha und Thailand",
+  "vo": "Grenzgebiet"
+ },
+ "karte": {
+  "id": "kambodscha-thailand",
+  "name": {
+   "$": "/text/name"
+  },
+  "land": {
+   "$": "/text/land"
+  },
+  "region": {
+   "$": "/text/region"
+  },
+  "art": {
+   "$": "/text/art"
+  },
+  "art2": {
+   "$": "/text/art2"
+  },
+  "kurz": {
+   "$": "/text/kurz"
+  },
+  "stand_datum": {
+   "$": "/text/stand_datum"
+  },
+  "beginn_jahr": {
+   "$": "/text/beginn_jahr"
+  },
+  "x": 1503.4,
+  "y": 394.7,
+  "bekannt": false,
+  "krise": "folgen",
+  "karte": {
+   "wer": "Kambodscha VS Thailand",
+   "seit": {
+    "$": "/text/eckdaten/beginn/text"
+   },
+   "warum": "Eine französische Karte von 1908 weicht von der vereinbarten Grenze ab. Daran hängt der Streit um alte Tempel und das Land ringsum. 2025 wurde schwer gekämpft, jetzt gilt eine Waffenruhe.",
+   "tote": "Belegt: 51 Zivilisten, rund 200 Kämpfer.",
+   "folgen": "Rund 1 Million Menschen flohen 2025, etwa 20.000 sind in Kambodscha noch vertrieben."
+  },
+  "folgen": [
+   "flucht"
+  ],
+  "neu": "2026-12-22",
+  "sb": 22,
+  "nz": {
+   "d": "2026-12-22",
+   "k": "Streit um Messung der Grenze",
+   "o": "Kambodscha und Thailand"
+  },
+  "alt": {
+   "$": "/text/alt"
+  },
+  "vl": {
+   "$": "/text/vl"
+  },
+  "vo": {
+   "$": "/text/vo"
+  }
+ },
+ "teilen": {
+  "id": "kambodscha-thailand",
+  "name": {
+   "$": "/text/name"
+  },
+  "land": {
+   "$": "/text/land"
+  },
+  "stand": {
+   "$": "/text/stand_datum"
+  },
+  "x": 1503.4,
+  "y": 394.7,
+  "seit": {
+   "$": "/text/eckdaten/beginn/text"
+  },
+  "wer": {
+   "$": "/karte/karte/wer"
+  },
+  "warum": {
+   "$": "/karte/karte/warum"
+  },
+  "worum": {
+   "$": "/text/verlauf/worum"
+  },
+  "q": [
+   "International Crisis Group"
+  ],
+  "st": [
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/0/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/0/satz"
+    },
+    "q": [
+     "International Crisis Group"
+    ],
+    "f": {
+     "d": "kambodscha-thailand/0/0",
+     "cap": "Karte der Grenzkommission. Um sie dreht sich der Streit bis heute.",
+     "von": "H. Barrère, Paris",
+     "liz": "gemeinfrei",
+     "a": 0
+    },
+    "p": []
+   },
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/1/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/1/satz"
+    },
+    "q": [
+     "International Crisis Group"
+    ],
+    "f": {
+     "d": "kambodscha-thailand/1/0",
+     "cap": "Den Haag, 10. April 1961: Richter im Verfahren um den Tempel Preah Vihear.",
+     "von": "Joop van Bilsen, Anefo",
+     "liz": "CC0, gemeinfrei",
+     "a": 0
+    },
+    "p": []
+   },
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/2/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/2/satz"
+    },
+    "q": [
+     "International Crisis Group"
+    ],
+    "f": null,
+    "p": [
+     [
+      1486.1,
+      386.4
+     ],
+     [
+      1500.8,
+      394.1
+     ],
+     [
+      1502.2,
+      395.5
+     ],
+     [
+      1503.6,
+      392
+     ],
+     [
+      1505,
+      390.6
+     ],
+     [
+      1505,
+      391.3
+     ],
+     [
+      1505,
+      392.7
+     ],
+     [
+      1505.7,
+      390.6
+     ],
+     [
+      1505.7,
+      391.3
+     ],
+     [
+      1506.4,
+      392.7
+     ],
+     [
+      1507.1,
+      390.6
+     ],
+     [
+      1509.9,
+      390.6
+     ],
+     [
+      1511.3,
+      391.3
+     ],
+     [
+      1512,
+      389.9
+     ],
+     [
+      1512.7,
+      389.9
+     ],
+     [
+      1512.7,
+      390.6
+     ],
+     [
+      1512.7,
+      391.3
+     ],
+     [
+      1514.1,
+      390.6
+     ],
+     [
+      1514.1,
+      391.3
+     ],
+     [
+      1514.8,
+      395.5
+     ],
+     [
+      1515.5,
+      390.6
+     ],
+     [
+      1515.5,
+      391.3
+     ],
+     [
+      1515.5,
+      401.1
+     ]
+    ]
+   },
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/3/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/3/satz"
+    },
+    "q": [
+     "International Crisis Group"
+    ],
+    "f": null,
+    "p": [
+     [
+      1486.1,
+      386.4
+     ],
+     [
+      1500.8,
+      394.1
+     ],
+     [
+      1502.2,
+      395.5
+     ],
+     [
+      1503.6,
+      392
+     ],
+     [
+      1505,
+      390.6
+     ],
+     [
+      1505,
+      391.3
+     ],
+     [
+      1505,
+      392.7
+     ],
+     [
+      1505.7,
+      390.6
+     ],
+     [
+      1505.7,
+      391.3
+     ],
+     [
+      1506.4,
+      392.7
+     ],
+     [
+      1507.1,
+      390.6
+     ],
+     [
+      1509.9,
+      390.6
+     ],
+     [
+      1511.3,
+      391.3
+     ],
+     [
+      1512,
+      389.9
+     ],
+     [
+      1512.7,
+      389.9
+     ],
+     [
+      1512.7,
+      390.6
+     ],
+     [
+      1512.7,
+      391.3
+     ],
+     [
+      1514.1,
+      390.6
+     ],
+     [
+      1514.1,
+      391.3
+     ],
+     [
+      1514.8,
+      395.5
+     ],
+     [
+      1515.5,
+      390.6
+     ],
+     [
+      1515.5,
+      391.3
+     ],
+     [
+      1515.5,
+      401.1
+     ]
+    ]
+   },
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/4/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/4/satz"
+    },
+    "q": [
+     "International Crisis Group"
+    ],
+    "f": null,
+    "p": []
+   },
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/5/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/5/satz"
+    },
+    "q": [
+     "Phnom Penh Post / Asia News Network",
+     "International Crisis Group",
+     "The Nation"
+    ],
+    "f": null,
+    "p": []
+   },
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/6/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/6/satz"
+    },
+    "q": [
+     "AKP"
+    ],
+    "f": null,
+    "p": []
+   }
+  ],
+  "tote": [
+   {
+    "k": "Zivilisten",
+    "t": {
+     "$": "/text/eckdaten/zivil/text"
+    },
+    "h": ""
+   },
+   {
+    "k": "Soldaten und Kämpfer",
+    "t": {
+     "$": "/text/eckdaten/soldaten/text"
+    },
+    "h": ""
+   }
+  ],
+  "totq": [
+   "UCDP"
+  ],
+  "zeitraum": "Mai 2025 bis November 2026, Kämpfe zwischen beiden Ländern",
+  "anm": "",
+  "totst": {
+   "$": "/text/eckdaten/stand"
+  },
+  "narr": [
+   {
+    "n": "Kambodscha",
+    "t": {
+     "$": "/text/narrative/0/konflikt/text"
+    },
+    "q": [
+     "AKP"
+    ]
+   },
+   {
+    "n": "Thailand",
+    "t": {
+     "$": "/text/narrative/1/konflikt/text"
+    },
+    "q": [
+     "International Crisis Group",
+     "The Nation"
+    ]
+   }
+  ],
+  "n": [
+   [
+    "Preah Vihear",
+    1512.6,
+    391.1
+   ],
+   [
+    "O Smach",
+    1507.2,
+    390.8
+   ]
+  ],
+  "alt": {
+   "$": "/text/alt"
+  },
+  "vl": {
+   "$": "/text/vl"
+  },
+  "vo": {
+   "$": "/text/vo"
+  }
+ },
+ "suche": {
+  "g": [
+   "Kambodscha",
+   "Thailand"
+  ],
+  "w": "Abschlussbericht Aktionen Aktuelles Anutin Arbeitskräfte Bambus Bangkok Banteay Bauten Besetzung Chan Chey Chouk Container Daran Dieselben Draht Faden Farang Fläche Forschungsorganisation Frachtcontainer Frankfurt Gebirge Geräte Gewehren Gezählten Grenzkommission Grenzkonflikt Grenzstreit Grenzverlauf Grenzzaun Haag Härte Höhepunkt Innenministeriums Jede Kambodscha Kambodschas Karten Kleidung Kriegsschiff Kulturministerium K’nar Landgrenze Licadho Malaysia Meanchey Minenräumung Nachfolger Nachgeben Nationalismus Nationalstolz Nong Ortsvorsteherin Paetongtarn Panzer Penh Pflanzen Phnom Preah Regierungschefin Rückkehrende Rüdiger Schlichtung Schulkinder Seegrenze Siam Stacheldraht Tatsachen Tempel Thailands Thailändische UN-Experte UN-Sonderberichterstatter UN-Sonderberichterstatters Verlauf Verteidigungsministerium Vertrauensbildung Vihear Wasserscheide Wohnhäuser Wolfrum Zugeständnisse Übergänge"
+ }
+}

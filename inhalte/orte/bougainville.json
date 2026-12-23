@@ -1,0 +1,1086 @@
+{
+ "id": "bougainville",
+ "text": {
+  "id": "bougainville",
+  "name": "Papua-Neuguinea, Bougainville",
+  "land": "Papua-Neuguinea",
+  "region": "Südostasien und Pazifik",
+  "lat": -6.2,
+  "lon": 155.3,
+  "alltag_land": "Papua-Neuguinea",
+  "art": "schwebe",
+  "art2": null,
+  "kurz": "Fast alle Abstimmenden auf Bougainville wollten 2019 einen eigenen Staat. Das Parlament von Papua-Neuguinea sagte im Dezember 2026 Nein.",
+  "beginn_jahr": 1988,
+  "dauer_worte": "Wer bei Kriegsbeginn geboren wurde, ist heute fast vierzig und wartet noch auf eine Entscheidung",
+  "reichweite": "region",
+  "verlauf": {
+   "wo": "Bougainville ist eine Insel im Südpazifik, östlich von Neuguinea. Sie gehört zu Papua-Neuguinea.",
+   "worum": "Die Insel will ein eigener Staat werden, doch das Parlament des Landes sagt Nein.",
+   "menschen": "Fast alle haben für einen eigenen Staat gestimmt und warten noch. Flüsse unter der alten Mine sind verschlammt.",
+   "bleibt": "Die Regierung fürchtet, dass dann auch andere Gebiete gehen wollen. Einen Kompromiss gibt es noch nicht.",
+   "gruppen": [
+    {
+     "k": "land",
+     "typ": "regierung",
+     "name": "Papua-Neuguinea",
+     "wer": "Der Staat, zu dem die Insel gehört. Regierungschef ist James Marape.",
+     "will": "Er schlägt vor, dass die Insel sich weitere 15 Jahre selbst verwaltet.",
+     "q": [
+      9
+     ],
+     "helfer": [
+      {
+       "wer": "Australien",
+       "womit": "Im Krieg vor 1998 half es dem Staat mit Waffen und Hubschraubern gegen die Aufständischen.",
+       "grund": null,
+       "eigen": "Fachleute sagen: Die Insel ist wichtig für Australiens eigene Sicherheit.",
+       "q": [
+        11
+       ],
+       "kurz": "Australien (früher)",
+       "ab": 1989,
+       "bis": 1998
+      }
+     ],
+     "anders": {
+      "text": "Heute will Australien vor allem Ruhe in der Nachbarschaft. Es sorgt sich, dass China auf der Insel mehr Einfluss bekommt.",
+      "q": [
+       11
+      ]
+     }
+    },
+    {
+     "k": "insel",
+     "typ": "regierung",
+     "name": "Führung der Insel",
+     "wer": "Präsident ist Ishmael Toroama. Im Krieg führte er selbst Kämpfer an.",
+     "will": "Sie will bis 2030 friedlich unabhängig werden.",
+     "q": [
+      4,
+      1
+     ],
+     "helfer": [
+      {
+       "wer": "Firma Lloyds aus Indien",
+       "womit": "Sie soll die große Kupfermine wieder öffnen. Damit will die Insel ihren eigenen Staat bezahlen.",
+       "grund": null,
+       "eigen": null,
+       "q": [
+        12
+       ],
+       "kurz": "Lloyds (Indien)",
+       "ab": 2026
+      },
+      {
+       "wer": "Abgeordnete im ganzen Land",
+       "womit": "25 Abgeordnete stimmten für die Unabhängigkeit. Es reichte bei Weitem nicht.",
+       "grund": null,
+       "eigen": null,
+       "q": [
+        1,
+        4
+       ],
+       "kurz": "25 Abgeordnete",
+       "ab": 2026
+      }
+     ],
+     "anders": {
+      "text": "Manche Menschen nahe der Mine sagen: Niemand hat uns gefragt. China und die Vereinigten Staaten interessieren sich für die Rohstoffe.",
+      "q": [
+       9,
+       12
+      ]
+     }
+    },
+    {
+     "k": "menschen",
+     "typ": "menschen",
+     "name": "Menschen auf der Insel",
+     "wer": "Bewohner, Kirchen und Vereine auf Bougainville.",
+     "will": "Viele Verbände unterstützen den Plan für einen eigenen Staat.",
+     "q": [
+      1
+     ],
+     "helfer": [
+      {
+       "wer": "Neuseeland, Australien und andere",
+       "womit": "Neuseeland vermittelte nach dem Krieg den Frieden. Australien und die Vereinten Nationen halfen dabei.",
+       "grund": null,
+       "eigen": null,
+       "q": [
+        9
+       ],
+       "kurz": null
+      },
+      {
+       "wer": "Deutschland",
+       "womit": "Es half bei der Abstimmung 2019 und bezahlte 2024 Treffen für Gespräche und Frieden.",
+       "grund": "Eine deutsche Behörde sagt: Die Kolonialzeit bringt eine besondere Verantwortung.",
+       "eigen": null,
+       "q": [
+        8
+       ],
+       "kurz": "Deutschland",
+       "ab": 2019
+      },
+      {
+       "wer": "Bergbaufirma Rio Tinto",
+       "womit": "Sie gibt Geld für einen Fonds gegen Schäden der alten Kupfermine. Vorher hatten sich Bewohner beschwert und Aktivisten Druck gemacht.",
+       "grund": "Die Firma sagt: Sie will mit den Gemeinden entscheiden, was damit geschieht.",
+       "eigen": null,
+       "q": [
+        6
+       ],
+       "kurz": "Rio Tinto",
+       "ab": 2026
+      }
+     ],
+     "anders": null
+    }
+   ],
+   "stationen": [
+    {
+     "jahr": "1972",
+     "satz": "Eine Firma gräbt nach Kupfer und Gold. Der Abfall landet in Flüssen, der Insel bleibt wenig Geld.",
+     "warum": null,
+     "q": [
+      6,
+      7,
+      5
+     ],
+     "lage": [],
+     "nr": "0",
+     "text": "Auf Bougainville, einer Insel im Staat Papua-Neuguinea, gräbt ein Bergbaukonzern ab 1972 nach Kupfer und Gold. Der Abfall landet in Flüssen, in der Region bleiben etwa fünf Prozent der Einnahmen [5][6][7]."
+    },
+    {
+     "jahr": "1988",
+     "satz": "Ein Aufstand beginnt. Daraus wird ein Krieg mit der Regierung des Landes.",
+     "warum": null,
+     "q": [
+      5
+     ],
+     "lage": [
+      [
+       "insel",
+       "kampf",
+       "land"
+      ]
+     ],
+     "nr": "1",
+     "beginn": {
+      "$": "/text/eckdaten/beginn/hinweis"
+     },
+     "text": "1988 beginnt ein Aufstand. Daraus wird ein Krieg mit der Zentralregierung [5]."
+    },
+    {
+     "jahr": "1989",
+     "satz": "Die Mine Panguna schließt. Der Krieg geht weiter.",
+     "warum": null,
+     "q": [
+      6,
+      7
+     ],
+     "lage": [
+      [
+       "land",
+       "kampf",
+       "insel"
+      ]
+     ],
+     "nr": "n0",
+     "text": "Die Mine Panguna schließt 1989 [6][7]. Der Krieg geht weiter, viele Menschen sterben auch an Hunger, Krankheiten und den Folgen einer Blockade [9]."
+    },
+    {
+     "jahr": "1996",
+     "satz": "In keinem Jahr seit 1989 sind hier mehr Tote durch Gewalt belegt: rund 110.",
+     "warum": null,
+     "q": [
+      "U"
+     ],
+     "lage": [],
+     "nr": "nu",
+     "text": "1996 ist das Jahr mit den meisten belegten Toten durch Gewalt seit 1989: rund 110. Hunger und Krankheiten zählt diese Quelle nicht mit."
+    },
+    {
+     "jahr": "1998",
+     "satz": "Die Kämpfe enden. Frauen, Kirchen und Dorfälteste hatten Gespräche in Gang gebracht.",
+     "warum": null,
+     "q": [
+      9
+     ],
+     "lage": [
+      [
+       "land",
+       "gespräch",
+       "insel"
+      ]
+     ],
+     "nr": "n1",
+     "text": "Frauen, Kirchen und Dorfälteste bringen Versöhnungsgespräche in Gang. 1998 enden die Kämpfe [9]."
+    },
+    {
+     "jahr": "2001",
+     "satz": "Ein Friedensvertrag verspricht eine Abstimmung. Das letzte Wort hat aber das Parlament des Landes.",
+     "warum": "Frauen, Kirchen und Dorfälteste haben Gespräche in Gang gebracht.",
+     "q": [
+      9
+     ],
+     "lage": [
+      [
+       "insel",
+       "gespräch",
+       "land"
+      ]
+     ],
+     "nr": "2",
+     "text": "2001 folgt das Friedensabkommen. Es verspricht der Insel eine Abstimmung über die Unabhängigkeit, das letzte Wort behält aber das Parlament des Landes [9]."
+    },
+    {
+     "jahr": "2019",
+     "satz": "Fast alle stimmen für einen eigenen Staat.",
+     "warum": null,
+     "q": [
+      3,
+      8
+     ],
+     "lage": [
+      [
+       "menschen",
+       "bund",
+       "insel"
+      ]
+     ],
+     "nr": "3",
+     "text": "Achtzehn Jahre später findet die Abstimmung statt. Fast alle stimmen für einen eigenen Staat [3][8]."
+    },
+    {
+     "jahr": "2026",
+     "satz": "Das Parlament lehnt den eigenen Staat ab. Die Insel hält an ihrem Plan fest.",
+     "warum": "Der Regierungschef sagt, die Insel könne sich noch nicht selbst bezahlen.",
+     "q": [
+      10,
+      1,
+      9
+     ],
+     "lage": [
+      [
+       "insel",
+       "streit",
+       "land"
+      ],
+      [
+       "menschen",
+       "bund",
+       "insel"
+      ]
+     ],
+     "nr": "4",
+     "text": "2026 nutzt das Parlament sein letztes Wort und lehnt ab. Der Regierungschef sagt, die Insel könne sich noch nicht selbst bezahlen. Bougainville hält an seinem Plan fest [1][9][10]."
+    }
+   ]
+  },
+  "entstehung": "Bougainville ist eine Inselregion im Südpazifik. Sie gehört zum Staat Papua-Neuguinea und regiert sich zum Teil selbst. Der Bergbaukonzern Rio Tinto betrieb dort von 1972 bis 1989 die Kupfer- und Goldmine Panguna. Ihr Abfall landete in den Flüssen [6][7]. In der Region blieben nur etwa fünf Prozent der Einnahmen [5]. 1988 begann ein Aufstand, aus dem ein Krieg mit der Zentralregierung wurde [5]. Viele Menschen starben an Hunger, Krankheiten und den Folgen einer Blockade [9]. Frauen, Kirchen und Dorfälteste brachten Versöhnungsgespräche in Gang [9]. 1998 endeten die Kämpfe, 2001 folgte ein Friedensabkommen [9]. Es versprach eine Abstimmung über die Unabhängigkeit. Das letzte Wort behielt aber das Parlament in der Hauptstadt Port Moresby [9].",
+  "stand": "Am 16. Dezember 2026 bekräftigten Politiker, Kirchen und Verbände aus Bougainville ihren Zeitplan. Die Selbstregierung soll am 1. September 2027 beginnen, die Unabhängigkeit am 1. September 2030. Sie wollen das friedlich erreichen [1]. Zwei Wochen zuvor hatte das Parlament Papua-Neuguineas das Ergebnis der Abstimmung mit 81 zu 25 Stimmen abgelehnt. Nötig war eine Dreiviertelmehrheit. Diese Hürde hatte das Parlament im Juni beschlossen [10], nach Darstellung Bougainvilles gegen die Absprachen [4]. Premierminister James Marape schlägt weitere 15 Jahre Selbstverwaltung vor. Danach soll das Parlament neu entscheiden [9]. Bougainvilles Führung lehnt das ab. Das Treffen empfahl, gemeinsame Sitzungen mit der Zentralregierung nur noch bei Bedarf zu besuchen [1]. An der alten Mine griffen Unbekannte im September ein Lager der neuen Bergbaufirma an [5].",
+  "stand_datum": "2026-12-16",
+  "ausblick": "Bis Mai 2027 muss in Papua-Neuguinea die Wahl eines neuen Parlaments beginnen [2]. Am 1. September 2027 will Bougainville die Selbstregierung erreichen [1]. Entscheidend ist, ob beide Seiten einen Kompromiss finden [9]. Möglich ist auch, dass Bougainville sich einseitig für unabhängig erklärt. Ob andere Staaten das anerkennen würden, bezweifelt ein Fachmann [4]. Ein neuer Krieg gilt als unwahrscheinlich, aber nicht als ausgeschlossen [9]. Ein gutes Zeichen wären neue Gespräche, ein schlechtes weitere Angriffe rund um die Mine.",
+  "umstritten": "Wie viele Menschen im Krieg starben, ist nicht genau bekannt. Die Schätzungen gehen auseinander [4][9]. Strittig ist auch, ob das Parlament die Dreiviertelhürde allein festlegen durfte [4]. Zum eigenen Anteil am Haushalt der Region kursieren Werte zwischen fünf und sieben Prozent [5][9].",
+  "blickwinkel": [
+   {
+    "wer": "Menschen an den Flüssen unterhalb der Mine",
+    "sicht": "Theonila Roka Matbob führte die Beschwerde gegen Rio Tinto an. Den neuen Fonds des Konzerns nennt sie einen wichtigen Schritt, der nun im Alltag ankommen müsse. Schon 2024 verlangte sie eine feste Zusage, weil Menschen beim Queren der verschlammten Flüsse umkamen.",
+    "q": [
+     6,
+     7
+    ]
+   },
+   {
+    "wer": "Menschen aus Bougainville nach dem Nein",
+    "sicht": "Die Menschenrechtlerin Roselyne Kenneth hält das Verfahren für fair und will den Weg friedlich weitergehen. Der frühere Präsident James Tanis will nicht aufgeben. Verbände von Kirchen, Frauen, Jugend und früheren Kämpfern unterschrieben den Zeitplan bis 2030.",
+    "q": [
+     10,
+     1
+    ]
+   },
+   {
+    "wer": "Bougainvilles Regierung",
+    "sicht": "Präsident Ishmael Toroama, früher selbst Kommandeur der Aufständischen, hält das Nein nicht für das letzte Wort. Sein Stellvertreter Ezekiel Masatt hat kein Interesse an neuen Gesprächen und wirft dem Parlamentspräsidenten vor, die Hürde eigenmächtig gesetzt zu haben.",
+    "q": [
+     4
+    ]
+   },
+   {
+    "wer": "Regierung Papua-Neuguineas",
+    "sicht": "Premierminister Marape erkennt an, dass das Ergebnis eindeutig ist. Er fürchtet aber, dass auch andere Provinzen einen eigenen Staat verlangen. Außerdem könne sich Bougainville wirtschaftlich noch nicht selbst tragen.",
+    "q": [
+     3,
+     9
+    ]
+   }
+  ],
+  "groesse": [
+   {
+    "worte": "Auf den Inseln leben ungefähr so viele Menschen wie in Bonn.",
+    "beleg": {
+     "zahl": "rund 350.000 Einwohner",
+     "bezug": "AFP nennt 350.000, die taz mehr als 350.000. Bonn hat rund 330.000 Einwohner (350.000 : 330.000 = 106 %)",
+     "stand": "2026-12",
+     "q": [
+      4,
+      9
+     ]
+    }
+   },
+   {
+    "worte": "Von vierzig Menschen, die abstimmten, wollten neununddreißig die Unabhängigkeit.",
+    "beleg": {
+     "zahl": "97,7 % für die Unabhängigkeit",
+     "bezug": "Abstimmung von 2019, gerechnet auf 40 Stimmen (40 x 0,977 = 39,1)",
+     "stand": "2019-12",
+     "q": [
+      9,
+      10
+     ]
+    }
+   },
+   {
+    "worte": "Mehr als neun von zehn Menschen haben zu Hause keinen Anschluss an das Stromnetz.",
+    "beleg": {
+     "zahl": "über 90 % ohne Netzanschluss",
+     "bezug": "Anteil an der Bevölkerung Bougainvilles, Angabe in einer Reportage vor Ort",
+     "stand": "2026-12-08",
+     "q": [
+      5
+     ]
+    }
+   }
+  ],
+  "warum": {
+   "text": "Die Ablehnung im Dezember meldete auf Deutsch unter anderem die taz [9]. Zu dem, was danach geschah, fanden wir auf Deutsch kaum etwas. Gekämpft wird seit 1998 nicht mehr, und ein Streit um Fristen und Mehrheiten liefert keine Bilder. Die Region ist klein und weit weg. Ein aktuelles deutsches Interesse ist kaum zu erkennen. Dabei gibt es eine Verbindung: Bougainville war einmal deutsche Kolonie. Die taz stellt genau das in ihre Überschrift [9]. Bekannt dürfte das hier trotzdem kaum sein. So wirkt der Streit wie eine ferne Angelegenheit ohne Bezug zu uns.",
+   "gruende": [
+    "dauer",
+    "interesse"
+   ],
+   "art": "einschätzung"
+  },
+  "deutschland": {
+   "text": "Bougainville kam Ende des 19. Jahrhunderts zum deutschen Kolonialreich [8][9]. Das Auswärtige Amt half, die Abstimmung von 2019 zu bezahlen. 2024 finanzierte es auch Kurse für Dialog und Vermittlung. Sie leitete das Zentrum für Internationale Friedenseinsätze, eine Einrichtung des Bundes [8]."
+  },
+  "deutsch_lesen": [
+   {
+    "medium": "taz",
+    "titel": "Deutsches Ex-Kolonalgebiet im Südpazifik: Keine Unabhängigkeit für Bougainville",
+    "datum": "2026-12-02",
+    "url": "https://taz.de/Deutsches-Ex-Kolonalgebiet-im-Suedpazifik/!6232818/"
+   }
+  ],
+  "echo": {
+   "bundestag": {
+    "n": 0,
+    "titel": "„Papua-Neuguinea“"
+   },
+   "wiki": {
+    "n": 19374,
+    "titel": "Bougainville (autonome Region)"
+   }
+  },
+  "quellen": [
+   {
+    "n": 1,
+    "titel": "Bougainville leaders reaffirm 2030 independence roadmap after PNG parliament rejection",
+    "hrsg": "Pacific Islands News Association (PINA)",
+    "datum": "2026-12-21",
+    "url": "https://pina.com.fj/2026/12/21/bougainville-leaders-reaffirm-2030-independence-roadmap-after-png-parliament-rejection/",
+    "typ": "medien",
+    "kontext": "Nachrichtendienst pazifischer Medien; gibt die Beschlüsse der Unabhängigkeitsseite wieder"
+   },
+   {
+    "n": 2,
+    "titel": "Key 2027 Election Preparations Lacking with 12 Months Remaining",
+    "hrsg": "Transparency International Papua-Neuguinea",
+    "datum": "2026-06-05",
+    "url": "https://transparencypng.org.pg/key-2027-election-preparations-lacking-with-12-months-remaining/",
+    "typ": "ngo",
+    "kontext": "Organisation gegen Korruption; drängt auf eine bessere Vorbereitung der Wahl"
+   },
+   {
+    "n": 3,
+    "titel": "Bougainville independence: PNG parliament says no, Marape says not yet",
+    "hrsg": "Lowy Institute",
+    "datum": "2026-12-07",
+    "url": "https://www.lowyinstitute.org/the-interpreter/bougainville-independence-parliament-says-no-marape-says-not-yet",
+    "typ": "forschung",
+    "kontext": "Australische Denkfabrik für Außenpolitik; Analyse eines einzelnen Autors"
+   },
+   {
+    "n": 4,
+    "titel": "Bougainville fustige le refus par la Papouasie-Nouvelle-Guinée de lui accorder l’indépendance (französisch)",
+    "hrsg": "AFP, veröffentlicht bei Les Nouvelles Calédoniennes",
+    "datum": "2026-12-03",
+    "url": "https://www.lnc.nc/article/bougainville-fustige-le-refus-par-la-papouasie-nouvelle-guinee-de-lui-accorder-l-independance",
+    "typ": "medien",
+    "kontext": "Agenturbericht; befragt die Führung Bougainvilles und einen Forscher aus Canberra"
+   },
+   {
+    "n": 5,
+    "titel": "Bougainville, l’indépendance au fond de la mine (französisch)",
+    "hrsg": "Les Nouvelles Calédoniennes",
+    "datum": "2026-12-08",
+    "url": "https://www.lnc.nc/article/bougainville-l-independance-au-fond-de-la-mine",
+    "typ": "medien",
+    "kontext": "Reportage von der Insel; Zeitung aus Neukaledonien, das selbst über Unabhängigkeit streitet"
+   },
+   {
+    "n": 6,
+    "titel": "US$250 million commitment marks new chapter in addressing Panguna mine legacy",
+    "hrsg": "National Indigenous Times",
+    "datum": "2026-11-17",
+    "url": "https://nit.com.au/17-11-2026/27568/us250-million-commitment-marks-new-chapter-in-addressing-panguna-mine-legacy",
+    "typ": "medien",
+    "kontext": "Australische Zeitung für indigene Themen; lässt die Klägerin und Rio Tinto zu Wort kommen"
+   },
+   {
+    "n": 7,
+    "titel": "Panguna mine legacy assessment reveals ongoing devastation: Rio Tinto urged to fund remediation efforts",
+    "hrsg": "RNZ (Radio New Zealand)",
+    "datum": "2024-12-06",
+    "url": "https://www.rnz.co.nz/news/pacific/535879/panguna-mine-legacy-assessment-reveals-ongoing-devastation-rio-tinto-urged-to-fund-remediation-efforts",
+    "typ": "medien",
+    "kontext": "Öffentlicher Rundfunk Neuseelands; berichtet über das Umweltgutachten und Anwohner"
+   },
+   {
+    "n": 8,
+    "titel": "ZIF kompakt: Bougainville",
+    "hrsg": "Zentrum für Internationale Friedenseinsätze (ZIF)",
+    "datum": "2025-08-30",
+    "url": "https://www.zif-berlin.org/sites/zif-berlin.org/files/inline-files/ZIF%20kompakt%20Bougainville_0825.pdf",
+    "typ": "staat",
+    "kontext": "Einrichtung des Bundes; beschreibt auch die eigene, vom Auswärtigen Amt bezahlte Arbeit"
+   },
+   {
+    "n": 9,
+    "titel": "Deutsches Ex-Kolonalgebiet im Südpazifik: Keine Unabhängigkeit für Bougainville",
+    "hrsg": "taz",
+    "datum": "2026-12-02",
+    "url": "https://taz.de/Deutsches-Ex-Kolonalgebiet-im-Suedpazifik/!6232818/",
+    "typ": "medien",
+    "kontext": "Deutsche Tageszeitung; Bericht des Korrespondenten für Australien und den Pazifik"
+   },
+   {
+    "n": 10,
+    "titel": "Bougainville independence backers vow to push on after PNG Parliament vote fails",
+    "hrsg": "Radio Free Asia",
+    "datum": "2026-12-10",
+    "url": "https://rfa.org/english/pacific/2026/12/10/bougainville-independence-papua-new-guinea/",
+    "typ": "medien",
+    "kontext": "Von den USA finanzierter Sender; sprach nach der Abstimmung mit Menschen aus Bougainville"
+   },
+   {
+    "n": 11,
+    "titel": "Bougainville wants independence. China’s support for a controversial mine could pave the way",
+    "hrsg": "Asia Pacific Report",
+    "datum": "2025-06-07",
+    "url": "https://asiapacificreport.nz/2025/06/07/bougainville-wants-independence-chinas-support-for-a-controversial-mine-could-pave-the-way/",
+    "typ": "medien",
+    "kontext": "Nachrichtenseite aus Neuseeland zur Pazifikregion. Der Beitrag ist eine Einschätzung von 2025, also vor der Entscheidung für die indische Firma."
+   },
+   {
+    "n": 12,
+    "titel": "The mine that helped plunge Bougainville into war could now fund its self-governance",
+    "hrsg": "National Indigenous Times",
+    "datum": "2026-12-08",
+    "url": "https://nit.com.au/08-12-2026/27939/the-mine-that-helped-plunge-bougainville-into-war-could-now-fund-its-self-governance",
+    "typ": "medien",
+    "kontext": "Australische Zeitung für indigene Themen. Die Reportage stammt von der Umweltredaktion Mongabay und lässt Befürworter und Gegner der Mine sprechen."
+   }
+  ],
+  "opfer": null,
+  "narrative": [
+   {
+    "k": "insel",
+    "konflikt": {
+     "text": "Präsident Toroama sagt, das Volk habe den Auftrag zur Unabhängigkeit gegeben. Das Nein des Parlaments beende ihn nicht.",
+     "q": [
+      4,
+      5,
+      10
+     ]
+    },
+    "ziele": {
+     "text": "Die Führung will einen eigenen Staat.",
+     "q": [
+      4,
+      5,
+      10
+     ]
+    },
+    "gegner": {
+     "text": "Eine Politikerin sagt, das Kupfer der Insel habe einst die Unabhängigkeit des Landes bezahlt. Auf der Insel sei kaum etwas geblieben.",
+     "q": [
+      4,
+      5,
+      10
+     ]
+    },
+    "unterstuetzer": []
+   },
+   {
+    "k": "land",
+    "konflikt": {
+     "text": "Der Regierungschef sagt, das Ergebnis der Abstimmung sei klar. Er müsse aber die Einheit des Landes schützen.",
+     "q": [
+      3,
+      4
+     ]
+    },
+    "ziele": {
+     "text": "Er will, dass die Insel erst allein für sich sorgen kann.",
+     "q": [
+      3,
+      4
+     ]
+    },
+    "gegner": null,
+    "unterstuetzer": []
+   }
+  ],
+  "befunde": [
+   {
+    "zu": "Papua-Neuguinea",
+    "text": "Die Insel nimmt nur wenig eigenes Geld ein. Fachleute sagen: Die versprochene Selbstverwaltung wurde auch nur lückenhaft umgesetzt.",
+    "q": [
+     3,
+     4,
+     9
+    ]
+   },
+   {
+    "zu": "Führung der Insel",
+    "text": "Bei der Abstimmung wollten fast alle unabhängig werden. Bindend war sie nicht. Fachleute warnen: Die Insel bräuchte lange Hilfe von außen.",
+    "q": [
+     9
+    ]
+   },
+   {
+    "zu": "Menschen auf der Insel",
+    "text": "Bei der Abstimmung 2019 war die Mehrheit für die Unabhängigkeit überwältigend groß.",
+    "q": [
+     9
+    ]
+   }
+  ],
+  "stimmen": [
+   {
+    "wer": "Menschen auf der Insel",
+    "text": "Kirchen, Frauen, junge Leute und frühere Kämpfer unterschrieben den Plan. Sie wollen friedlich unabhängig werden.",
+    "q": [
+     1
+    ]
+   }
+  ],
+  "eckdaten": {
+   "beginn": {
+    "text": "1988",
+    "hinweis": "Bürgerkrieg, heute Streit um die Unabhängigkeit",
+    "q": [
+     5
+    ]
+   },
+   "rechte": [],
+   "zivil": {
+    "text": "97",
+    "von": 97,
+    "bis": null,
+    "hinweis": "",
+    "q": [
+     "U"
+    ]
+   },
+   "soldaten": {
+    "text": "rund 240",
+    "von": 235,
+    "bis": null,
+    "hinweis": "",
+    "q": [
+     "U"
+    ]
+   },
+   "unklar": {
+    "text": "41",
+    "von": 41,
+    "bis": null,
+    "hinweis": "",
+    "q": [
+     "U"
+    ]
+   },
+   "gezaehlt": {
+    "ab": "Januar 1989",
+    "bis": "November 2026",
+    "gebiet": "Insel Bougainville",
+    "gesamt": [
+     365,
+     438
+    ]
+   },
+   "mehr": [
+    "BOU",
+    9
+   ],
+   "anmerkung": "Verbreitet ist die Schätzung von 15.000 bis 20.000 Toten, darunter viele durch Krankheit und Blockade. Die Datenbank erfasst nur Kämpfe und Angriffe. Die Datenbank beginnt 1989. Tote aus den Jahren 1988 bis 1988 fehlen.",
+   "quellen": {
+    "BOU": {
+     "hrsg": "International Journal of Mental Health Systems",
+     "titel": "Studie zu Bougainville",
+     "datum": "2016",
+     "url": "https://link.springer.com/10.1186/s13033-016-0054-x",
+     "kontext": ""
+    },
+    "U": {
+     "hrsg": "UCDP, Universität Uppsala",
+     "titel": "Georeferenced Event Dataset 26.1 und Monatsdaten bis November 2026 (CC BY 4.0), eigene Auswertung",
+     "datum": "2026-11",
+     "url": "https://ucdp.uu.se/downloads/",
+     "kontext": "Forschungsprogramm in Schweden, das seit Jahrzehnten Kriegstote zählt."
+    }
+   },
+   "stand": "2026-12-23"
+  },
+  "zuletzt": [
+   {
+    "d": "2026-12-02",
+    "ort": [
+     "Port Moresby",
+     1751.6,
+     568.7
+    ],
+    "q": [
+     {
+      "h": "taz",
+      "d": "2026-12-02",
+      "k": "Deutsche Tageszeitung; Bericht des Korrespondenten für Australien und den Pazifik",
+      "u": "https://taz.de/Deutsches-Ex-Kolonalgebiet-im-Suedpazifik/!6232818/"
+     },
+     {
+      "h": "Radio Free Asia",
+      "d": "2026-12-10",
+      "k": "Von den USA finanzierter Sender; sprach nach der Abstimmung mit Menschen aus Bougainville",
+      "u": "https://rfa.org/english/pacific/2026/12/10/bougainville-independence-papua-new-guinea/"
+     },
+     {
+      "h": "AFP, veröffentlicht bei Les Nouvelles Calédoniennes",
+      "d": "2026-12-03",
+      "k": "Agenturbericht; befragt die Führung Bougainvilles und einen Forscher aus Canberra",
+      "u": "https://www.lnc.nc/article/bougainville-fustige-le-refus-par-la-papouasie-nouvelle-guinee-de-lui-accorder-l-independance"
+     }
+    ],
+    "st": 7,
+    "satz": "Papua-Neuguineas Parlament lehnt mit 81 zu 25 Stimmen ab, dass Bougainville unabhängig wird.",
+    "mehr": "2019 hatten dort fast alle für einen eigenen Staat gestimmt. Regierungschef Marape schlägt weitere 15 Jahre Selbstverwaltung vor.",
+    "offen": "Ob das Parlament das letzte Wort hat. Bougainvilles Führung sagt, das verstoße gegen die Absprachen."
+   },
+   {
+    "d": "2026-12-16",
+    "ort": [
+     "Buka",
+     1796.4,
+     538.8
+    ],
+    "q": [
+     {
+      "h": "Pacific Islands News Association (PINA)",
+      "d": "2026-12-21",
+      "k": "Nachrichtendienst pazifischer Medien; gibt die Beschlüsse der Unabhängigkeitsseite wieder",
+      "u": "https://pina.com.fj/2026/12/21/bougainville-leaders-reaffirm-2030-independence-roadmap-after-png-parliament-rejection/"
+     }
+    ],
+    "satz": "Bougainvilles Führung hält an ihrem Plan fest: Unabhängigkeit am 1. September 2030.",
+    "mehr": "Schon im September 2027 soll die Selbstregierung beginnen. Politiker, Kirchen und Verbände wollen das friedlich erreichen.",
+    "offen": "Was die Regierung in Port Moresby dazu sagt. Der Bericht gibt nur Bougainvilles Sicht wieder."
+   }
+  ],
+  "alt": "Bougainville",
+  "vl": "Papua-Neuguinea",
+  "vo": "Bougainville"
+ },
+ "karte": {
+  "id": "bougainville",
+  "name": {
+   "$": "/text/name"
+  },
+  "land": {
+   "$": "/text/land"
+  },
+  "region": {
+   "$": "/text/region"
+  },
+  "art": {
+   "$": "/text/art"
+  },
+  "art2": null,
+  "kurz": {
+   "$": "/text/kurz"
+  },
+  "stand_datum": {
+   "$": "/text/stand_datum"
+  },
+  "beginn_jahr": {
+   "$": "/text/beginn_jahr"
+  },
+  "x": 1799.4,
+  "y": 544.6,
+  "bekannt": false,
+  "krise": "politik",
+  "unter": "Streit um Land und Macht",
+  "karte": {
+   "wer": "Inselregierung VS Papua-Neuguinea",
+   "seit": {
+    "$": "/text/eckdaten/beginn/text"
+   },
+   "warum": "Eine Kupfermine vergiftete Flüsse, der Region blieb kaum Geld. Daraus wurde 1988 ein Krieg. Der Frieden versprach eine Abstimmung: 2019 wollten fast alle einen eigenen Staat, das Parlament sagt Nein.",
+   "tote": "Belegt: 97 Zivilisten, rund 240 Kämpfer, gezählt ab 1989.",
+   "folgen": "Über 90 Prozent der Menschen haben keinen Stromanschluss."
+  },
+  "folgen": [],
+  "neu": "2026-12-21",
+  "sb": 8,
+  "nz": {
+   "d": "2026-12-16",
+   "k": "Insel hält am Plan 2030 fest"
+  },
+  "alt": {
+   "$": "/text/alt"
+  },
+  "vl": {
+   "$": "/text/vl"
+  },
+  "vo": {
+   "$": "/text/vo"
+  }
+ },
+ "teilen": {
+  "id": "bougainville",
+  "name": {
+   "$": "/text/name"
+  },
+  "land": {
+   "$": "/text/land"
+  },
+  "stand": {
+   "$": "/text/stand_datum"
+  },
+  "x": 1799.4,
+  "y": 544.6,
+  "seit": {
+   "$": "/text/eckdaten/beginn/text"
+  },
+  "wer": {
+   "$": "/karte/karte/wer"
+  },
+  "warum": {
+   "$": "/karte/karte/warum"
+  },
+  "worum": {
+   "$": "/text/verlauf/worum"
+  },
+  "q": [
+   "National Indigenous Times",
+   "RNZ",
+   "Les Nouvelles Calédoniennes",
+   "taz"
+  ],
+  "st": [
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/0/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/0/satz"
+    },
+    "q": [
+     "National Indigenous Times",
+     "RNZ",
+     "Les Nouvelles Calédoniennes"
+    ],
+    "f": {
+     "d": "bougainville/0/0",
+     "cap": "Mine Panguna auf Bougainville, um 1971: großer Bagger.",
+     "von": "Robert Owen Winkler",
+     "liz": "gemeinfrei",
+     "a": 0
+    },
+    "p": []
+   },
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/1/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/1/satz"
+    },
+    "q": [
+     "Les Nouvelles Calédoniennes"
+    ],
+    "f": null,
+    "p": []
+   },
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/2/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/2/satz"
+    },
+    "q": [
+     "National Indigenous Times",
+     "RNZ"
+    ],
+    "f": null,
+    "p": [
+     [
+      1797.6,
+      543.2
+     ],
+     [
+      1800.4,
+      545.3
+     ],
+     [
+      1801.1,
+      545.3
+     ]
+    ]
+   },
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/3/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/3/satz"
+    },
+    "q": [
+     "UCDP"
+    ],
+    "f": null,
+    "p": [
+     [
+      1796.2,
+      537.6
+     ],
+     [
+      1796.2,
+      541.1
+     ],
+     [
+      1796.9,
+      539
+     ],
+     [
+      1796.9,
+      541.8
+     ],
+     [
+      1797.6,
+      543.2
+     ],
+     [
+      1799.7,
+      547.4
+     ],
+     [
+      1799.7,
+      548.1
+     ],
+     [
+      1800.4,
+      544.6
+     ],
+     [
+      1800.4,
+      548.8
+     ],
+     [
+      1801.1,
+      548.8
+     ],
+     [
+      1801.1,
+      549.5
+     ],
+     [
+      1801.8,
+      545.3
+     ],
+     [
+      1801.8,
+      546
+     ],
+     [
+      1802.5,
+      546
+     ],
+     [
+      1802.5,
+      549.5
+     ]
+    ]
+   },
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/4/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/4/satz"
+    },
+    "q": [
+     "taz"
+    ],
+    "f": null,
+    "p": []
+   },
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/5/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/5/satz"
+    },
+    "q": [
+     "taz"
+    ],
+    "f": {
+     "d": "bougainville/5/0",
+     "cap": "Bougainville, Friedensmission „Bel Isi“: Australiens Marine lädt einen Lastwagen um.",
+     "von": "Australian Civil-Military Centre",
+     "liz": "CC BY 2.0",
+     "a": 1
+    },
+    "p": []
+   },
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/6/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/6/satz"
+    },
+    "q": [
+     "Lowy Institute",
+     "Zentrum für Internationale Friedenseinsätze"
+    ],
+    "f": null,
+    "p": []
+   },
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/7/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/7/satz"
+    },
+    "q": [
+     "Radio Free Asia",
+     "Pacific Islands News Association",
+     "taz"
+    ],
+    "f": null,
+    "p": []
+   }
+  ],
+  "tote": [
+   {
+    "k": "Zivilisten",
+    "t": {
+     "$": "/text/eckdaten/zivil/text"
+    },
+    "h": ""
+   },
+   {
+    "k": "Soldaten und Kämpfer",
+    "t": {
+     "$": "/text/eckdaten/soldaten/text"
+    },
+    "h": ""
+   },
+   {
+    "k": "Nicht zuzuordnen",
+    "t": {
+     "$": "/text/eckdaten/unklar/text"
+    },
+    "h": ""
+   }
+  ],
+  "totq": [
+   "UCDP",
+   "International Journal of Mental Health Systems",
+   "taz"
+  ],
+  "zeitraum": "Januar 1989 bis November 2026, Insel Bougainville",
+  "anm": {
+   "$": "/text/eckdaten/anmerkung"
+  },
+  "totst": {
+   "$": "/text/eckdaten/stand"
+  },
+  "narr": [
+   {
+    "n": {
+     "$": "/text/verlauf/gruppen/1/name"
+    },
+    "t": {
+     "$": "/text/narrative/0/konflikt/text"
+    },
+    "q": [
+     "AFP",
+     "Les Nouvelles Calédoniennes",
+     "Radio Free Asia"
+    ]
+   },
+   {
+    "n": {
+     "$": "/text/verlauf/gruppen/0/name"
+    },
+    "t": {
+     "$": "/text/narrative/1/konflikt/text"
+    },
+    "q": [
+     "Lowy Institute",
+     "AFP"
+    ]
+   }
+  ],
+  "n": [
+   [
+    "Buka",
+    1796.5,
+    538.8
+   ],
+   [
+    "Arawa",
+    1800.9,
+    544.8
+   ],
+   [
+    "Panguna-Mine",
+    1800.4,
+    545.5
+   ]
+  ],
+  "alt": {
+   "$": "/text/alt"
+  },
+  "vl": {
+   "$": "/text/vl"
+  },
+  "vo": {
+   "$": "/text/vo"
+  }
+ },
+ "suche": {
+  "g": [
+   "Papua-Neuguinea",
+   "Führung der Insel"
+  ],
+  "w": "Abfall Ablehnung Abstimmenden Aktivisten Angelegenheit Anschluss Aufständischen Australien Australiens Außerdem Bekannt Bergbaufirma Bergbaukonzern Bezug Bindend Bougainville Bougainvilles Bundes Dorfälteste Dreiviertelhürde Dreiviertelmehrheit Einrichtung Ezekiel Flüssen Friedenseinsätze Fristen Gang Goldmine Hubschraubern Hürde Inseln Inselregion Interesse Ishmael Jahrhunderts James Jugend Kenneth Kolonialreich Kolonialzeit Kommandeur Kompromiss Konzerns Krankheiten Kriegsbeginn Kupfer Kupfer- Kupfermine Kurse Lloyds Marape Masatt Matbob Mehrheiten Menschenrechtlerin Mine Moresby Möglich Nachbarschaft Nein Netzanschluss Neuguinea Neuseeland Nötig Panguna Papua-Neuguinea Papua-Neuguineas Parlaments Parlamentspräsidenten Politikerin Port Premierminister Queren Roka Roselyne Selbstregierung Sitzungen Stellvertreter Stromnetz Südpazifik Tanis Theonila Tinto Toroama Unbekannte Verbindung Verbände Vereine Versöhnungsgespräche Weitem Werte Zeitplan Zusage Überschrift"
+ }
+}

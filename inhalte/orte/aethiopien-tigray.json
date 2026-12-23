@@ -1,0 +1,2885 @@
+{
+ "id": "aethiopien-tigray",
+ "text": {
+  "id": "aethiopien-tigray",
+  "name": "Äthiopien, Tigray",
+  "land": "Äthiopien",
+  "region": "Ostafrika und Horn von Afrika",
+  "lat": 13.9,
+  "lon": 39.2,
+  "alltag_land": "Äthiopien",
+  "art": "krieg",
+  "art2": "versorgung",
+  "kurz": "Im Norden Äthiopiens kämpfen Armee und Tigrays frühere Regierungspartei wieder, während Dürre herrscht und Vertriebene auf ihre Rückkehr warten.",
+  "beginn_jahr": 2020,
+  "dauer_worte": "Gut sechs Jahre mit einer unsicheren Pause: Wer in den ersten Lagern geboren wurde, ist heute ein Schulkind",
+  "reichweite": "region",
+  "verlauf": {
+   "wo": "Region ganz im Norden von Äthiopien in Ostafrika, an der Grenze zu Eritrea.",
+   "worum": "Die Regierung und eine Partei aus Tigray kämpfen darum, wer die Region regiert.",
+   "menschen": "Es herrscht Dürre, und Essen ist knapp. Viele Vertriebene warten seit Jahren auf die Heimkehr.",
+   "bleibt": "Zwei Seiten wollen Tigray regieren. Ungeklärt ist auch, wem der Westen und Süden gehören.",
+   "gruppen": [
+    {
+     "k": "regierung",
+     "typ": "regierung",
+     "name": "Regierung von Äthiopien",
+     "wer": "Sie hat eine eigene Verwaltung für Tigray eingesetzt.",
+     "will": "Sie will dort Wahlen vorbereiten und Vertriebene zurückbringen.",
+     "q": [
+      6,
+      9
+     ],
+     "helfer": [
+      {
+       "wer": "Vereinigte Arabische Emirate",
+       "womit": "Sie gehören laut Fachleuten zu den engsten Partnern bei Geld und Militär.",
+       "grund": "Die Emirate streiten die meisten Vorwürfe zu Einsätzen in Afrika ab.",
+       "eigen": "Fachleute sagen: Über Äthiopien versorgen sie auch eine Miliz im Sudan.",
+       "q": [
+        3,
+        11
+       ],
+       "kurz": "Emirate (umstritten)",
+       "ab": 2021
+      },
+      {
+       "wer": "Miliz aus Tigray",
+       "womit": "Frühere Kämpfer der Partei wechselten die Seite. Die Armee gibt ihnen wohl Munition und Lohn.",
+       "grund": null,
+       "eigen": "Sie waren mit dem Kurs der Partei unzufrieden.",
+       "q": [
+        3,
+        8
+       ],
+       "kurz": "Miliz aus Tigray",
+       "ab": 2025
+      }
+     ],
+     "anders": {
+      "text": "Deutsche Fachleute raten: Die Regierung soll die wirtschaftliche Isolation von Tigray beenden. Die EU kritisierte bisher nur die Partei.",
+      "q": [
+       3
+      ]
+     }
+    },
+    {
+     "k": "tplf",
+     "typ": "bewaffnete",
+     "name": "Partei aus Tigray",
+     "wer": "Sie heißt TPLF, regierte früher Tigray und hat eigene Kämpfer.",
+     "will": "Sie warnt vor Hunger und erzwungener Rückkehr.",
+     "q": [
+      1,
+      3,
+      5
+     ],
+     "helfer": [
+      {
+       "wer": "Eritrea",
+       "womit": "Seine Soldaten kämpften laut Forschern 2026 an der Seite der Partei. Eritrea bestreitet das.",
+       "grund": "Eritrea sagt: Äthiopien will einen Krieg, um ans Meer zu kommen.",
+       "eigen": "Fachleute sagen: Es will seine Isolation überwinden, ohne seine harte Herrschaft zu ändern.",
+       "q": [
+        8,
+        9
+       ],
+       "kurz": "Eritrea (umstritten)",
+       "ab": 2026
+      },
+      {
+       "wer": "Ägypten und Sudan",
+       "womit": "Äthiopien wirft beiden vor, den Kämpfern zu helfen. Beide bestreiten das.",
+       "grund": null,
+       "eigen": "Ägypten streitet mit Äthiopien um das Wasser des Nils.",
+       "q": [
+        3,
+        9
+       ],
+       "kurz": null
+      }
+     ],
+     "anders": {
+      "text": "Eritrea kämpfte bis 2022 noch gegen diese Partei. Fachleute sagen: Jede Seite glaubt, sie könne die andere für sich benutzen.",
+      "q": [
+       3,
+       9
+      ]
+     }
+    },
+    {
+     "k": "rebellen",
+     "typ": "bewaffnete",
+     "name": "Verbündete Kämpfer",
+     "wer": "Bewaffnete Gruppen aus anderen Regionen des Landes.",
+     "will": "Sie wollen die Regierung stürzen.",
+     "q": [
+      9
+     ],
+     "helfer": [
+      {
+       "wer": "Eritrea",
+       "womit": "Die Regierung sagt: Eritrea bezahlt das Bündnis. Eritrea bestreitet das.",
+       "grund": null,
+       "eigen": "Fachleute sagen: Es fürchtet, dass Äthiopien ihm einen Hafen nehmen will.",
+       "q": [
+        8,
+        9
+       ],
+       "kurz": "Eritrea (umstritten)",
+       "ab": 2026
+      }
+     ],
+     "anders": {
+      "text": "Kämpfer aus Amhara und Tigray sind nun Verbündete. Beide wollen aber dieselben Gebiete und kämpften früher gegeneinander.",
+      "q": [
+       9
+      ]
+     }
+    },
+    {
+     "k": "menschen",
+     "typ": "menschen",
+     "name": "Vertriebene Familien",
+     "wer": "Menschen, die vor den Kämpfen fliehen mussten.",
+     "will": "Ein Mann hofft vor allem auf die Heimkehr.",
+     "q": [
+      7
+     ],
+     "helfer": [
+      {
+       "wer": "Vereinigte Staaten (USA)",
+       "womit": "Sie bezahlen Nahrung für Menschen in den Lagern.",
+       "grund": "Ihr Botschafter fordert: Die Rückkehr muss sicher und freiwillig sein.",
+       "eigen": null,
+       "q": [
+        5
+       ],
+       "kurz": "USA",
+       "ab": 2026
+      },
+      {
+       "wer": "Hilfswerke der Vereinten Nationen",
+       "womit": "Sie helfen Kindern und erfassen Familien, die heimkehren wollen.",
+       "grund": "Das ist Auftrag der Vereinten Nationen: Ihre Charta verlangt, Frieden zu sichern und bei Not zusammenzuarbeiten.",
+       "eigen": null,
+       "q": [
+        4,
+        6,
+        12
+       ],
+       "kurz": "Vereinte Nationen",
+       "ab": 2026
+      }
+     ],
+     "anders": {
+      "text": "Regierung und Partei sprechen beide von Heimkehr. Die Partei warnt aber vor Druck, die Regierung will bis April fertig werden.",
+      "q": [
+       5,
+       6
+      ]
+     }
+    }
+   ],
+   "stationen": [
+    {
+     "jahr": "2020–2022",
+     "satz": "Die Regierung und die Partei führen zwei Jahre lang Krieg.",
+     "warum": null,
+     "q": [
+      3
+     ],
+     "lage": [
+      [
+       "regierung",
+       "kampf",
+       "tplf"
+      ]
+     ],
+     "nr": "0",
+     "beginn": {
+      "$": "/text/eckdaten/beginn/hinweis"
+     },
+     "text": "Äthiopiens Regierung und die TPLF, die Partei, die Tigray regiert, führen ab 2020 zwei Jahre lang Krieg gegeneinander [3]."
+    },
+    {
+     "jahr": "2022",
+     "satz": "Ein Abkommen beendet den Krieg. Wichtige Fragen bleiben offen.",
+     "warum": "Unklar bleibt, wem einige Gebiete gehören und wie Vertriebene heimkehren.",
+     "q": [
+      3
+     ],
+     "lage": [
+      [
+       "regierung",
+       "gespräch",
+       "tplf"
+      ]
+     ],
+     "nr": "1",
+     "text": "Ein Abkommen in Pretoria beendet die Kämpfe. Offen bleibt, wem der Westen und Süden Tigrays gehören, wie Vertriebene heimkehren und was aus den Kämpfern der TPLF wird [3]."
+    },
+    {
+     "jahr": "2025",
+     "satz": "Geld der Regierung kommt seit Oktober nur noch verspätet in Tigray an.",
+     "warum": null,
+     "q": [
+      3
+     ],
+     "lage": [
+      [
+       "regierung",
+       "druck",
+       "tplf"
+      ]
+     ],
+     "nr": "n0",
+     "text": "Diese Fragen bleiben ungelöst, und das Verhältnis verschlechtert sich: Seit Oktober 2025 kommt Geld der Regierung nur noch verspätet in Tigray an [3]."
+    },
+    {
+     "jahr": "April 2026",
+     "satz": "Die Regierung verlängert einseitig das Mandat der Übergangsverwaltung. Die Partei setzt diese im Mai ab.",
+     "warum": null,
+     "q": [
+      9
+     ],
+     "lage": [
+      [
+       "regierung",
+       "streit",
+       "tplf"
+      ]
+     ],
+     "nr": "n1",
+     "text": "Im April 2026 verlängert die Regierung allein das Mandat der Übergangsverwaltung in Tigray. Die TPLF setzt diese Verwaltung im Mai ab [9]."
+    },
+    {
+     "jahr": "2026",
+     "satz": "Die Partei setzt einen eigenen Präsidenten ein. Die Regierung fliegt Luftangriffe.",
+     "warum": "Die Regierung hatte allein über die Verwaltung der Region entschieden.",
+     "q": [
+      9
+     ],
+     "lage": [
+      [
+       "regierung",
+       "kampf",
+       "tplf"
+      ]
+     ],
+     "nr": "2",
+     "text": "Die TPLF bestimmt einen eigenen Präsidenten für die Region. Die Regierung verschärft daraufhin die Wirtschaftsbeschränkungen und fliegt Luftangriffe [9]."
+    },
+    {
+     "jahr": "2026",
+     "satz": "Die Partei verbündet sich mit anderen Kämpfern. Die Armee nimmt Tigrays Hauptstadt ein.",
+     "warum": "Das Bündnis will die Regierung stürzen.",
+     "q": [
+      9
+     ],
+     "lage": [
+      [
+       "tplf",
+       "bund",
+       "rebellen"
+      ],
+      [
+       "regierung",
+       "kampf",
+       "tplf"
+      ],
+      [
+       "regierung",
+       "kampf",
+       "rebellen"
+      ]
+     ],
+     "nr": "3",
+     "text": "Im September verbündet sich die TPLF mit Kämpfern aus anderen Regionen, um die Regierung zu stürzen. Die Kämpfe weiten sich aus, dann nimmt die Armee Tigrays Hauptstadt Mekelle ein [9]."
+    },
+    {
+     "jahr": "2026",
+     "satz": "Es wird weiter gekämpft, Essen ist knapp. Menschenrechtler werfen beiden Seiten schwere Verstöße vor.",
+     "warum": null,
+     "q": [
+      1,
+      2,
+      8
+     ],
+     "lage": [
+      [
+       "regierung",
+       "kampf",
+       "tplf"
+      ],
+      [
+       "regierung",
+       "vorwurf",
+       "menschen"
+      ],
+      [
+       "tplf",
+       "vorwurf",
+       "menschen"
+      ]
+     ],
+     "nr": "4",
+     "text": "Auch danach wird weiter gekämpft, und Essen ist knapp. Menschenrechtler werfen beiden Seiten schwere Verstöße vor [1][2][8]."
+    },
+    {
+     "jahr": "Dezember 2026",
+     "satz": "Die Partei warnt vor einer Hungersnot. Bei Alitena nahe Eritrea wird gekämpft.",
+     "warum": null,
+     "q": [
+      1,
+      8
+     ],
+     "lage": [
+      [
+       "regierung",
+       "kampf",
+       "tplf"
+      ]
+     ],
+     "nr": "n2",
+     "text": "Im Dezember warnt die TPLF vor einer Hungersnot. Bei Alitena nahe der Grenze zu Eritrea wird gekämpft [1][8]."
+    }
+   ]
+  },
+  "entstehung": "Von 2020 bis 2022 führten die äthiopische Regierung und die TPLF Krieg. Diese Partei regierte Tigray damals. Ein Abkommen in Pretoria beendete die Kämpfe im November 2022. Offen blieb, wem der Westen und der Süden Tigrays gehören, die auch die Nachbarregion Amhara beansprucht, wie Vertriebene zurückkehren und was aus den Kämpfern der TPLF wird. Seit Oktober 2025 kam Geld der Regierung nur noch verspätet an [3]. Im April 2026 verlängerte sie einseitig das Mandat der Übergangsverwaltung. Die TPLF setzte diese im Mai ab und bestimmte einen eigenen Präsidenten. Die Regierung verschärfte die Wirtschaftsbeschränkungen und flog Luftangriffe. Am 20. September verbündete sich die TPLF mit bewaffneten Gruppen aus anderen Regionen, um die Regierung zu stürzen. Die Kämpfe weiteten sich stark aus, dann nahm die Armee die Hauptstadt Mekelle ein [9].",
+  "stand": "Die TPLF warnt laut einem Bericht vom 22. Dezember 2026 vor einer drohenden Hungersnot. Im Bezirk Atsbi im Osten reicht die gelieferte Hilfe nach örtlichen Angaben nicht aus [1]. Seit Oktober verwaltet ein von der Bundesregierung eingesetztes Gremium die Region [8][9]. Gekämpft wird weiter: Anfang Dezember beschoss die Armee den Ort Alitena nahe der Grenze zu Eritrea. Den Bezirk halten Berichten zufolge großenteils Kämpfer der TPLF. In Mekelle lockerte die Militärführung am 20. Dezember das nächtliche Fahrverbot [8]. Human Rights Watch schreibt Drohnenangriffe auf einen Getreidelaster in Rama Ende Oktober offenbar Regierungstruppen zu und verlangt, sie als mögliche Kriegsverbrechen zu untersuchen. Der TPLF wirft die Organisation Zwangsrekrutierung und die Besetzung von Schulen vor. Das Verteidigungsministerium antwortete ihr nicht [2].",
+  "stand_datum": "2026-12-22",
+  "ausblick": "Die eingesetzte Verwaltung hat ein Mandat bis April 2027. Sie soll Wahlen vorbereiten und Vertriebene zurückbringen [6][9]. Ein Ausschuss der Bundesregierung plant die Rückkehr nach Westtigray, Haushalte werden bereits erfasst [6]. Die TPLF warnt vor erzwungener Rückkehr [5]. Seit dem 8. Dezember gilt eine geänderte Verfassung mit einem mächtigeren Präsidenten, Tigray war daran nicht beteiligt [10]. Ab Februar 2027 erwartet das Frühwarnsystem FEWS NET im Osten besonders große Not [4]. Besserung wäre an freien Straßen für Hilfe und einer freiwilligen Rückkehr zu erkennen.",
+  "umstritten": "Das UN-Flüchtlingswerk zählt rund 761.000 Vertriebene, eine Erhebung der Behörden vom August gut 900.000, die TPLF nennt etwa eine Million. Ob bereits eine Hungersnot herrscht, ist offen: Die Warnung stammt von einer Konfliktpartei, viele Bezirke lassen sich kaum unabhängig prüfen.",
+  "blickwinkel": [
+   {
+    "wer": "Vertriebene in Mekelle und Shire",
+    "sicht": "Ein Mann, der vor sechs Jahren aus Westtigray floh, hofft vor allem auf die Heimkehr. Andere sagen, niemand habe mit ihnen über eine Rückkehr gesprochen. Wer erst jetzt vor den Kämpfen an der Grenze zu Eritrea floh, bekomme keine Unterstützung.",
+    "q": [
+     7
+    ]
+   },
+   {
+    "wer": "TPLF",
+    "sicht": "Die Partei warnt, eine Hungersnot durch verweigerte Hilfe wäre von Menschen gemacht. Vertriebene würden zur Rückkehr nach Westtigray gedrängt, bevor es dort sicher sei. Eine Antwort der Regierung geben die Berichte nicht wieder.",
+    "q": [
+     1,
+     5
+    ]
+   },
+   {
+    "wer": "Von der Bundesregierung eingesetzte Verwaltung",
+    "sicht": "Ihr amtierender Leiter Tewodros Aregay sagt, die Bundesregierung werde die Rückkehr nach Welkait und Humera im Westen führen. Ein Umsetzungsplan sei entworfen, die Vertriebenen würden bereits erfasst.",
+    "q": [
+     6
+    ]
+   },
+   {
+    "wer": "Amharische Verwaltung in Welkait",
+    "sicht": "Der stellvertretende Leiter der Zone, Demeke Zewdu, erklärte Mitte Dezember, die bestehende Verwaltung werde nicht aufgelöst. Damit bleibt offen, unter wessen Hoheit Vertriebene zurückkehren würden.",
+    "q": [
+     6
+    ]
+   }
+  ],
+  "groesse": [
+   {
+    "worte": "Fast zwei von drei Menschen in Tigray brauchen Nahrungshilfe.",
+    "beleg": {
+     "zahl": "3,9 Millionen Menschen mit Bedarf an Nahrungsnothilfe",
+     "bezug": "Zahl der äthiopischen Katastrophenschutzbehörde, zitiert von UNICEF. Bezogen auf rund sechs Millionen Einwohner: 3,9 geteilt durch 6,0 ergibt etwa 65 Prozent",
+     "stand": "2026-11-12",
+     "q": [
+      4,
+      3
+     ]
+    }
+   },
+   {
+    "worte": "Mindestens jeder achte Mensch in Tigray lebt fern von seinem Zuhause, viele davon seit dem ersten Krieg.",
+    "beleg": {
+     "zahl": "Mehr als 761.000 Binnenvertriebene",
+     "bezug": "Angabe des UN-Flüchtlingswerks bei rund sechs Millionen Einwohnern, also knapp 13 Prozent; andere Zählungen liegen höher",
+     "stand": "2026-12-20",
+     "q": [
+      6,
+      3
+     ]
+    }
+   },
+   {
+    "worte": "Nach einer Schätzung ist fast die Hälfte der besten Ackerflächen für die Bauernfamilien nicht erreichbar.",
+    "beleg": {
+     "zahl": "Rund 44 Prozent der guten Anbauflächen",
+     "bezug": "Schätzung aus einer Analyse von The New Humanitarian vom Oktober 2026, wiedergegeben von Addis Standard; vor allem wegen der Vertreibung aus Westtigray. Eine Studie dazu fanden wir nicht",
+     "stand": "2026-10",
+     "q": [
+      1
+     ]
+    }
+   }
+  ],
+  "warum": {
+   "text": "Tigray ist in deutschen Medien bekannter als andere Konflikte in Äthiopien. Berichtet wird vor allem über die Front und einen möglichen Krieg mit Eritrea. Die Folgen für den Alltag gehen darin unter: Familien leben seit Jahren in Lagern, Überweisungen an die Region kommen verspätet, Ernten fallen aus [1][3]. Das zieht sich hin und liefert selten eine Nachricht mit Datum. Gesperrte Straßen und Angriffe aus der Luft erschweren zudem den Weg in die betroffenen Gebiete [4]",
+   "gruende": [
+    "ueberlagerung",
+    "dauer",
+    "zugang"
+   ],
+   "art": "einschätzung"
+  },
+  "deutschland": {
+   "text": "Die EU nahm ihre direkte Haushaltshilfe für Äthiopien wieder auf. Die Stiftung Wissenschaft und Politik bemängelt, dass die EU die TPLF rügte, die wirtschaftliche Isolierung Tigrays aber nicht. Sie rät der Bundesregierung, auf ein ausgewogenes Auftreten der EU gegenüber beiden Seiten zu achten [3]."
+  },
+  "deutsch_lesen": [
+   {
+    "medium": "Stiftung Wissenschaft und Politik",
+    "titel": "Die Region Tigray in der Grauzone des Krieges",
+    "datum": "2026-07-15",
+    "url": "https://www.swp-berlin.org/10.18449/2026A35/"
+   },
+   {
+    "medium": "Deutsche Welle",
+    "titel": "Tigray: Der Schwelbrand am Horn von Afrika lodert wieder auf",
+    "datum": "2026-11-18",
+    "url": "https://www.dw.com/de/tigray-der-schwelbrand-am-horn-von-afrika-lodert-wieder-auf/a-79979704"
+   }
+  ],
+  "echo": {
+   "bundestag": {
+    "n": 4,
+    "titel": "„Tigray“"
+   },
+   "wiki": {
+    "n": 2188,
+    "titel": "Bürgerkrieg in Äthiopien ab 2020"
+   }
+  },
+  "quellen": [
+   {
+    "n": 1,
+    "titel": "TPLF Warns of Looming Famine in Tigray, Calls for Urgent International Action",
+    "hrsg": "Addis Standard, über allAfrica",
+    "datum": "2026-12-22",
+    "url": "https://allafrica.com/stories/202612220505.html",
+    "typ": "medien",
+    "kontext": "Unabhängiges Medium aus Addis Abeba, das unter Druck der Behörden steht; gibt vor allem die TPLF wieder."
+   },
+   {
+    "n": 2,
+    "titel": "Ethiopia: Drone Strike in Tigray Kills Civilians",
+    "hrsg": "Human Rights Watch",
+    "datum": "2026-12-17",
+    "url": "https://www.hrw.org/news/2026/12/17/ethiopia-drone-strike-in-tigray-kills-civilians",
+    "typ": "ngo",
+    "kontext": "Fünf Zeugeninterviews, ausgewertete Fotos und Videos; die Organisation fordert UN-Untersuchungen."
+   },
+   {
+    "n": 3,
+    "titel": "Die Region Tigray in der Grauzone des Krieges (SWP-Aktuell 2026/A 35)",
+    "hrsg": "Stiftung Wissenschaft und Politik",
+    "datum": "2026-07-15",
+    "url": "https://www.swp-berlin.org/10.18449/2026A35/",
+    "typ": "forschung",
+    "kontext": "Analyse von Gerrit Kurtz; das Institut berät Bundestag und Bundesregierung und wird vom Bund finanziert."
+   },
+   {
+    "n": 4,
+    "titel": "Ethiopia Humanitarian Situation Report No. 5, September – October 2026",
+    "hrsg": "UNICEF",
+    "datum": "2026-12-17",
+    "url": "https://www.unicef.org/media/187521/file/Ethiopia%20Humanitarian%20Situation%20Report%20No.%205,%20September%20-%20October%202026.pdf",
+    "typ": "un",
+    "kontext": "Lagebericht für Geldgeber; stützt sich auf Behörden und UN-Partner und wirbt um Mittel."
+   },
+   {
+    "n": 5,
+    "titel": "TPLF accuses federal government of pressuring displaced people to return to Western Tigray",
+    "hrsg": "The Abay Times",
+    "datum": "2026-12-19",
+    "url": "https://abaytimes.com/conflict/tplf-alleges-federal-pressure-for-returns-to-western-tigray",
+    "typ": "medien",
+    "kontext": "Kleines Onlinemedium; fasst eine Erklärung der TPLF zusammen und nennt eine Behördenerhebung."
+   },
+   {
+    "n": 6,
+    "titel": "Federal committee to lead Welkait and Humera returns, Tigray interim official says",
+    "hrsg": "Mereja",
+    "datum": "2026-12-20",
+    "url": "https://mereja.com/index/840622",
+    "typ": "medien",
+    "kontext": "Regierungskritisches Exilmedium; gibt ein Interview des amharischen BBC-Dienstes wieder."
+   },
+   {
+    "n": 7,
+    "titel": "Tigray displaced say no talks on return as caretaker administration makes it a priority",
+    "hrsg": "Mereja, nach Deutsche Welle Amharisch",
+    "datum": "2026-12-01",
+    "url": "https://mereja.com/index/839807",
+    "typ": "betroffene",
+    "kontext": "Aussagen von Vertriebenen aus Lagern, erhoben von der Deutschen Welle; die Sprecher bleiben anonym."
+   },
+   {
+    "n": 8,
+    "titel": "Ethiopia Alerts archive",
+    "hrsg": "ACLED",
+    "datum": "2026-12-20",
+    "url": "https://acleddata.com/ethiopia-alerts-archive",
+    "typ": "forschung",
+    "kontext": "Laufende Sammlung gemeldeter Vorfälle; beruht auf Medien und lokalen Quellen, nicht auf eigener Präsenz."
+   },
+   {
+    "n": 9,
+    "titel": "Ethiopia: Impact of the current conflict on Amhara (a-12897)",
+    "hrsg": "ACCORD, Österreichisches Rotes Kreuz",
+    "datum": "2026-12",
+    "url": "https://www.ecoi.net/en/file/local/2148651/a-12897.pdf",
+    "typ": "ngo",
+    "kontext": "Quellenauswertung für Asylverfahren im Auftrag des UN-Flüchtlingswerks; keine eigene Recherche vor Ort."
+   },
+   {
+    "n": 10,
+    "titel": "Ethiopia adopts broad constitutional amendments and merges the offices of Prime Minister and President",
+    "hrsg": "ConstitutionNet, International IDEA",
+    "datum": "2026-12-08",
+    "url": "https://constitutionnet.org/news/ethiopia-adopts-broad-constitutional-amendments",
+    "typ": "forschung",
+    "kontext": "Kurzmeldung eines zwischenstaatlichen Instituts für Demokratie; fasst einen Medienbericht zusammen."
+   },
+   {
+    "n": 11,
+    "titel": "The Destabilising Role of the United Arab Emirates in African Conflicts",
+    "hrsg": "Stiftung Wissenschaft und Politik (SWP)",
+    "datum": "2026-05-13",
+    "url": "https://www.swp-berlin.org/10.18449/2026C19/",
+    "typ": "forschung",
+    "kontext": "Institut, das Bundestag und Bundesregierung berät. Wertet Berichte von Fachleuten der Vereinten Nationen aus."
+   },
+   {
+    "n": 12,
+    "titel": "Charta der Vereinten Nationen, Kapitel I: Ziele und Grundsätze",
+    "hrsg": "Vereinte Nationen",
+    "datum": "1945-06-26",
+    "url": "https://www.un.org/en/about-us/un-charter/chapter-1",
+    "typ": "un",
+    "kontext": "Gründungsvertrag von 1945. Er nennt die Ziele der Vereinten Nationen, nicht diesen Ort."
+   }
+  ],
+  "opfer": null,
+  "narrative": [
+   {
+    "k": "tplf",
+    "konflikt": {
+     "text": "Die Partei sagt, Tigray werde belagert. So werde aus der Dürre eine von Menschen gemachte Hungersnot.",
+     "q": [
+      1,
+      5
+     ]
+    },
+    "ziele": null,
+    "gegner": {
+     "text": "Sie sagt, im Westen von Tigray stünden noch die Milizen, die Vertriebene verjagt hätten.",
+     "q": [
+      1,
+      5
+     ]
+    },
+    "unterstuetzer": [
+     {
+      "wer": "Eritrea",
+      "konflikt": null,
+      "ziele": {
+       "text": "Eritrea sagt, Äthiopien wolle einen Krieg, um ans Meer zu kommen.",
+       "q": [
+        8,
+        9
+       ]
+      },
+      "gegner": null
+     }
+    ]
+   },
+   {
+    "k": "regierung",
+    "konflikt": {
+     "text": "Die Regierung sagt vor den Vereinten Nationen, sie verteidige sich nur.",
+     "q": [
+      6,
+      9
+     ]
+    },
+    "ziele": {
+     "text": "Ihre neue Verwaltung soll Ämter aufbauen, Wahlen vorbereiten und Vertriebene zurückbringen.",
+     "q": [
+      6,
+      9
+     ]
+    },
+    "gegner": {
+     "text": "Sie sagt, in Tigray stünden Soldaten aus Eritrea.",
+     "q": [
+      6,
+      9
+     ]
+    },
+    "unterstuetzer": [
+     {
+      "wer": "Vereinigte Arabische Emirate",
+      "konflikt": null,
+      "ziele": {
+       "text": "Die Emirate weisen die meisten Vorwürfe zu ihren Einsätzen in Afrika zurück.",
+       "q": [
+        3,
+        11
+       ]
+      },
+      "gegner": null
+     }
+    ]
+   },
+   {
+    "k": "rebellen",
+    "konflikt": null,
+    "ziele": {
+     "text": "Das Bündnis sagt, der Regierungschef müsse gehen. Danach solle eine Übergangsregierung für alle kommen.",
+     "q": [
+      9
+     ]
+    },
+    "gegner": null,
+    "unterstuetzer": []
+   }
+  ],
+  "befunde": [
+   {
+    "zu": "Regierung von Äthiopien",
+    "text": "Forscher sahen Soldaten aus Eritrea in Tigray. Die Armee tötete mit Drohnen auch Menschen ohne Waffen, etwa beim Aufsammeln von Getreide.",
+    "q": [
+     2,
+     8
+    ]
+   },
+   {
+    "zu": "Partei aus Tigray",
+    "text": "Fachleute bestätigen, dass Tigray wirtschaftlich isoliert ist. Menschenrechtler sagen: Die Partei zwang selbst Menschen zum Kämpfen.",
+    "q": [
+     2,
+     3
+    ]
+   },
+   {
+    "zu": "Verbündete Kämpfer",
+    "text": "Sieben Gruppen sollen dabei sein. Eine davon bestreitet das öffentlich. Einen genauen Plan für die Zeit danach kennen wir nicht.",
+    "q": [
+     8,
+     9
+    ]
+   }
+  ],
+  "stimmen": [
+   {
+    "wer": "Vertriebene Familien",
+    "text": "Ein Vertriebener sagt: Unsere größte Hoffnung ist die Heimkehr. Aber niemand spricht mit uns darüber.",
+    "q": [
+     7
+    ]
+   },
+   {
+    "wer": "Vertriebene Familien",
+    "text": "Manche leben seit sechs Jahren in Lagern. Einer sagt: Das Warten macht uns krank.",
+    "q": [
+     7
+    ]
+   }
+  ],
+  "eckdaten": {
+   "beginn": {
+    "text": "2020",
+    "hinweis": "Krieg bis 2022, 2026 wieder Kämpfe",
+    "q": [
+     3
+    ]
+   },
+   "rechte": [
+    {
+     "text": "Human Rights Watch wirft der Armee tödliche Drohnenangriffe vor und der Partei TPLF, Menschen zum Kämpfen zu zwingen.",
+     "q": [
+      2
+     ]
+    }
+   ],
+   "zivil": {
+    "text": "rund 8.600",
+    "von": 8634,
+    "bis": null,
+    "hinweis": "",
+    "q": [
+     "U"
+    ]
+   },
+   "soldaten": {
+    "text": "rund 300.000",
+    "von": 295697,
+    "bis": null,
+    "hinweis": "",
+    "q": [
+     "U"
+    ]
+   },
+   "gezaehlt": {
+    "ab": "November 2020",
+    "bis": "November 2026",
+    "gebiet": "Region Tigray und die Front in Nordäthiopien",
+    "gesamt": [
+     308888,
+     341952
+    ]
+   },
+   "anmerkung": "Tote durch Hunger und fehlende Medizin sind nicht dabei.",
+   "quellen": {
+    "U": {
+     "hrsg": "UCDP, Universität Uppsala",
+     "titel": "Georeferenced Event Dataset 26.1 und Monatsdaten bis November 2026 (CC BY 4.0), eigene Auswertung",
+     "datum": "2026-11",
+     "url": "https://ucdp.uu.se/downloads/",
+     "kontext": "Forschungsprogramm in Schweden, das seit Jahrzehnten Kriegstote zählt."
+    }
+   },
+   "stand": "2026-12-23"
+  },
+  "zuletzt": [
+   {
+    "d": "2026-10-30",
+    "ort": [
+     "Rama",
+     1152.1,
+     390.9
+    ],
+    "q": [
+     {
+      "h": "Human Rights Watch",
+      "d": "2026-12-17",
+      "k": "Fünf Zeugeninterviews, ausgewertete Fotos und Videos; die Organisation fordert UN-Untersuchungen.",
+      "u": "https://www.hrw.org/news/2026/12/17/ethiopia-drone-strike-in-tigray-kills-civilians"
+     }
+    ],
+    "satz": "Eine Drohne trifft in Rama Menschen, die Getreide aufsammeln. Human Rights Watch zählt 14 getötete Zivilisten.",
+    "mehr": "Das Getreide lag bei einem beschädigten Lastwagen. Die Organisation schreibt den Angriff wahrscheinlich der Regierung zu. Er solle als mögliches Kriegsverbrechen untersucht werden.",
+    "offen": "Ob es dort ein militärisches Ziel gab. Zeugen sagen nein. Das Verteidigungsministerium antwortete der Organisation nicht."
+   },
+   {
+    "d": "2026-12-21",
+    "ort": [
+     "Atsbi",
+     1157.4,
+     395
+    ],
+    "q": [
+     {
+      "h": "Addis Standard, über allAfrica",
+      "d": "2026-12-22",
+      "k": "Unabhängiges Medium aus Addis Abeba, das unter Druck der Behörden steht; gibt vor allem die TPLF wieder.",
+      "u": "https://allafrica.com/stories/202612220505.html"
+     }
+    ],
+    "st": 7,
+    "satz": "Die Partei TPLF warnt vor einer Hungersnot in Tigray. Im Bezirk Atsbi sollen schon sieben Menschen verhungert sein.",
+    "mehr": "Diese Zahl nennt der Sender Tigrai TV. Rund 3,9 Millionen Menschen in der Region brauchen laut dem Bericht Hilfe, viele Felder sind nicht zugänglich.",
+    "offen": "Ob es zur Hungersnot kommt. Der Warndienst FEWS NET hält Anfang 2027 eine Notlage für möglich. Die TPLF gibt der Regierung die Schuld, geprüft ist das nicht."
+   }
+  ],
+  "alt": "Tigray",
+  "vl": "Äthiopien",
+  "vo": "Tigray"
+ },
+ "karte": {
+  "id": "aethiopien-tigray",
+  "name": {
+   "$": "/text/name"
+  },
+  "land": {
+   "$": "/text/land"
+  },
+  "region": {
+   "$": "/text/region"
+  },
+  "art": {
+   "$": "/text/art"
+  },
+  "art2": {
+   "$": "/text/art2"
+  },
+  "kurz": {
+   "$": "/text/kurz"
+  },
+  "stand_datum": {
+   "$": "/text/stand_datum"
+  },
+  "beginn_jahr": {
+   "$": "/text/beginn_jahr"
+  },
+  "x": 1154.5,
+  "y": 394.7,
+  "bekannt": false,
+  "krise": "krieg",
+  "karte": {
+   "wer": "Äthiopiens Regierung VS Tigrays Partei TPLF",
+   "seit": {
+    "$": "/text/eckdaten/beginn/text"
+   },
+   "warum": "Der Krieg von 2020 bis 2022 endete mit einem Abkommen. Offen blieb, wem umstrittene Gebiete gehören und wer Tigray regiert. 2026 setzte die TPLF die Übergangsverwaltung ab.",
+   "tote": "Belegt: rund 8.600 Zivilisten, rund 300.000 Kämpfer.",
+   "folgen": "Rund 3,9 Millionen Menschen brauchen Nahrungshilfe. Mehr als 761.000 Vertriebene."
+  },
+  "folgen": [
+   "hunger",
+   "flucht"
+  ],
+  "neu": "2026-12-22",
+  "sb": 3,
+  "nz": {
+   "d": "2026-12-21",
+   "k": "Partei warnt vor Hungersnot",
+   "o": {
+    "$": "/text/name"
+   }
+  },
+  "alt": {
+   "$": "/text/alt"
+  },
+  "vl": {
+   "$": "/text/vl"
+  },
+  "vo": {
+   "$": "/text/vo"
+  }
+ },
+ "teilen": {
+  "id": "aethiopien-tigray",
+  "name": {
+   "$": "/text/name"
+  },
+  "land": {
+   "$": "/text/land"
+  },
+  "stand": {
+   "$": "/text/stand_datum"
+  },
+  "x": 1154.5,
+  "y": 394.7,
+  "seit": {
+   "$": "/text/eckdaten/beginn/text"
+  },
+  "wer": {
+   "$": "/karte/karte/wer"
+  },
+  "warum": {
+   "$": "/karte/karte/warum"
+  },
+  "worum": {
+   "$": "/text/verlauf/worum"
+  },
+  "q": [
+   "Stiftung Wissenschaft und Politik",
+   "ACCORD"
+  ],
+  "st": [
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/0/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/0/satz"
+    },
+    "q": [
+     "Stiftung Wissenschaft und Politik"
+    ],
+    "f": {
+     "d": "aethiopien-tigray/0/0",
+     "cap": "Humera in Tigray, Juni 2022: Straße in der Stadt.",
+     "von": "Voice of America; Henry Wilkins",
+     "liz": "gemeinfrei",
+     "a": 0
+    },
+    "p": [
+     [
+      1139.6,
+      392
+     ],
+     [
+      1139.6,
+      394.1
+     ],
+     [
+      1139.6,
+      395.5
+     ],
+     [
+      1140.3,
+      392
+     ],
+     [
+      1140.3,
+      393.4
+     ],
+     [
+      1141,
+      392
+     ],
+     [
+      1141,
+      392.7
+     ],
+     [
+      1141,
+      396.2
+     ],
+     [
+      1141.7,
+      394.1
+     ],
+     [
+      1141.7,
+      395.5
+     ],
+     [
+      1141.7,
+      396.9
+     ],
+     [
+      1142.4,
+      393.4
+     ],
+     [
+      1142.4,
+      395.5
+     ],
+     [
+      1142.4,
+      396.9
+     ],
+     [
+      1143.8,
+      392.7
+     ],
+     [
+      1143.8,
+      393.4
+     ],
+     [
+      1144.5,
+      395.5
+     ],
+     [
+      1145.2,
+      391.3
+     ],
+     [
+      1145.2,
+      392.7
+     ],
+     [
+      1145.2,
+      394.8
+     ],
+     [
+      1145.9,
+      391.3
+     ],
+     [
+      1145.9,
+      394.1
+     ],
+     [
+      1145.9,
+      395.5
+     ],
+     [
+      1145.9,
+      398.3
+     ],
+     [
+      1146.6,
+      389.9
+     ],
+     [
+      1146.6,
+      391.3
+     ],
+     [
+      1146.6,
+      392
+     ],
+     [
+      1146.6,
+      392.7
+     ],
+     [
+      1146.6,
+      393.4
+     ],
+     [
+      1146.6,
+      395.5
+     ],
+     [
+      1147.3,
+      389.9
+     ],
+     [
+      1147.3,
+      390.6
+     ],
+     [
+      1147.3,
+      392
+     ],
+     [
+      1147.3,
+      392.7
+     ],
+     [
+      1147.3,
+      393.4
+     ],
+     [
+      1148,
+      389.2
+     ],
+     [
+      1148,
+      389.9
+     ],
+     [
+      1148,
+      390.6
+     ],
+     [
+      1148,
+      392
+     ],
+     [
+      1148,
+      393.4
+     ],
+     [
+      1148,
+      394.1
+     ],
+     [
+      1148,
+      394.8
+     ],
+     [
+      1148,
+      396.9
+     ],
+     [
+      1148.7,
+      390.6
+     ],
+     [
+      1148.7,
+      392
+     ],
+     [
+      1148.7,
+      394.1
+     ],
+     [
+      1148.7,
+      395.5
+     ],
+     [
+      1148.7,
+      396.2
+     ],
+     [
+      1148.7,
+      396.9
+     ],
+     [
+      1149.4,
+      392.7
+     ],
+     [
+      1149.4,
+      393.4
+     ],
+     [
+      1149.4,
+      394.1
+     ],
+     [
+      1149.4,
+      397.6
+     ],
+     [
+      1150.1,
+      392.7
+     ],
+     [
+      1150.1,
+      393.4
+     ],
+     [
+      1150.1,
+      394.1
+     ],
+     [
+      1150.8,
+      391.3
+     ],
+     [
+      1150.8,
+      392.7
+     ],
+     [
+      1150.8,
+      393.4
+     ],
+     [
+      1150.8,
+      394.1
+     ],
+     [
+      1150.8,
+      396.9
+     ],
+     [
+      1151.5,
+      390.6
+     ],
+     [
+      1151.5,
+      392.7
+     ],
+     [
+      1151.5,
+      393.4
+     ],
+     [
+      1151.5,
+      394.1
+     ],
+     [
+      1151.5,
+      394.8
+     ],
+     [
+      1151.5,
+      395.5
+     ],
+     [
+      1151.5,
+      396.2
+     ],
+     [
+      1151.5,
+      396.9
+     ],
+     [
+      1151.5,
+      397.6
+     ],
+     [
+      1152.2,
+      391.3
+     ],
+     [
+      1152.2,
+      394.1
+     ],
+     [
+      1152.2,
+      395.5
+     ],
+     [
+      1152.2,
+      396.2
+     ],
+     [
+      1152.2,
+      396.9
+     ],
+     [
+      1152.2,
+      397.6
+     ],
+     [
+      1152.9,
+      390.6
+     ],
+     [
+      1152.9,
+      391.3
+     ],
+     [
+      1152.9,
+      392
+     ],
+     [
+      1152.9,
+      392.7
+     ],
+     [
+      1152.9,
+      393.4
+     ],
+     [
+      1152.9,
+      394.1
+     ],
+     [
+      1152.9,
+      396.2
+     ],
+     [
+      1152.9,
+      396.9
+     ],
+     [
+      1152.9,
+      397.6
+     ],
+     [
+      1153.6,
+      389.9
+     ],
+     [
+      1153.6,
+      390.6
+     ],
+     [
+      1153.6,
+      391.3
+     ],
+     [
+      1153.6,
+      392
+     ],
+     [
+      1153.6,
+      393.4
+     ],
+     [
+      1153.6,
+      394.8
+     ],
+     [
+      1153.6,
+      395.5
+     ],
+     [
+      1153.6,
+      396.2
+     ],
+     [
+      1153.6,
+      396.9
+     ],
+     [
+      1153.6,
+      397.6
+     ],
+     [
+      1153.6,
+      398.3
+     ],
+     [
+      1153.6,
+      399
+     ],
+     [
+      1153.6,
+      399.7
+     ],
+     [
+      1153.6,
+      400.4
+     ],
+     [
+      1154.3,
+      391.3
+     ],
+     [
+      1154.3,
+      392
+     ],
+     [
+      1154.3,
+      393.4
+     ],
+     [
+      1154.3,
+      394.1
+     ],
+     [
+      1154.3,
+      395.5
+     ],
+     [
+      1154.3,
+      396.2
+     ],
+     [
+      1154.3,
+      396.9
+     ],
+     [
+      1154.3,
+      398.3
+     ],
+     [
+      1154.3,
+      399
+     ],
+     [
+      1154.3,
+      399.7
+     ],
+     [
+      1154.3,
+      400.4
+     ],
+     [
+      1154.3,
+      401.1
+     ],
+     [
+      1155,
+      389.9
+     ],
+     [
+      1155,
+      390.6
+     ],
+     [
+      1155,
+      391.3
+     ],
+     [
+      1155,
+      392
+     ],
+     [
+      1155,
+      392.7
+     ],
+     [
+      1155,
+      393.4
+     ],
+     [
+      1155,
+      394.1
+     ],
+     [
+      1155,
+      394.8
+     ],
+     [
+      1155,
+      396.2
+     ]
+    ]
+   },
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/1/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/1/satz"
+    },
+    "q": [
+     "Stiftung Wissenschaft und Politik"
+    ],
+    "f": {
+     "d": "aethiopien-tigray/1/0",
+     "cap": "Mekelle, 26. August 2022: zerstörte Gebäude.",
+     "von": "Mulugeta Atsbeha",
+     "liz": "gemeinfrei",
+     "a": 0
+    },
+    "p": [
+     [
+      1139.6,
+      392
+     ],
+     [
+      1140.3,
+      392
+     ],
+     [
+      1143.8,
+      392.7
+     ],
+     [
+      1144.5,
+      395.5
+     ],
+     [
+      1145.2,
+      391.3
+     ],
+     [
+      1145.2,
+      394.8
+     ],
+     [
+      1145.9,
+      391.3
+     ],
+     [
+      1145.9,
+      394.1
+     ],
+     [
+      1145.9,
+      395.5
+     ],
+     [
+      1146.6,
+      389.9
+     ],
+     [
+      1146.6,
+      391.3
+     ],
+     [
+      1146.6,
+      392
+     ],
+     [
+      1146.6,
+      392.7
+     ],
+     [
+      1146.6,
+      393.4
+     ],
+     [
+      1146.6,
+      395.5
+     ],
+     [
+      1147.3,
+      389.9
+     ],
+     [
+      1147.3,
+      390.6
+     ],
+     [
+      1148,
+      389.2
+     ],
+     [
+      1148,
+      389.9
+     ],
+     [
+      1148,
+      396.9
+     ],
+     [
+      1148.7,
+      392
+     ],
+     [
+      1148.7,
+      394.1
+     ],
+     [
+      1148.7,
+      396.2
+     ],
+     [
+      1148.7,
+      396.9
+     ],
+     [
+      1149.4,
+      392.7
+     ],
+     [
+      1149.4,
+      393.4
+     ],
+     [
+      1149.4,
+      397.6
+     ],
+     [
+      1150.1,
+      393.4
+     ],
+     [
+      1150.1,
+      394.1
+     ],
+     [
+      1150.8,
+      393.4
+     ],
+     [
+      1150.8,
+      396.9
+     ],
+     [
+      1151.5,
+      393.4
+     ],
+     [
+      1151.5,
+      394.8
+     ],
+     [
+      1152.2,
+      391.3
+     ],
+     [
+      1152.2,
+      394.1
+     ],
+     [
+      1152.9,
+      392
+     ],
+     [
+      1152.9,
+      392.7
+     ],
+     [
+      1152.9,
+      393.4
+     ],
+     [
+      1152.9,
+      396.2
+     ],
+     [
+      1153.6,
+      389.9
+     ],
+     [
+      1153.6,
+      392
+     ],
+     [
+      1153.6,
+      393.4
+     ],
+     [
+      1153.6,
+      394.8
+     ],
+     [
+      1153.6,
+      396.2
+     ],
+     [
+      1153.6,
+      396.9
+     ],
+     [
+      1153.6,
+      397.6
+     ],
+     [
+      1153.6,
+      399
+     ],
+     [
+      1153.6,
+      399.7
+     ],
+     [
+      1153.6,
+      400.4
+     ],
+     [
+      1154.3,
+      391.3
+     ],
+     [
+      1154.3,
+      392
+     ],
+     [
+      1155,
+      389.9
+     ],
+     [
+      1155,
+      390.6
+     ],
+     [
+      1155,
+      391.3
+     ],
+     [
+      1155,
+      393.4
+     ],
+     [
+      1155,
+      399.7
+     ],
+     [
+      1155,
+      405.3
+     ],
+     [
+      1155.7,
+      390.6
+     ],
+     [
+      1155.7,
+      391.3
+     ],
+     [
+      1155.7,
+      392
+     ],
+     [
+      1155.7,
+      392.7
+     ],
+     [
+      1155.7,
+      399
+     ],
+     [
+      1155.7,
+      405.3
+     ],
+     [
+      1156.4,
+      389.9
+     ],
+     [
+      1156.4,
+      392.7
+     ],
+     [
+      1156.4,
+      393.4
+     ],
+     [
+      1156.4,
+      395.5
+     ],
+     [
+      1156.4,
+      396.2
+     ],
+     [
+      1156.4,
+      397.6
+     ],
+     [
+      1156.4,
+      400.4
+     ],
+     [
+      1156.4,
+      401.8
+     ],
+     [
+      1156.4,
+      403.2
+     ],
+     [
+      1156.4,
+      405.3
+     ],
+     [
+      1157.1,
+      390.6
+     ],
+     [
+      1157.1,
+      403.2
+     ],
+     [
+      1157.1,
+      406
+     ],
+     [
+      1157.1,
+      406.7
+     ],
+     [
+      1157.8,
+      396.2
+     ],
+     [
+      1157.8,
+      396.9
+     ],
+     [
+      1157.8,
+      404.6
+     ],
+     [
+      1158.5,
+      405.3
+     ]
+    ]
+   },
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/2/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/2/satz"
+    },
+    "q": [
+     "Stiftung Wissenschaft und Politik"
+    ],
+    "f": null,
+    "p": [
+     [
+      1148.7,
+      396.2
+     ],
+     [
+      1157.1,
+      403.2
+     ],
+     [
+      1157.1,
+      406
+     ],
+     [
+      1157.1,
+      406.7
+     ]
+    ]
+   },
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/3/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/3/satz"
+    },
+    "q": [
+     "ACCORD"
+    ],
+    "f": {
+     "d": "aethiopien-tigray/3/0",
+     "cap": "Edaga Hamus, 5. Juni 2021: Ein Mann geht an einem zerstörten Panzer vorbei.",
+     "von": "Yan Boechat/VOA",
+     "liz": "gemeinfrei",
+     "a": 1
+    },
+    "p": [
+     [
+      1139.6,
+      394.1
+     ],
+     [
+      1140.3,
+      393.4
+     ],
+     [
+      1141.7,
+      395.5
+     ],
+     [
+      1145.9,
+      392
+     ],
+     [
+      1146.6,
+      391.3
+     ],
+     [
+      1146.6,
+      393.4
+     ],
+     [
+      1146.6,
+      395.5
+     ],
+     [
+      1147.3,
+      390.6
+     ],
+     [
+      1148,
+      390.6
+     ],
+     [
+      1148.7,
+      394.1
+     ],
+     [
+      1148.7,
+      396.2
+     ],
+     [
+      1149.4,
+      392.7
+     ],
+     [
+      1149.4,
+      395.5
+     ],
+     [
+      1149.4,
+      396.2
+     ],
+     [
+      1150.1,
+      391.3
+     ],
+     [
+      1150.1,
+      392
+     ],
+     [
+      1150.1,
+      396.2
+     ],
+     [
+      1150.8,
+      393.4
+     ],
+     [
+      1150.8,
+      397.6
+     ],
+     [
+      1151.5,
+      390.6
+     ],
+     [
+      1151.5,
+      391.3
+     ],
+     [
+      1151.5,
+      392
+     ],
+     [
+      1151.5,
+      394.1
+     ],
+     [
+      1152.2,
+      391.3
+     ],
+     [
+      1152.9,
+      392.7
+     ],
+     [
+      1152.9,
+      396.2
+     ],
+     [
+      1153.6,
+      399
+     ],
+     [
+      1153.6,
+      400.4
+     ],
+     [
+      1154.3,
+      392
+     ],
+     [
+      1155,
+      391.3
+     ],
+     [
+      1155,
+      392
+     ],
+     [
+      1155,
+      396.9
+     ],
+     [
+      1155.7,
+      392
+     ],
+     [
+      1155.7,
+      392.7
+     ],
+     [
+      1155.7,
+      394.1
+     ],
+     [
+      1155.7,
+      406
+     ],
+     [
+      1156.4,
+      389.9
+     ],
+     [
+      1156.4,
+      397.6
+     ],
+     [
+      1156.4,
+      398.3
+     ],
+     [
+      1156.4,
+      403.2
+     ],
+     [
+      1156.4,
+      405.3
+     ],
+     [
+      1157.1,
+      394.1
+     ],
+     [
+      1157.1,
+      400.4
+     ],
+     [
+      1157.1,
+      403.9
+     ],
+     [
+      1157.1,
+      406
+     ],
+     [
+      1157.1,
+      406.7
+     ],
+     [
+      1157.8,
+      406
+     ]
+    ]
+   },
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/4/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/4/satz"
+    },
+    "q": [
+     "ACCORD"
+    ],
+    "f": {
+     "d": "aethiopien-tigray/4/0",
+     "cap": "Werkamba, 28. Dezember 2020: ausgebrannter Militärlaster.",
+     "von": "Jnyssen",
+     "liz": "CC BY 4.0",
+     "a": 1
+    },
+    "p": [
+     [
+      1139.6,
+      394.1
+     ],
+     [
+      1140.3,
+      393.4
+     ],
+     [
+      1141.7,
+      395.5
+     ],
+     [
+      1145.9,
+      392
+     ],
+     [
+      1146.6,
+      391.3
+     ],
+     [
+      1146.6,
+      393.4
+     ],
+     [
+      1146.6,
+      395.5
+     ],
+     [
+      1147.3,
+      390.6
+     ],
+     [
+      1148,
+      390.6
+     ],
+     [
+      1148.7,
+      394.1
+     ],
+     [
+      1148.7,
+      396.2
+     ],
+     [
+      1149.4,
+      392.7
+     ],
+     [
+      1149.4,
+      395.5
+     ],
+     [
+      1149.4,
+      396.2
+     ],
+     [
+      1150.1,
+      391.3
+     ],
+     [
+      1150.1,
+      392
+     ],
+     [
+      1150.1,
+      396.2
+     ],
+     [
+      1150.8,
+      393.4
+     ],
+     [
+      1150.8,
+      397.6
+     ],
+     [
+      1151.5,
+      390.6
+     ],
+     [
+      1151.5,
+      391.3
+     ],
+     [
+      1151.5,
+      392
+     ],
+     [
+      1151.5,
+      394.1
+     ],
+     [
+      1152.2,
+      391.3
+     ],
+     [
+      1152.9,
+      392.7
+     ],
+     [
+      1152.9,
+      396.2
+     ],
+     [
+      1153.6,
+      399
+     ],
+     [
+      1153.6,
+      400.4
+     ],
+     [
+      1154.3,
+      392
+     ],
+     [
+      1155,
+      391.3
+     ],
+     [
+      1155,
+      392
+     ],
+     [
+      1155,
+      396.9
+     ],
+     [
+      1155.7,
+      392
+     ],
+     [
+      1155.7,
+      392.7
+     ],
+     [
+      1155.7,
+      394.1
+     ],
+     [
+      1155.7,
+      406
+     ],
+     [
+      1156.4,
+      389.9
+     ],
+     [
+      1156.4,
+      397.6
+     ],
+     [
+      1156.4,
+      398.3
+     ],
+     [
+      1156.4,
+      403.2
+     ],
+     [
+      1156.4,
+      405.3
+     ],
+     [
+      1157.1,
+      394.1
+     ],
+     [
+      1157.1,
+      400.4
+     ],
+     [
+      1157.1,
+      403.9
+     ],
+     [
+      1157.1,
+      406
+     ],
+     [
+      1157.1,
+      406.7
+     ],
+     [
+      1157.8,
+      406
+     ]
+    ]
+   },
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/5/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/5/satz"
+    },
+    "q": [
+     "ACCORD"
+    ],
+    "f": {
+     "d": "aethiopien-tigray/5/0",
+     "cap": "Hausen, 6. Juni 2021: zerstörtes Panzerfahrzeug in der Hauptstraße.",
+     "von": "Yan Boechat/VOA",
+     "liz": "gemeinfrei",
+     "a": 1
+    },
+    "p": [
+     [
+      1139.6,
+      394.1
+     ],
+     [
+      1140.3,
+      393.4
+     ],
+     [
+      1141.7,
+      395.5
+     ],
+     [
+      1145.9,
+      392
+     ],
+     [
+      1146.6,
+      391.3
+     ],
+     [
+      1146.6,
+      393.4
+     ],
+     [
+      1146.6,
+      395.5
+     ],
+     [
+      1147.3,
+      390.6
+     ],
+     [
+      1148,
+      390.6
+     ],
+     [
+      1148.7,
+      394.1
+     ],
+     [
+      1148.7,
+      396.2
+     ],
+     [
+      1149.4,
+      392.7
+     ],
+     [
+      1149.4,
+      395.5
+     ],
+     [
+      1149.4,
+      396.2
+     ],
+     [
+      1150.1,
+      391.3
+     ],
+     [
+      1150.1,
+      392
+     ],
+     [
+      1150.1,
+      396.2
+     ],
+     [
+      1150.8,
+      393.4
+     ],
+     [
+      1150.8,
+      397.6
+     ],
+     [
+      1151.5,
+      390.6
+     ],
+     [
+      1151.5,
+      391.3
+     ],
+     [
+      1151.5,
+      392
+     ],
+     [
+      1151.5,
+      394.1
+     ],
+     [
+      1152.2,
+      391.3
+     ],
+     [
+      1152.9,
+      392.7
+     ],
+     [
+      1152.9,
+      396.2
+     ],
+     [
+      1153.6,
+      399
+     ],
+     [
+      1153.6,
+      400.4
+     ],
+     [
+      1154.3,
+      392
+     ],
+     [
+      1155,
+      391.3
+     ],
+     [
+      1155,
+      392
+     ],
+     [
+      1155,
+      396.9
+     ],
+     [
+      1155.7,
+      392
+     ],
+     [
+      1155.7,
+      392.7
+     ],
+     [
+      1155.7,
+      394.1
+     ],
+     [
+      1155.7,
+      406
+     ],
+     [
+      1156.4,
+      389.9
+     ],
+     [
+      1156.4,
+      397.6
+     ],
+     [
+      1156.4,
+      398.3
+     ],
+     [
+      1156.4,
+      403.2
+     ],
+     [
+      1156.4,
+      405.3
+     ],
+     [
+      1157.1,
+      394.1
+     ],
+     [
+      1157.1,
+      400.4
+     ],
+     [
+      1157.1,
+      403.9
+     ],
+     [
+      1157.1,
+      406
+     ],
+     [
+      1157.1,
+      406.7
+     ],
+     [
+      1157.8,
+      406
+     ]
+    ]
+   },
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/6/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/6/satz"
+    },
+    "q": [
+     "Addis Standard",
+     "Human Rights Watch",
+     "ACLED"
+    ],
+    "f": null,
+    "p": [
+     [
+      1139.6,
+      394.1
+     ],
+     [
+      1140.3,
+      393.4
+     ],
+     [
+      1141.7,
+      395.5
+     ],
+     [
+      1145.9,
+      392
+     ],
+     [
+      1146.6,
+      391.3
+     ],
+     [
+      1146.6,
+      393.4
+     ],
+     [
+      1146.6,
+      395.5
+     ],
+     [
+      1147.3,
+      390.6
+     ],
+     [
+      1148,
+      390.6
+     ],
+     [
+      1148.7,
+      394.1
+     ],
+     [
+      1148.7,
+      396.2
+     ],
+     [
+      1149.4,
+      392.7
+     ],
+     [
+      1149.4,
+      395.5
+     ],
+     [
+      1149.4,
+      396.2
+     ],
+     [
+      1150.1,
+      391.3
+     ],
+     [
+      1150.1,
+      392
+     ],
+     [
+      1150.1,
+      396.2
+     ],
+     [
+      1150.8,
+      393.4
+     ],
+     [
+      1150.8,
+      397.6
+     ],
+     [
+      1151.5,
+      390.6
+     ],
+     [
+      1151.5,
+      391.3
+     ],
+     [
+      1151.5,
+      392
+     ],
+     [
+      1151.5,
+      394.1
+     ],
+     [
+      1152.2,
+      391.3
+     ],
+     [
+      1152.9,
+      392.7
+     ],
+     [
+      1152.9,
+      396.2
+     ],
+     [
+      1153.6,
+      399
+     ],
+     [
+      1153.6,
+      400.4
+     ],
+     [
+      1154.3,
+      392
+     ],
+     [
+      1155,
+      391.3
+     ],
+     [
+      1155,
+      392
+     ],
+     [
+      1155,
+      396.9
+     ],
+     [
+      1155.7,
+      392
+     ],
+     [
+      1155.7,
+      392.7
+     ],
+     [
+      1155.7,
+      394.1
+     ],
+     [
+      1155.7,
+      406
+     ],
+     [
+      1156.4,
+      389.9
+     ],
+     [
+      1156.4,
+      397.6
+     ],
+     [
+      1156.4,
+      398.3
+     ],
+     [
+      1156.4,
+      403.2
+     ],
+     [
+      1156.4,
+      405.3
+     ],
+     [
+      1157.1,
+      394.1
+     ],
+     [
+      1157.1,
+      400.4
+     ],
+     [
+      1157.1,
+      403.9
+     ],
+     [
+      1157.1,
+      406
+     ],
+     [
+      1157.1,
+      406.7
+     ],
+     [
+      1157.8,
+      406
+     ]
+    ]
+   },
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/7/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/7/satz"
+    },
+    "q": [
+     "Addis Standard",
+     "ACLED"
+    ],
+    "f": null,
+    "p": [
+     [
+      1139.6,
+      394.1
+     ],
+     [
+      1140.3,
+      393.4
+     ],
+     [
+      1141.7,
+      395.5
+     ],
+     [
+      1145.9,
+      392
+     ],
+     [
+      1146.6,
+      391.3
+     ],
+     [
+      1146.6,
+      393.4
+     ],
+     [
+      1146.6,
+      395.5
+     ],
+     [
+      1147.3,
+      390.6
+     ],
+     [
+      1148,
+      390.6
+     ],
+     [
+      1148.7,
+      394.1
+     ],
+     [
+      1148.7,
+      396.2
+     ],
+     [
+      1149.4,
+      392.7
+     ],
+     [
+      1149.4,
+      395.5
+     ],
+     [
+      1149.4,
+      396.2
+     ],
+     [
+      1150.1,
+      391.3
+     ],
+     [
+      1150.1,
+      392
+     ],
+     [
+      1150.1,
+      396.2
+     ],
+     [
+      1150.8,
+      393.4
+     ],
+     [
+      1150.8,
+      397.6
+     ],
+     [
+      1151.5,
+      390.6
+     ],
+     [
+      1151.5,
+      391.3
+     ],
+     [
+      1151.5,
+      392
+     ],
+     [
+      1151.5,
+      394.1
+     ],
+     [
+      1152.2,
+      391.3
+     ],
+     [
+      1152.9,
+      392.7
+     ],
+     [
+      1152.9,
+      396.2
+     ],
+     [
+      1153.6,
+      399
+     ],
+     [
+      1153.6,
+      400.4
+     ],
+     [
+      1154.3,
+      392
+     ],
+     [
+      1155,
+      391.3
+     ],
+     [
+      1155,
+      392
+     ],
+     [
+      1155,
+      396.9
+     ],
+     [
+      1155.7,
+      392
+     ],
+     [
+      1155.7,
+      392.7
+     ],
+     [
+      1155.7,
+      394.1
+     ],
+     [
+      1155.7,
+      406
+     ],
+     [
+      1156.4,
+      389.9
+     ],
+     [
+      1156.4,
+      397.6
+     ],
+     [
+      1156.4,
+      398.3
+     ],
+     [
+      1156.4,
+      403.2
+     ],
+     [
+      1156.4,
+      405.3
+     ],
+     [
+      1157.1,
+      394.1
+     ],
+     [
+      1157.1,
+      400.4
+     ],
+     [
+      1157.1,
+      403.9
+     ],
+     [
+      1157.1,
+      406
+     ],
+     [
+      1157.1,
+      406.7
+     ],
+     [
+      1157.8,
+      406
+     ]
+    ]
+   }
+  ],
+  "tote": [
+   {
+    "k": "Zivilisten",
+    "t": {
+     "$": "/text/eckdaten/zivil/text"
+    },
+    "h": ""
+   },
+   {
+    "k": "Soldaten und Kämpfer",
+    "t": {
+     "$": "/text/eckdaten/soldaten/text"
+    },
+    "h": ""
+   }
+  ],
+  "totq": [
+   "UCDP"
+  ],
+  "zeitraum": "November 2020 bis November 2026, Region Tigray und die Front in Nordäthiopien",
+  "anm": {
+   "$": "/text/eckdaten/anmerkung"
+  },
+  "totst": {
+   "$": "/text/eckdaten/stand"
+  },
+  "narr": [
+   {
+    "n": {
+     "$": "/text/verlauf/gruppen/1/name"
+    },
+    "t": {
+     "$": "/text/narrative/0/konflikt/text"
+    },
+    "q": [
+     "Addis Standard",
+     "The Abay Times"
+    ]
+   },
+   {
+    "n": {
+     "$": "/text/verlauf/gruppen/0/name"
+    },
+    "t": {
+     "$": "/text/narrative/1/konflikt/text"
+    },
+    "q": [
+     "Mereja",
+     "ACCORD"
+    ]
+   }
+  ],
+  "n": [
+   [
+    "Mekelle",
+    1156.1,
+    397.7
+   ],
+   [
+    "Schire",
+    1149.4,
+    393.3
+   ],
+   [
+    "Adigrat",
+    1155.8,
+    391.9
+   ],
+   [
+    "Alamata",
+    1156.9,
+    405.7
+   ]
+  ],
+  "alt": {
+   "$": "/text/alt"
+  },
+  "vl": {
+   "$": "/text/vl"
+  },
+  "vo": {
+   "$": "/text/vo"
+  }
+ },
+ "suche": {
+  "g": [
+   "Regierung von Äthiopien",
+   "Partei aus Tigray",
+   "Verbündete Kämpfer"
+  ],
+  "w": "Aber Ackerflächen Addis Alitena Amhara Amharische Analyse Anbauflächen Aregay Atsbi Aufsammeln Auftreten Bauernfamilien Berichtet Besetzung Bezogen Datum Demeke Drohnenangriffe Eritrea Fahrverbot Gesperrte Getreide Getreidelaster Gremium Haushaltshilfe Hoffnung Hoheit Humanitarian Humera Isolation Isolierung Jede Katastrophenschutzbehörde Konfliktpartei Kurs Lohn Mekelle Militärführung Munition Nahrungsnothilfe Nils Pretoria Rama Schulkind Shire Sieben Standard Stiftung TPLF Tewodros Tigray Tigrays UN-Flüchtlingswerk UN-Flüchtlingswerks Umsetzungsplan Ungeklärt Unklar Verstöße Verteidigungsministerium Warnung Warten Welkait Westtigray Wichtige Wirtschaftsbeschränkungen Wissenschaft Zewdu Zone Zwangsrekrutierung Zählungen Äthiopiens Übergangsregierung Übergangsverwaltung Überweisungen"
+ }
+}

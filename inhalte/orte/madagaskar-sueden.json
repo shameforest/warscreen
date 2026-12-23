@@ -1,0 +1,489 @@
+{
+ "id": "madagaskar-sueden",
+ "text": {
+  "id": "madagaskar-sueden",
+  "name": "Madagaskar, Süden",
+  "land": "Madagaskar",
+  "region": "Südliches Afrika",
+  "lat": -24.6,
+  "lon": 45.6,
+  "alltag_land": "Madagaskar",
+  "art": "natur",
+  "art2": "versorgung",
+  "kurz": "Im Süden Madagaskars fiel die Ernte fast ganz aus. Mehr als zwei Millionen Menschen haben zu wenig zu essen. Das Wetterphänomen El Niño kann die Dürre verlängern.",
+  "beginn_jahr": 2025,
+  "dauer_worte": "Seit rund einem Jahr, nach mehreren Dürren davor",
+  "reichweite": "region",
+  "eckdaten": {
+   "beginn": {
+    "text": "2025",
+    "hinweis": "Eine Anbauzeit fast ohne Ernte",
+    "q": [
+     1
+    ]
+   },
+   "zivil": {
+    "text": "keine Zahl gefunden",
+    "von": null,
+    "bis": null,
+    "hinweis": "Wie viele Menschen an Hunger gestorben sind, nennen unsere Quellen nicht.",
+    "q": [
+     1,
+     2
+    ]
+   },
+   "rechte": [
+    {
+     "text": "Mehr als 500.000 Kinder unter fünf Jahren sind bis April 2027 von akuter Mangelernährung bedroht oder betroffen.",
+     "q": [
+      1,
+      3
+     ]
+    },
+    {
+     "text": "Das Geld des Welternährungsprogramms deckte im September 6 Prozent des Bedarfs.",
+     "q": [
+      2
+     ]
+    }
+   ],
+   "anmerkung": "",
+   "quellen": {},
+   "not": 1,
+   "stand": "2026-12-23"
+  },
+  "verlauf": {
+   "wo": "Madagaskar ist eine große Insel vor der Ostküste Afrikas. Betroffen ist der trockene Süden.",
+   "worum": "Es regnet zu wenig, und die Felder geben kaum etwas her. Vielen Familien fehlt Essen.",
+   "menschen": "Vorräte sind verbraucht, viele haben Schulden. Kinder bekommen zu wenig Nahrung.",
+   "bleibt": "El Niño kann noch mehr Regen kosten. Hilfsorganisationen fehlt Geld.",
+   "gruppen": [
+    {
+     "k": "helfer",
+     "typ": "helfer",
+     "name": "Hilfsorganisationen",
+     "wer": "Sie zahlen Familien Geld aus und behandeln Kinder.",
+     "will": "Sie wollen helfen, bevor die Vorräte ganz weg sind.",
+     "q": [
+      2,
+      3
+     ],
+     "helfer": [],
+     "sagt": null,
+     "anders": null,
+     "recht": null
+    },
+    {
+     "k": "menschen",
+     "typ": "menschen",
+     "name": "Bauernfamilien im Süden",
+     "wer": "Sie leben von dem, was auf ihren Feldern wächst.",
+     "will": null,
+     "q": [
+      3
+     ],
+     "helfer": [],
+     "sagt": {
+      "text": "Eine Bäuerin sagt, die Dürre habe ihrer Familie fast alles genommen.",
+      "q": [
+       3
+      ]
+     },
+     "anders": null,
+     "recht": null
+    }
+   ],
+   "stationen": [
+    {
+     "jahr": "2021",
+     "satz": "Im Süden herrscht eine schwere Hungerkrise. Sie wird dort Kere genannt.",
+     "warum": null,
+     "q": [
+      1
+     ],
+     "lage": [],
+     "nr": "0",
+     "text": "Der Süden Madagaskars leidet seit Jahren unter Dürren [3]. 2021 herrscht dort eine schwere Hungerkrise. Die Menschen nennen sie Kere [1]."
+    },
+    {
+     "jahr": "Anfang 2026",
+     "satz": "Der Regen bleibt aus. Die Ernte fällt fast ganz aus.",
+     "warum": null,
+     "q": [
+      1,
+      2
+     ],
+     "lage": [],
+     "nr": "1",
+     "text": "Fünf Jahre später bleibt der Regen wieder aus. Die Ernte fällt fast ganz aus, die Vorräte sind früh verbraucht [1]."
+    },
+    {
+     "jahr": "Herbst 2026",
+     "satz": "Hilfsorganisationen zahlen Familien im Voraus Geld aus. Das erreicht nur einen kleinen Teil.",
+     "warum": null,
+     "q": [
+      2,
+      1
+     ],
+     "lage": [
+      [
+       "helfer",
+       "hilfe",
+       "menschen"
+      ]
+     ],
+     "nr": "2",
+     "text": "Im Herbst zahlen Hilfsorganisationen Familien im Voraus Geld aus. Im September deckt das Geld des Welternährungsprogramms nur 6 Prozent des Bedarfs [2]. Mehr als 2,5 Millionen Menschen haben zu wenig zu essen [1]."
+    }
+   ]
+  },
+  "entstehung": "Der Süden Madagaskars leidet seit Jahren unter Dürren und schlechten Ernten [3]. 2021 gab es dort eine schwere Hungerkrise [1]. In der Anbauzeit 2025 und 2026 blieb die Ernte fast ganz aus, die Vorräte waren früh verbraucht [1]. Viele Familien haben hohe Schulden und kaum noch Besitz. Lebensmittel waren im September 2026 um 10,3 Prozent teurer als ein Jahr zuvor. Auch Arbeit auf den Feldern gibt es weniger. Im Osten der Insel richtete außerdem der Zyklon Gezani Schäden an [2].",
+  "stand": "Im Süden sind nach Angaben von Aktion gegen den Hunger mehr als 2,5 Millionen Menschen in akuter Ernährungsnot [1]. Das Frühwarnsystem FEWS NET rechnet für Februar 2027 mit 2,0 bis 2,49 Millionen Menschen, die Hilfe brauchen. Das Welternährungsprogramm wollte bis März rund 89.500 Haushalte unterstützen. Das vorhandene Geld hätte im September für etwa 5.370 gereicht. In zwei Gebieten bekamen Familien umgerechnet rund 33 Dollar im Monat [2].",
+  "ausblick": "Der Wetterdienst Madagaskars erwartet bis Februar 2027 einen starken bis sehr starken El Niño [3]. FEWS NET rechnet nach der Ernte im Frühjahr mit etwas Entspannung und ab Mai mit einer neuen Verschlechterung. Am schwersten könnten die Folgen Anfang 2028 werden [2]. Die UN führen Madagaskar unter den Ländern, in denen Hunger zunehmen kann [4].",
+  "umstritten": "Die Zahlen beziehen sich auf verschiedene Gebiete. CARE nennt 3,72 Millionen Menschen in allen untersuchten Teilen der Insel, Aktion gegen den Hunger gut 2,5 Millionen im Süden [3][1]. Auch die Schwere wird verschieden bewertet: Aktion gegen den Hunger erwartet Notfallstufe 4 in sechs Distrikten, FEWS NET für den größten Teil des Südens Stufe 3 von fünf [1][2].",
+  "blickwinkel": [
+   {
+    "wer": "Razafinandrasana Marie Neutte, Bäuerin und Näherin in Tsivory",
+    "sicht": "Im vergangenen Jahr erntete die Familie 100 Säcke Reis, in diesem Jahr dreieinhalb. Fast alles sei durch die Dürre verloren.",
+    "q": [
+     3
+    ]
+   },
+   {
+    "wer": "Restandy Armand, Vorsteher in Anjamahavelo",
+    "sicht": "Familien sollten jetzt Vorräte anlegen und sparen und nicht warten, bis die Krise voll da ist.",
+    "q": [
+     3
+    ]
+   },
+   {
+    "wer": "Grégoire Brou, Aktion gegen den Hunger",
+    "sicht": "Er erwartet die schwerste Krise seit 2021. Dass es weniger Hilfsgeld gibt, mache ihm Sorgen.",
+    "q": [
+     1
+    ]
+   }
+  ],
+  "groesse": [
+   {
+    "worte": "Mehr Menschen, als in Hamburg leben, brauchen voraussichtlich Hilfe.",
+    "beleg": {
+     "zahl": "2,0 bis 2,49 Millionen Menschen",
+     "bezug": "Vorhersage für Februar 2027",
+     "stand": "2026-10-21",
+     "q": [
+      2
+     ]
+    }
+   },
+   {
+    "worte": "Vom nötigen Geld war im September nur ein kleiner Teil da.",
+    "beleg": {
+     "zahl": "6 Prozent des Bedarfs",
+     "bezug": "Welternährungsprogramm in Madagaskar",
+     "stand": "2026-10-21",
+     "q": [
+      2
+     ]
+    }
+   }
+  ],
+  "klima": {
+   "stand": "offen",
+   "text": "Zur Dürre von 2025 und 2026 fanden wir keine Studie. Zur früheren Dürre von 2019 bis 2021 fand eine Forschungsgruppe keinen deutlichen Einfluss. Eine andere Studie sieht die Erwärmung als Grund dafür, dass die Regenzeit kürzer wird.",
+   "q": [
+    5,
+    6
+   ]
+  },
+  "warum": {
+   "text": "Hunger durch Dürre entsteht langsam. Es gibt keinen einzelnen Tag, an dem etwas passiert, über den Medien berichten könnten. In den Quellen, die wir gefunden haben, warnen vor allem Hilfsorganisationen und Frühwarnsysteme [1][2][3]. Im weltweiten Bericht der UN über Hunger steht Madagaskar nur in einer Liste weiterer Länder, ohne eigene Einzelheiten in der Mitteilung [4].",
+   "gruende": [
+    "dauer",
+    "ueberlagerung"
+   ],
+   "art": "einschätzung"
+  },
+  "stand_datum": "2026-12-23",
+  "deutschland": null,
+  "deutsch_lesen": [],
+  "quellen": [
+   {
+    "n": 1,
+    "titel": "Madagascar: El Niño to worsen the food crisis in the Greater South",
+    "hrsg": "Aktion gegen den Hunger",
+    "datum": "2026-10-15",
+    "url": "https://www.actioncontrelafaim.org/en/news/press/madagascar-el-nino-to-worsen-the-food-crisis-in-the-greater-south/",
+    "typ": "ngo",
+    "kontext": "Mitteilung der Hilfsorganisation aus dem Gebiet."
+   },
+   {
+    "n": 2,
+    "titel": "Prolonged Crisis expected across the Grand South as recovery from 2025/26 lags",
+    "hrsg": "FEWS NET",
+    "datum": "2026-10-21",
+    "url": "https://fews.net/southern-africa/madagascar/food-security-outlook/october-2026",
+    "typ": "forschung",
+    "kontext": "Frühwarnsystem für Hunger, Vorhersage bis Mai 2027."
+   },
+   {
+    "n": 3,
+    "titel": "El Niño could make Madagascar’s hunger crisis worse. Here’s what you need to know.",
+    "hrsg": "CARE",
+    "datum": "2026-11-05",
+    "url": "https://www.care.org/news-and-stories/madagascar-hunger-crisis-el-nino/",
+    "typ": "ngo",
+    "kontext": "Hilfsorganisation mit Stimmen aus Androy und Anosy."
+   },
+   {
+    "n": 4,
+    "titel": "El Niño Adds New Hunger Hotspots as Conflict Continues to Drive Risk of Famine, Warn FAO and WFP",
+    "hrsg": "Welternährungsprogramm",
+    "datum": "2026-11-27",
+    "url": "https://www.wfp.org/news/el-nino-adds-new-hunger-hotspots-conflict-continues-drive-risk-famine-warn-fao-and-wfp",
+    "typ": "un",
+    "kontext": "Bericht zweier UN-Organisationen über Hunger weltweit."
+   },
+   {
+    "n": 5,
+    "titel": "Factors other than climate change are the main drivers of recent food insecurity in Southern Madagascar",
+    "hrsg": "World Weather Attribution",
+    "datum": "2021-12",
+    "url": "https://www.worldweatherattribution.org/factors-other-than-climate-change-are-the-main-drivers-of-recent-food-insecurity-in-southern-madagascar/",
+    "typ": "forschung",
+    "kontext": "Studie zur früheren Dürre von 2019 bis 2021."
+   },
+   {
+    "n": 6,
+    "titel": "Team links climate change and Madagascar drought",
+    "hrsg": "Futurity, Universität von Kalifornien in Irvine",
+    "datum": "2024-04-10",
+    "url": "https://www.futurity.org/madagascar-drought-climate-change-3204382/",
+    "typ": "forschung",
+    "kontext": "Bericht über eine Studie zur Länge der Regenzeit."
+   }
+  ],
+  "narrative": [],
+  "befunde": [],
+  "stimmen": [],
+  "echo": [],
+  "zuletzt": [
+   {
+    "d": "2026-11-27",
+    "ort": [
+     "Ambovombe",
+     1186,
+     683.4
+    ],
+    "q": [
+     {
+      "h": "Welternährungsprogramm",
+      "d": "2026-11-27",
+      "k": "Bericht zweier UN-Organisationen über Hunger weltweit.",
+      "u": "https://www.wfp.org/news/el-nino-adds-new-hunger-hotspots-conflict-continues-drive-risk-famine-warn-fao-and-wfp"
+     },
+     {
+      "h": "CARE",
+      "d": "2026-11-05",
+      "k": "Hilfsorganisation mit Stimmen aus Androy und Anosy.",
+      "u": "https://www.care.org/news-and-stories/madagascar-hunger-crisis-el-nino/"
+     },
+     {
+      "h": "Aktion gegen den Hunger",
+      "d": "2026-10-15",
+      "k": "Mitteilung der Hilfsorganisation aus dem Gebiet.",
+      "u": "https://www.actioncontrelafaim.org/en/news/press/madagascar-el-nino-to-worsen-the-food-crisis-in-the-greater-south/"
+     }
+    ],
+    "satz": "Die UN führen Madagaskar unter den Ländern, in denen der Hunger zunehmen kann.",
+    "mehr": "Der Wetterdienst erwartet bis Februar 2027 einen starken bis sehr starken El Niño. Mehr als 2,5 Millionen Menschen im Süden haben laut Aktion gegen den Hunger schon jetzt zu wenig zu essen.",
+    "offen": "Wie viel Regen fällt und ob genug Geld für Hilfe kommt."
+   }
+  ],
+  "alt": "Süden von Madagaskar",
+  "vl": "Madagaskar",
+  "vo": "Süden"
+ },
+ "karte": {
+  "id": "madagaskar-sueden",
+  "x": 1183.8,
+  "y": 679.4,
+  "name": {
+   "$": "/text/name"
+  },
+  "land": {
+   "$": "/text/land"
+  },
+  "region": {
+   "$": "/text/region"
+  },
+  "art": {
+   "$": "/text/art"
+  },
+  "art2": {
+   "$": "/text/art2"
+  },
+  "kurz": {
+   "$": "/text/kurz"
+  },
+  "stand_datum": {
+   "$": "/text/stand_datum"
+  },
+  "beginn_jahr": {
+   "$": "/text/beginn_jahr"
+  },
+  "bekannt": false,
+  "krise": "natur",
+  "unter": "Dürre und Hunger",
+  "karte": {
+   "wer": "Kein Kampf zweier Seiten;;Betroffen: Bauernfamilien im Süden",
+   "seit": {
+    "$": "/text/eckdaten/beginn/text"
+   },
+   "warum": "Der Süden leidet seit Jahren unter Dürren. In der Anbauzeit 2025 und 2026 fiel die Ernte fast ganz aus. Viele Familien haben keine Vorräte mehr und hohe Schulden.",
+   "tote": "Unsere Quellen nennen keine Zahl.",
+   "folgen": "Mehr als zwei Millionen Menschen haben zu wenig zu essen."
+  },
+  "folgen": [
+   "hunger"
+  ],
+  "neu": "2026-11-27",
+  "sb": 85,
+  "nz": {
+   "d": "2026-11-27",
+   "k": "Hunger kann weiter zunehmen",
+   "o": "Madagaskar"
+  },
+  "alt": {
+   "$": "/text/alt"
+  },
+  "vl": {
+   "$": "/text/vl"
+  },
+  "vo": {
+   "$": "/text/vo"
+  }
+ },
+ "teilen": {
+  "id": "madagaskar-sueden",
+  "name": {
+   "$": "/text/name"
+  },
+  "land": {
+   "$": "/text/land"
+  },
+  "stand": {
+   "$": "/text/stand_datum"
+  },
+  "x": 1183.8,
+  "y": 679.4,
+  "seit": {
+   "$": "/text/eckdaten/beginn/text"
+  },
+  "wer": {
+   "$": "/karte/karte/wer"
+  },
+  "warum": {
+   "$": "/karte/karte/warum"
+  },
+  "worum": {
+   "$": "/text/verlauf/worum"
+  },
+  "q": [
+   "CARE",
+   "Aktion gegen den Hunger",
+   "FEWS NET"
+  ],
+  "st": [
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/0/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/0/satz"
+    },
+    "q": [
+     "Aktion gegen den Hunger"
+    ],
+    "f": null,
+    "p": []
+   },
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/1/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/1/satz"
+    },
+    "q": [
+     "Aktion gegen den Hunger",
+     "FEWS NET"
+    ],
+    "f": null,
+    "p": []
+   },
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/2/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/2/satz"
+    },
+    "q": [
+     "FEWS NET",
+     "Aktion gegen den Hunger"
+    ],
+    "f": null,
+    "p": []
+   }
+  ],
+  "tote": [
+   {
+    "k": "Zivilisten",
+    "t": {
+     "$": "/text/eckdaten/zivil/text"
+    },
+    "h": {
+     "$": "/text/eckdaten/zivil/hinweis"
+    }
+   }
+  ],
+  "totq": [
+   "Aktion gegen den Hunger",
+   "FEWS NET"
+  ],
+  "zeitraum": "",
+  "anm": "",
+  "totst": {
+   "$": "/text/eckdaten/stand"
+  },
+  "narr": [],
+  "n": [
+   [
+    "Ambovombe",
+    1186,
+    683.4
+   ],
+   [
+    "Amboasary",
+    1187.7,
+    682.5
+   ]
+  ],
+  "alt": {
+   "$": "/text/alt"
+  },
+  "vl": {
+   "$": "/text/vl"
+  },
+  "vo": {
+   "$": "/text/vo"
+  }
+ },
+ "suche": {
+  "g": [
+   "Hilfsorganisationen"
+  ],
+  "w": "Afrikas Aktion Anbauzeit Anjamahavelo Armand Bauernfamilien Bedarfs Brou Bäuerin CARE Distrikten Dürren Einzelheiten Entspannung Ernährungsnot Frühwarnsysteme Gezani Grégoire Hungerkrise Keine Kere Madagaskar Madagaskars Mangelernährung Marie Mitteilung Neutte Niño Notfallstufe Näherin Ostküste Razafinandrasana Regenzeit Restandy Schulden Schwere Sorgen Säcke Südens Südliches Tsivory Vielen Voraus Vorhersage Vorsteher Welternährungsprogramms Wetterdienst Wetterphänomen Zyklon"
+ }
+}

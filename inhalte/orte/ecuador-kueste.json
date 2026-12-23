@@ -1,0 +1,597 @@
+{
+ "id": "ecuador-kueste",
+ "text": {
+  "id": "ecuador-kueste",
+  "name": "Ecuador, Fluten an der Küste",
+  "land": "Ecuador",
+  "region": "Lateinamerika und Karibik",
+  "lat": -0.6,
+  "lon": -80.4,
+  "alltag_land": "Ecuador",
+  "art": "natur",
+  "art2": "zuflucht",
+  "kurz": "Starker Regen durch El Niño lässt in Ecuador seit Monaten Flüsse steigen und Hänge rutschen. Im Dezember 2026 begruben Schlammfluten Häuser in San Vicente.",
+  "beginn_jahr": 2026,
+  "dauer_worte": "Seit knapp vier Monaten",
+  "reichweite": "land",
+  "eckdaten": {
+   "beginn": {
+    "text": "2026",
+    "hinweis": "Starker Regen seit August",
+    "q": [
+     6
+    ]
+   },
+   "zivil": {
+    "text": "Mindestens 86",
+    "von": 86,
+    "bis": null,
+    "hinweis": "Angabe der Behörden vom 23. Dezember 2026. Die Zahl steigt noch. 33 Menschen starben in der Provinz Manabí.",
+    "q": [
+     1
+    ]
+   },
+   "rechte": [
+    {
+     "text": "178 Schulen und 142 Gesundheitszentren sind beschädigt.",
+     "q": [
+      1
+     ]
+    },
+    {
+     "text": "In der Siedlung Salinas bei San Vicente gab es laut Bewohnern zunächst keine Notunterkunft und keine Toiletten.",
+     "q": [
+      4
+     ]
+    }
+   ],
+   "anmerkung": "",
+   "quellen": {},
+   "not": 1,
+   "stand": "2026-12-23"
+  },
+  "verlauf": {
+   "wo": "Ecuador liegt am Pazifik im Nordwesten Südamerikas. Am schwersten traf es die Küste.",
+   "worum": "Es regnet seit Monaten viel stärker als sonst. Fluten und Schlamm zerstören Häuser.",
+   "menschen": "Viele haben Angehörige und ihr Zuhause verloren. Familien leben in Notunterkünften.",
+   "bleibt": "Es soll weiter regnen. Der Boden ist nass, und neue Hänge können rutschen.",
+   "gruppen": [
+    {
+     "k": "regierung",
+     "typ": "regierung",
+     "name": "Regierung von Ecuador",
+     "wer": "Sie hat den Notstand für das ganze Land ausgerufen.",
+     "will": "Sie will Menschen retten und Gemeinden Geld geben.",
+     "q": [
+      1,
+      2
+     ],
+     "helfer": [],
+     "sagt": null,
+     "anders": null,
+     "recht": null
+    },
+    {
+     "k": "ausland",
+     "typ": "ausland",
+     "name": "Hilfe aus dem Ausland",
+     "wer": "Unter anderem die Europäische Union, China, Israel und Deutschland.",
+     "will": "Sie schicken Geld und Hilfe.",
+     "q": [
+      2
+     ],
+     "helfer": [],
+     "sagt": null,
+     "anders": null,
+     "recht": null
+    },
+    {
+     "k": "menschen",
+     "typ": "menschen",
+     "name": "Menschen an der Küste",
+     "wer": "Viele wohnen an Flüssen oder unter steilen Hängen.",
+     "will": null,
+     "q": [
+      3,
+      4
+     ],
+     "helfer": [
+      {
+       "wer": "Europäische Union",
+       "womit": "Die EU gab 1,2 Millionen Euro für Essen, sauberes Wasser und Hygiene.",
+       "grund": null,
+       "eigen": null,
+       "q": [
+        3
+       ],
+       "ab": 2026,
+       "kurz": "Europäische Union"
+      },
+      {
+       "wer": "Deutschland",
+       "womit": "Deutschland schickt Hilfe. Einzelheiten nennt der Bericht nicht.",
+       "grund": null,
+       "eigen": null,
+       "q": [
+        2
+       ],
+       "ab": 2026,
+       "kurz": "Deutschland"
+      },
+      {
+       "wer": "China",
+       "womit": "China schickt Hilfe. Einzelheiten nennt der Bericht nicht.",
+       "grund": null,
+       "eigen": null,
+       "q": [
+        2
+       ],
+       "ab": 2026,
+       "kurz": "China"
+      },
+      {
+       "wer": "Israel",
+       "womit": "Israel schickt Hilfe. Einzelheiten nennt der Bericht nicht.",
+       "grund": null,
+       "eigen": null,
+       "q": [
+        2
+       ],
+       "ab": 2026,
+       "kurz": "Israel"
+      }
+     ],
+     "sagt": {
+      "text": "Eine Frau wurde mit dem Hubschrauber gerettet. Sie sagt: Wir haben alles verloren.",
+      "q": [
+       3
+      ]
+     },
+     "anders": null,
+     "recht": null
+    }
+   ],
+   "stationen": [
+    {
+     "jahr": "August 2026",
+     "satz": "Starker Regen setzt ein. Im ganzen Land gilt die höchste Warnstufe.",
+     "warum": null,
+     "q": [
+      6
+     ],
+     "lage": [],
+     "nr": "0",
+     "beginn": {
+      "$": "/text/eckdaten/beginn/hinweis"
+     },
+     "text": "El Niño erwärmt den Pazifik. An Ecuadors Küste fällt dann viel mehr Regen. Seit dem 29. August 2026 gilt im ganzen Land die höchste Warnstufe [6]."
+    },
+    {
+     "jahr": "Anfang Dezember 2026",
+     "satz": "In San Vicente tritt ein Fluss über die Ufer. Schlamm reißt Häuser mit.",
+     "warum": null,
+     "q": [
+      5,
+      4
+     ],
+     "lage": [
+      [
+       "regierung",
+       "hilfe",
+       "menschen"
+      ]
+     ],
+     "nr": "1",
+     "text": "Der Regen hört nicht auf, die Böden sind durchnässt [3]. Am 5. Dezember tritt in San Vicente der Fluss Alcatraz über die Ufer. Schlamm reißt Häuser mit [5][4]."
+    },
+    {
+     "jahr": "Mitte Dezember 2026",
+     "satz": "Der Staat ruft den Notstand aus. Kurz danach trifft eine zweite Flut San Vicente.",
+     "warum": null,
+     "q": [
+      2,
+      3
+     ],
+     "lage": [
+      [
+       "regierung",
+       "hilfe",
+       "menschen"
+      ],
+      [
+       "ausland",
+       "hilfe",
+       "menschen"
+      ]
+     ],
+     "nr": "2",
+     "text": "Am 13. Dezember ruft der Staat den Notstand aus [2]. Kurz danach trifft eine zweite Flut San Vicente [3]. Bis zum 23. Dezember sterben landesweit mindestens 86 Menschen [1]."
+    }
+   ]
+  },
+  "entstehung": "El Niño ist ein Wetterphänomen, bei dem sich der Pazifik vor Südamerika stark erwärmt. An der Küste Ecuadors fällt dann viel mehr Regen. Seit dem 29. August 2026 gilt im ganzen Land Alarmstufe Rot [6]. Laut Infrastrukturminister Roberto Luque hat der wiederkehrende Regen die Böden durchnässt, deshalb rutschen Hänge ab [3]. Am 5. Dezember trat in San Vicente der Fluss Alcatraz über die Ufer [5]. Zwei Wochen später traf eine weitere Flut den Ort, besonders das Viertel Tres Ceibos [2][3].",
+  "stand": "Bis zum 23. Dezember 2026 zählten die Behörden mehr als 310.000 Betroffene, darunter 150.383 Vertriebene. 80.174 Wohnungen sind betroffen, 22 Brücken zerstört. Die meisten Betroffenen leben in der Provinz Los Ríos, die meisten Toten gab es in Manabí [1]. In San Vicente haben mindestens 250 Familien alles verloren und leben in Notunterkünften [2]. Seit dem 13. Dezember gilt für 90 Tage der nationale Notstand [1][2].",
+  "ausblick": "Die Regierung überweist Gemeinden und Provinzen 616,8 Millionen Dollar. Einige hatten geklagt, ihnen fehle das Geld für die Hilfe [1]. Die EU gab 1,2 Millionen Euro für Essen, sauberes Wasser und Hygiene [3]. Bewohner fürchten neue Fluten, weil Kanäle noch voller Schlamm sind [4]. Die Lage ändert sich fast täglich.",
+  "umstritten": "Die Zahlen unterscheiden sich je nach Zeitraum und Zählweise. Primicias spricht von 141.887 betroffenen Familien [3], das ZDF am 21. Dezember von rund 142.000 betroffenen Menschen [2]. Als Beginn der Zählung nennt Gestión den 29. November [1], das ZDF und die Gesundheitsorganisation PAHO nennen den August [2][6]. Bewohner von Salinas berichteten, Maschinen zum Räumen fehlten und Essen gebe es nur mehrere Straßen weiter [4].",
+  "blickwinkel": [
+   {
+    "wer": "Wagner Soledispa, aus dem Viertel Tres Ceibos",
+    "sicht": "Sein Haus wurde verschüttet. Er verlor seine Mutter, zwei Schwestern und zwei Nichten.",
+    "q": [
+     2
+    ]
+   },
+   {
+    "wer": "Marlene Conforme, aus Rancho Rojo",
+    "sicht": "Sie wurde aus der Luft gerettet. Die Familie habe alles verloren.",
+    "q": [
+     3
+    ]
+   },
+   {
+    "wer": "Wilson Medranda, aus San Vicente",
+    "sicht": "Sein Haus steht noch, er musste es trotzdem verlassen. Hilfe solle direkt vor Ort ankommen und nicht an entfernten Schaltern.",
+    "q": [
+     5
+    ]
+   },
+   {
+    "wer": "Roberto Luque, Minister für Infrastruktur",
+    "sicht": "Das Leben der Menschen zu schützen, habe Vorrang.",
+    "q": [
+     3
+    ]
+   }
+  ],
+  "groesse": [
+   {
+    "worte": "So viele Menschen sind betroffen, wie in einer mittleren Großstadt leben.",
+    "beleg": {
+     "zahl": "mehr als 310.000 Betroffene",
+     "bezug": "ganz Ecuador",
+     "stand": "2026-12-23",
+     "q": [
+      1
+     ]
+    }
+   },
+   {
+    "worte": "Fast die Hälfte von ihnen musste ihr Zuhause verlassen.",
+    "beleg": {
+     "zahl": "150.383 Vertriebene",
+     "bezug": "ganz Ecuador",
+     "stand": "2026-12-23",
+     "q": [
+      1
+     ]
+    }
+   }
+  ],
+  "deutschland": {
+   "text": "Das Außenministerium Ecuadors bestätigte Hilfe aus Deutschland. Einzelheiten nennt der Bericht nicht [2]."
+  },
+  "klima": {
+   "stand": "offen",
+   "text": "Bis zum 23. Dezember 2026 fanden wir keine Studie dazu. Als Auslöser gilt das Wetterphänomen El Niño.",
+   "q": [
+    6
+   ]
+  },
+  "warum": {
+   "text": "Über die Schlammflut in San Vicente berichteten auch deutsche Medien [2]. Seltener wird erwähnt, dass der Regen das Land schon seit August trifft und viele Provinzen betroffen sind [6][1]. Einzelne Unwetter wirken so wie getrennte Ereignisse. Ecuador steht sonst vor allem wegen der Gewalt krimineller Banden in den Nachrichten, das zeigt der Ort Ecuador auf dieser Karte.",
+   "gruende": [
+    "anlass",
+    "ueberlagerung"
+   ],
+   "art": "einschätzung"
+  },
+  "deutsch_lesen": [
+   {
+    "medium": "ZDFheute",
+    "titel": "Ecuador: Zahl der Toten nach Überschwemmungen gestiegen",
+    "datum": "2026-12-21",
+    "url": "https://www.zdfheute.de/panorama/ecuador-ueberschwemmungen-tote-unwetter-notfall-100.html"
+   }
+  ],
+  "stand_datum": "2026-12-23",
+  "quellen": [
+   {
+    "n": 1,
+    "titel": "El Niño deja al menos 86 muertos y más de 310,000 afectados por lluvias en Ecuador",
+    "hrsg": "Gestión mit EFE",
+    "datum": "2026-12-23",
+    "url": "https://gestion.pe/mundo/internacional/el-nino-deja-al-menos-86-muertos-y-mas-de-310000-afectados-por-lluvias-en-ecuador-noticia/",
+    "typ": "medien",
+    "kontext": "Peruanische Zeitung mit Zahlen der Behörden Ecuadors."
+   },
+   {
+    "n": 2,
+    "titel": "Ecuador: Zahl der Toten nach Überschwemmungen gestiegen",
+    "hrsg": "ZDFheute",
+    "datum": "2026-12-21",
+    "url": "https://www.zdfheute.de/panorama/ecuador-ueberschwemmungen-tote-unwetter-notfall-100.html",
+    "typ": "medien",
+    "kontext": "Deutscher Bericht über San Vicente."
+   },
+   {
+    "n": 3,
+    "titel": "El Niño golpea a San Vicente: 19 muertos, desaparecidos y casas sepultadas por el lodo",
+    "hrsg": "Primicias",
+    "datum": "2026-12-19",
+    "url": "https://www.primicias.ec/sociedad/fenomeno-elnino-lluvias-inundaciones-manabi-santa-elena-guayas-139860/",
+    "typ": "medien",
+    "kontext": "Ecuadorianisches Medium, laufende Meldungen aus dem Katastrophengebiet."
+   },
+   {
+    "n": 4,
+    "titel": "El lodo acumulado y el mal olor, otro problema que dejan las lluvias en Manabí",
+    "hrsg": "El Comercio",
+    "datum": "2026-12-10",
+    "url": "https://www.elcomercio.com/actualidad/ecuador/lodo-acumulado-mal-olor-otro-problema-que-afecta-manabi/",
+    "typ": "medien",
+    "kontext": "Ecuadorianische Zeitung mit Stimmen aus der Siedlung Salinas."
+   },
+   {
+    "n": 5,
+    "titel": "\"Dios me dio otra oportunidad de vida\": su casa quedó en pie tras la furia del aluvión en San Vicente, Manabí",
+    "hrsg": "Radio Pichincha",
+    "datum": "2026-12-09",
+    "url": "https://www.radiopichincha.com/dios-me-dio-otra-oportunidad-de-vida-su-casa-quedo-en-pie-tras-la-furia-del-aluvion-en-san-vicente-manabi/",
+    "typ": "medien",
+    "kontext": "Bericht über einen Bewohner nach der ersten Flut."
+   },
+   {
+    "n": 6,
+    "titel": "Public Health Situation Analysis: El Niño in the Americas, 2026-2027",
+    "hrsg": "Panamerikanische Gesundheitsorganisation",
+    "datum": "2026-12-08",
+    "url": "https://www.paho.org/sites/default/files/2026/12/phsaelninoregional2026updateeng.pdf",
+    "typ": "un",
+    "kontext": "Lagebericht zu Folgen von El Niño in Amerika."
+   }
+  ],
+  "narrative": [],
+  "befunde": [],
+  "stimmen": [],
+  "echo": [],
+  "zuletzt": [
+   {
+    "d": "2026-12-13",
+    "ort": [
+     "Quito",
+     503,
+     499.6
+    ],
+    "q": [
+     {
+      "h": "ZDFheute",
+      "d": "2026-12-21",
+      "k": "Deutscher Bericht über San Vicente.",
+      "u": "https://www.zdfheute.de/panorama/ecuador-ueberschwemmungen-tote-unwetter-notfall-100.html"
+     },
+     {
+      "h": "Primicias",
+      "d": "2026-12-19",
+      "k": "Ecuadorianisches Medium, laufende Meldungen aus dem Katastrophengebiet.",
+      "u": "https://www.primicias.ec/sociedad/fenomeno-elnino-lluvias-inundaciones-manabi-santa-elena-guayas-139860/"
+     },
+     {
+      "h": "Gestión mit EFE",
+      "d": "2026-12-23",
+      "k": "Peruanische Zeitung mit Zahlen der Behörden Ecuadors.",
+      "u": "https://gestion.pe/mundo/internacional/el-nino-deja-al-menos-86-muertos-y-mas-de-310000-afectados-por-lluvias-en-ecuador-noticia/"
+     }
+    ],
+    "satz": "Ecuador ruft für 90 Tage den nationalen Notstand aus.",
+    "mehr": "Acht Tage zuvor war in San Vicente der Fluss Alcatraz über die Ufer getreten. Kurz nach dem Notstand traf eine weitere Flut den Ort.",
+    "offen": "Einige Gemeinden klagten, ihnen fehle Geld für die Hilfe."
+   },
+   {
+    "d": "2026-12-23",
+    "ort": [
+     "Manabí",
+     492,
+     506.1
+    ],
+    "q": [
+     {
+      "h": "Gestión mit EFE",
+      "d": "2026-12-23",
+      "k": "Peruanische Zeitung mit Zahlen der Behörden Ecuadors.",
+      "u": "https://gestion.pe/mundo/internacional/el-nino-deja-al-menos-86-muertos-y-mas-de-310000-afectados-por-lluvias-en-ecuador-noticia/"
+     }
+    ],
+    "st": 2,
+    "satz": "Die Behörden zählen mindestens 86 Tote und mehr als 310.000 Betroffene.",
+    "mehr": "33 Menschen starben in der Provinz Manabí. 150.383 Menschen sind vertrieben. Gemeinden und Provinzen sollen 616,8 Millionen Dollar bekommen.",
+    "offen": "Die Zahlen steigen noch, und es soll weiter regnen."
+   }
+  ],
+  "alt": "Fluten an Ecuadors Küste",
+  "vl": "Ecuador",
+  "vo": "Fluten an der Küste"
+ },
+ "karte": {
+  "id": "ecuador-kueste",
+  "x": 492.2,
+  "y": 502.7,
+  "name": {
+   "$": "/text/name"
+  },
+  "land": {
+   "$": "/text/land"
+  },
+  "region": {
+   "$": "/text/region"
+  },
+  "art": {
+   "$": "/text/art"
+  },
+  "art2": {
+   "$": "/text/art2"
+  },
+  "kurz": {
+   "$": "/text/kurz"
+  },
+  "stand_datum": {
+   "$": "/text/stand_datum"
+  },
+  "beginn_jahr": {
+   "$": "/text/beginn_jahr"
+  },
+  "bekannt": false,
+  "krise": "natur",
+  "unter": "Flut und Erdrutsch",
+  "karte": {
+   "wer": "Kein Kampf zweier Seiten;;Betroffen: Menschen an der Küste",
+   "seit": {
+    "$": "/text/eckdaten/beginn/text"
+   },
+   "warum": "El Niño erwärmt den Pazifik und bringt seit August 2026 starken Regen. Die Böden sind durchnässt, Flüsse treten über die Ufer und Hänge rutschen ab.",
+   "tote": "Mindestens 86 bis 23. Dezember 2026.",
+   "folgen": "Mehr als 310.000 Betroffene, 150.383 davon vertrieben."
+  },
+  "folgen": [
+   "flucht"
+  ],
+  "neu": "2026-12-23",
+  "sb": 83,
+  "nz": {
+   "d": "2026-12-23",
+   "k": "Mehr als 310.000 Betroffene",
+   "o": "Ecuador, Küste"
+  },
+  "alt": {
+   "$": "/text/alt"
+  },
+  "vl": {
+   "$": "/text/vl"
+  },
+  "vo": {
+   "$": "/text/vo"
+  }
+ },
+ "teilen": {
+  "id": "ecuador-kueste",
+  "name": {
+   "$": "/text/name"
+  },
+  "land": {
+   "$": "/text/land"
+  },
+  "stand": {
+   "$": "/text/stand_datum"
+  },
+  "x": 492.2,
+  "y": 502.7,
+  "seit": {
+   "$": "/text/eckdaten/beginn/text"
+  },
+  "wer": {
+   "$": "/karte/karte/wer"
+  },
+  "warum": {
+   "$": "/karte/karte/warum"
+  },
+  "worum": {
+   "$": "/text/verlauf/worum"
+  },
+  "q": [
+   "Panamerikanische Gesundheitsorganisation",
+   "Primicias",
+   "Radio Pichincha",
+   "ZDFheute"
+  ],
+  "st": [
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/0/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/0/satz"
+    },
+    "q": [
+     "Panamerikanische Gesundheitsorganisation"
+    ],
+    "f": null,
+    "p": []
+   },
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/1/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/1/satz"
+    },
+    "q": [
+     "Radio Pichincha",
+     "El Comercio"
+    ],
+    "f": null,
+    "p": []
+   },
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/2/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/2/satz"
+    },
+    "q": [
+     "ZDFheute",
+     "Primicias"
+    ],
+    "f": null,
+    "p": []
+   }
+  ],
+  "tote": [
+   {
+    "k": "Zivilisten",
+    "t": {
+     "$": "/text/eckdaten/zivil/text"
+    },
+    "h": {
+     "$": "/text/eckdaten/zivil/hinweis"
+    }
+   }
+  ],
+  "totq": [
+   "Gestión mit EFE"
+  ],
+  "zeitraum": "",
+  "anm": "",
+  "totst": {
+   "$": "/text/eckdaten/stand"
+  },
+  "narr": [],
+  "n": [
+   [
+    "Portoviejo",
+    492,
+    506.1
+   ],
+   [
+    "San Vicente",
+    492.2,
+    502.7
+   ]
+  ],
+  "alt": {
+   "$": "/text/alt"
+  },
+  "vl": {
+   "$": "/text/vl"
+  },
+  "vo": {
+   "$": "/text/vo"
+  }
+ },
+ "suche": {
+  "g": [
+   "Regierung von Ecuador",
+   "Hilfe aus dem Ausland"
+  ],
+  "w": "Alarmstufe Alcatraz Brücken Böden Ceibos Conforme Ecuador Ecuadors Einzelheiten Einzelne Ereignisse Flut Flüssen Gestión Gesundheitsorganisation Gesundheitszentren Hubschrauber Hygiene Hänge Hängen Infrastruktur Infrastrukturminister Kanäle Luque Manabí Marlene Maschinen Medranda Nichten Niño Notunterkunft PAHO Primicias Rancho Roberto Rojo Räumen Ríos Salinas Schaltern Schlamm Schlammflut Schlammfluten Schwestern Seltener Siedlung Soledispa Starker Südamerikas Toiletten Tres Ufer Unwetter Vicente Vorrang Wagner Warnstufe Wetterphänomen Wilson Zählweise"
+ }
+}

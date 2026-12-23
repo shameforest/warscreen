@@ -1,0 +1,1549 @@
+{
+ "id": "kamerun-anglophon",
+ "text": {
+  "id": "kamerun-anglophon",
+  "name": "Kamerun, Englischsprachige Regionen",
+  "land": "Kamerun",
+  "region": "Zentralafrika",
+  "lat": 6,
+  "lon": 10,
+  "alltag_land": "Kamerun",
+  "art": "krieg",
+  "art2": "herrschaft",
+  "kurz": "In zwei englischsprachigen Regionen Kameruns kämpfen Separatisten gegen die Armee. Schulen bleiben zu, Entführungen gehören zum Alltag.",
+  "beginn_jahr": 2016,
+  "dauer_worte": "Wer bei Beginn eingeschult wurde, müsste heute in der Oberstufe sein",
+  "reichweite": "region",
+  "verlauf": {
+   "wo": "Kamerun liegt in Afrika am Atlantik, gleich neben Nigeria.",
+   "worum": "In zwei Regionen, in denen man Englisch spricht, wollen Kämpfer einen eigenen Staat.",
+   "menschen": "Montags müssen viele zu Hause bleiben. Schulen sind zu, und Menschen werden entführt.",
+   "bleibt": "Die Regierung setzt auf Soldaten. Viele Kämpfer leben laut Fachleuten von Lösegeld.",
+   "gruppen": [
+    {
+     "k": "familien",
+     "typ": "menschen",
+     "name": "Menschen der Regionen",
+     "wer": "Sie leben im Nordwesten und Südwesten. Manche flohen in die Stadt Douala.",
+     "will": null,
+     "q": [
+      4,
+      9
+     ],
+     "helfer": [
+      {
+       "wer": "Katholische Gemeinde in Douala",
+       "womit": "Essen, Medizin und Hilfe für den Schulbesuch der Kinder.",
+       "grund": "Der Pfarrer sagt: Wer Kindern Bildung gibt, schafft auch Frieden.",
+       "eigen": null,
+       "q": [
+        9
+       ],
+       "kurz": "Kirchengemeinde",
+       "ab": 2016
+      }
+     ],
+     "anders": null
+    },
+    {
+     "k": "regierung",
+     "typ": "regierung",
+     "name": "Regierung und Armee",
+     "wer": "Präsident Paul Biya mit seiner Armee und Polizei.",
+     "will": "Sie sagt, der Krieg sei vorbei, und will Kämpfer zum Aufgeben bewegen.",
+     "q": [
+      1,
+      5
+     ],
+     "helfer": [
+      {
+       "wer": "Israel",
+       "womit": "Laut Berichten Hilfe für Eliteeinheiten, die direkt dem Präsidenten unterstehen.",
+       "grund": null,
+       "eigen": "Kamerun enthielt sich in den Vereinten Nationen bei Abstimmungen zu Gaza. Beide gelten als enge Partner.",
+       "q": [
+        12
+       ],
+       "kurz": null
+      },
+      {
+       "wer": "Russland",
+       "womit": "2022 ein Abkommen über Ausbildung und Austausch von Informationen. Was daraus wurde, ist unklar.",
+       "grund": null,
+       "eigen": null,
+       "q": [
+        12
+       ],
+       "kurz": null
+      },
+      {
+       "wer": "Deutschland",
+       "womit": "Es half 2021 Projekten der Vereinten Nationen für den Frieden.",
+       "grund": "Deutschland sagte: Nur Gespräche können den Streit lösen, nicht Soldaten.",
+       "eigen": null,
+       "q": [
+        11
+       ],
+       "kurz": null
+      }
+     ],
+     "anders": {
+      "text": "Deutschland sagte: Mit Soldaten lässt sich der Streit nicht lösen. Die Regierung setzt aber weiter vor allem auf die Armee.",
+      "q": [
+       1,
+       11
+      ]
+     }
+    },
+    {
+     "k": "kaempfer",
+     "typ": "bewaffnete",
+     "name": "Kämpfer für eigenen Staat",
+     "wer": "Viele Gruppen, die oft Rivalen sind. Ihren Staat nennen sie Ambazonien.",
+     "will": "Sie wollen, dass die zwei Regionen ein eigener Staat werden.",
+     "q": [
+      1,
+      2
+     ],
+     "helfer": [
+      {
+       "wer": "Landsleute im Ausland",
+       "womit": "Geld und Waffen für einige Gruppen. Laut Forschern ist es weniger geworden.",
+       "grund": null,
+       "eigen": null,
+       "q": [
+        1,
+        5
+       ],
+       "kurz": "Landsleute im Exil",
+       "ab": 2017
+      }
+     ],
+     "anders": {
+      "text": "Anführer im Ausland streiten untereinander. Viele Menschen vor Ort sind enttäuscht, weil Kämpfer Schulen schließen und Lösegeld verlangen.",
+      "q": [
+       1
+      ]
+     }
+    }
+   ],
+   "stationen": [
+    {
+     "jahr": "1916",
+     "satz": "Großbritannien und Frankreich teilen Kamerun unter sich auf.",
+     "warum": "Vorher war das Land eine deutsche Kolonie.",
+     "q": [
+      4
+     ],
+     "lage": [],
+     "nr": "0",
+     "text": "Kamerun ist bis 1916 deutsche Kolonie. Dann teilen Großbritannien und Frankreich das Land unter sich auf, deshalb entstehen ein englischsprachiger und ein französischsprachiger Teil [4]."
+    },
+    {
+     "jahr": "1961–1972",
+     "satz": "Ein englischsprachiger Teil schließt sich dem französischen an. Später fühlen sich viele dort weniger geschützt.",
+     "warum": "Aus dem Bund von zwei Partnern wird ein einheitlicher Staat.",
+     "q": [
+      1
+     ],
+     "lage": [],
+     "nr": "1",
+     "text": "1961 schließt sich ein englischsprachiger Teil dem französischsprachigen an, als Partner in einem Bundesstaat. 1972 wird daraus ein Einheitsstaat, und viele Englischsprachige sehen ihren Schutz schwinden [1]."
+    },
+    {
+     "jahr": "2016",
+     "satz": "Anwälte und Lehrkräfte streiken friedlich. Die Regierung geht mit Gewalt dagegen vor.",
+     "warum": "Der Staat hatte Richter und Lehrer geschickt, die Französisch sprechen.",
+     "q": [
+      1,
+      4
+     ],
+     "lage": [
+      [
+       "regierung",
+       "gewalt",
+       "familien"
+      ]
+     ],
+     "nr": "2",
+     "beginn": {
+      "$": "/text/eckdaten/beginn/hinweis"
+     },
+     "text": "2016 streiken Anwälte und Lehrkräfte, weil der Staat französischsprachige Richter und Lehrer in ihre Regionen schickt. Die Regierung geht mit Gewalt gegen die friedlichen Proteste vor [1][4]."
+    },
+    {
+     "jahr": "2017",
+     "satz": "Kämpfer rufen einen eigenen Staat aus. Kein Land erkennt ihn an.",
+     "warum": "Vorher ging die Regierung mit Gewalt gegen friedliche Proteste vor.",
+     "q": [
+      1
+     ],
+     "lage": [
+      [
+       "kaempfer",
+       "kampf",
+       "regierung"
+      ]
+     ],
+     "nr": "3",
+     "text": "Ein Jahr später rufen Separatisten einen eigenen Staat aus, den sie Ambazonien nennen. Kein Land erkennt ihn an. Seither kämpfen Bewaffnete gegen Armee und Polizei [1]."
+    },
+    {
+     "jahr": "2018",
+     "satz": "In keinem Jahr seit 2016 sind hier mehr Tote durch Gewalt belegt: rund 830.",
+     "warum": null,
+     "q": [
+      "U"
+     ],
+     "lage": [],
+     "nr": "nu",
+     "text": "Schon 2018 ist das Jahr mit den meisten belegten Toten seit 2016: rund 830."
+    },
+    {
+     "jahr": "2026",
+     "satz": "Kämpfer verbieten den Menschen, aus dem Haus zu gehen. Beobachter werfen beiden Seiten Tötungen vor.",
+     "warum": "Die Schweiz und Kanada wollten vermitteln. Das ist gescheitert.",
+     "q": [
+      1,
+      2,
+      8
+     ],
+     "lage": [
+      [
+       "kaempfer",
+       "kampf",
+       "regierung"
+      ],
+      [
+       "kaempfer",
+       "druck",
+       "familien"
+      ]
+     ],
+     "nr": "4",
+     "text": "Vermittlungsversuche der Schweiz und Kanadas scheitern. Kämpfer verbieten den Menschen, aus dem Haus zu gehen. Beobachter werfen beiden Seiten Tötungen vor [1][2][8]."
+    },
+    {
+     "jahr": "14. Dezember 2026",
+     "satz": "Bewaffnete entführen laut einem Nachrichtenportal Studierende bei Bamenda und verlangen Lösegeld.",
+     "warum": null,
+     "q": [
+      3
+     ],
+     "lage": [
+      [
+       "kaempfer",
+       "gewalt",
+       "familien"
+      ]
+     ],
+     "nr": "n0",
+     "text": "Im Dezember 2026 entführen Bewaffnete laut einem Nachrichtenportal Studierende bei Bamenda und verlangen Lösegeld [3]."
+    }
+   ]
+  },
+  "entstehung": "Kamerun war bis 1916 deutsche Kolonie. Danach verwalteten Großbritannien und Frankreich je einen Teil [4]. 1961 schloss sich der Süden des britischen Gebiets dem französischsprachigen Kamerun an, als Partner in einem Bundesstaat. 1972 wurde daraus ein Einheitsstaat, und viele Englischsprachige sahen ihren Schutz schwinden [1]. 2016 streikten Anwälte und Lehrkräfte, weil der Staat französischsprachige Richter und Lehrer in ihre Regionen schickte [4]. Die Regierung von Präsident Paul Biya ging mit Gewalt gegen die friedlichen Proteste vor. Im Oktober 2017 riefen Separatisten einen eigenen Staat aus, den sie Ambazonien nennen. Kein Land erkennt ihn an [1]. Seither kämpfen Bewaffnete gegen Armee und Polizei. Sie sind heute in viele rivalisierende Gruppen zerfallen [2].",
+  "stand": "Am 14. Dezember 2026 entführten Bewaffnete laut dem Portal 237online Studierende in Bambili nahe der Universität Bamenda und verlangten Lösegeld. Amtlich bestätigt war das zunächst nicht [3]. Laut der belgischen Asylbehörde leben viele bewaffnete Gruppen inzwischen von Lösegeld und erzwungenen Abgaben, auch Tötungen werden ihnen vorgeworfen. Der Armee werfen Beobachter Angriffe auf Dörfer, Folter und Tötungen ohne Urteil vor. Bestraft wird auf beiden Seiten kaum jemand [2]. Separatisten verhängen Ausgangssperren, vor allem montags und zum Schulbeginn [8]. Die Regierung warb im Herbst um Kämpfer, die aufgeben wollen; Aussteiger berichten von Angst und zu wenig Hilfe [5]. In Oslo steht seit November der Separatistenführer Cho Lucas Ayaba vor Gericht. Ihm werden Terror und Beihilfe zu Kriegsverbrechen vorgeworfen, er bestreitet das [7].",
+  "stand_datum": "2026-12-18",
+  "ausblick": "Am 7. Februar 2027 wählt Kamerun Parlament und Gemeinderäte. Bei früheren Wahlen verboten Separatisten das Wählen und bedrohten Kandidaten; die Partei SDF meldet auch jetzt eine Entführung [6]. Vermittlungen der Schweiz und Kanadas sind gescheitert. Forscher erwarten Frieden nur, wenn die Regierung wieder verhandelt und den Regionen mehr Selbstbestimmung gibt. Von den Separatisten verlangen sie, Zivilisten nicht mehr anzugreifen [1]. Besserung würde man an offenen Schulen am Montag erkennen, Verschlechterung an neuen Ausgangssperren zur Wahl.",
+  "umstritten": "Wie viele Menschen starben, ist unklar: Forschungsgruppen, Menschenrechtler und Separatisten nennen sehr verschiedene Zahlen. Auch bei den Schulkindern reichen die Angaben von einer halben Million bis deutlich darüber. Wer eine Entführung verübt hat, bleibt oft offen.",
+  "blickwinkel": [
+   {
+    "wer": "Vertriebene in der Hafenstadt Douala",
+    "sicht": "James aus dem Nordwesten und Stéphanie aus dem Südwesten berichten von getöteten Angehörigen und von Gewalt gegen Frauen. Nach der Flucht fehlen Essen, Wasser und Strom, und in der Schule werden die Kinder schlecht betreut. Hilfe komme kaum an.",
+    "q": [
+     9
+    ]
+   },
+   {
+    "wer": "Ehemaliger Separatistenkämpfer",
+    "sicht": "Peter Mosongo schloss sich an, um seine Familie zu schützen. Er ging, als er sah, wie Mitkämpfer Zivilisten töteten. Das Aussteigerprogramm des Staates mied er, weil er fürchtete, ins Gefängnis zu kommen.",
+    "q": [
+     5
+    ]
+   },
+   {
+    "wer": "Regierung von Kamerun",
+    "sicht": "Sie hat den Krieg mehrfach für beendet erklärt. Sie setzt auf das Militär und auf örtliche Gespräche, in denen angesehene Leute vor Ort Kämpfer zum Aufgeben bewegen sollen. Von der Vermittlung aus dem Ausland rückte sie ab.",
+    "q": [
+     5
+    ]
+   },
+   {
+    "wer": "Angeklagter Separatistenführer Ayaba",
+    "sicht": "Er spricht von einem berechtigten Freiheitskampf und lehnt das Wort Terror ab. Befohlen habe er nichts. Die Anklage in Norwegen sieht das anders.",
+    "q": [
+     7
+    ]
+   }
+  ],
+  "groesse": [
+   {
+    "worte": "Etwa jeder elfte Mensch aus den beiden Regionen musste sein Zuhause verlassen und lebt als Vertriebener im eigenen Land.",
+    "beleg": {
+     "zahl": "mehr als 490.000 Binnenvertriebene",
+     "bezug": "gemessen an rund 5,5 Mio. Einwohnern der beiden Regionen (Stand 2024); 490.000 / 5,5 Mio. = 9 Prozent",
+     "stand": "2026-12-18",
+     "q": [
+      2,
+      4
+     ]
+    }
+   },
+   {
+    "worte": "Zwei von fünf Schulen waren zuletzt außer Betrieb.",
+    "beleg": {
+     "zahl": "etwa 41 Prozent",
+     "bezug": "Anteil nicht arbeitender Schulen in Nordwest und Südwest, UN-Angabe für 2024",
+     "stand": "2024-12-31",
+     "q": [
+      8
+     ]
+    }
+   },
+   {
+    "worte": "Etwa anderthalbmal so viele Kinder, wie Bonn Einwohner hat, gehen nicht regelmäßig zur Schule.",
+    "beleg": {
+     "zahl": "über 500.000 Kinder",
+     "bezug": "Kinder ohne regelmäßigen Unterricht in den beiden Regionen; Bonn hat rund 0,33 Mio. Einwohner; 0,5 / 0,33 = 1,5",
+     "stand": "2026-12-18",
+     "q": [
+      2
+     ]
+    }
+   }
+  ],
+  "warum": {
+   "text": "Die Hilfsorganisation NRC zählt Kamerun zu den am stärksten vernachlässigten Fluchtkrisen und nennt die Reichweite der Berichte verschwindend gering [10]. Sie wertete vier Sprachen aus, Deutsch war nicht dabei. Für Deutschland kommt aus unserer Sicht hinzu: Der übliche Name „anglophone Krise“ klingt nach Streit um Sprache, nicht nach Krieg. Es gibt keine klare Front, sondern viele kleine Angriffe, von denen keiner für sich Schlagzeilen macht. taz und Vatican News berichteten 2026, doch der Anlass lag jeweils woanders: gekürztes Geld aus den USA und eine Papstreise.",
+   "gruende": [
+    "dauer",
+    "benennung",
+    "anlass"
+   ],
+   "art": "einschätzung"
+  },
+  "deutschland": {
+   "text": "Deutschland war hier Kolonialmacht [4]. 2021 fragte die FDP im Bundestag, ob daraus besondere Verantwortung folgt. Die Bundesregierung antwortete, der Anstoß zum Frieden müsse aus Kamerun kommen. Sie unterstützte damals die Vermittlung der Schweiz [11]."
+  },
+  "deutsch_lesen": [
+   {
+    "medium": "Vatican News",
+    "titel": "Kamerun: Die vergessene Krise",
+    "datum": "2026-10-29",
+    "url": "https://www.vaticannews.va/de/welt/news/2026-10/kamerun-fluechtlinge-krise-krieg-papst-reise-afrika-solidaritaet.html"
+   },
+   {
+    "medium": "taz",
+    "titel": "US-Entwicklungshilfe in Kamerun: Das Blut, über das niemand spricht",
+    "datum": "2026-09-22",
+    "url": "https://taz.de/US-Entwicklungshilfe-in-Kamerun/!6197751/"
+   }
+  ],
+  "echo": {
+   "bundestag": {
+    "n": 2,
+    "titel": "„Kamerun“"
+   },
+   "wiki": {
+    "n": 173,
+    "titel": "Anglophone Krise in Kamerun"
+   }
+  },
+  "quellen": [
+   {
+    "n": 1,
+    "titel": "Ambazonia's independence dreams may be fading but Cameroon's anglophone conflict is far from over",
+    "hrsg": "The Conversation",
+    "datum": "2026-12-21",
+    "url": "https://theconversation.com/ambazonias-independence-dreams-may-be-fading-but-cameroons-anglophone-conflict-is-far-from-over-297708",
+    "typ": "forschung",
+    "kontext": "Drei Forschende britischer Universitäten fassen eigene Studien für ein breites Publikum zusammen"
+   },
+   {
+    "n": 2,
+    "titel": "COI Focus Kamerun: Régions anglophones, situation sécuritaire",
+    "hrsg": "CGRS, belgische Asylbehörde",
+    "datum": "2026-12-18",
+    "url": "https://www.cgrs.be/en/country-information/regions-anglophones-situation-securitaire-2",
+    "typ": "staat",
+    "kontext": "Lagebericht für Asylentscheidungen, wertet viele andere Quellen aus"
+   },
+   {
+    "n": 3,
+    "titel": "Étudiants kidnappés à Bambili : 26 millions FCFA de rançon réclamés",
+    "hrsg": "237online",
+    "datum": "2026-12-16",
+    "url": "https://www.237online.com/etudiants-kidnappes-bambili-bamenda/",
+    "typ": "medien",
+    "kontext": "Kamerunisches Portal; stützt sich auf ungenannte Quellen vor Ort, ohne amtliche Bestätigung"
+   },
+   {
+    "n": 4,
+    "titel": "Kamerun, Dossier Kriege und Konflikte",
+    "hrsg": "Bundeszentrale für politische Bildung",
+    "datum": "2024-07-04",
+    "url": "https://www.bpb.de/themen/kriege-konflikte/dossier-kriege-konflikte/327306/kamerun/",
+    "typ": "forschung",
+    "kontext": "Überblick der Autorin Miriam Glund für eine Bundesbehörde, Stand 2024"
+   },
+   {
+    "n": 5,
+    "titel": "Cameroon's ex-rebels caught between hiding and broken promises",
+    "hrsg": "Al Jazeera",
+    "datum": "2026-11-23",
+    "url": "https://www.aljazeera.com/news/2026/11/23/cameroons-ex-rebels-caught-between-hiding-and-broken-promises",
+    "typ": "medien",
+    "kontext": "Gespräche mit vier früheren Kämpfern; der Sender wird vom Staat Katar finanziert"
+   },
+   {
+    "n": 6,
+    "titel": "Ambazonia separatists, CPDM and Cameroon's 2027 elections",
+    "hrsg": "MMI News (Mimi Mefo Info)",
+    "datum": "2026-12-02",
+    "url": "https://mimimefoinfos.com/ambazonia-separatists-cpdm-cameroon-2027-elections/",
+    "typ": "medien",
+    "kontext": "Exilmedium der Journalistin Mimi Mefo, kritisch gegenüber Regierung und Separatisten"
+   },
+   {
+    "n": 7,
+    "titel": "Tiltalt for terror og krigsforbrytelser: Jeg har aldri bestilt noe",
+    "hrsg": "NRK",
+    "datum": "2026-11-24",
+    "url": "https://www.nrk.no/artikkel/tiltalt-for-terror-og-krigsforbrytelser-jeg-har-aldri-bestilt-noe-1533775",
+    "typ": "medien",
+    "kontext": "Norwegischer öffentlicher Rundfunk zum Prozessbeginn, mit Aussagen des Angeklagten"
+   },
+   {
+    "n": 8,
+    "titel": "Education under Attack 2026: Cameroon",
+    "hrsg": "Global Coalition to Protect Education from Attack",
+    "datum": "2026",
+    "url": "https://protectingeducation.org/wp-content/uploads/eua_2026_cameroon.pdf",
+    "typ": "ngo",
+    "kontext": "Bündnis von Hilfs- und Menschenrechtsorganisationen, sammelt Fälle aus UN- und Medienberichten"
+   },
+   {
+    "n": 9,
+    "titel": "Kamerun: Die vergessene Krise",
+    "hrsg": "Vatican News",
+    "datum": "2026-10-29",
+    "url": "https://www.vaticannews.va/de/welt/news/2026-10/kamerun-fluechtlinge-krise-krieg-papst-reise-afrika-solidaritaet.html",
+    "typ": "betroffene",
+    "kontext": "Medium des Vatikans; Vertriebene und ein Priester aus Douala kommen zu Wort"
+   },
+   {
+    "n": 10,
+    "titel": "The world's most neglected displacement crises in 2025",
+    "hrsg": "Norwegian Refugee Council",
+    "datum": "2026-06-04",
+    "url": "https://www.nrc.no/globalassets/pdf/reports/neglected-2025/the-worlds-most-neglected-displacement-crises.pdf",
+    "typ": "ngo",
+    "kontext": "Hilfsorganisation mit Einsatz in Kamerun; misst Medien, Geld und politischen Willen"
+   },
+   {
+    "n": 11,
+    "titel": "Antwort auf die Kleine Anfrage der FDP zu Kamerun, Drucksache 19/28414",
+    "hrsg": "Deutscher Bundestag / Bundesregierung",
+    "datum": "2021-04-13",
+    "url": "https://dserver.bundestag.de/btd/19/284/1928414.pdf",
+    "typ": "staat",
+    "kontext": "Amtliche Antwort der damaligen Bundesregierung, gibt deren Sicht von 2021 wieder"
+   },
+   {
+    "n": 12,
+    "titel": "Cameroon: Overview and U.S. Relations (IF12967)",
+    "hrsg": "Forschungsdienst des amerikanischen Parlaments",
+    "datum": "2025-04-15",
+    "url": "https://www.everycrsreport.com/files/2025-04-15_IF12967_22cdc4c34a0a198a31d60c25a2fe5dd72a3b0fed.html",
+    "typ": "staat",
+    "kontext": "Kurzer Überblick für Abgeordnete in Washington. Er blickt auf das Land vor allem aus amerikanischer Sicht."
+   }
+  ],
+  "opfer": null,
+  "narrative": [
+   {
+    "k": "kaempfer",
+    "konflikt": {
+     "text": "Anführer Ayaba sagt vor Gericht, der Kampf für Freiheit sei gerecht und kein Terror.",
+     "q": [
+      7
+     ]
+    },
+    "ziele": {
+     "text": "Die Kämpfer wollen einen eigenen Staat.",
+     "q": [
+      7
+     ]
+    },
+    "gegner": {
+     "text": "Er sagt, sein Volk werde seit Jahrzehnten unterdrückt.",
+     "q": [
+      7
+     ]
+    },
+    "unterstuetzer": []
+   },
+   {
+    "k": "regierung",
+    "konflikt": {
+     "text": "Die Regierung sagt, der Krieg sei vorbei.",
+     "q": [
+      5
+     ]
+    },
+    "ziele": {
+     "text": "Sie setzt auf Soldaten und Gespräche vor Ort, nicht auf Vermittler aus dem Ausland.",
+     "q": [
+      5
+     ]
+    },
+    "gegner": null,
+    "unterstuetzer": [
+     {
+      "wer": "Deutschland",
+      "konflikt": null,
+      "ziele": {
+       "text": "Deutschland sagte, nur Gespräche könnten den Streit lösen, nicht Soldaten.",
+       "q": [
+        11
+       ]
+      },
+      "gegner": null
+     }
+    ]
+   }
+  ],
+  "befunde": [
+   {
+    "zu": "Menschen der Regionen",
+    "text": "Auch Belgiens Asylbehörde beschreibt Tötungen durch Soldaten und durch Kämpfer. Kämpfer entführen Menschen für Lösegeld.",
+    "q": [
+     2
+    ]
+   },
+   {
+    "zu": "Regierung und Armee",
+    "text": "Kämpfe, Entführungen und Tötungen gehen weiter. Auch Soldaten werden Folter und Tötungen vorgeworfen.",
+    "q": [
+     2,
+     3,
+     5
+    ]
+   },
+   {
+    "zu": "Kämpfer für eigenen Staat",
+    "text": "Die Proteste von 2016 wurden mit Gewalt beendet. Kämpfer töten und entführen auch Zivilisten.",
+    "q": [
+     1,
+     2,
+     7
+    ]
+   }
+  ],
+  "stimmen": [
+   {
+    "wer": "Menschen der Regionen",
+    "text": "Geflohene in Douala erzählen von Morden, Gewalt und Hunger. Kaum jemand helfe ihnen.",
+    "q": [
+     9
+    ]
+   }
+  ],
+  "eckdaten": {
+   "beginn": {
+    "text": "2016",
+    "hinweis": "Proteste, dann bewaffneter Kampf",
+    "q": [
+     1,
+     4
+    ]
+   },
+   "rechte": [
+    {
+     "text": "Soldaten werden Folter und Tötungen vorgeworfen. Kämpfer entführen Menschen für Lösegeld und schließen Schulen.",
+     "q": [
+      1,
+      2
+     ]
+    }
+   ],
+   "zivil": {
+    "text": "rund 1.400",
+    "von": 1360,
+    "bis": null,
+    "hinweis": "",
+    "q": [
+     "U"
+    ]
+   },
+   "soldaten": {
+    "text": "rund 2.200",
+    "von": 2223,
+    "bis": null,
+    "hinweis": "",
+    "q": [
+     "U"
+    ]
+   },
+   "unklar": {
+    "text": "rund 490",
+    "von": 488,
+    "bis": null,
+    "hinweis": "",
+    "q": [
+     "U"
+    ]
+   },
+   "gezaehlt": {
+    "ab": "Oktober 2016",
+    "bis": "November 2026",
+    "gebiet": "Regionen Nordwest und Südwest",
+    "gesamt": [
+     3892,
+     4996
+    ]
+   },
+   "anmerkung": "",
+   "quellen": {
+    "U": {
+     "hrsg": "UCDP, Universität Uppsala",
+     "titel": "Georeferenced Event Dataset 26.1 und Monatsdaten bis November 2026 (CC BY 4.0), eigene Auswertung",
+     "datum": "2026-11",
+     "url": "https://ucdp.uu.se/downloads/",
+     "kontext": "Forschungsprogramm in Schweden, das seit Jahrzehnten Kriegstote zählt."
+    }
+   },
+   "stand": "2026-12-23"
+  },
+  "zuletzt": [
+   {
+    "d": "2026-12-14",
+    "ort": [
+     "Bambili",
+     995.8,
+     453.4
+    ],
+    "q": [
+     {
+      "h": "237online",
+      "d": "2026-12-16",
+      "k": "Kamerunisches Portal; stützt sich auf ungenannte Quellen vor Ort, ohne amtliche Bestätigung",
+      "u": "https://www.237online.com/etudiants-kidnappes-bambili-bamenda/"
+     }
+    ],
+    "st": 6,
+    "satz": "Bewaffnete entführen laut einem Nachrichtenportal 13 Studierende bei Bamenda und verlangen Lösegeld.",
+    "mehr": "Es soll um umgerechnet rund 40.000 Euro gehen.",
+    "offen": "Wer es war. Das Portal vermutet Separatisten, bestätigt ist das nicht. Behörden und Universität hatten sich nicht geäußert."
+   }
+  ],
+  "alt": "Anglophone Regionen",
+  "vl": "Kamerun",
+  "vo": "Englischsprachige Regionen"
+ },
+ "karte": {
+  "id": "kamerun-anglophon",
+  "name": {
+   "$": "/text/name"
+  },
+  "land": {
+   "$": "/text/land"
+  },
+  "region": {
+   "$": "/text/region"
+  },
+  "art": {
+   "$": "/text/art"
+  },
+  "art2": {
+   "$": "/text/art2"
+  },
+  "kurz": {
+   "$": "/text/kurz"
+  },
+  "stand_datum": {
+   "$": "/text/stand_datum"
+  },
+  "beginn_jahr": {
+   "$": "/text/beginn_jahr"
+  },
+  "x": 994.5,
+  "y": 453.4,
+  "bekannt": false,
+  "krise": "krieg",
+  "karte": {
+   "wer": "Kameruns Armee VS Separatisten",
+   "seit": {
+    "$": "/text/eckdaten/beginn/text"
+   },
+   "warum": "Die englischsprachigen Regionen verloren 1972 ihre Sonderrechte. 2016 schlug der Staat friedliche Proteste gegen französischsprachige Richter und Lehrer nieder. 2017 riefen Separatisten einen eigenen Staat aus.",
+   "tote": "Belegt: rund 1.400 Zivilisten, rund 2.200 Kämpfer.",
+   "folgen": "Zwei von fünf Schulen waren 2024 zu. Mehr als 490.000 Vertriebene."
+  },
+  "folgen": [],
+  "neu": "2026-12-21",
+  "sb": 23,
+  "nz": {
+   "d": "2026-12-14",
+   "k": "Studierende entführt",
+   "o": "Kamerun, Westen"
+  },
+  "alt": {
+   "$": "/text/alt"
+  },
+  "vl": {
+   "$": "/text/vl"
+  },
+  "vo": {
+   "$": "/text/vo"
+  }
+ },
+ "teilen": {
+  "id": "kamerun-anglophon",
+  "name": {
+   "$": "/text/name"
+  },
+  "land": {
+   "$": "/text/land"
+  },
+  "stand": {
+   "$": "/text/stand_datum"
+  },
+  "x": 994.5,
+  "y": 453.4,
+  "seit": {
+   "$": "/text/eckdaten/beginn/text"
+  },
+  "wer": {
+   "$": "/karte/karte/wer"
+  },
+  "warum": {
+   "$": "/karte/karte/warum"
+  },
+  "worum": {
+   "$": "/text/verlauf/worum"
+  },
+  "q": [
+   "Bundeszentrale für politische Bildung",
+   "The Conversation",
+   "CGRS"
+  ],
+  "st": [
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/0/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/0/satz"
+    },
+    "q": [
+     "Bundeszentrale für politische Bildung"
+    ],
+    "f": {
+     "d": "kamerun-anglophon/0/0",
+     "cap": "Mora in Kamerun, Februar 1916: Deutsche Truppen ergeben sich den Briten.",
+     "von": "unbekannt",
+     "liz": "gemeinfrei",
+     "a": 0
+    },
+    "p": []
+   },
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/1/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/1/satz"
+    },
+    "q": [
+     "The Conversation"
+    ],
+    "f": {
+     "d": "kamerun-anglophon/1/0",
+     "cap": "Washington, 13. März 1962: Kameruns Präsident Ahidjo bei John F. Kennedy.",
+     "von": "Abbie Rowe. White House Photographs. John F. Kennedy Presidential Libr",
+     "liz": "gemeinfrei",
+     "a": 0
+    },
+    "p": []
+   },
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/2/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/2/satz"
+    },
+    "q": [
+     "The Conversation",
+     "Bundeszentrale für politische Bildung"
+    ],
+    "f": {
+     "d": "kamerun-anglophon/2/0",
+     "cap": "Bamenda, 7. September 2018: Frauen fordern ein Ende der Gewalt.",
+     "von": "Moki Edwin Kindzeka (VOA)",
+     "liz": "gemeinfrei",
+     "a": 0
+    },
+    "p": [
+     [
+      995.4,
+      453.6
+     ]
+    ]
+   },
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/3/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/3/satz"
+    },
+    "q": [
+     "The Conversation"
+    ],
+    "f": null,
+    "p": [
+     [
+      988.4,
+      455.7
+     ],
+     [
+      989.1,
+      452.9
+     ],
+     [
+      989.1,
+      453.6
+     ],
+     [
+      989.1,
+      455
+     ],
+     [
+      989.1,
+      456.4
+     ],
+     [
+      989.8,
+      453.6
+     ],
+     [
+      990.5,
+      455
+     ],
+     [
+      990.5,
+      456.4
+     ],
+     [
+      990.5,
+      459.2
+     ],
+     [
+      990.5,
+      466.9
+     ],
+     [
+      991.2,
+      455
+     ],
+     [
+      991.2,
+      463.4
+     ],
+     [
+      995.4,
+      453.6
+     ],
+     [
+      996.8,
+      450.8
+     ],
+     [
+      998.2,
+      452.9
+     ]
+    ]
+   },
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/4/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/4/satz"
+    },
+    "q": [
+     "UCDP"
+    ],
+    "f": {
+     "d": "kamerun-anglophon/4/1",
+     "cap": "Buea, 11. September 2018: ausgebrannte Fahrzeuge nach Kämpfen.",
+     "von": "M. E. Kindzeka (VOA)",
+     "liz": "gemeinfrei",
+     "a": 0
+    },
+    "p": [
+     [
+      988.4,
+      455
+     ],
+     [
+      988.4,
+      461.3
+     ],
+     [
+      989.1,
+      455
+     ],
+     [
+      989.1,
+      464.1
+     ],
+     [
+      989.8,
+      464.1
+     ],
+     [
+      989.8,
+      468.3
+     ],
+     [
+      990.5,
+      453.6
+     ],
+     [
+      990.5,
+      455
+     ],
+     [
+      990.5,
+      456.4
+     ],
+     [
+      990.5,
+      459.2
+     ],
+     [
+      990.5,
+      462
+     ],
+     [
+      990.5,
+      464.1
+     ],
+     [
+      990.5,
+      465.5
+     ],
+     [
+      990.5,
+      466.2
+     ],
+     [
+      990.5,
+      466.9
+     ],
+     [
+      990.5,
+      467.6
+     ],
+     [
+      991.2,
+      455
+     ],
+     [
+      991.2,
+      458.5
+     ],
+     [
+      991.2,
+      461.3
+     ],
+     [
+      991.2,
+      463.4
+     ],
+     [
+      991.2,
+      464.1
+     ],
+     [
+      991.2,
+      464.8
+     ],
+     [
+      991.2,
+      465.5
+     ],
+     [
+      991.2,
+      466.2
+     ],
+     [
+      991.9,
+      459.2
+     ],
+     [
+      992.6,
+      462.7
+     ],
+     [
+      993.3,
+      454.3
+     ],
+     [
+      993.3,
+      459.9
+     ],
+     [
+      994,
+      452.9
+     ],
+     [
+      994,
+      453.6
+     ],
+     [
+      994,
+      454.3
+     ],
+     [
+      994,
+      455
+     ],
+     [
+      994,
+      456.4
+     ],
+     [
+      994.7,
+      446.6
+     ],
+     [
+      994.7,
+      449.4
+     ],
+     [
+      994.7,
+      450.8
+     ],
+     [
+      994.7,
+      453.6
+     ],
+     [
+      994.7,
+      454.3
+     ],
+     [
+      994.7,
+      455
+     ],
+     [
+      995.4,
+      449.4
+     ],
+     [
+      995.4,
+      452.9
+     ],
+     [
+      995.4,
+      453.6
+     ],
+     [
+      995.4,
+      455
+     ],
+     [
+      996.1,
+      451.5
+     ],
+     [
+      996.1,
+      452.2
+     ],
+     [
+      996.1,
+      452.9
+     ],
+     [
+      996.1,
+      453.6
+     ],
+     [
+      996.8,
+      450.8
+     ],
+     [
+      996.8,
+      452.9
+     ],
+     [
+      996.8,
+      453.6
+     ],
+     [
+      997.5,
+      448.7
+     ],
+     [
+      997.5,
+      451.5
+     ],
+     [
+      998.2,
+      447.3
+     ],
+     [
+      998.2,
+      448.7
+     ],
+     [
+      998.2,
+      451.5
+     ],
+     [
+      998.2,
+      452.2
+     ],
+     [
+      998.9,
+      448.7
+     ],
+     [
+      998.9,
+      449.4
+     ],
+     [
+      998.9,
+      450.1
+     ],
+     [
+      998.9,
+      451.5
+     ],
+     [
+      998.9,
+      452.2
+     ],
+     [
+      999.6,
+      448.7
+     ],
+     [
+      999.6,
+      450.1
+     ]
+    ]
+   },
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/5/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/5/satz"
+    },
+    "q": [
+     "The Conversation",
+     "CGRS",
+     "Global Coalition to Protect Education from Attack"
+    ],
+    "f": null,
+    "p": [
+     [
+      989.8,
+      455.7
+     ],
+     [
+      989.8,
+      464.1
+     ],
+     [
+      989.8,
+      464.8
+     ],
+     [
+      990.5,
+      465.5
+     ],
+     [
+      990.5,
+      466.9
+     ],
+     [
+      991.2,
+      464.8
+     ],
+     [
+      991.2,
+      465.5
+     ],
+     [
+      991.2,
+      466.2
+     ],
+     [
+      991.9,
+      450.8
+     ],
+     [
+      992.6,
+      455
+     ],
+     [
+      994.7,
+      450.8
+     ],
+     [
+      994.7,
+      453.6
+     ],
+     [
+      994.7,
+      454.3
+     ],
+     [
+      995.4,
+      452.9
+     ],
+     [
+      995.4,
+      453.6
+     ],
+     [
+      996.1,
+      448.7
+     ],
+     [
+      996.1,
+      450.8
+     ],
+     [
+      996.1,
+      451.5
+     ],
+     [
+      996.1,
+      452.2
+     ],
+     [
+      996.1,
+      452.9
+     ],
+     [
+      996.1,
+      453.6
+     ],
+     [
+      996.1,
+      454.3
+     ],
+     [
+      996.8,
+      452.9
+     ],
+     [
+      996.8,
+      453.6
+     ],
+     [
+      997.5,
+      450.1
+     ],
+     [
+      997.5,
+      452.2
+     ],
+     [
+      997.5,
+      452.9
+     ],
+     [
+      997.5,
+      454.3
+     ],
+     [
+      998.2,
+      447.3
+     ],
+     [
+      998.2,
+      451.5
+     ],
+     [
+      998.2,
+      452.2
+     ],
+     [
+      998.2,
+      452.9
+     ],
+     [
+      998.2,
+      453.6
+     ],
+     [
+      998.9,
+      448.7
+     ],
+     [
+      998.9,
+      450.1
+     ],
+     [
+      998.9,
+      450.8
+     ]
+    ]
+   },
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/6/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/6/satz"
+    },
+    "q": [
+     "237online"
+    ],
+    "f": null,
+    "p": [
+     [
+      989.8,
+      455.7
+     ],
+     [
+      989.8,
+      464.1
+     ],
+     [
+      989.8,
+      464.8
+     ],
+     [
+      990.5,
+      465.5
+     ],
+     [
+      990.5,
+      466.9
+     ],
+     [
+      991.2,
+      464.8
+     ],
+     [
+      991.2,
+      465.5
+     ],
+     [
+      991.2,
+      466.2
+     ],
+     [
+      991.9,
+      450.8
+     ],
+     [
+      992.6,
+      455
+     ],
+     [
+      994.7,
+      450.8
+     ],
+     [
+      994.7,
+      453.6
+     ],
+     [
+      994.7,
+      454.3
+     ],
+     [
+      995.4,
+      452.9
+     ],
+     [
+      995.4,
+      453.6
+     ],
+     [
+      996.1,
+      448.7
+     ],
+     [
+      996.1,
+      450.8
+     ],
+     [
+      996.1,
+      451.5
+     ],
+     [
+      996.1,
+      452.2
+     ],
+     [
+      996.1,
+      452.9
+     ],
+     [
+      996.1,
+      453.6
+     ],
+     [
+      996.1,
+      454.3
+     ],
+     [
+      996.8,
+      452.9
+     ],
+     [
+      996.8,
+      453.6
+     ],
+     [
+      997.5,
+      450.1
+     ],
+     [
+      997.5,
+      452.2
+     ],
+     [
+      997.5,
+      452.9
+     ],
+     [
+      997.5,
+      454.3
+     ],
+     [
+      998.2,
+      447.3
+     ],
+     [
+      998.2,
+      451.5
+     ],
+     [
+      998.2,
+      452.2
+     ],
+     [
+      998.2,
+      452.9
+     ],
+     [
+      998.2,
+      453.6
+     ],
+     [
+      998.9,
+      448.7
+     ],
+     [
+      998.9,
+      450.1
+     ],
+     [
+      998.9,
+      450.8
+     ]
+    ]
+   }
+  ],
+  "tote": [
+   {
+    "k": "Zivilisten",
+    "t": {
+     "$": "/text/eckdaten/zivil/text"
+    },
+    "h": ""
+   },
+   {
+    "k": "Soldaten und Kämpfer",
+    "t": {
+     "$": "/text/eckdaten/soldaten/text"
+    },
+    "h": ""
+   },
+   {
+    "k": "Nicht zuzuordnen",
+    "t": {
+     "$": "/text/eckdaten/unklar/text"
+    },
+    "h": ""
+   }
+  ],
+  "totq": [
+   "UCDP"
+  ],
+  "zeitraum": "Oktober 2016 bis November 2026, Regionen Nordwest und Südwest",
+  "anm": "",
+  "totst": {
+   "$": "/text/eckdaten/stand"
+  },
+  "narr": [
+   {
+    "n": {
+     "$": "/text/verlauf/gruppen/2/name"
+    },
+    "t": {
+     "$": "/text/narrative/0/konflikt/text"
+    },
+    "q": [
+     "NRK"
+    ]
+   },
+   {
+    "n": {
+     "$": "/text/verlauf/gruppen/1/name"
+    },
+    "t": {
+     "$": "/text/narrative/1/konflikt/text"
+    },
+    "q": [
+     "Al Jazeera"
+    ]
+   }
+  ],
+  "n": [
+   [
+    "Bamenda",
+    995.3,
+    453.7
+   ],
+   [
+    "Buea",
+    990.2,
+    467.2
+   ],
+   [
+    "Kumba",
+    991.3,
+    463.5
+   ]
+  ],
+  "alt": {
+   "$": "/text/alt"
+  },
+  "vl": {
+   "$": "/text/vl"
+  },
+  "vo": {
+   "$": "/text/vo"
+  }
+ },
+ "suche": {
+  "g": [
+   "Regierung und Armee",
+   "Kämpfer für eigenen Staat"
+  ],
+  "w": "Abstimmungen Ambazonien Amtlich Angeklagter Anglophone Anklage Anstoß Anwälte Asylbehörde Atlantik Aufgeben Ausgangssperren Aussteiger Aussteigerprogramm Austausch Ayaba Bambili Bamenda Befohlen Beihilfe Belgiens Bestraft Betrieb Biya Douala Ehemaliger Einheitsstaat Eliteeinheiten Englisch Englischsprachige Fluchtkrisen Forschungsgruppen Französisch Freiheit Freiheitskampf Gaza Gemeinde Gemeinderäte Hafenstadt Ihren James Kamerun Kameruns Kanada Kanadas Kandidaten Katholische Kaum Kirchengemeinde Kolonialmacht Landsleute Lehrer Lucas Mitkämpfer Montag Montags Morden Mosongo Nachrichtenportal Nordwest Norwegen Oberstufe Oslo Papstreise Paul Peter Pfarrer Portal Projekten Reichweite Rivalen Schulbeginn Schulbesuch Schulkindern Schweiz Separatistenführer Separatistenkämpfer Sprache Sprachen Studierende Stéphanie Südwest Südwesten UN-Angabe Universität Vatican Vermittlungen Wählen"
+ }
+}

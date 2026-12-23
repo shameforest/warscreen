@@ -1,0 +1,2437 @@
+{
+ "id": "sudan-kordofan",
+ "text": {
+  "id": "sudan-kordofan",
+  "name": "Sudan, Kordofan und Nuba-Berge",
+  "land": "Sudan",
+  "region": "Ostafrika und Horn von Afrika",
+  "lat": 12.6,
+  "lon": 30,
+  "alltag_land": "Sudan",
+  "art": "krieg",
+  "art2": "versorgung",
+  "kurz": "In Kordofan, mitten im Sudan, verläuft eine der Hauptfronten zwischen Armee und RSF-Miliz. Hunderttausende fliehen, in den Nuba-Bergen fehlt Nahrung.",
+  "beginn_jahr": 2023,
+  "dauer_worte": "Fast so lange, wie ein Kind in die Grundschule geht; in den Nuba-Bergen gab es schon ab 2011 Krieg",
+  "reichweite": "region",
+  "verlauf": {
+   "wo": "Kordofan liegt mitten im Sudan. Der Sudan liegt in Nordostafrika, südlich von Ägypten.",
+   "worum": "Die Armee und eine Miliz kämpfen um die Macht, und hier liegt eine wichtige Front.",
+   "menschen": "Hunderttausende sind geflohen. In den Nuba-Bergen fehlen Essen und Medizin.",
+   "bleibt": "Beide Seiten greifen weiter an. Über eine Feuerpause wird geredet, vereinbart ist sie nicht.",
+   "gruppen": [
+    {
+     "k": "familien",
+     "typ": "menschen",
+     "name": "Familien in Kordofan",
+     "wer": "Viele leben in den Nuba-Bergen oder sind in die Stadt al-Ubayyid geflohen.",
+     "will": "Eine Gruppe aus den Bergen verlangt Essen, Medizin und freie Wege für Helfer.",
+     "q": [
+      1,
+      7
+     ],
+     "helfer": [],
+     "anders": null
+    },
+    {
+     "k": "armee",
+     "typ": "regierung",
+     "name": "Armee und Regierung",
+     "wer": "Die Soldaten und die Führung des Sudan in der Hauptstadt Khartum.",
+     "will": null,
+     "q": [
+      4,
+      8
+     ],
+     "helfer": [
+      {
+       "wer": "Türkei",
+       "womit": "Türkische Kampfdrohnen, laut Medienberichten seit 2024. Mehrere Quellen bestätigten das einer Zeitung.",
+       "grund": "Präsident Erdoğan sagt: Er will Frieden und einen Sudan, der nicht zerfällt.",
+       "eigen": "Eine Zeitung nennt die Küste am Roten Meer, Bodenschätze und den Wiederaufbau.",
+       "q": [
+        17,
+        18
+       ],
+       "kurz": "Türkei",
+       "ab": 2024
+      },
+      {
+       "wer": "Ägypten",
+       "womit": "Technik und Nachschub, das geben Beamte nur vertraulich zu. Luftangriffe auf die Miliz stritt Ägypten 2024 ab.",
+       "grund": "Ägypten sagt: Unsere Sicherheit hängt vom Sudan ab. Er darf nicht zerfallen.",
+       "eigen": "Beide Länder teilen sich den Nil und eine lange Grenze.",
+       "q": [
+        14
+       ],
+       "kurz": "Ägypten",
+       "ab": 2025
+      },
+      {
+       "wer": "Iran und Russland",
+       "womit": "Der Iran lieferte laut Fachleuten Waffen und Drohnen. Russland lieferte Treibstoff und Waffenteile.",
+       "grund": null,
+       "eigen": "Beide wollen laut Medienberichten Stützpunkte am Roten Meer.",
+       "q": [
+        15,
+        16
+       ],
+       "kurz": "Iran und Russland",
+       "ab": 2024
+      }
+     ],
+     "anders": {
+      "text": "Die Türkei bietet sich als Vermittler für Frieden an. Zugleich helfen türkische Drohnen der Armee, den Krieg weiterzuführen.",
+      "q": [
+       17,
+       18
+      ]
+     }
+    },
+    {
+     "k": "miliz",
+     "typ": "bewaffnete",
+     "name": "Bewaffnete Miliz",
+     "wer": "Kämpfer außerhalb der Armee. Sie heißen RSF.",
+     "will": null,
+     "q": [
+      2,
+      6
+     ],
+     "helfer": [
+      {
+       "wer": "Vereinigte Arabische Emirate",
+       "womit": "Ermittler der Vereinten Nationen fanden dort Firmen und Personen, die mit Kämpfern, Geld und Transporten halfen. Der Staat streitet alles ab.",
+       "grund": "Die Emirate sagen: Wir sind neutral und liefern keiner Seite Waffen.",
+       "eigen": "Fachleute nennen Gold, Häfen und Ackerland. Auch Islamisten bei der Armee stören sie.",
+       "q": [
+        12,
+        13
+       ],
+       "kurz": "Emirate (umstritten)",
+       "ab": 2025
+      },
+      {
+       "wer": "General Haftar im Osten Libyens",
+       "womit": "Laut einer Recherche übt die Miliz dort in Lagern und bekommt Nachschub. Haftars Truppen streiten das ab.",
+       "grund": null,
+       "eigen": "Haftar bekommt laut der Recherche selbst Hilfe aus den Emiraten.",
+       "q": [
+        19,
+        12
+       ],
+       "kurz": "Libyen (umstritten)",
+       "ab": 2023
+      },
+      {
+       "wer": "Kämpfer der Nuba-Berge",
+       "womit": "Seit 2025 sind sie mit der Miliz verbündet.",
+       "grund": null,
+       "eigen": null,
+       "q": [
+        2
+       ],
+       "kurz": null
+      }
+     ],
+     "anders": {
+      "text": "Die Emirate sagen: Wir wollen uns jetzt auf Nothilfe konzentrieren. Fachleute sagen: Sie kaufen Gold von beiden Kriegsseiten.",
+      "q": [
+       4,
+       13
+      ]
+     }
+    },
+    {
+     "k": "berge",
+     "typ": "bewaffnete",
+     "name": "Kämpfer der Nuba-Berge",
+     "wer": "Sie heißen SPLM-N und herrschen in den Nuba-Bergen.",
+     "will": "Sie sagen, sie schlagen dort nur eine Meuterei nieder.",
+     "q": [
+      2
+     ],
+     "helfer": [
+      {
+       "wer": "Bewaffnete Miliz",
+       "womit": "Seit 2025 sind beide verbündet.",
+       "grund": null,
+       "eigen": null,
+       "q": [
+        2
+       ],
+       "kurz": null
+      }
+     ],
+     "anders": null
+    }
+   ],
+   "stationen": [
+    {
+     "jahr": "1992",
+     "satz": "In den Nuba-Bergen herrscht Hunger. Die Regierung lässt keine Hilfe der UN hinein.",
+     "warum": null,
+     "q": [
+      9
+     ],
+     "lage": [
+      [
+       "armee",
+       "druck",
+       "familien"
+      ]
+     ],
+     "nr": "0",
+     "text": "In den Nuba-Bergen im Süden Kordofans halten Rebellen Gebiete. 1992 herrscht dort Hunger, doch die Regierung lässt keine Hilfe der UN hinein [9]."
+    },
+    {
+     "jahr": "2005",
+     "satz": "Ein Friedensabkommen verspricht den Menschen eine Befragung, wie sie regiert werden wollen.",
+     "warum": null,
+     "q": [
+      8
+     ],
+     "lage": [
+      [
+       "armee",
+       "gespräch",
+       "berge"
+      ]
+     ],
+     "nr": "n0",
+     "text": "2005 beendet ein Friedensabkommen den Krieg. Es verspricht den Menschen eine Befragung, wie sie regiert werden wollen [8]."
+    },
+    {
+     "jahr": "2011",
+     "satz": "In den Bergen beginnt neuer Krieg. Eine versprochene Befragung der Menschen fällt aus.",
+     "warum": "Vorher gab es Streit um eine Wahl.",
+     "q": [
+      2,
+      8
+     ],
+     "lage": [
+      [
+       "armee",
+       "kampf",
+       "berge"
+      ],
+      [
+       "armee",
+       "druck",
+       "familien"
+      ]
+     ],
+     "nr": "1",
+     "text": "Nach Streit um eine Wahl beginnt 2011 neuer Krieg, die Befragung fällt aus. Seitdem beherrscht die SPLM-N die Berge, eine bewaffnete Bewegung vor allem aus Nuba [2][8]."
+    },
+    {
+     "jahr": "2023",
+     "satz": "Im Sudan beginnt ein Krieg zwischen Armee und Miliz.",
+     "warum": "Beide wollen die Macht im Land.",
+     "q": [
+      2,
+      6
+     ],
+     "lage": [
+      [
+       "armee",
+       "kampf",
+       "miliz"
+      ]
+     ],
+     "nr": "2",
+     "beginn": {
+      "$": "/text/eckdaten/beginn/hinweis"
+     },
+     "text": "2023 kommt ein zweiter Krieg dazu: Im ganzen Sudan kämpfen die Armee und die Miliz RSF um die Macht [2][6]."
+    },
+    {
+     "jahr": "2025",
+     "satz": "Die Kämpfer der Berge verbünden sich mit der Miliz.",
+     "warum": null,
+     "q": [
+      2
+     ],
+     "lage": [
+      [
+       "berge",
+       "bund",
+       "miliz"
+      ],
+      [
+       "armee",
+       "kampf",
+       "miliz"
+      ]
+     ],
+     "nr": "3",
+     "text": "Im Februar 2025 verbinden sich beide Konflikte. Die SPLM-N verbündet sich mit der RSF gegen die Armee [2]."
+    },
+    {
+     "jahr": "September 2025",
+     "satz": "Fachleute stellen in der Stadt Kadugli eine Hungersnot fest.",
+     "warum": null,
+     "q": [
+      11
+     ],
+     "lage": [
+      [
+       "miliz",
+       "gewalt",
+       "familien"
+      ]
+     ],
+     "nr": "n1",
+     "text": "Die Kämpfe treffen die Versorgung. In der Stadt Kadugli stellen UN-gestützte Fachleute im September eine Hungersnot fest [11]."
+    },
+    {
+     "jahr": "Oktober 2025",
+     "satz": "Die Stadt al-Faschir im benachbarten Darfur fällt. Danach rückt Kordofan ins Zentrum des Krieges.",
+     "warum": null,
+     "q": [
+      6
+     ],
+     "lage": [
+      [
+       "armee",
+       "kampf",
+       "miliz"
+      ]
+     ],
+     "nr": "n2",
+     "text": "Im Oktober fällt al-Faschir im benachbarten Darfur. Danach rückt Kordofan ins Zentrum des Krieges [6]."
+    },
+    {
+     "jahr": "2026",
+     "satz": "Die Armee rückt vor. Die Miliz nimmt Bauern Ernten weg. In den Bergen fehlt Essen.",
+     "warum": "Seit die Miliz in Darfur al-Faschir erobert hat, wird vor allem hier gekämpft.",
+     "q": [
+      1,
+      4,
+      6,
+      10
+     ],
+     "lage": [
+      [
+       "armee",
+       "kampf",
+       "miliz"
+      ],
+      [
+       "berge",
+       "bund",
+       "miliz"
+      ],
+      [
+       "miliz",
+       "druck",
+       "familien"
+      ]
+     ],
+     "nr": "4",
+     "text": "2026 rückt die Armee hier vor. Die Miliz nimmt Bauern Ernten weg, und in den Bergen fehlt wieder Essen [1][4][6][10]."
+    }
+   ]
+  },
+  "entstehung": "Im Süden von Kordofan erheben sich die Nuba-Berge. Rebellen hielten dort schon in den 1990er-Jahren Gebiete. Die Regierung in Khartum ließ keine UN-Hilfe hinein, auch nicht nach der Hungersnot von 1992 [9]. Das Friedensabkommen von 2005 versprach den Menschen eine Befragung darüber, wie sie regiert werden wollen. Neue Kämpfe brachen sie ab: Im Juni 2011 begann nach einer umstrittenen Wahl neuer Krieg, mit Luftangriffen der Armee und einer Sperre für Hilfsgüter [8]. Seitdem beherrscht die SPLM-N die Berge, eine bewaffnete Bewegung vor allem aus Nuba. Seit April 2023 führen die Armee und die Miliz RSF Krieg um die Macht. Im Februar 2025 verbündete sich die SPLM-N mit der RSF [2]. In der Stadt Kadugli stellten UN-gestützte Fachleute im September 2025 eine Hungersnot fest [11]. Nach dem Fall von al-Faschir in Darfur im Oktober 2025 rückte Kordofan ins Zentrum des Krieges [6].",
+  "stand": "Am 21. Dezember 2026 schlug eine Beobachtergruppe aus den Nuba-Bergen Alarm: Im Kreis Heiban seien seit November viele Kinder, Schwangere und Stillende gestorben, vermutlich an Mangelernährung. Freiwillige haben die Fälle gesammelt, geprüft sind sie nicht [1]. In denselben Bergen kämpft die SPLM-N seit März gegen bewaffnete Otoro, eine Gruppe der Nuba. Human Rights Watch wirft ihr vor, Otoro willkürlich einzusperren, darunter Helfer [2]. Weiter nördlich rückt die Armee vor. Laut der Agentur Anadolu hält sie den größten Teil von Nord-Kordofan und bewegt sich auf al-Nuhud zu. In knapp fünf Wochen bis Ende November wuchs die Zahl der Geflohenen um etwa 15 Prozent [4]. Beide Seiten greifen an: Die Forschungsgruppe ACLED ordnet der Armee gut die Hälfte aller Angriffe zu, die sie seit 2023 im ganzen Sudan erfasste, der RSF gut ein Drittel [6].",
+  "stand_datum": "2026-12-21",
+  "ausblick": "In der Trockenzeit sind Pisten besser befahrbar, deshalb erwartet das Frühwarnsystem FEWS NET heftigere Kämpfe. Nach zu wenig Regen fällt die Ernte in Teilen Nord-Kordofans fast oder ganz aus [5]. Eine ACLED-Forscherin rechnet mit Gegenangriffen der RSF im Westen [7]. Die USA werben für eine Feuerpause von 60 bis 90 Tagen, vereinbart ist sie nicht. Anfang Dezember verließen die Emirate die Vermittlergruppe mit den USA, Ägypten und Saudi-Arabien [4]. Besserung hieße: Hilfe erreicht Heiban, und unabhängige Fachleute dürfen die Lage prüfen. Neue Belagerungen von Städten wären ein Zeichen für das Gegenteil.",
+  "umstritten": "Die Todesfälle in Heiban sind ein vorläufiger Verdacht, keine geprüfte Zahl [1]. Geländegewinne melden vor allem Armee und Militärquellen selbst [4]. Eine verlässliche Einwohnerzahl für die Nuba-Berge haben wir nicht gefunden.",
+  "blickwinkel": [
+   {
+    "wer": "Geflohene in al-Ubayyid",
+    "sicht": "Eissa Abuglake lief 17 Tage zu Fuß aus al-Nuhud in die Stadt. Heute spricht er für die Familien in einem Lager. Er sagt, die Drohnen der RSF zielten auf Zivilisten wie sie. Abdel Wahab, Vater von neun Kindern, wurde wie sein Sohn verletzt. Er beschreibt ein Leben in ständiger Unsicherheit.",
+    "q": [
+     7
+    ]
+   },
+   {
+    "wer": "Nuba Mountains Observatory, Beobachtergruppe aus der Region",
+    "sicht": "Die Gruppe verlangt Nahrung und Medizin für Heiban, freien Zugang für Helfer und eine unabhängige Untersuchung. Sie wirft einzelnen Vertretern der regionalen Verwaltung vor, Hilfe behindert zu haben, nennt dazu aber keine Einzelheiten.",
+    "q": [
+     1
+    ]
+   },
+   {
+    "wer": "SPLM-N, die bewaffnete Bewegung in den Nuba-Bergen",
+    "sicht": "Sie sagt, sie schlage eine Meuterei in den eigenen Reihen nieder. Angriffe auf Zivilisten bestreitet sie. Human Rights Watch bestätigt, dass viele der Otoro-Kämpfer zuvor selbst zur SPLM-N gehörten.",
+    "q": [
+     2
+    ]
+   }
+  ],
+  "groesse": [
+   {
+    "worte": "In gut einem Jahr sind aus Kordofan mehr Menschen geflohen, als in Bonn leben.",
+    "beleg": {
+     "zahl": "439.791 Vertriebene",
+     "bezug": "Schätzung der IOM (UN-Organisation für Migration) für Menschen, die vom 25.10.2025 bis 30.11.2026 aus Kordofan flohen. Zum Vergleich: Bonn hat rund 0,33 Mio. Einwohner.",
+     "stand": "2026-11-30",
+     "q": [
+      3
+     ]
+    }
+   },
+   {
+    "worte": "Rund um die Stadt al-Nuhud haben etwa drei von vier befragten Haushalten das Getreide gegessen, das sie aussäen wollten.",
+    "beleg": {
+     "zahl": "fast 75 Prozent der befragten Haushalte",
+     "bezug": "Befragung der Organisation REACH in al-Nuhud, West-Kordofan, zitiert vom Frühwarnsystem FEWS NET. Über die Hälfte hatte bis Mai 2026 auch die letzten Nutztiere verkauft.",
+     "stand": "2026-05",
+     "q": [
+      5
+     ]
+    }
+   },
+   {
+    "worte": "In der Stadt al-Ubayyid ist etwa jeder sechste Mensch ein Vertriebener.",
+    "beleg": {
+     "zahl": "mehr als 83.000 von rund 500.000 Menschen",
+     "bezug": "83.000 / 500.000 ≈ 17 %, also rund ein Sechstel. Beide Zahlen sind Schätzungen.",
+     "stand": "2026-10-01",
+     "q": [
+      6
+     ]
+    }
+   }
+  ],
+  "warum": {
+   "text": "Kordofan taucht in Meldungen meist als Frontlinie oder Korridor auf, selten als Ort mit eigener Geschichte. Dass den Menschen in den Nuba-Bergen schon einmal Hilfe verweigert wurde [9], erfährt man kaum. Die größte Aufmerksamkeit galt al-Faschir in Darfur. Dazu kommt ein Zahlenproblem: Berichte über Hungertote stammen von Freiwilligen und sind ungeprüft [1]. Redaktionen gehen mit solchen Angaben vorsichtig um. Die taz berichtete, als der Stadt al-Ubayyid ein Angriff drohte. Deutsche Welle und zenith zeigten 2026 auch das Leben in den Nuba-Bergen und den Handel mit Baumharz.",
+   "gruende": [
+    "ueberlagerung",
+    "benennung",
+    "zahlen"
+   ],
+   "art": "einschätzung"
+  },
+  "deutschland": {
+   "text": "Aus Kordofan und Darfur kommt Gummiarabikum, ein Baumharz für Cola und Süßigkeiten. Zwei der vier wichtigsten Importeure in Europa sind laut der Organisation Pax deutsche Firmen. Die RSF nimmt Bauern Ernten ab und kassiert an Transporten, auch die Armee dürfte laut einer Forscherin verdienen. Die EU-Sanktionen von 2026 erwähnen das Harz nicht [10]."
+  },
+  "deutsch_lesen": [
+   {
+    "medium": "Deutsche Welle",
+    "titel": "Nuba-Berge: Unsicherer Rückzugsraum im Krieg im Sudan",
+    "datum": "2026-04-15",
+    "url": "https://www.dw.com/de/nuba-berge-sudan-front-suedsudan-krieg-rsf-miliz/a-76781430"
+   },
+   {
+    "medium": "zenith",
+    "titel": "Wie ein Harz aus dem Sudan den Kriegsparteien hilft",
+    "datum": "2026-10-19",
+    "url": "https://magazin.zenith.me/de/wirtschaft/gummi-arabicum-und-der-krieg-im-sudan"
+   }
+  ],
+  "echo": {
+   "bundestag": {
+    "n": 0,
+    "titel": "„Kordofan“"
+   },
+   "wiki": {
+    "n": 7136,
+    "titel": "Krieg im Sudan (seit 2023)"
+   }
+  },
+  "quellen": [
+   {
+    "n": 1,
+    "titel": "Nuba Mountains Observatory reports 605 suspected malnutrition-related deaths in Heiban",
+    "hrsg": "Radio Tamazuj",
+    "datum": "2026-12-22",
+    "url": "https://www.radiotamazuj.org/en/news/article/nuba-mountains-observatory-reports-605-suspected-malnutrition-related-deaths-in-heiban",
+    "typ": "betroffene",
+    "kontext": "Meldung einer örtlichen Beobachtergruppe; vorläufige Daten von Freiwilligen, nicht unabhängig geprüft."
+   },
+   {
+    "n": 2,
+    "titel": "Sudan: Arbitrary Detentions of Civilians in Nuba Mountains",
+    "hrsg": "Human Rights Watch",
+    "datum": "2026-12-21",
+    "url": "https://www.hrw.org/news/2026/12/21/sudan-arbitrary-detentions-of-civilians-in-nuba-mountains",
+    "typ": "ngo",
+    "kontext": "Beruht auf 13 Interviews von Oktober bis Dezember 2026; gibt auch die Antwort der SPLM-N wieder."
+   },
+   {
+    "n": 3,
+    "titel": "DTM Sudan Focused Flash Alert: Kordofan Region (9)",
+    "hrsg": "IOM, UN-Organisation für Migration",
+    "datum": "2026-12-09",
+    "url": "https://dtm.iom.int/reports/dtm-sudan-focused-flash-alert-kordofan-region-9",
+    "typ": "un",
+    "kontext": "Schätzung von Zählteams an 1.684 Orten; Grundlage für die Planung von Hilfe."
+   },
+   {
+    "n": 4,
+    "titel": "Sudan’s army reports advances in Kordofan, Blue Nile as defections hit RSF",
+    "hrsg": "Anadolu",
+    "datum": "2026-12-18",
+    "url": "https://aa.com.tr/en/africa/sudan-s-army-reports-advances-in-kordofan-blue-nile-as-defections-hit-rsf/4163991",
+    "typ": "medien",
+    "kontext": "Türkische Staatsagentur; stützt sich für Geländegewinne stark auf Armee und Militärquellen."
+   },
+   {
+    "n": 5,
+    "titel": "The convergence of the 2026-27 El Niño and conflict on acute food insecurity",
+    "hrsg": "FEWS NET",
+    "datum": "2026-12-02",
+    "url": "https://fews.net/global/special-report/december-2026",
+    "typ": "forschung",
+    "kontext": "Frühwarnsystem der USA; wertet Wetter, Preise und Befragungen anderer Organisationen aus."
+   },
+   {
+    "n": 6,
+    "titel": "The battle for Kordofan: The corridor linking Sudan’s east and west",
+    "hrsg": "Al Jazeera",
+    "datum": "2026-10-01",
+    "url": "https://www.aljazeera.com/news/2026/10/1/the-battle-for-kordofan-the-corridor-linking-sudans-east-and-west",
+    "typ": "medien",
+    "kontext": "Hintergrund mit Daten von ACLED und IOM; der Sender gehört dem Staat Katar."
+   },
+   {
+    "n": 7,
+    "titel": "Dispatch from El Obeid, the Front Line of Sudan’s Drone War",
+    "hrsg": "Inkstick",
+    "datum": "2026-12-07",
+    "url": "https://inkstickmedia.com/dispatch-from-el-obeid-the-front-line-of-sudans-drone-war/",
+    "typ": "medien",
+    "kontext": "Reportage aus der Stadt vom November 2026; al-Ubayyid ist Armeestützpunkt, das prägt die Stimmen."
+   },
+   {
+    "n": 8,
+    "titel": "Under Siege: Indiscriminate Bombing and Abuses in Sudan’s Southern Kordofan and Blue Nile States",
+    "hrsg": "Human Rights Watch",
+    "datum": "2012-12-11",
+    "url": "https://www.hrw.org/report/2012/12/11/under-siege/indiscriminate-bombing-and-abuses-sudans-southern-kordofan-and-blue",
+    "typ": "ngo",
+    "kontext": "Bericht nach Reisen in Rebellengebiet 2011 und 2012; Schwerpunkt auf Taten der Regierungsseite."
+   },
+   {
+    "n": 9,
+    "titel": "Famine in Sudan, 1998: Government Denial of Access, and Cost of Air Bridge",
+    "hrsg": "Human Rights Watch",
+    "datum": "1999",
+    "url": "https://www.hrw.org/reports/1999/sudan/SUDAWEB2-16.htm",
+    "typ": "ngo",
+    "kontext": "Zeitnaher Bericht über die UN-Hilfsaktion; zitiert deren interne Überprüfung."
+   },
+   {
+    "n": 10,
+    "titel": "Wie ein Harz aus dem Sudan den Kriegsparteien hilft",
+    "hrsg": "zenith",
+    "datum": "2026-10-19",
+    "url": "https://magazin.zenith.me/de/wirtschaft/gummi-arabicum-und-der-krieg-im-sudan",
+    "typ": "medien",
+    "kontext": "Deutsches Nahost-Magazin; stützt sich auf einen Bericht der Friedensorganisation Pax."
+   },
+   {
+    "n": 11,
+    "titel": "Child malnutrition hits catastrophic levels in parts of Sudan",
+    "hrsg": "UN News, Nachrichtendienst der Vereinten Nationen",
+    "datum": "2026-02-05",
+    "url": "https://news.un.org/en/story/2026/02/1166898",
+    "typ": "un",
+    "kontext": "Fasst eine Warnung der IPC zusammen, der von UN und Hilfsorganisationen getragenen Hungereinstufung."
+   },
+   {
+    "n": 12,
+    "titel": "Fuelling Sudan’s conflict: weapons, fighters and external support networks",
+    "hrsg": "UN-Untersuchungskommission für den Sudan (Kopie bei GlobalSecurity.org)",
+    "datum": "2026-09-01",
+    "url": "https://www.globalsecurity.org/military/library/report/2026/a-hrc-63-23_fueling-sudans-conflict_hrc_20260901.pdf",
+    "typ": "un",
+    "kontext": "Bericht unabhängiger Ermittler im Auftrag des UN-Menschenrechtsrats. Sudans Regierung arbeitete nicht mit; Angaben zu Lieferanten der Armee sind ausdrücklich vorläufig."
+   },
+   {
+    "n": 13,
+    "titel": "The falcons and the secretary bird: Arab Gulf states in Sudan’s war",
+    "hrsg": "European Council on Foreign Relations (Denkfabrik)",
+    "datum": "2025-07",
+    "url": "https://ecfr.eu/wp-content/uploads/2025/07/The-falcons-and-the-secretary-bird-Arab-Gulf-states-in-Sudans-war.pdf",
+    "typ": "forschung",
+    "kontext": "Analyse des Forschers Jonas Horner für eine europäische Denkfabrik. Sie deutet die Interessen der Golfstaaten, auch gestützt auf Medienberichte."
+   },
+   {
+    "n": 14,
+    "titel": "Egypt’s drone deployment to border raises stakes in Sudan’s civil war",
+    "hrsg": "Reuters, über Al-Monitor",
+    "datum": "2026-02-02",
+    "url": "https://www.al-monitor.com/originals/2026/02/egypts-drone-deployment-border-raises-stakes-sudans-civil-war",
+    "typ": "medien",
+    "kontext": "Recherche der Nachrichtenagentur mit Satellitenbildern und Beamten, die ihren Namen nicht nennen wollten."
+   },
+   {
+    "n": 15,
+    "titel": "Sudan Is Iran’s Opening for a Foothold in the Red Sea",
+    "hrsg": "Arab Gulf States Institute, Washington",
+    "datum": "2025-03-03",
+    "url": "https://agsi.org/sudan-is-irans-opening-for-a-foothold-in-the-red-sea/",
+    "typ": "forschung",
+    "kontext": "Denkfabrik in Washington mit Blick auf die Golfstaaten. Sie ist gegenüber der Führung des Iran kritisch."
+   },
+   {
+    "n": 16,
+    "titel": "Iran fuels Sudanese civil war with arms, seeks Red Sea base – Bloomberg",
+    "hrsg": "Iran International",
+    "datum": "2024-12-18",
+    "url": "https://iranintl.com/en/202412188203",
+    "typ": "medien",
+    "kontext": "Fasst eine Recherche von Bloomberg zusammen. Der Sender arbeitet im Ausland und steht der Führung des Iran sehr kritisch gegenüber."
+   },
+   {
+    "n": 17,
+    "titel": "Turkey’s drones boost Sudanese army against RSF",
+    "hrsg": "Middle East Eye",
+    "datum": "2025-02-26",
+    "url": "https://www.middleeasteye.net/news/turkeys-drones-boost-sudanese-army-against-rsf",
+    "typ": "medien",
+    "kontext": "Londoner Nachrichtenseite mit Schwerpunkt Naher Osten. Sie beruft sich auf mehrere ungenannte Quellen."
+   },
+   {
+    "n": 18,
+    "titel": "The war in Sudan spills over into Chad and sparks a debate on Turkey’s role",
+    "hrsg": "Il Sole 24 Ore",
+    "datum": "2026-08-28",
+    "url": "https://en.ilsole24ore.com/art/the-war-in-sudan-spills-over-into-chad-sparking-debate-over-turkeys-role-AJBOOfw",
+    "typ": "medien",
+    "kontext": "Italienische Wirtschaftszeitung, maschinell übersetzt. Sie stützt sich auf eine Recherche der französischen Zeitung Le Monde."
+   },
+   {
+    "n": 19,
+    "titel": "How the UAE continued supporting Sudan’s RSF through Haftar and Libya",
+    "hrsg": "Middle East Eye",
+    "datum": "2026-06-30",
+    "url": "https://www.middleeasteye.net/news/how-uae-continued-supporting-sudans-rsf-through-haftar-and-libya",
+    "typ": "medien",
+    "kontext": "Berichtet über eine gemeinsame Recherche mehrerer Redaktionen, auch mit früheren Kämpfern der Miliz. Alle Beschuldigten streiten ab."
+   },
+   {
+    "n": 20,
+    "titel": "Exclusive: AP finds traces of a massacre in Sudan as group accused of killings tries to erase them",
+    "hrsg": "Associated Press (über WTOP)",
+    "datum": "2026-12-10",
+    "url": "https://wtop.com/world/2026/12/ap-exclusive-sudan-paramilitary-chief-denies-personal-responsibility-for-atrocities-in-interview/",
+    "typ": "medien",
+    "kontext": "Seltene Reise nach Darfur; die RSF begleitete das Team, beim Gespräch mit Zeugen war sie nicht dabei."
+   }
+  ],
+  "opfer": {
+   "titel": "Getötete im ganzen Sudan, nur im Jahr 2025",
+   "max": 100000,
+   "zeilen": [
+    {
+     "wer": "ACLED zählt nur einzeln belegte Fälle",
+     "was": "rund 19.000",
+     "von": 0,
+     "bis": 19000
+    },
+    {
+     "wer": "UCDP zählt auch belegte Massentötungen",
+     "was": "mehr als 70.000",
+     "von": 0,
+     "bis": 70000
+    },
+    {
+     "wer": "Modell aus Uppsala und Oslo schätzt mit, was fehlt",
+     "was": "73.000 bis 90.000",
+     "von": 73000,
+     "bis": 90000
+    }
+   ],
+   "satz": "Drei Zählweisen, drei Ergebnisse. Sicher ist nur: Es sind Zehntausende. Wer an Hunger und Krankheit starb, ist hier nicht dabei.",
+   "quellen": [
+    [
+     "The Conversation über allAfrica, Oktober 2026",
+     "https://allafrica.com/stories/202610070116.html"
+    ]
+   ]
+  },
+  "narrative": [
+   {
+    "k": "armee",
+    "konflikt": {
+     "text": "Die Armee sagt, sie hole Gebiete zurück.",
+     "q": [
+      4
+     ]
+    },
+    "ziele": null,
+    "gegner": {
+     "text": "Die Regierung sagt, andere Länder sollten sich nicht einmischen.",
+     "q": [
+      4
+     ]
+    },
+    "unterstuetzer": [
+     {
+      "wer": "Türkei",
+      "konflikt": null,
+      "ziele": {
+       "text": "Präsident Erdoğan sagt, er wolle Frieden und einen Sudan, der nicht zerfällt.",
+       "q": [
+        17,
+        18
+       ]
+      },
+      "gegner": null
+     },
+     {
+      "wer": "Ägypten",
+      "konflikt": null,
+      "ziele": {
+       "text": "Ägypten sagt, seine Sicherheit hänge vom Sudan ab. Er dürfe nicht zerfallen.",
+       "q": [
+        14
+       ]
+      },
+      "gegner": null
+     }
+    ]
+   },
+   {
+    "k": "miliz",
+    "konflikt": {
+     "text": "Der Anführer sagt, die RSF bekomme keine Waffen aus den Arabischen Emiraten.",
+     "q": [
+      20
+     ]
+    },
+    "ziele": null,
+    "gegner": null,
+    "unterstuetzer": [
+     {
+      "wer": "Vereinigte Arabische Emirate",
+      "konflikt": null,
+      "ziele": {
+       "text": "Die Emirate sagen, sie seien neutral und lieferten keiner Seite Waffen.",
+       "q": [
+        12,
+        13
+       ]
+      },
+      "gegner": null
+     }
+    ]
+   },
+   {
+    "k": "berge",
+    "konflikt": {
+     "text": "Die Kämpfer sagen, sie schlügen eine Meuterei nieder. Auf Zivilisten zielten sie nicht.",
+     "q": [
+      2
+     ]
+    },
+    "ziele": null,
+    "gegner": {
+     "text": "Sie nennen Kämpfer der Otoro, die früher zu ihnen gehörten, Meuterer.",
+     "q": [
+      2
+     ]
+    },
+    "unterstuetzer": []
+   }
+  ],
+  "befunde": [
+   {
+    "zu": "Familien in Kordofan",
+    "text": "Reporter beschreiben Treffer auf Häuser, Strom und Wagen mit Medizin. Forscher zählen auch viele Angriffe der Armee.",
+    "q": [
+     6,
+     7
+    ]
+   },
+   {
+    "zu": "Armee und Regierung",
+    "text": "Ermittler der Vereinten Nationen fanden Hilfe von außen für die Miliz.",
+    "q": [
+     12,
+     17
+    ]
+   },
+   {
+    "zu": "Bewaffnete Miliz",
+    "text": "Ermittler der Vereinten Nationen fanden Firmen und Personen in den Emiraten, die der Miliz helfen. Ob der Staat dahintersteht, ist umstritten. Er streitet es ab.",
+    "q": [
+     12
+    ]
+   },
+   {
+    "zu": "Kämpfer der Nuba-Berge",
+    "text": "Viele Otoro kämpften früher mit ihnen. Human Rights Watch fand: Sie sperrten auch Zivilisten und Helfer willkürlich ein.",
+    "q": [
+     2
+    ]
+   }
+  ],
+  "stimmen": [
+   {
+    "wer": "Familien in Kordofan",
+    "text": "Geflüchtete in al-Ubayyid sagen: Drohnen der Miliz treffen Menschen wie sie.",
+    "q": [
+     7
+    ]
+   },
+   {
+    "wer": "Familien in Kordofan",
+    "text": "Eine Gruppe aus den Nuba-Bergen fordert Essen, Medizin und freie Wege für Helfer.",
+    "q": [
+     1
+    ]
+   }
+  ],
+  "eckdaten": {
+   "beginn": {
+    "text": "2023",
+    "hinweis": "Krieg zwischen Armee und RSF",
+    "q": [
+     2,
+     6
+    ]
+   },
+   "rechte": [
+    {
+     "text": "Human Rights Watch wirft der SPLM-N vor, Zivilisten und Helfer willkürlich einzusperren. Sie bestreitet Angriffe auf Zivilisten.",
+     "q": [
+      2
+     ]
+    }
+   ],
+   "zivil": {
+    "text": "rund 4.100",
+    "von": 4091,
+    "bis": null,
+    "hinweis": "",
+    "q": [
+     "U"
+    ]
+   },
+   "soldaten": {
+    "text": "rund 1.800",
+    "von": 1796,
+    "bis": null,
+    "hinweis": "",
+    "q": [
+     "U"
+    ]
+   },
+   "unklar": {
+    "text": "rund 2.700",
+    "von": 2721,
+    "bis": null,
+    "hinweis": "",
+    "q": [
+     "U"
+    ]
+   },
+   "gezaehlt": {
+    "ab": "April 2023",
+    "bis": "November 2026",
+    "gebiet": "die drei Kordofan-Staaten",
+    "gesamt": [
+     8202,
+     8974
+    ]
+   },
+   "anmerkung": "",
+   "quellen": {
+    "U": {
+     "hrsg": "UCDP, Universität Uppsala",
+     "titel": "Georeferenced Event Dataset 26.1 und Monatsdaten bis November 2026 (CC BY 4.0), eigene Auswertung",
+     "datum": "2026-11",
+     "url": "https://ucdp.uu.se/downloads/",
+     "kontext": "Forschungsprogramm in Schweden, das seit Jahrzehnten Kriegstote zählt."
+    }
+   },
+   "stand": "2026-12-23"
+  },
+  "zuletzt": [
+   {
+    "d": "2026-12-18",
+    "ort": [
+     "Nord-Kordofan",
+     1101.5,
+     399.9
+    ],
+    "q": [
+     {
+      "h": "Anadolu",
+      "d": "2026-12-18",
+      "k": "Türkische Staatsagentur; stützt sich für Geländegewinne stark auf Armee und Militärquellen.",
+      "u": "https://aa.com.tr/en/africa/sudan-s-army-reports-advances-in-kordofan-blue-nile-as-defections-hit-rsf/4163991"
+     }
+    ],
+    "satz": "Sudans Armee meldet, dass sie in Kordofan weiter vorrückt.",
+    "mehr": "Laut der türkischen Agentur Anadolu hält sie den größten Teil von Nord-Kordofan und bewegt sich auf die Stadt al-Nuhud zu.",
+    "offen": "Wie weit sie wirklich gekommen ist. Die Angaben kommen von der Armee. Eine Erklärung der RSF fanden wir nicht."
+   },
+   {
+    "d": "2026-12-22",
+    "ort": [
+     "Heiban",
+     1106.9,
+     414.5
+    ],
+    "q": [
+     {
+      "h": "Radio Tamazuj",
+      "d": "2026-12-22",
+      "k": "Meldung einer örtlichen Beobachtergruppe; vorläufige Daten von Freiwilligen, nicht unabhängig geprüft.",
+      "u": "https://www.radiotamazuj.org/en/news/article/nuba-mountains-observatory-reports-605-suspected-malnutrition-related-deaths-in-heiban"
+     }
+    ],
+    "satz": "Beobachter in den Nuba-Bergen melden 605 Todesfälle seit November, vermutlich durch Hunger.",
+    "mehr": "Unter den Toten sind nach ihren Angaben 452 Kinder und 153 schwangere oder stillende Frauen. Hilfe habe das Gebiet nicht erreicht.",
+    "offen": "Ob Hunger die Ursache war. Freiwillige haben die Fälle gesammelt, niemand hat sie unabhängig geprüft."
+   }
+  ],
+  "alt": "Kordofan und Nuba-Berge",
+  "vl": "Sudan",
+  "vo": "Kordofan und Nuba-Berge"
+ },
+ "karte": {
+  "id": "sudan-kordofan",
+  "name": {
+   "$": "/text/name"
+  },
+  "land": {
+   "$": "/text/land"
+  },
+  "region": {
+   "$": "/text/region"
+  },
+  "art": {
+   "$": "/text/art"
+  },
+  "art2": {
+   "$": "/text/art2"
+  },
+  "kurz": {
+   "$": "/text/kurz"
+  },
+  "stand_datum": {
+   "$": "/text/stand_datum"
+  },
+  "beginn_jahr": {
+   "$": "/text/beginn_jahr"
+  },
+  "x": 1104.3,
+  "y": 404.3,
+  "bekannt": false,
+  "krise": "krieg",
+  "karte": {
+   "wer": "Sudans Armee VS RSF-Miliz und Nuba-Kämpfer",
+   "seit": {
+    "$": "/text/eckdaten/beginn/text"
+   },
+   "warum": "Seit 2023 kämpfen Armee und RSF um die Macht im Sudan, hier liegt eine Hauptfront. Kämpfer der Nuba-Berge stritten schon vorher für mehr Mitsprache und stehen nun an der Seite der RSF.",
+   "tote": "Belegt: rund 4.100 Zivilisten, rund 1.800 Kämpfer. Bei rund 2.700 weiteren ist es unklar.",
+   "folgen": "Rund 440.000 neue Vertriebene in gut einem Jahr."
+  },
+  "folgen": [
+   "hunger",
+   "flucht"
+  ],
+  "neu": "2026-12-22",
+  "sb": 57,
+  "nz": {
+   "d": "2026-12-22",
+   "k": "Beobachter melden Hungertote",
+   "o": "Sudan, Kordofan"
+  },
+  "alt": {
+   "$": "/text/alt"
+  },
+  "vl": {
+   "$": "/text/vl"
+  },
+  "vo": {
+   "$": "/text/vo"
+  }
+ },
+ "teilen": {
+  "id": "sudan-kordofan",
+  "name": {
+   "$": "/text/name"
+  },
+  "land": {
+   "$": "/text/land"
+  },
+  "stand": {
+   "$": "/text/stand_datum"
+  },
+  "x": 1104.3,
+  "y": 404.3,
+  "seit": {
+   "$": "/text/eckdaten/beginn/text"
+  },
+  "wer": {
+   "$": "/karte/karte/wer"
+  },
+  "warum": {
+   "$": "/karte/karte/warum"
+  },
+  "worum": {
+   "$": "/text/verlauf/worum"
+  },
+  "q": [
+   "Human Rights Watch",
+   "UN News",
+   "Al Jazeera"
+  ],
+  "st": [
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/0/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/0/satz"
+    },
+    "q": [
+     "Human Rights Watch"
+    ],
+    "f": {
+     "d": "sudan-kordofan/0/0",
+     "cap": "Nuba-Berge, 23. Dezember 2008: verlassenes Dorf.",
+     "von": "Maureen Didde",
+     "liz": "CC BY 2.0",
+     "a": 1
+    },
+    "p": [
+     [
+      1099.7,
+      413
+     ],
+     [
+      1101.8,
+      408.8
+     ],
+     [
+      1105.3,
+      415.8
+     ],
+     [
+      1106.7,
+      409.5
+     ],
+     [
+      1106.7,
+      410.9
+     ],
+     [
+      1107.4,
+      414.4
+     ],
+     [
+      1108.8,
+      408.8
+     ],
+     [
+      1112.3,
+      405.3
+     ]
+    ]
+   },
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/1/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/1/satz"
+    },
+    "q": [
+     "Human Rights Watch"
+    ],
+    "f": null,
+    "p": []
+   },
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/2/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/2/satz"
+    },
+    "q": [
+     "Human Rights Watch"
+    ],
+    "f": null,
+    "p": [
+     [
+      1091.3,
+      416.5
+     ],
+     [
+      1096.2,
+      426.3
+     ],
+     [
+      1101.1,
+      390.6
+     ],
+     [
+      1102.5,
+      408.1
+     ],
+     [
+      1103.2,
+      410.9
+     ],
+     [
+      1103.2,
+      415.8
+     ],
+     [
+      1103.2,
+      416.5
+     ],
+     [
+      1103.9,
+      417.2
+     ],
+     [
+      1104.6,
+      416.5
+     ],
+     [
+      1104.6,
+      417.2
+     ],
+     [
+      1104.6,
+      419.3
+     ],
+     [
+      1108.8,
+      410.9
+     ],
+     [
+      1110.9,
+      420.7
+     ],
+     [
+      1112.3,
+      407.4
+     ]
+    ]
+   },
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/3/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/3/satz"
+    },
+    "q": [
+     "Human Rights Watch",
+     "Al Jazeera"
+    ],
+    "f": null,
+    "p": [
+     [
+      1092.7,
+      389.2
+     ],
+     [
+      1092.7,
+      413.7
+     ],
+     [
+      1094.8,
+      408.1
+     ],
+     [
+      1094.8,
+      419.3
+     ],
+     [
+      1095.5,
+      410.9
+     ],
+     [
+      1096.2,
+      425.6
+     ],
+     [
+      1096.2,
+      426.3
+     ],
+     [
+      1101.1,
+      390.6
+     ],
+     [
+      1102.5,
+      406.7
+     ],
+     [
+      1102.5,
+      408.1
+     ],
+     [
+      1103.2,
+      408.8
+     ],
+     [
+      1103.2,
+      415.8
+     ],
+     [
+      1103.2,
+      416.5
+     ],
+     [
+      1104.6,
+      409.5
+     ],
+     [
+      1104.6,
+      416.5
+     ],
+     [
+      1105.3,
+      399.7
+     ],
+     [
+      1106,
+      399
+     ],
+     [
+      1106.7,
+      409.5
+     ],
+     [
+      1108.1,
+      403.2
+     ],
+     [
+      1110.2,
+      402.5
+     ],
+     [
+      1110.9,
+      401.8
+     ],
+     [
+      1111.6,
+      407.4
+     ],
+     [
+      1113,
+      401.8
+     ]
+    ]
+   },
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/4/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/4/satz"
+    },
+    "q": [
+     "Human Rights Watch"
+    ],
+    "f": null,
+    "p": [
+     [
+      1089.9,
+      407.4
+     ],
+     [
+      1091.3,
+      413
+     ],
+     [
+      1092,
+      415.8
+     ],
+     [
+      1092.7,
+      389.2
+     ],
+     [
+      1092.7,
+      389.9
+     ],
+     [
+      1092.7,
+      392.7
+     ],
+     [
+      1092.7,
+      398.3
+     ],
+     [
+      1092.7,
+      400.4
+     ],
+     [
+      1092.7,
+      413.7
+     ],
+     [
+      1094.1,
+      407.4
+     ],
+     [
+      1094.1,
+      408.8
+     ],
+     [
+      1095.5,
+      403.9
+     ],
+     [
+      1095.5,
+      410.9
+     ],
+     [
+      1096.2,
+      425.6
+     ],
+     [
+      1096.9,
+      420.7
+     ],
+     [
+      1099.7,
+      401.1
+     ],
+     [
+      1100.4,
+      394.8
+     ],
+     [
+      1100.4,
+      403.9
+     ],
+     [
+      1100.4,
+      405.3
+     ],
+     [
+      1100.4,
+      406
+     ],
+     [
+      1101.1,
+      390.6
+     ],
+     [
+      1101.8,
+      400.4
+     ],
+     [
+      1101.8,
+      410.9
+     ],
+     [
+      1101.8,
+      414.4
+     ],
+     [
+      1101.8,
+      423.5
+     ],
+     [
+      1102.5,
+      408.1
+     ],
+     [
+      1103.2,
+      396.2
+     ],
+     [
+      1103.2,
+      405.3
+     ],
+     [
+      1103.2,
+      410.2
+     ],
+     [
+      1103.2,
+      415.8
+     ],
+     [
+      1103.9,
+      400.4
+     ],
+     [
+      1104.6,
+      395.5
+     ],
+     [
+      1104.6,
+      406
+     ],
+     [
+      1105.3,
+      395.5
+     ],
+     [
+      1105.3,
+      399.7
+     ],
+     [
+      1105.3,
+      403.2
+     ],
+     [
+      1106,
+      396.2
+     ],
+     [
+      1106,
+      408.1
+     ],
+     [
+      1106.7,
+      409.5
+     ],
+     [
+      1107.4,
+      403.9
+     ],
+     [
+      1107.4,
+      415.8
+     ],
+     [
+      1108.1,
+      403.2
+     ],
+     [
+      1108.1,
+      403.9
+     ],
+     [
+      1108.1,
+      410.2
+     ],
+     [
+      1108.1,
+      415.1
+     ],
+     [
+      1108.8,
+      407.4
+     ],
+     [
+      1109.5,
+      395.5
+     ],
+     [
+      1109.5,
+      396.2
+     ],
+     [
+      1109.5,
+      410.2
+     ],
+     [
+      1110.2,
+      391.3
+     ],
+     [
+      1110.2,
+      417.2
+     ],
+     [
+      1110.9,
+      401.8
+     ],
+     [
+      1111.6,
+      407.4
+     ],
+     [
+      1111.6,
+      413
+     ],
+     [
+      1112.3,
+      401.8
+     ],
+     [
+      1113.7,
+      399.7
+     ],
+     [
+      1114.4,
+      385.7
+     ]
+    ]
+   },
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/5/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/5/satz"
+    },
+    "q": [
+     "UN News"
+    ],
+    "f": null,
+    "p": [
+     [
+      1089.9,
+      407.4
+     ],
+     [
+      1091.3,
+      413
+     ],
+     [
+      1092,
+      415.8
+     ],
+     [
+      1092.7,
+      389.2
+     ],
+     [
+      1092.7,
+      389.9
+     ],
+     [
+      1092.7,
+      392.7
+     ],
+     [
+      1092.7,
+      398.3
+     ],
+     [
+      1092.7,
+      400.4
+     ],
+     [
+      1092.7,
+      413.7
+     ],
+     [
+      1094.1,
+      407.4
+     ],
+     [
+      1094.1,
+      408.8
+     ],
+     [
+      1095.5,
+      403.9
+     ],
+     [
+      1095.5,
+      410.9
+     ],
+     [
+      1096.2,
+      425.6
+     ],
+     [
+      1096.9,
+      420.7
+     ],
+     [
+      1099.7,
+      401.1
+     ],
+     [
+      1100.4,
+      394.8
+     ],
+     [
+      1100.4,
+      403.9
+     ],
+     [
+      1100.4,
+      405.3
+     ],
+     [
+      1100.4,
+      406
+     ],
+     [
+      1101.1,
+      390.6
+     ],
+     [
+      1101.8,
+      400.4
+     ],
+     [
+      1101.8,
+      410.9
+     ],
+     [
+      1101.8,
+      414.4
+     ],
+     [
+      1101.8,
+      423.5
+     ],
+     [
+      1102.5,
+      408.1
+     ],
+     [
+      1103.2,
+      396.2
+     ],
+     [
+      1103.2,
+      405.3
+     ],
+     [
+      1103.2,
+      410.2
+     ],
+     [
+      1103.2,
+      415.8
+     ],
+     [
+      1103.9,
+      400.4
+     ],
+     [
+      1104.6,
+      395.5
+     ],
+     [
+      1104.6,
+      406
+     ],
+     [
+      1105.3,
+      395.5
+     ],
+     [
+      1105.3,
+      399.7
+     ],
+     [
+      1105.3,
+      403.2
+     ],
+     [
+      1106,
+      396.2
+     ],
+     [
+      1106,
+      408.1
+     ],
+     [
+      1106.7,
+      409.5
+     ],
+     [
+      1107.4,
+      403.9
+     ],
+     [
+      1107.4,
+      415.8
+     ],
+     [
+      1108.1,
+      403.2
+     ],
+     [
+      1108.1,
+      403.9
+     ],
+     [
+      1108.1,
+      410.2
+     ],
+     [
+      1108.1,
+      415.1
+     ],
+     [
+      1108.8,
+      407.4
+     ],
+     [
+      1109.5,
+      395.5
+     ],
+     [
+      1109.5,
+      396.2
+     ],
+     [
+      1109.5,
+      410.2
+     ],
+     [
+      1110.2,
+      391.3
+     ],
+     [
+      1110.2,
+      417.2
+     ],
+     [
+      1110.9,
+      401.8
+     ],
+     [
+      1111.6,
+      407.4
+     ],
+     [
+      1111.6,
+      413
+     ],
+     [
+      1112.3,
+      401.8
+     ],
+     [
+      1113.7,
+      399.7
+     ],
+     [
+      1114.4,
+      385.7
+     ]
+    ]
+   },
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/6/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/6/satz"
+    },
+    "q": [
+     "Al Jazeera"
+    ],
+    "f": null,
+    "p": [
+     [
+      1089.9,
+      407.4
+     ],
+     [
+      1091.3,
+      413
+     ],
+     [
+      1092,
+      415.8
+     ],
+     [
+      1092.7,
+      389.2
+     ],
+     [
+      1092.7,
+      389.9
+     ],
+     [
+      1092.7,
+      392.7
+     ],
+     [
+      1092.7,
+      398.3
+     ],
+     [
+      1092.7,
+      400.4
+     ],
+     [
+      1092.7,
+      413.7
+     ],
+     [
+      1094.1,
+      407.4
+     ],
+     [
+      1094.1,
+      408.8
+     ],
+     [
+      1095.5,
+      403.9
+     ],
+     [
+      1095.5,
+      410.9
+     ],
+     [
+      1096.2,
+      425.6
+     ],
+     [
+      1096.9,
+      420.7
+     ],
+     [
+      1099.7,
+      401.1
+     ],
+     [
+      1100.4,
+      394.8
+     ],
+     [
+      1100.4,
+      403.9
+     ],
+     [
+      1100.4,
+      405.3
+     ],
+     [
+      1100.4,
+      406
+     ],
+     [
+      1101.1,
+      390.6
+     ],
+     [
+      1101.8,
+      400.4
+     ],
+     [
+      1101.8,
+      410.9
+     ],
+     [
+      1101.8,
+      414.4
+     ],
+     [
+      1101.8,
+      423.5
+     ],
+     [
+      1102.5,
+      408.1
+     ],
+     [
+      1103.2,
+      396.2
+     ],
+     [
+      1103.2,
+      405.3
+     ],
+     [
+      1103.2,
+      410.2
+     ],
+     [
+      1103.2,
+      415.8
+     ],
+     [
+      1103.9,
+      400.4
+     ],
+     [
+      1104.6,
+      395.5
+     ],
+     [
+      1104.6,
+      406
+     ],
+     [
+      1105.3,
+      395.5
+     ],
+     [
+      1105.3,
+      399.7
+     ],
+     [
+      1105.3,
+      403.2
+     ],
+     [
+      1106,
+      396.2
+     ],
+     [
+      1106,
+      408.1
+     ],
+     [
+      1106.7,
+      409.5
+     ],
+     [
+      1107.4,
+      403.9
+     ],
+     [
+      1107.4,
+      415.8
+     ],
+     [
+      1108.1,
+      403.2
+     ],
+     [
+      1108.1,
+      403.9
+     ],
+     [
+      1108.1,
+      410.2
+     ],
+     [
+      1108.1,
+      415.1
+     ],
+     [
+      1108.8,
+      407.4
+     ],
+     [
+      1109.5,
+      395.5
+     ],
+     [
+      1109.5,
+      396.2
+     ],
+     [
+      1109.5,
+      410.2
+     ],
+     [
+      1110.2,
+      391.3
+     ],
+     [
+      1110.2,
+      417.2
+     ],
+     [
+      1110.9,
+      401.8
+     ],
+     [
+      1111.6,
+      407.4
+     ],
+     [
+      1111.6,
+      413
+     ],
+     [
+      1112.3,
+      401.8
+     ],
+     [
+      1113.7,
+      399.7
+     ],
+     [
+      1114.4,
+      385.7
+     ]
+    ]
+   },
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/7/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/7/satz"
+    },
+    "q": [
+     "Radio Tamazuj",
+     "Anadolu",
+     "Al Jazeera",
+     "zenith"
+    ],
+    "f": null,
+    "p": [
+     [
+      1089.9,
+      407.4
+     ],
+     [
+      1089.9,
+      408.8
+     ],
+     [
+      1090.6,
+      385.7
+     ],
+     [
+      1091.3,
+      385.7
+     ],
+     [
+      1091.3,
+      405.3
+     ],
+     [
+      1091.3,
+      413
+     ],
+     [
+      1092,
+      415.8
+     ],
+     [
+      1092.7,
+      387.1
+     ],
+     [
+      1092.7,
+      389.2
+     ],
+     [
+      1092.7,
+      389.9
+     ],
+     [
+      1092.7,
+      392.7
+     ],
+     [
+      1092.7,
+      398.3
+     ],
+     [
+      1092.7,
+      400.4
+     ],
+     [
+      1092.7,
+      401.1
+     ],
+     [
+      1092.7,
+      413.7
+     ],
+     [
+      1093.4,
+      396.2
+     ],
+     [
+      1093.4,
+      401.1
+     ],
+     [
+      1094.1,
+      407.4
+     ],
+     [
+      1094.1,
+      408.8
+     ],
+     [
+      1094.1,
+      412.3
+     ],
+     [
+      1094.1,
+      420
+     ],
+     [
+      1094.8,
+      408.1
+     ],
+     [
+      1095.5,
+      389.9
+     ],
+     [
+      1095.5,
+      403.9
+     ],
+     [
+      1095.5,
+      410.9
+     ],
+     [
+      1096.2,
+      403.9
+     ],
+     [
+      1096.2,
+      425.6
+     ],
+     [
+      1096.2,
+      426.3
+     ],
+     [
+      1096.9,
+      398.3
+     ],
+     [
+      1096.9,
+      421.4
+     ],
+     [
+      1098.3,
+      390.6
+     ],
+     [
+      1098.3,
+      402.5
+     ],
+     [
+      1098.3,
+      407.4
+     ],
+     [
+      1098.3,
+      408.1
+     ],
+     [
+      1098.3,
+      409.5
+     ],
+     [
+      1099,
+      389.9
+     ],
+     [
+      1099,
+      390.6
+     ],
+     [
+      1099.7,
+      399
+     ],
+     [
+      1099.7,
+      401.1
+     ],
+     [
+      1099.7,
+      413
+     ],
+     [
+      1100.4,
+      394.8
+     ],
+     [
+      1100.4,
+      403.9
+     ],
+     [
+      1100.4,
+      405.3
+     ],
+     [
+      1100.4,
+      406
+     ],
+     [
+      1101.1,
+      390.6
+     ],
+     [
+      1101.1,
+      414.4
+     ],
+     [
+      1101.8,
+      397.6
+     ],
+     [
+      1101.8,
+      400.4
+     ],
+     [
+      1101.8,
+      410.9
+     ],
+     [
+      1102.5,
+      406.7
+     ],
+     [
+      1102.5,
+      408.1
+     ],
+     [
+      1102.5,
+      409.5
+     ],
+     [
+      1102.5,
+      413.7
+     ],
+     [
+      1103.2,
+      396.2
+     ],
+     [
+      1103.2,
+      405.3
+     ],
+     [
+      1103.2,
+      408.8
+     ],
+     [
+      1103.2,
+      410.2
+     ],
+     [
+      1103.2,
+      410.9
+     ],
+     [
+      1103.2,
+      415.8
+     ],
+     [
+      1103.9,
+      400.4
+     ],
+     [
+      1104.6,
+      386.4
+     ],
+     [
+      1104.6,
+      395.5
+     ],
+     [
+      1104.6,
+      401.8
+     ],
+     [
+      1104.6,
+      409.5
+     ],
+     [
+      1104.6,
+      416.5
+     ],
+     [
+      1105.3,
+      392
+     ],
+     [
+      1105.3,
+      395.5
+     ],
+     [
+      1105.3,
+      399.7
+     ],
+     [
+      1105.3,
+      401.1
+     ],
+     [
+      1105.3,
+      403.2
+     ],
+     [
+      1106,
+      396.2
+     ],
+     [
+      1106,
+      408.1
+     ],
+     [
+      1106.7,
+      401.1
+     ],
+     [
+      1106.7,
+      409.5
+     ],
+     [
+      1107.4,
+      414.4
+     ],
+     [
+      1107.4,
+      415.8
+     ],
+     [
+      1107.4,
+      416.5
+     ],
+     [
+      1108.1,
+      403.2
+     ],
+     [
+      1108.1,
+      403.9
+     ],
+     [
+      1108.1,
+      405.3
+     ],
+     [
+      1108.1,
+      410.2
+     ],
+     [
+      1108.8,
+      422.1
+     ],
+     [
+      1109.5,
+      419.3
+     ],
+     [
+      1110.2,
+      391.3
+     ],
+     [
+      1110.9,
+      401.8
+     ],
+     [
+      1110.9,
+      406
+     ],
+     [
+      1110.9,
+      407.4
+     ],
+     [
+      1110.9,
+      417.2
+     ],
+     [
+      1111.6,
+      407.4
+     ],
+     [
+      1111.6,
+      413
+     ],
+     [
+      1113.7,
+      399.7
+     ]
+    ]
+   }
+  ],
+  "tote": [
+   {
+    "k": "Zivilisten",
+    "t": {
+     "$": "/text/eckdaten/zivil/text"
+    },
+    "h": ""
+   },
+   {
+    "k": "Soldaten und Kämpfer",
+    "t": {
+     "$": "/text/eckdaten/soldaten/text"
+    },
+    "h": ""
+   },
+   {
+    "k": "Nicht zuzuordnen",
+    "t": {
+     "$": "/text/eckdaten/unklar/text"
+    },
+    "h": ""
+   }
+  ],
+  "totq": [
+   "UCDP"
+  ],
+  "zeitraum": "April 2023 bis November 2026, die drei Kordofan-Staaten",
+  "anm": "",
+  "totst": {
+   "$": "/text/eckdaten/stand"
+  },
+  "narr": [
+   {
+    "n": {
+     "$": "/text/verlauf/gruppen/1/name"
+    },
+    "t": {
+     "$": "/text/narrative/0/konflikt/text"
+    },
+    "q": [
+     "Anadolu"
+    ]
+   },
+   {
+    "n": {
+     "$": "/text/verlauf/gruppen/2/name"
+    },
+    "t": {
+     "$": "/text/narrative/1/konflikt/text"
+    },
+    "q": [
+     "Associated Press"
+    ]
+   },
+   {
+    "n": {
+     "$": "/text/verlauf/gruppen/2/helfer/2/wer"
+    },
+    "t": {
+     "$": "/text/narrative/2/konflikt/text"
+    },
+    "q": [
+     "Human Rights Watch"
+    ]
+   }
+  ],
+  "n": [
+   [
+    "Kadugli",
+    1103.1,
+    416.1
+   ],
+   [
+    "Kauda",
+    1107.5,
+    415.4
+   ],
+   [
+    "al-Ubayyid",
+    1105.4,
+    400.1
+   ],
+   [
+    "Dilling",
+    1102.5,
+    408.4
+   ]
+  ],
+  "alt": {
+   "$": "/text/alt"
+  },
+  "vl": {
+   "$": "/text/vl"
+  },
+  "vo": {
+   "$": "/text/vo"
+  }
+ },
+ "suche": {
+  "g": [
+   "Armee und Regierung",
+   "Bewaffnete Miliz",
+   "Kämpfer der Nuba-Berge"
+  ],
+  "w": "ACLED-Forscherin Abdel Abuglake Alarm Anadolu Baumharz Belagerungen Beobachtergruppe Berge Cola Darfur EU-Sanktionen Einzelheiten Eissa Erdoğan Faschir Feuerpause Freiwillige Freiwilligen Frontlinie Gegenangriffen Geländegewinne Geschichte Getreide Gummiarabikum Haftar Haftars Harz Hauptfronten Heiban Hungertote Importeure Kadugli Khartum Kordofan Korridor Krankheit Kreis Kriegsseiten Libyens Mangelernährung Massentötungen Medienberichten Meuterei Meuterer Militärquellen Modell Mountains Nord-Kordofan Nord-Kordofans Nordostafrika Nuba Nuba-Berge Nuba-Bergen Nuhud Nutztiere Observatory Oslo Otoro Otoro-Kämpfer Pisten REACH RSF-Miliz Reihen SPLM-N Schwangere Sechstel Sicher Sperre Stillende Süßigkeiten Todesfälle Transporten Treffer Trockenzeit Türkische UCDP UN-Hilfe UN-gestützte Ubayyid Unsicherheit Uppsala Vermittlergruppe Vertretern Waffenteile Wagen Wahab Weiter West-Kordofan Zahlenproblem Zählweisen"
+ }
+}

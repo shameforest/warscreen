@@ -1,0 +1,942 @@
+{
+ "id": "aegypten-gefluechtete",
+ "text": {
+  "id": "aegypten-gefluechtete",
+  "name": "Ägypten, Geflüchtete aus dem Sudan",
+  "land": "Ägypten",
+  "region": "Nordafrika",
+  "lat": 29.9,
+  "lon": 31.2,
+  "alltag_land": "Ägypten",
+  "art": "zuflucht",
+  "art2": "herrschaft",
+  "kurz": "Hunderttausende flohen vor dem Krieg im Sudan nach Ägypten. Weil viele keine gültigen Papiere bekommen, drohen ihnen dort Festnahme und Abschiebung.",
+  "beginn_jahr": 2023,
+  "dauer_worte": "So lange, wie ein Kind fast die ganze Grundschule besucht",
+  "reichweite": "land",
+  "verlauf": {
+   "wo": "Ägypten liegt in Nordafrika am Mittelmeer. Südlich davon liegt der Sudan.",
+   "worum": "Menschen aus dem Sudan suchen hier Schutz, bekommen aber oft keine gültigen Papiere.",
+   "menschen": "Ohne gültige Papiere droht die Festnahme. Viele Kinder gehen nicht zur Schule.",
+   "bleibt": "Der Krieg trieb sehr viele Menschen her. Manche warten Jahre auf einen Termin im Amt.",
+   "gruppen": [
+    {
+     "k": "gefluechtete",
+     "typ": "menschen",
+     "name": "Geflüchtete",
+     "wer": "Menschen, die vor dem Krieg im Sudan geflohen sind.",
+     "will": null,
+     "q": [
+      2,
+      7
+     ],
+     "helfer": [
+      {
+       "wer": "Flüchtlingshilfe der Vereinten Nationen",
+       "womit": "Sie meldet Geflüchtete an und gibt Karten zum Schutz aus.",
+       "grund": "Das ist Auftrag der Vereinten Nationen: Ihre Charta verlangt, Frieden zu sichern und bei Not zusammenzuarbeiten.",
+       "eigen": null,
+       "q": [
+        1,
+        6,
+        12
+       ],
+       "kurz": null
+      }
+     ],
+     "anders": null
+    },
+    {
+     "k": "aegypten",
+     "typ": "regierung",
+     "name": "Ägyptens Regierung",
+     "wer": "Die Regierung, die Polizei und die Ämter des Landes.",
+     "will": "Sie sagt, sie schiebe Menschen nur nach dem Gesetz ab.",
+     "q": [
+      5
+     ],
+     "helfer": [
+      {
+       "wer": "Europäische Union",
+       "womit": "Sehr viel Geld von 2024 bis 2027. Ein kleiner Teil ist für Migration gedacht.",
+       "grund": "Die EU sagt: Ägypten ist ein wichtiger Partner und sorgt für Stabilität.",
+       "eigen": "Fachleute sagen: Europa will, dass weniger Menschen weiter nach Europa ziehen.",
+       "q": [
+        6,
+        9
+       ],
+       "kurz": null
+      }
+     ],
+     "anders": {
+      "text": "Die EU sagt: Es geht auch um den Schutz von Geflüchteten. Ägypten nimmt aber laut Human Rights Watch sogar Menschen mit gültiger Karte fest.",
+      "q": [
+       4,
+       6
+      ]
+     }
+    },
+    {
+     "k": "europa",
+     "typ": "ausland",
+     "name": "Europäische Union",
+     "wer": "Deutschland und andere Staaten in Europa. Sie zahlen Ägypten Geld.",
+     "will": "Sie will bei der Zuwanderung zusammenarbeiten.",
+     "q": [
+      6,
+      9
+     ],
+     "helfer": [
+      {
+       "wer": "Ägypten",
+       "womit": "Es bewacht die Grenzen und soll Geflüchtete von der Weiterreise abhalten.",
+       "grund": null,
+       "eigen": "Es bekommt dafür Geld und gilt als wichtiger Partner.",
+       "q": [
+        6,
+        7
+       ],
+       "kurz": null
+      }
+     ],
+     "anders": null
+    },
+    {
+     "k": "helfer",
+     "typ": "helfer",
+     "name": "Flüchtlingshilfe der UN",
+     "wer": "Das UN-Flüchtlingswerk UNHCR. Es registriert Geflüchtete.",
+     "will": null,
+     "q": [
+      1,
+      6
+     ],
+     "helfer": [
+      {
+       "wer": "Vereinigte Staaten (USA)",
+       "womit": "Sie zahlten viel, kürzten ihr Geld aber stark.",
+       "grund": null,
+       "eigen": null,
+       "q": [
+        1
+       ],
+       "kurz": null
+      }
+     ],
+     "anders": {
+      "text": "Das Flüchtlingswerk braucht mehr Geld, weil viele Menschen ankommen. Wichtige Geber zahlen aber weniger.",
+      "q": [
+       1
+      ]
+     }
+    }
+   ],
+   "stationen": [
+    {
+     "jahr": "2004",
+     "satz": "Menschen aus dem Sudan dürfen frei nach Ägypten ziehen.",
+     "warum": "Die beiden Länder haben das in einem Abkommen vereinbart.",
+     "q": [
+      7
+     ],
+     "lage": [],
+     "nr": "0",
+     "text": "Sudan und Ägypten vereinbaren 2004, dass ihre Bürger frei in das andere Land reisen und dort leben dürfen. Ägypten gilt vielen Sudanesen deshalb als sicherer Ort [7]."
+    },
+    {
+     "jahr": "2023",
+     "satz": "Im Sudan beginnt Krieg. Ägypten setzt die freie Einreise aus.",
+     "warum": null,
+     "q": [
+      7
+     ],
+     "lage": [],
+     "nr": "1",
+     "beginn": {
+      "$": "/text/eckdaten/beginn/hinweis"
+     },
+     "text": "Im April 2023 beginnt im Sudan der Krieg zwischen der Armee und der Miliz RSF. Viele Menschen wollen sich nach Ägypten retten [7]."
+    },
+    {
+     "jahr": "Juni 2023",
+     "satz": "Ägypten setzt das Abkommen über freie Reise aus. Viele nehmen danach gefährliche Wege durch die Wüste.",
+     "warum": null,
+     "q": [
+      7
+     ],
+     "lage": [
+      [
+       "aegypten",
+       "druck",
+       "gefluechtete"
+      ]
+     ],
+     "nr": "n0",
+     "text": "Zwei Monate später setzt Ägypten das Abkommen über die freie Reise aus. Viele nehmen danach gefährliche Wege durch die Wüste [7]."
+    },
+    {
+     "jahr": "2024",
+     "satz": "Die Europäische Union sagt Ägypten viel Geld zu. Ein Teil ist für das Thema Zuwanderung.",
+     "warum": null,
+     "q": [
+      6
+     ],
+     "lage": [
+      [
+       "europa",
+       "hilfe",
+       "aegypten"
+      ]
+     ],
+     "nr": "2",
+     "text": "Die EU vereinbart mit Ägypten ein Paket über 7,4 Milliarden Euro. Davon sind 200 Millionen für das Thema Migration bestimmt [6]."
+    },
+    {
+     "jahr": "Dezember 2024",
+     "satz": "Ägypten erlässt sein erstes Asylgesetz. Der Staat soll die Verfahren vom UN-Flüchtlingswerk übernehmen.",
+     "warum": null,
+     "q": [
+      1
+     ],
+     "lage": [
+      [
+       "aegypten",
+       "druck",
+       "gefluechtete"
+      ]
+     ],
+     "nr": "n1",
+     "text": "Im selben Jahr erlässt Ägypten sein erstes Asylgesetz. Damit soll der Staat die Verfahren übernehmen, die bisher das UN-Flüchtlingswerk führte [1]."
+    },
+    {
+     "jahr": "2025",
+     "satz": "Die Polizei nimmt mehr Geflüchtete fest.",
+     "warum": "Ihre Papiere sind abgelaufen. Die Ämter kommen laut Menschenrechtlern nicht hinterher.",
+     "q": [
+      4
+     ],
+     "lage": [
+      [
+       "aegypten",
+       "druck",
+       "gefluechtete"
+      ],
+      [
+       "europa",
+       "hilfe",
+       "aegypten"
+      ]
+     ],
+     "nr": "3",
+     "text": "Seit Ende 2025 nimmt die Polizei mehr Geflüchtete fest, deren Papiere abgelaufen sind. Human Rights Watch führt das auf den Rückstau in den Ämtern zurück [4]."
+    },
+    {
+     "jahr": "2026",
+     "satz": "Ein Gericht ordnet an, Menschen in den Sudan abzuschieben. Den Helfern fehlt Geld.",
+     "warum": "Diesen Menschen fehlten gültige Papiere.",
+     "q": [
+      1,
+      3,
+      9
+     ],
+     "lage": [
+      [
+       "aegypten",
+       "druck",
+       "gefluechtete"
+      ],
+      [
+       "helfer",
+       "hilfe",
+       "gefluechtete"
+      ],
+      [
+       "europa",
+       "hilfe",
+       "aegypten"
+      ]
+     ],
+     "nr": "4",
+     "text": "Ein Gericht ordnet an, Menschen ohne gültige Papiere in den Sudan abzuschieben, wo weiter Krieg herrscht. Gleichzeitig fehlt den Helfern Geld [1][3][9]."
+    },
+    {
+     "jahr": "Dezember 2026",
+     "satz": "Dem UN-Flüchtlingswerk fehlen gut zwei Drittel des Geldes für dieses Jahr. Viele Familien bekommen keine Unterstützung.",
+     "warum": null,
+     "q": [
+      1
+     ],
+     "lage": [],
+     "nr": "n2",
+     "text": "Am Jahresende fehlen dem UN-Flüchtlingswerk gut zwei Drittel des Geldes für 2026. Viele Familien bekommen deshalb keine Unterstützung [1]."
+    }
+   ]
+  },
+  "entstehung": "Ein Abkommen von 2004 erlaubte Menschen aus dem Sudan und aus Ägypten, frei in das andere Land zu reisen und dort zu leben. Ägypten galt vielen Sudanesen deshalb als sicherer Ort. Im April 2023 begann im Sudan der Krieg zwischen der Armee und der Miliz RSF. Im Juni 2023 setzte Ägypten das Abkommen aus. Viele nahmen danach gefährliche Wege durch die Wüste [7]. Im März 2024 vereinbarte die EU mit Ägypten ein Paket über 7,4 Milliarden Euro, davon 200 Millionen für Migration [6]. Im Dezember 2024 erließ Ägypten sein erstes Asylgesetz. Es überträgt die Asylverfahren vom UN-Flüchtlingswerk UNHCR auf den Staat [1]. Seit Ende 2025 nimmt die Polizei vermehrt Geflüchtete fest, deren Aufenthaltserlaubnis abgelaufen ist. Human Rights Watch führt das auf den Rückstau in den Behörden zurück [4].",
+  "stand": "Am 16. Dezember 2026 berichtete das ägyptische Medium Zawia3, dass dem UN-Flüchtlingswerk im Land gut zwei Drittel des Geldes für dieses Jahr fehlen. Viele Familien bekommen keine Unterstützung. Zugleich soll ein neuer staatlicher Ausschuss die Asylverfahren übernehmen [1]. Termine für die Aufenthaltserlaubnis reichen teils bis 2028. Wer wartet, kann bei einer Kontrolle festgenommen werden, auch mit gültigem UN-Ausweis [4]. Am 8. Dezember wurde bekannt, dass ein Gericht östlich von Kairo die Abschiebung von 23 Menschen aus dem Sudan anordnete, weil ihnen gültige Aufenthaltspapiere fehlten. Ob sie als Geflüchtete registriert waren, ist unklar [3]. Zwei der drei Registrierungsstellen des Flüchtlingswerks sind geschlossen, und viele Kinder aus dem Sudan gehen nicht zur Schule. Viele Menschen kehren in den Sudan zurück. Behörden nennen das freiwillig, Fachleute bezweifeln es [6].",
+  "stand_datum": "2026-12-16",
+  "ausblick": "Der Staat hat ab August 2026 sechs Monate Zeit, die Asylverfahren zu übernehmen. Die Frist endet damit etwa im Februar 2027 und lässt sich verlängern [1][4]. Offen ist, wie viel Geld das UN-Flüchtlingswerk 2027 bekommt. Die EU will noch eine letzte Rate von 1,5 Milliarden Euro zahlen, wenn Ägypten die restlichen Bedingungen erfüllt [9]. Besserung hieße: Wartende bekommen gültige Papiere, UN-Ausweise zählen bei Kontrollen, und niemand wird während seines Asylverfahrens abgeschoben.",
+  "umstritten": "Registriert sind rund 843.000 Menschen aus dem Sudan [8], Medien nennen etwa 1,5 Millionen Angekommene [2]. Amtliche Zahlen zu Abschiebungen fehlen. Genannt werden mehr als 5.500 seit November 2025 [5] und über 10.000 ohne Zeitraum [1].",
+  "blickwinkel": [
+   {
+    "wer": "Geflüchtete Frauen aus dem Sudan",
+    "sicht": "Eine frühere Ärztin putzt heute Häuser. Ihre Aufenthaltserlaubnis kam rund ein Jahr zu spät. Eine Chemieingenieurin kann die Schule für ihre Kinder nicht bezahlen, nur eine Tochter lernt in einem kostenlosen Programm. Eine dritte Mutter soll mehr Miete zahlen und wünscht sich ein festes Zuhause.",
+    "q": [
+     2
+    ]
+   },
+   {
+    "wer": "Regierung Ägyptens",
+    "sicht": "Der staatliche Informationsdienst weist den Vorwurf einer breiten Kampagne zurück. Abgeschoben werde nur nach rechtlichen Verfahren, wenn jemand Gesetze verletzt habe oder die Sicherheit gefährde. Einzelfälle zeigten keine Politik des Staates.",
+    "q": [
+     5
+    ]
+   },
+   {
+    "wer": "Ägyptische Menschenrechtlerinnen und Menschenrechtler",
+    "sicht": "Lobna Darwish von der Egyptian Initiative for Personal Rights sagt, das Völkerrecht verbiete Abschiebungen in den Sudan auch bei Menschen ohne Registrierung. Das neue Asylrecht schütze während des Verfahrens nicht ausdrücklich davor.",
+    "q": [
+     1
+    ]
+   },
+   {
+    "wer": "Europäische Union",
+    "sicht": "Die EU-Kommission stellte im Juli 2026 fest, Ägypten habe die Bedingungen für die nächste Rate erfüllt, auch die politischen. Die Zusammenarbeit bei der Migration nennt sie als Teil der Partnerschaft. Die Lage der Geflüchteten erwähnt die Mitteilung nicht.",
+    "q": [
+     9
+    ]
+   }
+  ],
+  "groesse": [
+   {
+    "worte": "Beim UN-Flüchtlingswerk in Ägypten sind mehr Menschen aus dem Sudan registriert, als in Frankfurt am Main leben.",
+    "beleg": {
+     "zahl": "842.895 Menschen aus dem Sudan",
+     "bezug": "Beim UNHCR in Ägypten registrierte Geflüchtete und Asylsuchende aus dem Sudan; Frankfurt hat rund 760.000 Einwohner",
+     "stand": "2026-11-30",
+     "q": [
+      8
+     ]
+    }
+   },
+   {
+    "worte": "Nach Schätzung einer ägyptischen Menschenrechtsorganisation haben etwa vier von fünf Geflüchteten keine gültige Aufenthaltserlaubnis.",
+    "beleg": {
+     "zahl": "rund 80 %",
+     "bezug": "Schätzung der Egyptian Initiative for Personal Rights für alle Geflüchteten in Ägypten; Save the Children nennt für Menschen aus dem Sudan rund 60 %",
+     "stand": "2026-12-16",
+     "q": [
+      1,
+      2
+     ]
+    }
+   },
+   {
+    "worte": "Von drei Euro, die das UN-Flüchtlingswerk in Ägypten für dieses Jahr braucht, ist nur etwa einer angekommen.",
+    "beleg": {
+     "zahl": "42,6 von 133,5 Millionen US-Dollar, 32 %",
+     "bezug": "Eingegangenes Geld im Verhältnis zum Bedarf des UNHCR in Ägypten für 2026",
+     "stand": "2026-12-16",
+     "q": [
+      1
+     ]
+    }
+   }
+  ],
+  "warum": {
+   "text": "Die EU zahlt Ägypten viel Geld, auch damit weniger Menschen nach Europa weiterziehen [7]. Wer über die Abschiebungen berichtet, muss über dieses Geld mitreden. Dazu fehlen die gewohnten Bilder von Zeltlagern: Die Geflüchteten wohnen in Kairo, Alexandria und anderen Städten [11]. Festnahmen an einer Straßenkontrolle sieht kaum jemand. Deutschsprachige Berichte gibt es, etwa bei ZDFheute und taz. Der ZDF-Beitrag entstand, als es um die EU-Milliarden ging. Kommt das Thema Sudan in die Nachrichten, steht meist der Krieg selbst im Vordergrund.",
+   "gruende": [
+    "verstrickung",
+    "anlass",
+    "ueberlagerung"
+   ],
+   "art": "einschätzung"
+  },
+  "deutschland": {
+   "text": "Deutschland trägt als EU-Mitglied das Abkommen mit Ägypten mit. Am 9. Dezember 2026 führten beide Außenminister in Kairo den ersten strategischen Dialog. Ihre Erklärung nennt Handel, Verteidigung, Fachkräfte und den Sudan, aber nicht die Geflüchteten in Ägypten [10]."
+  },
+  "deutsch_lesen": [
+   {
+    "medium": "ZDFheute",
+    "titel": "Flüchtlings-Deal: Was die EU-Milliarden in Ägypten gebracht haben",
+    "datum": "2026-08-09",
+    "url": "https://www.zdfheute.de/politik/eu-aegypten-fluechtlinge-deal-umsetzung-100.html"
+   },
+   {
+    "medium": "taz",
+    "titel": "Sudan-Flüchtlinge in Ägypten: Deportation oder Tod",
+    "datum": "2026-04-12",
+    "url": "https://taz.de/Sudan-Fluechtlinge-in-Aegypten/!6169928/"
+   }
+  ],
+  "echo": {
+   "bundestag": {
+    "n": 2,
+    "titel": "Ägypten und Sudan zusammen"
+   },
+   "wiki": {
+    "n": 46,
+    "titel": "Flüchtlingskrise im Sudan 2023"
+   }
+  },
+  "quellen": [
+   {
+    "n": 1,
+    "titel": "Without Aid or Residency: UNHCR Funding Cuts and Egypt’s New Asylum Law Leave Refugees Trapped",
+    "hrsg": "Zawia3, Ägypten",
+    "datum": "2026-12-16",
+    "url": "https://zawia3.com/en/refugee-aid/",
+    "typ": "medien",
+    "kontext": "Unabhängiges ägyptisches Medium; sprach mit Geflüchteten, UNHCR und Ausschuss antworteten nicht"
+   },
+   {
+    "n": 2,
+    "titel": "Sudanese mothers who fled war struggle to survive in Egypt",
+    "hrsg": "The New Arab",
+    "datum": "2026-12-22",
+    "url": "https://www.newarab.com/features/sudanese-mothers-who-fled-war-struggle-survive-egypt",
+    "typ": "medien",
+    "kontext": "Reportage aus Kairo, Namen geändert; Kontakt und Zahlen teils über Save the Children"
+   },
+   {
+    "n": 3,
+    "titel": "Egypt orders deportation of 23 Sudanese amid residency crisis",
+    "hrsg": "The Sudan Times",
+    "datum": "2026-12-10",
+    "url": "https://thesudantimes.com/sudan/egypt-orders-deportation-of-23-sudanese-amid-residency-crisis/",
+    "typ": "medien",
+    "kontext": "Sudanesisches Onlinemedium; stützt sich auf ägyptische Gerichtsberichte, keine Antwort der Behörden"
+   },
+   {
+    "n": 4,
+    "titel": "Egypt: Refugees, Asylum Seekers Arrested, Deported",
+    "hrsg": "Human Rights Watch",
+    "datum": "2026-07-07",
+    "url": "https://www.hrw.org/news/2026/07/07/egypt-refugees-asylum-seekers-arrested-deported",
+    "typ": "ngo",
+    "kontext": "Menschenrechtsorganisation; 19 Interviews im April und Mai 2026, das Außenministerium antwortete nicht"
+   },
+   {
+    "n": 5,
+    "titel": "Sudan's war refugees describe horrors in Egypt's jails, surging deportations",
+    "hrsg": "Reuters, über Al-Monitor",
+    "datum": "2026-06-24",
+    "url": "https://www.al-monitor.com/originals/2026/06/sudans-war-refugees-describe-horrors-egypts-jails-surging-deportations",
+    "typ": "medien",
+    "kontext": "Agenturrecherche mit 45 Geflüchteten; die Abschiebezahl stammt von drei anonymen Beamten"
+   },
+   {
+    "n": 6,
+    "titel": "Sudanese refugees in Egypt caught between war, borders and European money",
+    "hrsg": "InfoMigrants",
+    "datum": "2026-11-10",
+    "url": "https://www.infomigrants.net/en/post/74640/sudanese-refugees-in-egypt-caught-between-war-borders-and-european-money",
+    "typ": "medien",
+    "kontext": "Portal europäischer Auslandssender, von der EU mitfinanziert; fasst Studien und Berichte zusammen"
+   },
+   {
+    "n": 7,
+    "titel": "Sudan-Flüchtlinge in Ägypten: Deportation oder Tod",
+    "hrsg": "taz",
+    "datum": "2026-04-12",
+    "url": "https://taz.de/Sudan-Fluechtlinge-in-Aegypten/!6169928/",
+    "typ": "medien",
+    "kontext": "Bericht der Autorin Aya Sammani; deutliche Kritik an Ägypten und der EU"
+   },
+   {
+    "n": 8,
+    "titel": "Egypt: Registered Refugees and Asylum-Seekers",
+    "hrsg": "UNHCR, UN-Flüchtlingswerk",
+    "datum": "2026-11-30",
+    "url": "https://data.unhcr.org/en/country/egy",
+    "typ": "un",
+    "kontext": "Laufende Statistik; zählt nur Registrierte, rund 160.000 weitere warteten im April auf Bearbeitung"
+   },
+   {
+    "n": 9,
+    "titel": "European Union disburses €1.5 billion to Egypt under Macro-Financial Assistance programme",
+    "hrsg": "EU-Vertretung in Ägypten",
+    "datum": "2026-07-29",
+    "url": "https://www.eeas.europa.eu/delegations/egypt/european-union-disburses-eur15-billion-egypt-under-macro-financial-assistance-programme_en",
+    "typ": "staat",
+    "kontext": "Mitteilung des Geldgebers in eigener Sache; prüft die Lage der Geflüchteten nicht"
+   },
+   {
+    "n": 10,
+    "titel": "Joint Statement by Minister of Foreign Affairs of the Arab Republic of Egypt and Minister of Foreign Affairs of the Federal Republic of Germany on the First session of the Ministerial Strategic Dialogue",
+    "hrsg": "Auswärtiges Amt",
+    "datum": "2026-12-09",
+    "url": "https://www.auswaertiges-amt.de/en/newsroom/news/2814808-2814808",
+    "typ": "staat",
+    "kontext": "Abgestimmter Text zweier Regierungen; zeigt, was beide öffentlich betonen wollen"
+   },
+   {
+    "n": 11,
+    "titel": "Refugee Context in Egypt",
+    "hrsg": "UNHCR Ägypten",
+    "datum": "2026-06",
+    "url": "https://www.unhcr.org/eg/refugee-context-egypt",
+    "typ": "un",
+    "kontext": "Überblick des UN-Flüchtlingswerks, Zahlen von Ende Juni 2026; wirbt zugleich für die eigene Arbeit"
+   },
+   {
+    "n": 12,
+    "titel": "Charta der Vereinten Nationen, Kapitel I: Ziele und Grundsätze",
+    "hrsg": "Vereinte Nationen",
+    "datum": "1945-06-26",
+    "url": "https://www.un.org/en/about-us/un-charter/chapter-1",
+    "typ": "un",
+    "kontext": "Gründungsvertrag von 1945. Er nennt die Ziele der Vereinten Nationen, nicht diesen Ort."
+   }
+  ],
+  "opfer": null,
+  "narrative": [
+   {
+    "k": "europa",
+    "konflikt": {
+     "text": "Die EU nennt Ägypten einen wichtigen Partner. Es habe die Bedingungen für neues Geld erfüllt.",
+     "q": [
+      6,
+      9
+     ]
+    },
+    "ziele": {
+     "text": "Das EU-Parlament sagt, die Hilfe solle eine neue Flüchtlingskrise verhindern.",
+     "q": [
+      6,
+      9
+     ]
+    },
+    "gegner": null,
+    "unterstuetzer": []
+   },
+   {
+    "k": "aegypten",
+    "konflikt": {
+     "text": "Ägypten sagt, abgeschoben werde nur nach dem Gesetz. Eine große Kampagne gegen Geflüchtete gebe es nicht.",
+     "q": [
+      5,
+      6
+     ]
+    },
+    "ziele": {
+     "text": "Beamte sagen, die Aufnahme koste viel. Ägypten brauche mehr Hilfe von außen.",
+     "q": [
+      5,
+      6
+     ]
+    },
+    "gegner": null,
+    "unterstuetzer": [
+     {
+      "wer": "Europäische Union",
+      "konflikt": null,
+      "ziele": {
+       "text": "Die EU nennt Ägypten einen wichtigen Partner, der für Stabilität sorge.",
+       "q": [
+        6,
+        9
+       ]
+      },
+      "gegner": null
+     }
+    ]
+   }
+  ],
+  "befunde": [
+   {
+    "zu": "Geflüchtete",
+    "text": "Human Rights Watch fand: Sogar Menschen mit gültiger Karte der Vereinten Nationen wurden festgenommen.",
+    "q": [
+     4
+    ]
+   },
+   {
+    "zu": "Ägyptens Regierung",
+    "text": "Reuters und Human Rights Watch belegen Festnahmen trotz gültiger Papiere. Laut Beamten wurden seit Ende 2025 Tausende abgeschoben, vorher etwa 100 im Jahr.",
+    "q": [
+     4,
+     5
+    ]
+   },
+   {
+    "zu": "Europäische Union",
+    "text": "Ägypten nimmt viele Geflüchtete auf. Human Rights Watch berichtet von Festnahmen und Abschiebungen.",
+    "q": [
+     1,
+     4
+    ]
+   },
+   {
+    "zu": "Flüchtlingshilfe der UN",
+    "text": "Zwei von drei Stellen zur Anmeldung sind geschlossen. Viele Menschen warten deshalb Monate auf Papiere.",
+    "q": [
+     6
+    ]
+   }
+  ],
+  "stimmen": [
+   {
+    "wer": "Geflüchtete",
+    "text": "Sie sagen: Arzt, Miete und Schule können wir kaum bezahlen. Eine Mutter bekam ihre Papiere erst ein Jahr zu spät.",
+    "q": [
+     2
+    ]
+   },
+   {
+    "wer": "Geflüchtete",
+    "text": "Im Sudan ist weiter Krieg. Deshalb wollen viele nicht zurück.",
+    "q": [
+     6
+    ]
+   },
+   {
+    "wer": "Flüchtlingshilfe der UN",
+    "text": "Das Flüchtlingswerk der Vereinten Nationen sagt: Uns fehlt der größte Teil des Geldes.",
+    "q": [
+     1
+    ]
+   }
+  ],
+  "eckdaten": {
+   "beginn": {
+    "text": "2023",
+    "hinweis": "Flucht vor dem Krieg im Sudan",
+    "q": [
+     7
+    ]
+   },
+   "rechte": [
+    {
+     "text": "Die Polizei nimmt Geflüchtete fest und schiebt sie ab, auch mit gültiger UN-Karte. Ägypten spricht von Einzelfällen.",
+     "q": [
+      4,
+      5
+     ]
+    }
+   ],
+   "kein": {
+    "text": "Hier geht es nicht um einen Krieg vor Ort",
+    "hinweis": "Die Menschen flohen vor dem Krieg im Sudan."
+   },
+   "anmerkung": "",
+   "quellen": {},
+   "stand": "2026-12-23"
+  },
+  "zuletzt": [
+   {
+    "d": "2026-12-08",
+    "ort": [
+     "Badr",
+     1107.7,
+     278.2
+    ],
+    "q": [
+     {
+      "h": "The Sudan Times",
+      "d": "2026-12-10",
+      "k": "Sudanesisches Onlinemedium; stützt sich auf ägyptische Gerichtsberichte, keine Antwort der Behörden",
+      "u": "https://thesudantimes.com/sudan/egypt-orders-deportation-of-23-sudanese-amid-residency-crisis/"
+     }
+    ],
+    "st": 6,
+    "satz": "Es wird bekannt, dass ein Gericht bei Kairo die Abschiebung von 23 Menschen aus dem Sudan anordnet.",
+    "mehr": "Laut Behörden hatten sie keine gültigen Papiere für den Aufenthalt. Jeder soll außerdem 2.000 Pfund Strafe zahlen.",
+    "offen": "Ob sie als Geflüchtete registriert sind und wann sie gehen müssen."
+   },
+   {
+    "d": "2026-12-16",
+    "ort": [
+     "Kairo",
+     1105.2,
+     278.9
+    ],
+    "q": [
+     {
+      "h": "Zawia3, Ägypten",
+      "d": "2026-12-16",
+      "k": "Unabhängiges ägyptisches Medium; sprach mit Geflüchteten, UNHCR und Ausschuss antworteten nicht",
+      "u": "https://zawia3.com/en/refugee-aid/"
+     }
+    ],
+    "st": 7,
+    "satz": "Dem UN-Flüchtlingswerk fehlen in Ägypten gut zwei Drittel des Geldes für 2026. Viele Familien verlieren ihre Hilfe.",
+    "mehr": "Pro Person hatte es 2022 noch 126 Dollar, im September 2026 waren es 35. Ein staatlicher Ausschuss soll künftig über Asyl entscheiden.",
+    "offen": "Wann der Ausschuss ganz übernimmt. Zwei Organisationen nennen den Übergang unklar."
+   }
+  ],
+  "alt": "Sudanesische Geflüchtete in Ägypten",
+  "vl": "Ägypten",
+  "vo": "Geflüchtete aus dem Sudan"
+ },
+ "karte": {
+  "id": "aegypten-gefluechtete",
+  "name": {
+   "$": "/text/name"
+  },
+  "land": {
+   "$": "/text/land"
+  },
+  "region": {
+   "$": "/text/region"
+  },
+  "art": {
+   "$": "/text/art"
+  },
+  "art2": {
+   "$": "/text/art2"
+  },
+  "kurz": {
+   "$": "/text/kurz"
+  },
+  "stand_datum": {
+   "$": "/text/stand_datum"
+  },
+  "beginn_jahr": {
+   "$": "/text/beginn_jahr"
+  },
+  "x": 1105,
+  "y": 279.9,
+  "bekannt": false,
+  "krise": "folgen",
+  "karte": {
+   "wer": "Sudans Armee VS RSF-Miliz;;Betroffen: Geflüchtete in Ägypten",
+   "seit": {
+    "$": "/text/eckdaten/beginn/text"
+   },
+   "warum": "Im Sudan kämpfen seit April 2023 Armee und RSF um die Macht. Viele flohen nach Ägypten. Das Land beendete die freie Einreise, ohne gültige Papiere drohen Haft und Abschiebung.",
+   "tote": "Hier wird nicht gekämpft.",
+   "folgen": "Rund 843.000 Menschen aus dem Sudan sind hier als Geflüchtete registriert."
+  },
+  "folgen": [
+   "flucht"
+  ],
+  "neu": "2026-12-22",
+  "nz": {
+   "d": "2026-12-16",
+   "k": "Hilfe für Geflüchtete fehlt",
+   "o": "Ägypten"
+  },
+  "alt": {
+   "$": "/text/alt"
+  },
+  "vl": {
+   "$": "/text/vl"
+  },
+  "vo": {
+   "$": "/text/vo"
+  }
+ },
+ "teilen": {
+  "id": "aegypten-gefluechtete",
+  "name": {
+   "$": "/text/name"
+  },
+  "land": {
+   "$": "/text/land"
+  },
+  "stand": {
+   "$": "/text/stand_datum"
+  },
+  "x": 1105,
+  "y": 279.9,
+  "seit": {
+   "$": "/text/eckdaten/beginn/text"
+  },
+  "wer": {
+   "$": "/karte/karte/wer"
+  },
+  "warum": {
+   "$": "/karte/karte/warum"
+  },
+  "worum": {
+   "$": "/text/verlauf/worum"
+  },
+  "q": [
+   "taz",
+   "InfoMigrants",
+   "Zawia3",
+   "Human Rights Watch"
+  ],
+  "st": [
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/0/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/0/satz"
+    },
+    "q": [
+     "taz"
+    ],
+    "f": null,
+    "p": []
+   },
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/1/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/1/satz"
+    },
+    "q": [
+     "taz"
+    ],
+    "f": null,
+    "p": []
+   },
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/2/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/2/satz"
+    },
+    "q": [
+     "taz"
+    ],
+    "f": null,
+    "p": []
+   },
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/3/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/3/satz"
+    },
+    "q": [
+     "InfoMigrants"
+    ],
+    "f": null,
+    "p": []
+   },
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/4/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/4/satz"
+    },
+    "q": [
+     "Zawia3"
+    ],
+    "f": null,
+    "p": []
+   },
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/5/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/5/satz"
+    },
+    "q": [
+     "Human Rights Watch"
+    ],
+    "f": null,
+    "p": []
+   },
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/6/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/6/satz"
+    },
+    "q": [
+     "Zawia3",
+     "The Sudan Times",
+     "EU-Vertretung in Ägypten"
+    ],
+    "f": null,
+    "p": []
+   },
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/7/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/7/satz"
+    },
+    "q": [
+     "Zawia3"
+    ],
+    "f": null,
+    "p": []
+   }
+  ],
+  "tote": [],
+  "totq": [],
+  "zeitraum": "",
+  "anm": "",
+  "totst": {
+   "$": "/text/eckdaten/stand"
+  },
+  "narr": [
+   {
+    "n": {
+     "$": "/text/verlauf/gruppen/1/helfer/0/wer"
+    },
+    "t": {
+     "$": "/text/narrative/0/konflikt/text"
+    },
+    "q": [
+     "InfoMigrants",
+     "EU-Vertretung in Ägypten"
+    ]
+   },
+   {
+    "n": {
+     "$": "/text/verlauf/gruppen/1/name"
+    },
+    "t": {
+     "$": "/text/narrative/1/konflikt/text"
+    },
+    "q": [
+     "Reuters",
+     "InfoMigrants"
+    ]
+   }
+  ],
+  "n": [
+   [
+    "Assuan",
+    1116.6,
+    320.8
+   ],
+   [
+    "Argin",
+    1108.9,
+    335.9
+   ],
+   [
+    "Kairo",
+    1105.2,
+    278.8
+   ],
+   [
+    "Gizeh",
+    1104.9,
+    279.1
+   ]
+  ],
+  "alt": {
+   "$": "/text/alt"
+  },
+  "vl": {
+   "$": "/text/vl"
+  },
+  "vo": {
+   "$": "/text/vo"
+  }
+ },
+ "suche": {
+  "g": [
+   "Ägyptens Regierung",
+   "Europäische Union",
+   "Flüchtlingshilfe der UN"
+  ],
+  "w": "Abgeschoben Abschiebung Alexandria Amtliche Angekommene Anmeldung Asylgesetz Asylrecht Asylsuchende Asylverfahren Asylverfahrens Aufenthaltserlaubnis Aufenthaltspapiere Beamten Chemieingenieurin Children Darwish Diesen EU-Milliarden EU-Mitglied EU-Parlament Egyptian Eingegangenes Einreise Einzelfälle Fachkräfte Flüchtlingshilfe Flüchtlingskrise Flüchtlingswerk Flüchtlingswerks Frankfurt Genannt Gesetze Helfern Informationsdienst Initiative Kairo Kampagne Karten Kommt Kontrollen Lobna Main Menschenrechtlerinnen Menschenrechtlern Miete Mitteilung Nordafrika Paket Papiere Partnerschaft Personal Rate Registriert Registrierung Registrierungsstellen Reise Rückstau Save Sogar Stabilität Straßenkontrolle Sudanesen Sudanesische Südlich Termine Tochter UN-Ausweis UN-Ausweise UN-Flüchtlingswerk Verfahrens Vordergrund Völkerrecht Wartende Weiterreise Wichtige ZDF-Beitrag Zawia3 Zeltlagern Zuwanderung Ägyptens Ägyptische Ärztin"
+ }
+}

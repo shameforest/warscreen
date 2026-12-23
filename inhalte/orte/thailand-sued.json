@@ -1,0 +1,1663 @@
+{
+ "id": "thailand-sued",
+ "text": {
+  "id": "thailand-sued",
+  "name": "Thailand (Pattani, Yala, Narathiwat)",
+  "land": "Thailand",
+  "region": "Südostasien und Pazifik",
+  "lat": 6.5,
+  "lon": 101.3,
+  "alltag_land": "Thailand",
+  "art": "krieg",
+  "art2": null,
+  "kurz": "In Thailands äußerstem Süden kämpfen malaiisch-muslimische Rebellen gegen den Staat. Als im Dezember 2026 neue Gespräche anstanden, gab es wieder Angriffe.",
+  "beginn_jahr": 2004,
+  "dauer_worte": "Wer beim Wiederaufflammen geboren wurde, ist heute erwachsen",
+  "reichweite": "region",
+  "verlauf": {
+   "wo": "Thailand liegt in Südostasien. Der äußerste Süden grenzt an Malaysia.",
+   "worum": "Kämpfer im Süden wollen mehr Selbstbestimmung oder einen eigenen Staat.",
+   "menschen": "Es gibt Anschläge und viele Kontrollen. Menschen können wochenlang ohne Anklage festgehalten werden.",
+   "bleibt": "Die Regierung will keinen neuen Staat. Und es ist unklar, wer für alle Kämpfer sprechen kann.",
+   "gruppen": [
+    {
+     "k": "kaempfer",
+     "typ": "bewaffnete",
+     "name": "Kämpfer im Süden",
+     "wer": "Malaiische Muslime. Ihre größte Gruppe heißt BRN.",
+     "will": "Mal nennen sie Selbstverwaltung als Ziel, mal einen eigenen Staat.",
+     "q": [
+      5,
+      11
+     ],
+     "helfer": [
+      {
+       "wer": "Teile der Behörden in Malaysia",
+       "womit": "Ein Forscher sagt: Viele Anführer leben dort ungestört, mit stiller Hilfe einiger Beamter.",
+       "grund": null,
+       "eigen": "Er sagt: Dahinter steckt die Sorge um verwandte Malaien in Thailand.",
+       "q": [
+        10,
+        4
+       ],
+       "kurz": null
+      }
+     ],
+     "anders": {
+      "text": "Malaysia vermittelt zwischen beiden Seiten. Thailands Regierungschef sagt: Beide Länder wollen Frieden. Der Sprecher der Kämpfer will dagegen weiterkämpfen.",
+      "q": [
+       1,
+       2,
+       11
+      ]
+     }
+    },
+    {
+     "k": "staat",
+     "typ": "regierung",
+     "name": "Regierung Thailands",
+     "wer": "Die Regierung in Bangkok mit Armee und Polizei",
+     "will": "Sie will keine Abspaltung, spricht aber über mehr Selbstverwaltung.",
+     "q": [
+      1,
+      3
+     ],
+     "helfer": [
+      {
+       "wer": "Malaysia",
+       "womit": "Es vermittelt seit 2013 Gespräche mit den Kämpfern.",
+       "grund": null,
+       "eigen": null,
+       "q": [
+        2
+       ],
+       "kurz": null,
+       "ab": 2013
+      }
+     ],
+     "anders": {
+      "text": "Manche Beamte in Thailand misstrauen dem Vermittler. Sie glauben, Malaysia wolle ihr Land schwächen.",
+      "q": [
+       10
+      ]
+     }
+    },
+    {
+     "k": "familien",
+     "typ": "menschen",
+     "name": "Familien im Süden",
+     "wer": "Viele sind malaiische Muslime.",
+     "will": "Manche hoffen auf Gerechtigkeit und fürchten, als Aufständische zu gelten.",
+     "q": [
+      2,
+      7
+     ],
+     "helfer": [
+      {
+       "wer": "Frauennetzwerk für Frieden in Pattani",
+       "womit": "Es macht bekannt, wie Soldaten Menschen festnehmen, auch ohne echten Verdacht.",
+       "grund": null,
+       "eigen": null,
+       "q": [
+        4
+       ],
+       "kurz": "Frauennetzwerk",
+       "ab": 2026
+      }
+     ],
+     "anders": null
+    },
+    {
+     "k": "malaysia",
+     "typ": "ausland",
+     "name": "Malaysia",
+     "wer": "Das Nachbarland vermittelt seit 2013 Gespräche.",
+     "will": null,
+     "q": [
+      2
+     ],
+     "helfer": [],
+     "anders": null
+    }
+   ],
+   "stationen": [
+    {
+     "jahr": "1786",
+     "satz": "Thailand, damals Siam, erobert ein malaiisches Reich im Süden.",
+     "warum": null,
+     "q": [
+      4
+     ],
+     "lage": [
+      [
+       "staat",
+       "gewalt",
+       "familien"
+      ]
+     ],
+     "nr": "0",
+     "text": "1786 erobert Siam, das heutige Thailand, das malaiische Sultanat Patani im Süden [4]."
+    },
+    {
+     "jahr": "1909",
+     "satz": "Das Gebiet bleibt zum größten Teil bei Thailand. Später soll überall dieselbe Kultur gelten.",
+     "warum": "Die Regierung will ein Land mit gemeinsamer, buddhistisch geprägter Kultur.",
+     "q": [
+      4
+     ],
+     "lage": [
+      [
+       "familien",
+       "streit",
+       "staat"
+      ]
+     ],
+     "nr": "1",
+     "text": "Ein Vertrag mit Großbritannien legt 1909 fest, dass der größte Teil bei Siam bleibt. Später will Bangkok überall eine buddhistisch geprägte Kultur durchsetzen. Im Süden lehnen das viele ab [4]."
+    },
+    {
+     "jahr": "2004",
+     "satz": "Die Gewalt im Süden flammt neu auf.",
+     "warum": "Die Kämpfer sagen, der Staat benachteilige ihre Sprache und Kultur.",
+     "q": [
+      2,
+      11
+     ],
+     "lage": [
+      [
+       "kaempfer",
+       "kampf",
+       "staat"
+      ]
+     ],
+     "nr": "2",
+     "beginn": {
+      "$": "/text/eckdaten/beginn/hinweis"
+     },
+     "text": "Seit Mitte des vorigen Jahrhunderts kämpfen dort Gruppen gegen den Staat. 2004 flammt die Gewalt neu auf. Die Kämpfer sagen, der Staat benachteilige ihre Sprache und Kultur [2][11]."
+    },
+    {
+     "jahr": "2006",
+     "satz": "In keinem Jahr seit 2004 sind hier mehr Tote durch Gewalt belegt: rund 540.",
+     "warum": null,
+     "q": [
+      "U"
+     ],
+     "lage": [],
+     "nr": "nu",
+     "text": "2006 ist das Jahr mit den meisten belegten Toten seit 2004: rund 540."
+    },
+    {
+     "jahr": "2013",
+     "satz": "Malaysia beginnt, zwischen beiden Seiten zu vermitteln.",
+     "warum": null,
+     "q": [
+      2
+     ],
+     "lage": [
+      [
+       "malaysia",
+       "gespräch",
+       "staat"
+      ],
+      [
+       "malaysia",
+       "gespräch",
+       "kaempfer"
+      ]
+     ],
+     "nr": "3",
+     "text": "Seit 2013 vermittelt Malaysia Gespräche zwischen beiden Seiten, bisher mit wenig greifbarem Ergebnis [2]."
+    },
+    {
+     "jahr": "August 2026",
+     "satz": "An einem Wochenende brennen Behörden, Geschäfte und Strommasten in vier Provinzen. Niemand bekennt sich dazu.",
+     "warum": null,
+     "q": [
+      2
+     ],
+     "lage": [],
+     "nr": "n0",
+     "text": "Die Gewalt bleibt: Im August 2026 brennen an einem Wochenende Behörden, Geschäfte und Strommasten in vier Provinzen. Niemand bekennt sich dazu [2]."
+    },
+    {
+     "jahr": "2026",
+     "satz": "Neue Gespräche sind geplant. Zur gleichen Zeit gibt es wieder Angriffe.",
+     "warum": "Offen ist, wie viel der Süden selbst bestimmen darf.",
+     "q": [
+      1,
+      5,
+      8
+     ],
+     "lage": [
+      [
+       "staat",
+       "gespräch",
+       "kaempfer"
+      ]
+     ],
+     "nr": "4",
+     "text": "Neue Gespräche sind geplant, gleichzeitig gibt es wieder Angriffe. Offen ist, wie viel der Süden selbst bestimmen darf [1][5][8]."
+    },
+    {
+     "jahr": "22. Dezember 2026",
+     "satz": "In der Nacht greifen Bewaffnete an neun Stellen Sicherheitsposten und Behörden an.",
+     "warum": null,
+     "q": [
+      8
+     ],
+     "lage": [
+      [
+       "kaempfer",
+       "kampf",
+       "staat"
+      ]
+     ],
+     "nr": "n1",
+     "text": "Kurz vor Jahresende greifen Bewaffnete in einer Nacht an neun Stellen Sicherheitsposten und Behörden an [8]."
+    }
+   ]
+  },
+  "entstehung": "1786 eroberte Siam, das heutige Thailand, das malaiische Sultanat Patani. 1909 legte ein Vertrag mit der Kolonialmacht Großbritannien fest, dass der größte Teil bei Siam bleibt [4]. Später wollte Bangkok überall im Land eine gemeinsame, buddhistisch geprägte Kultur durchsetzen. Im Süden lehnten das viele ab [4]. Seit Mitte des vorigen Jahrhunderts kämpfen dort Gruppen gegen den Staat, 2004 flammte die Gewalt neu auf [2]. Die größte Gruppe heißt BRN, auf Deutsch etwa Nationale Revolutionsfront [5]. Human Rights Watch wirft ihr Angriffe auf Zivilpersonen und das Anwerben von Kindern vor. Zugleich sei der Staat zahlreichen Foltervorwürfen malaiischer Muslime gegen Polizei und Militär nicht nachgegangen [7]. Seit 2013 vermittelt Malaysia Gespräche, bisher mit wenig greifbarem Ergebnis [2].",
+  "stand": "In der Nacht zum 22. Dezember 2026 griffen Bewaffnete an neun Stellen in Yala, Pattani und Narathiwat Sicherheitsposten und Behörden an. Zwei Angehörige einer paramilitärischen Einheit und ein Polizist wurden verletzt, Täter nennt der Bericht nicht [8]. Für den 21. bis 23. Dezember waren in Malaysia neue Gespräche mit der BRN angesetzt [1]. Ein Ergebnis lag am 22. Dezember nicht vor. Wan Muhamad Noor Matha, oberster Berater des Regierungschefs, schließt eine Abspaltung aus, hält aber eine besondere örtliche Selbstverwaltung für möglich [1]. Im Juli hatten mutmaßliche Aufständische bei einem Angriff in Narathiwat Sicherheitskräfte getötet und Anwohner verletzt [2]. Die Regierung verschob daraufhin geplante Gespräche [3]. Im August brannten an einem Wochenende Behörden, Geschäfte und Strommasten in vier Provinzen, niemand bekannte sich dazu [2].",
+  "stand_datum": "2026-12-22",
+  "ausblick": "Zuerst zählt, was die Runde in Malaysia bringt. Am 19. Januar 2027 läuft die jüngste Verlängerung des Ausnahmerechts aus [6]. Die BRN verlangt eigene Zuständigkeiten für Gesetze, Verwaltung und Gerichte [5]. Eine besondere Selbstverwaltung bräuchte ein eigenes Gesetz, und eine Mehrheit im Parlament ist nicht sicher. Regierungschef Anutin wäre eine Einigung ohne neue Gesetze lieber [1]. Gute Zeichen wären eine überprüfte Waffenruhe und weniger Kontrollposten. Schlechte wären weitere abgestimmte Anschläge oder abgesagte Treffen.",
+  "umstritten": "Was die BRN will, wird verschieden dargestellt: Der Regierungsberater sagt, sie verzichte in den Gesprächen auf eine Abspaltung [1]. Ihr Sprecher nannte im September weiter die Unabhängigkeit als Ziel [11]. Offen ist auch, ob ihre Vertreter für die Kämpfer vor Ort sprechen [5]. Zu den meisten Anschlägen bekennt sich niemand [2].",
+  "blickwinkel": [
+   {
+    "wer": "Bewohner in Narathiwat",
+    "sicht": "Ein junger Mann sagt, er sei auf dem Heimweg aus einem Militärhubschrauber angeschossen worden. Die Armee bestreitet das. Sein Freund hofft auf Gerechtigkeit, fürchtet aber, dass man sie als Aufständische hinstellt.",
+    "q": [
+     2
+    ]
+   },
+   {
+    "wer": "Rebellengruppe BRN",
+    "sicht": "Im Dezember 2025 nannte die BRN öffentlich Selbstverwaltung als Ziel. Ihr Sprecher sagte im September 2026 dagegen, es gehe weiter um Unabhängigkeit, und der Kampf dauere bis dahin an. Er wirft dem Staat vor, Sprache und Kultur der Malaien zu benachteiligen.",
+    "q": [
+     5,
+     11
+    ]
+   },
+   {
+    "wer": "Regierung Thailands",
+    "sicht": "Chefunterhändler Thanut Suvarnananda will nicht länger Zugeständnisse gegen Ruhe tauschen. Er möchte klären, welche Form der Verwaltung zum Süden passt. Keine Seite könne die andere besiegen.",
+    "q": [
+     3
+    ]
+   },
+   {
+    "wer": "Frauennetzwerk für Frieden in Pattani",
+    "sicht": "Leiterin Soraya Jamjuree sagt, Soldaten nutzten das Kriegsrecht, um an Informationen zu kommen. Sie nähmen viele Menschen fest, auch ohne echten Verdacht. Erlaubt sind bis zu 37 Tage Haft ohne Anklage.",
+    "q": [
+     4
+    ]
+   }
+  ],
+  "groesse": [
+   {
+    "worte": "In den drei Provinzen leben mehr Menschen als in Hamburg.",
+    "beleg": {
+     "zahl": "2.136.321 gemeldete Einwohner",
+     "bezug": "Pattani 747.705 + Yala 557.981 + Narathiwat 830.635. Betroffene Bezirke der Nachbarprovinz Songkhla sind nicht mitgezählt. Hamburg: rund 1,9 Mio.",
+     "stand": "2026-08-31",
+     "q": [
+      9
+     ]
+    }
+   },
+   {
+    "worte": "Etwa vier von fünf Menschen dort sind malaiische Muslime, in einem Land mit buddhistischer Mehrheit.",
+    "beleg": {
+     "zahl": "rund 80 Prozent",
+     "bezug": "Anteil ethnisch malaiischer Muslime an der Bevölkerung im äußersten Süden Thailands",
+     "stand": "2026-10-28",
+     "q": [
+      4
+     ]
+    }
+   },
+   {
+    "worte": "In Teilen der Region gilt Ausnahmerecht schon länger, als heutige Schulabgänger auf der Welt sind.",
+    "beleg": {
+     "zahl": "86 Verlängerungen um je drei Monate",
+     "bezug": "Besondere Sicherheitsgesetze seit 2005; 86 mal drei Monate sind rund 21 Jahre. Mehrere Bezirke der drei Provinzen sind inzwischen vom Notstand ausgenommen.",
+     "stand": "2026-10-06",
+     "q": [
+      6,
+      11
+     ]
+    }
+   }
+  ],
+  "warum": {
+   "text": "Die Gewalt bleibt fast immer im äußersten Süden und erreicht selten die Strände, für die Thailand bekannt ist [2]. Auf Deutsch taucht die Gegend deshalb oft nur als Warnhinweis für Reisende auf, unter dem Stichwort Terror. Dass es um Sprache, Schule und Mitsprache geht, bleibt dabei unsichtbar. Zu den Anschlägen bekennt sich meist niemand [2], und nach mehr als zwanzig Jahren gilt kaum etwas daran als neu. Ausführlich erklären den Konflikt die Bundeszentrale für politische Bildung und der Schweizer Rundfunk. Zu Gesprächen und Angriffen im Dezember 2026 fand sich bei gezielter Suche kein deutschsprachiger Bericht.",
+   "gruende": [
+    "benennung",
+    "dauer"
+   ],
+   "art": "einschätzung"
+  },
+  "deutschland": {
+   "text": "Ein unabhängiger Forscher nennt Deutschland und die Schweiz führend bei der internationalen Unterstützung der Friedensgespräche. Er hält deren Ansatz für zu gutgläubig, weil Treffen allein noch kein Vertrauen schaffen [10]. Wie hoch der deutsche Beitrag ist, sagt er nicht."
+  },
+  "deutsch_lesen": [
+   {
+    "medium": "SRF",
+    "titel": "Anschlagsserie im Süden Thailands – Was dahinter steckt",
+    "datum": "2026-08-24",
+    "url": "https://www.srf.ch/news/international/lange-waehrender-konflikt-anschlagsserie-im-sueden-thailands-was-dahinter-steckt"
+   },
+   {
+    "medium": "Bundeszentrale für politische Bildung",
+    "titel": "Süd-Thailand",
+    "datum": "2024-10-01",
+    "url": "https://www.bpb.de/themen/kriege-konflikte/dossier-kriege-konflikte/54695/sued-thailand/"
+   }
+  ],
+  "echo": {
+   "bundestag": {
+    "n": 7,
+    "titel": "„Thailand“"
+   },
+   "wiki": {
+    "n": 288,
+    "titel": "Konflikt in Südthailand seit 2004"
+   }
+  },
+  "quellen": [
+   {
+    "n": 1,
+    "titel": "Wan Noor reports progress in Deep South peace talks, rules out secession",
+    "hrsg": "The Nation (Thailand)",
+    "datum": "2026-12-17",
+    "url": "https://nationthailand.com/news/politics/40074756",
+    "typ": "medien",
+    "kontext": "Private Zeitung aus Bangkok; gibt die Sicht des Regierungsberaters wieder, nicht die der BRN."
+   },
+   {
+    "n": 2,
+    "titel": "Thailand's southern insurgency leaves villagers trapped in a cycle of fear",
+    "hrsg": "Reuters / The Star",
+    "datum": "2026-08-28",
+    "url": "https://www.thestar.com.my/news/world/2026/08/28/thailand039s-southern-insurgency-leaves-villagers-trapped-in-a-cycle-of-fear",
+    "typ": "medien",
+    "kontext": "Reportage der Nachrichtenagentur Reuters mit Dorfbewohnern vor Ort."
+   },
+   {
+    "n": 3,
+    "titel": "Thailand seeks new path to end deadly southern insurgency, negotiator says",
+    "hrsg": "Reuters / The Star",
+    "datum": "2026-08-19",
+    "url": "https://www.thestar.com.my/news/world/2026/08/19/thailand-seeks-new-path-to-end-deadly-southern-insurgency-negotiator-says",
+    "typ": "medien",
+    "kontext": "Interview mit dem Chefunterhändler der Regierung; die BRN antwortete nicht."
+   },
+   {
+    "n": 4,
+    "titel": "Violence Flares Again in Thailand’s Deep South",
+    "hrsg": "Foreign Policy",
+    "datum": "2026-10-28",
+    "url": "https://foreignpolicy.com/2026/10/28/thailand-violence-south-armed-groups-security/",
+    "typ": "medien",
+    "kontext": "US-Magazin; Reporter sprach im August 2026 vor Ort mit Bewohnern, teils Bezahlschranke."
+   },
+   {
+    "n": 5,
+    "titel": "Towards a Negotiated “End State” for Peace in Southern Thailand",
+    "hrsg": "RSIS, Nanyang Technological University Singapur",
+    "datum": "2026-03-17",
+    "url": "https://rsis.edu.sg/wp-content/uploads/2026/03/CO26047.pdf",
+    "typ": "forschung",
+    "kontext": "Kommentar einer Forscherin aus Südthailand, die selbst mit BRN-Vertretern gesprochen hat."
+   },
+   {
+    "n": 6,
+    "titel": "Ausnahmezustand in drei Südprovinzen um weitere drei Monate verlängert (Original auf Thai)",
+    "hrsg": "The Bangkok Insight",
+    "datum": "2026-10-06",
+    "url": "https://www.thebangkokinsight.com/news/business/economics/1705211/",
+    "typ": "medien",
+    "kontext": "Thailändisches Portal; meldet den Kabinettsbeschluss nach Angaben der Regierung."
+   },
+   {
+    "n": 7,
+    "titel": "World Report 2026: Rights Trends in Thailand",
+    "hrsg": "Human Rights Watch",
+    "datum": "2026-02",
+    "url": "https://www.hrw.org/world-report/2026/country-chapters/thailand",
+    "typ": "ngo",
+    "kontext": "Jahresbericht über 2025; kritisiert Staat und Aufständische."
+   },
+   {
+    "n": 8,
+    "titel": "Three officers injured in nine Deep South attacks",
+    "hrsg": "Thai PBS World",
+    "datum": "2026-12-22",
+    "url": "https://www.thaipbsworld.com/south-watch/574594",
+    "typ": "medien",
+    "kontext": "Öffentlich-rechtlicher Sender Thailands; gibt Angaben der Militärbehörde ISOC wieder."
+   },
+   {
+    "n": 9,
+    "titel": "Einwohner nach Alter und Provinz, August 2026 (Original auf Thai)",
+    "hrsg": "Thailändisches Innenministerium, Meldebehörde",
+    "datum": "2026-08-31",
+    "url": "https://www.bora.dopa.go.th/storage/2026/09/pop_age_6908.pdf",
+    "typ": "staat",
+    "kontext": "Amtliches Melderegister; nicht Gemeldete und Ausgewanderte verzerren die Zahl leicht."
+   },
+   {
+    "n": 10,
+    "titel": "A pragmatic approach towards peace in Southern Thailand",
+    "hrsg": "Kyoto Review of Southeast Asia",
+    "datum": "2025-07-31",
+    "url": "https://kyotoreview.org/issue-40/a-pragmatic-approach-towards-peace-in-southern-thailand/",
+    "typ": "forschung",
+    "kontext": "Meinungsstarker Aufsatz von Sascha Helbardt; will die BRN vor Gesprächen schwächen."
+   },
+   {
+    "n": 11,
+    "titel": "Southern Thailand’s insurgent group wants power, not just peace talks — even with Malaysia at the table",
+    "hrsg": "AFP / Malay Mail",
+    "datum": "2026-09-18",
+    "url": "https://www.malaymail.com/news/world/2026/09/18/southern-thailands-insurgent-group-wants-power-not-just-peace-talks-even-with-malaysia-at-the-table/235625",
+    "typ": "medien",
+    "kontext": "Seltenes Interview der Agentur AFP mit dem Sprecher der BRN-Verhandler."
+   }
+  ],
+  "opfer": null,
+  "narrative": [
+   {
+    "k": "kaempfer",
+    "konflikt": {
+     "text": "Die Kämpfer verweisen darauf, dass der Süden früher ein eigenes malaiisches Reich war und von Siam erobert wurde.",
+     "q": [
+      4,
+      11
+     ]
+    },
+    "ziele": {
+     "text": "Ihr Sprecher sagt, sie kämpften weiter für die Unabhängigkeit.",
+     "q": [
+      4,
+      11
+     ]
+    },
+    "gegner": {
+     "text": "Er sagt, Thailand benachteilige ihre Sprache und Kultur.",
+     "q": [
+      4,
+      11
+     ]
+    },
+    "unterstuetzer": []
+   },
+   {
+    "k": "malaysia",
+    "konflikt": null,
+    "ziele": null,
+    "gegner": null,
+    "unterstuetzer": []
+   },
+   {
+    "k": "staat",
+    "konflikt": {
+     "text": "Die Regierung sagt, keine Seite könne siegen.",
+     "q": [
+      1,
+      3
+     ]
+    },
+    "ziele": {
+     "text": "Sie sagt, eine Abspaltung gebe es nicht. Mehr Selbstverwaltung sei vielleicht möglich.",
+     "q": [
+      1,
+      3
+     ]
+    },
+    "gegner": null,
+    "unterstuetzer": []
+   }
+  ],
+  "befunde": [
+   {
+    "zu": "Kämpfer im Süden",
+    "text": "Thailand wollte dem Süden früher seine Kultur aufdrängen. Benachteiligung heute bestreitet es. Die Gruppe griff auch Zivilisten an und warb Kinder an.",
+    "q": [
+     4,
+     7,
+     11
+    ]
+   },
+   {
+    "zu": "Regierung Thailands",
+    "text": "Ein Berater sagt, die Kämpfer wollten keine Abspaltung mehr. Deren Sprecher sagt das Gegenteil. Foltervorwürfen ging der Staat oft nicht nach.",
+    "q": [
+     1,
+     11,
+     7
+    ]
+   },
+   {
+    "zu": "Familien im Süden",
+    "text": "Die Armee bestreitet das. Im Süden darf sie Menschen lange ohne Anklage festhalten.",
+    "q": [
+     2,
+     4
+    ]
+   }
+  ],
+  "stimmen": [
+   {
+    "wer": "Familien im Süden",
+    "text": "Ein junger Mann sagt: Aus einem Hubschrauber der Armee schoss man auf mich. Sein Freund hofft auf Gerechtigkeit.",
+    "q": [
+     2
+    ]
+   },
+   {
+    "wer": "Familien im Süden",
+    "text": "Sein Freund fürchtet: Man wird uns als Aufständische hinstellen.",
+    "q": [
+     2
+    ]
+   }
+  ],
+  "eckdaten": {
+   "beginn": {
+    "text": "2004",
+    "hinweis": "Der Aufstand flammt wieder auf",
+    "q": [
+     2,
+     11
+    ]
+   },
+   "rechte": [
+    {
+     "text": "Foltervorwürfen gegen Polizei und Militär ging der Staat oft nicht nach.",
+     "q": [
+      7
+     ]
+    },
+    {
+     "text": "Erlaubt sind bis zu 37 Tage Haft ohne Anklage.",
+     "q": [
+      4
+     ]
+    }
+   ],
+   "zivil": {
+    "text": "rund 2.000",
+    "von": 1964,
+    "bis": null,
+    "hinweis": "",
+    "q": [
+     "U"
+    ]
+   },
+   "soldaten": {
+    "text": "rund 1.700",
+    "von": 1720,
+    "bis": null,
+    "hinweis": "",
+    "q": [
+     "U"
+    ]
+   },
+   "unklar": {
+    "text": "rund 250",
+    "von": 253,
+    "bis": null,
+    "hinweis": "",
+    "q": [
+     "U"
+    ]
+   },
+   "gezaehlt": {
+    "ab": "Januar 2004",
+    "bis": "November 2026",
+    "gebiet": "vier Provinzen im Süden",
+    "gesamt": [
+     3813,
+     4058
+    ]
+   },
+   "anmerkung": "",
+   "quellen": {
+    "U": {
+     "hrsg": "UCDP, Universität Uppsala",
+     "titel": "Georeferenced Event Dataset 26.1 und Monatsdaten bis November 2026 (CC BY 4.0), eigene Auswertung",
+     "datum": "2026-11",
+     "url": "https://ucdp.uu.se/downloads/",
+     "kontext": "Forschungsprogramm in Schweden, das seit Jahrzehnten Kriegstote zählt."
+    }
+   },
+   "stand": "2026-12-23"
+  },
+  "zuletzt": [
+   {
+    "d": "2026-12-22",
+    "ort": [
+     "Yala",
+     1500,
+     449.3
+    ],
+    "q": [
+     {
+      "h": "Thai PBS World",
+      "d": "2026-12-22",
+      "k": "Öffentlich-rechtlicher Sender Thailands; gibt Angaben der Militärbehörde ISOC wieder.",
+      "u": "https://www.thaipbsworld.com/south-watch/574594"
+     },
+     {
+      "h": "The Nation (Thailand)",
+      "d": "2026-12-17",
+      "k": "Private Zeitung aus Bangkok; gibt die Sicht des Regierungsberaters wieder, nicht die der BRN.",
+      "u": "https://nationthailand.com/news/politics/40074756"
+     }
+    ],
+    "st": 7,
+    "satz": "In einer Nacht greifen Bewaffnete neun Posten und Behörden in drei Provinzen an. Drei Beamte werden verletzt.",
+    "mehr": "Betroffen sind Yala, Pattani und Narathiwat. Für dieselben Tage waren in Malaysia neue Gespräche mit der Gruppe BRN angesetzt.",
+    "offen": "Wer angriff und warum. Der Bericht nennt keine Verdächtigen."
+   }
+  ],
+  "alt": "Pattani, Yala, Narathiwat",
+  "vl": "Thailand",
+  "vo": "Pattani, Yala, Narathiwat"
+ },
+ "karte": {
+  "id": "thailand-sued",
+  "name": {
+   "$": "/text/name"
+  },
+  "land": {
+   "$": "/text/land"
+  },
+  "region": {
+   "$": "/text/region"
+  },
+  "art": {
+   "$": "/text/art"
+  },
+  "art2": null,
+  "kurz": {
+   "$": "/text/kurz"
+  },
+  "stand_datum": {
+   "$": "/text/stand_datum"
+  },
+  "beginn_jahr": {
+   "$": "/text/beginn_jahr"
+  },
+  "x": 1500.1,
+  "y": 449.6,
+  "bekannt": false,
+  "krise": "krieg",
+  "karte": {
+   "wer": "Thailands Staat VS Rebellen (BRN)",
+   "seit": {
+    "$": "/text/eckdaten/beginn/text"
+   },
+   "warum": "Siam, das heutige Thailand, eroberte 1786 das malaiische Sultanat Patani. Später wollte Bangkok dort seine buddhistisch geprägte Kultur durchsetzen. Muslimische Rebellen fordern Selbstbestimmung, 2004 flammte die Gewalt neu auf.",
+   "tote": "Belegt: rund 2.000 Zivilisten, rund 1.700 Kämpfer.",
+   "folgen": "Seit rund 21 Jahren gelten Sondergesetze."
+  },
+  "folgen": [],
+  "neu": "2026-12-22",
+  "sb": 61,
+  "nz": {
+   "d": "2026-12-22",
+   "k": "Neun Angriffe in einer Nacht",
+   "o": "Thailand, Süden"
+  },
+  "alt": {
+   "$": "/text/alt"
+  },
+  "vl": {
+   "$": "/text/vl"
+  },
+  "vo": {
+   "$": "/text/vo"
+  }
+ },
+ "teilen": {
+  "id": "thailand-sued",
+  "name": {
+   "$": "/text/name"
+  },
+  "land": {
+   "$": "/text/land"
+  },
+  "stand": {
+   "$": "/text/stand_datum"
+  },
+  "x": 1500.1,
+  "y": 449.6,
+  "seit": {
+   "$": "/text/eckdaten/beginn/text"
+  },
+  "wer": {
+   "$": "/karte/karte/wer"
+  },
+  "warum": {
+   "$": "/karte/karte/warum"
+  },
+  "worum": {
+   "$": "/text/verlauf/worum"
+  },
+  "q": [
+   "Foreign Policy",
+   "Reuters / The Star",
+   "RSIS",
+   "Human Rights Watch"
+  ],
+  "st": [
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/0/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/0/satz"
+    },
+    "q": [
+     "Foreign Policy"
+    ],
+    "f": null,
+    "p": []
+   },
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/1/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/1/satz"
+    },
+    "q": [
+     "Foreign Policy"
+    ],
+    "f": null,
+    "p": []
+   },
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/2/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/2/satz"
+    },
+    "q": [
+     "Reuters / The Star",
+     "AFP / Malay Mail"
+    ],
+    "f": null,
+    "p": [
+     [
+      1496.6,
+      447.3
+     ],
+     [
+      1498,
+      447.3
+     ],
+     [
+      1499.4,
+      446.6
+     ],
+     [
+      1499.4,
+      447.3
+     ],
+     [
+      1499.4,
+      448.7
+     ],
+     [
+      1499.4,
+      451.5
+     ],
+     [
+      1499.4,
+      452.2
+     ],
+     [
+      1500.1,
+      447.3
+     ],
+     [
+      1500.1,
+      448
+     ],
+     [
+      1500.1,
+      448.7
+     ],
+     [
+      1500.1,
+      449.4
+     ],
+     [
+      1500.1,
+      450.1
+     ],
+     [
+      1500.1,
+      450.8
+     ],
+     [
+      1500.1,
+      451.5
+     ],
+     [
+      1500.1,
+      452.9
+     ],
+     [
+      1500.8,
+      447.3
+     ],
+     [
+      1500.8,
+      448.7
+     ],
+     [
+      1500.8,
+      449.4
+     ],
+     [
+      1501.5,
+      448
+     ],
+     [
+      1501.5,
+      449.4
+     ],
+     [
+      1501.5,
+      450.8
+     ],
+     [
+      1502.2,
+      451.5
+     ],
+     [
+      1502.9,
+      452.2
+     ],
+     [
+      1502.9,
+      454.3
+     ],
+     [
+      1503.6,
+      452.9
+     ],
+     [
+      1503.6,
+      454.3
+     ],
+     [
+      1504.3,
+      451.5
+     ],
+     [
+      1504.3,
+      452.9
+     ]
+    ]
+   },
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/3/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/3/satz"
+    },
+    "q": [
+     "UCDP"
+    ],
+    "f": null,
+    "p": [
+     [
+      1495.2,
+      445.9
+     ],
+     [
+      1496.6,
+      446.6
+     ],
+     [
+      1496.6,
+      447.3
+     ],
+     [
+      1498,
+      447.3
+     ],
+     [
+      1498,
+      449.4
+     ],
+     [
+      1498.7,
+      448
+     ],
+     [
+      1498.7,
+      450.8
+     ],
+     [
+      1499.4,
+      446.6
+     ],
+     [
+      1499.4,
+      447.3
+     ],
+     [
+      1499.4,
+      448.7
+     ],
+     [
+      1499.4,
+      450.1
+     ],
+     [
+      1500.1,
+      447.3
+     ],
+     [
+      1500.1,
+      448
+     ],
+     [
+      1500.1,
+      449.4
+     ],
+     [
+      1500.1,
+      450.1
+     ],
+     [
+      1500.1,
+      450.8
+     ],
+     [
+      1500.1,
+      451.5
+     ],
+     [
+      1500.1,
+      452.9
+     ],
+     [
+      1500.1,
+      454.3
+     ],
+     [
+      1500.8,
+      447.3
+     ],
+     [
+      1500.8,
+      448
+     ],
+     [
+      1500.8,
+      448.7
+     ],
+     [
+      1500.8,
+      449.4
+     ],
+     [
+      1501.5,
+      448
+     ],
+     [
+      1501.5,
+      448.7
+     ],
+     [
+      1501.5,
+      450.1
+     ],
+     [
+      1501.5,
+      450.8
+     ],
+     [
+      1501.5,
+      451.5
+     ],
+     [
+      1501.5,
+      452.2
+     ],
+     [
+      1502.2,
+      449.4
+     ],
+     [
+      1502.2,
+      450.1
+     ],
+     [
+      1502.2,
+      451.5
+     ],
+     [
+      1502.2,
+      452.9
+     ],
+     [
+      1502.9,
+      450.1
+     ],
+     [
+      1502.9,
+      450.8
+     ],
+     [
+      1502.9,
+      451.5
+     ],
+     [
+      1502.9,
+      452.2
+     ],
+     [
+      1503.6,
+      452.2
+     ],
+     [
+      1503.6,
+      452.9
+     ],
+     [
+      1503.6,
+      454.3
+     ],
+     [
+      1504.3,
+      452.9
+     ]
+    ]
+   },
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/4/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/4/satz"
+    },
+    "q": [
+     "Reuters / The Star"
+    ],
+    "f": null,
+    "p": [
+     [
+      1496.6,
+      448.7
+     ],
+     [
+      1498.7,
+      447.3
+     ],
+     [
+      1498.7,
+      448
+     ],
+     [
+      1499.4,
+      446.6
+     ],
+     [
+      1499.4,
+      447.3
+     ],
+     [
+      1499.4,
+      450.1
+     ],
+     [
+      1500.1,
+      447.3
+     ],
+     [
+      1500.1,
+      448
+     ],
+     [
+      1500.1,
+      448.7
+     ],
+     [
+      1500.1,
+      449.4
+     ],
+     [
+      1500.1,
+      450.1
+     ],
+     [
+      1500.1,
+      451.5
+     ],
+     [
+      1500.1,
+      452.2
+     ],
+     [
+      1500.1,
+      452.9
+     ],
+     [
+      1500.8,
+      447.3
+     ],
+     [
+      1500.8,
+      448.7
+     ],
+     [
+      1500.8,
+      449.4
+     ],
+     [
+      1500.8,
+      450.8
+     ],
+     [
+      1501.5,
+      448
+     ],
+     [
+      1501.5,
+      448.7
+     ],
+     [
+      1501.5,
+      449.4
+     ],
+     [
+      1501.5,
+      450.1
+     ],
+     [
+      1501.5,
+      450.8
+     ],
+     [
+      1501.5,
+      451.5
+     ],
+     [
+      1501.5,
+      452.2
+     ],
+     [
+      1502.2,
+      448
+     ],
+     [
+      1502.2,
+      449.4
+     ],
+     [
+      1502.2,
+      450.1
+     ],
+     [
+      1502.2,
+      451.5
+     ],
+     [
+      1502.2,
+      452.9
+     ],
+     [
+      1502.9,
+      450.1
+     ],
+     [
+      1502.9,
+      450.8
+     ],
+     [
+      1502.9,
+      451.5
+     ],
+     [
+      1502.9,
+      452.2
+     ],
+     [
+      1503.6,
+      452.2
+     ],
+     [
+      1503.6,
+      454.3
+     ],
+     [
+      1504.3,
+      451.5
+     ]
+    ]
+   },
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/5/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/5/satz"
+    },
+    "q": [
+     "Reuters / The Star"
+    ],
+    "f": null,
+    "p": [
+     [
+      1498.7,
+      448
+     ],
+     [
+      1499.4,
+      447.3
+     ],
+     [
+      1500.1,
+      447.3
+     ],
+     [
+      1500.1,
+      448
+     ],
+     [
+      1500.1,
+      448.7
+     ],
+     [
+      1500.1,
+      449.4
+     ],
+     [
+      1500.8,
+      447.3
+     ],
+     [
+      1500.8,
+      448
+     ],
+     [
+      1500.8,
+      449.4
+     ],
+     [
+      1500.8,
+      450.1
+     ],
+     [
+      1500.8,
+      452.9
+     ],
+     [
+      1501.5,
+      448
+     ],
+     [
+      1501.5,
+      448.7
+     ],
+     [
+      1501.5,
+      452.2
+     ],
+     [
+      1502.2,
+      448.7
+     ],
+     [
+      1502.2,
+      452.2
+     ],
+     [
+      1502.2,
+      452.9
+     ],
+     [
+      1502.9,
+      450.8
+     ],
+     [
+      1502.9,
+      452.2
+     ],
+     [
+      1502.9,
+      454.3
+     ],
+     [
+      1503.6,
+      450.8
+     ],
+     [
+      1503.6,
+      452.9
+     ],
+     [
+      1503.6,
+      454.3
+     ]
+    ]
+   },
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/6/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/6/satz"
+    },
+    "q": [
+     "The Nation",
+     "RSIS",
+     "Thai PBS World"
+    ],
+    "f": null,
+    "p": [
+     [
+      1498.7,
+      448
+     ],
+     [
+      1499.4,
+      447.3
+     ],
+     [
+      1500.1,
+      447.3
+     ],
+     [
+      1500.1,
+      448
+     ],
+     [
+      1500.1,
+      448.7
+     ],
+     [
+      1500.1,
+      449.4
+     ],
+     [
+      1500.8,
+      447.3
+     ],
+     [
+      1500.8,
+      448
+     ],
+     [
+      1500.8,
+      449.4
+     ],
+     [
+      1500.8,
+      450.1
+     ],
+     [
+      1500.8,
+      452.9
+     ],
+     [
+      1501.5,
+      448
+     ],
+     [
+      1501.5,
+      448.7
+     ],
+     [
+      1501.5,
+      452.2
+     ],
+     [
+      1502.2,
+      448.7
+     ],
+     [
+      1502.2,
+      452.2
+     ],
+     [
+      1502.2,
+      452.9
+     ],
+     [
+      1502.9,
+      450.8
+     ],
+     [
+      1502.9,
+      452.2
+     ],
+     [
+      1502.9,
+      454.3
+     ],
+     [
+      1503.6,
+      450.8
+     ],
+     [
+      1503.6,
+      452.9
+     ],
+     [
+      1503.6,
+      454.3
+     ]
+    ]
+   },
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/7/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/7/satz"
+    },
+    "q": [
+     "Thai PBS World"
+    ],
+    "f": null,
+    "p": [
+     [
+      1498.7,
+      448
+     ],
+     [
+      1499.4,
+      447.3
+     ],
+     [
+      1500.1,
+      447.3
+     ],
+     [
+      1500.1,
+      448
+     ],
+     [
+      1500.1,
+      448.7
+     ],
+     [
+      1500.1,
+      449.4
+     ],
+     [
+      1500.8,
+      447.3
+     ],
+     [
+      1500.8,
+      448
+     ],
+     [
+      1500.8,
+      449.4
+     ],
+     [
+      1500.8,
+      450.1
+     ],
+     [
+      1500.8,
+      452.9
+     ],
+     [
+      1501.5,
+      448
+     ],
+     [
+      1501.5,
+      448.7
+     ],
+     [
+      1501.5,
+      452.2
+     ],
+     [
+      1502.2,
+      448.7
+     ],
+     [
+      1502.2,
+      452.2
+     ],
+     [
+      1502.2,
+      452.9
+     ],
+     [
+      1502.9,
+      450.8
+     ],
+     [
+      1502.9,
+      452.2
+     ],
+     [
+      1502.9,
+      454.3
+     ],
+     [
+      1503.6,
+      450.8
+     ],
+     [
+      1503.6,
+      452.9
+     ],
+     [
+      1503.6,
+      454.3
+     ]
+    ]
+   }
+  ],
+  "tote": [
+   {
+    "k": "Zivilisten",
+    "t": {
+     "$": "/text/eckdaten/zivil/text"
+    },
+    "h": ""
+   },
+   {
+    "k": "Soldaten und Kämpfer",
+    "t": {
+     "$": "/text/eckdaten/soldaten/text"
+    },
+    "h": ""
+   },
+   {
+    "k": "Nicht zuzuordnen",
+    "t": {
+     "$": "/text/eckdaten/unklar/text"
+    },
+    "h": ""
+   }
+  ],
+  "totq": [
+   "UCDP"
+  ],
+  "zeitraum": "Januar 2004 bis November 2026, vier Provinzen im Süden",
+  "anm": "",
+  "totst": {
+   "$": "/text/eckdaten/stand"
+  },
+  "narr": [
+   {
+    "n": {
+     "$": "/text/verlauf/gruppen/0/name"
+    },
+    "t": {
+     "$": "/text/narrative/0/konflikt/text"
+    },
+    "q": [
+     "Foreign Policy",
+     "AFP / Malay Mail"
+    ]
+   },
+   {
+    "n": {
+     "$": "/text/verlauf/gruppen/1/name"
+    },
+    "t": {
+     "$": "/text/narrative/2/konflikt/text"
+    },
+    "q": [
+     "The Nation",
+     "Reuters / The Star"
+    ]
+   }
+  ],
+  "n": [
+   [
+    "Narathiwat",
+    1503,
+    450.2
+   ],
+   [
+    "Yala",
+    1500,
+    449.3
+   ],
+   [
+    "Pattani",
+    1499.7,
+    446.9
+   ]
+  ],
+  "alt": {
+   "$": "/text/alt"
+  },
+  "vl": {
+   "$": "/text/vl"
+  },
+  "vo": {
+   "$": "/text/vo"
+  }
+ },
+ "suche": {
+  "g": [
+   "Kämpfer im Süden",
+   "Regierung Thailands",
+   "Malaysia"
+  ],
+  "w": "Anklage Ansatz Anschlägen Anutin Anwerben Anwohner Aufständische Ausführlich Ausnahmerecht Ausnahmerechts Bangkok Besondere Bundeszentrale Chefunterhändler Dahinter Deren Erlaubt Foltervorwürfen Form Frauennetzwerk Freund Gerichte Gesetze Heimweg Hubschrauber Jahrhunderts Jamjuree Keine Kolonialmacht Kontrollen Kontrollposten Kriegsrecht Kultur Leiterin Malaien Malaiische Malaysia Matha Militärhubschrauber Mitsprache Muhamad Nachbarprovinz Narathiwat Nationale Noor Patani Pattani Polizist Regierungsberater Regierungschefs Reich Reisende Revolutionsfront Runde Rundfunk Schlechte Schulabgänger Schweiz Schweizer Siam Sicherheitsgesetze Sicherheitsposten Songkhla Soraya Sorge Sprache Stichwort Strommasten Strände Sultanat Suvarnananda Thailands Thanut Verlängerungen Vertrauen Warnhinweis Wiederaufflammen Wochenende Yala Zivilpersonen Zugeständnisse Zuständigkeiten"
+ }
+}

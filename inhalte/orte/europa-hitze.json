@@ -1,0 +1,589 @@
+{
+ "id": "europa-hitze",
+ "text": {
+  "id": "europa-hitze",
+  "name": "Europa, Hitzewellen",
+  "land": "Dreißig Länder in Europa",
+  "region": "Europa",
+  "lat": 46.5,
+  "lon": 7.5,
+  "alltag_land": null,
+  "art": "natur",
+  "art2": null,
+  "status": {
+   "lage": "ruht",
+   "seit": "2026-09-13",
+   "wiederkehrend": true,
+   "text": "Der Hitzesommer ist vorbei. Das Robert Koch-Institut beendete seine Wochenberichte mit der Woche bis zum 13. September. Kommt neue Hitze, kehrt der Ort auf die Karte zurück.",
+   "q": [
+    4
+   ]
+  },
+  "klima": {
+   "stand": "beigetragen",
+   "text": "Laut der Studie gehen 65 Prozent der geschätzten Hitzetoten auf die vom Menschen verursachte Erwärmung zurück. Die Forschenden halten 53 bis 73 Prozent für möglich.",
+   "q": [
+    1
+   ]
+  },
+  "kurz": "Im Sommer 2026 starben in Europas Städten nach einer Schätzung mehr als fünfzigtausend Menschen durch Hitze. Die meisten waren alt. Zurzeit ruht die Notlage.",
+  "beginn_jahr": 2026,
+  "dauer_worte": "Die Hitze kam im Juni und ging Mitte September",
+  "reichweite": "grenzen",
+  "eckdaten": {
+   "beginn": {
+    "text": "2026",
+    "hinweis": "Hitzewellen von Juni bis September",
+    "q": [
+     1,
+     4
+    ]
+   },
+   "zivil": {
+    "text": "Rund 50.400, geschätzt",
+    "von": 46026,
+    "bis": 53878,
+    "hinweis": "Berechnet, nicht einzeln gezählt. Möglich sind 46.000 bis 53.900. Es geht um Juni bis August und um Städte, in denen etwa 40 Prozent der Menschen dieser Länder leben. Mit gezählten Toten aus Kriegen lässt sich das nicht vergleichen.",
+    "q": [
+     1
+    ]
+   },
+   "rechte": [
+    {
+     "text": "In einer Umfrage in deutschen Pflegeeinrichtungen nannten 41 Prozent Klimaanlagen als Hitzeschutz.",
+     "q": [
+      7
+     ]
+    },
+    {
+     "text": "Pläne für Hitzeschutz sind in Deutschland Aufgabe von Ländern und Gemeinden. Sie tragen auch die Kosten im Katastrophenschutz.",
+     "q": [
+      8
+     ]
+    }
+   ],
+   "anmerkung": "",
+   "quellen": {},
+   "not": 1,
+   "stand": "2026-12-23"
+  },
+  "verlauf": {
+   "wo": "Es geht um Städte in dreißig Ländern Europas, von Portugal bis Finnland.",
+   "worum": "Große Hitze belastet Herz und Kreislauf. Daran sterben vor allem alte und kranke Menschen.",
+   "menschen": "Viele Wohnungen und Heime lassen sich kaum kühlen. Auch Pflegekräfte leiden unter der Hitze.",
+   "bleibt": "Ja. Die Sommer werden heißer. Viele Gebäude sind für solche Hitze nicht gebaut.",
+   "gruppen": [
+    {
+     "k": "regierung",
+     "typ": "regierung",
+     "name": "Staaten und Städte",
+     "wer": "Sie warnen vor Hitze und sind für Schutzpläne zuständig.",
+     "will": "Sie wollen, dass weniger Menschen durch Hitze sterben.",
+     "q": [
+      8,
+      4
+     ],
+     "helfer": [],
+     "sagt": null,
+     "anders": null,
+     "recht": null
+    },
+    {
+     "k": "helfer",
+     "typ": "helfer",
+     "name": "Pflege und Rettung",
+     "wer": "Sie versorgen alte und kranke Menschen, auch in heißen Räumen.",
+     "will": "Viele fordern Geld für Kühlung und feste Hitzepläne.",
+     "q": [
+      6,
+      7
+     ],
+     "helfer": [],
+     "sagt": null,
+     "anders": null,
+     "recht": null
+    },
+    {
+     "k": "menschen",
+     "typ": "menschen",
+     "name": "Alte und kranke Menschen",
+     "wer": "Für sie ist Hitze am gefährlichsten.",
+     "will": null,
+     "q": [
+      1,
+      4
+     ],
+     "helfer": [],
+     "sagt": null,
+     "anders": null,
+     "recht": null
+    }
+   ],
+   "stationen": [
+    {
+     "jahr": "2003",
+     "satz": "Ein sehr heißer Sommer trifft Europa. Schon damals sterben sehr viele Menschen.",
+     "warum": null,
+     "q": [
+      2
+     ],
+     "lage": [],
+     "nr": "0",
+     "text": "Ein sehr heißer Sommer trifft 2003 Europa. In den Städten sterben nach heutiger Schätzung rund 28.500 Menschen durch Hitze [1]."
+    },
+    {
+     "jahr": "2022",
+     "satz": "Wieder sterben in einem Hitzesommer sehr viele Menschen.",
+     "warum": null,
+     "q": [
+      2
+     ],
+     "lage": [],
+     "nr": "1",
+     "text": "2022 schätzen Forschende nach derselben Methode wieder rund 29.500 Hitzetote in den Städten [1]."
+    },
+    {
+     "jahr": "Juni 2026",
+     "satz": "Eine Hitzewelle trifft den Westen Europas. In Pflegeheimen brechen Bewohner zusammen.",
+     "warum": null,
+     "q": [
+      6,
+      5
+     ],
+     "lage": [
+      [
+       "helfer",
+       "hilfe",
+       "menschen"
+      ]
+     ],
+     "nr": "2",
+     "beginn": {
+      "$": "/text/eckdaten/beginn/hinweis"
+     },
+     "text": "Ende Juni 2026 trifft eine Hitzewelle den Westen Europas. In Pflegeheimen in Krefeld und Dormagen müssen Bewohner verlegt werden oder ins Krankenhaus [6]."
+    },
+    {
+     "jahr": "Herbst 2026",
+     "satz": "Die Hitze ist vorbei. Forschende schätzen, wie viele Menschen gestorben sind.",
+     "warum": null,
+     "q": [
+      4,
+      1
+     ],
+     "lage": [
+      [
+       "regierung",
+       "hilfe",
+       "menschen"
+      ]
+     ],
+     "nr": "3",
+     "text": "Mitte September ist die Hitze vorbei. Forschende schätzen für den Sommer rund 50.400 Hitzetote in 854 Städten. Fast die Hälfte war mindestens 85 Jahre alt [1]."
+    }
+   ]
+  },
+  "entstehung": "Hitze steht normalerweise nicht als Todesursache auf dem Totenschein. Behörden und Forschende schätzen deshalb, wie viele Menschen ohne die Hitze noch leben würden [4]. Nach derselben Methode starben in den Städten Europas im Sommer 2003 rund 28.500 und 2022 rund 29.500 Menschen durch Hitze, 2025 rund 24.600 [1]. Im Sommer 2026 waren es deutlich mehr. Eine Hitzewelle Ende Juni und Anfang Juli brachte Temperaturen, die mehr als fünf Grad über dem üblichen Wert lagen [3]. In Pflegeheimen in Krefeld und Dormagen mussten Bewohner verlegt werden oder ins Krankenhaus [6].",
+  "stand": "Die Hitze ist seit Mitte September vorbei. Am 23. Oktober 2026 erschien die Studie für 854 Städte: 50.391 geschätzte Todesfälle, davon 32.619 durch die Erwärmung. Die höchsten Zahlen nennt sie für Italien mit 13.303, Frankreich mit 7.268, Spanien mit 6.824 und Deutschland mit 6.340. Fast 45 Prozent der Gestorbenen waren mindestens 85 Jahre alt [1]. Das Robert Koch-Institut schätzt für ganz Deutschland rund 16.000 Hitzetote bis zum 13. September [4]. Die französische Gesundheitsbehörde schätzte vom 17. Juni bis zum 2. Juli 5.764 Todesfälle mehr als üblich [5].",
+  "ausblick": "Im nächsten Sommer kann die Hitze wiederkommen. In Deutschland soll ein Förderprogramm für soziale Einrichtungen ab 2027 mehr Geld bekommen, wenn der Bundestag zustimmt [8]. Die Pflegekammer in Nordrhein-Westfalen fordert verbindliche Hitzepläne, bisher sind sie freiwillig [6]. Dieser Ort kommt auf die Karte zurück, sobald Gesundheitsbehörden wieder viele Hitzetote schätzen.",
+  "umstritten": "Unsicher ist die genaue Zahl. Die Studie rechnet mit Daten zur Sterblichkeit aus den Jahren 2000 bis 2019 und kann nicht zeigen, ob sich Menschen seitdem angepasst haben [1]. Beim Erscheinen war sie noch nicht von anderen Fachleuten begutachtet. Die Forscherin Kristie Ebi hält die Zahl eher für zu niedrig, Lasse Vestergaard vom europäischen Netz zur Sterblichkeit verweist auf mehrere Unsicherheiten [3]. Angaben von Behörden sind nicht direkt vergleichbar, weil sie andere Zeiträume, Gebiete und Methoden haben [1].",
+  "blickwinkel": [
+   {
+    "wer": "Silke Behrendt, 60, Pflegefachkraft in Bochum",
+    "sicht": "Ihr Heim hat keine eingebaute Klimaanlage. Die Hitze mache auch sie selbst körperlich und geistig langsamer.",
+    "q": [
+     6
+    ]
+   },
+   {
+    "wer": "Michael Morjan, leitet ein Altenzentrum",
+    "sicht": "Er wünscht sich Klimaanlagen für Speisesaal und Aufenthaltsraum. Für Einbau, Strom und Wartung fehle das Geld.",
+    "q": [
+     6
+    ]
+   },
+   {
+    "wer": "Clair Barnes, Imperial College London",
+    "sicht": "Die heißeren Sommer hätten zunehmend schwere Folgen für die Gesundheit der Menschen.",
+    "q": [
+     2
+    ]
+   },
+   {
+    "wer": "Bundesregierung",
+    "sicht": "Für Hitzepläne seien Länder und Gemeinden zuständig. Der Bund gebe Empfehlungen und fördere einzelne Umbauten.",
+    "q": [
+     8
+    ]
+   }
+  ],
+  "groesse": [
+   {
+    "worte": "Es starben fast doppelt so viele Menschen durch Hitze wie im Sommer vier Jahre davor.",
+    "beleg": {
+     "zahl": "rund 50.400 statt rund 29.500",
+     "bezug": "Schätzung für 854 Städte, 2026 und 2022",
+     "stand": "2026-10-23",
+     "q": [
+      1
+     ]
+    }
+   },
+   {
+    "worte": "Zwei von drei dieser Todesfälle hätte es ohne die Erwärmung nicht gegeben.",
+    "beleg": {
+     "zahl": "65 Prozent, möglich sind 53 bis 73",
+     "bezug": "Schätzung für 854 Städte, Juni bis August 2026",
+     "stand": "2026-10-23",
+     "q": [
+      1
+     ]
+    }
+   }
+  ],
+  "deutschland": {
+   "text": "Das Robert Koch-Institut schätzt für Deutschland rund 16.000 Hitzetote bis Mitte September 2026, möglich sind 14.400 bis 17.600. Etwa drei Viertel von ihnen waren mindestens 75 Jahre alt. In den Jahren 2018 und 2019 waren es jeweils etwa 7.000 oder mehr [4]."
+  },
+  "warum": {
+   "titel": "Warum Hitzetote schwer zu sehen sind",
+   "text": "Über die Hitze selbst wurde viel berichtet. Die Toten sind schwerer zu sehen: Auf dem Totenschein steht Hitze normalerweise nicht als Ursache [4]. Erst Wochen später zeigt eine Schätzung, wie viele es waren. Die Zahlen aus verschiedenen Ländern lassen sich kaum vergleichen, weil jede Behörde anders rechnet [1]. Die Bundesregierung weiß nach eigenen Angaben nicht, wie viele Heime im Sommer 2026 zusätzliche Kühlung brauchten [8].",
+   "gruende": [
+    "zahlen"
+   ],
+   "art": "einschätzung"
+  },
+  "deutsch_lesen": [
+   {
+    "medium": "Robert Koch-Institut",
+    "titel": "Wochenbericht zur hitzebedingten Mortalität",
+    "datum": "2026-09-24",
+    "url": "https://www.rki.de/DE/Themen/Gesundheit-und-Gesellschaft/Gesundheitliche-Einflussfaktoren-A-Z/H/Hitze/Bericht_Hitzemortalitaet.html"
+   },
+   {
+    "medium": "Euronews",
+    "titel": "Fast 10.000 Hitzetote in diesem Jahr: Wer schützt Alte, Kranke und Pflegebedürftige?",
+    "datum": "2026-07-30",
+    "url": "https://de.euronews.com/my-europe/2026/07/30/hitzewellen-deutschland-alte-kranke-pflege"
+   }
+  ],
+  "stand_datum": "2026-12-23",
+  "quellen": [
+   {
+    "n": 1,
+    "titel": "Heat-related urban mortality attributable to human-induced climate change in Europe in summer 2026",
+    "hrsg": "Grantham Institute am Imperial College London und London School of Hygiene and Tropical Medicine",
+    "datum": "2026-10-23",
+    "url": "https://spiral.imperial.ac.uk/entities/publication/09e3197e-f841-4869-be02-66dfcd7fb8ea",
+    "typ": "forschung",
+    "kontext": "Studie mit Modellrechnung für 854 Städte in 30 Ländern."
+   },
+   {
+    "n": 2,
+    "titel": "More than 50,000 heat-related deaths estimated in European urban areas during summer 2026",
+    "hrsg": "London School of Hygiene and Tropical Medicine",
+    "datum": "2026-10-23",
+    "url": "https://www.lshtm.ac.uk/newsevents/news/2026/more-50000-heat-related-deaths-estimated-european-urban-areas-during-summer",
+    "typ": "forschung",
+    "kontext": "Mitteilung der Forschenden, mit Vergleich zu früheren Sommern."
+   },
+   {
+    "n": 3,
+    "titel": "Scientists Estimate That Europe’s Scorching Summer Heat Killed More Than 50,000 People in Urban Areas",
+    "hrsg": "Smithsonian Magazine",
+    "datum": "2026-10",
+    "url": "https://www.smithsonianmag.com/smart-news/scientists-estimate-that-europes-scorching-summer-heat-killed-more-than-50000-people-in-urban-areas-180989745/",
+    "typ": "medien",
+    "kontext": "Bericht mit Einschätzungen von Fachleuten, die nicht beteiligt waren."
+   },
+   {
+    "n": 4,
+    "titel": "Wochenbericht zur hitzebedingten Mortalität, Kalenderwoche 37/2026",
+    "hrsg": "Robert Koch-Institut",
+    "datum": "2026-09-24",
+    "url": "https://www.rki.de/DE/Themen/Gesundheit-und-Gesellschaft/Gesundheitliche-Einflussfaktoren-A-Z/H/Hitze/Bericht_Hitzemortalitaet.html",
+    "typ": "staat",
+    "kontext": "Deutsche Gesundheitsbehörde, letzter Wochenbericht des Jahres."
+   },
+   {
+    "n": 5,
+    "titel": "Canicule 2026 : 5 764 décès en excès en deux semaines, un lourd bilan sanitaire sous l’effet des chaleurs extrêmes",
+    "hrsg": "SilverEco",
+    "datum": "2026-07-23",
+    "url": "https://www.silvereco.fr/canicule-2026-5-764-deces-en-exces-en-deux-semaines-un-lourd-bilan-sanitaire-sous-leffet-des-chaleurs-extremes/",
+    "typ": "medien",
+    "kontext": "Fachportal, fasst die Schätzung der französischen Gesundheitsbehörde zusammen."
+   },
+   {
+    "n": 6,
+    "titel": "Hitzewelle bringt Pflegeheime an ihre Grenzen",
+    "hrsg": "Altenpflege",
+    "datum": "2026-06-29",
+    "url": "https://www.altenpflege-online.net/hitzewelle-bringt-pflegeheime-an-ihre-grenzen/",
+    "typ": "medien",
+    "kontext": "Fachzeitschrift für die Pflege, mit Stimmen aus Heimen."
+   },
+   {
+    "n": 7,
+    "titel": "Fast 10.000 Hitzetote in diesem Jahr: Wer schützt Alte, Kranke und Pflegebedürftige?",
+    "hrsg": "Euronews",
+    "datum": "2026-07-30",
+    "url": "https://de.euronews.com/my-europe/2026/07/30/hitzewellen-deutschland-alte-kranke-pflege",
+    "typ": "medien",
+    "kontext": "Bericht über Hitzeschutz in deutschen Pflegeheimen."
+   },
+   {
+    "n": 8,
+    "titel": "Hitzebedingte Todesfälle und Schutzmaßnahmen im Hitzesommer 2026, Drucksache 21/8361",
+    "hrsg": "Deutscher Bundestag",
+    "datum": "2026-10-06",
+    "url": "https://dserver.bundestag.de/btd/21/083/2108361.pdf",
+    "typ": "staat",
+    "kontext": "Antwort der Bundesregierung auf eine Anfrage."
+   }
+  ],
+  "narrative": [],
+  "befunde": [],
+  "stimmen": [],
+  "echo": [],
+  "zuletzt": [
+   {
+    "d": "2026-10-23",
+    "ort": [
+     "London",
+     949.6,
+     141.7
+    ],
+    "q": [
+     {
+      "h": "Grantham Institute am Imperial College London und London School of Hygiene and Tropical Medicine",
+      "d": "2026-10-23",
+      "k": "Studie mit Modellrechnung für 854 Städte in 30 Ländern.",
+      "u": "https://spiral.imperial.ac.uk/entities/publication/09e3197e-f841-4869-be02-66dfcd7fb8ea"
+     },
+     {
+      "h": "London School of Hygiene and Tropical Medicine",
+      "d": "2026-10-23",
+      "k": "Mitteilung der Forschenden, mit Vergleich zu früheren Sommern.",
+      "u": "https://www.lshtm.ac.uk/newsevents/news/2026/more-50000-heat-related-deaths-estimated-european-urban-areas-during-summer"
+     }
+    ],
+    "st": 3,
+    "satz": "Forschende schätzen für den Sommer rund 50.400 Hitzetote in 854 Städten Europas.",
+    "mehr": "Die Zahl ist berechnet, nicht einzeln gezählt. Möglich sind 46.000 bis 53.900. Zwei von drei dieser Todesfälle führen sie auf die Erwärmung zurück.",
+    "offen": "Wie gut Städte und Heime auf den nächsten Sommer vorbereitet sind."
+   }
+  ],
+  "alt": "Hitze in Europa",
+  "vl": "Europa",
+  "vo": "Hitzewellen"
+ },
+ "karte": {
+  "id": "europa-hitze",
+  "x": 983.5,
+  "y": 171.2,
+  "name": {
+   "$": "/text/name"
+  },
+  "land": {
+   "$": "/text/land"
+  },
+  "region": {
+   "$": "/text/region"
+  },
+  "art": {
+   "$": "/text/art"
+  },
+  "art2": null,
+  "kurz": {
+   "$": "/text/kurz"
+  },
+  "stand_datum": {
+   "$": "/text/stand_datum"
+  },
+  "beginn_jahr": {
+   "$": "/text/beginn_jahr"
+  },
+  "bekannt": false,
+  "ruht": "2026-09-13",
+  "krise": "natur",
+  "unter": "Hitze",
+  "karte": {
+   "wer": "Kein Kampf zweier Seiten;;Betroffen: alte und kranke Menschen in Städten",
+   "seit": {
+    "$": "/text/eckdaten/beginn/text"
+   },
+   "warum": "Große Hitze belastet Herz und Kreislauf. Viele Wohnungen und Heime lassen sich kaum kühlen. Im Sommer 2026 lagen die Temperaturen zeitweise mehr als fünf Grad über dem üblichen Wert.",
+   "tote": "Rund 50.400, geschätzt und nicht einzeln gezählt. Mit gezählten Toten aus Kriegen lässt sich das nicht vergleichen.",
+   "folgen": "Seit Mitte September ist die Hitze vorbei."
+  },
+  "folgen": [],
+  "neu": "2026-10-23",
+  "sb": 88,
+  "nz": {
+   "d": "2026-10-23",
+   "k": "50.400 Hitzetote geschätzt",
+   "o": "Europa"
+  },
+  "alt": {
+   "$": "/text/alt"
+  },
+  "vl": {
+   "$": "/text/vl"
+  },
+  "vo": {
+   "$": "/text/vo"
+  }
+ },
+ "teilen": {
+  "id": "europa-hitze",
+  "name": {
+   "$": "/text/name"
+  },
+  "land": {
+   "$": "/text/land"
+  },
+  "stand": {
+   "$": "/text/stand_datum"
+  },
+  "x": 983.5,
+  "y": 171.2,
+  "seit": {
+   "$": "/text/eckdaten/beginn/text"
+  },
+  "wer": {
+   "$": "/karte/karte/wer"
+  },
+  "warum": {
+   "$": "/karte/karte/warum"
+  },
+  "worum": {
+   "$": "/text/verlauf/worum"
+  },
+  "q": [
+   "Robert Koch-Institut",
+   "Grantham Institute am Imperial College London und London School of Hygiene and Tropical Medicine",
+   "Smithsonian Magazine",
+   "Altenpflege"
+  ],
+  "st": [
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/0/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/0/satz"
+    },
+    "q": [
+     "London School of Hygiene and Tropical Medicine"
+    ],
+    "f": null,
+    "p": []
+   },
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/1/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/1/satz"
+    },
+    "q": [
+     "London School of Hygiene and Tropical Medicine"
+    ],
+    "f": null,
+    "p": []
+   },
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/2/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/2/satz"
+    },
+    "q": [
+     "Altenpflege",
+     "SilverEco"
+    ],
+    "f": null,
+    "p": []
+   },
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/3/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/3/satz"
+    },
+    "q": [
+     "Robert Koch-Institut",
+     "Grantham Institute am Imperial College London und London School of Hygiene and Tropical Medicine"
+    ],
+    "f": {
+     "d": "europa-hitze/3/0",
+     "cap": "Bei Bingen, 3. August 2026: Niedrigwasser am Rhein.",
+     "von": "ThoBel-0043",
+     "liz": "CC BY 4.0",
+     "a": 1
+    },
+    "p": []
+   }
+  ],
+  "tote": [
+   {
+    "k": "Zivilisten",
+    "t": {
+     "$": "/text/eckdaten/zivil/text"
+    },
+    "h": {
+     "$": "/text/eckdaten/zivil/hinweis"
+    }
+   }
+  ],
+  "totq": [
+   "Grantham Institute am Imperial College London und London School of Hygiene and Tropical Medicine"
+  ],
+  "zeitraum": "",
+  "anm": "",
+  "totst": {
+   "$": "/text/eckdaten/stand"
+  },
+  "narr": [],
+  "n": [
+   [
+    "Paris",
+    960,
+    157.1
+   ],
+   [
+    "Madrid",
+    927.8,
+    209.3
+   ],
+   [
+    "Krefeld",
+    979.9,
+    142.7
+   ],
+   [
+    "London",
+    949.6,
+    141.7
+   ]
+  ],
+  "alt": {
+   "$": "/text/alt"
+  },
+  "vl": {
+   "$": "/text/vl"
+  },
+  "vo": {
+   "$": "/text/vo"
+  }
+ },
+ "suche": {
+  "g": [
+   "Staaten und Städte",
+   "Pflege und Rettung"
+  ],
+  "w": "Altenzentrum Aufenthaltsraum Aufgabe Barnes Behrendt Berechnet Bochum Clair College Daran Dieser Dormagen Dreißig Einbau Einrichtungen Empfehlungen Erscheinen Finnland Forschende Forschenden Förderprogramm Gebäude Gestorbenen Gesundheit Gesundheitsbehörde Gesundheitsbehörden Grad Heim Heime Herz Hitze Hitzepläne Hitzeschutz Hitzesommer Hitzetote Hitzetoten Hitzewelle Imperial Italien Katastrophenschutz Klimaanlage Klimaanlagen Koch-Institut Kommt Krefeld Kreislauf Kriegen Kristie Kühlung Lasse London Methode Methoden Michael Morjan Möglich Nordrhein-Westfalen Pflege Pflegeeinrichtungen Pflegefachkraft Pflegeheimen Pflegekammer Pflegekräfte Pläne Portugal Rettung Robert Räumen Schutzpläne Silke Speisesaal Sterblichkeit Temperaturen Todesfälle Todesursache Totenschein Umbauten Umfrage Unsicher Unsicherheiten Vestergaard Wartung Warum Wochenberichte Zeiträume Zurzeit"
+ }
+}

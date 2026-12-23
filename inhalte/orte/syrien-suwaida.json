@@ -1,0 +1,1154 @@
+{
+ "id": "syrien-suwaida",
+ "text": {
+  "id": "syrien-suwaida",
+  "name": "Syrien, Suwaida",
+  "land": "Syrien",
+  "region": "Naher Osten und Kaukasus",
+  "lat": 32.7,
+  "lon": 36.6,
+  "alltag_land": "Syrien",
+  "art": "krieg",
+  "art2": "schwebe",
+  "kurz": "Große Teile der südsyrischen Provinz Suwaida beherrscht seit der Gewalt vom Sommer 2025 eine drusische Miliz. Eine Einigung mit der Regierung in Damaskus fehlt.",
+  "beginn_jahr": 2025,
+  "dauer_worte": "Ein Kind, das zu Beginn geboren wurde, kann heute laufen",
+  "reichweite": "region",
+  "verlauf": {
+   "wo": "Syrien liegt im Nahen Osten. Suwaida ist eine Provinz ganz im Süden.",
+   "worum": "Eine Miliz beherrscht die Provinz und will einen eigenen Staat, die Regierung will das nicht.",
+   "menschen": "Viele Familien sind vertrieben. Andere suchen Angehörige, die verschwunden sind.",
+   "bleibt": "Miliz und Regierung haben sich nicht geeinigt, ob Suwaida zu Syrien gehört.",
+   "gruppen": [
+    {
+     "k": "regierung",
+     "typ": "regierung",
+     "name": "Regierung Syriens",
+     "wer": "Sie sitzt in der Hauptstadt Damaskus.",
+     "will": "Sie will, dass in Suwaida der Staat und seine Gesetze gelten.",
+     "q": [
+      1,
+      2
+     ],
+     "helfer": [
+      {
+       "wer": "Türkei",
+       "womit": "Sie bildet Syriens Armee aus und hilft beim Kauf von Waffen.",
+       "grund": "Die Türkei sagt: Sie will Syriens Armee stärken und Terrorgruppen bekämpfen.",
+       "eigen": "Sie sieht kurdische Kämpfer in Syrien als Teil ihres Gegners.",
+       "q": [
+        12,
+        13
+       ],
+       "kurz": "Türkei",
+       "ab": 2025
+      },
+      {
+       "wer": "EU und Deutschland",
+       "womit": "Sie geben Geld für den Wiederaufbau Syriens.",
+       "grund": "Die Bundesregierung sagt: Erst wenn der Staat überall gilt, wird Syrien ruhig.",
+       "eigen": "Abgeordnete werfen Deutschland vor, es gehe ihm vor allem um Abschiebungen.",
+       "q": [
+        5
+       ],
+       "kurz": "EU und Deutschland",
+       "ab": 2025
+      },
+      {
+       "wer": "Amerika (USA)",
+       "womit": "Es vermittelt zwischen Regierung und Miliz. Mit Jordanien gibt es einen gemeinsamen Plan für Suwaida.",
+       "grund": null,
+       "eigen": null,
+       "q": [
+        2,
+        7
+       ],
+       "kurz": "USA",
+       "ab": 2025
+      }
+     ],
+     "anders": null
+    },
+    {
+     "k": "miliz",
+     "typ": "bewaffnete",
+     "name": "Drusische Miliz",
+     "wer": "Sie heißt Nationalgarde. Ihr Anführer ist der Geistliche Hikmat al-Hijri.",
+     "will": "Ihr Anführer will einen eigenen Staat.",
+     "q": [
+      1,
+      2,
+      7
+     ],
+     "helfer": [
+      {
+       "wer": "Israel",
+       "womit": "Laut Berichten gab es Waffen, Geld und Ausbildung. 2025 stoppte es die Waffen zeitweise.",
+       "grund": "Israel sagt: Es will die Drusen schützen.",
+       "eigen": "Laut Beamten aus Israel soll auch Syriens Regierung schwach bleiben.",
+       "q": [
+        14,
+        15
+       ],
+       "kurz": "Israel",
+       "ab": 2024
+      }
+     ],
+     "anders": {
+      "text": "Die Vereinten Nationen sagen: Israels Eingreifen machte alles unsicherer. Drusen gelten seitdem oft als Verräter. Ein drusischer Gegner warnt: Israel lässt seine Helfer am Ende fallen.",
+      "q": [
+       4,
+       8
+      ]
+     }
+    },
+    {
+     "k": "familien",
+     "typ": "menschen",
+     "name": "Familien in Suwaida",
+     "wer": "Die meisten sind Drusen. Das ist eine eigene Religionsgemeinschaft.",
+     "will": "Manche suchen Gefangene und Vermisste. Sie wollen Auskunft.",
+     "q": [
+      7,
+      9
+     ],
+     "helfer": [
+      {
+       "wer": "Amerika (USA)",
+       "womit": "Es vermittelte im Februar 2026 einen Austausch von Gefangenen.",
+       "grund": null,
+       "eigen": null,
+       "q": [
+        7
+       ],
+       "kurz": "USA",
+       "ab": 2026
+      }
+     ],
+     "anders": null
+    },
+    {
+     "k": "beduinen",
+     "typ": "menschen",
+     "name": "Vertriebene Beduinen",
+     "wer": "Auch viele Beduinen lebten in Suwaida. Fast alle wurden 2025 vertrieben.",
+     "will": "Sie wollen nach Hause und hoffen auf Versöhnung.",
+     "q": [
+      4,
+      6,
+      11
+     ],
+     "helfer": [
+      {
+       "wer": "Dörfer in der Nachbarprovinz Daraa",
+       "womit": "Sie nahmen Tausende auf. Schulen wurden zu Unterkünften, es gab Essen.",
+       "grund": "Ein Dorfchef sagt: Jeder ist willkommen, wir sind alle Syrer.",
+       "eigen": null,
+       "q": [
+        11
+       ],
+       "kurz": null,
+       "ab": 2025
+      }
+     ],
+     "anders": null
+    }
+   ],
+   "stationen": [
+    {
+     "jahr": "2025",
+     "satz": "Laut Vereinten Nationen greifen Soldaten erst Drusen an. Dann vertreiben drusische Kämpfer die Beduinen.",
+     "warum": "Vorher gab es Spannungen zwischen Drusen und Beduinen.",
+     "q": [
+      4
+     ],
+     "lage": [
+      [
+       "regierung",
+       "gewalt",
+       "familien"
+      ],
+      [
+       "miliz",
+       "gewalt",
+       "beduinen"
+      ]
+     ],
+     "nr": "0",
+     "beginn": "Kämpfe um Suwaida",
+     "text": "In Suwaida leben vor allem Drusen, daneben Beduinen. Im Juli 2025 schlagen Spannungen in Gewalt um. Laut UN greifen Soldaten und Stammeskämpfer Drusen an, dann vertreiben drusische Kämpfer die Beduinen [4][9]."
+    },
+    {
+     "jahr": "2025",
+     "satz": "Syriens Armee zieht ab. Die Miliz beherrscht nun den größten Teil der Provinz.",
+     "warum": "Israel hatte aus der Luft angegriffen.",
+     "q": [
+      4,
+      7
+     ],
+     "lage": [
+      [
+       "miliz",
+       "streit",
+       "regierung"
+      ]
+     ],
+     "nr": "1",
+     "text": "Israel greift aus der Luft an, Syriens Armee zieht ab. Stammeskämpfer brennen Dutzende Dörfer nieder [4]. Seither beherrschen drusische Milizen den größten Teil der Provinz [7]."
+    },
+    {
+     "jahr": "2026",
+     "satz": "Familien sperren die Straße nach Damaskus. Sie wollen ihre gefangenen Angehörigen zurück.",
+     "warum": "Die Gefangenen sitzen laut den Familien seit über einem Jahr in Haft.",
+     "q": [
+      7
+     ],
+     "lage": [
+      [
+       "miliz",
+       "streit",
+       "regierung"
+      ]
+     ],
+     "nr": "2",
+     "text": "Die Folgen bleiben: 2026 sperren Familien die Straße nach Damaskus. Sie verlangen die Freilassung ihrer Angehörigen, die laut ihnen seit über einem Jahr in Haft sitzen [7]."
+    },
+    {
+     "jahr": "2026",
+     "satz": "Miliz und Regierung kämpfen wieder. Beide geben einander die Schuld.",
+     "warum": "Die Miliz fordert einen eigenen Staat. Familien sperren eine Straße, weil Angehörige bei den Behörden in Haft sitzen.",
+     "q": [
+      1,
+      2,
+      7
+     ],
+     "lage": [
+      [
+       "miliz",
+       "kampf",
+       "regierung"
+      ]
+     ],
+     "nr": "3",
+     "text": "Miliz und Regierung kämpfen wieder gegeneinander und geben einander die Schuld. Die Miliz fordert einen eigenen Staat [1][2][7]."
+    },
+    {
+     "jahr": "15. Dezember 2026",
+     "satz": "Im Westen der Provinz kämpfen Regierungskräfte und Nationalgarde.",
+     "warum": null,
+     "q": [
+      1
+     ],
+     "lage": [
+      [
+       "regierung",
+       "kampf",
+       "miliz"
+      ]
+     ],
+     "nr": "n0",
+     "text": "Mitte Dezember wird im Westen der Provinz gekämpft, zwischen Regierungskräften und der Nationalgarde der Drusen [1]."
+    },
+    {
+     "jahr": "21. Dezember 2026",
+     "satz": "Der drusische Geistliche al-Hidschri fordert erneut einen eigenen Staat und dankt Israel für sein Eingreifen 2025.",
+     "warum": null,
+     "q": [
+      2
+     ],
+     "lage": [
+      [
+       "miliz",
+       "streit",
+       "regierung"
+      ]
+     ],
+     "nr": "n1",
+     "text": "Kurz darauf fordert der drusische Geistliche al-Hidschri erneut einen eigenen Staat. Er dankt Israel für das Eingreifen von 2025 [2]."
+    }
+   ]
+  },
+  "entstehung": "Die meisten Menschen in Suwaida sind Drusen, eine eigene Religionsgemeinschaft [9]. Auch viele Beduinen lebten dort. Im Juli 2025 schlugen Spannungen zwischen beiden Gruppen in Gewalt um. Die UN-Untersuchungskommission beschreibt drei Wellen: Zuerst griffen Regierungstruppen und Stammeskämpfer drusische Zivilisten an. Nach israelischen Luftangriffen zog die Armee ab. Dann vertrieben drusische Bewaffnete fast alle Beduinen aus ihrem Gebiet. Schließlich brannten Stammeskämpfer aus ganz Syrien Dutzende Dörfer nieder. Die Kommission hält Kriegsverbrechen durch mehrere Seiten für möglich [4]. Seither beherrschen drusische Milizen unter dem Geistlichen Hikmat al-Hijri den größten Teil der Provinz [7]. Ihre Nationalgarde kontrolliert auch die Stadt Suwaida [1][2].",
+  "stand": "Am 21. Dezember 2026 forderte al-Hijri erneut einen eigenen Staat und dankte Israel für sein Eingreifen im Juli 2025 [2]. Am selben Tag schossen in der Stadt Suwaida zwei bewaffnete Gruppen aufeinander, die beide zu seinem Lager gehören. Auslöser war nach lokalen Quellen ein Streit um einen Kiosk [1]. Am 15. Dezember kämpften im Westen der Provinz Regierungskräfte und Nationalgarde, beide geben einander die Schuld [1]. Am selben Tag stoppte die Provinzverwaltung, die zu Damaskus hält, den Handel mit al-Hijris Gebiet. Nahrung und Grundbedarf waren ausgenommen. Drei Tage später hob sie den Stopp auf, weil die Miliz nach ihren Angaben keine Abgaben mehr von Händlern verlangt [2]. Erste Prozesse wegen der Gewalt von 2025 haben begonnen [3]. Fast alle Beduinen waren im Frühjahr noch vertrieben [6].",
+  "stand_datum": "2026-12-21",
+  "ausblick": "Ein Fahrplan vom September 2025 sieht Suwaida als Teil Syriens, al-Hijri will die Unabhängigkeit [2]. Die UN wollen den Fahrplan wiederbeleben und dringen auf Gespräche über Sicherheit, Strafverfolgung, Vermisste, Schulprüfungen und die Rückkehr drusischer und beduinischer Familien [3]. Die Behörden bereiten nach eigenen Angaben einen Austausch von Gefangenen vor [2]. Gute Zeichen wären dieser Austausch und Unterricht über die achte Klasse hinaus. Ein schlechtes Zeichen wären weitere Kämpfe unter Drusen. Davor warnt ein drusischer Gegner al-Hijris [8].",
+  "umstritten": "Wer Unterricht und Prüfungen verhindert, ist umstritten: Al-Hijri beschuldigt Damaskus [2], ein drusischer Gegner al-Hijris Lager [8]. Familien verlangen Auskunft über Verschwundene [7]. Die Behörden finden deren Namen nach eigenen Angaben in keinem Haftregister [2].",
+  "blickwinkel": [
+   {
+    "wer": "Familien von Gefangenen und Vermissten",
+    "sicht": "Sie blockierten im Oktober die Straße nach Damaskus. Ihre Angehörigen sitzen nach ihren Angaben seit über einem Jahr im Gefängnis Adra. Sie fordern einen Austausch und Auskunft über die Verschwundenen.",
+    "q": [
+     7
+    ]
+   },
+   {
+    "wer": "Vertriebene Beduinen in der Nachbarprovinz Daraa",
+    "sicht": "Familien erzählten im September 2025 in Schulen, die als Unterkunft dienten, von ihrer Flucht vor al-Hijris Miliz. Früher habe man mit den Drusen friedlich gelebt und Streit schnell gelöst. Sie wollen zurück und hoffen auf Versöhnung.",
+    "q": [
+     11
+    ]
+   },
+   {
+    "wer": "Al-Hijri und die Nationalgarde",
+    "sicht": "Al-Hijri sieht die Drusen als Teil Israels. Nur Israels Armee habe sie 2025 gerettet. Der Regierung in Damaskus wirft er vor, die Drusen vernichten zu wollen und das Gebiet abzuriegeln. Er verspricht Vertriebenen die Rückkehr in ihre Dörfer.",
+    "q": [
+     2,
+     8
+    ]
+   },
+   {
+    "wer": "Regierungsseite in Suwaida",
+    "sicht": "Die Behörden werfen den Milizen vor, unerlaubt Abgaben einzutreiben und um Einfluss, Beute und Drogengeld zu kämpfen. Die Lösung liege in staatlichen Institutionen und einem Zusammenleben nach dem Gesetz.",
+    "q": [
+     1,
+     2
+    ]
+   }
+  ],
+  "groesse": [
+   {
+    "worte": "Etwa jeder fünfte Mensch, der in der Provinz Suwaida lebt, lebt dort als Vertriebener.",
+    "beleg": {
+     "zahl": "rund 101.000 von etwa 480.000 Menschen (21 %), im Februar 2025 waren es 6 %",
+     "bezug": "Binnenvertriebene in der Provinz, Erhebung der Internationalen Organisation für Migration (IOM), wiedergegeben von der EU-Asylagentur. Wer in andere Provinzen floh, ist nicht enthalten.",
+     "stand": "2026-04-30",
+     "q": [
+      6
+     ]
+    }
+   },
+   {
+    "worte": "Von den Menschen, die während der Gewalt fliehen mussten, konnten acht Monate später etwa drei von vier noch nicht zurück.",
+    "beleg": {
+     "zahl": "rund 155.000 von etwa 200.000 Vertriebenen",
+     "bezug": "UN-Untersuchungskommission für Syrien, wiedergegeben von der EU-Asylagentur. Rechnung: 155.000 geteilt durch 200.000 ergibt rund 78 %.",
+     "stand": "2026-03-27",
+     "q": [
+      6
+     ]
+    }
+   },
+   {
+    "worte": "Für die meisten Jugendlichen in Suwaida ist nach der achten Klasse vorerst Schluss. Die neunte und die zehnte Klasse fallen aus.",
+    "beleg": {
+     "zahl": "höchste angebotene Stufe: Klasse 8, nur rund 4 % der Prüflinge konnten zuletzt ihre Abschlussprüfung ablegen",
+     "bezug": "Angaben aus der Bildungsdirektion in Suwaida gegenüber Shafaq News",
+     "stand": "2026-11-03",
+     "q": [
+      9
+     ]
+    }
+   }
+  ],
+  "warum": {
+   "text": "Im Juli 2025 berichteten viele deutsche Medien über die Gewalt in Suwaida, die taz im Dezember 2025 auch über den Streit unter Drusen. Für die Zeit danach fehlt meist der Anlass: Ein Handelsstopp oder eine fehlende zehnte Klasse wird hier kaum zur Meldung. Davor steht das große Bild vom neuen Syrien. Am 7. Dezember 2026 zog das Auswärtige Amt Bilanz nach zwei Jahren ohne Assad. Es lobte die Fortschritte und nannte die politische Beteiligung von Minderheiten als offene Aufgabe. Suwaida und die Drusen erwähnte es nicht [10]. Der Fall passt auch in kein einfaches Muster, weil Regierung, Stammeskämpfer und drusische Milizen Gewalt ausübten [4].",
+   "gruende": [
+    "anlass",
+    "ueberlagerung"
+   ],
+   "art": "einschätzung"
+  },
+  "deutschland": {
+   "text": "Die Bundesregierung nennt Suwaida als einen von mehreren Orten eines Projekts für Wasser und Abwasser, das die staatliche Bank KfW mit UNICEF bis 2029 umsetzt. Die Forderung nach einem Abschiebestopp für Syrien macht sie sich nicht zu eigen. Zuständig seien die Bundesländer [5]."
+  },
+  "deutsch_lesen": [
+   {
+    "medium": "Human Rights Watch",
+    "titel": "Syrien: Keine Rechenschaft für Verbrechen in Suwaida",
+    "datum": "2026-01-15",
+    "url": "https://www.hrw.org/de/news/2026/01/15/syrien-keine-rechenschaft-fuer-verbrechen-in-suwaida"
+   },
+   {
+    "medium": "taz",
+    "titel": "Zwei tote Scheichs und eine unklare Zukunft",
+    "datum": "2025-12-04",
+    "url": "https://taz.de/Konflikte-zwischen-Syriens-Drusen/!6135324/"
+   }
+  ],
+  "echo": {
+   "bundestag": {
+    "n": 1,
+    "titel": "„Suwaida“"
+   },
+   "wiki": {
+    "n": 201,
+    "titel": "Kämpfe in as-Suwaida"
+   }
+  },
+  "quellen": [
+   {
+    "n": 1,
+    "titel": "Suwayda: Armed Clashes Between Local Groups Tied to al-Hijri",
+    "hrsg": "Enab Baladi",
+    "datum": "2026-12-21",
+    "url": "https://english.enabbaladi.net/archives/2026/12/suwayda-armed-clashes-between-local-groups-tied-to-al-hijri/",
+    "typ": "medien",
+    "kontext": "Unabhängiges syrisches Medium, stützt sich auf lokale Quellen und einen Vertreter der Regierungsseite"
+   },
+   {
+    "n": 2,
+    "titel": "Syrian Druze Leader Renews Independence Demand, Credits Israel With Saving His Community",
+    "hrsg": "The Media Line",
+    "datum": "2026-12-21",
+    "url": "https://themedialine.org/headlines/syrian-druze-leader-renews-independence-demand-credits-israel-with-saving-his-community/",
+    "typ": "medien",
+    "kontext": "US-amerikanische Agentur, gibt al-Hijris Erklärung und Angaben der Provinzverwaltung wieder"
+   },
+   {
+    "n": 3,
+    "titel": "Remarks by Deputy Special Envoy for Syria to the Security Council",
+    "hrsg": "UN-Hauptabteilung Politische Angelegenheiten (DPPA)",
+    "datum": "2026-12-11",
+    "url": "https://dppa.un.org/en/speeches-and-statements/remarks-by-deputy-special-envoy-for-syria-to-the-security-council-as-delivered",
+    "typ": "un",
+    "kontext": "Rede von Claudio Cordone im Sicherheitsrat, diplomatisch formuliert, die UN wollen vermitteln"
+   },
+   {
+    "n": 4,
+    "titel": "Syria: UN Commission documents grave violations in July 2025 escalation in Sweida",
+    "hrsg": "UN News",
+    "datum": "2026-03-27",
+    "url": "https://news.un.org/en/story/2026/03/1167210",
+    "typ": "un",
+    "kontext": "Zusammenfassung des Kommissionsberichts, der auf über 400 Aussagen und Besuchen vor Ort beruht"
+   },
+   {
+    "n": 5,
+    "titel": "Antwort der Bundesregierung auf eine Kleine Anfrage zu Syrien, Drucksache 21/9816",
+    "hrsg": "Deutscher Bundestag",
+    "datum": "2026-12-14",
+    "url": "https://dserver.bundestag.de/btd/21/098/2109816.pdf",
+    "typ": "staat",
+    "kontext": "Antwort auf Fragen der Grünen mit Projektliste, stellt die Sicht der Regierung dar"
+   },
+   {
+    "n": 6,
+    "titel": "Syria: Security Situation, 2.13.7. Conflict-induced displacement and return (Sweida)",
+    "hrsg": "Asylagentur der Europäischen Union (EUAA)",
+    "datum": "2026-07",
+    "url": "https://www.euaa.europa.eu/syria-security-situation/2137-conflict-induced-displacement-and-return",
+    "typ": "forschung",
+    "kontext": "Länderbericht für europäische Asylbehörden, fasst Zahlen von IOM, UNHCR und UN-Kommission zusammen"
+   },
+   {
+    "n": 7,
+    "titel": "Suwayda Road Blocked as Detainees' Families Protest",
+    "hrsg": "Enab Baladi",
+    "datum": "2026-10-25",
+    "url": "https://english.enabbaladi.net/archives/2026/10/suwayda-road-blocked-as-detainees-families-protest/",
+    "typ": "medien",
+    "kontext": "Bericht eines Korrespondenten vor Ort, die Regierung sieht die Nationalgarde hinter dem Protest"
+   },
+   {
+    "n": 8,
+    "titel": "Al-Hijri Stands by Israel, Political Messages Complicate Suwayda",
+    "hrsg": "Enab Baladi",
+    "datum": "2026-08-30",
+    "url": "https://english.enabbaladi.net/archives/2026/08/al-hijri-stands-by-israel-political-messages-complicate-suwayda/",
+    "typ": "medien",
+    "kontext": "Analyse mit einem drusischen Gegner al-Hijris und einem Forscher, al-Hijri nur per Videobotschaft"
+   },
+   {
+    "n": 9,
+    "titel": "Suwayda's students stranded as schooling stops at eighth grade",
+    "hrsg": "Shafaq News",
+    "datum": "2026-11-03",
+    "url": "https://shafaq.com/en/Middle-East/Suwayda-s-students-stranded-as-schooling-stops-at-eighth-grade",
+    "typ": "medien",
+    "kontext": "Irakische Nachrichtenagentur, stützt sich auf ungenannte Quellen in der Bildungsdirektion und Eltern"
+   },
+   {
+    "n": 10,
+    "titel": "Regierungspressekonferenz vom 7. Dezember 2026",
+    "hrsg": "Presse- und Informationsamt der Bundesregierung",
+    "datum": "2026-12-07",
+    "url": "https://www.bundesregierung.de/breg-de/aktuelles/regierungspressekonferenz-vom-7-dezember-2026-2463998",
+    "typ": "staat",
+    "kontext": "Wortprotokoll mit der Syrien-Bilanz des Auswärtigen Amts zwei Jahre nach Assads Sturz"
+   },
+   {
+    "n": 11,
+    "titel": "The Silent Tragedy of Suweida’s Displaced Bedouins",
+    "hrsg": "Daraj",
+    "datum": "2025-09-26",
+    "url": "https://daraj.media/en/the-silent-tragedy-of-suweidas-displaced-bedouins/",
+    "typ": "medien",
+    "kontext": "Unabhängiges arabisches Medium, Gespräche mit vertriebenen Beduinen, älter als die übrigen Quellen"
+   },
+   {
+    "n": 12,
+    "titel": "Türkiye begins military training, support for Syrian army",
+    "hrsg": "Daily Sabah",
+    "datum": "2025-09-11",
+    "url": "https://www.dailysabah.com/politics/turkiye-begins-military-training-support-for-syrian-army/news",
+    "typ": "medien",
+    "kontext": "Türkische Zeitung, die der Regierung sehr nahesteht. Sie zeigt gut, wie die Regierung selbst denkt."
+   },
+   {
+    "n": 13,
+    "titel": "Turkey-Syria defence deal covers training and weapons supply",
+    "hrsg": "Middle East Eye",
+    "datum": "2025-08-14",
+    "url": "https://www.middleeasteye.net/news/turkey-syria-defence-deal-covers-training-weapons-supply",
+    "typ": "medien",
+    "kontext": "Nachrichtenseite aus London zu Nahost. Kritiker werfen ihr Nähe zu Katar vor, sie nennt sich unabhängig."
+   },
+   {
+    "n": 14,
+    "titel": "How Israeli covert activities in Syria seek to thwart its new government",
+    "hrsg": "Washington Post, bei The Spokesman-Review",
+    "datum": "2025-12-23",
+    "url": "https://www.spokesman.com/stories/2025/dec/23/how-israeli-covert-activities-in-syria-seek-to-thw",
+    "typ": "medien",
+    "kontext": "Große Zeitung aus Amerika. Sie sprach mit vielen Beamten und Drusen, viele davon ohne Namen."
+   },
+   {
+    "n": 15,
+    "titel": "Syria sends troops to Sweida front line as Israel moves hardware into area",
+    "hrsg": "The National",
+    "datum": "2026-10-22",
+    "url": "https://www.thenationalnews.com/news/mena/2026/10/22/syria-druze-israel/",
+    "typ": "medien",
+    "kontext": "Zeitung aus Abu Dhabi, die der Führung der Emirate nahesteht. Sie beruft sich auf Sicherheitsleute ohne Namen."
+   }
+  ],
+  "opfer": null,
+  "narrative": [
+   {
+    "k": "miliz",
+    "konflikt": {
+     "text": "Der Anführer sagt, nur Israels Armee habe die Drusen gerettet.",
+     "q": [
+      2,
+      8
+     ]
+    },
+    "ziele": {
+     "text": "Er will einen eigenen Staat und verspricht Vertriebenen die Rückkehr.",
+     "q": [
+      2,
+      8
+     ]
+    },
+    "gegner": {
+     "text": "Er sagt, die Regierung wolle die Drusen vernichten.",
+     "q": [
+      2,
+      8
+     ]
+    },
+    "unterstuetzer": [
+     {
+      "wer": "Israel",
+      "konflikt": null,
+      "ziele": {
+       "text": "Israel sagt, es wolle die Drusen schützen.",
+       "q": [
+        14,
+        15
+       ]
+      },
+      "gegner": null
+     }
+    ]
+   },
+   {
+    "k": "regierung",
+    "konflikt": null,
+    "ziele": {
+     "text": "Die Regierung sagt, nur staatliche Ämter und Gesetze lösten das Problem.",
+     "q": [
+      1,
+      2
+     ]
+    },
+    "gegner": {
+     "text": "Sie sagt, Milizen nähmen Händlern Geld ab und kämpften um Einfluss, Beute und Drogengeld.",
+     "q": [
+      1,
+      2
+     ]
+    },
+    "unterstuetzer": [
+     {
+      "wer": "Türkei",
+      "konflikt": null,
+      "ziele": {
+       "text": "Die Türkei sagt, sie wolle Syriens Armee stärken und Terrorgruppen bekämpfen.",
+       "q": [
+        12,
+        13
+       ]
+      },
+      "gegner": null
+     },
+     {
+      "wer": "EU und Deutschland",
+      "konflikt": null,
+      "ziele": {
+       "text": "Die Bundesregierung sagt, erst wenn der Staat überall gelte, werde Syrien ruhig.",
+       "q": [
+        5
+       ]
+      },
+      "gegner": null
+     }
+    ]
+   }
+  ],
+  "befunde": [
+   {
+    "zu": "Regierung Syriens",
+    "text": "Zwei Gruppen der Miliz schossen aufeinander. 2025 töteten Truppen der Regierung drusische Zivilisten. Das stellten die Vereinten Nationen fest.",
+    "q": [
+     1,
+     4
+    ]
+   },
+   {
+    "zu": "Drusische Miliz",
+    "text": "Schwere Verbrechen an Drusen sind belegt. Auch drusische Kämpfer töteten Beduinen und vertrieben fast alle aus ihrem Gebiet.",
+    "q": [
+     4
+    ]
+   },
+   {
+    "zu": "Familien in Suwaida",
+    "text": "Angehörige sitzen bei den Behörden in Haft. Wo die Vermissten sind, ist offen. Die Behörden sagen: Sie stehen in keiner Haftliste. Das ist ihre eigene Angabe.",
+    "q": [
+     7,
+     2
+    ]
+   },
+   {
+    "zu": "Vertriebene Beduinen",
+    "text": "Die Vereinten Nationen stellten fest: Drusische Kämpfer vertrieben fast alle Beduinen aus ihrem Gebiet.",
+    "q": [
+     4
+    ]
+   }
+  ],
+  "stimmen": [
+   {
+    "wer": "Familien in Suwaida",
+    "text": "Sie sagen: Unsere Angehörigen sitzen seit über einem Jahr in Haft. Wir wollen auch wissen, wo die Vermissten sind.",
+    "q": [
+     7
+    ]
+   },
+   {
+    "wer": "Familien in Suwaida",
+    "text": "Sie sperrten die Straße nach Damaskus. So wollen sie einen Austausch der Gefangenen erreichen.",
+    "q": [
+     7
+    ]
+   },
+   {
+    "wer": "Vertriebene Beduinen",
+    "text": "Familien sagen: Früher lebten wir friedlich mit den Drusen. Dann mussten wir vor der Miliz fliehen.",
+    "q": [
+     11
+    ]
+   },
+   {
+    "wer": "Vertriebene Beduinen",
+    "text": {
+     "$": "/text/verlauf/gruppen/3/will"
+    },
+    "q": [
+     11
+    ]
+   }
+  ],
+  "eckdaten": {
+   "beginn": {
+    "text": "2025",
+    "hinweis": "Kämpfe um Suwaida",
+    "q": [
+     4
+    ]
+   },
+   "rechte": [
+    {
+     "text": "Eine UN-Kommission hält Kriegsverbrechen durch mehrere Seiten für möglich. Familien suchen Verschwundene.",
+     "q": [
+      4,
+      7
+     ]
+    }
+   ],
+   "zivil": {
+    "text": "rund 140",
+    "von": 140,
+    "bis": null,
+    "hinweis": "",
+    "q": [
+     "U"
+    ]
+   },
+   "soldaten": {
+    "text": "rund 220",
+    "von": 215,
+    "bis": null,
+    "hinweis": "",
+    "q": [
+     "U"
+    ]
+   },
+   "unklar": {
+    "text": "72",
+    "von": 72,
+    "bis": null,
+    "hinweis": "",
+    "q": [
+     "U"
+    ]
+   },
+   "gezaehlt": {
+    "ab": "April 2025",
+    "bis": "November 2026",
+    "gebiet": "Provinz Suwaida",
+    "gesamt": [
+     410,
+     427
+    ]
+   },
+   "anmerkung": "",
+   "quellen": {
+    "U": {
+     "hrsg": "UCDP, Universität Uppsala",
+     "titel": "Georeferenced Event Dataset 26.1 und Monatsdaten bis November 2026 (CC BY 4.0), eigene Auswertung",
+     "datum": "2026-11",
+     "url": "https://ucdp.uu.se/downloads/",
+     "kontext": "Forschungsprogramm in Schweden, das seit Jahrzehnten Kriegstote zählt."
+    }
+   },
+   "stand": "2026-12-23"
+  },
+  "zuletzt": [
+   {
+    "d": "2026-12-15",
+    "ort": [
+     "Westen von Suwaida",
+     1130.3,
+     260.3
+    ],
+    "q": [
+     {
+      "h": "Enab Baladi",
+      "d": "2026-12-21",
+      "k": "Unabhängiges syrisches Medium, stützt sich auf lokale Quellen und einen Vertreter der Regierungsseite",
+      "u": "https://english.enabbaladi.net/archives/2026/12/suwayda-armed-clashes-between-local-groups-tied-to-al-hijri/"
+     }
+    ],
+    "st": 4,
+    "satz": {
+     "$": "/text/verlauf/stationen/4/satz"
+    },
+    "mehr": "Staatsnahe Medien melden fünf verletzte Sicherheitskräfte.",
+    "offen": "Wer angefangen hat. Beide Seiten werfen einander vor, die Waffenruhe gebrochen zu haben."
+   },
+   {
+    "d": "2026-12-21",
+    "ort": [
+     "Suwaida",
+     1131.2,
+     260.5
+    ],
+    "q": [
+     {
+      "h": "The Media Line",
+      "d": "2026-12-21",
+      "k": "US-amerikanische Agentur, gibt al-Hijris Erklärung und Angaben der Provinzverwaltung wieder",
+      "u": "https://themedialine.org/headlines/syrian-druze-leader-renews-independence-demand-credits-israel-with-saving-his-community/"
+     },
+     {
+      "h": "Enab Baladi",
+      "d": "2026-12-21",
+      "k": "Unabhängiges syrisches Medium, stützt sich auf lokale Quellen und einen Vertreter der Regierungsseite",
+      "u": "https://english.enabbaladi.net/archives/2026/12/suwayda-armed-clashes-between-local-groups-tied-to-al-hijri/"
+     }
+    ],
+    "st": 5,
+    "satz": {
+     "$": "/text/verlauf/stationen/5/satz"
+    },
+    "mehr": "Er ruft die UN auf, sichere Wege in das Gebiet zu öffnen, und wirft Damaskus eine Blockade vor. Am selben Tag schossen in der Stadt zwei Gruppen aus seinem Lager aufeinander. Laut Enab Baladi wurde niemand verletzt.",
+    "offen": "Wie viele Drusen das unterstützen. Ihre Führung ist gespalten. Die Regierung besteht darauf, dass das Gebiet zum Staat gehört."
+   }
+  ],
+  "alt": "Suwaida",
+  "vl": "Syrien",
+  "vo": "Suwaida"
+ },
+ "karte": {
+  "id": "syrien-suwaida",
+  "name": {
+   "$": "/text/name"
+  },
+  "land": {
+   "$": "/text/land"
+  },
+  "region": {
+   "$": "/text/region"
+  },
+  "art": {
+   "$": "/text/art"
+  },
+  "art2": {
+   "$": "/text/art2"
+  },
+  "kurz": {
+   "$": "/text/kurz"
+  },
+  "stand_datum": {
+   "$": "/text/stand_datum"
+  },
+  "beginn_jahr": {
+   "$": "/text/beginn_jahr"
+  },
+  "x": 1131.3,
+  "y": 260.6,
+  "bekannt": false,
+  "krise": "krieg",
+  "karte": {
+   "wer": "Syriens Regierung VS drusische Miliz",
+   "seit": {
+    "$": "/text/eckdaten/beginn/text"
+   },
+   "warum": "Im Juli 2025 wurde aus Spannungen zwischen Drusen und Beduinen offene Gewalt. Regierungstruppen griffen drusische Zivilisten an, Israel bombardierte, die Armee zog ab. Nun will die Miliz einen eigenen Staat.",
+   "tote": "Belegt: rund 140 Zivilisten, rund 220 Kämpfer. Bei 72 weiteren ist es unklar.",
+   "folgen": "Dutzende Dörfer niedergebrannt. Rund 101.000 Vertriebene in der Provinz."
+  },
+  "folgen": [
+   "flucht"
+  ],
+  "neu": "2026-12-21",
+  "nz": {
+   "d": "2026-12-21",
+   "k": "Geistlicher will eigenen Staat",
+   "o": {
+    "$": "/text/name"
+   }
+  },
+  "alt": {
+   "$": "/text/alt"
+  },
+  "vl": {
+   "$": "/text/vl"
+  },
+  "vo": {
+   "$": "/text/vo"
+  }
+ },
+ "teilen": {
+  "id": "syrien-suwaida",
+  "name": {
+   "$": "/text/name"
+  },
+  "land": {
+   "$": "/text/land"
+  },
+  "stand": {
+   "$": "/text/stand_datum"
+  },
+  "x": 1131.3,
+  "y": 260.6,
+  "seit": {
+   "$": "/text/eckdaten/beginn/text"
+  },
+  "wer": {
+   "$": "/karte/karte/wer"
+  },
+  "warum": {
+   "$": "/karte/karte/warum"
+  },
+  "worum": {
+   "$": "/text/verlauf/worum"
+  },
+  "q": [
+   "Shafaq News",
+   "UN News",
+   "Enab Baladi",
+   "The Media Line"
+  ],
+  "st": [
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/0/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/0/satz"
+    },
+    "q": [
+     "UN News"
+    ],
+    "f": null,
+    "p": [
+     [
+      1130.5,
+      257.6
+     ],
+     [
+      1130.5,
+      259.7
+     ],
+     [
+      1131.2,
+      259
+     ],
+     [
+      1131.2,
+      260.4
+     ],
+     [
+      1131.2,
+      261.1
+     ],
+     [
+      1132.6,
+      260.4
+     ]
+    ]
+   },
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/1/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/1/satz"
+    },
+    "q": [
+     "UN News",
+     "Enab Baladi"
+    ],
+    "f": null,
+    "p": [
+     [
+      1130.5,
+      257.6
+     ],
+     [
+      1130.5,
+      259.7
+     ],
+     [
+      1131.2,
+      259
+     ],
+     [
+      1131.2,
+      260.4
+     ],
+     [
+      1131.2,
+      261.1
+     ],
+     [
+      1132.6,
+      260.4
+     ]
+    ]
+   },
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/2/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/2/satz"
+    },
+    "q": [
+     "Enab Baladi"
+    ],
+    "f": null,
+    "p": [
+     [
+      1130.5,
+      257.6
+     ],
+     [
+      1130.5,
+      259.7
+     ],
+     [
+      1131.2,
+      260.4
+     ],
+     [
+      1131.2,
+      261.8
+     ]
+    ]
+   },
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/3/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/3/satz"
+    },
+    "q": [
+     "Enab Baladi",
+     "The Media Line"
+    ],
+    "f": null,
+    "p": [
+     [
+      1130.5,
+      257.6
+     ],
+     [
+      1130.5,
+      259.7
+     ],
+     [
+      1131.2,
+      260.4
+     ],
+     [
+      1131.2,
+      261.8
+     ]
+    ]
+   },
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/4/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/4/satz"
+    },
+    "q": [
+     "Enab Baladi"
+    ],
+    "f": null,
+    "p": [
+     [
+      1130.5,
+      257.6
+     ],
+     [
+      1130.5,
+      259.7
+     ],
+     [
+      1131.2,
+      260.4
+     ],
+     [
+      1131.2,
+      261.8
+     ]
+    ]
+   },
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/5/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/5/satz"
+    },
+    "q": [
+     "The Media Line"
+    ],
+    "f": null,
+    "p": [
+     [
+      1130.5,
+      257.6
+     ],
+     [
+      1130.5,
+      259.7
+     ],
+     [
+      1131.2,
+      260.4
+     ],
+     [
+      1131.2,
+      261.8
+     ]
+    ]
+   }
+  ],
+  "tote": [
+   {
+    "k": "Zivilisten",
+    "t": {
+     "$": "/text/eckdaten/zivil/text"
+    },
+    "h": ""
+   },
+   {
+    "k": "Soldaten und Kämpfer",
+    "t": {
+     "$": "/text/eckdaten/soldaten/text"
+    },
+    "h": ""
+   },
+   {
+    "k": "Nicht zuzuordnen",
+    "t": {
+     "$": "/text/eckdaten/unklar/text"
+    },
+    "h": ""
+   }
+  ],
+  "totq": [
+   "UCDP"
+  ],
+  "zeitraum": "April 2025 bis November 2026, Provinz Suwaida",
+  "anm": "",
+  "totst": {
+   "$": "/text/eckdaten/stand"
+  },
+  "narr": [
+   {
+    "n": {
+     "$": "/text/verlauf/gruppen/1/name"
+    },
+    "t": {
+     "$": "/text/narrative/0/konflikt/text"
+    },
+    "q": [
+     "The Media Line",
+     "Enab Baladi"
+    ]
+   }
+  ],
+  "n": [
+   [
+    "Suwaida",
+    1131.2,
+    260.5
+   ],
+   [
+    "Schahba",
+    1131.4,
+    259.6
+   ],
+   [
+    "Busra al-Harir",
+    1129.9,
+    259.7
+   ]
+  ],
+  "alt": {
+   "$": "/text/alt"
+  },
+  "vl": {
+   "$": "/text/vl"
+  },
+  "vo": {
+   "$": "/text/vo"
+  }
+ },
+ "suche": {
+  "g": [
+   "Regierung Syriens",
+   "Drusische Miliz"
+  ],
+  "w": "Abschiebestopp Abschlussprüfung Abwasser Adra Al-Hijri Assad Aufgabe Auskunft Austausch Bank Beamten Beduinen Beute Bilanz Bildungsdirektion Bundesländer Damaskus Daraa Davor Dorfchef Drogengeld Drusen Drusische EU-Asylagentur Eingreifen Erste Fahrplan Gefangenen Gegners Geistliche Geistlichen Gesetze Grundbedarf Haftliste Haftregister Handelsstopp Hidschri Hijri Hijris Hikmat Händlern Institutionen Jeder Jordanien Jugendlichen Kauf Kiosk Minderheiten Muster Nachbarprovinz Nationalgarde Projekts Provinzverwaltung Prozesse Prüflinge Prüfungen Rechnung Regierungskräfte Religionsgemeinschaft Schließlich Schulprüfungen Schwere Shafaq Stammeskämpfer Stopp Strafverfolgung Suwaida Syrer Syriens UN-Untersuchungskommission Verräter Verschwundene Versöhnung Wellen Zusammenleben Zuständig"
+ }
+}

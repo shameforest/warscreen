@@ -1,0 +1,1837 @@
+{
+ "id": "gaza",
+ "text": {
+  "id": "gaza",
+  "bekannt": true,
+  "name": "Gaza",
+  "land": "Palästina / Israel",
+  "region": "Naher Osten und Kaukasus",
+  "lat": 31.42,
+  "lon": 34.36,
+  "alltag_land": null,
+  "art": "krieg",
+  "art2": "versorgung",
+  "kurz": "Seit Oktober 2025 gilt in Gaza eine Waffenruhe. Israelische Angriffe mit Toten gibt es weiterhin. Rund zwei von drei Menschen leben in Zelten oder Notunterkünften.",
+  "beginn_jahr": 2023,
+  "dauer_worte": "So lange, wie ein Kind in den Kindergarten geht",
+  "reichweite": "region",
+  "stand_datum": "2026-12-22",
+  "eckdaten": {
+   "beginn": {
+    "text": "7. Oktober 2023, mit dem Angriff der Hamas auf Israel. Der Konflikt um das Gebiet reicht bis 1948 zurück.",
+    "q": [
+     1,
+     2
+    ]
+   },
+   "rechte": [
+    {
+     "text": "Amnesty International dokumentierte neun Hinrichtungen ohne Verfahren durch die Hamas. Die Hamas sprach von einer Notlage und kündigte Untersuchungen an.",
+     "q": [
+      8
+     ]
+    },
+    {
+     "text": "Human Rights Watch wirft der Hamas und anderen Gruppen Kriegsverbrechen und Verbrechen gegen die Menschlichkeit vor. Die Hamas bestreitet, Angriffe auf Zivilisten befohlen zu haben.",
+     "q": [
+      1
+     ]
+    },
+    {
+     "text": "Eine Untersuchungskommission der Vereinten Nationen wirft Israel Völkermord vor. Israel weist das zurück.",
+     "q": [
+      6,
+      7
+     ]
+    }
+   ],
+   "zivil": {
+    "text": "In Israel 815 am 7. Oktober 2023. In Gaza nicht getrennt gezählt.",
+    "von": null,
+    "bis": null,
+    "hinweis": "Das Gesundheitsministerium in Gaza trennt nicht zwischen Zivilisten und Kämpfern. Unter den namentlich bekannten Toten sind 21.976 Kinder.",
+    "q": [
+     1,
+     3,
+     4
+    ]
+   },
+   "soldaten": {
+    "text": "Israel: 474 Soldaten seit Beginn der Bodenoffensive. Gaza: mindestens 22.000 Kämpfer, sagt Israels Armee. Unabhängig geprüft ist das nicht.",
+    "von": null,
+    "bis": null,
+    "hinweis": "Die Zahl der Kämpfer gilt für die Zeit bis zur Waffenruhe im Oktober 2025. Wie viele der Toten Kämpfer waren, prüft die Armee nach eigenen Angaben noch.",
+    "q": [
+     3,
+     5
+    ]
+   },
+   "unklar": {
+    "text": "74.906 Getötete in Gaza insgesamt, Zivilisten und Kämpfer zusammen",
+    "von": 74906,
+    "bis": null,
+    "hinweis": "Angabe des Gesundheitsministeriums, das der Hamas untersteht. Die Vereinten Nationen geben sie weiter.",
+    "q": [
+     3,
+     4
+    ]
+   },
+   "gezaehlt": {
+    "ab": "Oktober 2023",
+    "bis": "November 2026",
+    "gebiet": "Gaza und Südisrael",
+    "gesamt": [
+     62306,
+     66985
+    ]
+   },
+   "anmerkung": "Rund 82 Prozent aller Gebäude in Gaza waren am 16. Juni 2026 beschädigt oder zerstört, 134.422 davon ganz zerstört.",
+   "quellen": {
+    "HIP": {
+     "hrsg": "Human Rights Watch",
+     "titel": "World Report 2026, Israel und Palästina",
+     "datum": "2026",
+     "url": "https://www.hrw.org/world-report/2026/country-chapters/israel-and-palestine",
+     "kontext": ""
+    },
+    "U": {
+     "hrsg": "UCDP, Universität Uppsala",
+     "titel": "Georeferenced Event Dataset 26.1 und Monatsdaten bis November 2026 (CC BY 4.0), eigene Auswertung",
+     "datum": "2026-11",
+     "url": "https://ucdp.uu.se/downloads/",
+     "kontext": "Forschungsprogramm in Schweden, das seit Jahrzehnten Kriegstote zählt."
+    },
+    "SAT": {
+     "hrsg": "Satellitenzentrum der UN (UNOSAT)",
+     "titel": "Gaza / Unsafe Damaged Homes",
+     "datum": "2026-09-28",
+     "url": "https://media.un.org/unifeed/en/asset/d363/d3636150",
+     "kontext": "Auswertung von Satellitenbildern, wiedergegeben vom Filmdienst der UN."
+    }
+   },
+   "stand": "2026-12-23",
+   "mehr": [
+    "SAT"
+   ]
+  },
+  "opfer": {
+   "titel": "In Gaza und Israel seit dem 7. Oktober 2023",
+   "zeilen": [
+    {
+     "wer": "Getötete in Gaza, gezählt vom Gesundheitsministerium dort",
+     "was": "74.906 Menschen bis 16. Dezember 2026",
+     "von": 74906,
+     "bis": 74906
+    },
+    {
+     "wer": "Getötete in Gaza, geschätzt aus einer unabhängigen Befragung von Haushalten",
+     "was": "rund 75.200 Menschen schon bis 5. Januar 2025",
+     "von": 75200,
+     "bis": null
+    },
+    {
+     "wer": "Getötete in Israel am 7. Oktober 2023, gezählt von der Agentur AFP",
+     "was": "1.195 Menschen, davon 815 Zivilisten",
+     "von": 1195,
+     "bis": 1195
+    }
+   ],
+   "satz": "Die erste und die zweite Zahl betreffen dasselbe Gebiet, aber verschiedene Zeiträume. Für den Zeitraum der Befragung hatte das Ministerium 49.090 Getötete gemeldet, die Studie kommt also auf mehr. Das Ministerium untersteht der Hamas und trennt nicht zwischen Zivilisten und Kämpfern. Israels Armee ging im Januar 2026 von rund 70.000 Toten aus, das Ministerium damals von 71.667.",
+   "stand": "2026-12-16",
+   "quellen": [
+    {
+     "titel": "Gaza Reported Impact Snapshot, 16 December 2026",
+     "hrsg": "UN-Nothilfebüro (OCHA)",
+     "datum": "2026-12-16",
+     "url": "https://www.ochaopt.org/sites/default/files/Gaza_Reported_Impact_Snapshot_16_December_2026.pdf"
+    },
+    {
+     "titel": "Gaza death toll exceeds 75,000 as independent data verify loss",
+     "hrsg": "Al Jazeera, über eine Studie in The Lancet Global Health",
+     "datum": "2026-02-18",
+     "url": "https://aljazeera.com/features/2026/2/18/gaza-death-toll-exceeds-75000-as-independent-data-verify-loss"
+    },
+    {
+     "titel": "7. Oktober: Verbrechen gegen die Menschlichkeit, Kriegsverbrechen durch Hamas",
+     "hrsg": "Human Rights Watch",
+     "datum": "2024-07-17",
+     "url": "https://www.hrw.org/de/news/2024/07/17/7-oktober-verbrechen-gegen-die-menschlichkeit-kriegsverbrechen-durch-hamas"
+    },
+    {
+     "titel": "IDF believes 70,000 Gazans killed in war",
+     "hrsg": "The Times of Israel",
+     "datum": "2026-01-29",
+     "url": "https://www.timesofisrael.com/liveblog_entry/idf-believes-70000-gazans-killed-in-war-as-claimed-by-hamas-civilian-terrorist-ratio-still-unknown/"
+    }
+   ]
+  },
+  "verlauf": {
+   "wo": "Gaza ist ein schmaler Streifen am Mittelmeer. Er liegt zwischen Israel und Ägypten.",
+   "worum": "Israel und die Hamas führen Krieg um die Kontrolle über Gaza. Er begann mit dem Angriff der Hamas im Oktober 2023.",
+   "menschen": "Rund zwei von drei Menschen leben in Zelten oder Notunterkünften. Viele wurden mehrmals vertrieben. Im Winter stehen viele Zelte unter Wasser.",
+   "bleibt": "Israel will erst abziehen, wenn die Hamas entwaffnet ist. Die Hamas verlangt, dass beides gleichzeitig geschieht.",
+   "gruppen": [
+    {
+     "k": "israel",
+     "typ": "regierung",
+     "name": "Israel",
+     "wer": "Die Regierung und ihre Armee. Regierungschef ist seit Dezember 2026 Gadi Eisenkot.",
+     "will": "Die Hamas soll Waffen und Macht abgeben. Danach will Israel abziehen.",
+     "q": [
+      9,
+      10,
+      11
+     ],
+     "sagt": null,
+     "recht": null,
+     "helfer": [
+      {
+       "wer": "Amerika (USA)",
+       "womit": "Es gab seit Oktober 2023 mehr als sechzehn Milliarden Dollar für Israels Militär. Von 2021 bis 2025 kamen 68 Prozent der eingeführten großen Waffen von dort.",
+       "grund": "Viele Abgeordnete der Republikaner sagen: Die Hilfe macht auch Amerika sicherer.",
+       "eigen": "Fachleute nennen gemeinsame Gegner wie den Iran und die Zusammenarbeit der Rüstungsfirmen.",
+       "q": [
+        13,
+        35
+       ],
+       "kurz": "USA",
+       "ab": 1971
+      },
+      {
+       "wer": "Deutschland",
+       "womit": "Es genehmigt den Verkauf von Rüstung an Israel. Der größte Posten gehört zu einem einzelnen Projekt. Von 2021 bis 2025 kamen 31 Prozent der eingeführten großen Waffen von dort.",
+       "grund": null,
+       "eigen": null,
+       "q": [
+        15,
+        35
+       ],
+       "kurz": "Deutschland",
+       "ab": 2023
+      },
+      {
+       "wer": "Großbritannien",
+       "womit": "Firmen dort liefern Teile für Flugzeuge und Radar, auch für das Kampfflugzeug F-35. 2024 setzte die Regierung rund 30 Genehmigungen aus.",
+       "grund": null,
+       "eigen": null,
+       "q": [
+        36
+       ]
+      },
+      {
+       "wer": "Frankreich",
+       "womit": "Es liefert Bauteile. Die Regierung sagt, sie seien nur für die Verteidigung oder zur Ausfuhr in andere Länder.",
+       "grund": null,
+       "eigen": null,
+       "q": [
+        36
+       ]
+      },
+      {
+       "wer": "Italien",
+       "womit": "Von 2020 bis 2024 kam etwa ein Prozent der eingeführten großen Waffen von dort. Neue Verkäufe gebe es seit Oktober 2023 nicht, sagt die Regierung.",
+       "grund": null,
+       "eigen": null,
+       "q": [
+        36
+       ]
+      }
+     ],
+     "anders": {
+      "text": "Amerikas Plan sieht eine neue Verwaltung und eine Truppe aus mehreren Ländern vor. Israel will seine eigenen Soldaten aber noch sehr lange in Gaza lassen.",
+      "q": [
+       9,
+       10
+      ]
+     }
+    },
+    {
+     "k": "hamas",
+     "typ": "bewaffnete",
+     "name": "Hamas",
+     "wer": "Eine Partei mit bewaffnetem Flügel. Sie regiert seit 2007 in Gaza, heute noch in einem Teil davon.",
+     "will": "Sie will die Verwaltung abgeben. Waffen will sie nur abgeben, wenn Israel gleichzeitig abzieht.",
+     "q": [
+      2,
+      9
+     ],
+     "sagt": null,
+     "recht": null,
+     "helfer": [
+      {
+       "wer": "Iran",
+       "womit": "Er gibt Geld, Waffen und Ausbildung.",
+       "grund": "Irans Führung sagt, sie unterstütze die Palästinenser gegen Israel.",
+       "eigen": "Fachleute sagen: Iran gewinnt so Verbündete und Einfluss in der Region.",
+       "q": [
+        18,
+        19,
+        33
+       ],
+       "kurz": "Iran",
+       "ab": 1992
+      },
+      {
+       "wer": "Katar",
+       "womit": "Es beherbergt das politische Büro der Hamas und gab Geld. Israels Regierung wusste davon und wirkte mit.",
+       "grund": null,
+       "eigen": null,
+       "q": [
+        19
+       ],
+       "kurz": null
+      }
+     ],
+     "anders": {
+      "text": "Iran und die Hamas sind nicht immer einig. Im Krieg in Syrien standen sie zeitweise gegeneinander. Eine Herrschaft der Geistlichen wie im Iran lehnte die Hamas zeitweise ab.",
+      "q": [
+       18,
+       19
+      ]
+     }
+    },
+    {
+     "k": "rat",
+     "typ": "ausland",
+     "name": "Friedensrat",
+     "wer": "Ihn leitet Amerikas Präsident Trump. Rund dreißig Länder machen mit.",
+     "will": "Er will den Friedensplan umsetzen, mit neuer Verwaltung und einer Truppe aus mehreren Ländern.",
+     "q": [
+      9
+     ],
+     "sagt": null,
+     "recht": null,
+     "helfer": [],
+     "anders": null
+    },
+    {
+     "k": "gaza",
+     "typ": "menschen",
+     "name": "Menschen in Gaza",
+     "wer": "Rund zwei Millionen Menschen. Fast alle wurden vertrieben, viele mehrmals.",
+     "will": null,
+     "q": [
+      20,
+      27
+     ],
+     "sagt": {
+      "text": "Eine Frau im Zelt sagt: Im Sommer verbrennen wir, im Winter ertrinken wir.",
+      "q": [
+       21
+      ]
+     },
+     "recht": null,
+     "helfer": [
+      {
+       "wer": "Vereinte Nationen und Hilfswerke",
+       "womit": "Sie verteilen warme Mahlzeiten, Brot, Wasser und Planen. Israel beschränkt die Einfuhr von Baustoffen.",
+       "grund": null,
+       "eigen": null,
+       "q": [
+        4
+       ],
+       "kurz": "Vereinte Nationen",
+       "ab": 2023
+      },
+      {
+       "wer": "Deutschland",
+       "womit": "Es stellte seit Oktober 2023 mehrere Hundert Millionen Euro für Nothilfe bereit.",
+       "grund": null,
+       "eigen": null,
+       "q": [
+        22
+       ],
+       "kurz": null,
+       "ab": 2023
+      },
+      {
+       "wer": "Ägypten",
+       "womit": "Es vermittelt zwischen Israel und der Hamas und fordert mehr Hilfe für die Menschen.",
+       "grund": null,
+       "eigen": null,
+       "q": [
+        31
+       ]
+      },
+      {
+       "wer": "Katar",
+       "womit": {
+        "$": "/text/verlauf/gruppen/3/helfer/2/womit"
+       },
+       "grund": null,
+       "eigen": null,
+       "q": [
+        31
+       ]
+      },
+      {
+       "wer": "Türkei",
+       "womit": "Sie vermittelt zwischen Israel und der Hamas und fordert mehr Hilfe für die Menschen.",
+       "grund": null,
+       "eigen": null,
+       "q": [
+        31
+       ]
+      }
+     ],
+     "anders": null
+    },
+    {
+     "k": "isr",
+     "typ": "menschen",
+     "name": "Menschen in Israel",
+     "wer": "Vor allem Familien aus den Orten an der Grenze zu Gaza",
+     "will": "Viele wollen zurück in ihre Orte und sie wieder aufbauen.",
+     "q": [
+      23
+     ],
+     "sagt": {
+      "text": "Ein Mann in Nir Oz sagt: Der Ort soll größer, stärker und schöner werden.",
+      "q": [
+       23
+      ]
+     },
+     "recht": null,
+     "helfer": [],
+     "anders": null
+    }
+   ],
+   "stationen": [
+    {
+     "jahr": "1948–1967",
+     "satz": "Zehntausende Palästinenser fliehen 1948 nach Gaza. 1967 erobert Israel das Gebiet.",
+     "warum": "1948 und 1967 führen Israel und arabische Staaten Krieg.",
+     "q": [
+      2
+     ],
+     "lage": [
+      [
+       "israel",
+       "druck",
+       "gaza"
+      ]
+     ],
+     "nr": "0",
+     "text": "1948 führen Israel und arabische Staaten Krieg, Zehntausende Palästinenser fliehen nach Gaza. In einem weiteren Krieg erobert Israel das Gebiet 1967 [2]."
+    },
+    {
+     "jahr": "2005",
+     "satz": "Israel zieht sich einseitig aus Gaza zurück.",
+     "warum": null,
+     "q": [
+      2
+     ],
+     "lage": [
+      [
+       "israel",
+       "streit",
+       "hamas"
+      ]
+     ],
+     "nr": "n0",
+     "text": "Fast vierzig Jahre später zieht sich Israel einseitig aus Gaza zurück [2]."
+    },
+    {
+     "jahr": "2007",
+     "satz": "Die Hamas übernimmt die Macht in Gaza. Israel und Ägypten verhängen eine Blockade.",
+     "warum": null,
+     "q": [
+      2
+     ],
+     "lage": [
+      [
+       "israel",
+       "streit",
+       "hamas"
+      ],
+      [
+       "israel",
+       "druck",
+       "gaza"
+      ]
+     ],
+     "nr": "1",
+     "text": "2007 übernimmt die Hamas dort die Macht. Israel und Ägypten verhängen eine Blockade [2]."
+    },
+    {
+     "jahr": "2021",
+     "satz": "Es ist der vierte Krieg zwischen Israel und bewaffneten Gruppen in Gaza seit 2007.",
+     "warum": null,
+     "q": [
+      2
+     ],
+     "lage": [
+      [
+       "israel",
+       "kampf",
+       "hamas"
+      ]
+     ],
+     "nr": "n1",
+     "text": "In den folgenden Jahren führen Israel und bewaffnete Gruppen in Gaza mehrere Kriege. 2021 ist es der vierte [2]."
+    },
+    {
+     "jahr": "2023",
+     "satz": "Die Hamas greift Israel an, tötet Hunderte Zivilisten und nimmt Geiseln. Israel beginnt den Krieg in Gaza.",
+     "warum": "Die Hamas nennt Israels Besatzung als Grund. Manche Fachleute sagen, sie wollte ihr Ansehen stärken.",
+     "q": [
+      1,
+      19
+     ],
+     "lage": [
+      [
+       "hamas",
+       "gewalt",
+       "isr"
+      ],
+      [
+       "israel",
+       "kampf",
+       "hamas"
+      ],
+      [
+       "israel",
+       "gewalt",
+       "gaza"
+      ]
+     ],
+     "nr": "2",
+     "beginn": "Angriff der Hamas auf Israel",
+     "text": "Am 7. Oktober 2023 greifen die Hamas und andere Gruppen Israel an, töten Hunderte Zivilisten und nehmen 251 Geiseln [1]. Die Hamas nennt Israels Besatzung als Grund, manche Fachleute sagen, sie wollte ihr Ansehen stärken [19]. Israel beginnt den Krieg in Gaza, fast alle Menschen dort werden vertrieben [20]."
+    },
+    {
+     "jahr": "August 2025",
+     "satz": "Fachleute stellen in Teilen Gazas eine Hungersnot fest. Im Dezember 2025 gilt sie als beendet.",
+     "warum": null,
+     "q": [
+      25
+     ],
+     "lage": [
+      [
+       "israel",
+       "gewalt",
+       "gaza"
+      ]
+     ],
+     "nr": "n2",
+     "text": "Im August 2025 stellen Fachleute in Teilen Gazas eine Hungersnot fest. Im Dezember gilt sie als beendet [25]."
+    },
+    {
+     "jahr": "2025",
+     "satz": "Im Oktober beginnt eine Waffenruhe. Geiseln und Gefangene kommen frei.",
+     "warum": "Beide Seiten nehmen den ersten Teil eines Plans aus Amerika an.",
+     "q": [
+      9,
+      24
+     ],
+     "lage": [
+      [
+       "israel",
+       "gespräch",
+       "hamas"
+      ]
+     ],
+     "nr": "3",
+     "text": "Dazwischen, im Oktober, nehmen beide Seiten den ersten Teil eines Plans der USA an. Eine Waffenruhe beginnt, Geiseln und Gefangene kommen frei [9][24]."
+    },
+    {
+     "jahr": "2026",
+     "satz": "Israels Armee bleibt in Gaza und greift weiter an. Die Hamas behält ihre Waffen.",
+     "warum": "Israel und die Hamas streiten über die Reihenfolge von Abzug und Entwaffnung.",
+     "q": [
+      4,
+      9,
+      10
+     ],
+     "lage": [
+      [
+       "israel",
+       "kampf",
+       "hamas"
+      ],
+      [
+       "israel",
+       "gewalt",
+       "gaza"
+      ],
+      [
+       "rat",
+       "druck",
+       "hamas"
+      ]
+     ],
+     "nr": "4",
+     "text": "Der nächste Schritt gelingt nicht: Israels Armee bleibt in Gaza und greift weiter an, die Hamas behält ihre Waffen. Beide streiten, ob zuerst der Abzug oder die Entwaffnung kommt [4][9][10]."
+    }
+   ]
+  },
+  "entstehung": "1948 flohen Zehntausende Palästinenser nach Gaza. 1967 eroberte Israel das Gebiet, 2005 zog es sich einseitig zurück. 2007 übernahm die Hamas die Macht, Israel und Ägypten verhängten eine Blockade. Vier Kriege folgten bis 2021 [2]. Am 7. Oktober 2023 griffen die Hamas und andere bewaffnete Gruppen Israel an, töteten Hunderte Zivilisten und nahmen 251 Geiseln [1]. Israel begann den Krieg in Gaza. Fast alle Menschen dort wurden vertrieben [20]. Im August 2025 stellten Fachleute in Teilen Gazas eine Hungersnot fest, im Dezember 2025 galt sie als beendet [25]. Seit dem 10. Oktober 2025 gilt eine Waffenruhe. Alle Geiseln, auch die toten, sind zurück in Israel [24].",
+  "stand": "Israels Armee kontrolliert etwa 60 Prozent von Gaza, den Rest die Hamas [9]. Am 21. Dezember 2026 traf Regierungschef Eisenkot den Friedensrat. Er sagte zu, den Plan einzuhalten, aber keine bewaffnete Hamas zu akzeptieren [11]. Verteidigungsminister Liberman setzte faktisch eine Frist von 90 Tagen [26]. US-Präsident Trump würde neue Kämpfe unterstützen, falls die Hamas nicht entwaffnet [14]. Die Hamas verlangt, dass das Abkommen als Ganzes umgesetzt wird [16]. Am 22. Dezember wurden laut Rettungskräften Menschen durch israelische Angriffe getötet [12]. Fast 1,4 Millionen Menschen leben in Zelten oder Notunterkünften. Von den Haushalten in Zelten melden 83 Prozent Überflutungen. Israel beschränkt die Einfuhr von Baustoffen, Motoröl und Ersatzteilen [4].",
+  "ausblick": "Bis Ende Februar 2027 könnten die ersten 500 Soldaten einer internationalen Truppe kommen [9]. Libermans Frist liefe etwa im März ab [26]. Offen ist, ob die Hamas bis dahin Waffen abgibt und ob Israel Truppen abzieht. Eisenkot und Trump halten neue Kämpfe für möglich, falls die Hamas nicht entwaffnet [10][14]. Das Mandat des Friedensrats endet Ende 2027, wenn der UN-Sicherheitsrat es nicht verlängert [9].",
+  "umstritten": "Wie viele der Toten Kämpfer waren, ist offen. Israels Armee sprach von mindestens 22.000 und prüft die Aufteilung noch [5]. Ob Israel Völkermord begeht, ist strittig: Die UN-Kommission bekräftigte den Vorwurf im Oktober 2026, Israel spricht von Desinformation [6]. Ob die Hamas Angriffe auf Zivilisten befahl, ist ebenfalls strittig: Sie bestreitet es, Human Rights Watch widerspricht [1]. Auch zum Gebiet, das Israel kontrolliert, gibt es verschiedene Angaben: etwa 60 Prozent [9] oder, im August, 65 bis 70 [17].",
+  "blickwinkel": [
+   {
+    "wer": "Jamalat Wadi, vertrieben aus dem Norden Gazas",
+    "sicht": "Die 45-Jährige lebt in einem Zelt in Deir al-Balah. Im Sommer verbrenne man dort, im Winter ertrinke man, sagt sie. Von einem Regierungswechsel in Israel erwartet sie keine Besserung.",
+    "q": [
+     21
+    ]
+   },
+   {
+    "wer": "Ron Bahat, Kibbuz Nir Oz in Israel",
+    "sicht": "In Nir Oz wurde etwa ein Viertel der Bewohner getötet oder als Geisel genommen. Bahat leitet den Wiederaufbau. Der Ort solle größer, stärker und schöner werden, sagt er.",
+    "q": [
+     23
+    ]
+   },
+   {
+    "wer": "Shahar Goldenberg, Kibbuz Zikim in Israel",
+    "sicht": "Viele Menschen wollten in den Ort nahe der Grenze ziehen. Ohne die Sperrzone in Gaza werde das Leben dort aber sehr schwierig.",
+    "q": [
+     23
+    ]
+   },
+   {
+    "wer": "Thair Maher Abed, vertrieben aus Dschabalia in Gaza",
+    "sicht": "Der 35-Jährige musste mehr als 28 Mal fliehen. Ein neuer Regierungschef in Israel ändere nichts, sagt er, denn es gehe um die Politik des Staates.",
+    "q": [
+     21
+    ]
+   }
+  ],
+  "groesse": [
+   {
+    "worte": "Rund zwei von drei Menschen in Gaza leben in Zelten oder Notunterkünften.",
+    "beleg": {
+     "zahl": "fast 1,4 Millionen Menschen, 65 Prozent",
+     "bezug": "Angabe im Lagebericht des UN-Nothilfebüros",
+     "stand": "2026-12-17",
+     "q": [
+      4
+     ]
+    }
+   },
+   {
+    "worte": "Etwa drei von vier Wohnungen sind zerstört oder beschädigt.",
+    "beleg": {
+     "zahl": "371.888 von 485.361 Wohnungen, 76,6 Prozent",
+     "bezug": "Übersicht des UN-Nothilfebüros",
+     "stand": "2026-12-16",
+     "q": [
+      3
+     ]
+    }
+   },
+   {
+    "worte": "Zwei von drei Menschen haben nicht verlässlich genug zu essen.",
+    "beleg": {
+     "zahl": "rund 1,4 Millionen Menschen, 67 Prozent, in Stufe 3 oder 4 von 5",
+     "bezug": "Vorhersage der Fachgruppe IPC für Juli bis Dezember 2026. Eine Hungersnot, also Stufe 5, sieht sie nicht",
+     "stand": "2026-07",
+     "q": [
+      27
+     ]
+    }
+   }
+  ],
+  "warum": {
+   "text": "Ausländische Reporter dürfen seit Oktober 2023 nicht selbstständig nach Gaza. Einige Dutzend konnten das Gebiet in Begleitung der israelischen Armee besuchen. Israels Regierung begründet das mit Gefahren für Reporter und Soldaten. Der Verband der Auslandspresse in Israel fordert freien Zugang und nennt das Verbot einen Makel für Israels demokratische Werte [28]. Viele Berichte stützen sich deshalb auf Reporter aus Gaza, auf Hilfswerke oder auf Angaben der Kriegsparteien.",
+   "gruende": [
+    "zugang"
+   ],
+   "art": "belegt"
+  },
+  "deutschland": {
+   "text": "Die Bundesregierung genehmigte von Januar bis September 2026 Rüstungsexporte nach Israel für rund 903 Millionen Euro. Genehmigt heißt nicht geliefert, und der größte Posten ist ein einzelnes Projekt [15]. Sie stellte seit Oktober 2023 bis zu 420 Millionen Euro für humanitäre Hilfe bereit. Die Lage in Gaza nennt sie katastrophal [22]."
+  },
+  "deutsch_lesen": [
+   {
+    "medium": "taz",
+    "titel": "UN warnen: Im Winter könnte sich die Lage in Gaza zuspitzen",
+    "datum": "2026-11-10",
+    "url": "https://taz.de/UN-warnen-Im-Winter-koennte-sich-die-Lage-in-Gaza-zuspitzen/!6228843/"
+   },
+   {
+    "medium": "Human Rights Watch",
+    "titel": "7. Oktober: Verbrechen gegen die Menschlichkeit, Kriegsverbrechen durch Hamas",
+    "datum": "2024-07-17",
+    "url": "https://www.hrw.org/de/news/2024/07/17/7-oktober-verbrechen-gegen-die-menschlichkeit-kriegsverbrechen-durch-hamas"
+   }
+  ],
+  "befunde": [
+   {
+    "text": "Amnesty International dokumentierte neun Hinrichtungen ohne Verfahren und eine weitere rechtswidrige Tötung durch die Hamas in Gaza.",
+    "q": [
+     8
+    ]
+   },
+   {
+    "text": "Human Rights Watch stellte fest, dass die Hamas und andere Gruppen am 7. Oktober 2023 Zivilisten geplant töteten und Geiseln nahmen, und stuft das als Verbrechen gegen die Menschlichkeit ein. Die Hamas erklärte, ihre Kämpfer hätten Zivilisten nicht angreifen sollen.",
+    "q": [
+     1
+    ]
+   },
+   {
+    "text": "Human Rights Watch wirft Israel in Gaza Kriegsverbrechen und Verbrechen gegen die Menschlichkeit vor, unter anderem durch Vertreibung und den Entzug von Wasser. Israel weist solche Vorwürfe zurück.",
+    "q": [
+     20,
+     7
+    ]
+   },
+   {
+    "text": "Eine Untersuchungskommission der Vereinten Nationen kam im September 2025 zu dem Schluss, dass Israel in Gaza Völkermord begeht. Israel nannte den Bericht verleumderisch.",
+    "q": [
+     7
+    ]
+   },
+   {
+    "text": "Das UN-Nothilfebüro zählt 76,6 Prozent der Wohnungen in Gaza als zerstört oder beschädigt.",
+    "q": [
+     3
+    ]
+   }
+  ],
+  "narrative": [
+   {
+    "k": "rat",
+    "konflikt": {
+     "text": "Der Friedensrat sagt, weder eine bessere Zukunft für Gaza noch Sicherheit für Israel seien möglich, solange die Hamas bewaffnet ist.",
+     "q": [
+      29
+     ]
+    },
+    "ziele": {
+     "text": "Er nennt als Ziel Frieden und Wohlstand für Gaza und die Gewähr, dass sich der 7. Oktober nicht wiederholt. Die Hamas solle entwaffnet werden, möglichst durch Verhandlungen.",
+     "q": [
+      29
+     ]
+    },
+    "gegner": {
+     "text": "Er sagt, die Hamas unterdrücke die Menschen in Gaza und halte das Gebiet in Geiselhaft.",
+     "q": [
+      29
+     ]
+    },
+    "unterstuetzer": []
+   },
+   {
+    "k": "hamas",
+    "konflikt": {
+     "text": "Die Hamas beschreibt den Konflikt als Widerstand gegen eine Besatzung und als Kampf um die Existenz der Palästinenser. Den Angriff vom 7. Oktober begründete ihr Militärchef mit Israels Besatzung und, so seine Worte, „Verbrechen“ an Palästinensern.",
+     "q": [
+      32,
+      19
+     ]
+    },
+    "ziele": {
+     "text": "Sie nennt als Ziele das Ende der Besatzung, die Befreiung Jerusalems und die Rückkehr der Geflüchteten. Das Abkommen über Gaza will sie nach eigenen Worten als Ganzes umsetzen.",
+     "q": [
+      32,
+      16
+     ]
+    },
+    "gegner": {
+     "text": "Sie nennt Israel eine Besatzungsmacht, die Hunger als Waffe einsetze. Den Zionismus bezeichnet sie als Bedrohung über Palästina hinaus.",
+     "q": [
+      16,
+      32
+     ]
+    },
+    "unterstuetzer": [
+     {
+      "wer": "Iran",
+      "konflikt": {
+       "text": "Irans Regierung spricht von Völkermord in Gaza und von einem Kampf gegen Besatzung, Apartheid und Kolonialismus.",
+       "q": [
+        33
+       ]
+      },
+      "ziele": {
+       "text": "Der Außenminister nennt als Ziel die Befreiung Palästinas und Jerusalems.",
+       "q": [
+        33
+       ]
+      },
+      "gegner": {
+       "text": "Sie nennt Israel „zionistisches Regime“ und wirft den USA Mitschuld vor.",
+       "q": [
+        33
+       ]
+      }
+     },
+     {
+      "wer": "Katar (zugleich Vermittler)",
+      "konflikt": {
+       "text": "Katar sagt gemeinsam mit Ägypten und der Türkei, Israel verletze die Waffenruhe und gefährde ihre zweite Phase.",
+       "q": [
+        31
+       ]
+      },
+      "ziele": {
+       "text": "Die drei Vermittler fordern, das Abkommen einzuhalten, Zivilisten zu schützen und Hilfe hineinzulassen.",
+       "q": [
+        31
+       ]
+      },
+      "gegner": {
+       "text": "Sie werfen Israel Angriffe auf Krankenhäuser und Zivilisten vor.",
+       "q": [
+        31
+       ]
+      }
+     }
+    ]
+   },
+   {
+    "k": "israel",
+    "konflikt": {
+     "text": "Israels Regierung beschreibt den Krieg als Kampf gegen die Hamas nach dem 7. Oktober, nicht gegen Zivilisten. 2025 sagte sie, der Krieg könne enden, wenn die Hamas die Geiseln freilässt und die Waffen niederlegt.",
+     "q": [
+      7
+     ]
+    },
+    "ziele": {
+     "text": "Sie nennt als Ziel, die militärische Macht und die Herrschaft der Hamas und des Islamischen Dschihad zu beenden. Bei der Sicherheit der eigenen Bürger werde sie keine Abstriche machen.",
+     "q": [
+      10,
+      12
+     ]
+    },
+    "gegner": {
+     "text": "Sie nennt die Hamas eine Terrororganisation. Hilfsgüter müssten vor Missbrauch durch solche Gruppen geschützt werden, sagt die Armee.",
+     "q": [
+      7,
+      34
+     ]
+    },
+    "unterstuetzer": [
+     {
+      "wer": "Deutschland",
+      "konflikt": {
+       "text": "Die Bundesregierung sagte im August 2025, Israel habe das Recht, sich gegen den Terror der Hamas zu verteidigen. Zugleich sei sie tief besorgt über das Leid der Zivilbevölkerung.",
+       "q": [
+        30
+       ]
+      },
+      "ziele": {
+       "text": "Sie nannte die Entwaffnung der Hamas unerlässlich. Auch der Wiederaufbau setze sie voraus.",
+       "q": [
+        30,
+        22
+       ]
+      },
+      "gegner": {
+       "text": "Sie spricht vom Terror der Hamas.",
+       "q": [
+        30
+       ]
+      }
+     },
+     {
+      "wer": "USA (zugleich Vermittler)",
+      "konflikt": null,
+      "ziele": {
+       "text": "Präsident Trump sagt, er hoffe auf eine freiwillige Entwaffnung der Hamas. Gelinge das nicht, würde er ein neues Vorgehen Israels unterstützen.",
+       "q": [
+        14
+       ]
+      },
+      "gegner": {
+       "text": "Laut dem Friedensrat, den Trump leitet, muss die Hamas so oder so entwaffnet werden.",
+       "q": [
+        29
+       ]
+      }
+     }
+    ]
+   }
+  ],
+  "quellen": [
+   {
+    "n": 1,
+    "titel": "7. Oktober: Verbrechen gegen die Menschlichkeit, Kriegsverbrechen durch Hamas",
+    "hrsg": "Human Rights Watch",
+    "datum": "2024-07-17",
+    "url": "https://www.hrw.org/de/news/2024/07/17/7-oktober-verbrechen-gegen-die-menschlichkeit-kriegsverbrechen-durch-hamas",
+    "typ": "ngo",
+    "kontext": "Untersuchung einer Menschenrechtsorganisation. Die Zahl der Getöteten stammt von der Agentur AFP."
+   },
+   {
+    "n": 2,
+    "titel": "The Gaza Strip: Why the history of the densely populated enclave is key to understanding the current conflict",
+    "hrsg": "The Conversation",
+    "datum": "2023-10-10",
+    "url": "https://theconversation.com/the-gaza-strip-why-the-history-of-the-densely-populated-enclave-is-key-to-understanding-the-current-conflict-215306",
+    "typ": "forschung",
+    "kontext": "Überblick der Historikerin Maha Nassar von der Universität von Arizona."
+   },
+   {
+    "n": 3,
+    "titel": "Gaza Reported Impact Snapshot, 16 December 2026",
+    "hrsg": "UN-Nothilfebüro (OCHA)",
+    "datum": "2026-12-16",
+    "url": "https://www.ochaopt.org/sites/default/files/Gaza_Reported_Impact_Snapshot_16_December_2026.pdf",
+    "typ": "un",
+    "kontext": "Übersicht mit Angaben beider Seiten. Die Totenzahl kommt vom Gesundheitsministerium in Gaza."
+   },
+   {
+    "n": 4,
+    "titel": "Humanitarian Situation Report, 17 December 2026",
+    "hrsg": "UN-Nothilfebüro (OCHA)",
+    "datum": "2026-12-17",
+    "url": "https://www.ochaopt.org/content/humanitarian-situation-report-17-december-2026",
+    "typ": "un",
+    "kontext": "Wöchentlicher Lagebericht, gestützt auf Hilfswerke und Behörden vor Ort."
+   },
+   {
+    "n": 5,
+    "titel": "IDF believes 70,000 Gazans killed in war, as claimed by Hamas; civilian-terrorist ratio still unknown",
+    "hrsg": "The Times of Israel",
+    "datum": "2026-01-29",
+    "url": "https://www.timesofisrael.com/liveblog_entry/idf-believes-70000-gazans-killed-in-war-as-claimed-by-hamas-civilian-terrorist-ratio-still-unknown/",
+    "typ": "medien",
+    "kontext": "Israelische Zeitung, stützt sich auf Angaben der Armee."
+   },
+   {
+    "n": 6,
+    "titel": "UN-Kommission: Israel verübt weiterhin Völkermord im Gaza-Streifen",
+    "hrsg": "evangelisch.de, Bericht der Agentur epd",
+    "datum": "2026-10-26",
+    "url": "https://www.evangelisch.de/inhalte/260356/26-10-2026/un-kommission-israel-veruebt-weiterhin-voelkermord-im-gaza-streifen",
+    "typ": "medien",
+    "kontext": "Agenturbericht über die Kommission und die Reaktion Israels."
+   },
+   {
+    "n": 7,
+    "titel": "Gaza: UN-Kommission wirft Israel Genozid vor",
+    "hrsg": "ZDFheute",
+    "datum": "2025-09-16",
+    "url": "https://www.zdfheute.de/politik/ausland/israel-gaza-genozid-vorwurf-un-kommission-100.html",
+    "typ": "medien",
+    "kontext": "Öffentlich-rechtlicher Sender, gibt den Bericht und Israels Widerspruch wieder."
+   },
+   {
+    "n": 8,
+    "titel": "Palestine: Hamas must stamp out extrajudicial executions and ensure justice for victims",
+    "hrsg": "Amnesty International",
+    "datum": "2026-08",
+    "url": "https://www.amnesty.org/en/latest/news/2026/08/palestine-hamas-must-stamp-out-extrajudicial-executions-and-ensure-justice-for-victims/",
+    "typ": "ngo",
+    "kontext": "Untersuchung einer Menschenrechtsorganisation. Die Hamas nannte die Fälle Folge einer Notlage."
+   },
+   {
+    "n": 9,
+    "titel": "Research Briefing CBP-10492 zur Waffenruhe in Gaza",
+    "hrsg": "Bibliothek des britischen Unterhauses",
+    "datum": "2026-12-22",
+    "url": "https://commonslibrary.parliament.uk/research-briefings/cbp-10492/",
+    "typ": "forschung",
+    "kontext": "Überparteilicher Überblick für Abgeordnete in Großbritannien."
+   },
+   {
+    "n": 10,
+    "titel": "Israeli military to remain in Gaza ‘a very long time’: Eisenkot",
+    "hrsg": "Al Jazeera",
+    "datum": "2026-12-18",
+    "url": "https://aljazeera.com/news/2026/12/18/israeli-military-to-remain-in-gaza-a-very-long-time-eisenkot",
+    "typ": "medien",
+    "kontext": "Gibt Aussagen von Eisenkot und der Hamas wieder. Der Sender wird vom Staat Katar finanziert."
+   },
+   {
+    "n": 11,
+    "titel": "Board of Peace says Gaza demilitarisation has chance to succeed after Eisenkot meeting",
+    "hrsg": "Reuters, veröffentlicht bei Arab News",
+    "datum": "2026-12-21",
+    "url": "https://www.arabnews.com/middle-east/board-of-peace-says-gaza-demilitarisation-has-chance-to-succeed-after-eisenkot-meeting-3017322",
+    "typ": "medien",
+    "kontext": "Agenturbericht über das Treffen in Israel."
+   },
+   {
+    "n": 12,
+    "titel": "Gaza rescuers say five killed in Israeli strikes",
+    "hrsg": "AFP, veröffentlicht bei Arab News",
+    "datum": "2026-12-22",
+    "url": "https://www.arabnews.com/middle-east/gaza-rescuers-say-five-killed-in-israeli-strikes-3017432",
+    "typ": "medien",
+    "kontext": "Die Angaben zu den Toten kommen vom Zivilschutz in Gaza, der der Hamas untersteht."
+   },
+   {
+    "n": 13,
+    "titel": "U.S. Aid to Israel in Four Charts",
+    "hrsg": "Council on Foreign Relations",
+    "datum": "2025-10-07",
+    "url": "https://www.cfr.org/article/us-aid-israel-four-charts",
+    "typ": "forschung",
+    "kontext": "Forschungsinstitut in Amerika. Es nennt Gründe von Befürwortern und Gegnern der Hilfe."
+   },
+   {
+    "n": 14,
+    "titel": "In first meeting, Trump lauds Eisenkot’s ‘tremendous victory,’ says no immediate plan to attack Iran",
+    "hrsg": "The Times of Israel",
+    "datum": "2026-12-23",
+    "url": "https://www.timesofisrael.com/in-first-meeting-trump-lauds-eisenkots-tremendous-victory-says-no-immediate-plan-to-attack-iran",
+    "typ": "medien",
+    "kontext": "Israelische Zeitung, Bericht über das Treffen von Trump und Eisenkot."
+   },
+   {
+    "n": 15,
+    "titel": "Rüstungsexporte nach Israel: 903 Millionen Euro genehmigt",
+    "hrsg": "Berliner Zeitung",
+    "datum": "2026-12-04",
+    "url": "https://www.berliner-zeitung.de/article/ruestungsexporte-israel-2026-903-millionen-euro-genehmigt-10665396",
+    "typ": "medien",
+    "kontext": "Stützt sich auf Antworten der Regierung an die Oppositionsfraktion Die Linke."
+   },
+   {
+    "n": 16,
+    "titel": "Al-Hayya: Hamas remains committed to roadmap",
+    "hrsg": "Palestinian Information Center",
+    "datum": "2026-12-22",
+    "url": "https://english.palinfo.com/news/2026/12/22/375927/",
+    "typ": "medien",
+    "kontext": "Palästinensische Nachrichtenseite, gibt die Sicht des Hamas-Anführers ohne Gegenrede wieder."
+   },
+   {
+    "n": 17,
+    "titel": "Hollow Promises: Resetting Gaza’s Ceasefire",
+    "hrsg": "International Crisis Group",
+    "datum": "2026-08",
+    "url": "https://www.crisisgroup.org/sites/default/files/2026-08/257-hollow-promises-resetting-gazas-ceasefire.pdf",
+    "typ": "forschung",
+    "kontext": "Unabhängiges Institut für Friedensforschung, kritisiert beide Seiten und Amerika."
+   },
+   {
+    "n": 18,
+    "titel": "Iran, Hamas & Palestinian Islamic Jihad",
+    "hrsg": "Wilson Center",
+    "datum": "2023-10-11",
+    "url": "https://www.wilsoncenter.org/article/iran-hamas-and-palestinian-islamic-jihad",
+    "typ": "forschung",
+    "kontext": "Forschungsinstitut in Amerika."
+   },
+   {
+    "n": 19,
+    "titel": "What Is Hamas?",
+    "hrsg": "Council on Foreign Relations",
+    "datum": "2025-10-06",
+    "url": "https://www.cfr.org/backgrounder/what-hamas",
+    "typ": "forschung",
+    "kontext": "Forschungsinstitut in Amerika. Angaben zum Geld aus Iran stammen von Amerikas Außenministerium."
+   },
+   {
+    "n": 20,
+    "titel": "World Report 2026: Israel and Palestine",
+    "hrsg": "Human Rights Watch",
+    "datum": "2026",
+    "url": "https://www.hrw.org/world-report/2026/country-chapters/israel-and-palestine",
+    "typ": "ngo",
+    "kontext": "Jahresbericht mit Vorwürfen gegen Israel, die Hamas und die Palästinensische Behörde."
+   },
+   {
+    "n": 21,
+    "titel": "Gaza at a crossroads: Can Palestinians move beyond survival?",
+    "hrsg": "Al Jazeera",
+    "datum": "2026-12-21",
+    "url": "https://www.aljazeera.com/news/2026/12/21/gaza-at-a-crossroads-can-palestinians-move-beyond-survival",
+    "typ": "betroffene",
+    "kontext": "Reportage von Maram Humaid mit Stimmen aus Gaza. Der Sender wird vom Staat Katar finanziert."
+   },
+   {
+    "n": 22,
+    "titel": "Antwort auf eine Kleine Anfrage zur humanitären Lage in Gaza (hib 815/2026)",
+    "hrsg": "Deutscher Bundestag",
+    "datum": "2026-10-13",
+    "url": "https://www.bundestag.de/presse/hib/kurzmeldungen-1224540",
+    "typ": "staat",
+    "kontext": "Zusammenfassung des Bundestags. Gefragt hatte die Oppositionsfraktion Die Linke."
+   },
+   {
+    "n": 23,
+    "titel": "‘We need to go. We need to help.’ Israelis return to border to rebuild after Oct. 7",
+    "hrsg": "NPR, veröffentlicht bei KPBS",
+    "datum": "2026-10-07",
+    "url": "https://www.kpbs.org/news/international/2026/10/07/we-need-to-go-we-need-to-help-israelis-return-to-border-to-rebuild-after-oct-7",
+    "typ": "betroffene",
+    "kontext": "Öffentlicher Rundfunk aus Amerika, mit Stimmen aus Nir Oz, Zikim und Sderot."
+   },
+   {
+    "n": 24,
+    "titel": "A Guide to Trump’s Twenty-Point Gaza Peace Deal",
+    "hrsg": "Council on Foreign Relations",
+    "datum": "2026",
+    "url": "https://www.cfr.org/articles/guide-trumps-twenty-point-gaza-peace-deal",
+    "typ": "forschung",
+    "kontext": "Forschungsinstitut in Amerika, erklärt den Plan und den Ablauf."
+   },
+   {
+    "n": 25,
+    "titel": "Gaza: Hungersnot laut UN beendet - weiter Mangelversorgung",
+    "hrsg": "ZDFheute",
+    "datum": "2025-12-19",
+    "url": "https://www.zdfheute.de/politik/ausland/hungersnot-gazastreifen-ende-israel-nahost-100.html",
+    "typ": "medien",
+    "kontext": "Mit Material der Agenturen dpa und AFP. Israel widersprach dem Bericht."
+   },
+   {
+    "n": 26,
+    "titel": "Early Edition: December 22, 2026",
+    "hrsg": "Just Security",
+    "datum": "2026-12-22",
+    "url": "https://www.justsecurity.org/180354/early-edition-december-22-2026/",
+    "typ": "medien",
+    "kontext": "Tägliche Presseschau einer Fachseite, hier nach New York Times und AP."
+   },
+   {
+    "n": 27,
+    "titel": "Gaza Strip: Acute Food Insecurity and Malnutrition, April to December 2026",
+    "hrsg": "IPC",
+    "datum": "2026",
+    "url": "https://www.ipcinfo.org/fileadmin/user_upload/ipcinfo/docs/IPC_Gaza_Strip_Acute_Food_Insecurity_Malnutrition_Apr_Dec2026_Special_Snapshot.pdf",
+    "typ": "un",
+    "kontext": "Fachgruppe von UN und Hilfswerken, die Hunger weltweit nach einer festen Skala einstuft."
+   },
+   {
+    "n": 28,
+    "titel": "Foreign Press Association Urges Eisenkot To Lift Restrictions on Journalists Entering Gaza",
+    "hrsg": "The Media Line",
+    "datum": "2026-12-14",
+    "url": "https://themedialine.org/headlines/foreign-press-association-urges-eisenkot-to-lift-restrictions-on-journalists-entering-gaza/",
+    "typ": "medien",
+    "kontext": "Amerikanische Nachrichtenagentur für den Nahen Osten."
+   },
+   {
+    "n": 29,
+    "titel": "Board of Peace: ‘Hamas must be disarmed, one way or another’",
+    "hrsg": "The Times of Israel",
+    "datum": "2026-12-22",
+    "url": "https://www.timesofisrael.com/liveblog_entry/board-of-peace-hamas-must-be-disarmed-one-way-or-another-trump-made-this-clear-in-eisenkot-meeting/",
+    "typ": "medien",
+    "kontext": "Israelische Zeitung, zitiert die Erklärung des Friedensrats."
+   },
+   {
+    "n": 30,
+    "titel": "Bundeskanzler Friedrich Merz erklärt zur Entwicklung in Gaza",
+    "hrsg": "Bundesregierung",
+    "datum": "2025-08-08",
+    "url": "https://www.bundesregierung.de/breg-de/aktuelles/pressemitteilungen/bundeskanzler-friedrich-merz-erklaert-zur-entwicklung-in-gaza--2377366",
+    "typ": "staat",
+    "kontext": "Pressemitteilung, damals mit einem teilweisen Stopp von Rüstungsexporten."
+   },
+   {
+    "n": 31,
+    "titel": "Joint Statement Issued by the Mediators on the Ongoing Israeli Violations in Gaza",
+    "hrsg": "Außenministerium von Katar",
+    "datum": "2026-08-03",
+    "url": "https://mofa.gov.qa/en/latest-articles/statements/joint-statement-issued-by-the-mediators--the-state-of-qatar--the-arab-republic-of-egypt--and-the-republic-of-t%C3%BCrkiye-on-the-ongoing-israeli-violations-in-gaza",
+    "typ": "staat",
+    "kontext": "Gemeinsame Erklärung von Katar, Ägypten und der Türkei."
+   },
+   {
+    "n": 32,
+    "titel": "The 39th Anniversary Messages for the Founding of Hamas",
+    "hrsg": "Meir Amit Intelligence and Terrorism Information Center",
+    "datum": "2026-12",
+    "url": "https://www.terrorism-info.org.il/en/the-39th-anniversary-messages-for-the-founding-of-hamas-underscores-its-commitment-to-the-struggle-against-israel/",
+    "typ": "forschung",
+    "kontext": "Israelisches Institut mit Nähe zu den Geheimdiensten. Genutzt sind nur die wiedergegebenen Worte der Hamas."
+   },
+   {
+    "n": 33,
+    "titel": "Spotlight on Iran and the Shiite Axis (July 15–22, 2026)",
+    "hrsg": "Meir Amit Intelligence and Terrorism Information Center",
+    "datum": "2026-07-22",
+    "url": "https://www.terrorism-info.org.il/en/spotlight-on-iran-and-the-shiite-axis-july-15-22-2026/",
+    "typ": "forschung",
+    "kontext": "Israelisches Institut mit Nähe zu den Geheimdiensten. Genutzt sind nur Zitate iranischer Amtsträger."
+   },
+   {
+    "n": 34,
+    "titel": "UN warnen: Im Winter könnte sich die Lage in Gaza zuspitzen",
+    "hrsg": "taz",
+    "datum": "2026-11-10",
+    "url": "https://taz.de/UN-warnen-Im-Winter-koennte-sich-die-Lage-in-Gaza-zuspitzen/!6228843/",
+    "typ": "medien",
+    "kontext": "Deutsche Zeitung, gibt Kritik der UN und die Antwort der israelischen Armee wieder."
+   },
+   {
+    "n": 35,
+    "titel": "Trends in International Arms Transfers, 2025",
+    "hrsg": "Friedensforschungsinstitut SIPRI",
+    "datum": "2026-03-09",
+    "url": "https://www.sipri.org/publications/2026/sipri-fact-sheets/trends-international-arms-transfers-2025",
+    "typ": "forschung",
+    "kontext": "Schwedisches Institut, vergleicht Lieferungen großer Waffen weltweit."
+   },
+   {
+    "n": 36,
+    "titel": "How top arms exporters have responded to the war in Gaza: 2025 update",
+    "hrsg": "Friedensforschungsinstitut SIPRI",
+    "datum": "2025-10-03",
+    "url": "https://www.sipri.org/commentary/topical-backgrounder/2025/how-top-arms-exporters-have-responded-war-gaza-2025-update",
+    "typ": "forschung",
+    "kontext": "Schwedisches Institut, vergleicht, wie Lieferländer auf den Krieg reagierten."
+   }
+  ],
+  "zuletzt": [
+   {
+    "d": "2026-12-18",
+    "ort": [
+     "Gaza",
+     1120.6,
+     269.4
+    ],
+    "q": [
+     {
+      "h": "Al Jazeera",
+      "d": "2026-12-18",
+      "k": "Gibt Aussagen von Eisenkot und der Hamas wieder. Der Sender wird vom Staat Katar finanziert.",
+      "u": "https://aljazeera.com/news/2026/12/18/israeli-military-to-remain-in-gaza-a-very-long-time-eisenkot"
+     },
+     {
+      "h": "Reuters, veröffentlicht bei Arab News",
+      "d": "2026-12-21",
+      "k": "Agenturbericht über das Treffen in Israel.",
+      "u": "https://www.arabnews.com/middle-east/board-of-peace-says-gaza-demilitarisation-has-chance-to-succeed-after-eisenkot-meeting-3017322"
+     }
+    ],
+    "satz": "Regierungschef Eisenkot sagt, Israels Armee bleibt „sehr lange“ in Gaza.",
+    "mehr": "Das Kriegsziel sei noch nicht erreicht: die Hamas und den Islamischen Dschihad militärisch und politisch zu zerschlagen. Ein Vertreter der Hamas nannte das eine Missachtung des Friedensrats.",
+    "offen": "Wie lange das heißt und ob es zum Friedensplan der USA passt. Der Plan sieht vor, dass Israels Armee abzieht, wenn die Hamas nachweislich entwaffnet ist."
+   },
+   {
+    "d": "2026-12-21",
+    "ort": [
+     "Gaza",
+     1120.6,
+     269.4
+    ],
+    "q": [
+     {
+      "h": "Reuters, veröffentlicht bei Arab News",
+      "d": "2026-12-21",
+      "k": "Agenturbericht über das Treffen in Israel.",
+      "u": "https://www.arabnews.com/middle-east/board-of-peace-says-gaza-demilitarisation-has-chance-to-succeed-after-eisenkot-meeting-3017322"
+     },
+     {
+      "h": "Palestinian Information Center",
+      "d": "2026-12-22",
+      "k": "Palästinensische Nachrichtenseite, gibt die Sicht des Hamas-Anführers ohne Gegenrede wieder.",
+      "u": "https://english.palinfo.com/news/2026/12/22/375927/"
+     },
+     {
+      "h": "The Times of Israel",
+      "d": "2026-12-23",
+      "k": "Israelische Zeitung, Bericht über das Treffen von Trump und Eisenkot.",
+      "u": "https://www.timesofisrael.com/in-first-meeting-trump-lauds-eisenkots-tremendous-victory-says-no-immediate-plan-to-attack-iran"
+     }
+    ],
+    "satz": "Der Friedensrat trifft Eisenkot. Er sieht eine Chance, dass die Hamas ihre Waffen ohne neuen Krieg abgibt.",
+    "mehr": "Der Friedensrat geht auf US-Präsident Trump zurück. Abzug und Wiederaufbau hängen danach von der Entwaffnung ab. Eisenkot sagt, Israel halte die Abkommen ein, nehme aber keine bewaffnete Hamas hin.",
+    "offen": "Ob die Hamas zustimmt. Sie verlangt, dass das Abkommen als Ganzes umgesetzt wird. Trump sagte einen Tag später, er würde sonst einen neuen israelischen Angriff unterstützen."
+   },
+   {
+    "d": "2026-12-22",
+    "ort": [
+     "Gaza-Stadt",
+     1121,
+     268.7
+    ],
+    "q": [
+     {
+      "h": "AFP, veröffentlicht bei Arab News",
+      "d": "2026-12-22",
+      "k": "Die Angaben zu den Toten kommen vom Zivilschutz in Gaza, der der Hamas untersteht.",
+      "u": "https://www.arabnews.com/middle-east/gaza-rescuers-say-five-killed-in-israeli-strikes-3017432"
+     }
+    ],
+    "satz": "Trotz Waffenruhe gibt es weiter Angriffe. Rettungskräfte melden an diesem Tag fünf Tote.",
+    "mehr": "Getroffen wurden ein Fahrzeug, eine Wohnung in Gaza-Stadt und das Lager Halawa. Seit Beginn der Waffenruhe im Oktober 2025 wurden mindestens 1.766 Menschen getötet. Das zählte die Agentur AFP nach Angaben des Gesundheitsministeriums, das die Hamas leitet.",
+    "offen": "Wem die Angriffe galten. Der Bericht enthält keine Erklärung der israelischen Armee dazu. Die Zahlen sind nicht unabhängig geprüft."
+   }
+  ],
+  "vl": "Gaza",
+  "vo": "Israel und Palästina"
+ },
+ "karte": {
+  "id": "gaza",
+  "name": {
+   "$": "/text/name"
+  },
+  "land": {
+   "$": "/text/land"
+  },
+  "region": {
+   "$": "/text/region"
+  },
+  "art": {
+   "$": "/text/art"
+  },
+  "art2": {
+   "$": "/text/art2"
+  },
+  "kurz": {
+   "$": "/text/kurz"
+  },
+  "stand_datum": {
+   "$": "/text/stand_datum"
+  },
+  "beginn_jahr": {
+   "$": "/text/beginn_jahr"
+  },
+  "x": 1120.6,
+  "y": 269.4,
+  "bekannt": {
+   "$": "/text/bekannt"
+  },
+  "krise": "krieg",
+  "karte": {
+   "wer": "Israel VS Hamas",
+   "seit": "7. Oktober 2023",
+   "warum": "Israel eroberte Gaza 1967 und zog 2005 seine Soldaten und Siedler ab. 2007 übernahm die Hamas die Macht, Israel und Ägypten sperrten das Gebiet ab. Am 7. Oktober 2023 griff die Hamas Israel an, darauf begann der Krieg. Seit Oktober 2025 gilt eine Waffenruhe.",
+   "tote": "74.906 in Gaza laut Gesundheitsministerium dort, nicht nach Zivilisten und Kämpfern getrennt. Über 1.200 in Israel.",
+   "folgen": "Rund 82 Prozent aller Gebäude beschädigt oder zerstört, Stand Juni 2026."
+  },
+  "folgen": [
+   "hunger",
+   "flucht"
+  ],
+  "neu": "2026-12-23",
+  "sb": 71,
+  "nz": {
+   "d": "2026-12-22",
+   "k": "Angriffe trotz Waffenruhe"
+  },
+  "vl": {
+   "$": "/text/vl"
+  },
+  "vo": {
+   "$": "/text/vo"
+  }
+ },
+ "teilen": {
+  "id": "gaza",
+  "name": {
+   "$": "/text/name"
+  },
+  "land": {
+   "$": "/text/land"
+  },
+  "stand": {
+   "$": "/text/stand_datum"
+  },
+  "x": 1120.6,
+  "y": 269.4,
+  "seit": "7. Oktober 2023",
+  "wer": {
+   "$": "/karte/karte/wer"
+  },
+  "warum": {
+   "$": "/karte/karte/warum"
+  },
+  "worum": {
+   "$": "/text/verlauf/worum"
+  },
+  "q": [
+   "The Conversation",
+   "Human Rights Watch",
+   "ZDFheute",
+   "Council on Foreign Relations"
+  ],
+  "st": [
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/0/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/0/satz"
+    },
+    "q": [
+     "The Conversation"
+    ],
+    "f": {
+     "d": "gaza/0/0",
+     "cap": "Palästinensische Geflüchtete, 1948: Der genaue Ort ist nicht angegeben.",
+     "von": "Fred Csasznik",
+     "liz": "gemeinfrei",
+     "a": 0
+    },
+    "p": []
+   },
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/1/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/1/satz"
+    },
+    "q": [
+     "The Conversation"
+    ],
+    "f": null,
+    "p": [
+     [
+      1120,
+      269.5
+     ],
+     [
+      1120,
+      270.2
+     ],
+     [
+      1120,
+      270.9
+     ],
+     [
+      1120.7,
+      268.8
+     ],
+     [
+      1120.7,
+      269.5
+     ],
+     [
+      1120.7,
+      270.9
+     ],
+     [
+      1121.4,
+      268.1
+     ],
+     [
+      1121.4,
+      268.8
+     ],
+     [
+      1122.8,
+      268.8
+     ],
+     [
+      1122.8,
+      270.2
+     ]
+    ]
+   },
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/2/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/2/satz"
+    },
+    "q": [
+     "The Conversation"
+    ],
+    "f": null,
+    "p": [
+     [
+      1120,
+      270.2
+     ],
+     [
+      1120.7,
+      268.8
+     ],
+     [
+      1120.7,
+      269.5
+     ],
+     [
+      1120.7,
+      270.2
+     ],
+     [
+      1120.7,
+      270.9
+     ],
+     [
+      1121.4,
+      268.1
+     ],
+     [
+      1121.4,
+      268.8
+     ],
+     [
+      1124.9,
+      282.1
+     ]
+    ]
+   },
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/3/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/3/satz"
+    },
+    "q": [
+     "The Conversation"
+    ],
+    "f": null,
+    "p": [
+     [
+      1120,
+      270.2
+     ],
+     [
+      1120.7,
+      268.8
+     ],
+     [
+      1120.7,
+      269.5
+     ],
+     [
+      1120.7,
+      270.2
+     ],
+     [
+      1121.4,
+      267.4
+     ],
+     [
+      1121.4,
+      268.1
+     ],
+     [
+      1121.4,
+      268.8
+     ]
+    ]
+   },
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/4/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/4/satz"
+    },
+    "q": [
+     "Human Rights Watch",
+     "Council on Foreign Relations"
+    ],
+    "f": null,
+    "p": [
+     [
+      1120,
+      270.2
+     ],
+     [
+      1120,
+      270.9
+     ],
+     [
+      1120.7,
+      268.8
+     ],
+     [
+      1120.7,
+      269.5
+     ],
+     [
+      1120.7,
+      270.2
+     ],
+     [
+      1120.7,
+      270.9
+     ],
+     [
+      1121.4,
+      267.4
+     ],
+     [
+      1121.4,
+      268.1
+     ],
+     [
+      1121.4,
+      268.8
+     ],
+     [
+      1121.4,
+      269.5
+     ],
+     [
+      1122.1,
+      270.2
+     ],
+     [
+      1123.5,
+      274.4
+     ],
+     [
+      1124.2,
+      270.9
+     ],
+     [
+      1124.9,
+      259.7
+     ]
+    ]
+   },
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/5/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/5/satz"
+    },
+    "q": [
+     "ZDFheute"
+    ],
+    "f": null,
+    "p": [
+     [
+      1120,
+      269.5
+     ],
+     [
+      1120,
+      270.2
+     ],
+     [
+      1120,
+      270.9
+     ],
+     [
+      1120.7,
+      268.8
+     ],
+     [
+      1120.7,
+      269.5
+     ],
+     [
+      1120.7,
+      270.2
+     ],
+     [
+      1121.4,
+      268.1
+     ],
+     [
+      1121.4,
+      268.8
+     ],
+     [
+      1122.8,
+      270.2
+     ],
+     [
+      1125.6,
+      273
+     ]
+    ]
+   },
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/6/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/6/satz"
+    },
+    "q": [
+     "Bibliothek des britischen Unterhauses",
+     "Council on Foreign Relations"
+    ],
+    "f": null,
+    "p": [
+     [
+      1120,
+      269.5
+     ],
+     [
+      1120,
+      270.2
+     ],
+     [
+      1120,
+      270.9
+     ],
+     [
+      1120.7,
+      268.8
+     ],
+     [
+      1120.7,
+      269.5
+     ],
+     [
+      1120.7,
+      270.2
+     ],
+     [
+      1121.4,
+      268.1
+     ],
+     [
+      1121.4,
+      268.8
+     ],
+     [
+      1122.8,
+      270.2
+     ],
+     [
+      1125.6,
+      273
+     ]
+    ]
+   },
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/7/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/7/satz"
+    },
+    "q": [
+     "UN-Nothilfebüro",
+     "Bibliothek des britischen Unterhauses",
+     "Al Jazeera"
+    ],
+    "f": null,
+    "p": [
+     [
+      1120,
+      269.5
+     ],
+     [
+      1120,
+      270.2
+     ],
+     [
+      1120.7,
+      268.8
+     ],
+     [
+      1120.7,
+      269.5
+     ],
+     [
+      1120.7,
+      270.2
+     ],
+     [
+      1121.4,
+      268.1
+     ],
+     [
+      1121.4,
+      268.8
+     ],
+     [
+      1122.8,
+      268.8
+     ],
+     [
+      1122.8,
+      269.5
+     ],
+     [
+      1124.2,
+      270.9
+     ],
+     [
+      1124.2,
+      275.8
+     ]
+    ]
+   }
+  ],
+  "tote": [
+   {
+    "k": "Zivilisten",
+    "t": {
+     "$": "/text/eckdaten/zivil/text"
+    },
+    "h": {
+     "$": "/text/eckdaten/zivil/hinweis"
+    }
+   },
+   {
+    "k": "Soldaten und Kämpfer",
+    "t": {
+     "$": "/text/eckdaten/soldaten/text"
+    },
+    "h": {
+     "$": "/text/eckdaten/soldaten/hinweis"
+    }
+   },
+   {
+    "k": "Nicht zuzuordnen",
+    "t": {
+     "$": "/text/eckdaten/unklar/text"
+    },
+    "h": {
+     "$": "/text/eckdaten/unklar/hinweis"
+    }
+   }
+  ],
+  "totq": [
+   "Human Rights Watch",
+   "UN-Nothilfebüro",
+   "The Times of Israel",
+   "Satellitenzentrum der UN"
+  ],
+  "zeitraum": "",
+  "anm": {
+   "$": "/text/eckdaten/anmerkung"
+  },
+  "totst": {
+   "$": "/text/eckdaten/stand"
+  },
+  "narr": [
+   {
+    "n": "Friedensrat",
+    "t": {
+     "$": "/text/narrative/0/konflikt/text"
+    },
+    "q": [
+     "The Times of Israel"
+    ]
+   },
+   {
+    "n": "Hamas",
+    "t": {
+     "$": "/text/narrative/1/konflikt/text"
+    },
+    "q": [
+     "Meir Amit Intelligence and Terrorism Information Center",
+     "Council on Foreign Relations"
+    ]
+   },
+   {
+    "n": "Israel",
+    "t": {
+     "$": "/text/narrative/2/konflikt/text"
+    },
+    "q": [
+     "ZDFheute"
+    ]
+   }
+  ],
+  "n": [
+   [
+    "Gaza-Stadt",
+    1121,
+    268.7
+   ]
+  ],
+  "vl": {
+   "$": "/text/vl"
+  },
+  "vo": {
+   "$": "/text/vo"
+  }
+ },
+ "suche": {
+  "g": [
+   "Israel",
+   "Hamas",
+   "Friedensrat"
+  ],
+  "w": "Abed Abstriche Amerikas Ansehen Apartheid Aufteilung Auslandspresse Ausländische Bahat Balah Baustoffen Befreiung Begleitung Besatzung Besatzungsmacht Bodenoffensive Brot Büro Deir Desinformation Dschabalia Dschihad Dutzend Einfuhr Eisenkot Entwaffnung Entzug Ersatzteilen Existenz Fachgruppe Friedensplan Friedensrat Friedensrats Gadi Ganzes Gaza Gazas Gefahren Geisel Geiselhaft Geiseln Geistlichen Gelinge Genehmigt Gesundheitsministerium Gesundheitsministeriums Gewähr Goldenberg Hamas Hinrichtungen Hundert Irans Israelische Jamalat Jerusalems Jährige Katar Kibbuz Kolonialismus Krankenhäuser Lagebericht Leid Liberman Libermans Maher Mahlzeiten Makel Militärchef Missbrauch Mitschuld Motoröl Palästina Palästinas Palästinenser Palästinensern Phase Planen Plans Regierungswechsel Regime Reihenfolge Republikaner Rest Rettungskräften Rüstung Rüstungsexporte Rüstungsfirmen Shahar Sperrzone Streifen Terrororganisation Thair Tötung UN-Kommission UN-Nothilfebüros US-Präsident Unabhängig Untersuchungskommission Verkauf Vorhersage Wadi Waffe Werte Widerstand Wohlstand Worte Zeiträume Zelt Zelte Zikim Zionismus Zivilbevölkerung Überflutungen Übersicht"
+ }
+}

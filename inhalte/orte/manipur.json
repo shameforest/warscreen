@@ -1,0 +1,1150 @@
+{
+ "id": "manipur",
+ "text": {
+  "id": "manipur",
+  "name": "Indien, Manipur",
+  "land": "Indien",
+  "region": "Zentral- und Südasien",
+  "lat": 24.8,
+  "lon": 93.9,
+  "alltag_land": "Indien",
+  "art": "krieg",
+  "art2": "zuflucht",
+  "kurz": "Im Nordosten Indiens kämpfen seit 2023 verfeindete Volksgruppen, seit 2026 auch an einer zweiten Front. Viele Vertriebene leben noch immer in Lagern.",
+  "beginn_jahr": 2023,
+  "dauer_worte": "Fast so lange, wie ein Kind in die Grundschule geht",
+  "reichweite": "region",
+  "verlauf": {
+   "wo": "Manipur ist ein Bundesstaat im Nordosten von Indien, an der Grenze zu Myanmar.",
+   "worum": "Bewaffnete aus drei Volksgruppen kämpfen gegeneinander, auch um Land und Rechte.",
+   "menschen": "Viele Familien leben noch in Lagern. Dort gibt es keine Arbeit und zu wenig ärztliche Hilfe.",
+   "bleibt": "Tausende Waffen wurden geplündert. Trotz vieler Anzeigen war bis Mai 2026 niemand verurteilt.",
+   "gruppen": [
+    {
+     "k": "meitei",
+     "typ": "bewaffnete",
+     "name": "Kämpfer der Meitei",
+     "wer": "Die Meitei sind die Mehrheit in Manipur und meist Hindus.",
+     "will": null,
+     "q": [
+      1,
+      2
+     ],
+     "helfer": [
+      {
+       "wer": "Teile der Landesregierung (umstritten)",
+       "womit": "Das Papier spricht von stiller Hilfe durch Kräfte des Bundesstaates. Die Truppe bestreitet, dass es das Papier gibt.",
+       "grund": null,
+       "eigen": null,
+       "q": [
+        12
+       ],
+       "kurz": null
+      }
+     ],
+     "anders": null
+    },
+    {
+     "k": "kuki",
+     "typ": "bewaffnete",
+     "name": "Kämpfer der Kuki",
+     "wer": "Die Kuki-Zo sind eine Volksgruppe und meist Christen.",
+     "will": "Die Kuki-Zo fürchteten, Land und Stellen zu verlieren.",
+     "q": [
+      1,
+      2
+     ],
+     "helfer": [],
+     "anders": null
+    },
+    {
+     "k": "naga",
+     "typ": "bewaffnete",
+     "name": "Kämpfer der Naga",
+     "wer": "Die Naga sind eine dritte Volksgruppe in Manipur.",
+     "will": "Bewohner eines Naga-Dorfs sagen, sie wollen ihr Land nicht verlieren.",
+     "q": [
+      1,
+      8
+     ],
+     "helfer": [],
+     "anders": null
+    },
+    {
+     "k": "familien",
+     "typ": "menschen",
+     "name": "Geflohene Familien",
+     "wer": "Meitei und Kuki, die in Lagern leben",
+     "will": "Sie beklagen fehlende Arbeit und keine Aussicht auf Heimkehr.",
+     "q": [
+      7
+     ],
+     "helfer": [
+      {
+       "wer": "Parlament der EU",
+       "womit": "Es forderte 2023 Schutz für alle Minderheiten und freien Zugang für Helfer.",
+       "grund": "Es sagt: Menschenrechte gehören zur Zusammenarbeit mit Indien.",
+       "eigen": null,
+       "q": [
+        11
+       ],
+       "kurz": null
+      }
+     ],
+     "anders": null
+    }
+   ],
+   "stationen": [
+    {
+     "jahr": "2023",
+     "satz": "Ein Gericht empfiehlt besondere Rechte für die Meitei.",
+     "warum": "Es geht um Land und Stellen. Die Kuki haben Angst, beides zu verlieren.",
+     "q": [
+      2
+     ],
+     "lage": [
+      [
+       "meitei",
+       "streit",
+       "kuki"
+      ]
+     ],
+     "nr": "0",
+     "text": "In Manipur, einem indischen Bundesstaat, leben Meitei als Mehrheit und Kuki-Zo. 2023 empfiehlt ein Gericht besondere Rechte für die Meitei. Die Kuki-Zo fürchten, Land und Stellen zu verlieren [1][2]."
+    },
+    {
+     "jahr": "2023",
+     "satz": "Daraus wird Gewalt. Dörfer bewaffnen sich, und auf beiden Seiten fliehen Familien.",
+     "warum": null,
+     "q": [
+      2,
+      7
+     ],
+     "lage": [
+      [
+       "meitei",
+       "kampf",
+       "kuki"
+      ]
+     ],
+     "nr": "1",
+     "beginn": {
+      "$": "/text/eckdaten/beginn/hinweis"
+     },
+     "text": "Im Mai 2023 wird daraus Gewalt. Dörfer bewaffnen sich, Tausende Waffen werden geplündert, auf beiden Seiten fliehen Familien [2][7]. Indiens Oberstes Gericht nennt die Empfehlung später sachlich falsch [2]."
+    },
+    {
+     "jahr": "Februar 2026",
+     "satz": "Kämpfe zwischen Gruppen der Naga und der Kuki-Zo beginnen.",
+     "warum": null,
+     "q": [
+      1
+     ],
+     "lage": [
+      [
+       "naga",
+       "kampf",
+       "kuki"
+      ]
+     ],
+     "nr": "n0",
+     "text": "Im Februar 2026 beginnen auch Kämpfe zwischen Gruppen der Naga, einer dritten Volksgruppe, und der Kuki-Zo [1]."
+    },
+    {
+     "jahr": "2026",
+     "satz": "Jetzt kämpfen auch Naga und Kuki gegeneinander.",
+     "warum": "Auslöser ist ein Streit in einem Bezirk von Manipur.",
+     "q": [
+      1
+     ],
+     "lage": [
+      [
+       "naga",
+       "kampf",
+       "kuki"
+      ]
+     ],
+     "nr": "2",
+     "text": "Auslöser ist ein Streit im Bezirk Ukhrul. Damit kämpfen in Manipur nun Bewaffnete aus drei Volksgruppen [1]."
+    },
+    {
+     "jahr": "2026",
+     "satz": "Einige Kämpfer geben ihre Waffen ab. Doch es fallen neue Schüsse, und Straßen sind gesperrt.",
+     "warum": "Wer aufgibt, bekommt laut Polizei Geld und eine Ausbildung.",
+     "q": [
+      1,
+      3,
+      5
+     ],
+     "lage": [
+      [
+       "naga",
+       "kampf",
+       "kuki"
+      ],
+      [
+       "meitei",
+       "kampf",
+       "kuki"
+      ]
+     ],
+     "nr": "3",
+     "text": "Die Polizei bietet Geld und Ausbildung, wenn Kämpfer aufgeben. Einige tun das. Trotzdem fallen neue Schüsse, und Straßen sind gesperrt [1][3][5]."
+    },
+    {
+     "jahr": "22. Dezember 2026",
+     "satz": "153 Kämpfer einer Untergrundgruppe legen in Imphal ihre Waffen nieder.",
+     "warum": null,
+     "q": [
+      5
+     ],
+     "lage": [],
+     "nr": "n1",
+     "text": "Kurz vor Jahresende legen in Imphal 153 Kämpfer einer Untergrundgruppe ihre Waffen nieder [5]. Der Bericht zur Gewalt von 2023 steht noch aus [1]."
+    }
+   ]
+  },
+  "entstehung": "Manipur ist ein indischer Bundesstaat an der Grenze zu Myanmar. Die Mehrheit stellen die Meitei, meist Hindus [1][2]. Die Kuki-Zo sind meist Christen [1]. Im Frühjahr 2023 empfahl das Gericht des Bundesstaates, den Meitei einen Schutzstatus zu geben, der Rechte auf Land und Stellen sichert. Die Kuki-Zo fürchteten, dadurch beides zu verlieren [2]. Im Mai 2023 begann die Gewalt. Dorfgruppen bewaffneten sich, Tausende Waffen wurden geplündert [2]. Indiens Oberstes Gericht nannte die Empfehlung später sachlich falsch [2]. Seit Februar 2026 kämpfen auch Gruppen der Naga und der Kuki-Zo gegeneinander. Auslöser war ein Streit im Distrikt Ukhrul [1]. Eine staatliche Untersuchung zu 2023 hat noch keinen Bericht vorgelegt, ihr Vorsitzender trat zurück [1].",
+  "stand": "Am 22. Dezember 2026 legten 153 Kämpfer der Untergrundgruppe KCP in Imphal ihre Waffen nieder. Nach Polizeiangaben gaben in diesem Jahr 230 Kämpfer verschiedener Gruppen auf [5]. Am 19. Dezember schossen Unbekannte im Distrikt Kangpokpi auf Kuki-Zo, die vom Weihnachtseinkauf heimkamen, und verletzten sie. Eine Kuki-Organisation beschuldigt die Naga-Gruppe NSCN-IM, die Polizei nennt keine Täter [3]. Human Rights Watch wirft bewaffneten Gruppen der Kuki-Zo und der Naga vor, Häuser niederzubrennen, Geiseln zu nehmen und Fernstraßen zu sperren. Die Landesregierung tue zu wenig dagegen [1]. In Kangpokpi wurden durch die Sperren Lebensmittel und Treibstoff knapp [1]. Trotz Tausender Anzeigen gab es bis Mai 2026 keine einzige Verurteilung [2].",
+  "stand_datum": "2026-12-22",
+  "ausblick": "Bis zum 13. März 2027 muss in Manipur ein neues Parlament gewählt werden, der genaue Tag steht noch nicht fest [10]. Kirchenleute und Vertreter von Kuki und Naga riefen im November zu einer Waffenruhe über Weihnachten auf. Sie wollten sich noch vor dem Fest erneut treffen [4]. Ob das gelang, war nicht zu finden. Das Oberste Gericht verlangt einen Plan, um die Fernstraßen zu öffnen [1]. Besserung hieße: Waren erreichen Kangpokpi, Familien kehren in ihre eigenen Dörfer zurück, der Untersuchungsbericht erscheint. Neue Straßensperren wären ein schlechtes Zeichen.",
+  "umstritten": "Wie viele noch in Lagern leben: Im Mai 2026 waren es nach Regierungsdaten mehr als 58.000 [2], im September nach Zahlen aus dem Landesparlament 24.000 [4]. Ob die übrigen in ihre Häuser zurückkehrten oder anderswo untergebracht sind, geht daraus nicht hervor.",
+  "blickwinkel": [
+   {
+    "wer": "Vertriebene Meitei und Kuki in den Lagern",
+    "sicht": "Menschen beider Gruppen beschreiben Ähnliches: zu wenig ärztliche Hilfe, keine Arbeit, keine Aussicht auf Rückkehr. Ein Student im Lager in Kangpokpi lebt hinter Trennwänden aus Planen. Er verpasste wegen des Konflikts ein Bewerbungsgespräch und kann dort kaum lernen.",
+    "q": [
+     7
+    ]
+   },
+   {
+    "wer": "Naga im Dorf Konsakhul",
+    "sicht": "Ihr Dorf liegt zwischen Siedlungen der Kuki. Sie verlassen es kaum noch, zum Arzt fahren sie in gepanzerten Wagen. Trotzdem wollen sie bleiben, weil sie sonst ihr Land verlören.",
+    "q": [
+     8
+    ]
+   },
+   {
+    "wer": "Kuki-Organisation CoTU",
+    "sicht": "Sie macht die NSCN-IM für den Angriff vom 19. Dezember verantwortlich, rief zu einem Tag Stillstand im Distrikt auf und fordert Festnahmen und eine unparteiische Untersuchung.",
+    "q": [
+     3
+    ]
+   },
+   {
+    "wer": "Polizeiführung von Manipur",
+    "sicht": "Sie nennt die Waffenabgabe vom 22. Dezember einen Wendepunkt auf dem Weg zum Frieden. Wer aufgibt, bekommt Geld und eine Ausbildung. Gewalt und Erpressung werde der Staat nicht länger dulden.",
+    "q": [
+     5
+    ]
+   }
+  ],
+  "groesse": [
+   {
+    "worte": "Etwa jeder fünfzigste Mensch in Manipur musste seit dem Frühjahr des ersten Gewaltjahres sein Zuhause verlassen.",
+    "beleg": {
+     "zahl": "mehr als 60.000 Vertriebene bei rund 2,9 Millionen Einwohnern",
+     "bezug": "60.000 geteilt durch 2.900.000 ergibt 2,1 Prozent, also etwa 1 von 48",
+     "stand": "2026-09-03",
+     "q": [
+      1,
+      2
+     ]
+    }
+   },
+   {
+    "worte": "Von fünf Vertriebenen lebten nach Zahlen aus dem Landesparlament im September noch immer zwei in einem Lager.",
+    "beleg": {
+     "zahl": "rund 24.000 von etwa 60.000",
+     "bezug": "24.000 geteilt durch 60.000 ergibt 40 Prozent; Zahlen aus dem Landesparlament von Manipur",
+     "stand": "2026-09",
+     "q": [
+      4
+     ]
+    }
+   },
+   {
+    "worte": "Zusammengerechnet war das Internet mehr als ein halbes Jahr lang abgeschaltet.",
+    "beleg": {
+     "zahl": "210 Tage",
+     "bezug": "Summe der Abschaltungen seit Mai 2023, gezählt von Reporter ohne Grenzen",
+     "stand": "2025-08-25",
+     "q": [
+      9
+     ]
+    }
+   }
+  ],
+  "warum": {
+   "text": "Berichte kommen schwer heraus. Reporter ohne Grenzen dokumentiert lange Internetsperren, Angriffe auf Redaktionen und Festnahmen. Weil eine Pufferzone die Gruppen trennt, können einheimische Journalisten meist nur aus der eigenen Gemeinschaft berichten [9]. Im deutschen Sprachraum fanden sich 2026 vor allem Meldungen kirchlicher Medien. Der Streit um Land, Stellen und Schutzrechte dahinter ist schwerer zu erklären, zumal seit 2026 auch zwei mehrheitlich christliche Gruppen gegeneinander kämpfen.",
+   "gruende": [
+    "zugang",
+    "benennung"
+   ],
+   "art": "belegt"
+  },
+  "deutschland": {
+   "text": "Das Europäische Parlament forderte Indien 2023 auf, die Gewalt zu beenden, das Internet freizugeben und Beobachter hereinzulassen. Menschenrechte sollten auch im Handel mit Indien zählen [11]. Am 16. Dezember 2026 unterzeichneten die EU und Indien ein Handelsabkommen. Das Europäische Parlament muss noch zustimmen [6]."
+  },
+  "deutsch_lesen": [
+   {
+    "medium": "Vatican News",
+    "titel": "Indien: Drei Christen bei Angriff in Manipur getötet",
+    "datum": "2026-09-02",
+    "url": "https://www.vaticannews.va/de/welt/news/2026-09/indien-angriff-christen.html"
+   }
+  ],
+  "echo": {
+   "bundestag": {
+    "n": 0,
+    "titel": "„Manipur“"
+   },
+   "wiki": {
+    "n": 61,
+    "titel": "Ethnische Konflikte in Manipur seit 2023"
+   }
+  },
+  "quellen": [
+   {
+    "n": 1,
+    "titel": "India: Renewed Ethnic Violence in Manipur",
+    "hrsg": "Human Rights Watch",
+    "datum": "2026-09-03",
+    "url": "https://www.hrw.org/news/2026/09/03/india-renewed-ethnic-violence-in-manipur",
+    "typ": "ngo",
+    "kontext": "Menschenrechtsorganisation aus New York, wertet Interviews und Berichte aus, finanziert durch Spenden"
+   },
+   {
+    "n": 2,
+    "titel": "Manipur's unknown killers: Three years of India's bloody ethnic conflict",
+    "hrsg": "Al Jazeera",
+    "datum": "2026-05-06",
+    "url": "https://aljazeera.com/news/2026/5/6/manipurs-unknown-killers-three-years-of-indias-bloody-ethnic-conflict",
+    "typ": "medien",
+    "kontext": "Reportage zum dritten Jahrestag; Sender wird vom Staat Katar finanziert"
+   },
+   {
+    "n": 3,
+    "titel": "Manipur Violence: 3 Kuki-Zo Civilians Shot After Christmas Shopping, 2 Women Critical",
+    "hrsg": "The Free Press Journal",
+    "datum": "2026-12-20",
+    "url": "https://freepressjournal.in/india/2-manipur-violence-3-kuki-zo-civilians-shot-after-christmas-shopping-2-women-critical",
+    "typ": "medien",
+    "kontext": "Tageszeitung aus Mumbai, gibt Polizei und Kuki-Verbände wieder, Vorwürfe ungeprüft"
+   },
+   {
+    "n": 4,
+    "titel": "Manipur: Kuki, Naga leaders call for Christmas truce, agree to further peace talks",
+    "hrsg": "Northeast Now",
+    "datum": "2026-11-25",
+    "url": "https://nenow.in/north-east-news/manipur/manipur-kuki-naga-leaders-call-for-christmas-truce-agree-to-further-peace-talks.html",
+    "typ": "medien",
+    "kontext": "Regionales Nachrichtenportal, stützt sich auf die Erklärung der kirchlichen Vermittler"
+   },
+   {
+    "n": 5,
+    "titel": "Manipur: 153 KCP cadres surrender, lay down 122 weapons",
+    "hrsg": "EastMojo",
+    "datum": "2026-12-22",
+    "url": "https://eastmojo.com/manipur/2026/12/22/manipur-153-kcp-cadres-surrender-lay-down-122-weapons/",
+    "typ": "medien",
+    "kontext": "Regionales Portal, berichtet von einer Zeremonie der Behörden und gibt vor allem die Polizei wieder"
+   },
+   {
+    "n": 6,
+    "titel": "EU and India sign landmark trade deal, creating a market of 2 billion people",
+    "hrsg": "Euronews",
+    "datum": "2026-12-16",
+    "url": "https://euronews.com/2026/12/16/eu-and-india-sign-landmark-trade-deal-creating-a-market-of-2-billion-people",
+    "typ": "medien",
+    "kontext": "Europäischer Nachrichtensender; der Artikel behandelt den Handel, nicht die Lage in Manipur"
+   },
+   {
+    "n": 7,
+    "titel": "Displaced families face death, despair",
+    "hrsg": "The Sangai Express / Deccan Herald",
+    "datum": "2026-06-22",
+    "url": "https://www.thesangaiexpress.com//Encyc/2026/6/22/impbprkpi-jun-21-the-conflict-between-the-meitei-and-kuki-communities-in-manipur-which-erupted-on-may-3-2023-b.html",
+    "typ": "betroffene",
+    "kontext": "Zeitung aus Imphal; Interviews mit Lagerbewohnern beider Seiten"
+   },
+   {
+    "n": 8,
+    "titel": "In divided Manipur, a Naga village with no safe way out",
+    "hrsg": "The Sangai Express / Hindustan Times",
+    "datum": "2026-10-30",
+    "url": "https://www.thesangaiexpress.com/Encyc/2026/10/30/imphal-oct-29-for-the-past-five-months-all-147-naga-residents-of-konsakhul-village-in-manipurs-kangpokpi-distr.html",
+    "typ": "betroffene",
+    "kontext": "Reportage aus einem eingeschlossenen Dorf, erzählt aus Sicht der Naga-Bewohner"
+   },
+   {
+    "n": 9,
+    "titel": "Journalists targeted, reporting restricted in ethnic conflict in Indian state of Manipur",
+    "hrsg": "Reporter ohne Grenzen, bereitgestellt von ecoi.net",
+    "datum": "2025-08-25",
+    "url": "https://www.ecoi.net/de/dokument/2129227.html",
+    "typ": "ngo",
+    "kontext": "Organisation für Pressefreiheit, beruht auf Gesprächen mit Medienleuten vor Ort"
+   },
+   {
+    "n": 10,
+    "titel": "Manipur Assembly elections to be held before March 13, 2027, says Election Commission",
+    "hrsg": "Northeast Now",
+    "datum": "2026-12-11",
+    "url": "https://nenow.in/north-east-news/manipur/manipur-assembly-elections-to-be-held-before-march-13-2027-says-election-commission.html",
+    "typ": "medien",
+    "kontext": "Bericht über eine Pressekonferenz der indischen Wahlkommission in Imphal"
+   },
+   {
+    "n": 11,
+    "titel": "Resolution on India, the situation in Manipur (2023/2781(RSP))",
+    "hrsg": "Europäisches Parlament",
+    "datum": "2023-07-13",
+    "url": "https://oeil.europarl.europa.eu/oeil/en/document-summary?id=1752314",
+    "typ": "staat",
+    "kontext": "Amtliche Zusammenfassung; Entschließungen des Parlaments sind rechtlich nicht bindend"
+   },
+   {
+    "n": 12,
+    "titel": "Manipur’s BJP CM inflamed conflict: Assam Rifles report on India violence",
+    "hrsg": "Al Jazeera",
+    "datum": "2024-04-15",
+    "url": "https://www.aljazeera.com/features/2024/4/15/manipur-bjp-cm-inflamed-conflict-assam-rifles-report-on-india-violence",
+    "typ": "medien",
+    "kontext": "Sender aus Katar, mit indischen Reportern. Das Papier stammt von Offizieren einer indischen Truppe, die es offiziell bestreitet."
+   }
+  ],
+  "opfer": null,
+  "narrative": [
+   {
+    "k": "kuki",
+    "konflikt": {
+     "text": "Anführer sagen, auch bei ihnen verteidigten sich nur Bürger.",
+     "q": [
+      2,
+      3,
+      12
+     ]
+    },
+    "ziele": null,
+    "gegner": {
+     "text": "Eine Kuki-Gruppe gibt Naga-Kämpfern die Schuld an einem Angriff.",
+     "q": [
+      2,
+      3,
+      12
+     ]
+    },
+    "unterstuetzer": []
+   },
+   {
+    "k": "meitei",
+    "konflikt": {
+     "text": "Anführer sagen, es verteidigten sich nur einfache Bürger.",
+     "q": [
+      12
+     ]
+    },
+    "ziele": null,
+    "gegner": null,
+    "unterstuetzer": []
+   },
+   {
+    "k": "naga",
+    "konflikt": null,
+    "ziele": {
+     "text": "Bewohner eines Naga-Dorfs sagen, sie blieben, weil sie sonst ihr Land verlören.",
+     "q": [
+      1,
+      8
+     ]
+    },
+    "gegner": null,
+    "unterstuetzer": []
+   }
+  ],
+  "befunde": [
+   {
+    "zu": "Kämpfer der Meitei",
+    "text": "Offiziere schrieben in einem Papier: Bewaffnete Meitei-Gruppen geben Leuten Waffen. Viele Waffen wurden auch aus Lagern der Polizei geraubt.",
+    "q": [
+     12,
+     2
+    ]
+   },
+   {
+    "zu": "Kämpfer der Kuki",
+    "text": "Die Polizei nennt für den Angriff keine Täter. Human Rights Watch sagt: Bewaffnete Kuki und Naga brannten Häuser nieder, nahmen Geiseln und sperrten Straßen.",
+    "q": [
+     3,
+     1
+    ]
+   },
+   {
+    "zu": "Geflohene Familien",
+    "text": "Auch amtliche Zahlen zeigen: Zehntausende leben noch immer in Lagern.",
+    "q": [
+     2,
+     4
+    ]
+   }
+  ],
+  "stimmen": [
+   {
+    "wer": "Geflohene Familien",
+    "text": "Menschen aus beiden Gruppen sagen: Im Lager fehlen Ärzte und Arbeit. Niemand weiß, wann wir heimkönnen.",
+    "q": [
+     7
+    ]
+   }
+  ],
+  "eckdaten": {
+   "beginn": {
+    "text": "2023",
+    "hinweis": "Gewalt zwischen Volksgruppen",
+    "q": [
+     2
+    ]
+   },
+   "rechte": [
+    {
+     "text": "Laut Human Rights Watch brannten bewaffnete Kuki und Naga Häuser nieder, nahmen Geiseln und sperrten Straßen.",
+     "q": [
+      1
+     ]
+    }
+   ],
+   "zivil": {
+    "text": "7",
+    "von": 7,
+    "bis": null,
+    "hinweis": "",
+    "q": [
+     "U"
+    ]
+   },
+   "soldaten": {
+    "text": "75",
+    "von": 75,
+    "bis": null,
+    "hinweis": "",
+    "q": [
+     "U"
+    ]
+   },
+   "unklar": {
+    "text": "76",
+    "von": 76,
+    "bis": null,
+    "hinweis": "",
+    "q": [
+     "U"
+    ]
+   },
+   "gezaehlt": {
+    "ab": "Mai 2023",
+    "bis": "November 2026",
+    "gebiet": "Bundesstaat Manipur",
+    "gesamt": [
+     137,
+     186
+    ]
+   },
+   "anmerkung": "",
+   "quellen": {
+    "U": {
+     "hrsg": "UCDP, Universität Uppsala",
+     "titel": "Georeferenced Event Dataset 26.1 und Monatsdaten bis November 2026 (CC BY 4.0), eigene Auswertung",
+     "datum": "2026-11",
+     "url": "https://ucdp.uu.se/downloads/",
+     "kontext": "Forschungsprogramm in Schweden, das seit Jahrzehnten Kriegstote zählt."
+    }
+   },
+   "stand": "2026-12-23"
+  },
+  "zuletzt": [
+   {
+    "d": "2026-12-19",
+    "ort": [
+     "Kangpokpi",
+     1439.9,
+     313.2
+    ],
+    "q": [
+     {
+      "h": "The Free Press Journal",
+      "d": "2026-12-20",
+      "k": "Tageszeitung aus Mumbai, gibt Polizei und Kuki-Verbände wieder, Vorwürfe ungeprüft",
+      "u": "https://freepressjournal.in/india/2-manipur-violence-3-kuki-zo-civilians-shot-after-christmas-shopping-2-women-critical"
+     }
+    ],
+    "satz": "Unbekannte schießen auf drei Kuki-Zo, die vom Weihnachtseinkauf heimkommen. Zwei Frauen sind schwer verletzt.",
+    "mehr": "Eine Organisation der Kuki beschuldigt eine bewaffnete Gruppe der Naga und verlangt eine unparteiische Untersuchung.",
+    "offen": "Wer geschossen hat. Die Polizei spricht von unbekannten Tätern."
+   },
+   {
+    "d": "2026-12-22",
+    "ort": [
+     "Imphal",
+     1440.3,
+     315.6
+    ],
+    "q": [
+     {
+      "h": "EastMojo",
+      "d": "2026-12-22",
+      "k": "Regionales Portal, berichtet von einer Zeremonie der Behörden und gibt vor allem die Polizei wieder",
+      "u": "https://eastmojo.com/manipur/2026/12/22/manipur-153-kcp-cadres-surrender-lay-down-122-weapons/"
+     }
+    ],
+    "st": 5,
+    "satz": {
+     "$": "/text/verlauf/stationen/5/satz"
+    },
+    "mehr": "Nach Angaben der Polizei gaben in diesem Jahr 230 Kämpfer verschiedener Gruppen auf.",
+    "offen": "Ob andere Gruppen folgen. Der Streit zwischen Meitei, Kuki-Zo und Naga ist damit nicht gelöst."
+   }
+  ],
+  "alt": "Manipur",
+  "vl": "Indien",
+  "vo": "Manipur"
+ },
+ "karte": {
+  "id": "manipur",
+  "name": {
+   "$": "/text/name"
+  },
+  "land": {
+   "$": "/text/land"
+  },
+  "region": {
+   "$": "/text/region"
+  },
+  "art": {
+   "$": "/text/art"
+  },
+  "art2": {
+   "$": "/text/art2"
+  },
+  "kurz": {
+   "$": "/text/kurz"
+  },
+  "stand_datum": {
+   "$": "/text/stand_datum"
+  },
+  "beginn_jahr": {
+   "$": "/text/beginn_jahr"
+  },
+  "x": 1440.1,
+  "y": 315.7,
+  "bekannt": false,
+  "krise": "krieg",
+  "karte": {
+   "wer": "Meitei VS Kuki VS Naga",
+   "seit": {
+    "$": "/text/eckdaten/beginn/text"
+   },
+   "warum": "2023 empfahl ein Gericht, der Mehrheit der Meitei besondere Rechte auf Land und Stellen zu geben. Die Kuki fürchteten, beides zu verlieren. Seit 2026 kämpfen auch Kuki und Naga gegeneinander.",
+   "tote": "Belegt: 7 Zivilisten, 75 Kämpfer. Bei 76 weiteren ist es unklar.",
+   "folgen": "Häuser wurden niedergebrannt. Mehr als 60.000 Vertriebene."
+  },
+  "folgen": [
+   "flucht"
+  ],
+  "neu": "2026-12-22",
+  "nz": {
+   "d": "2026-12-22",
+   "k": "153 Kämpfer geben Waffen ab",
+   "o": {
+    "$": "/text/name"
+   }
+  },
+  "alt": {
+   "$": "/text/alt"
+  },
+  "vl": {
+   "$": "/text/vl"
+  },
+  "vo": {
+   "$": "/text/vo"
+  }
+ },
+ "teilen": {
+  "id": "manipur",
+  "name": {
+   "$": "/text/name"
+  },
+  "land": {
+   "$": "/text/land"
+  },
+  "stand": {
+   "$": "/text/stand_datum"
+  },
+  "x": 1440.1,
+  "y": 315.7,
+  "seit": {
+   "$": "/text/eckdaten/beginn/text"
+  },
+  "wer": {
+   "$": "/karte/karte/wer"
+  },
+  "warum": {
+   "$": "/karte/karte/warum"
+  },
+  "worum": {
+   "$": "/text/verlauf/worum"
+  },
+  "q": [
+   "Human Rights Watch",
+   "Al Jazeera"
+  ],
+  "st": [
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/0/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/0/satz"
+    },
+    "q": [
+     "Al Jazeera"
+    ],
+    "f": null,
+    "p": [
+     [
+      1437.8,
+      314.3
+     ],
+     [
+      1438.5,
+      319.2
+     ],
+     [
+      1439.2,
+      315.7
+     ],
+     [
+      1439.9,
+      312.9
+     ],
+     [
+      1439.9,
+      314.3
+     ],
+     [
+      1439.9,
+      315
+     ],
+     [
+      1439.9,
+      315.7
+     ],
+     [
+      1439.9,
+      317.8
+     ],
+     [
+      1439.9,
+      318.5
+     ],
+     [
+      1440.6,
+      314.3
+     ],
+     [
+      1440.6,
+      315
+     ],
+     [
+      1440.6,
+      318.5
+     ],
+     [
+      1440.6,
+      319.2
+     ],
+     [
+      1441.3,
+      314.3
+     ],
+     [
+      1441.3,
+      315
+     ],
+     [
+      1441.3,
+      316.4
+     ],
+     [
+      1442,
+      320.6
+     ]
+    ]
+   },
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/1/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/1/satz"
+    },
+    "q": [
+     "Al Jazeera",
+     "The Sangai Express / Deccan Herald"
+    ],
+    "f": null,
+    "p": [
+     [
+      1437.8,
+      314.3
+     ],
+     [
+      1438.5,
+      319.2
+     ],
+     [
+      1439.2,
+      315.7
+     ],
+     [
+      1439.9,
+      312.9
+     ],
+     [
+      1439.9,
+      314.3
+     ],
+     [
+      1439.9,
+      315
+     ],
+     [
+      1439.9,
+      315.7
+     ],
+     [
+      1439.9,
+      317.8
+     ],
+     [
+      1439.9,
+      318.5
+     ],
+     [
+      1440.6,
+      314.3
+     ],
+     [
+      1440.6,
+      315
+     ],
+     [
+      1440.6,
+      318.5
+     ],
+     [
+      1440.6,
+      319.2
+     ],
+     [
+      1441.3,
+      314.3
+     ],
+     [
+      1441.3,
+      315
+     ],
+     [
+      1441.3,
+      316.4
+     ],
+     [
+      1442,
+      320.6
+     ]
+    ]
+   },
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/2/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/2/satz"
+    },
+    "q": [
+     "Human Rights Watch"
+    ],
+    "f": null,
+    "p": [
+     [
+      1438.5,
+      316.4
+     ],
+     [
+      1438.5,
+      317.1
+     ],
+     [
+      1439.2,
+      315
+     ],
+     [
+      1439.9,
+      312.9
+     ],
+     [
+      1439.9,
+      315.7
+     ],
+     [
+      1441.3,
+      315
+     ],
+     [
+      1442,
+      316.4
+     ],
+     [
+      1443.4,
+      315
+     ]
+    ]
+   },
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/3/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/3/satz"
+    },
+    "q": [
+     "Human Rights Watch"
+    ],
+    "f": null,
+    "p": [
+     [
+      1438.5,
+      316.4
+     ],
+     [
+      1438.5,
+      317.1
+     ],
+     [
+      1439.2,
+      315
+     ],
+     [
+      1439.9,
+      312.9
+     ],
+     [
+      1439.9,
+      315.7
+     ],
+     [
+      1441.3,
+      315
+     ],
+     [
+      1442,
+      316.4
+     ],
+     [
+      1443.4,
+      315
+     ]
+    ]
+   },
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/4/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/4/satz"
+    },
+    "q": [
+     "Human Rights Watch",
+     "The Free Press Journal",
+     "EastMojo"
+    ],
+    "f": null,
+    "p": [
+     [
+      1438.5,
+      316.4
+     ],
+     [
+      1438.5,
+      317.1
+     ],
+     [
+      1439.2,
+      315
+     ],
+     [
+      1439.9,
+      312.9
+     ],
+     [
+      1439.9,
+      315.7
+     ],
+     [
+      1441.3,
+      315
+     ],
+     [
+      1442,
+      316.4
+     ],
+     [
+      1443.4,
+      315
+     ]
+    ]
+   },
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/5/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/5/satz"
+    },
+    "q": [
+     "EastMojo"
+    ],
+    "f": null,
+    "p": [
+     [
+      1438.5,
+      316.4
+     ],
+     [
+      1438.5,
+      317.1
+     ],
+     [
+      1439.2,
+      315
+     ],
+     [
+      1439.9,
+      312.9
+     ],
+     [
+      1439.9,
+      315.7
+     ],
+     [
+      1441.3,
+      315
+     ],
+     [
+      1442,
+      316.4
+     ],
+     [
+      1443.4,
+      315
+     ]
+    ]
+   }
+  ],
+  "tote": [
+   {
+    "k": "Zivilisten",
+    "t": {
+     "$": "/text/eckdaten/zivil/text"
+    },
+    "h": ""
+   },
+   {
+    "k": "Soldaten und Kämpfer",
+    "t": {
+     "$": "/text/eckdaten/soldaten/text"
+    },
+    "h": ""
+   },
+   {
+    "k": "Nicht zuzuordnen",
+    "t": {
+     "$": "/text/eckdaten/unklar/text"
+    },
+    "h": ""
+   }
+  ],
+  "totq": [
+   "UCDP"
+  ],
+  "zeitraum": "Mai 2023 bis November 2026, Bundesstaat Manipur",
+  "anm": "",
+  "totst": {
+   "$": "/text/eckdaten/stand"
+  },
+  "narr": [
+   {
+    "n": {
+     "$": "/text/verlauf/gruppen/1/name"
+    },
+    "t": {
+     "$": "/text/narrative/0/konflikt/text"
+    },
+    "q": [
+     "Al Jazeera",
+     "The Free Press Journal"
+    ]
+   },
+   {
+    "n": {
+     "$": "/text/verlauf/gruppen/0/name"
+    },
+    "t": {
+     "$": "/text/narrative/1/konflikt/text"
+    },
+    "q": [
+     "Al Jazeera"
+    ]
+   }
+  ],
+  "n": [
+   [
+    "Imphal",
+    1440.3,
+    315.6
+   ],
+   [
+    "Churachandpur",
+    1439.7,
+    319
+   ],
+   [
+    "Ukhrul",
+    1442,
+    313.4
+   ],
+   [
+    "Senapati",
+    1440,
+    312.4
+   ]
+  ],
+  "alt": {
+   "$": "/text/alt"
+  },
+  "vl": {
+   "$": "/text/vl"
+  },
+  "vo": {
+   "$": "/text/vo"
+  }
+ },
+ "suche": {
+  "g": [
+   "Kämpfer der Meitei",
+   "Kämpfer der Kuki",
+   "Kämpfer der Naga"
+  ],
+  "w": "Abschaltungen Anzeigen Aussicht Bewerbungsgespräch Bundesstaates CoTU Dorfgruppen Empfehlung Fernstraßen Fest Geiseln Gewaltjahres Handelsabkommen Hindus Imphal Internetsperren Kangpokpi Kirchenleute Konsakhul Kuki Kuki-Gruppe Kuki-Organisation Kuki-Zo Landesparlament Landesregierung Leuten Manipur Meitei Meitei-Gruppen Minderheiten NSCN-IM Naga Naga-Dorfs Naga-Gruppe Naga-Kämpfern Oberste Oberstes Offiziere Papier Planen Polizeiangaben Polizeiführung Pufferzone Regierungsdaten Schutzrechte Schutzstatus Sprachraum Stillstand Straßensperren Student Summe Tausender Trennwänden Trotz Ukhrul Unbekannte Untergrundgruppe Untersuchungsbericht Verurteilung Vorsitzender Waffenabgabe Wagen Weihnachtseinkauf Wendepunkt Zusammengerechnet Ähnliches"
+ }
+}

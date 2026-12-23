@@ -1,0 +1,1077 @@
+{
+ "id": "kirgisistan-batken",
+ "text": {
+  "id": "kirgisistan-batken",
+  "name": "Kirgisistan und Tadschikistan, Grenze bei Batken",
+  "land": "Kirgisistan / Tadschikistan",
+  "region": "Zentral- und Südasien",
+  "lat": 40,
+  "lon": 70.8,
+  "alltag_land": "Kirgisistan",
+  "art": "schwebe",
+  "art2": null,
+  "kurz": "Kirgisistan und Tadschikistan kämpften 2021 und 2022 um ihre Grenze. Seit 2025 gilt ein Vertrag. Für Umgesiedelte und Gesuchte ist der Streit nicht vorbei.",
+  "beginn_jahr": 1991,
+  "dauer_worte": "Wer bei der Unabhängigkeit beider Länder geboren wurde, ist heute Mitte dreißig",
+  "reichweite": "grenzen",
+  "verlauf": {
+   "wo": "Kirgisistan und Tadschikistan sind Nachbarländer in Zentralasien, westlich von China.",
+   "worum": "Zwei Länder haben um ihre gemeinsame Grenze gekämpft.",
+   "menschen": "Manche Familien sind in ein neues Dorf umgezogen. Einige warten noch auf Geld oder ein Haus.",
+   "bleibt": "Es gibt jetzt einen Vertrag. Aber nicht alle Familien sind entschädigt, und alte Vorwürfe sind offen.",
+   "gruppen": [
+    {
+     "k": "kirgisistan",
+     "typ": "regierung",
+     "name": "Kirgisistan",
+     "wer": "Ein Land in Zentralasien, früher Teil der Sowjetunion",
+     "will": "Der Präsident will, dass Behörden Beschwerden klären und Häuser geben.",
+     "q": [
+      4,
+      5
+     ],
+     "helfer": [
+      {
+       "wer": "Türkei",
+       "womit": "Kirgisistan kaufte dort Kampfdrohnen. Im Krieg 2022 setzte es Drohnen ein.",
+       "grund": null,
+       "eigen": null,
+       "q": [
+        12,
+        6
+       ],
+       "kurz": "Türkei",
+       "ab": 2021
+      },
+      {
+       "wer": "Deutschland",
+       "womit": "Es bezahlt bessere Wasserleitungen und Kanäle in Dörfern an der Grenze.",
+       "grund": "Das Projekt soll die Gegend ruhiger machen und gute Nachbarschaft fördern.",
+       "eigen": null,
+       "q": [
+        10
+       ],
+       "kurz": "Deutschland",
+       "ab": 2026
+      }
+     ],
+     "anders": {
+      "text": "Die Türkei verkauft an beide Seiten. 2024 schloss auch Tadschikistan einen Vertrag über türkische Drohnen.",
+      "q": [
+       13
+      ]
+     }
+    },
+    {
+     "k": "tadschikistan",
+     "typ": "regierung",
+     "name": "Tadschikistan",
+     "wer": "Das Nachbarland, früher auch Teil der Sowjetunion",
+     "will": null,
+     "q": [
+      5,
+      7
+     ],
+     "helfer": [
+      {
+       "wer": "Iran",
+       "womit": "Er eröffnete 2022 in Tadschikistan eine Fabrik für Drohnen.",
+       "grund": null,
+       "eigen": null,
+       "q": [
+        12,
+        13
+       ],
+       "kurz": "Iran",
+       "ab": 2022
+      },
+      {
+       "wer": "Amerika (USA)",
+       "womit": "Es gab Geld für Sicherheit und kleine Drohnen zum Beobachten.",
+       "grund": null,
+       "eigen": "Ein Fachbeitrag vermutet: Mit den kleinen Drohnen soll das Land seine Grenze zu Afghanistan beobachten.",
+       "q": [
+        12
+       ],
+       "kurz": "USA",
+       "ab": 2022
+      }
+     ],
+     "anders": {
+      "text": "Ein Fachbeitrag vermutet: Amerika half wegen Afghanistan, nicht wegen des Streits mit Kirgisistan.",
+      "q": [
+       12
+      ]
+     }
+    },
+    {
+     "k": "familien",
+     "typ": "menschen",
+     "name": "Familien an der Grenze",
+     "wer": "Menschen in Dörfern auf beiden Seiten. Manche verloren ihr Haus oder wurden verletzt.",
+     "will": "Umgezogene Familien wollen Entschädigung und Häuser.",
+     "q": [
+      4,
+      6,
+      8
+     ],
+     "helfer": [
+      {
+       "wer": "Deutschland",
+       "womit": "Es bezahlt bessere Wasserleitungen und Kanäle in Dörfern in Kirgisistan.",
+       "grund": {
+        "$": "/text/verlauf/gruppen/0/helfer/1/grund"
+       },
+       "eigen": null,
+       "q": [
+        10
+       ],
+       "kurz": "Deutschland",
+       "ab": 2026
+      },
+      {
+       "wer": "Vereinte Nationen und Rotes Kreuz",
+       "womit": "Nach den Kämpfen 2022 halfen sie den Geflohenen in Kirgisistan.",
+       "grund": "Das ist Auftrag der Vereinten Nationen: Ihre Charta verlangt, Frieden zu sichern und bei Not zusammenzuarbeiten.",
+       "eigen": null,
+       "q": [
+        5,
+        14
+       ],
+       "kurz": null,
+       "ab": 2022
+      }
+     ],
+     "anders": null
+    }
+   ],
+   "stationen": [
+    {
+     "jahr": "1991",
+     "satz": "Beide Länder werden unabhängig. Ihre Grenze ist an vielen Stellen unklar.",
+     "warum": "Vorher gehörten beide zur Sowjetunion.",
+     "q": [
+      5,
+      7
+     ],
+     "lage": [
+      [
+       "kirgisistan",
+       "streit",
+       "tadschikistan"
+      ]
+     ],
+     "nr": "0",
+     "beginn": {
+      "$": "/text/eckdaten/beginn/hinweis"
+     },
+     "text": "1991 zerfällt die Sowjetunion, Kirgisistan und Tadschikistan werden unabhängig. Ihre gemeinsame Grenze ist an vielen Stellen nicht festgelegt, dabei liegen Dörfer, Felder und Kanäle eng beieinander [5][6][7]."
+    },
+    {
+     "jahr": "2000",
+     "satz": "In keinem Jahr seit 1991 sind hier mehr Tote durch Gewalt belegt: rund 160.",
+     "warum": null,
+     "q": [
+      "U"
+     ],
+     "lage": [],
+     "nr": "nu",
+     "text": "2000 ist in dieser Region das Jahr mit den meisten belegten Toten durch Gewalt seit 1991: rund 160."
+    },
+    {
+     "jahr": "2021",
+     "satz": "Die Grenzsoldaten beider Länder kämpfen gegeneinander.",
+     "warum": "Schon lange gibt es Streit um Land, Wasser und Wege.",
+     "q": [
+      6,
+      7
+     ],
+     "lage": [
+      [
+       "kirgisistan",
+       "kampf",
+       "tadschikistan"
+      ]
+     ],
+     "nr": "1",
+     "text": "Nachbarn beider Länder streiten um Land, Wasser und Wege. Daraus werden im April 2021 Kämpfe zwischen den Grenztruppen [6][7]."
+    },
+    {
+     "jahr": "2022",
+     "satz": "Jetzt kämpfen die Armeen mit Panzern. Auf beiden Seiten leiden Dörfer.",
+     "warum": "Wer zuerst geschossen hat, ist bis heute offen.",
+     "q": [
+      6,
+      7,
+      8
+     ],
+     "lage": [
+      [
+       "kirgisistan",
+       "kampf",
+       "tadschikistan"
+      ]
+     ],
+     "nr": "2",
+     "text": "Im September 2022 kämpfen die Armeen, auch mit Panzern. Dörfer auf beiden Seiten leiden. Wer zuerst geschossen hat, ist bis heute offen [6][7][8]."
+    },
+    {
+     "jahr": "2025",
+     "satz": "Beide Länder schließen einen Grenzvertrag. Sie tauschen auch Land.",
+     "warum": null,
+     "q": [
+      4,
+      7
+     ],
+     "lage": [
+      [
+       "kirgisistan",
+       "gespräch",
+       "tadschikistan"
+      ]
+     ],
+     "nr": "3",
+     "text": "Danach einigen sich die Länder: Im März 2025 unterschreiben beide Präsidenten einen Grenzvertrag, der auch einen Landtausch enthält [4][7]."
+    },
+    {
+     "jahr": "2026",
+     "satz": "Ein Grenzzaun steht. Umgezogene Familien streiten mit den Behörden um Geld und Häuser.",
+     "warum": "Die Behörden sagen, das meiste sei schon bezahlt.",
+     "q": [
+      4
+     ],
+     "lage": [
+      [
+       "familien",
+       "streit",
+       "kirgisistan"
+      ],
+      [
+       "kirgisistan",
+       "gespräch",
+       "tadschikistan"
+      ]
+     ],
+     "nr": "4",
+     "text": "2026 steht ein Grenzzaun. Familien, die wegen des Tauschs umziehen mussten, streiten mit den Behörden um Geld und Häuser. Die Behörden sagen, das meiste sei bezahlt [4]."
+    },
+    {
+     "jahr": "17. Dezember 2026",
+     "satz": "In Russland kommt ein früherer kirgisischer Grenzsoldat aus der Haft frei.",
+     "warum": null,
+     "q": [
+      1
+     ],
+     "lage": [],
+     "nr": "n0",
+     "text": "Mitte Dezember kommt in Russland ein früherer kirgisischer Grenzsoldat aus der Haft frei [1]."
+    }
+   ]
+  },
+  "entstehung": "Kirgisistan und Tadschikistan gehörten zur Sowjetunion. Als beide 1991 unabhängig wurden, war ihre gemeinsame Grenze an vielen Stellen nicht festgelegt [5][7]. Im dicht besiedelten Ferganatal liegen Dörfer, Felder, Straßen und Kanäle beider Länder eng beieinander. Nachbarn stritten um Land, Wasser und Wege, später griffen auch Grenzsoldaten ein [6][7]. Im April 2021 kämpften die Grenztruppen gegeneinander [7]. Im September 2022 kämpften die Armeen, mit Panzern und auf kirgisischer Seite mit Kampfdrohnen [6][7]. Human Rights Watch wirft beiden Seiten mutmaßliche Kriegsverbrechen vor. Kirgisische Truppen hätten Krankenwagen und einen belebten Platz angegriffen, tadschikische Truppen hätten Zivilisten getötet und Plünderung und Brandstiftung in Dörfern zugelassen [6]. Am 13. März 2025 unterschrieben beide Präsidenten einen Grenzvertrag, der auch einen Landtausch enthält [4][7].",
+  "stand": "Am 17. Dezember 2026 kam in Russland ein früherer kirgisischer Grenzsoldat aus der Haft frei. Russland hatte ihn auf Antrag Tadschikistans in Moskau festgenommen [1][2]. Der Vorwurf hängt nach Angaben seiner Familie mit den Kämpfen von 2021 zusammen. Ob solche alten Strafverfahren seit dem Vertrag eingestellt sind, ist unbekannt [2]. Berichte über neue Gefechte seit dem Vertrag fanden wir nicht. In Batken steht seit Oktober der Grenzzaun, seit Juli setzen beide Länder Grenzzeichen [4]. Im neuen Dorf Schany-Dostuk ist die Krankenstation fertig. Schule und Kindergarten werden noch gebaut, die Kinder fahren in Nachbardörfer [3]. Mehrere Dutzend Familien streiten mit den Behörden über Entschädigung und Häuser [4].",
+  "stand_datum": "2026-12-17",
+  "ausblick": "Beide Länder müssen die übrigen Grenzzeichen setzen und die Linie amtlich beschreiben [4]. Am 27. Januar 2027 wählt Kirgisistan einen Präsidenten, auch Amtsinhaber Sadyr Dschaparow bewirbt sich [11]. Offen ist, ob die Strafverfahren aus der Zeit der Kämpfe enden. Im Fall des freigelassenen Grenzers verhandelt Kirgisistan weiter [1]. Besserung hieße: Die Schule öffnet, Ersatzland wird verteilt, die Grenzmärkte laufen wieder. Im März 2026 war das bei zwei Märkten noch nicht so [4]. Ein Warnzeichen wären neue Festnahmen im Ausland oder Streit um Wasser.",
+  "umstritten": "Wer 2022 zuerst schoss, lässt Human Rights Watch ausdrücklich offen. Tadschikistan beantwortete die Fragen der Organisation nicht, Kirgisistan sagte nichts zu Angriffen der eigenen Truppen [6]. Wie viele Familien noch auf Häuser oder Land warten, geben die Behörden nicht an [4].",
+  "blickwinkel": [
+   {
+    "wer": "Umgesiedelte aus dem kirgisischen Dorf Dostuk",
+    "sicht": "Ismatilla Scharmanow lobt das neue Haus, wartete aber auf die Entschädigung. Eine Mutter von fünf Kindern verlor 2022 ihr Haus durch Feuer. Beim Abschied vom alten Dorf weinten alle, sagt sie. Trotzdem klage sie nicht, denn die Familie lebe.",
+    "q": [
+     8
+    ]
+   },
+   {
+    "wer": "Verletzter aus dem tadschikischen Ort Owtschi Kalatscha",
+    "sicht": "Soidbek Dadobekow wurde 2022 bei einem kirgisischen Luftangriff am Bein verletzt. Human Rights Watch sagte er danach, er lebe nun mit einer Behinderung. Seine Kinder müssten deshalb wohl im Ausland arbeiten, statt zu lernen. Einen Sinn in den Kämpfen sieht er nicht.",
+    "q": [
+     6
+    ]
+   },
+   {
+    "wer": "Kirgisische Führung",
+    "sicht": "Präsident Sadyr Dschaparow wies die Behörden im Oktober an, Beschwerden zu klären sowie Häuser und Ersatzland zu geben. Nach amtlichen Angaben ist das meiste ausgezahlt. Der frühere Vizeregierungschef Tokon Mamytow sieht im Zaun einen Schutz vor neuen Kämpfen.",
+    "q": [
+     4
+    ]
+   },
+   {
+    "wer": "Tadschikische Behörden",
+    "sicht": "Eine aktuelle eigene Stellungnahme fanden wir nicht. Nach Angaben der Familie werfen sie dem festgenommenen Grenzer schwere Straftaten vor. Ein kirgisischer Abgeordneter sagte 2022, Tadschikistan suche 150 Bewohner von Batken wegen der Grenzkämpfe.",
+    "q": [
+     2
+    ]
+   }
+  ],
+  "groesse": [
+   {
+    "worte": "Bei den letzten großen Kämpfen floh mehr als jeder fünfte Mensch im kirgisischen Gebiet Batken.",
+    "beleg": {
+     "zahl": "136.770 Geflüchtete aus dem Gebiet Batken im September 2022",
+     "bezug": "Gemessen an 606.300 Einwohnern am 1. Februar 2026: 136.770 : 606.300 = 23 %. Die meisten kehrten binnen Wochen zurück. Für Tadschikistan fehlt eine Zahl.",
+     "stand": "2022-10-03",
+     "q": [
+      5,
+      9
+     ]
+    }
+   },
+   {
+    "worte": "Ein ganzes Dorf wurde abgegeben und an anderer Stelle neu gebaut.",
+    "beleg": {
+     "zahl": "181 Familien, über 1.000 Menschen; altes Dorf Dostuk mit 91 Hektar",
+     "bezug": "Umgesiedelt nach Schany-Dostuk, darunter auch Familien aus anderen Grenzorten",
+     "stand": "2026-12-02",
+     "q": [
+      3
+     ]
+    }
+   },
+   {
+    "worte": "Rund ein Drittel der gemeinsamen Grenze ist inzwischen eingezäunt.",
+    "beleg": {
+     "zahl": "328 von rund 1.008 Kilometern",
+     "bezug": "Zaun im Gebiet Batken gemessen an der gesamten Grenze; 328 : 1.008 = 33 %",
+     "stand": "2026-10-29",
+     "q": [
+      4
+     ]
+    }
+   }
+  ],
+  "warum": {
+   "text": "Seit dem Vertrag von 2025 gilt der Streit als gelöst. Ohne neue Kämpfe gibt es keinen Anlass für eine Meldung. Was danach kommt, steht vor allem in kirgisischen Medien: Streit um Entschädigung, ein Dorf ohne Schule, Festnahmen wegen alter Vorwürfe. Auf Deutsch fanden wir Fachbeiträge zum Vertrag selbst [7], aber keinen Bericht über die Umgesiedelten. Schon 2022 lagen die schweren Kämpfe im Schatten des russischen Angriffs auf die Ukraine, der im selben Jahr begonnen hatte. Und soweit wir sehen, berührt der Streit weder deutsche Bündnisse noch größere Geschäfte. Aus Tadschikistan selbst dringt besonders wenig nach außen.",
+   "gruende": [
+    "anlass",
+    "ueberlagerung",
+    "interesse"
+   ],
+   "art": "einschätzung"
+  },
+  "deutschland": {
+   "text": "Die Bundesregierung bezahlt über die Stiftung PATRIP das Vorhaben „Wasser für Frieden“. Es verbessert Kanäle und Trinkwasser in 27 Grenzdörfern in Batken und soll das Verhältnis zu den Nachbarn stärken [10]."
+  },
+  "deutsch_lesen": [
+   {
+    "medium": "Novastan",
+    "titel": "Grenzen wieder offen: Kirgistan und Tadschikistan besiegeln historisches Abkommen",
+    "datum": "2025-04-13",
+    "url": "https://novastan.org/de/politik-und-wirtschaft/grenzen-wieder-offen-kirgistan-und-tadschikistan-besiegeln-historisches-abkommen/"
+   },
+   {
+    "medium": "Zentralasien-Analysen Nr. 168",
+    "titel": "Asel Murzakulova: Das Ende der Grenzkrise im Ferganatal?",
+    "datum": "2025-05-27",
+    "url": "https://laender-analysen.de/zentralasien-analysen/168/ZentralasienAnalysen168.pdf"
+   }
+  ],
+  "echo": {
+   "bundestag": {
+    "n": 0,
+    "titel": "„Kirgisistan“"
+   },
+   "wiki": {
+    "n": 329,
+    "titel": "Kirgisisch-tadschikischer Grenzkonflikt"
+   }
+  },
+  "quellen": [
+   {
+    "n": 1,
+    "titel": "In Russland festgenommener früherer Grenzer ist frei und dankt für die Hilfe (russisch)",
+    "hrsg": "24.kg",
+    "datum": "2026-12-17",
+    "url": "https://24.kg/article/zaderzhannyj-v-rf-eks-pogranichnik-kr-vyshel-na-svobodu-i-poblagodaril-za-pomosh",
+    "typ": "medien",
+    "kontext": "Kirgisische Nachrichtenagentur; stützt sich auf Innenministerium und Generalstaatsanwaltschaft"
+   },
+   {
+    "n": 2,
+    "titel": "Früherer kirgisischer Grenzer auf Antrag Tadschikistans in Russland festgenommen (russisch)",
+    "hrsg": "24.kg",
+    "datum": "2026-12-13",
+    "url": "https://24.kg/article/v-rossii-po-zaprosu-tadzhikistana-zaderzhali-byvshego-pogranichnika-kyrgyzstana",
+    "typ": "medien",
+    "kontext": "Beruht auf Angaben der Familie an den Sender Asattyk; die tadschikische Seite kommt nicht zu Wort"
+   },
+   {
+    "n": 3,
+    "titel": "In Schany-Dostuk werden Schule und Kindergarten fertiggestellt (russisch)",
+    "hrsg": "24.kg",
+    "datum": "2026-12-02",
+    "url": "https://24.kg/article/v-sele-zhany-dostuk-batkenskoj-oblasti-zavershayut-stroitelstvo-shkoly-i-detsada",
+    "typ": "medien",
+    "kontext": "Angaben des Präsidentenbeauftragten für Batken, ergänzt um frühere Gespräche mit Bewohnern"
+   },
+   {
+    "n": 4,
+    "titel": "Kyrgyzstan-Tajikistan Border Fencing Complete in Batken, Demarcation Continues",
+    "hrsg": "The Times of Central Asia",
+    "datum": "2026-10-30",
+    "url": "https://timesca.com/kyrgyzstan-tajikistan-border-fencing-complete/",
+    "typ": "medien",
+    "kontext": "Regionales Onlinemagazin; fasst Behördenangaben und Klagen von Bewohnern zusammen"
+   },
+   {
+    "n": 5,
+    "titel": "Emergency Response Plan Kyrgyzstan 2022",
+    "hrsg": "Vereinte Nationen in Kirgisistan",
+    "datum": "2022-10",
+    "url": "https://kyrgyzstan.un.org/en/download/127520/220991",
+    "typ": "un",
+    "kontext": "Hilfsplan nach den Kämpfen, wirbt um Spenden; erfasst nur die kirgisische Seite"
+   },
+   {
+    "n": 6,
+    "titel": "Kyrgyzstan/Tajikistan: Apparent War Crimes in Border Conflict",
+    "hrsg": "Human Rights Watch",
+    "datum": "2023-05-02",
+    "url": "https://www.hrw.org/news/2023/05/02/kyrgyzstan/tajikistan-apparent-war-crimes-border-conflict",
+    "typ": "ngo",
+    "kontext": "Eigene Untersuchung auf beiden Seiten mit 86 Befragten, Satellitenbildern und Videos"
+   },
+   {
+    "n": 7,
+    "titel": "Das Ende der Grenzkrise im Ferganatal?, Zentralasien-Analysen Nr. 168",
+    "hrsg": "Asel Murzakulova, Länder-Analysen",
+    "datum": "2025-05-27",
+    "url": "https://laender-analysen.de/zentralasien-analysen/168/ZentralasienAnalysen168.pdf",
+    "typ": "forschung",
+    "kontext": "Aufsatz einer unabhängigen Forscherin aus Kirgisistan; bewertet den Vertrag insgesamt positiv"
+   },
+   {
+    "n": 8,
+    "titel": "Schany-Dostuk: Wie Umgesiedelte nach dem Gebietstausch leben (russisch)",
+    "hrsg": "24.kg",
+    "datum": "2025-11-13",
+    "url": "https://24.kg/obschestvo/350725_janyi_dostuk_kak_jivut_pereselentsyi_posle_obmena_territoriyami_stadjikistanom/amp/",
+    "typ": "medien",
+    "kontext": "Reportage aus dem neuen Dorf; viele Bewohner wollten nicht vor die Kamera"
+   },
+   {
+    "n": 9,
+    "titel": "Population of Kyrgyzstan grows, statistics reveals",
+    "hrsg": "Kabar",
+    "datum": "2026-03-30",
+    "url": "https://en.kabar.kg/news/population-of-kyrgyzstan-grows-statistics-reveals/",
+    "typ": "staat",
+    "kontext": "Staatliche Nachrichtenagentur; gibt Zahlen des nationalen Statistikamts wieder"
+   },
+   {
+    "n": 10,
+    "titel": "Germany to help improve water supply in 27 border villages in Batken region",
+    "hrsg": "24.kg",
+    "datum": "2026-10-27",
+    "url": "https://24.kg/en/article/germany-to-help-improve-water-supply-in-27-border-villages-in-batken-region",
+    "typ": "medien",
+    "kontext": "Meldung nach einem Treffen der Gebietsverwaltung mit den Projektträgern; keine Kritik enthalten"
+   },
+   {
+    "n": 11,
+    "titel": "Amtsinhaber, einzige Frau, Oppositioneller: Wer in Kirgisistan Präsident werden will (russisch)",
+    "hrsg": "Informburo.kz",
+    "datum": "2026-11-13",
+    "url": "https://informburo.kz/novosti/deistvuiushhii-prezident-edinstvennaia-zenshhina-oppozicioner-kto-ballotiruetsia-v-prezidenty-kyrgyzstana",
+    "typ": "medien",
+    "kontext": "Kasachisches Nachrichtenportal; gibt die Bewerberliste der kirgisischen Wahlkommission wieder"
+   },
+   {
+    "n": 12,
+    "titel": "Dawn of the Drone Age in Central Asia",
+    "hrsg": "The Diplomat",
+    "datum": "2022-11-23",
+    "url": "https://thediplomat.com/2022/11/dawn-of-the-drone-age-in-central-asia",
+    "typ": "medien",
+    "kontext": "Fachzeitschrift für Asien. Der Text entstand kurz nach dem Krieg von 2022 und ist nicht auf neuem Stand."
+   },
+   {
+    "n": 13,
+    "titel": "Central Asian military spending surges amid border tension, regional conflict fears",
+    "hrsg": "Voice of America",
+    "datum": "2024-07-25",
+    "url": "https://www.voanews.com/a/central-asian-military-spending-surges-amid-border-tension-regional-conflict-fears/7712266.html",
+    "typ": "medien",
+    "kontext": "Auslandssender, den Amerikas Staat bezahlt. Er stützt sich hier auch auf Berichte örtlicher Medien."
+   },
+   {
+    "n": 14,
+    "titel": "Charta der Vereinten Nationen, Kapitel I: Ziele und Grundsätze",
+    "hrsg": "Vereinte Nationen",
+    "datum": "1945-06-26",
+    "url": "https://www.un.org/en/about-us/un-charter/chapter-1",
+    "typ": "un",
+    "kontext": "Gründungsvertrag von 1945. Er nennt die Ziele der Vereinten Nationen, nicht diesen Ort."
+   }
+  ],
+  "opfer": null,
+  "narrative": [
+   {
+    "k": "kirgisistan",
+    "konflikt": {
+     "text": "Behörden sagen, das meiste Geld für umgezogene Familien sei ausgezahlt.",
+     "q": [
+      4
+     ]
+    },
+    "ziele": {
+     "text": "Der Präsident verlangt Häuser für alle, die ihres verloren haben. Ein früherer Vizechef der Regierung sagt, der Zaun schütze vor neuen Kämpfen.",
+     "q": [
+      4
+     ]
+    },
+    "gegner": null,
+    "unterstuetzer": [
+     {
+      "wer": "Deutschland",
+      "konflikt": null,
+      "ziele": {
+       "text": "Deutschland nennt als Ziel, die Gegend ruhiger zu machen und gute Nachbarschaft zu fördern.",
+       "q": [
+        10
+       ]
+      },
+      "gegner": null
+     }
+    ]
+   },
+   {
+    "k": "tadschikistan",
+    "konflikt": null,
+    "ziele": null,
+    "gegner": {
+     "text": "Tadschikistan warf Kirgisistan 2022 vor, sein Land mit Drohnen zu beschießen.",
+     "q": [
+      12
+     ]
+    },
+    "unterstuetzer": []
+   }
+  ],
+  "befunde": [
+   {
+    "zu": "Kirgisistan",
+    "text": "Mehrere Dutzend Familien streiten noch um Geld und Häuser. Wie viele warten, sagen die Behörden nicht. Zu eigenen Angriffen 2022 sagten sie auch nichts.",
+    "q": [
+     4,
+     6
+    ]
+   },
+   {
+    "zu": "Tadschikistan",
+    "text": "Kirgisische Angriffe auf Zivilisten sind belegt. Auch tadschikische Truppen töteten Zivilisten und ließen Dörfer plündern.",
+    "q": [
+     6
+    ]
+   },
+   {
+    "zu": "Familien an der Grenze",
+    "text": "Human Rights Watch hat Tote, Verletzte und zerstörte Häuser auf beiden Seiten untersucht.",
+    "q": [
+     6
+    ]
+   }
+  ],
+  "stimmen": [
+   {
+    "wer": "Familien an der Grenze",
+    "text": "Eine Mutter verlor ihr Haus und sagt: Hauptsache, wir leben. Ein Verletzter sieht in den Kämpfen keinen Sinn.",
+    "q": [
+     8,
+     6
+    ]
+   },
+   {
+    "wer": "Familien an der Grenze",
+    "text": "Umgezogene Familien wollen Geld und neue Häuser für das, was sie verloren haben.",
+    "q": [
+     4
+    ]
+   }
+  ],
+  "eckdaten": {
+   "beginn": {
+    "text": "1991",
+    "hinweis": "Ungeklärte Grenze seit dem Ende der Sowjetunion",
+    "q": [
+     5,
+     7
+    ]
+   },
+   "rechte": [
+    {
+     "text": "Human Rights Watch wirft beiden Seiten mutmaßliche Kriegsverbrechen in den Kämpfen von 2022 vor.",
+     "q": [
+      6
+     ]
+    }
+   ],
+   "zivil": {
+    "text": "84",
+    "von": 84,
+    "bis": null,
+    "hinweis": "",
+    "q": [
+     "U"
+    ]
+   },
+   "soldaten": {
+    "text": "rund 270",
+    "von": 267,
+    "bis": null,
+    "hinweis": "",
+    "q": [
+     "U"
+    ]
+   },
+   "unklar": {
+    "text": "32",
+    "von": 32,
+    "bis": null,
+    "hinweis": "",
+    "q": [
+     "U"
+    ]
+   },
+   "gezaehlt": {
+    "ab": "Januar 1991",
+    "bis": "November 2026",
+    "gebiet": "Region Batken und Grenzkämpfe",
+    "gesamt": [
+     337,
+     393
+    ]
+   },
+   "anmerkung": "",
+   "quellen": {
+    "U": {
+     "hrsg": "UCDP, Universität Uppsala",
+     "titel": "Georeferenced Event Dataset 26.1 und Monatsdaten bis November 2026 (CC BY 4.0), eigene Auswertung",
+     "datum": "2026-11",
+     "url": "https://ucdp.uu.se/downloads/",
+     "kontext": "Forschungsprogramm in Schweden, das seit Jahrzehnten Kriegstote zählt."
+    }
+   },
+   "stand": "2026-12-23"
+  },
+  "zuletzt": [
+   {
+    "d": "2026-12-17",
+    "ort": [
+     "Batken",
+     1294.4,
+     211.7
+    ],
+    "q": [
+     {
+      "h": "24.kg",
+      "d": "2026-12-17",
+      "k": "Kirgisische Nachrichtenagentur; stützt sich auf Innenministerium und Generalstaatsanwaltschaft",
+      "u": "https://24.kg/article/zaderzhannyj-v-rf-eks-pogranichnik-kr-vyshel-na-svobodu-i-poblagodaril-za-pomosh"
+     },
+     {
+      "h": "24.kg",
+      "d": "2026-12-13",
+      "k": "Beruht auf Angaben der Familie an den Sender Asattyk; die tadschikische Seite kommt nicht zu Wort",
+      "u": "https://24.kg/article/v-rossii-po-zaprosu-tadzhikistana-zaderzhali-byvshego-pogranichnika-kyrgyzstana"
+     }
+    ],
+    "st": 6,
+    "satz": "Ein früherer kirgisischer Grenzsoldat kommt in Russland frei. Festgenommen wurde er auf Antrag Tadschikistans.",
+    "mehr": "Laut Verwandten geht der Vorwurf auf Dokumente zurück, die bei den Kämpfen 2021 liegen blieben. Kirgisistans Justiz nennt die Freilassung ein Ergebnis der Zusammenarbeit mit Russland.",
+    "offen": "Ob weitere alte Verfahren laufen. Kirgisistan spricht von offenen Rechtsfragen."
+   }
+  ],
+  "alt": "Batken",
+  "vl": "Kirgisistan und Tadschikistan",
+  "vo": "Grenze bei Batken"
+ },
+ "karte": {
+  "id": "kirgisistan-batken",
+  "name": {
+   "$": "/text/name"
+  },
+  "land": {
+   "$": "/text/land"
+  },
+  "region": {
+   "$": "/text/region"
+  },
+  "art": {
+   "$": "/text/art"
+  },
+  "art2": null,
+  "kurz": {
+   "$": "/text/kurz"
+  },
+  "stand_datum": {
+   "$": "/text/stand_datum"
+  },
+  "beginn_jahr": {
+   "$": "/text/beginn_jahr"
+  },
+  "x": 1294.5,
+  "y": 212.1,
+  "bekannt": false,
+  "krise": "politik",
+  "unter": "Streit um Land und Macht",
+  "karte": {
+   "wer": "Kirgisistan VS Tadschikistan",
+   "seit": {
+    "$": "/text/eckdaten/beginn/text"
+   },
+   "warum": "Als beide 1991 unabhängig wurden, war die Grenze an vielen Stellen offen. Nachbarn stritten um Land, Wasser und Wege, 2021 und 2022 kämpften die Armeen. Seit 2025 gilt ein Grenzvertrag.",
+   "tote": "Belegt: 84 Zivilisten, rund 270 Kämpfer.",
+   "folgen": "Rund 137.000 Menschen flohen 2022 vor den Kämpfen."
+  },
+  "folgen": [],
+  "neu": "2026-12-17",
+  "sb": 25,
+  "nz": {
+   "d": "2026-12-17",
+   "k": "Früherer Grenzsoldat kommt frei",
+   "o": "Kirgisistan, Batken"
+  },
+  "alt": {
+   "$": "/text/alt"
+  },
+  "vl": {
+   "$": "/text/vl"
+  },
+  "vo": {
+   "$": "/text/vo"
+  }
+ },
+ "teilen": {
+  "id": "kirgisistan-batken",
+  "name": {
+   "$": "/text/name"
+  },
+  "land": {
+   "$": "/text/land"
+  },
+  "stand": {
+   "$": "/text/stand_datum"
+  },
+  "x": 1294.5,
+  "y": 212.1,
+  "seit": {
+   "$": "/text/eckdaten/beginn/text"
+  },
+  "wer": {
+   "$": "/karte/karte/wer"
+  },
+  "warum": {
+   "$": "/karte/karte/warum"
+  },
+  "worum": {
+   "$": "/text/verlauf/worum"
+  },
+  "q": [
+   "Vereinte Nationen in Kirgisistan",
+   "Asel Murzakulova",
+   "Human Rights Watch",
+   "The Times of Central Asia"
+  ],
+  "st": [
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/0/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/0/satz"
+    },
+    "q": [
+     "Vereinte Nationen in Kirgisistan",
+     "Asel Murzakulova"
+    ],
+    "f": null,
+    "p": []
+   },
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/1/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/1/satz"
+    },
+    "q": [
+     "UCDP"
+    ],
+    "f": null,
+    "p": [
+     [
+      1292.2,
+      213.5
+     ],
+     [
+      1292.2,
+      214.2
+     ],
+     [
+      1292.2,
+      214.9
+     ],
+     [
+      1292.9,
+      214.9
+     ],
+     [
+      1293.6,
+      212.8
+     ],
+     [
+      1295.7,
+      212.8
+     ]
+    ]
+   },
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/2/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/2/satz"
+    },
+    "q": [
+     "Human Rights Watch",
+     "Asel Murzakulova"
+    ],
+    "f": null,
+    "p": [
+     [
+      1288,
+      214.9
+     ],
+     [
+      1288.7,
+      211.4
+     ],
+     [
+      1292.9,
+      211.4
+     ],
+     [
+      1292.9,
+      212.1
+     ],
+     [
+      1292.9,
+      212.8
+     ],
+     [
+      1293.6,
+      212.1
+     ]
+    ]
+   },
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/3/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/3/satz"
+    },
+    "q": [
+     "Human Rights Watch",
+     "Asel Murzakulova",
+     "24.kg"
+    ],
+    "f": null,
+    "p": [
+     [
+      1285.9,
+      212.1
+     ],
+     [
+      1288.7,
+      210
+     ],
+     [
+      1288.7,
+      211.4
+     ],
+     [
+      1288.7,
+      212.8
+     ],
+     [
+      1289.4,
+      210.7
+     ],
+     [
+      1289.4,
+      219.8
+     ],
+     [
+      1290.1,
+      212.1
+     ],
+     [
+      1291.5,
+      211.4
+     ],
+     [
+      1292.9,
+      211.4
+     ],
+     [
+      1292.9,
+      212.1
+     ],
+     [
+      1292.9,
+      212.8
+     ],
+     [
+      1293.6,
+      211.4
+     ],
+     [
+      1293.6,
+      212.1
+     ],
+     [
+      1293.6,
+      212.8
+     ],
+     [
+      1294.3,
+      210.7
+     ],
+     [
+      1294.3,
+      211.4
+     ],
+     [
+      1294.3,
+      212.1
+     ],
+     [
+      1295.7,
+      212.8
+     ]
+    ]
+   },
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/4/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/4/satz"
+    },
+    "q": [
+     "The Times of Central Asia",
+     "Asel Murzakulova"
+    ],
+    "f": null,
+    "p": []
+   },
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/5/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/5/satz"
+    },
+    "q": [
+     "The Times of Central Asia"
+    ],
+    "f": null,
+    "p": []
+   },
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/6/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/6/satz"
+    },
+    "q": [
+     "24.kg"
+    ],
+    "f": null,
+    "p": []
+   }
+  ],
+  "tote": [
+   {
+    "k": "Zivilisten",
+    "t": {
+     "$": "/text/eckdaten/zivil/text"
+    },
+    "h": ""
+   },
+   {
+    "k": "Soldaten und Kämpfer",
+    "t": {
+     "$": "/text/eckdaten/soldaten/text"
+    },
+    "h": ""
+   },
+   {
+    "k": "Nicht zuzuordnen",
+    "t": {
+     "$": "/text/eckdaten/unklar/text"
+    },
+    "h": ""
+   }
+  ],
+  "totq": [
+   "UCDP"
+  ],
+  "zeitraum": "Januar 1991 bis November 2026, Region Batken und Grenzkämpfe",
+  "anm": "",
+  "totst": {
+   "$": "/text/eckdaten/stand"
+  },
+  "narr": [
+   {
+    "n": "Kirgisistan",
+    "t": {
+     "$": "/text/narrative/0/konflikt/text"
+    },
+    "q": [
+     "The Times of Central Asia"
+    ]
+   }
+  ],
+  "n": [
+   [
+    "Osch",
+    1303.3,
+    208.6
+   ],
+   [
+    "Ak-Sai",
+    1293.3,
+    212.6
+   ],
+   [
+    "Isfana",
+    1288.5,
+    213.1
+   ],
+   [
+    "Woruch",
+    1293.6,
+    213
+   ]
+  ],
+  "alt": {
+   "$": "/text/alt"
+  },
+  "vl": {
+   "$": "/text/vl"
+  },
+  "vo": {
+   "$": "/text/vo"
+  }
+ },
+ "suche": {
+  "g": [
+   "Kirgisistan",
+   "Tadschikistan"
+  ],
+  "w": "Aber Abgeordneter Abschied Amtsinhaber Antrag Batken Behinderung Bein Beobachten Beschwerden Brandstiftung Bündnisse Dadobekow Dostuk Dschaparow Dutzend Ersatzland Fabrik Fachbeitrag Fachbeiträge Ferganatal Feuer Gefechte Gemessen Gesuchte Grenzdörfern Grenzer Grenzers Grenzkämpfe Grenzmärkte Grenzorten Grenzsoldat Grenzsoldaten Grenztruppen Grenzvertrag Grenzzaun Grenzzeichen Hauptsache Hektar Ismatilla Kalatscha Kanäle Kilometern Kirgisische Kirgisistan Krankenstation Krankenwagen Landtausch Linie Mamytow Moskau Märkten Nachbardörfer Nachbarschaft Owtschi PATRIP Panzern Plünderung Rotes Sadyr Schany-Dostuk Scharmanow Sinn Soidbek Sowjetunion Stiftung Straftaten Strafverfahren Streits Tadschikische Tadschikistan Tadschikistans Tokon Umgesiedelt Umgesiedelte Umgesiedelten Umgezogene Verletzter Vizechef Vizeregierungschef Vorhaben Wasserleitungen Zaun Zentralasien"
+ }
+}

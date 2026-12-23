@@ -1,0 +1,508 @@
+{
+ "id": "nepal-trishuli",
+ "text": {
+  "id": "nepal-trishuli",
+  "name": "Nepal, Trishuli-Tal nach der Flut",
+  "land": "Nepal",
+  "region": "Zentral- und Südasien",
+  "lat": 28.2,
+  "lon": 85.3,
+  "alltag_land": "Nepal",
+  "art": "natur",
+  "art2": "zuflucht",
+  "kurz": "Im August 2026 riss eine Flut aus Eis, Fels und Schlamm Dörfer in Nepal mit. Tausende Menschen starben. Nun ist Winter, und in vielen Notlagern fehlen warme Zelte.",
+  "beginn_jahr": 2026,
+  "dauer_worte": "Seit vier Monaten",
+  "reichweite": "grenzen",
+  "eckdaten": {
+   "beginn": {
+    "text": "2026",
+    "hinweis": "Flut aus Eis, Fels und Schlamm",
+    "q": [
+     2
+    ]
+   },
+   "zivil": {
+    "text": "1.451 Leichen geborgen, 3.915 Vermisste für tot erklärt",
+    "von": null,
+    "bis": null,
+    "hinweis": "Beide Zahlen können sich überschneiden, weil viele Tote noch nicht zugeordnet sind. 623 der Opfer kamen aus 19 anderen Ländern. Tote in China sind nicht enthalten.",
+    "q": [
+     1
+    ]
+   },
+   "rechte": [
+    {
+     "text": "In 67 Prozent der Lager gab es laut der UN-Organisation für Migration keine sichere Heizung zum Schlafen.",
+     "q": [
+      3,
+      1
+     ]
+    },
+    {
+     "text": "Die Regierung will jeder Familie 800.000 Rupien für den Wiederaufbau geben, rund 5.400 Dollar. Laut ThePrint gilt der Betrag für Rasuwa, in Nuwakot sind es 700.000.",
+     "q": [
+      1,
+      4
+     ]
+    }
+   ],
+   "anmerkung": "",
+   "quellen": {},
+   "not": 1,
+   "stand": "2026-12-23"
+  },
+  "verlauf": {
+   "wo": "Das Tal des Trishuli liegt in Nepal, nördlich der Hauptstadt Kathmandu an der Grenze zu Tibet.",
+   "worum": "Eine Flut hat Dörfer, Straßen und Brücken zerstört. Viele Familien warten auf ein neues Zuhause.",
+   "menschen": "Überlebende leben in Zelten, während der Winter beginnt. Viele wissen nicht, wo ihre Toten sind.",
+   "bleibt": "Das versprochene Geld für neue Häuser war noch nicht da. Viele Tote sind noch ohne Namen.",
+   "gruppen": [
+    {
+     "k": "regierung",
+     "typ": "regierung",
+     "name": "Regierung von Nepal",
+     "wer": "Sie verteilt Hilfsgeld und plant den Wiederaufbau.",
+     "will": "Sie will jeder Familie Geld für ein neues Haus geben.",
+     "q": [
+      1
+     ],
+     "helfer": [],
+     "sagt": null,
+     "anders": null,
+     "recht": null
+    },
+    {
+     "k": "menschen",
+     "typ": "menschen",
+     "name": "Überlebende im Tal",
+     "wer": "Rund 33.000 Menschen sind betroffen.",
+     "will": null,
+     "q": [
+      1
+     ],
+     "helfer": [
+      {
+       "wer": "Deutschland",
+       "womit": "Das Auswärtige Amt gibt Geld für die Hilfe der UN-Organisation für Migration. Sie verteilte Zelte, Decken und Solarlampen.",
+       "grund": null,
+       "eigen": null,
+       "q": [
+        3
+       ],
+       "ab": 2026,
+       "kurz": "Deutschland"
+      }
+     ],
+     "sagt": {
+      "text": "Eine Stimme aus einem Lager sagt: Wir brauchen feste Häuser, keine Notunterkünfte.",
+      "q": [
+       1
+      ]
+     },
+     "anders": null,
+     "recht": null
+    }
+   ],
+   "stationen": [
+    {
+     "jahr": "August 2026",
+     "satz": "Eis und Fels stürzen im Hochgebirge ab. Eine Flut aus Schlamm und Geröll zieht durch die Täler.",
+     "warum": "Die genaue Ursache wurde noch untersucht.",
+     "q": [
+      2,
+      1
+     ],
+     "lage": [],
+     "nr": "0",
+     "beginn": {
+      "$": "/text/eckdaten/beginn/hinweis"
+     },
+     "text": "Am 26. August 2026 lösen sich im Hochgebirge an der Grenze zu Tibet wahrscheinlich Eis und Fels. Eine Welle aus Wasser, Schlamm und Geröll zieht durch die Täler. Sie zerstört Dörfer, Brücken und Kraftwerke [2]."
+    },
+    {
+     "jahr": "September 2026",
+     "satz": "Retter suchen in Dörfern und Tunneln von Wasserkraftwerken nach Vermissten.",
+     "warum": null,
+     "q": [
+      2
+     ],
+     "lage": [
+      [
+       "regierung",
+       "hilfe",
+       "menschen"
+      ]
+     ],
+     "nr": "1",
+     "text": "Retter suchen in Dörfern und in den Tunneln der Kraftwerke. Mehr als 900 Beschäftigte sind zeitweise nicht erreichbar. Auch viele Pilger aus Indien werden vermisst [2]."
+    },
+    {
+     "jahr": "Dezember 2026",
+     "satz": "Die ersten Toten werden mit Erbgutproben erkannt. In den Lagern fehlt es an Heizung.",
+     "warum": null,
+     "q": [
+      1
+     ],
+     "lage": [
+      [
+       "regierung",
+       "hilfe",
+       "menschen"
+      ]
+     ],
+     "nr": "2",
+     "text": "Im Dezember sind 1.451 Leichen geborgen, viele noch ohne Namen. 3.915 Vermisste werden für tot erklärt [1]. In den Lagern beginnt der Winter, in vielen fehlen warme Zelte [3]."
+    }
+   ]
+  },
+  "entstehung": "Am 26. August 2026 löste sich im Hochgebirge an der Grenze zu Tibet wahrscheinlich eine Masse aus Eis und Fels. Eine Welle aus Wasser, Eis, Schlamm und Geröll zog durch die Täler von Rasuwa, Bhote Koshi und Trishuli in Nepal und durch ein Tal auf tibetischer Seite. Sie zerstörte Dörfer, Straßen, Brücken und mehrere Wasserkraftwerke. Mehr als 900 Beschäftigte der Kraftwerke waren zeitweise nicht erreichbar. Unter den Vermissten waren auch viele Pilger aus Indien [2].",
+  "stand": "Anfang Dezember 2026 waren 1.451 Leichen geborgen, 3.915 Vermisste wurden für tot erklärt, damit Familien Entschädigung beantragen können. Die ersten 13 Toten wurden nach einem Abgleich des Erbguts übergeben [1]. Rund 33.000 Menschen sind betroffen, mehr als 2.700 lebten Ende November noch in Lagern. In 48 Prozent der untersuchten Lager hatte kein Haushalt ein Zelt für den Winter [3]. Rund 3.100 Haushalte haben Anspruch auf Geld für Miete, 15.000 Rupien im Monat für Familien bis vier Personen. Eine Bewohnerin sagt, es sei noch nicht angekommen [4].",
+  "ausblick": "Die Regierung schätzt die Kosten für den Wiederaufbau auf 4,77 Milliarden Dollar. Hunderte Leichen sind noch nicht zugeordnet [1]. Der Leiter der Katastrophenbehörde sagt, sicheres Land für neue Siedlungen sei schwer zu finden. Der Wiederaufbau könne bis zu drei Jahre dauern [4]. Diskutiert wird auch, wie viel Wasserkraft die engen Täler vertragen [2].",
+  "umstritten": "Die Zahl der Toten ist nicht endgültig, weil sich geborgene und für tot erklärte Menschen überschneiden können [1]. Bei den Häusern nennt Al Jazeera rund 7.500 beschädigte oder zerstörte [1], die UN-Organisation für Migration fast 3.000 weggespülte und mehr als 460 beschädigte [3]. Al Jazeera schreibt, kein Zelt sei wintertauglich, die Organisation selbst nennt nur knapp die Hälfte der Lager ohne solche Zelte. Welchen Anteil die Erderwärmung hat, lässt sich nicht beziffern. Die Forschungsgruppe World Weather Attribution sieht sie als Faktor, der einen schon gefährdeten Hang weiter schwächte. Welche Rolle das Erdbeben von 2015 spielte, ist noch offen [5]. Aus China kamen bis Anfang September nur Angaben der Behörden [2].",
+  "blickwinkel": [
+   {
+    "wer": "Suresh Babu Dangol, Hausbesitzer in Betrawati",
+    "sicht": "Von seinem Haus am Fluss sind nur noch drei Stockwerke zu sehen. Er hat 45.000 Rupien bekommen und sagt, die Menschen seien wütend auf die Regierung.",
+    "q": [
+     1
+    ]
+   },
+   {
+    "wer": "Dawa Mingma Tamang, im Lager Bada Cautara",
+    "sicht": "Nötig seien dauerhafte Häuser, nicht vorläufige Unterkünfte. Dafür müsse die Regierung sorgen.",
+    "q": [
+     1
+    ]
+   },
+   {
+    "wer": "Laxin Tamang, verlor Mutter, Onkel, Bruder und Schwägerin",
+    "sicht": "Die Hilfe der Regierung sei spät gekommen. Man sei froh, dass sie nun da ist.",
+    "q": [
+     1
+    ]
+   }
+  ],
+  "groesse": [
+   {
+    "worte": "So viele Menschen sind betroffen, wie in einer kleineren Stadt leben.",
+    "beleg": {
+     "zahl": "rund 33.000 Betroffene",
+     "bezug": "Zentralnepal, seit August 2026",
+     "stand": "2026-12-07",
+     "q": [
+      1
+     ]
+    }
+   },
+   {
+    "worte": "In den meisten Lagern lässt sich nachts nicht sicher heizen.",
+    "beleg": {
+     "zahl": "67 Prozent der Lager",
+     "bezug": "ohne sichere Heizung in den Schlafbereichen",
+     "stand": "2026-12-07",
+     "q": [
+      1
+     ]
+    }
+   }
+  ],
+  "klima": {
+   "stand": "beigetragen",
+   "text": "Die Erwärmung hat den Hang laut einer Studie wahrscheinlich geschwächt. Im Juli und August war es dort durch sie etwa 1,5 Grad wärmer. Ob der Absturz ohne Klimawandel ausgeblieben wäre, wurde nicht untersucht.",
+   "q": [
+    5
+   ]
+  },
+  "deutschland": {
+   "text": "Das Auswärtige Amt gehört zu den Geldgebern der Hilfe, die die UN-Organisation für Migration in Nepal leistet. Sie verteilte unter anderem Zelte, Decken und Solarlampen [3]."
+  },
+  "warum": {
+   "text": "In den ersten Tagen wurde weltweit über die Flut berichtet, auch weil Menschen aus 19 anderen Ländern unter den Opfern sind [1]. Danach geht es um Zelte, Heizung und ausstehendes Geld. In unseren Quellen häufen sich Berichte erst wieder nach hundert Tagen [3]. Die betroffenen Täler liegen im Hochgebirge, Straßen und Brücken wurden zerstört [2]. Aus Tibet kamen nur Angaben chinesischer Behörden [2].",
+   "gruende": [
+    "anlass",
+    "zugang"
+   ],
+   "art": "einschätzung"
+  },
+  "deutsch_lesen": [
+   {
+    "medium": "Südasien",
+    "titel": "Eine Woche nach der Flut: Tragödie an der Grenze zwischen Nepal und Tibet",
+    "datum": "2026-09-02",
+    "url": "https://suedasien.org/eine-woche-nach-der-flut-tragoedie-an-der-grenze-zwischen-nepal-und-tibet/"
+   }
+  ],
+  "stand_datum": "2026-12-23",
+  "quellen": [
+   {
+    "n": 1,
+    "titel": "Nepal flood survivors wait for aid as winter sets in",
+    "hrsg": "Al Jazeera mit AFP, AP und Reuters",
+    "datum": "2026-12-07",
+    "url": "https://www.aljazeera.com/news/2026/12/7/nepal-flood-survivors-wait-for-aid-as-winter-sets-in",
+    "typ": "medien",
+    "kontext": "Bericht hundert Tage nach der Flut, mit Gesprächen vor Ort."
+   },
+   {
+    "n": 2,
+    "titel": "Eine Woche nach der Flut: Tragödie an der Grenze zwischen Nepal und Tibet",
+    "hrsg": "Südasien",
+    "datum": "2026-09-02",
+    "url": "https://suedasien.org/eine-woche-nach-der-flut-tragoedie-an-der-grenze-zwischen-nepal-und-tibet/",
+    "typ": "medien",
+    "kontext": "Deutschsprachiges Fachmagazin zur Region."
+   },
+   {
+    "n": 3,
+    "titel": "100 Days After Nepal Floods, Thousands Face Winter Displacement",
+    "hrsg": "UN-Organisation für Migration über Mirage News",
+    "datum": "2026-12-05",
+    "url": "https://www.miragenews.com/100-days-after-nepal-floods-thousands-face-1788841/",
+    "typ": "un",
+    "kontext": "Erhebung in 38 Lagern vom 17. bis 21. November."
+   },
+   {
+    "n": 4,
+    "titel": "A river ran through their lives. Nepal’s flood survivors are still waiting for help to put the pieces back",
+    "hrsg": "ThePrint",
+    "datum": "2026-12-21",
+    "url": "https://theprint.in/ground-reports/a-river-ran-through-their-lives-nepals-flood-survivors-are-still-waiting-for-help-to-put-the-pieces-back/3131710/",
+    "typ": "medien",
+    "kontext": "Indische Zeitung, Reportage aus Nuwakot und Rasuwa."
+   },
+   {
+    "n": 5,
+    "titel": "Rapid warming in the Himalaya exacerbates geohazard cascades beyond adaptation limits",
+    "hrsg": "World Weather Attribution",
+    "datum": "2026-09-17",
+    "url": "https://www.worldweatherattribution.org/rapid-warming-in-the-himalaya-exacerbates-geohazard-cascades-beyond-adaptation-limits/",
+    "typ": "forschung",
+    "kontext": "Forschungsgruppe, die den Einfluss der Erwärmung auf einzelne Ereignisse untersucht."
+   }
+  ],
+  "narrative": [],
+  "befunde": [],
+  "stimmen": [],
+  "echo": [],
+  "zuletzt": [
+   {
+    "d": "2026-12-07",
+    "ort": [
+     "Trishuli-Tal",
+     1388.9,
+     293.5
+    ],
+    "q": [
+     {
+      "h": "Al Jazeera mit AFP, AP und Reuters",
+      "d": "2026-12-07",
+      "k": "Bericht hundert Tage nach der Flut, mit Gesprächen vor Ort.",
+      "u": "https://www.aljazeera.com/news/2026/12/7/nepal-flood-survivors-wait-for-aid-as-winter-sets-in"
+     },
+     {
+      "h": "UN-Organisation für Migration über Mirage News",
+      "d": "2026-12-05",
+      "k": "Erhebung in 38 Lagern vom 17. bis 21. November.",
+      "u": "https://www.miragenews.com/100-days-after-nepal-floods-thousands-face-1788841/"
+     },
+     {
+      "h": "ThePrint",
+      "d": "2026-12-21",
+      "k": "Indische Zeitung, Reportage aus Nuwakot und Rasuwa.",
+      "u": "https://theprint.in/ground-reports/a-river-ran-through-their-lives-nepals-flood-survivors-are-still-waiting-for-help-to-put-the-pieces-back/3131710/"
+     }
+    ],
+    "st": 2,
+    "satz": "Die ersten 13 Toten der Flut werden nach einem Abgleich des Erbguts an ihre Familien übergeben.",
+    "mehr": "1.451 Leichen sind geborgen. 3.915 Vermisste wurden für tot erklärt, damit Familien Entschädigung beantragen können. Rund 2.700 Menschen lebten Ende November noch in Lagern.",
+    "offen": "Hunderte Leichen haben noch keinen Namen. Das zugesagte Geld für Miete war laut einer Bewohnerin noch nicht da."
+   }
+  ],
+  "alt": "Trishuli-Tal nach der Flut",
+  "vl": "Nepal",
+  "vo": "Trishuli-Tal nach der Flut"
+ },
+ "karte": {
+  "id": "nepal-trishuli",
+  "x": 1389.2,
+  "y": 291.7,
+  "name": {
+   "$": "/text/name"
+  },
+  "land": {
+   "$": "/text/land"
+  },
+  "region": {
+   "$": "/text/region"
+  },
+  "art": {
+   "$": "/text/art"
+  },
+  "art2": {
+   "$": "/text/art2"
+  },
+  "kurz": {
+   "$": "/text/kurz"
+  },
+  "stand_datum": {
+   "$": "/text/stand_datum"
+  },
+  "beginn_jahr": {
+   "$": "/text/beginn_jahr"
+  },
+  "bekannt": false,
+  "krise": "natur",
+  "unter": "Flut und Erdrutsch",
+  "karte": {
+   "wer": "Kein Kampf zweier Seiten;;Betroffen: Familien im Trishuli-Tal",
+   "seit": {
+    "$": "/text/eckdaten/beginn/text"
+   },
+   "warum": "Am 26. August 2026 lösten sich im Hochgebirge wahrscheinlich Eis und Fels. Eine Flut aus Schlamm und Geröll zerstörte Dörfer, Straßen und Kraftwerke.",
+   "tote": "1.451 Leichen geborgen, 3.915 Vermisste für tot erklärt. Beide Zahlen können sich überschneiden.",
+   "folgen": "Rund 33.000 Menschen sind betroffen, in vielen Lagern fehlen warme Zelte."
+  },
+  "folgen": [
+   "flucht"
+  ],
+  "neu": "2026-12-21",
+  "nz": {
+   "d": "2026-12-07",
+   "k": "Erste Tote der Flut erkannt",
+   "o": "Nepal, Trishuli-Tal"
+  },
+  "alt": {
+   "$": "/text/alt"
+  },
+  "vl": {
+   "$": "/text/vl"
+  },
+  "vo": {
+   "$": "/text/vo"
+  }
+ },
+ "teilen": {
+  "id": "nepal-trishuli",
+  "name": {
+   "$": "/text/name"
+  },
+  "land": {
+   "$": "/text/land"
+  },
+  "stand": {
+   "$": "/text/stand_datum"
+  },
+  "x": 1389.2,
+  "y": 291.7,
+  "seit": {
+   "$": "/text/eckdaten/beginn/text"
+  },
+  "wer": {
+   "$": "/karte/karte/wer"
+  },
+  "warum": {
+   "$": "/karte/karte/warum"
+  },
+  "worum": {
+   "$": "/text/verlauf/worum"
+  },
+  "q": [
+   "Südasien"
+  ],
+  "st": [
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/0/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/0/satz"
+    },
+    "q": [
+     "Südasien",
+     "Al Jazeera mit AFP"
+    ],
+    "f": null,
+    "p": []
+   },
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/1/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/1/satz"
+    },
+    "q": [
+     "Südasien"
+    ],
+    "f": null,
+    "p": []
+   },
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/2/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/2/satz"
+    },
+    "q": [
+     "Al Jazeera mit AFP"
+    ],
+    "f": null,
+    "p": []
+   }
+  ],
+  "tote": [
+   {
+    "k": "Zivilisten",
+    "t": {
+     "$": "/text/eckdaten/zivil/text"
+    },
+    "h": {
+     "$": "/text/eckdaten/zivil/hinweis"
+    }
+   }
+  ],
+  "totq": [
+   "Al Jazeera mit AFP"
+  ],
+  "zeitraum": "",
+  "anm": "",
+  "totst": {
+   "$": "/text/eckdaten/stand"
+  },
+  "narr": [],
+  "n": [
+   [
+    "Rasuwagadhi",
+    1389.4,
+    291.2
+   ],
+   [
+    "Syabrubesi",
+    1389.4,
+    292
+   ],
+   [
+    "Nuwakot",
+    1388.9,
+    293.7
+   ]
+  ],
+  "alt": {
+   "$": "/text/alt"
+  },
+  "vl": {
+   "$": "/text/vl"
+  },
+  "vo": {
+   "$": "/text/vo"
+  }
+ },
+ "suche": {
+  "g": [
+   "Regierung von Nepal"
+  ],
+  "w": "Abgleich Absturz Anspruch Attribution Babu Bada Beschäftigte Betrag Betrawati Bhote Bruder Brücken Cautara Dangol Dawa Decken Diskutiert Erbgutproben Erbguts Erderwärmung Faktor Fels Flut Geldgebern Geröll Grad Hang Hausbesitzer Heizung Hochgebirge Jazeera Katastrophenbehörde Kathmandu Klimawandel Koshi Kraftwerke Laxin Leichen Masse Miete Mingma Nepal Notlagern Nuwakot Nötig Onkel Opfern Pilger Rasuwa Retter Rupien Schlafbereichen Schlafen Schlamm Schwägerin Solarlampen Stimme Stockwerke Suresh Tamang ThePrint Tibet Trishuli Trishuli-Tal Tunneln Täler Unterkünfte Wasserkraft Wasserkraftwerke Wasserkraftwerken Weather Welchen World Zelt Zelte Zentralnepal"
+ }
+}

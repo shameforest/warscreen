@@ -1,0 +1,1396 @@
+{
+ "id": "myanmar-kachin",
+ "text": {
+  "id": "myanmar-kachin",
+  "name": "Myanmar, Kachin",
+  "land": "Myanmar",
+  "region": "Südostasien und Pazifik",
+  "lat": 25.6,
+  "lon": 97.3,
+  "alltag_land": "Myanmar",
+  "art": "krieg",
+  "art2": null,
+  "kurz": "In Kachin kämpft die Unabhängigkeitsarmee KIA seit 2011 wieder gegen das Militär. Es geht um Selbstbestimmung und um Rohstoffe, die nach China gehen.",
+  "beginn_jahr": 2011,
+  "dauer_worte": "So lange, dass Kinder aus dem ersten Kriegsjahr heute bald mit der Schule fertig wären",
+  "reichweite": "region",
+  "verlauf": {
+   "wo": "Myanmar liegt in Südostasien. Kachin ist der nördlichste Landesteil, an der Grenze zu China.",
+   "worum": "Rebellen und Armee kämpfen um Selbstbestimmung und um wertvolle Steine und Metalle.",
+   "menschen": "Geflohene Familien leben in Bambushütten am Fluss. Ihnen fehlen Essen und warme Kleidung.",
+   "bleibt": "Beide Seiten finden nicht einmal einen Ort für Gespräche. Auch um die Bodenschätze wird gekämpft.",
+   "gruppen": [
+    {
+     "k": "armee",
+     "typ": "regierung",
+     "name": "Armee von Myanmar",
+     "wer": "Soldaten und die Regierung, die sie führen.",
+     "will": "Sie will in der Stadt Naypyidaw verhandeln.",
+     "q": [
+      4
+     ],
+     "helfer": [
+      {
+       "wer": "China",
+       "womit": "Laut einem Fachmann liefert es gute Waffen. Die Rebellen drängte es, nicht weiter anzugreifen.",
+       "grund": "China sagt: Es steht fest zu Myanmars Unabhängigkeit und Sicherheit.",
+       "eigen": "Fachleute nennen seltene Metalle, Handelswege und Ruhe an der Grenze.",
+       "q": [
+        3,
+        12,
+        14
+       ],
+       "kurz": "China",
+       "ab": 2024
+      },
+      {
+       "wer": "Russland",
+       "womit": "Es liefert Waffen, Öl und Treibstoff für Flugzeuge. Die Machtübernahme von 2021 erkannte es sofort an.",
+       "grund": null,
+       "eigen": "Fachleute sagen: Es gewinnt einen treuen Partner und einen Käufer für Öl und Waffen.",
+       "q": [
+        13
+       ],
+       "kurz": "Russland",
+       "ab": 2021
+      }
+     ],
+     "anders": {
+      "text": "China will vor allem, dass Rohstoffe weiter fließen. Dafür einigte es sich Ende 2024 auch mit den Rebellen und öffnete die Grenze wieder.",
+      "q": [
+       14
+      ]
+     }
+    },
+    {
+     "k": "rebellen",
+     "typ": "bewaffnete",
+     "name": "Rebellen aus Kachin",
+     "wer": "Ihre Organisation heißt KIO, ihre Armee KIA. Die meisten Kachin sind Christen.",
+     "will": "Sie wollen mehr selbst bestimmen und schlagen Gespräche in China vor.",
+     "q": [
+      5,
+      4
+     ],
+     "helfer": [
+      {
+       "wer": "Verbündete Gruppen gegen die Armee",
+       "womit": "Gruppen aus anderen Landesteilen kämpfen gemeinsam mit ihnen um die Stadt Bhamo.",
+       "grund": null,
+       "eigen": null,
+       "q": [
+        3
+       ],
+       "kurz": "Verbündete Gruppen",
+       "ab": 2024
+      },
+      {
+       "wer": "Käufer in China",
+       "womit": "Der Verkauf seltener Metalle nach China bringt ihnen Geld. China half ihnen nach Angaben eines Fachmanns nicht mit Waffen.",
+       "grund": null,
+       "eigen": "Fachleute sagen: Diese Metalle sind für China strategisch wichtig.",
+       "q": [
+        3,
+        7,
+        14
+       ],
+       "kurz": null
+      }
+     ],
+     "anders": {
+      "text": "Die Rebellen wollen Mitsprache im ganzen Land. China will Ruhe und Rohstoffe. Als sie angriffen, schloss es die Grenze.",
+      "q": [
+       3,
+       14
+      ]
+     }
+    },
+    {
+     "k": "familien",
+     "typ": "menschen",
+     "name": "Familien auf der Flucht",
+     "wer": "Menschen aus einer Gegend, in der der Schmuckstein Jade abgebaut wird.",
+     "will": "Sie sagen, am meisten fehle Essen.",
+     "q": [
+      1
+     ],
+     "helfer": [
+      {
+       "wer": "Nachbarn und Kirchen",
+       "womit": "Sie geben kleine Mengen Reis. Größere Spenden blieben 2026 fast ganz aus.",
+       "grund": null,
+       "eigen": null,
+       "q": [
+        1
+       ],
+       "kurz": null
+      }
+     ],
+     "anders": null
+    },
+    {
+     "k": "nachbarn",
+     "typ": "helfer",
+     "name": "Nachbarn und Kirchen",
+     "wer": "Menschen in der Nähe der Stadt Myitkyina. Sie teilen kleine Mengen Reis.",
+     "will": null,
+     "q": [
+      1
+     ],
+     "helfer": [],
+     "anders": null
+    }
+   ],
+   "stationen": [
+    {
+     "jahr": "1961",
+     "satz": "Kachin gründen eine eigene Organisation.",
+     "warum": "Sie fühlen sich wirtschaftlich und wegen ihrer Religion benachteiligt.",
+     "q": [
+      5
+     ],
+     "lage": [
+      [
+       "rebellen",
+       "streit",
+       "armee"
+      ]
+     ],
+     "nr": "0",
+     "text": "1961 gründen Kachin im Norden Myanmars eine eigene Organisation, die KIO. Die meisten sind Christen und sehen sich wirtschaftlich und religiös benachteiligt [5]."
+    },
+    {
+     "jahr": "1994",
+     "satz": "Rebellen und Armee schließen eine Waffenruhe. Gespräche über mehr Rechte kommen nicht voran.",
+     "warum": null,
+     "q": [
+      5
+     ],
+     "lage": [
+      [
+       "rebellen",
+       "gespräch",
+       "armee"
+      ]
+     ],
+     "nr": "1",
+     "text": "1994 schließt die KIO eine Waffenruhe mit dem Militär. Gespräche über mehr Selbstbestimmung kommen aber nicht voran, und Jademinen gehen an die Regierung und ihr nahe Firmen [5]."
+    },
+    {
+     "jahr": "2011",
+     "satz": "Die Waffenruhe zerbricht. Seitdem wird wieder gekämpft.",
+     "warum": "Die Armee verlangt, dass sich die Rebellen ihr unterstellen.",
+     "q": [
+      5
+     ],
+     "lage": [
+      [
+       "rebellen",
+       "kampf",
+       "armee"
+      ]
+     ],
+     "nr": "2",
+     "beginn": {
+      "$": "/text/eckdaten/beginn/hinweis"
+     },
+     "text": "Das Militär verlangt, dass sich die Kämpfer ihm unterstellen. Im Juni 2011 zerbricht die Waffenruhe nach 17 Jahren [5]."
+    },
+    {
+     "jahr": "2012",
+     "satz": "In keinem Jahr seit 2011 sind hier mehr Tote durch Gewalt belegt: rund 640.",
+     "warum": null,
+     "q": [
+      "U"
+     ],
+     "lage": [],
+     "nr": "nu",
+     "text": "Schon das folgende Jahr, 2012, ist das mit den meisten belegten Toten seit 2011: rund 640."
+    },
+    {
+     "jahr": "2021",
+     "satz": "Das Militär übernimmt durch einen Putsch die Macht. Der Krieg weitet sich aus.",
+     "warum": null,
+     "q": [
+      7
+     ],
+     "lage": [
+      [
+       "armee",
+       "kampf",
+       "rebellen"
+      ]
+     ],
+     "nr": "n0",
+     "text": "2021 übernimmt das Militär durch einen Putsch die Macht im ganzen Land. Der Krieg weitet sich aus [7]."
+    },
+    {
+     "jahr": "2024",
+     "satz": "Die Rebellen nehmen Orte ein, an denen seltene Metalle abgebaut werden.",
+     "warum": "Seit Generäle 2021 die Macht übernommen haben, weitet sich der Krieg aus.",
+     "q": [
+      7
+     ],
+     "lage": [
+      [
+       "rebellen",
+       "kampf",
+       "armee"
+      ]
+     ],
+     "nr": "3",
+     "text": "Ende 2024 nehmen die Kachin-Kämpfer einer Miliz, die mit dem Militär verbündet ist, Bergbauorte ab. Dort werden Seltene Erden abgebaut [7]."
+    },
+    {
+     "jahr": "2026",
+     "satz": "Um die Stadt Bhamo wird weiter gekämpft. Geflohenen Familien fehlt Essen.",
+     "warum": "Es kommen fast keine Spenden mehr an.",
+     "q": [
+      3,
+      1
+     ],
+     "lage": [
+      [
+       "rebellen",
+       "kampf",
+       "armee"
+      ],
+      [
+       "nachbarn",
+       "hilfe",
+       "familien"
+      ]
+     ],
+     "nr": "4",
+     "text": "Um die Stadt Bhamo wird weiter gekämpft. Geflohenen Familien fehlt Essen, denn es kommen fast keine Spenden mehr an [1][3]."
+    },
+    {
+     "jahr": "21. Dezember 2026",
+     "satz": "Rund 100 geflohenen Familien aus Hpakant fehlt es an Essen und warmer Kleidung.",
+     "warum": null,
+     "q": [
+      1
+     ],
+     "lage": [],
+     "nr": "n1",
+     "text": "Das zeigt sich im Dezember 2026: Rund 100 Familien aus dem Jadeort Hpakant fehlt es an Essen und warmer Kleidung [1]."
+    }
+   ]
+  },
+  "entstehung": "1961 entstand die Kachin Independence Organisation, kurz KIO. Die meisten Kachin sind Christen und sahen sich wirtschaftlich und religiös benachteiligt. 1994 schloss die KIO eine Waffenruhe mit dem Militär. Gespräche über mehr Selbstbestimmung kamen aber nicht voran. Stattdessen gingen Jademinen und Großaufträge an die Regierung und an Firmen, die ihr nahestanden. Ein geplanter Staudamm am Fluss Irrawaddy sollte Strom vor allem für China liefern. Das Militär verlangte zudem, dass sich die Kämpfer ihm unterstellen. Am 9. Juni 2011 zerbrach die Waffenruhe. [5] Nach dem Putsch von 2021 weitete sich der Krieg aus. Ende 2024 nahm die KIA, der bewaffnete Arm der KIO, einer mit dem Militär verbündeten Miliz die Bergbauorte Chipwi und Pangwa ab. Dort werden Seltene Erden abgebaut. [7]",
+  "stand": "Am 21. Dezember 2026 berichtete die Kachin News Group von rund 100 Familien aus der Jaderegion Hpakant. Sie leben in Bambushütten am Flussufer bei Myitkyina, der Hauptstadt von Kachin. Es fehlt an Essen und warmer Kleidung, denn Spenden sind 2026 fast ausgeblieben. [1] Um die Stadt Bhamo kämpfen beide Seiten seit dem 4. Dezember 2024. Die Schlacht geht nun ins dritte Jahr. [3] Nahe Laiza, dem Sitz der KIO, wehren sich Bewohner gegen eine neue Mine für Seltene Erden. Sie fürchten um ihr Trinkwasser. Örtliche Älteste sollen Gegnern mit Festnahme gedroht haben. [2] Gespräche scheitern bisher am Ort: Das Militär lädt nach Naypyidaw ein, die KIO schlägt China vor. [4]",
+  "stand_datum": "2026-12-21",
+  "ausblick": "Am 12. Februar 2027 plant die Regierung eine Friedenskonferenz. Die KIO hatte am 19. Dezember noch keine förmliche Einladung. [11] Verhandeln will sie nur, wenn auch die Gegenregierung NUG und verbündete Gruppen dabei sind. [4] Ein Beobachter aus Kachin hält es für möglich, dass um Bhamo auch 2027 gekämpft wird. Viel hängt an China, das seine Grenze öffnen und schließen kann. [3] Den 2011 gestoppten Staudamm Myitsone will das Militär weiterbauen. [7] Gute Zeichen wären ein vereinbarter Gesprächsort und wieder Hilfe für die Familien am Fluss.",
+  "umstritten": "Die Böll-Stiftung schreibt Myanmar fast zwei Drittel der schweren Seltenen Erden auf dem Weltmarkt zu. [10] Je nach Auswertung und Gebiet wuchs die Zahl der Minen um 149 oder 194 Prozent. [2][7] Beide Kriegsparteien melden Erfolge, die sich kaum prüfen lassen. Die Einwohnerzahl stammt von 2014. [8]",
+  "blickwinkel": [
+   {
+    "wer": "Vertriebene am Flussufer bei Myitkyina",
+    "sicht": "Sie flohen ohne Vorbereitung und konnten keine warmen Sachen mitnehmen. Am meisten fehle Essen, sagen sie, noch mehr als Decken. Ältere Menschen erkranken in der Kälte. Nachbarn und Kirchen helfen mit kleinen Mengen Reis.",
+    "q": [
+     1
+    ]
+   },
+   {
+    "wer": "Bewohner am Berg Je Gau Bum nahe Laiza",
+    "sicht": "Sie lehnen den Bergbau ab. Dort entspringt ihr Wasser, und in der Nähe liegen eine Schule, ein Krankenhaus und Unterkünfte von Vertriebenen. Vor drei Jahren hatte die KIO den Abbau hier noch verboten.",
+    "q": [
+     2
+    ]
+   },
+   {
+    "wer": "KIO/KIA, Sprecher Oberst Naw Bu",
+    "sicht": "Der Kampf gelte nicht nur der Stadt Bhamo und könne auch anderswo ausbrechen, sagt er. Er dauere länger als erwartet. Zu den Plänen für die neue Mine habe er keine gesicherten Informationen.",
+    "q": [
+     2,
+     3
+    ]
+   },
+   {
+    "wer": "Militärregierung",
+    "sicht": "Ihr Unterhändler Yar Pyae lud die KIO nach Naypyidaw ein. Im November warb er in Kachin bei örtlichen Gruppen um Unterstützung für Friedensgespräche. Auf den Vorschlag China hatte er laut KIO bis Anfang Dezember nicht geantwortet.",
+    "q": [
+     4
+    ]
+   }
+  ],
+  "groesse": [
+   {
+    "worte": "In Kachin ist etwa jeder sechste Mensch vertrieben.",
+    "beleg": {
+     "zahl": "rund 263.500 Vertriebene",
+     "bezug": "geteilt durch 1.689.441 Einwohner der Volkszählung 2014 ergibt knapp 16 Prozent; neuere verlässliche Einwohnerzahlen fehlen",
+     "stand": "2026-12-07",
+     "q": [
+      6,
+      8
+     ]
+    }
+   },
+   {
+    "worte": "Etwa jeder vierte Vertriebene verlor sein Zuhause schon vor dem Militärputsch, also vor mehr als fünf Jahren.",
+    "beleg": {
+     "zahl": "68.400 von 263.500 Vertriebenen",
+     "bezug": "Menschen, die bereits vor dem 1. Februar 2021 vertrieben waren; das sind 26 Prozent",
+     "stand": "2026-12-07",
+     "q": [
+      6
+     ]
+    }
+   },
+   {
+    "worte": "Die Zahl der Minen für Seltene Erden hat sich seit dem Putsch mehr als verdoppelt.",
+    "beleg": {
+     "zahl": "302 neue Abbaustellen seit 2021, ein Zuwachs um 149 Prozent",
+     "bezug": "Auswertung von Satellitenbildern durch Fachleute, wiedergegeben vom UN-Menschenrechtsbüro; verglichen mit dem Bestand vor dem Putsch",
+     "stand": "2026-05-31",
+     "q": [
+      7
+     ]
+    }
+   }
+  ],
+  "warum": {
+   "text": "Kachin kommt auf Deutsch durchaus vor, aber meist als Rohstofflager. Dann geht es um Preise und Lieferketten. Die Menschen, die für den Bergbau und den Krieg ihr Zuhause verlieren, stehen am Rand. Hinsehen wäre auch unbequem: Europa kauft seine Magnete vor allem in China, und die schweren Seltenen Erden dafür kommen zu einem großen Teil aus Myanmar. [10] Was in den Minen geschieht, ist schwer zu prüfen. Befragte beschreiben den UN ein Informationsloch mit streng kontrolliertem Zugang. [7] Und ein Krieg, der seit 2011 läuft, gilt in Redaktionen selten als Neuigkeit.",
+   "gruende": [
+    "verstrickung",
+    "dauer",
+    "zugang"
+   ],
+   "art": "einschätzung"
+  },
+  "deutschland": {
+   "text": "Laut Heinrich-Böll-Stiftung lag Deutschland 2024 beim Import von Magneten und Legierungen aus China an der Spitze. [10] Die Bundesregierung berichtet von Vertreibung und Ausbeutung in Myanmars Minen, auch unter der KIO sei der Abbau kaum geregelt. Firmen verweist sie auf das Lieferkettengesetz. [9]"
+  },
+  "deutsch_lesen": [
+   {
+    "medium": "Heinrich-Böll-Stiftung",
+    "titel": "Seltene Erden: Warum Europa auf Myanmar angewiesen ist",
+    "datum": "2025-04-29",
+    "url": "https://www.boell.de/de/2025/04/29/seltene-erden-warum-europa-auf-myanmar-angewiesen-ist"
+   },
+   {
+    "medium": "Friedrich-Naumann-Stiftung",
+    "titel": "Seltene Erden und ethisches Engagement – Myanmar und die dunkle Seite des Umweltschutzes",
+    "datum": "2026-08-04",
+    "url": "https://www.freiheit.org/de/asien/seltene-erden-und-ethisches-engagement-myanmar-und-die-dunkle-seite-des-umweltschutzes"
+   }
+  ],
+  "echo": {
+   "bundestag": {
+    "n": 6,
+    "titel": "„Myanmar“"
+   },
+   "wiki": {
+    "n": 172,
+    "titel": "Kachin Independence Army"
+   }
+  },
+  "quellen": [
+   {
+    "n": 1,
+    "titel": "Displaced families along Myitkyina riverbank urgently need food and warm clothes",
+    "hrsg": "Kachin News Group / Burma News International",
+    "datum": "2026-12-21",
+    "url": "https://www.bnionline.net/en/news/displaced-families-along-myitkyina-riverbank-urgently-need-food-and-warm-clothes",
+    "typ": "betroffene",
+    "kontext": "Kachin-Exilmedium; Gespräche mit Vertriebenen, die anonym bleiben"
+   },
+   {
+    "n": 2,
+    "titel": "Residents oppose rare-earth mining preparations at Je Gau Bum in Kachin State",
+    "hrsg": "Kachin News Group / Burma News International",
+    "datum": "2026-12-18",
+    "url": "https://www.bnionline.net/en/news/residents-oppose-rare-earth-mining-preparations-je-gau-bum-kachin-state",
+    "typ": "betroffene",
+    "kontext": "Kachin-Exilmedium; berichtet hier auch kritisch über die KIO"
+   },
+   {
+    "n": 3,
+    "titel": "“Not Bhamo Alone”: KIA Vows to Keep Fighting and Open Other Fronts",
+    "hrsg": "Kachin News Group",
+    "datum": "2026-12-17",
+    "url": "https://kachinnews.com/2026/12/17/kia-fighting-for-bhamo-other-fronts/",
+    "typ": "medien",
+    "kontext": "Kachin-Exilmedium; Hauptquelle ist der Sprecher der KIO, dazu ein anonymer Beobachter"
+   },
+   {
+    "n": 4,
+    "titel": "Fighting in Kachin State could escalate amid impasse over peace talk venue",
+    "hrsg": "Kachin News Group / Burma News International",
+    "datum": "2026-12-07",
+    "url": "https://www.bnionline.net/en/news/fighting-kachin-state-could-escalate-amid-impasse-over-peace-talk-venue",
+    "typ": "medien",
+    "kontext": "Kachin-Exilmedium; gibt vor allem die Sicht der KIO wieder"
+   },
+   {
+    "n": 5,
+    "titel": "Conflict or Peace? Ethnic Unrest Intensifies in Burma (Burma Policy Briefing Nr. 7)",
+    "hrsg": "Transnational Institute, Amsterdam",
+    "datum": "2011-06",
+    "url": "https://www.tni.org/files/bpb7.pdf",
+    "typ": "forschung",
+    "kontext": "Analyse aus den ersten Kriegswochen; politisch linkes Institut mit Kontakten zu ethnischen Gruppen"
+   },
+   {
+    "n": 6,
+    "titel": "Myanmar UNHCR Displacement Overview 07 Dec 2026",
+    "hrsg": "UNHCR",
+    "datum": "2026-12-10",
+    "url": "https://data.unhcr.org/en/documents/details/125235",
+    "typ": "un",
+    "kontext": "Schätzung der UN in Myanmar; trennt Vertriebene vor und nach dem Putsch"
+   },
+   {
+    "n": 7,
+    "titel": "Situation of human rights of Rohingya Muslims and other minorities in Myanmar (A/HRC/63/21)",
+    "hrsg": "UN-Menschenrechtsbüro (OHCHR)",
+    "datum": "2026-09-03",
+    "url": "https://www.ecoi.net/en/file/local/2144355/g2612971.pdf",
+    "typ": "un",
+    "kontext": "Bericht für den UN-Menschenrechtsrat; Interviews aus der Ferne und Satellitenbilder"
+   },
+   {
+    "n": 8,
+    "titel": "The 2014 Myanmar Population and Housing Census: The Union Report",
+    "hrsg": "Regierung von Myanmar, veröffentlicht bei der UN-Statistikabteilung",
+    "datum": "2015-05",
+    "url": "https://unstats.un.org/unsd/demographic/sources/census/wphc/Myanmar/MMR-2015-05.pdf",
+    "typ": "staat",
+    "kontext": "Amtliche Volkszählung aus der Zeit vor dem Putsch; Teile von Kachin wurden geschätzt"
+   },
+   {
+    "n": 9,
+    "titel": "Antwort der Bundesregierung: Lage in Myanmar (Drucksache 21/4144)",
+    "hrsg": "Deutscher Bundestag",
+    "datum": "2026-02-13",
+    "url": "https://dserver.bundestag.de/btd/21/041/2104144.pdf",
+    "typ": "staat",
+    "kontext": "Antwort auf Fragen der Grünen; die Regierung stellt ihr eigenes Handeln dar"
+   },
+   {
+    "n": 10,
+    "titel": "Seltene Erden: Warum Europa auf Myanmar angewiesen ist",
+    "hrsg": "Heinrich-Böll-Stiftung (Johanna Sydow)",
+    "datum": "2025-04-29",
+    "url": "https://www.boell.de/de/2025/04/29/seltene-erden-warum-europa-auf-myanmar-angewiesen-ist",
+    "typ": "ngo",
+    "kontext": "Parteinahe Stiftung der Grünen; tritt für strengere Lieferkettenregeln ein"
+   },
+   {
+    "n": 11,
+    "titel": "Myanmar junta pledges inclusive peace talks, yet Arakan Army remains uninvited",
+    "hrsg": "Narinjara / Burma News International",
+    "datum": "2026-12-19",
+    "url": "https://www.bnionline.net/en/news/myanmar-junta-pledges-inclusive-peace-talks-yet-arakan-army-remains-uninvited",
+    "typ": "medien",
+    "kontext": "Medium aus Rakhine im Exil; fasst Ankündigungen der Regierung und Reaktionen bewaffneter Gruppen zusammen"
+   },
+   {
+    "n": 12,
+    "titel": "China deepens its foothold in post-coup Myanmar",
+    "hrsg": "East Asia Forum",
+    "datum": "2026-06-07",
+    "url": "https://eastasiaforum.org/2026/06/07/china-deepens-its-foothold-in-post-coup-myanmar/",
+    "typ": "forschung",
+    "kontext": "Fachzeitschrift der Australischen Nationaluniversität. Der Beitrag gibt die Einschätzung der Autoren wieder und nennt Chinas eigene Worte."
+   },
+   {
+    "n": 13,
+    "titel": "Oil, Arms, and Recognition: How Far Will Russia’s Partnership With Myanmar Go?",
+    "hrsg": "Carnegie Endowment for International Peace",
+    "datum": "2026-11-30",
+    "url": "https://carnegieendowment.org/russia-eurasia/politika/2026/11/russia-myanman-current-relationships",
+    "typ": "forschung",
+    "kontext": "Amerikanisches Forschungsinstitut mit einem eigenen Team zu Russland. Es sieht die russische Regierung kritisch."
+   },
+   {
+    "n": 14,
+    "titel": "Managing the Margins: China's Risk Calculus in Myanmar's Civil War (Perspective 2026/49)",
+    "hrsg": "ISEAS – Yusof Ishak Institute, Singapur",
+    "datum": "2026-07-09",
+    "url": "https://www.iseas.edu.sg/wp-content/uploads/2026/07/ISEAS-Perspective_2026_49.pdf",
+    "typ": "forschung",
+    "kontext": "Staatlich gefördertes Institut in Singapur; Autor arbeitet beim Institut ISP-Myanmar"
+   }
+  ],
+  "opfer": null,
+  "narrative": [
+   {
+    "k": "armee",
+    "konflikt": {
+     "text": "Die Armee lädt zu Friedensgesprächen in die Hauptstadt Naypyidaw ein.",
+     "q": [
+      4
+     ]
+    },
+    "ziele": null,
+    "gegner": null,
+    "unterstuetzer": [
+     {
+      "wer": "China",
+      "konflikt": null,
+      "ziele": {
+       "text": "China sagt, es stehe fest zu Myanmars Unabhängigkeit und Sicherheit.",
+       "q": [
+        3,
+        12,
+        14
+       ]
+      },
+      "gegner": null
+     }
+    ]
+   },
+   {
+    "k": "rebellen",
+    "konflikt": {
+     "text": "Ein Sprecher sagt, der Aufstand gegen die Machtübernahme von 2021 sei nicht vorbei.",
+     "q": [
+      3,
+      5
+     ]
+    },
+    "ziele": {
+     "text": "Die Rebellen wollen mehr selbst bestimmen.",
+     "q": [
+      3,
+      5
+     ]
+    },
+    "gegner": null,
+    "unterstuetzer": []
+   }
+  ],
+  "befunde": [
+   {
+    "zu": "Armee von Myanmar",
+    "text": "Die Einladung gibt es. Zugleich greift die Armee weiter an. Ein Fachmann erwartet dort nur Gespräche über eine Waffenruhe, nicht über Mitsprache.",
+    "q": [
+     3,
+     4
+    ]
+   },
+   {
+    "zu": "Rebellen aus Kachin",
+    "text": "Auch sie haben Streit mit Bewohnern: Bei Laiza soll eine Mine entstehen, obwohl ihr Anführer dort Bergbau verbot.",
+    "q": [
+     2,
+     3
+    ]
+   }
+  ],
+  "stimmen": [
+   {
+    "wer": "Familien auf der Flucht",
+    "text": "Geflohene sagen: Essen fehlt am meisten. Danach kommt die Kälte am Fluss.",
+    "q": [
+     1
+    ]
+   }
+  ],
+  "eckdaten": {
+   "beginn": {
+    "text": "2011",
+    "hinweis": "Eine lange Waffenruhe bricht",
+    "q": [
+     5
+    ]
+   },
+   "rechte": [
+    {
+     "text": "Im ganzen Land bombardiert das Militär Häuser, Schulen und Kliniken und zwingt junge Männer zum Dienst. Auch bewaffnete Gruppen rekrutierten Kinder.",
+     "q": [
+      "HMM"
+     ]
+    }
+   ],
+   "zivil": {
+    "text": "rund 600",
+    "von": 595,
+    "bis": null,
+    "hinweis": "",
+    "q": [
+     "U"
+    ]
+   },
+   "soldaten": {
+    "text": "rund 1.400",
+    "von": 1370,
+    "bis": null,
+    "hinweis": "",
+    "q": [
+     "U"
+    ]
+   },
+   "unklar": {
+    "text": "rund 160",
+    "von": 163,
+    "bis": null,
+    "hinweis": "",
+    "q": [
+     "U"
+    ]
+   },
+   "gezaehlt": {
+    "ab": "Juni 2011",
+    "bis": "November 2026",
+    "gebiet": "Bundesstaat Kachin",
+    "gesamt": [
+     2046,
+     3743
+    ]
+   },
+   "anmerkung": "Die Zahl der Kämpfer ist wahrscheinlich viel zu niedrig.",
+   "quellen": {
+    "HMM": {
+     "hrsg": "Human Rights Watch",
+     "titel": "World Report 2026, Myanmar",
+     "datum": "2026",
+     "url": "https://www.hrw.org/world-report/2026/country-chapters/myanmar",
+     "kontext": ""
+    },
+    "U": {
+     "hrsg": "UCDP, Universität Uppsala",
+     "titel": "Georeferenced Event Dataset 26.1 und Monatsdaten bis November 2026 (CC BY 4.0), eigene Auswertung",
+     "datum": "2026-11",
+     "url": "https://ucdp.uu.se/downloads/",
+     "kontext": "Forschungsprogramm in Schweden, das seit Jahrzehnten Kriegstote zählt."
+    }
+   },
+   "stand": "2026-12-23"
+  },
+  "zuletzt": [
+   {
+    "d": "2026-12-17",
+    "ort": [
+     "Bhamo",
+     1458.7,
+     319.5
+    ],
+    "q": [
+     {
+      "h": "Kachin News Group",
+      "d": "2026-12-17",
+      "k": "Kachin-Exilmedium; Hauptquelle ist der Sprecher der KIO, dazu ein anonymer Beobachter",
+      "u": "https://kachinnews.com/2026/12/17/kia-fighting-for-bhamo-other-fronts/"
+     }
+    ],
+    "satz": "Die Kachin-Armee KIA kündigt an, weiter um Bhamo zu kämpfen und vielleicht neue Fronten zu eröffnen.",
+    "mehr": "Um die Stadt wird seit Dezember 2024 gekämpft. Die KIA sagt, sie habe 2026 keine großen Stützpunkte erobert, aber auch keine verloren.",
+    "offen": "Wer im Vorteil ist. Die Angaben kommen nur von der KIA. Das Militär kommt in dem Bericht nicht zu Wort."
+   }
+  ],
+  "alt": "Kachin",
+  "vl": "Myanmar",
+  "vo": "Kachin"
+ },
+ "karte": {
+  "id": "myanmar-kachin",
+  "name": {
+   "$": "/text/name"
+  },
+  "land": {
+   "$": "/text/land"
+  },
+  "region": {
+   "$": "/text/region"
+  },
+  "art": {
+   "$": "/text/art"
+  },
+  "art2": null,
+  "kurz": {
+   "$": "/text/kurz"
+  },
+  "stand_datum": {
+   "$": "/text/stand_datum"
+  },
+  "beginn_jahr": {
+   "$": "/text/beginn_jahr"
+  },
+  "x": 1456.8,
+  "y": 310,
+  "bekannt": false,
+  "krise": "krieg",
+  "karte": {
+   "wer": "Militär VS Kachin-Rebellen (KIA)",
+   "seit": {
+    "$": "/text/eckdaten/beginn/text"
+   },
+   "warum": "Die meist christlichen Kachin fühlen sich benachteiligt und wollen mehr selbst bestimmen. An der Jade verdienten vor allem Regierung und nahe Firmen. 2011 brach die Waffenruhe, seit dem Putsch 2021 wächst der Krieg.",
+   "tote": "Belegt: rund 600 Zivilisten, rund 1.400 Kämpfer.",
+   "folgen": "Rund 263.500 Vertriebene, etwa jeder Sechste."
+  },
+  "folgen": [
+   "hunger"
+  ],
+  "neu": "2026-12-21",
+  "sb": 40,
+  "nz": {
+   "d": "2026-12-17",
+   "k": "Kampf um Bhamo geht weiter",
+   "o": {
+    "$": "/text/name"
+   }
+  },
+  "alt": {
+   "$": "/text/alt"
+  },
+  "vl": {
+   "$": "/text/vl"
+  },
+  "vo": {
+   "$": "/text/vo"
+  }
+ },
+ "teilen": {
+  "id": "myanmar-kachin",
+  "name": {
+   "$": "/text/name"
+  },
+  "land": {
+   "$": "/text/land"
+  },
+  "stand": {
+   "$": "/text/stand_datum"
+  },
+  "x": 1456.8,
+  "y": 310,
+  "seit": {
+   "$": "/text/eckdaten/beginn/text"
+  },
+  "wer": {
+   "$": "/karte/karte/wer"
+  },
+  "warum": {
+   "$": "/karte/karte/warum"
+  },
+  "worum": {
+   "$": "/text/verlauf/worum"
+  },
+  "q": [
+   "Transnational Institute",
+   "UN-Menschenrechtsbüro"
+  ],
+  "st": [
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/0/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/0/satz"
+    },
+    "q": [
+     "Transnational Institute"
+    ],
+    "f": null,
+    "p": []
+   },
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/1/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/1/satz"
+    },
+    "q": [
+     "Transnational Institute"
+    ],
+    "f": null,
+    "p": []
+   },
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/2/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/2/satz"
+    },
+    "q": [
+     "Transnational Institute"
+    ],
+    "f": {
+     "d": "myanmar-kachin/2/0",
+     "cap": "Laiza, März 2015: Straße im Hauptort der Kachin-Organisation.",
+     "von": "朱诺",
+     "liz": "gemeinfrei",
+     "a": 1
+    },
+    "p": [
+     [
+      1451.8,
+      310.1
+     ],
+     [
+      1453.2,
+      310.8
+     ],
+     [
+      1453.9,
+      310.8
+     ],
+     [
+      1453.9,
+      312.9
+     ],
+     [
+      1455.3,
+      308.7
+     ],
+     [
+      1456,
+      298.2
+     ],
+     [
+      1457.4,
+      307.3
+     ],
+     [
+      1457.4,
+      311.5
+     ],
+     [
+      1458.1,
+      319.2
+     ],
+     [
+      1459.5,
+      315
+     ],
+     [
+      1459.5,
+      315.7
+     ],
+     [
+      1459.5,
+      322
+     ],
+     [
+      1460.2,
+      314.3
+     ]
+    ]
+   },
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/3/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/3/satz"
+    },
+    "q": [
+     "UCDP"
+    ],
+    "f": {
+     "d": "myanmar-kachin/3/0",
+     "cap": "Kachin, August 2012: General Gam Shawng von der Kachin-Armee KIA.",
+     "von": "Ryelibre",
+     "liz": "CC BY 4.0",
+     "a": 0
+    },
+    "p": [
+     [
+      1451.8,
+      310.1
+     ],
+     [
+      1453.9,
+      312.9
+     ],
+     [
+      1455.3,
+      308.7
+     ],
+     [
+      1456,
+      298.2
+     ],
+     [
+      1457.4,
+      307.3
+     ],
+     [
+      1458.1,
+      319.2
+     ],
+     [
+      1459.5,
+      314.3
+     ],
+     [
+      1459.5,
+      315.7
+     ],
+     [
+      1462.3,
+      310.1
+     ]
+    ]
+   },
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/4/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/4/satz"
+    },
+    "q": [
+     "UN-Menschenrechtsbüro"
+    ],
+    "f": {
+     "d": "myanmar-kachin/4/0",
+     "cap": "Laiza, Oktober 2016: Kadetten der Kachin-Armee KIA vor einer Übung.",
+     "von": "Paul Vrieze ( VOA )",
+     "liz": "gemeinfrei",
+     "a": 1
+    },
+    "p": [
+     [
+      1451.8,
+      303.8
+     ],
+     [
+      1451.8,
+      310.1
+     ],
+     [
+      1452.5,
+      309.4
+     ],
+     [
+      1452.5,
+      315
+     ],
+     [
+      1453.2,
+      315.7
+     ],
+     [
+      1453.9,
+      314.3
+     ],
+     [
+      1455.3,
+      312.2
+     ],
+     [
+      1456.7,
+      310.1
+     ],
+     [
+      1457.4,
+      307.3
+     ],
+     [
+      1457.4,
+      311.5
+     ],
+     [
+      1458.1,
+      311.5
+     ],
+     [
+      1458.1,
+      319.2
+     ],
+     [
+      1458.8,
+      319.2
+     ],
+     [
+      1459.5,
+      312.2
+     ],
+     [
+      1459.5,
+      317.8
+     ],
+     [
+      1459.5,
+      318.5
+     ],
+     [
+      1459.5,
+      320.6
+     ],
+     [
+      1461.6,
+      308.7
+     ]
+    ]
+   },
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/5/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/5/satz"
+    },
+    "q": [
+     "UN-Menschenrechtsbüro"
+    ],
+    "f": {
+     "d": "myanmar-kachin/5/0",
+     "cap": "Kachin, November 2024: Kämpfer der KIA in einem eingenommenen Lager.",
+     "von": "Kachin Independence Army and Myanmar Now",
+     "liz": "CC BY 3.0",
+     "a": 0
+    },
+    "p": [
+     [
+      1451.1,
+      310.1
+     ],
+     [
+      1451.1,
+      310.8
+     ],
+     [
+      1451.8,
+      310.1
+     ],
+     [
+      1452.5,
+      309.4
+     ],
+     [
+      1452.5,
+      315
+     ],
+     [
+      1453.2,
+      310.1
+     ],
+     [
+      1453.9,
+      310.8
+     ],
+     [
+      1455.3,
+      312.2
+     ],
+     [
+      1456,
+      319.9
+     ],
+     [
+      1457.4,
+      311.5
+     ],
+     [
+      1458.1,
+      311.5
+     ],
+     [
+      1458.1,
+      312.2
+     ],
+     [
+      1458.1,
+      319.2
+     ],
+     [
+      1458.8,
+      311.5
+     ],
+     [
+      1458.8,
+      319.2
+     ],
+     [
+      1458.8,
+      322.7
+     ],
+     [
+      1459.5,
+      312.2
+     ],
+     [
+      1459.5,
+      315.7
+     ],
+     [
+      1459.5,
+      317.8
+     ],
+     [
+      1459.5,
+      318.5
+     ],
+     [
+      1459.5,
+      319.9
+     ],
+     [
+      1459.5,
+      320.6
+     ],
+     [
+      1460.9,
+      308
+     ],
+     [
+      1460.9,
+      319.9
+     ],
+     [
+      1461.6,
+      322.7
+     ]
+    ]
+   },
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/6/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/6/satz"
+    },
+    "q": [
+     "Kachin News Group",
+     "Kachin News Group / Burma News International"
+    ],
+    "f": {
+     "d": "myanmar-kachin/6/0",
+     "cap": "Bhamo, Mai 2025: Schäden nach Luftangriffen im Kampf um die Stadt.",
+     "von": "Myanmar Now News",
+     "liz": "CC BY 3.0",
+     "a": 0
+    },
+    "p": [
+     [
+      1451.8,
+      303.8
+     ],
+     [
+      1451.8,
+      309.4
+     ],
+     [
+      1451.8,
+      310.1
+     ],
+     [
+      1452.5,
+      309.4
+     ],
+     [
+      1453.2,
+      310.1
+     ],
+     [
+      1453.2,
+      315
+     ],
+     [
+      1456,
+      319.9
+     ],
+     [
+      1456,
+      320.6
+     ],
+     [
+      1456.7,
+      319.9
+     ],
+     [
+      1456.7,
+      320.6
+     ],
+     [
+      1457.4,
+      313.6
+     ],
+     [
+      1458.1,
+      312.9
+     ],
+     [
+      1458.1,
+      319.2
+     ],
+     [
+      1458.8,
+      319.2
+     ],
+     [
+      1460.2,
+      318.5
+     ]
+    ]
+   },
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/7/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/7/satz"
+    },
+    "q": [
+     "Kachin News Group / Burma News International"
+    ],
+    "f": null,
+    "p": [
+     [
+      1451.8,
+      303.8
+     ],
+     [
+      1451.8,
+      309.4
+     ],
+     [
+      1451.8,
+      310.1
+     ],
+     [
+      1452.5,
+      309.4
+     ],
+     [
+      1453.2,
+      310.1
+     ],
+     [
+      1453.2,
+      315
+     ],
+     [
+      1456,
+      319.9
+     ],
+     [
+      1456,
+      320.6
+     ],
+     [
+      1456.7,
+      319.9
+     ],
+     [
+      1456.7,
+      320.6
+     ],
+     [
+      1457.4,
+      313.6
+     ],
+     [
+      1458.1,
+      312.9
+     ],
+     [
+      1458.1,
+      319.2
+     ],
+     [
+      1458.8,
+      319.2
+     ],
+     [
+      1460.2,
+      318.5
+     ]
+    ]
+   }
+  ],
+  "tote": [
+   {
+    "k": "Zivilisten",
+    "t": {
+     "$": "/text/eckdaten/zivil/text"
+    },
+    "h": ""
+   },
+   {
+    "k": "Soldaten und Kämpfer",
+    "t": {
+     "$": "/text/eckdaten/soldaten/text"
+    },
+    "h": ""
+   },
+   {
+    "k": "Nicht zuzuordnen",
+    "t": {
+     "$": "/text/eckdaten/unklar/text"
+    },
+    "h": ""
+   }
+  ],
+  "totq": [
+   "UCDP"
+  ],
+  "zeitraum": "Juni 2011 bis November 2026, Bundesstaat Kachin",
+  "anm": {
+   "$": "/text/eckdaten/anmerkung"
+  },
+  "totst": {
+   "$": "/text/eckdaten/stand"
+  },
+  "narr": [
+   {
+    "n": {
+     "$": "/text/verlauf/gruppen/0/name"
+    },
+    "t": {
+     "$": "/text/narrative/0/konflikt/text"
+    },
+    "q": [
+     "Kachin News Group / Burma News International"
+    ]
+   },
+   {
+    "n": {
+     "$": "/text/verlauf/gruppen/1/name"
+    },
+    "t": {
+     "$": "/text/narrative/1/konflikt/text"
+    },
+    "q": [
+     "Kachin News Group",
+     "Transnational Institute"
+    ]
+   }
+  ],
+  "n": [
+   [
+    "Myitkyina",
+    1457.7,
+    311.6
+   ],
+   [
+    "Laiza",
+    1459.6,
+    316
+   ],
+   [
+    "Pangwa",
+    1462.5,
+    310
+   ],
+   [
+    "Bhamo",
+    1458.7,
+    319.5
+   ]
+  ],
+  "alt": {
+   "$": "/text/alt"
+  },
+  "vl": {
+   "$": "/text/vl"
+  },
+  "vo": {
+   "$": "/text/vo"
+  }
+ },
+ "suche": {
+  "g": [
+   "Armee von Myanmar",
+   "Rebellen aus Kachin",
+   "Nachbarn und Kirchen"
+  ],
+  "w": "Abbaustellen Ausbeutung Auswertung Bambushütten Berg Bergbauorte Bestand Bhamo Böll-Stiftung Chipwi Decken Einladung Einwohnerzahlen Erden Erfolge Fachmanns Flussufer Friedensgesprächen Friedenskonferenz Gegenregierung Gegnern Gesprächsort Großaufträge Größere Heinrich-Böll-Stiftung Hinsehen Hpakant Ihnen Import Independence Informationsloch Irrawaddy Jade Jademinen Jaderegion Kachin Kleidung Kriegsjahr Kälte Laiza Landesteil Legierungen Lieferketten Lieferkettengesetz Magnete Magneten Mengen Metalle Militärputsch Mine Mitsprache Myitkyina Myitsone Nahe Naypyidaw Neuigkeit Oberst Pangwa Plänen Preise Pyae Religion Rohstofflager Sachen Satellitenbildern Schlacht Schmuckstein Seltene Seltenen Sitz Spenden Spitze Stattdessen Staudamm Steine Unabhängigkeitsarmee Unterhändler Unterkünfte Verhandeln Verkauf Volkszählung Vorbereitung Vorschlag Weltmarkt Zuwachs Ältere Älteste"
+ }
+}

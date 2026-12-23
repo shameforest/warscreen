@@ -1,0 +1,486 @@
+{
+ "id": "sri-lanka-ditwah",
+ "text": {
+  "id": "sri-lanka-ditwah",
+  "name": "Sri Lanka, Bergland nach Zyklon Ditwah",
+  "land": "Sri Lanka",
+  "region": "Zentral- und Südasien",
+  "lat": 7,
+  "lon": 80.8,
+  "alltag_land": "Sri Lanka",
+  "art": "natur",
+  "art2": "zuflucht",
+  "kurz": "Ein Jahr nach dem Zyklon Ditwah warten in Sri Lanka fast dreißigtausend Familien auf ein neues Zuhause. Viele leben weiter an Hängen, die abrutschen können.",
+  "beginn_jahr": 2025,
+  "dauer_worte": "Seit gut einem Jahr",
+  "reichweite": "land",
+  "eckdaten": {
+   "beginn": {
+    "text": "2025",
+    "hinweis": "Der Zyklon Ditwah lässt Hänge rutschen",
+    "q": [
+     1
+    ]
+   },
+   "zivil": {
+    "text": "646, dazu 173 Vermisste",
+    "von": 646,
+    "bis": 819,
+    "hinweis": "Angaben der Katastrophenbehörde Sri Lankas.",
+    "q": [
+     1
+    ]
+   },
+   "rechte": [
+    {
+     "text": "Viele Ämter arbeiten auf Singhalesisch. Tamilische Plantagenarbeiter kommen laut einem Anwalt deshalb schwer an Hilfe.",
+     "q": [
+      1
+     ]
+    },
+    {
+     "text": "Fast alle Berechtigten bekamen eine erste Zahlung von 25.000 oder 50.000 Rupien. 100.771 Menschen mit beschädigten Häusern warten noch auf Entschädigung.",
+     "q": [
+      1
+     ]
+    }
+   ],
+   "anmerkung": "",
+   "quellen": {},
+   "not": 1,
+   "stand": "2026-12-23"
+  },
+  "verlauf": {
+   "wo": "Am schwersten traf es das Bergland in der Mitte Sri Lankas, wo viel Tee angebaut wird.",
+   "worum": "Ein Zyklon ließ Hänge abrutschen und zerstörte Häuser. Es fehlt sicheres Land für neue.",
+   "menschen": "Manche Familien sind in rissige Häuser zurückgekehrt. Bei starkem Regen haben sie Angst.",
+   "bleibt": "Der Staat muss jedes Baugrundstück prüfen und freigeben. Das dauert.",
+   "gruppen": [
+    {
+     "k": "regierung",
+     "typ": "regierung",
+     "name": "Regierung von Sri Lanka",
+     "wer": "Ihre Behörden prüfen Hänge, zahlen Entschädigung und suchen Bauland.",
+     "will": "Sie will Familien aus gefährlichen Gebieten umsiedeln.",
+     "q": [
+      1
+     ],
+     "helfer": [],
+     "sagt": null,
+     "anders": null,
+     "recht": null
+    },
+    {
+     "k": "menschen",
+     "typ": "menschen",
+     "name": "Familien im Bergland",
+     "wer": "Besonders betroffen sind tamilische Familien, die auf Teeplantagen arbeiten.",
+     "will": null,
+     "q": [
+      1
+     ],
+     "helfer": [],
+     "sagt": {
+      "text": "Eine Bewohnerin von Passara fürchtet bei jedem starken Regen um ihre Familie.",
+      "q": [
+       1
+      ]
+     },
+     "anders": null,
+     "recht": null
+    }
+   ],
+   "stationen": [
+    {
+     "jahr": "November 2025",
+     "satz": "Der Zyklon bringt Überschwemmungen und Erdrutsche. Viele Menschen verlieren ihr Zuhause.",
+     "warum": null,
+     "q": [
+      1
+     ],
+     "lage": [],
+     "nr": "0",
+     "beginn": {
+      "$": "/text/eckdaten/beginn/hinweis"
+     },
+     "text": "Im November 2025 trifft der Zyklon Ditwah Sri Lanka. Hänge rutschen ab, am schwersten im Bergland [3]. 646 Menschen sterben, 173 werden vermisst [1]."
+    },
+    {
+     "jahr": "März 2026",
+     "satz": "Noch immer leben viele Vertriebene in Notunterkünften oder bei anderen Familien.",
+     "warum": null,
+     "q": [
+      1
+     ],
+     "lage": [
+      [
+       "regierung",
+       "hilfe",
+       "menschen"
+      ]
+     ],
+     "nr": "1",
+     "text": "Vier Monate später sind noch 169.642 Menschen vertrieben. Sie leben in Notunterkünften oder bei anderen Familien [1]."
+    },
+    {
+     "jahr": "Dezember 2026",
+     "satz": "Fast alle vorgeschlagenen Grundstücke sind geprüft. Tausende Familien warten weiter auf ein Haus.",
+     "warum": null,
+     "q": [
+      1
+     ],
+     "lage": [
+      [
+       "regierung",
+       "hilfe",
+       "menschen"
+      ]
+     ],
+     "nr": "2",
+     "text": "Anfang Dezember 2026 sind 839 von 840 vorgeschlagenen Grundstücken geprüft. Trotzdem warten 29.983 Familien noch auf ein neues Zuhause [1]."
+    }
+   ]
+  },
+  "entstehung": "Im November 2025 traf der Zyklon Ditwah Sri Lanka. Starker Regen löste Überschwemmungen und Erdrutsche aus, am schwersten im zentralen Bergland. 232.752 Menschen verloren zunächst ihr Zuhause. Auf den Teeplantagen wurden 489 Häuser ganz und 1.993 teilweise zerstört. Dort leben vor allem Malaiyaha-Tamilen. Sie wohnen meist auf Land der Plantagen und besitzen selten eigenes [3]. Erst nach mehr als vier Monaten beschloss das Kabinett, sie in die Programme für neue Häuser aufzunehmen [1]. Eine Geologiebehörde sieht in 14 von 25 Distrikten die Gefahr von Erdrutschen [1].",
+  "stand": "Im März 2026 waren noch 169.642 Menschen vertrieben. Anfang Dezember 2026 waren 29.983 Familien, deren Haus ganz zerstört ist, nicht umgesiedelt. Rund 100 Familien von Plantagen leben in Unterkünften, die laut Bericht nicht mehr bewohnbar sind. Die zuständige Behörde hat 839 von 840 Grundstücken geprüft, die der Staat vorgeschlagen hat. Wie viele Familien an gefährlichen Hängen leben, wird mit 17.709 oder rund 30.000 angegeben [1].",
+  "ausblick": "Der Wiederaufbau soll in drei Jahren rund 1.023 Milliarden Rupien kosten. Ein Fachmann der Geologiebehörde rechnet damit, dass die Umsiedlung langsam geht, weil die Regierung jedes Grundstück freigeben muss. Familien können bis zu fünf Millionen Rupien für Land bekommen, müssen es laut AFP aber meist zuerst selbst bezahlen [2]. Warnungen vor Unwettern werden inzwischen auf Singhalesisch, Tamil und Englisch verschickt [1].",
+  "umstritten": "Unterschiedlich angegeben wird, wie viele Familien in Gebieten mit hoher Erdrutschgefahr leben: Im September war von rund 30.000 die Rede, ein Fachmann der Geologiebehörde nennt 17.709. Auch die Zahl der zerstörten Häuser schwankt stark, AFP nennt rund 6.200 [2]. Das Geld kommt nach Angaben von Climate Rights International langsam: Mitte 2026 seien erst 8 Prozent der Mittel für den Wiederaufbau ausgezahlt gewesen [3]. Ein Anwalt sieht Versäumnisse der Verwaltung bei der Entschädigung für verlorenes Ackerland und Vieh [1].",
+  "blickwinkel": [
+   {
+    "wer": "Vimalakumar Vishviya, aus Passara im Distrikt Badulla",
+    "sicht": "Ihr Haus hat tiefe Risse, trotzdem ist sie zurückgekehrt. Das angebotene Grundstück liege abgelegen, weit von der Hauptstraße.",
+    "q": [
+     1
+    ]
+   },
+   {
+    "wer": "Mohamed Anwar, aus Megoda Kolonnawa bei Colombo",
+    "sicht": "In seinem Viertel am Fluss Kelani steht oft Wasser. Eine einmalige Entschädigung reiche nicht, sagt er.",
+    "q": [
+     1
+    ]
+   },
+   {
+    "wer": "Nadesan Suresh, Leiter der Uva Shakthi Foundation",
+    "sicht": "Malaiyaha-Tamilen würden weiter als eigene Plantagengemeinschaft gesehen, nicht als Bürger mit gleichen Rechten.",
+    "q": [
+     4
+    ]
+   },
+   {
+    "wer": "Wasantha Senadeera, Geologiebehörde",
+    "sicht": "Familien in Gebieten mit hoher Gefahr müssten zuerst umgesiedelt werden.",
+    "q": [
+     1
+    ]
+   }
+  ],
+  "groesse": [
+   {
+    "worte": "Zehntausende Familien haben ein Jahr danach noch kein neues Zuhause.",
+    "beleg": {
+     "zahl": "29.983 Familien",
+     "bezug": "mit ganz zerstörtem Haus, noch nicht umgesiedelt",
+     "stand": "2026-12-09",
+     "q": [
+      1
+     ]
+    }
+   },
+   {
+    "worte": "In mehr als der Hälfte der Distrikte drohen Erdrutsche.",
+    "beleg": {
+     "zahl": "14 von 25 Distrikten",
+     "bezug": "Einschätzung der Geologiebehörde",
+     "stand": "2026-12-09",
+     "q": [
+      1
+     ]
+    }
+   }
+  ],
+  "klima": {
+   "stand": "unklar",
+   "text": "Messungen zeigen, dass so starker Regen heute 28 bis 160 Prozent heftiger ausfällt als früher. Klimamodelle bestätigen das nicht einheitlich. Wie groß der Anteil der Erwärmung ist, konnten die Forschenden nicht beziffern.",
+   "q": [
+    5
+   ]
+  },
+  "warum": {
+   "text": "Ein Jahr nach dem Zyklon berichten vor allem Fachmedien, Nachrichtenagenturen und Organisationen [1][2][3]. Es geht um Gutachten, Grundstücke und Zahlungen, also um einen langsamen Vorgang ohne neues Ereignis. Besonders betroffen ist eine Minderheit auf Teeplantagen. Sie hat laut The Morning schon vor dem Zyklon Vernachlässigung erlebt, Gutachten über gefährliche Hänge gab es dort nur auf Singhalesisch [4].",
+   "gruende": [
+    "dauer",
+    "zugang"
+   ],
+   "art": "einschätzung"
+  },
+  "stand_datum": "2026-12-23",
+  "deutschland": null,
+  "deutsch_lesen": [],
+  "quellen": [
+   {
+    "n": 1,
+    "titel": "A year after Cyclone Ditwah, thousands of Sri Lankans still live in landslide prone areas",
+    "hrsg": "Mongabay",
+    "datum": "2026-12-09",
+    "url": "https://news.mongabay.com/2026/12/a-year-after-cyclone-ditwah-thousands-of-sri-lankans-still-live-in-landslide-prone-areas/",
+    "typ": "medien",
+    "kontext": "Umweltredaktion mit Zahlen von Behörden und Gesprächen vor Ort."
+   },
+   {
+    "n": 2,
+    "titel": "Sri Lanka cyclone survivors struggle to rebuild lives one year on",
+    "hrsg": "AFP über The Sun Malaysia",
+    "datum": "2026-11-26",
+    "url": "https://thesun.my/news/sri-lanka-cyclone-survivors-struggle-to-rebuild-lives-one-year-on/",
+    "typ": "medien",
+    "kontext": "Agenturreportage aus dem Bergland."
+   },
+   {
+    "n": 3,
+    "titel": "One Year After Asia’s Cyclone Floods: Rights and Rebuilding in Indonesia and Sri Lanka",
+    "hrsg": "Climate Rights International",
+    "datum": "2026-12-04",
+    "url": "https://climaterightsinternational.substack.com/p/one-year-after-asias-cyclone-floods",
+    "typ": "ngo",
+    "kontext": "Menschenrechtsorganisation zu Klima, Rückblick nach einem Jahr."
+   },
+   {
+    "n": 4,
+    "titel": "Cyclone Ditwah: The ongoing crisis of Malaiyaha Tamils",
+    "hrsg": "The Morning",
+    "datum": "2026-01-25",
+    "url": "https://www.themorning.lk/articles/DyGIMNLRG6o7GAXLXaGE",
+    "typ": "medien",
+    "kontext": "Sri-lankische Zeitung über eine Diskussion mit Betroffenen und Fachleuten."
+   },
+   {
+    "n": 5,
+    "titel": "Increasing heavy rainfall and extreme flood heights in a warming climate threaten densely populated regions across Sri Lanka and the Malacca Strait",
+    "hrsg": "World Weather Attribution",
+    "datum": "2025-12-10",
+    "url": "https://www.worldweatherattribution.org/increasing-heavy-rainfall-and-extreme-flood-heights-in-a-warming-climate-threaten-densely-populated-regions-across-sri-lanka-and-the-malacca-strait/",
+    "typ": "forschung",
+    "kontext": "Forschungsgruppe, die den Einfluss der Erwärmung auf einzelne Wetterereignisse untersucht."
+   }
+  ],
+  "narrative": [],
+  "befunde": [],
+  "stimmen": [],
+  "echo": [],
+  "zuletzt": [
+   {
+    "d": "2026-12-09",
+    "ort": [
+     "Badulla",
+     1387.8,
+     446
+    ],
+    "q": [
+     {
+      "h": "Mongabay",
+      "d": "2026-12-09",
+      "k": "Umweltredaktion mit Zahlen von Behörden und Gesprächen vor Ort.",
+      "u": "https://news.mongabay.com/2026/12/a-year-after-cyclone-ditwah-thousands-of-sri-lankans-still-live-in-landslide-prone-areas/"
+     }
+    ],
+    "st": 2,
+    "satz": "29.983 Familien, deren Haus der Zyklon zerstörte, sind noch nicht umgesiedelt.",
+    "mehr": "839 von 840 vorgeschlagenen Grundstücken sind geprüft. Der Staat muss jedes einzelne freigeben.",
+    "offen": "Wie viele Familien an gefährlichen Hängen leben. Genannt werden 17.709 oder rund 30.000."
+   }
+  ],
+  "alt": "Bergland nach Zyklon Ditwah",
+  "vl": "Sri Lanka",
+  "vo": "Bergland nach Zyklon Ditwah"
+ },
+ "karte": {
+  "id": "sri-lanka-ditwah",
+  "x": 1386.4,
+  "y": 445.9,
+  "name": {
+   "$": "/text/name"
+  },
+  "land": {
+   "$": "/text/land"
+  },
+  "region": {
+   "$": "/text/region"
+  },
+  "art": {
+   "$": "/text/art"
+  },
+  "art2": {
+   "$": "/text/art2"
+  },
+  "kurz": {
+   "$": "/text/kurz"
+  },
+  "stand_datum": {
+   "$": "/text/stand_datum"
+  },
+  "beginn_jahr": {
+   "$": "/text/beginn_jahr"
+  },
+  "bekannt": false,
+  "krise": "natur",
+  "unter": "Flut und Erdrutsch",
+  "karte": {
+   "wer": "Kein Kampf zweier Seiten;;Betroffen: Familien im Bergland",
+   "seit": {
+    "$": "/text/eckdaten/beginn/text"
+   },
+   "warum": "Im November 2025 ließ der Zyklon Ditwah Hänge abrutschen. Sicheres Bauland ist knapp, der Staat muss jedes Grundstück prüfen und freigeben.",
+   "tote": "646, dazu 173 Vermisste.",
+   "folgen": "29.983 Familien warten noch auf ein neues Zuhause."
+  },
+  "folgen": [
+   "flucht"
+  ],
+  "neu": "2026-12-09",
+  "sb": 87,
+  "nz": {
+   "d": "2026-12-09",
+   "k": "Fast 30.000 Familien warten",
+   "o": "Sri Lanka"
+  },
+  "alt": {
+   "$": "/text/alt"
+  },
+  "vl": {
+   "$": "/text/vl"
+  },
+  "vo": {
+   "$": "/text/vo"
+  }
+ },
+ "teilen": {
+  "id": "sri-lanka-ditwah",
+  "name": {
+   "$": "/text/name"
+  },
+  "land": {
+   "$": "/text/land"
+  },
+  "stand": {
+   "$": "/text/stand_datum"
+  },
+  "x": 1386.4,
+  "y": 445.9,
+  "seit": {
+   "$": "/text/eckdaten/beginn/text"
+  },
+  "wer": {
+   "$": "/karte/karte/wer"
+  },
+  "warum": {
+   "$": "/karte/karte/warum"
+  },
+  "worum": {
+   "$": "/text/verlauf/worum"
+  },
+  "q": [
+   "Climate Rights International",
+   "Mongabay"
+  ],
+  "st": [
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/0/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/0/satz"
+    },
+    "q": [
+     "Mongabay"
+    ],
+    "f": null,
+    "p": []
+   },
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/1/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/1/satz"
+    },
+    "q": [
+     "Mongabay"
+    ],
+    "f": {
+     "d": "sri-lanka-ditwah/1/0",
+     "cap": "Bezirk Kegalle, 24. März 2026: Der Chef der Asiatischen Entwicklungsbank sieht sich einen abgerutschten Hang an.",
+     "von": "Masato Kanda",
+     "liz": "CC BY 4.0",
+     "a": 0
+    },
+    "p": []
+   },
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/2/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/2/satz"
+    },
+    "q": [
+     "Mongabay"
+    ],
+    "f": null,
+    "p": []
+   }
+  ],
+  "tote": [
+   {
+    "k": "Zivilisten",
+    "t": {
+     "$": "/text/eckdaten/zivil/text"
+    },
+    "h": {
+     "$": "/text/eckdaten/zivil/hinweis"
+    }
+   }
+  ],
+  "totq": [
+   "Mongabay"
+  ],
+  "zeitraum": "",
+  "anm": "",
+  "totst": {
+   "$": "/text/eckdaten/stand"
+  },
+  "narr": [],
+  "n": [
+   [
+    "Kandy",
+    1385.4,
+    443.8
+   ],
+   [
+    "Nuwara Eliya",
+    1386.3,
+    446.1
+   ],
+   [
+    "Badulla",
+    1387.8,
+    446
+   ]
+  ],
+  "alt": {
+   "$": "/text/alt"
+  },
+  "vl": {
+   "$": "/text/vl"
+  },
+  "vo": {
+   "$": "/text/vo"
+  }
+ },
+ "suche": {
+  "g": [
+   "Regierung von Sri Lanka"
+  ],
+  "w": "Anwalt Anwar Badulla Baugrundstück Bauland Berechtigten Bergland Besonders Climate Colombo Distrikte Distrikten Ditwah Englisch Erdrutsche Erdrutschen Erdrutschgefahr Ereignis Fachmedien Forschenden Foundation Geologiebehörde Grundstück Grundstücke Grundstücken Gutachten Hauptstraße Hänge Hängen Kabinett Katastrophenbehörde Kelani Klimamodelle Kolonnawa Lanka Lankas Malaiyaha-Tamilen Megoda Messungen Morning Nachrichtenagenturen Nadesan Noch Passara Plantagen Plantagenarbeiter Plantagengemeinschaft Programme Rechten Rede Risse Rupien Senadeera Shakthi Singhalesisch Starker Suresh Tamil Tamilische Teeplantagen Umsiedlung Unterschiedlich Unwettern Vernachlässigung Versäumnisse Vimalakumar Vishviya Vorgang Warnungen Wasantha Zahlung Zahlungen Zyklon Überschwemmungen"
+ }
+}

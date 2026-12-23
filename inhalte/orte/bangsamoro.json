@@ -1,0 +1,1546 @@
+{
+ "id": "bangsamoro",
+ "text": {
+  "id": "bangsamoro",
+  "name": "Philippinen, Bangsamoro",
+  "land": "Philippinen",
+  "region": "Südostasien und Pazifik",
+  "lat": 7.2,
+  "lon": 124.2,
+  "alltag_land": "Philippinen",
+  "art": "krieg",
+  "art2": "schwebe",
+  "kurz": "Im Süden der Philippinen regieren sich Muslime nach langem Krieg zum Teil selbst. Doch viele Rebellen sind noch nicht entwaffnet, und Fehden vertreiben Familien.",
+  "beginn_jahr": 1970,
+  "dauer_worte": "Wer zu Beginn des Konflikts geboren wurde, ist heute fast sechzig und hat oft schon Enkel",
+  "reichweite": "region",
+  "verlauf": {
+   "wo": "Die Philippinen sind ein Inselstaat in Südostasien. Das Gebiet liegt ganz im Süden.",
+   "worum": "Muslime im Süden wollten einen eigenen Staat und regieren sich heute zum Teil selbst.",
+   "menschen": "Familien fliehen, wenn nahe ihrem Dorf geschossen wird. Sie kommen in Schulen und Notunterkünften unter.",
+   "bleibt": "Viele frühere Rebellen haben noch Waffen. Alte Feindschaften brechen immer wieder auf.",
+   "gruppen": [
+    {
+     "k": "regierung",
+     "typ": "regierung",
+     "name": "Philippinische Regierung",
+     "wer": "Die Regierung des ganzen Landes. Der Präsident heißt Marcos.",
+     "will": "Sie will, dass die früheren Rebellen ihre Waffen abgeben.",
+     "q": [
+      6
+     ],
+     "helfer": [
+      {
+       "wer": "Malaysia",
+       "womit": "Es leitet seit Langem die Gespräche zwischen Regierung und Rebellen.",
+       "grund": null,
+       "eigen": null,
+       "q": [
+        6,
+        8
+       ],
+       "kurz": "Malaysia",
+       "ab": 2001
+      },
+      {
+       "wer": "Beobachter aus dem Ausland",
+       "womit": "Leute aus Brunei, Indonesien, Norwegen, Japan und der EU prüften mit Malaysia die Waffenruhe.",
+       "grund": null,
+       "eigen": null,
+       "q": [
+        8
+       ],
+       "kurz": null
+      }
+     ],
+     "anders": null
+    },
+    {
+     "k": "rebellen",
+     "typ": "bewaffnete",
+     "name": "Muslimische Rebellen",
+     "wer": "Heute ist vor allem die Gruppe MILF wichtig. Sie schloss 2014 Frieden.",
+     "will": "Sie will erst die versprochene Hilfe, dann weitere Kämpfer entlassen.",
+     "q": [
+      8,
+      7,
+      6
+     ],
+     "helfer": [
+      {
+       "wer": "Malaysia",
+       "womit": "Es leitet seit 2001 die Friedensgespräche. Auch 2026 trafen sich beide Seiten dort.",
+       "grund": null,
+       "eigen": null,
+       "q": [
+        6,
+        8
+       ],
+       "kurz": "Malaysia",
+       "ab": 2001
+      },
+      {
+       "wer": "Bund islamischer Staaten",
+       "womit": "Er half in den 1970er Jahren einer älteren Rebellengruppe und drängte auf Gespräche.",
+       "grund": "Er zeigte Mitgefühl mit den Muslimen als Minderheit.",
+       "eigen": null,
+       "q": [
+        8
+       ],
+       "kurz": null
+      }
+     ],
+     "anders": {
+      "text": "Die ältere Gruppe wollte zuerst einen eigenen Staat. Der Vertrag, den die islamischen Staaten 1976 begleiteten, versprach nur Selbstverwaltung.",
+      "q": [
+       8
+      ]
+     }
+    },
+    {
+     "k": "clans",
+     "typ": "bewaffnete",
+     "name": "Verfeindete Clans",
+     "wer": "Clans sind große Familienverbände. Auch frühere Rebellen kämpfen dabei gegeneinander.",
+     "will": null,
+     "q": [
+      5,
+      3
+     ],
+     "helfer": [],
+     "anders": null
+    },
+    {
+     "k": "familien",
+     "typ": "menschen",
+     "name": "Familien in den Dörfern",
+     "wer": "Viele sind Muslime und nennen sich Moro. Manche mussten schon fliehen.",
+     "will": "Geflohene sorgen sich um ihre Häuser und Wertsachen.",
+     "q": [
+      8,
+      2
+     ],
+     "helfer": [
+      {
+       "wer": "Behörden vor Ort",
+       "womit": "Sie öffnen Schulen und Hallen und verteilen Hilfe.",
+       "grund": null,
+       "eigen": null,
+       "q": [
+        1,
+        2
+       ],
+       "kurz": "Behörden vor Ort",
+       "ab": 2026
+      },
+      {
+       "wer": "Deutschland",
+       "womit": "Fachleute des Zivilen Friedensdienstes helfen, Streit ohne Gewalt zu lösen.",
+       "grund": "Sie sagen: Alle Gruppen sollen am Frieden mitwirken können.",
+       "eigen": null,
+       "q": [
+        10
+       ],
+       "kurz": "Deutschland",
+       "ab": 2026
+      }
+     ],
+     "anders": null
+    }
+   ],
+   "stationen": [
+    {
+     "jahr": "1970",
+     "satz": "Um 1970 beginnen Muslime einen Aufstand. Sie wollen einen eigenen Staat.",
+     "warum": "Christliche Familien wurden dort angesiedelt. Viele Muslime verloren ihr Land.",
+     "q": [
+      8
+     ],
+     "lage": [
+      [
+       "rebellen",
+       "kampf",
+       "regierung"
+      ]
+     ],
+     "nr": "0",
+     "beginn": {
+      "$": "/text/eckdaten/beginn/hinweis"
+     },
+     "text": "Auf Mindanao sind Muslime, die Moro, einst in der Mehrheit. Dann werden christliche Familien angesiedelt, und viele Moro verlieren ihr Land. Um 1970 beginnt ein Aufstand für einen eigenen Staat [8]."
+    },
+    {
+     "jahr": "2014",
+     "satz": "Die Rebellen schließen Frieden. Sie sollen nach und nach ihre Waffen abgeben.",
+     "warum": null,
+     "q": [
+      6
+     ],
+     "lage": [
+      [
+       "rebellen",
+       "gespräch",
+       "regierung"
+      ]
+     ],
+     "nr": "1",
+     "text": "Nach Jahrzehnten schließt die Rebellengruppe MILF 2014 Frieden mit der Regierung. Statt eines Staates soll es Autonomie geben, dafür geben die Kämpfer nach und nach ihre Waffen ab [6]."
+    },
+    {
+     "jahr": "2017",
+     "satz": "In keinem Jahr seit 1989 sind hier mehr Tote durch Gewalt belegt: rund 1.500.",
+     "warum": null,
+     "q": [
+      "U"
+     ],
+     "lage": [],
+     "nr": "nu",
+     "text": "Trotz des Abkommens folgt 2017 das Jahr mit den meisten belegten Toten seit 1989: rund 1.500."
+    },
+    {
+     "jahr": "2019",
+     "satz": "Ein Gebiet entsteht, das sich zum Teil selbst regiert.",
+     "warum": "So steht es im Frieden, statt eines eigenen Staates.",
+     "q": [
+      6
+     ],
+     "lage": [
+      [
+       "rebellen",
+       "gespräch",
+       "regierung"
+      ]
+     ],
+     "nr": "2",
+     "text": "2019 entsteht, wie im Frieden vereinbart, das Gebiet Bangsamoro. Es regiert sich zum Teil selbst, bleibt aber Teil der Philippinen [6]."
+    },
+    {
+     "jahr": "2025",
+     "satz": "Die früheren Rebellen entlassen keine weiteren Kämpfer mehr.",
+     "warum": "Sie sagen, die Regierung habe zu wenig von der versprochenen Hilfe geliefert.",
+     "q": [
+      6,
+      7
+     ],
+     "lage": [
+      [
+       "rebellen",
+       "streit",
+       "regierung"
+      ]
+     ],
+     "nr": "3",
+     "text": "Der letzte Schritt des Friedens stockt: Die MILF entlässt seit Juli 2025 keine weiteren Kämpfer mehr. Sie sagt, die Regierung habe zu wenig von der versprochenen Hilfe geliefert [6][7]."
+    },
+    {
+     "jahr": "2026",
+     "satz": "Verfeindete Gruppen kämpfen gegeneinander. Familien fliehen aus ihren Dörfern.",
+     "warum": "Fachleute nennen Streit um Macht, alte Feindschaften und Verbrechen.",
+     "q": [
+      2,
+      3,
+      5
+     ],
+     "lage": [
+      [
+       "clans",
+       "druck",
+       "familien"
+      ],
+      [
+       "rebellen",
+       "gespräch",
+       "regierung"
+      ]
+     ],
+     "nr": "4",
+     "text": "Währenddessen kämpfen verfeindete Gruppen gegeneinander, und Familien fliehen. Fachleute nennen Streit um Macht, alte Feindschaften und Verbrechen als Gründe [2][3][5]."
+    },
+    {
+     "jahr": "September 2026",
+     "satz": "Das Gebiet wählt zum ersten Mal ein eigenes Parlament.",
+     "warum": null,
+     "q": [
+      5
+     ],
+     "lage": [],
+     "nr": "n0",
+     "text": "Im September 2026 wählt das Gebiet zum ersten Mal ein eigenes Parlament [5]."
+    },
+    {
+     "jahr": "Dezember 2026",
+     "satz": "Die Armee kämpft in Maguindanao del Sur gegen eine Gruppe, die den Frieden von 2014 ablehnt.",
+     "warum": null,
+     "q": [
+      1,
+      5
+     ],
+     "lage": [
+      [
+       "regierung",
+       "kampf",
+       "rebellen"
+      ]
+     ],
+     "nr": "n1",
+     "text": "Nicht alle tragen diesen Weg mit: In Maguindanao del Sur kämpft die Armee im Dezember gegen eine Gruppe, die den Frieden von 2014 ablehnt [1][5]."
+    }
+   ]
+  },
+  "entstehung": "Die Moro sind Muslime im Süden der Philippinen. Auf der Insel Mindanao waren sie einst in der Mehrheit. Dann siedelten die US-Kolonialverwaltung und später die philippinischen Regierungen dort christliche Familien aus anderen Landesteilen an. Viele Moro verloren ihr Land [8]. Um 1970 begann ein Aufstand für einen eigenen Staat. Ihn führte zuerst die Moro-Befreiungsfront MNLF, später ihre Abspaltung MILF, die Moro-Islamische Befreiungsfront [8][9]. 2014 schloss die MILF Frieden mit der Regierung. Statt eines Staates entstand 2019 das Autonomiegebiet Bangsamoro [6]. Im Gegenzug sollte die MILF ihre Kämpfer schrittweise entlassen und Waffen abgeben. Den letzten Schritt stoppte sie im Juli 2025. Die Regierung habe zugesagte Hilfen für die Entlassenen nicht ausreichend geliefert [6][7].",
+  "stand": "Am 18. und 19. Dezember 2026 kämpfte die Armee in drei Gemeinden der Provinz Maguindanao del Sur gegen die BIFF [1]. Diese Gruppe hat sich von der MILF abgespalten und lehnt den Frieden von 2014 ab [5]. Familien flohen in Schulen und Notunterkünfte [1]. Oft kämpfen aber Clans gegeneinander, auch innerhalb der MILF [5]. In Tugunan flohen Anfang Dezember Familien vor zwei Gruppen, die beide zur MILF gehören [2]. Als Auslöser solcher Fehden nennt die Forschungsgruppe Climate Conflict Action politische Rivalität, alten Streit und Kriminalität. Vermittelte Einigungen hielten oft nicht [3]. Im September wählte die Region erstmals ihr Parlament. Seit dem 30. Oktober führt die Partei von Abdulraof Macacua das Parlament. Er war früher Militärchef der MILF und schon vor der Wahl vorläufiger Regierungschef. Er setzte sich gegen die offizielle Partei der MILF durch [5].",
+  "stand_datum": "2026-12-19",
+  "ausblick": "Regierung und MILF wollen den letzten Schritt der Entwaffnung bis 2027 abschließen. Vor dem Ende der Amtszeit von Präsident Marcos im Jahr 2028 soll ein Schlussabkommen folgen [6]. Viel hängt davon ab, ob die entlassenen Kämpfer die zugesagte Hilfe bekommen. Offene Kämpfe zwischen den beiden Lagern der MILF hält die Forschungsgruppe ACLED derzeit für unwahrscheinlich [5]. Ein gutes Zeichen wären abgegebene Waffen und Familien, die dauerhaft zurückkehren. Ein schlechtes wäre, wenn noch mehr vermittelte Fehden neu aufbrechen.",
+  "umstritten": "Wie viele Kämpfer die MILF wirklich hat, ist unklar. Laut MindaNews gibt es zur Zahl von 40.000 keine schriftliche Vereinbarung, und beim Friedensschluss war die Schätzung viel niedriger [7]. Eine aktuelle Gesamtzahl aller Vertriebenen in der Region fanden wir nicht.",
+  "blickwinkel": [
+   {
+    "wer": "Geflohene Familien in Tugunan",
+    "sicht": "Amayra verließ ihr Dorf, weil die Schüsse immer näher kamen. Ein Vater von vier Kindern sagt, die Menschen ließen ungern Wertsachen zurück. Früher seien verlassene Häuser geplündert worden. Seinen Namen wollte er aus Sorge um seine Sicherheit nicht nennen.",
+    "q": [
+     2
+    ]
+   },
+   {
+    "wer": "Führung der MILF",
+    "sicht": "Seit Juli 2025 entlässt sie keine weiteren Kämpfer. Zuerst müsse die Regierung ihre übrigen Zusagen weitgehend erfüllen, etwa Hilfe für schon Entlassene. Im November 2026 sprach sie mit Präsident Marcos über einen Abschluss bis 2027. Das Abkommen soll ganz umgesetzt werden.",
+    "q": [
+     7,
+     6
+    ]
+   },
+   {
+    "wer": "Philippinische Regierung",
+    "sicht": "Ihr Beauftragter Anton Lagdameo nennt den Abschluss der Entwaffnung entscheidend für dauerhaften Frieden. Kämpfer, Familien und betroffene Orte müssten davon etwas haben. Hilfen für frühere Kämpfer sieht die Regierung als Investition.",
+    "q": [
+     6
+    ]
+   }
+  ],
+  "groesse": [
+   {
+    "worte": "Etwa jeder dritte Kämpfer der Rebellengruppe MILF ist noch nicht offiziell aus der Truppe entlassen.",
+    "beleg": {
+     "zahl": "13.855 von 40.000 Kämpfern noch nicht entlassen",
+     "bezug": "Vereinbarte Gesamtzahl der Kämpfer (13.855 : 40.000 = 35 %). Die 40.000 sind eine Schätzung. Abzugeben sind insgesamt 7.200 Waffen, davon fehlen noch 2.575.",
+     "stand": "2026-11-19",
+     "q": [
+      6,
+      7
+     ]
+    }
+   },
+   {
+    "worte": "Allein im November flohen so viele Menschen vor Gefechten, wie in einer deutschen Kleinstadt wohnen.",
+    "beleg": {
+     "zahl": "mindestens 7.600 Vertriebene in einem Monat",
+     "bezug": "Zählung von Climate Conflict Action; als Kleinstadt gelten in Deutschland Orte mit 5.000 bis 20.000 Einwohnern",
+     "stand": "2026-11-30",
+     "q": [
+      4
+     ]
+    }
+   },
+   {
+    "worte": "Vor gut hundertzwanzig Jahren waren drei von vier Menschen auf der Insel Mindanao Muslime. Bis zur Jahrtausendwende war es nur noch jeder fünfte.",
+    "beleg": {
+     "zahl": "76 % im Jahr 1903, 20 % im Jahr 2000",
+     "bezug": "Anteil der Moro an der Bevölkerung Mindanaos",
+     "stand": "2000",
+     "q": [
+      8
+     ]
+    }
+   }
+  ],
+  "warum": {
+   "text": "Über die erste Wahl im September berichteten auf Deutsch etwa die taz und Vatican News [9]. Zu den Vertreibungen im November und Dezember fanden wir auf Deutsch nichts. Der Krieg gilt seit dem Friedensschluss als beendet. Was heute geschieht, läuft als Clanfehde oder Schießerei auf dem Dorf. Jeder Vorfall für sich ist klein, erst zusammen ergeben sie ein Bild. In Deutschland ist die Gegend vielen allenfalls durch die Entführung der Familie Wallert im Jahr 2000 bekannt, an die auch die taz erinnerte [9]. So bleiben Banden und Terror im Gedächtnis. Der Streit um Land und Selbstbestimmung dahinter bleibt unsichtbar.",
+   "gruende": [
+    "benennung",
+    "anlass",
+    "dauer"
+   ],
+   "art": "einschätzung"
+  },
+  "deutschland": {
+   "text": "Das deutsche Entwicklungsministerium bezahlt Fachkräfte des Zivilen Friedensdienstes auf Mindanao, auch für Bangsamoro. Sie arbeiten für die staatliche Entwicklungsgesellschaft GIZ mit Hochschulen und örtlichen Gruppen. Ziel sind Gespräche, bei denen auch Frauen, Jugendliche, Indigene und Vertriebene gehört werden [10]."
+  },
+  "deutsch_lesen": [
+   {
+    "medium": "taz",
+    "titel": "Konflikt in den Philippinen: Ein wackeliger Schritt in Richtung Frieden",
+    "datum": "2026-09-13",
+    "url": "https://taz.de/Konflikt-in-den-Philippinen/!6212784/"
+   },
+   {
+    "medium": "Vatican News",
+    "titel": "Philippinen: Kardinal Quevedo ruft nach Bangsamoro-Wahl zu Frieden auf",
+    "datum": "2026-09-18",
+    "url": "https://www.vaticannews.va/de/welt/news/2026-09/philippinen-kardinal-ruft-nach-wahl-zu-frieden-auf.html"
+   }
+  ],
+  "echo": {
+   "bundestag": {
+    "n": 12,
+    "titel": "„Philippinen“"
+   },
+   "wiki": {
+    "n": 216,
+    "titel": "Moro-Konflikt"
+   }
+  },
+  "quellen": [
+   {
+    "n": 1,
+    "titel": "Maguindanao del Sur evacuees receive relief aid after clashes",
+    "hrsg": "Philstar",
+    "datum": "2026-12-20",
+    "url": "https://www.philstar.com/nation/2026/12/20/2578074/maguindanao-del-sur-evacuees-receive-relief-aid-after-clashes",
+    "typ": "medien",
+    "kontext": "Philippinische Zeitung; stützt sich vor allem auf Armee und örtliche Behörden"
+   },
+   {
+    "n": 2,
+    "titel": "200 families displaced due to warring MILF groups",
+    "hrsg": "Philippine Daily Inquirer",
+    "datum": "2026-12-08",
+    "url": "https://newsinfo.inquirer.net/2353756/200-families-displaced-due-to-warring-milf-groups",
+    "typ": "medien",
+    "kontext": "Philippinische Zeitung; Bericht mit Stimmen von Geflohenen und der örtlichen Polizei"
+   },
+   {
+    "n": 3,
+    "titel": "Political and identity feuds spiral out of control",
+    "hrsg": "Climate Conflict Action (Conflict Alert)",
+    "datum": "2026-12-04",
+    "url": "https://conflictalert.info/our-work/bulletins/67/political-and-identity-feuds-spiral-out-of-control",
+    "typ": "forschung",
+    "kontext": "Philippinische Forschungsgruppe; zählt Gewalt in der Region Monat für Monat"
+   },
+   {
+    "n": 4,
+    "titel": "Violence intensifies in Moro region–group",
+    "hrsg": "BusinessMirror",
+    "datum": "2026-12-08",
+    "url": "https://businessmirror.com.ph/2026/12/08/violence-intensifies-in-moro-region-group/",
+    "typ": "medien",
+    "kontext": "Philippinische Wirtschaftszeitung; fasst die Zahlen von Climate Conflict Action zusammen"
+   },
+   {
+    "n": 5,
+    "titel": "Factional tensions pose threats to the newly elected Bangsamoro Parliament",
+    "hrsg": "ACLED",
+    "datum": "2026-11-12",
+    "url": "https://acleddata.com/report/factional-tensions-pose-threats-newly-elected-bangsamoro-parliament",
+    "typ": "forschung",
+    "kontext": "Unabhängige Datensammlung zu Gewalt weltweit; wertet vor allem Medienberichte aus"
+   },
+   {
+    "n": 6,
+    "titel": "Palace, MILF vow speeding up Bangsamoro peace commitments ahead of 2027",
+    "hrsg": "Daily Tribune",
+    "datum": "2026-11-19",
+    "url": "https://tribune.net.ph/2026/11/19/palace-milf-vow-speeding-up-bangsamoro-peace-commitments-ahead-of-2027-target",
+    "typ": "medien",
+    "kontext": "Philippinische Zeitung; gibt vor allem Erklärungen von Regierung und MILF wieder"
+   },
+   {
+    "n": 7,
+    "titel": "Only 1,286 out of 26,145 decommissioned combatants are from MILF camps",
+    "hrsg": "MindaNews",
+    "datum": "2025-08-25",
+    "url": "https://mindanews.com/peace-process/2025/08/only-1286-out-of-26145-decommissioned-combatants-are-from-milf-camps/",
+    "typ": "medien",
+    "kontext": "Unabhängiges Nachrichtenportal aus Mindanao; eigene Auswertung und Gespräche mit beiden Seiten"
+   },
+   {
+    "n": 8,
+    "titel": "Elite Bargains and Political Deals Project: Philippines Case Study",
+    "hrsg": "Armi Beatriz E. Bayot für die Stabilisation Unit der britischen Regierung",
+    "datum": "2018-02",
+    "url": "https://assets.publishing.service.gov.uk/media/5c1912e1ed915d0c1bc0d614/Philippines_case_study.pdf",
+    "typ": "forschung",
+    "kontext": "Die Autorin beriet früher die philippinische Regierung bei den Verhandlungen mit der MILF"
+   },
+   {
+    "n": 9,
+    "titel": "Konflikt in den Philippinen: Ein wackeliger Schritt in Richtung Frieden",
+    "hrsg": "taz",
+    "datum": "2026-09-13",
+    "url": "https://taz.de/Konflikt-in-den-Philippinen/!6212784/",
+    "typ": "medien",
+    "kontext": "Deutsche Tageszeitung; Bericht zur Wahl, stützt sich auch auf die International Crisis Group"
+   },
+   {
+    "n": 10,
+    "titel": "Durch Teilhabe und Dialog zu Integration und Stabilität",
+    "hrsg": "Ziviler Friedensdienst / GIZ",
+    "datum": "2026-09",
+    "url": "https://www.ziviler-friedensdienst.org/de/projekt/durch-teilhabe-und-dialog-zu-integration-und-stabilitaet",
+    "typ": "staat",
+    "kontext": "Selbstdarstellung eines vom Bund bezahlten Projekts; Stand laut Seite drittes Quartal 2026"
+   },
+   {
+    "n": 11,
+    "titel": "Bangsamoro peace process ‘sufficiently off-track’ as normalization lags",
+    "hrsg": "VERA Files",
+    "datum": "2026-10-29",
+    "url": "https://verafiles.org/articles/bangsamoro-peace-process-sufficiently-off-track-as-normalization-lags",
+    "typ": "medien",
+    "kontext": "Unabhängige philippinische Redaktion für Recherche und Faktenprüfung. Sie zitiert einen Forscher und unabhängige Beobachter des Friedensvertrags."
+   }
+  ],
+  "opfer": null,
+  "narrative": [
+   {
+    "k": "rebellen",
+    "konflikt": {
+     "text": "Die Führung sagt, sie habe 2025 vorerst keine Waffen mehr abgegeben, weil Zusagen offen seien.",
+     "q": [
+      7,
+      11
+     ]
+    },
+    "ziele": {
+     "text": "Sie will zuerst die versprochene Hilfe für entlassene Kämpfer und ihre Dörfer.",
+     "q": [
+      7,
+      11
+     ]
+    },
+    "gegner": {
+     "text": "Sie sagt, die Regierung halte Zusagen nicht ein.",
+     "q": [
+      7,
+      11
+     ]
+    },
+    "unterstuetzer": [
+     {
+      "wer": "Bund islamischer Staaten",
+      "konflikt": null,
+      "ziele": {
+       "text": "Der Bund äußerte Mitgefühl mit den Muslimen als Minderheit.",
+       "q": [
+        8
+       ]
+      },
+      "gegner": null
+     }
+    ]
+   },
+   {
+    "k": "regierung",
+    "konflikt": {
+     "text": "Die Regierung sagt, der Frieden halte erst, wenn alle früheren Kämpfer ihre Waffen abgeben.",
+     "q": [
+      6
+     ]
+    },
+    "ziele": {
+     "text": "Sie will dauerhaften Frieden. Davon sollen auch Kämpfer, Familien und Dörfer etwas haben.",
+     "q": [
+      6
+     ]
+    },
+    "gegner": null,
+    "unterstuetzer": []
+   },
+   {
+    "k": "clans",
+    "konflikt": null,
+    "ziele": null,
+    "gegner": null,
+    "unterstuetzer": []
+   }
+  ],
+  "befunde": [
+   {
+    "zu": "Philippinische Regierung",
+    "text": "Viele Kämpfer haben Waffen abgegeben. Fachleute sagen: Die versprochene Hilfe für sie kam viel langsamer voran.",
+    "q": [
+     6,
+     11
+    ]
+   },
+   {
+    "zu": "Muslimische Rebellen",
+    "text": "Unabhängige Beobachter bestätigen: Die Hilfe hinkt hinterher. Offen ist, wer die übrigen Kämpfer sind. Eine Liste fehlte 2025.",
+    "q": [
+     2,
+     7,
+     11
+    ]
+   }
+  ],
+  "stimmen": [
+   {
+    "wer": "Familien in den Dörfern",
+    "text": "Geflohene erzählen von Schüssen und lauten Explosionen. Sie nahmen Wertsachen und Tiere mit.",
+    "q": [
+     2
+    ]
+   }
+  ],
+  "eckdaten": {
+   "beginn": {
+    "text": "etwa 1970",
+    "hinweis": "Aufstand muslimischer Rebellen",
+    "q": [
+     8
+    ]
+   },
+   "rechte": [],
+   "zivil": {
+    "text": "rund 1.100",
+    "von": 1124,
+    "bis": null,
+    "hinweis": "",
+    "q": [
+     "U"
+    ]
+   },
+   "soldaten": {
+    "text": "rund 9.800",
+    "von": 9831,
+    "bis": null,
+    "hinweis": "",
+    "q": [
+     "U"
+    ]
+   },
+   "gezaehlt": {
+    "ab": "Januar 1989",
+    "bis": "November 2026",
+    "gebiet": "muslimische Provinzen im Süden der Philippinen",
+    "gesamt": [
+     10796,
+     12967
+    ]
+   },
+   "anmerkung": "Die Datenbank beginnt 1989. Tote aus den Jahren davor fehlen.",
+   "quellen": {
+    "U": {
+     "hrsg": "UCDP, Universität Uppsala",
+     "titel": "Georeferenced Event Dataset 26.1 und Monatsdaten bis November 2026 (CC BY 4.0), eigene Auswertung",
+     "datum": "2026-11",
+     "url": "https://ucdp.uu.se/downloads/",
+     "kontext": "Forschungsprogramm in Schweden, das seit Jahrzehnten Kriegstote zählt."
+    }
+   },
+   "stand": "2026-12-23"
+  },
+  "zuletzt": [
+   {
+    "d": "2026-12-19",
+    "ort": [
+     "Shariff Aguak",
+     1628.1,
+     447
+    ],
+    "q": [
+     {
+      "h": "Philstar",
+      "d": "2026-12-20",
+      "k": "Philippinische Zeitung; stützt sich vor allem auf Armee und örtliche Behörden",
+      "u": "https://www.philstar.com/nation/2026/12/20/2578074/maguindanao-del-sur-evacuees-receive-relief-aid-after-clashes"
+     }
+    ],
+    "st": 7,
+    "satz": "Zwei Tage lang kämpft die Armee in drei Gemeinden gegen die BIFF. Mehr als tausend Menschen fliehen.",
+    "mehr": "Die BIFF lehnt den Frieden von 2014 ab. Die Armee setzte auch Hubschrauber ein und nennt einen getöteten Soldaten.",
+    "offen": "Wie viele Kämpfer starben. Örtliche Vertreter sprechen von sieben, bestätigt ist das nicht."
+   }
+  ],
+  "alt": "Bangsamoro",
+  "vl": "Philippinen",
+  "vo": "Bangsamoro"
+ },
+ "karte": {
+  "id": "bangsamoro",
+  "name": {
+   "$": "/text/name"
+  },
+  "land": {
+   "$": "/text/land"
+  },
+  "region": {
+   "$": "/text/region"
+  },
+  "art": {
+   "$": "/text/art"
+  },
+  "art2": {
+   "$": "/text/art2"
+  },
+  "kurz": {
+   "$": "/text/kurz"
+  },
+  "stand_datum": {
+   "$": "/text/stand_datum"
+  },
+  "beginn_jahr": {
+   "$": "/text/beginn_jahr"
+  },
+  "x": 1626.5,
+  "y": 444.4,
+  "bekannt": false,
+  "krise": "krieg",
+  "karte": {
+   "wer": "Philippinischer Staat VS muslimische Rebellen (MILF)",
+   "seit": {
+    "$": "/text/eckdaten/beginn/text"
+   },
+   "warum": "Die muslimischen Moro verloren viel Land an christliche Siedler. Um 1970 begann ihr Aufstand für einen eigenen Staat. 2014 kam Frieden mit Selbstverwaltung, doch viele Kämpfer sind noch nicht entwaffnet.",
+   "tote": "Belegt: rund 1.100 Zivilisten, rund 9.800 Kämpfer, gezählt ab 1989.",
+   "folgen": "Mindestens 7.600 neue Vertriebene in einem Monat."
+  },
+  "folgen": [
+   "flucht"
+  ],
+  "neu": "2026-12-20",
+  "sb": 6,
+  "nz": {
+   "d": "2026-12-19",
+   "k": "Mehr als tausend fliehen",
+   "o": {
+    "$": "/text/name"
+   }
+  },
+  "alt": {
+   "$": "/text/alt"
+  },
+  "vl": {
+   "$": "/text/vl"
+  },
+  "vo": {
+   "$": "/text/vo"
+  }
+ },
+ "teilen": {
+  "id": "bangsamoro",
+  "name": {
+   "$": "/text/name"
+  },
+  "land": {
+   "$": "/text/land"
+  },
+  "stand": {
+   "$": "/text/stand_datum"
+  },
+  "x": 1626.5,
+  "y": 444.4,
+  "seit": "1968",
+  "wer": {
+   "$": "/karte/karte/wer"
+  },
+  "warum": {
+   "$": "/karte/karte/warum"
+  },
+  "worum": {
+   "$": "/text/verlauf/worum"
+  },
+  "q": [
+   "Armi Beatriz E. Bayot für die Stabilisation Unit der britischen Regierung",
+   "taz",
+   "Daily Tribune",
+   "MindaNews"
+  ],
+  "st": [
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/0/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/0/satz"
+    },
+    "q": [
+     "Armi Beatriz E. Bayot für die Stabilisation Unit der britischen Regierung"
+    ],
+    "f": null,
+    "p": []
+   },
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/1/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/1/satz"
+    },
+    "q": [
+     "Daily Tribune"
+    ],
+    "f": {
+     "d": "bangsamoro/1/0",
+     "cap": "Mindanao, Jahr unbekannt: Kämpfer der Islamischen Befreiungsfront der Moro.",
+     "von": "Bangsamoro Information Office (BIO)",
+     "liz": "gemeinfrei",
+     "a": 0
+    },
+    "p": [
+     [
+      1609.3,
+      453.6
+     ],
+     [
+      1610,
+      452.9
+     ],
+     [
+      1610,
+      453.6
+     ],
+     [
+      1610,
+      454.3
+     ],
+     [
+      1614.2,
+      450.1
+     ],
+     [
+      1614.9,
+      446.6
+     ],
+     [
+      1614.9,
+      449.4
+     ],
+     [
+      1615.6,
+      449.4
+     ],
+     [
+      1615.6,
+      450.1
+     ],
+     [
+      1626.1,
+      438.9
+     ],
+     [
+      1626.8,
+      445.2
+     ],
+     [
+      1626.8,
+      446.6
+     ],
+     [
+      1627.5,
+      450.1
+     ],
+     [
+      1628.2,
+      444.5
+     ],
+     [
+      1628.2,
+      445.2
+     ],
+     [
+      1628.2,
+      445.9
+     ],
+     [
+      1628.2,
+      446.6
+     ],
+     [
+      1628.9,
+      445.2
+     ],
+     [
+      1628.9,
+      445.9
+     ],
+     [
+      1628.9,
+      446.6
+     ],
+     [
+      1628.9,
+      447.3
+     ],
+     [
+      1629.6,
+      447.3
+     ],
+     [
+      1630.3,
+      447.3
+     ],
+     [
+      1630.3,
+      448
+     ],
+     [
+      1631,
+      444.5
+     ],
+     [
+      1631,
+      452.9
+     ],
+     [
+      1631.7,
+      444.5
+     ],
+     [
+      1631.7,
+      452.2
+     ]
+    ]
+   },
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/2/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/2/satz"
+    },
+    "q": [
+     "UCDP"
+    ],
+    "f": {
+     "d": "bangsamoro/2/1",
+     "cap": "Iligan, 31. Mai 2017: Panzerfahrzeug auf dem Weg in den Kampf um Marawi.",
+     "von": "Phillippine Information Agency",
+     "liz": "gemeinfrei",
+     "a": 0
+    },
+    "p": [
+     [
+      1593.2,
+      452.2
+     ],
+     [
+      1595.3,
+      452.9
+     ],
+     [
+      1601.6,
+      463.4
+     ],
+     [
+      1603,
+      460.6
+     ],
+     [
+      1608.6,
+      453.6
+     ],
+     [
+      1609.3,
+      452.9
+     ],
+     [
+      1609.3,
+      453.6
+     ],
+     [
+      1610,
+      452.9
+     ],
+     [
+      1610,
+      453.6
+     ],
+     [
+      1610.7,
+      453.6
+     ],
+     [
+      1611.4,
+      452.9
+     ],
+     [
+      1611.4,
+      453.6
+     ],
+     [
+      1612.8,
+      452.9
+     ],
+     [
+      1614.2,
+      449.4
+     ],
+     [
+      1614.9,
+      449.4
+     ],
+     [
+      1614.9,
+      450.1
+     ],
+     [
+      1615.6,
+      448.7
+     ],
+     [
+      1615.6,
+      449.4
+     ],
+     [
+      1615.6,
+      450.1
+     ],
+     [
+      1616.3,
+      448.7
+     ],
+     [
+      1619.1,
+      437.5
+     ],
+     [
+      1619.8,
+      437.5
+     ],
+     [
+      1626.1,
+      437.5
+     ],
+     [
+      1626.1,
+      438.2
+     ],
+     [
+      1626.1,
+      438.9
+     ],
+     [
+      1626.8,
+      438.2
+     ],
+     [
+      1626.8,
+      438.9
+     ],
+     [
+      1626.8,
+      440.3
+     ],
+     [
+      1626.8,
+      449.4
+     ],
+     [
+      1627.5,
+      438.9
+     ],
+     [
+      1627.5,
+      443.8
+     ],
+     [
+      1627.5,
+      447.3
+     ],
+     [
+      1628.2,
+      445.9
+     ],
+     [
+      1628.2,
+      446.6
+     ],
+     [
+      1628.2,
+      451.5
+     ],
+     [
+      1628.9,
+      443.8
+     ],
+     [
+      1631,
+      445.9
+     ],
+     [
+      1631.7,
+      442.4
+     ],
+     [
+      1631.7,
+      444.5
+     ],
+     [
+      1631.7,
+      446.6
+     ],
+     [
+      1631.7,
+      451.5
+     ],
+     [
+      1632.4,
+      446.6
+     ]
+    ]
+   },
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/3/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/3/satz"
+    },
+    "q": [
+     "Daily Tribune"
+    ],
+    "f": {
+     "d": "bangsamoro/3/0",
+     "cap": "Marawi: zerstörte Häuser im Zentrum nach den Kämpfen von 2017.",
+     "von": "Philippine Information Agency",
+     "liz": "gemeinfrei",
+     "a": 0
+    },
+    "p": [
+     [
+      1608.6,
+      453.6
+     ],
+     [
+      1609.3,
+      452.9
+     ],
+     [
+      1609.3,
+      453.6
+     ],
+     [
+      1610,
+      452.9
+     ],
+     [
+      1610,
+      453.6
+     ],
+     [
+      1610.7,
+      453.6
+     ],
+     [
+      1612.8,
+      453.6
+     ],
+     [
+      1614.9,
+      446.6
+     ],
+     [
+      1614.9,
+      448.7
+     ],
+     [
+      1614.9,
+      449.4
+     ],
+     [
+      1615.6,
+      450.1
+     ],
+     [
+      1618.4,
+      438.9
+     ],
+     [
+      1625.4,
+      439.6
+     ],
+     [
+      1625.4,
+      440.3
+     ],
+     [
+      1625.4,
+      441
+     ],
+     [
+      1626.1,
+      440.3
+     ],
+     [
+      1626.8,
+      441
+     ],
+     [
+      1626.8,
+      444.5
+     ],
+     [
+      1626.8,
+      445.2
+     ],
+     [
+      1628.2,
+      445.2
+     ],
+     [
+      1628.2,
+      445.9
+     ],
+     [
+      1628.2,
+      446.6
+     ],
+     [
+      1628.9,
+      445.9
+     ],
+     [
+      1630.3,
+      448
+     ],
+     [
+      1631.7,
+      442.4
+     ],
+     [
+      1631.7,
+      444.5
+     ]
+    ]
+   },
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/4/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/4/satz"
+    },
+    "q": [
+     "Daily Tribune",
+     "MindaNews"
+    ],
+    "f": null,
+    "p": [
+     [
+      1609.3,
+      453.6
+     ],
+     [
+      1614.9,
+      450.1
+     ],
+     [
+      1625.4,
+      438.9
+     ],
+     [
+      1625.4,
+      447.3
+     ],
+     [
+      1626.1,
+      440.3
+     ],
+     [
+      1626.8,
+      440.3
+     ],
+     [
+      1626.8,
+      442.4
+     ],
+     [
+      1626.8,
+      451.5
+     ],
+     [
+      1627.5,
+      449.4
+     ],
+     [
+      1627.5,
+      450.8
+     ],
+     [
+      1628.2,
+      446.6
+     ],
+     [
+      1628.9,
+      447.3
+     ],
+     [
+      1630.3,
+      445.2
+     ]
+    ]
+   },
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/5/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/5/satz"
+    },
+    "q": [
+     "Philippine Daily Inquirer",
+     "Climate Conflict Action",
+     "ACLED"
+    ],
+    "f": null,
+    "p": [
+     [
+      1625.4,
+      438.2
+     ],
+     [
+      1625.4,
+      440.3
+     ],
+     [
+      1626.1,
+      438.2
+     ],
+     [
+      1626.1,
+      438.9
+     ],
+     [
+      1626.8,
+      443.8
+     ],
+     [
+      1626.8,
+      444.5
+     ],
+     [
+      1628.2,
+      446.6
+     ],
+     [
+      1628.2,
+      447.3
+     ],
+     [
+      1628.9,
+      445.2
+     ],
+     [
+      1629.6,
+      445.9
+     ],
+     [
+      1630.3,
+      452.2
+     ]
+    ]
+   },
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/6/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/6/satz"
+    },
+    "q": [
+     "ACLED"
+    ],
+    "f": null,
+    "p": [
+     [
+      1625.4,
+      438.2
+     ],
+     [
+      1625.4,
+      440.3
+     ],
+     [
+      1626.1,
+      438.2
+     ],
+     [
+      1626.1,
+      438.9
+     ],
+     [
+      1626.8,
+      443.8
+     ],
+     [
+      1626.8,
+      444.5
+     ],
+     [
+      1628.2,
+      446.6
+     ],
+     [
+      1628.2,
+      447.3
+     ],
+     [
+      1628.9,
+      445.2
+     ],
+     [
+      1629.6,
+      445.9
+     ],
+     [
+      1630.3,
+      452.2
+     ]
+    ]
+   },
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/7/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/7/satz"
+    },
+    "q": [
+     "Philstar",
+     "ACLED"
+    ],
+    "f": {
+     "d": "bangsamoro/7/0",
+     "cap": "Philippinen, 25. April 2026: Soldaten der Armee neben einem Panzerfahrzeug.",
+     "von": "Bentonitemilitaryfan",
+     "liz": "gemeinfrei",
+     "a": 0
+    },
+    "p": [
+     [
+      1625.4,
+      438.2
+     ],
+     [
+      1625.4,
+      440.3
+     ],
+     [
+      1626.1,
+      438.2
+     ],
+     [
+      1626.1,
+      438.9
+     ],
+     [
+      1626.8,
+      443.8
+     ],
+     [
+      1626.8,
+      444.5
+     ],
+     [
+      1628.2,
+      446.6
+     ],
+     [
+      1628.2,
+      447.3
+     ],
+     [
+      1628.9,
+      445.2
+     ],
+     [
+      1629.6,
+      445.9
+     ],
+     [
+      1630.3,
+      452.2
+     ]
+    ]
+   }
+  ],
+  "tote": [
+   {
+    "k": "Zivilisten",
+    "t": {
+     "$": "/text/eckdaten/zivil/text"
+    },
+    "h": ""
+   },
+   {
+    "k": "Soldaten und Kämpfer",
+    "t": {
+     "$": "/text/eckdaten/soldaten/text"
+    },
+    "h": ""
+   }
+  ],
+  "totq": [
+   "UCDP"
+  ],
+  "zeitraum": "Januar 1989 bis November 2026, muslimische Provinzen im Süden der Philippinen",
+  "anm": "Die Datenbank beginnt 1989. Tote aus den Jahren 1968 bis 1988 fehlen.",
+  "totst": {
+   "$": "/text/eckdaten/stand"
+  },
+  "narr": [
+   {
+    "n": {
+     "$": "/text/verlauf/gruppen/1/name"
+    },
+    "t": {
+     "$": "/text/narrative/0/konflikt/text"
+    },
+    "q": [
+     "MindaNews",
+     "VERA Files"
+    ]
+   },
+   {
+    "n": {
+     "$": "/text/verlauf/gruppen/0/name"
+    },
+    "t": {
+     "$": "/text/narrative/1/konflikt/text"
+    },
+    "q": [
+     "Daily Tribune"
+    ]
+   }
+  ],
+  "n": [
+   [
+    "Sultan Kudarat",
+    1627,
+    443.8
+   ],
+   [
+    "Cotabato",
+    1626.8,
+    444.3
+   ],
+   [
+    "Marawi",
+    1626.5,
+    438.5
+   ],
+   [
+    "Datu Piang",
+    1628.3,
+    445.8
+   ]
+  ],
+  "alt": {
+   "$": "/text/alt"
+  },
+  "vl": {
+   "$": "/text/vl"
+  },
+  "vo": {
+   "$": "/text/vo"
+  }
+ },
+ "suche": {
+  "g": [
+   "Philippinische Regierung",
+   "Muslimische Rebellen",
+   "Verfeindete Clans"
+  ],
+  "w": "Abdulraof Abschluss Abzugeben Action Allein Amayra Anton Autonomiegebiet BIFF Bangsamoro Beauftragter Befreiungsfront Brunei Christliche Clanfehde Clans Climate Conflict Davon Einigungen Enkel Entlassene Entlassenen Entwaffnung Entwicklungsgesellschaft Entwicklungsministerium Explosionen Fachkräfte Familienverbände Fehden Feindschaften Friedensdienstes Friedensschluss Gedächtnis Gefechten Gegenzug Hallen Hilfen Hochschulen Indigene Indonesien Inselstaat Investition Jahrtausendwende Japan Jeder Kleinstadt Lagdameo MILF MNLF Macacua Maguindanao Malaysia Marcos Militärchef MindaNews Mindanao Mindanaos Mitgefühl Moro Moro-Befreiungsfront Moro-Islamische Muslimen Muslimische Norwegen Offene Philippinen Philippinische Rivalität Schießerei Schlussabkommen Schüssen Seinen Sorge Statt Tiere Tugunan US-Kolonialverwaltung Unabhängige Vatican Vereinbarte Vereinbarung Verfeindete Vermittelte Vertreibungen Vorfall Wallert Wertsachen Zivilen"
+ }
+}

@@ -1,0 +1,866 @@
+{
+ "id": "malawi",
+ "text": {
+  "id": "malawi",
+  "name": "Malawi",
+  "land": "Malawi",
+  "region": "Südliches Afrika",
+  "lat": -14.8,
+  "lon": 34.6,
+  "alltag_land": "Malawi",
+  "art": "versorgung",
+  "art2": "zuflucht",
+  "kurz": "In Malawi gehen vor der Ernte die Vorräte aus, dem Staat fehlt Geld für Importe. Im Flüchtlingslager Dzaleka verlieren viele Menschen die Nahrungshilfe.",
+  "beginn_jahr": 2023,
+  "dauer_worte": "Hunger vor der Ernte fast jedes Jahr, seit der starken Abwertung der Währung 2023 verschärft",
+  "reichweite": "land",
+  "verlauf": {
+   "wo": "Land im Südosten von Afrika, am großen Malawisee, neben Mosambik.",
+   "worum": "Vor der nächsten Ernte gehen in Malawi Essen und Geld aus.",
+   "menschen": "Manche Familien essen nur noch Mangos und wilde Knollen. Auch Geflüchtete verlieren ihre Hilfe.",
+   "bleibt": "Dürren und Stürme zerstören immer wieder Felder. Dem Staat fehlt Geld für Mais und Treibstoff.",
+   "gruppen": [
+    {
+     "k": "familien",
+     "typ": "menschen",
+     "name": "Familien in Malawi",
+     "wer": "Viele leben von dem Mais, den sie selbst anbauen.",
+     "will": "Eine Mutter wartet auf die versprochene Hilfe.",
+     "q": [
+      3,
+      5
+     ],
+     "helfer": [
+      {
+       "wer": "Weltbank",
+       "womit": "Sie bezahlt Bargeld für arme Familien.",
+       "grund": null,
+       "eigen": null,
+       "q": [
+        4
+       ],
+       "kurz": "Weltbank",
+       "ab": 2026
+      },
+      {
+       "wer": "Deutschland",
+       "womit": "Es sagte Ende 2025 Geld zu: für arme Familien, Bauern und Gesundheit.",
+       "grund": "Deutschland sagt: Das Leben aller Menschen in Malawi soll besser werden.",
+       "eigen": null,
+       "q": [
+        9
+       ],
+       "kurz": "Deutschland",
+       "ab": 2025
+      }
+     ],
+     "anders": null
+    },
+    {
+     "k": "gefl",
+     "typ": "menschen",
+     "name": "Geflüchtete im Lager",
+     "wer": "Sie leben im Lager Dzaleka. Sie flohen vor Krieg und Völkermord.",
+     "will": "Ein früherer Flüchtling fordert, dass sie arbeiten dürfen.",
+     "q": [
+      2
+     ],
+     "helfer": [
+      {
+       "wer": "Welternährungsprogramm",
+       "womit": "Es gibt den Ärmsten im Lager Geld für die Hälfte ihres Essens.",
+       "grund": "Das ist Auftrag der Vereinten Nationen: Ihre Charta verlangt, Frieden zu sichern und bei Not zusammenzuarbeiten.",
+       "eigen": null,
+       "q": [
+        6,
+        12
+       ],
+       "kurz": "Vereinte Nationen",
+       "ab": 2022
+      }
+     ],
+     "anders": {
+      "text": "Hilfsgruppen wollen, dass Geflüchtete arbeiten dürfen. Die Regierung hält an ihrer Pflicht zum Leben im Lager fest.",
+      "q": [
+       2,
+       11
+      ]
+     }
+    },
+    {
+     "k": "regierung",
+     "typ": "regierung",
+     "name": "Regierung von Malawi",
+     "wer": "Sie verteilt Geld und Mais an arme Familien.",
+     "will": "Sie sagt, vor allem Krisen im Ausland seien schuld.",
+     "q": [
+      4,
+      8
+     ],
+     "helfer": [
+      {
+       "wer": "Weltbank",
+       "womit": "Sie gibt Geld für Hilfe in der Hungerzeit.",
+       "grund": null,
+       "eigen": null,
+       "q": [
+        4
+       ],
+       "kurz": "Weltbank",
+       "ab": 2026
+      },
+      {
+       "wer": "Deutschland",
+       "womit": "Es sagte Ende 2025 Geld für Familien, Bauern und Gesundheit zu.",
+       "grund": {
+        "$": "/text/verlauf/gruppen/0/helfer/1/grund"
+       },
+       "eigen": null,
+       "q": [
+        9
+       ],
+       "kurz": "Deutschland",
+       "ab": 2025
+      }
+     ],
+     "anders": {
+      "text": "Der Weltwährungsfonds verlangt Reformen für neues Geld. Die Regierung sagt: Keine Reformen, die den Menschen schaden.",
+      "q": [
+       1
+      ]
+     }
+    },
+    {
+     "k": "un",
+     "typ": "helfer",
+     "name": "Vereinte Nationen",
+     "wer": "Ihr Welternährungsprogramm hilft den Menschen im Lager.",
+     "will": null,
+     "q": [
+      6
+     ],
+     "helfer": [],
+     "anders": null
+    }
+   ],
+   "stationen": [
+    {
+     "jahr": "1994",
+     "satz": "Seit diesem Jahr fliehen Menschen vor Völkermord und Krieg nach Malawi. Viele leben im Lager Dzaleka.",
+     "warum": null,
+     "q": [
+      2
+     ],
+     "lage": [
+      [
+       "un",
+       "hilfe",
+       "gefl"
+      ]
+     ],
+     "nr": "n0",
+     "text": "Seit 1994 fliehen Menschen vor Völkermord und Krieg in der Region der Großen Seen nach Malawi. Viele leben im Lager Dzaleka [2]."
+    },
+    {
+     "jahr": "2023",
+     "satz": "Geflüchtete müssen nun im Lager wohnen. Viele dürfen deshalb nicht arbeiten.",
+     "warum": null,
+     "q": [
+      2
+     ],
+     "lage": [
+      [
+       "regierung",
+       "druck",
+       "gefl"
+      ]
+     ],
+     "nr": "0",
+     "text": "Ab 2023 setzt der Staat durch, dass Geflüchtete dort wohnen müssen. Viele dürfen deshalb nicht arbeiten und brauchen Hilfe [2]."
+    },
+    {
+     "jahr": "2023",
+     "satz": "Das Geld in Malawi verliert stark an Wert.",
+     "warum": "Die Zentralbank senkt den Wert. Dem Land fehlen Dollar für Einkäufe im Ausland.",
+     "q": [
+      1
+     ],
+     "lage": [],
+     "nr": "1",
+     "beginn": {
+      "$": "/text/eckdaten/beginn/hinweis"
+     },
+     "text": "Auch das übrige Land gerät unter Druck. Stürme, Fluten und Dürren haben Felder zerstört. Die Zentralbank wertet die Währung stark ab, für Einkäufe im Ausland fehlen Dollar [1]."
+    },
+    {
+     "jahr": "2025",
+     "satz": "Ein wichtiger Kredit endet zu früh. Auch reiche Länder kürzen ihre Hilfe.",
+     "warum": null,
+     "q": [
+      1
+     ],
+     "lage": [],
+     "nr": "2",
+     "text": "2025 kürzen Großbritannien und die USA ihre Hilfe. Auch ein wichtiger Kredit endet früher als geplant [1]."
+    },
+    {
+     "jahr": "Mai 2025",
+     "satz": "Ein Kreditprogramm des Internationalen Währungsfonds endet vorzeitig.",
+     "warum": null,
+     "q": [
+      1
+     ],
+     "lage": [],
+     "nr": "n1",
+     "text": "Es ist das Kreditprogramm des Internationalen Währungsfonds, das im Mai 2025 vorzeitig ausläuft [1]."
+    },
+    {
+     "jahr": "2026",
+     "satz": "Die Regierung gibt armen Familien Geld. Im Lager bekommen nur noch die Ärmsten Hilfe.",
+     "warum": "Dem Staat fehlt viel Mais im Vorrat. Auch für das Lager fehlt Geld.",
+     "q": [
+      4,
+      6,
+      11
+     ],
+     "lage": [
+      [
+       "regierung",
+       "hilfe",
+       "familien"
+      ],
+      [
+       "un",
+       "hilfe",
+       "gefl"
+      ]
+     ],
+     "nr": "3",
+     "text": "Vor der nächsten Ernte fehlt dem Staat viel Mais. Die Regierung gibt armen Familien Geld. Im Lager bekommen nur noch die Ärmsten Hilfe, weil auch dafür Geld fehlt [4][6][11]."
+    },
+    {
+     "jahr": "17. Dezember 2026",
+     "satz": "Die Regierung startet in Thyolo ihr Hilfsprogramm für die Hungermonate.",
+     "warum": null,
+     "q": [
+      4
+     ],
+     "lage": [
+      [
+       "regierung",
+       "hilfe",
+       "familien"
+      ]
+     ],
+     "nr": "n2",
+     "text": "Im Dezember startet die Regierung in Thyolo ihr Hilfsprogramm für die Hungermonate, die Zeit bis zur nächsten Ernte [3][4]."
+    }
+   ]
+  },
+  "entstehung": "Viele Familien in Malawi leben von der eigenen Maisernte. Reicht sie nicht, müssen sie in den Monaten vor der nächsten Ernte teuer zukaufen [3]. Wirbelstürme, Fluten und Dürren haben immer wieder Felder zerstört [1]. Dazu kommt eine Geldkrise: Die Zentralbank wertete die Währung im November 2023 stark ab, im Mai 2025 endete ein Kreditprogramm des Internationalen Währungsfonds vorzeitig. Dem Land fehlen Dollar für Treibstoff und andere Importe, und Großbritannien und die USA kürzen ihre Hilfe [1]. Im Lager Dzaleka leben Menschen, die seit 1994 vor Völkermord und Krieg in der Region der Großen Seen geflohen sind. Seit 2023 setzt der Staat durch, dass Geflüchtete dort wohnen müssen. Viele dürfen deshalb nicht arbeiten und sind auf Hilfe angewiesen [2].",
+  "stand": "Am 17. Dezember 2026 startete die Regierung in Thyolo ihr Hilfsprogramm für die Hungermonate. Familien bekommen zuerst Bargeld, Mais soll ab Januar folgen [4]. Der staatlichen Getreidereserve fehlten Anfang Dezember noch rund drei Viertel des geplanten Maises [4]. Manche warteten seit November auf Hilfe. Im äußersten Süden aßen Menschen nach Angaben eines traditionellen Oberhaupts wilde Knollen und Mangos [5]. Mais verteuerte sich von Juni bis Oktober um etwa vierzig Prozent, obwohl die Ernte 2026 besser ausfiel als die davor [7]. Treibstoff ist seit Längerem knapp. Die Regierung nennt als Gründe fehlende Devisen und den Krieg im Nahen Osten [8]. In Dzaleka hilft das Welternährungsprogramm seit November nur noch Menschen, die als besonders bedürftig eingestuft sind [6]. Auch dafür reicht das Geld bisher nicht [11].",
+  "stand_datum": "2026-12-17",
+  "ausblick": "Am knappsten wird es zwischen Januar und März 2027 [7]. Erst ab April bringen frischer Mais und die neue Ernte Entlastung [3]. Wegen des Wetterphänomens El Niño erwarten Fachleute im Süden und in der Mitte zu wenig Regen und eine schwache Ernte 2027 [3][7]. Für die halben Rationen in Dzaleka fehlen dem Welternährungsprogramm bis Mai 3,4 Millionen US-Dollar, volle Rationen würden weitere sechs Millionen kosten [11]. Viel hängt davon ab, ob sich die Regierung mit dem Internationalen Währungsfonds einigt [8] und ob der Mais pünktlich ankommt.",
+  "umstritten": "Umstritten ist, wer die Geldnot zu verantworten hat. Die heutige Regierung nennt vor allem äußere Gründe [8]. Der malawische Journalist Joseph Kayira beschreibt auch hausgemachte: Kritiker warfen der Vorgängerregierung Zögern, Vetternwirtschaft und Skandale bei öffentlichen Aufträgen vor [1].",
+  "blickwinkel": [
+   {
+    "wer": "Mary Benito, Mutter aus dem Distrikt Salima",
+    "sicht": "Sie erzählt, ihre sechs Kinder hätten an den meisten Tagen nur Mangos gegessen. Findet sie Gelegenheitsarbeit, kauft sie Mais, sonst bleibt der Topf leer. Auf die zugesagte Hilfe wartete sie Mitte Dezember noch.",
+    "q": [
+     5
+    ]
+   },
+   {
+    "wer": "Innocent Magambi, früher selbst Flüchtling, Organisation Inua Advocacy",
+    "sicht": "Er fürchtet, dass Not und Verzweiflung im Lager wachsen, wenn Zehntausende keine Nahrungshilfe mehr bekommen. Geflüchtete sollten arbeiten und ihre Fähigkeiten nutzen dürfen, statt von schrumpfender Hilfe abzuhängen.",
+    "q": [
+     2,
+     11
+    ]
+   },
+   {
+    "wer": "Regierung von Malawi",
+    "sicht": "Ihr Sprecher räumt ein, dass das Leben hart geworden ist. Schuld seien der Krieg im Nahen Osten, fehlende Devisen und die Abhängigkeit von Importen. Man fördere Gold, Bewässerung und spreche mit dem Währungsfonds.",
+    "q": [
+     8
+    ]
+   }
+  ],
+  "groesse": [
+   {
+    "worte": "Ungefähr jeder siebte Mensch im Land hat bis zur nächsten Ernte nicht verlässlich genug zu essen.",
+    "beleg": {
+     "zahl": "rund 2,6 Mio. Menschen, 14 %",
+     "bezug": "IPC-Stufe 3 oder schlimmer, Prognose Oktober 2026 bis März 2027; im Vorjahr waren es rund 4 Mio.",
+     "stand": "2026-12-16",
+     "q": [
+      7
+     ]
+    }
+   },
+   {
+    "worte": "Im Lager Dzaleka leben mindestens fünfmal so viele Menschen, wie es aufnehmen sollte.",
+    "beleg": {
+     "zahl": "mehr als 65.000 Menschen, geplant waren 10.000 bis 12.000",
+     "bezug": "Rechenweg: 65.000 geteilt durch 12.000 = 5,4",
+     "stand": "2026-11-13",
+     "q": [
+      6,
+      2
+     ]
+    }
+   },
+   {
+    "worte": "Fast die Hälfte der Menschen im Lager fällt aus der Nahrungshilfe, die anderen erhalten nur die Hälfte des Nötigen.",
+    "beleg": {
+     "zahl": "35.000 von mehr als 65.000 Menschen, 8 US-Dollar im Monat, 50 % des Bedarfs",
+     "bezug": "Hilfe des Welternährungsprogramms ab November 2026; Rechenweg: 30.000 von 65.000 = 46 % ohne Hilfe",
+     "stand": "2026-11-13",
+     "q": [
+      6
+     ]
+    }
+   }
+  ],
+  "warum": {
+   "text": "CARE lässt jährlich auswerten, über welche Krisen Online-Medien am wenigsten berichten. Malawi lag 2025 auf Platz vier der am wenigsten beachteten Krisen, viel Raum bekamen die palästinensischen Gebiete, Syrien und die Ukraine. CARE brachte deshalb eigens Journalisten ins Land, damit Menschen in Österreich und Deutschland davon erfahren [10]. Auf Deutsch fanden sich eine Reportage der Wiener Zeitung Die Presse und ein Überblick von ZDFheute, zur Mais- und Treibstoffkrise vom Dezember 2026 aber kein Bericht.",
+   "gruende": [
+    "ueberlagerung",
+    "dauer",
+    "anlass"
+   ],
+   "art": "belegt"
+  },
+  "deutschland": {
+   "text": "Deutschland arbeitet seit über sechzig Jahren mit Malawi zusammen. Im Dezember 2025 sagte die Bundesregierung in Bonn 68,8 Millionen Euro zu. Ein Teil fließt in das staatliche Programm, das sehr armen Familien regelmäßig Bargeld auszahlt. Weitere Schwerpunkte sind Gesundheit, Ernährung und der Kampf gegen Korruption [9]."
+  },
+  "deutsch_lesen": [
+   {
+    "medium": "Die Presse (Pressespiegel bei CARE)",
+    "titel": "Wo die Flusspferde vor der Flut warnen",
+    "datum": "2025-11-09",
+    "url": "https://care.at/wp-content/uploads/2025/12/20251109_DIEPRESSE.pdf"
+   },
+   {
+    "medium": "ZDFheute",
+    "titel": "Care-Report: Wo humanitäre Krisen unsichtbar bleiben",
+    "datum": "2026-01-28",
+    "url": "https://www.zdfheute.de/politik/ausland/care-report-vergessene-humanitaere-krisen-2025-afrika-nordkorea-honduras-100.html"
+   }
+  ],
+  "echo": {
+   "bundestag": {
+    "n": 0,
+    "titel": "„Malawi“"
+   },
+   "wiki": {
+    "n": null,
+    "text": "Einen eigenen Artikel zu diesem Konflikt haben wir in der deutschen Wikipedia nicht gefunden."
+   }
+  },
+  "quellen": [
+   {
+    "n": 1,
+    "titel": "Malawi's economic crisis: Can recovery begin? (Joseph Kayira)",
+    "hrsg": "African Arguments",
+    "datum": "2026-08-14",
+    "url": "https://africanarguments.org/?p=48202",
+    "typ": "medien",
+    "kontext": "Analyse eines malawischen Journalisten, nennt äußere Schocks und hausgemachte Fehler"
+   },
+   {
+    "n": 2,
+    "titel": "Dzaleka refugees at risk as WFP faces K19bn shortfall (Andrew Viano)",
+    "hrsg": "The Nation (Malawi)",
+    "datum": "2026-02-08",
+    "url": "https://mwnation.com/dzaleka-refugees-at-risk-as-wfp-faces-k19bn-shortfall/",
+    "typ": "medien",
+    "kontext": "Unabhängige Tageszeitung in Malawi, mit Stimmen aus dem Lager"
+   },
+   {
+    "n": 3,
+    "titel": "Crisis (IPC Phase 3) persists as purchasing power declines in the south and central, November 2026 – May 2027",
+    "hrsg": "FEWS NET",
+    "datum": "2026-11",
+    "url": "https://fews.net/southern-africa/malawi/key-message-update/november-2026",
+    "typ": "forschung",
+    "kontext": "Von den USA finanziertes Frühwarnsystem, beruht auf Wetter-, Preis- und Felddaten"
+   },
+   {
+    "n": 4,
+    "titel": "Govt launches food relief amid NFRA maize shortfall",
+    "hrsg": "The Nation (Malawi)",
+    "datum": "2026-12-18",
+    "url": "https://mwnation.com/govt-launches-food-relief-amid-nfra-maize-shortfall/",
+    "typ": "medien",
+    "kontext": "Tageszeitung, berichtet vom Start und nennt auch Lücken; Getreidereserve: 230.000 von 300.000 t fehlen"
+   },
+   {
+    "n": 5,
+    "titel": "Hungry, waiting, forgotten (Andrew Viano)",
+    "hrsg": "The Nation (Malawi)",
+    "datum": "2026-12-13",
+    "url": "https://mwnation.com/hungry-waiting-forgotten/",
+    "typ": "medien",
+    "kontext": "Reportage mit Stimmen Betroffener und Antwort der Behörde, kurz vor dem Programmstart"
+   },
+   {
+    "n": 6,
+    "titel": "Funding Shortages Force WFP to Prioritise Food Assistance for Refugees in Malawi",
+    "hrsg": "Welternährungsprogramm (WFP)",
+    "datum": "2026-11-13",
+    "url": "https://www.wfp.org/news/funding-shortages-force-wfp-prioritise-food-assistance-refugees-malawi",
+    "typ": "un",
+    "kontext": "Mitteilung von WFP, UNHCR und Flüchtlingsbehörde, zugleich Bitte um Geld"
+   },
+   {
+    "n": 7,
+    "titel": "GIEWS Country Brief: Malawi, 16 December 2026",
+    "hrsg": "UN-Ernährungsorganisation (FAO), bei ReliefWeb",
+    "datum": "2026-12-16",
+    "url": "https://reliefweb.int/report/malawi/giews-country-brief-malawi-16-december-2026",
+    "typ": "un",
+    "kontext": "Nüchterner Lagebericht zu Ernte, Preisen und Wetter, stützt sich auch auf amtliche Zahlen"
+   },
+   {
+    "n": 8,
+    "titel": "Malawi govt admits hardship: Namalomba promises fuel relief within days",
+    "hrsg": "Nyasa Times",
+    "datum": "2026-11-29",
+    "url": "https://www.nyasatimes.com/malawi-govt-admits-hardship-namalomba-promises-fuel-relief-within-days/",
+    "typ": "medien",
+    "kontext": "Malawisches Onlinemedium, berichtet von einem Pressetermin des Regierungssprechers"
+   },
+   {
+    "n": 9,
+    "titel": "Joint Press Release on the Malawi-German Bilateral Negotiations on Development Cooperation",
+    "hrsg": "Finanzministerium von Malawi und Bundesregierung",
+    "datum": "2025-12-03",
+    "url": "https://finance.gov.mw/documents/uploads/2025-12/Joint%20Press%20Statement%20Malawi-German%20Negotiations%202025%20Entwurf%202611_213.pdf",
+    "typ": "staat",
+    "kontext": "Gemeinsame Erklärung beider Regierungen, stellt die Zusammenarbeit positiv dar"
+   },
+   {
+    "n": 10,
+    "titel": "CARE Krisenreport 2025: Zehn humanitäre Katastrophen, die 2025 keine Schlagzeilen machten",
+    "hrsg": "CARE Österreich",
+    "datum": "2026-01",
+    "url": "https://care.at/wp-content/uploads/2026/01/Krisenreport_25_AT_web.pdf",
+    "typ": "ngo",
+    "kontext": "Auswertung von Online-Artikeln in fünf Sprachen, darunter Deutsch, Januar bis September 2025"
+   },
+   {
+    "n": 11,
+    "titel": "Funding decrease puts millions of lives at risk (Andrew Viano)",
+    "hrsg": "The Nation (Malawi)",
+    "datum": "2026-12-20",
+    "url": "https://mwnation.com/funding-decrease-puts-millions-of-lives-at-risk/",
+    "typ": "medien",
+    "kontext": "Gibt den Dezemberbericht des Welternährungsprogramms und die Antwort der Behörde wieder"
+   },
+   {
+    "n": 12,
+    "titel": "Charta der Vereinten Nationen, Kapitel I: Ziele und Grundsätze",
+    "hrsg": "Vereinte Nationen",
+    "datum": "1945-06-26",
+    "url": "https://www.un.org/en/about-us/un-charter/chapter-1",
+    "typ": "un",
+    "kontext": "Gründungsvertrag von 1945. Er nennt die Ziele der Vereinten Nationen, nicht diesen Ort."
+   }
+  ],
+  "opfer": null,
+  "narrative": [
+   {
+    "k": "regierung",
+    "konflikt": {
+     "text": "Die Regierung sagt, schuld seien der Krieg im Nahen Osten, zu wenige Dollar und viele Einfuhren.",
+     "q": [
+      8
+     ]
+    },
+    "ziele": {
+     "text": "Sie will mit Gold, Bergbau und besseren Feldern mehr Geld ins Land holen.",
+     "q": [
+      8
+     ]
+    },
+    "gegner": null,
+    "unterstuetzer": [
+     {
+      "wer": "Deutschland",
+      "konflikt": null,
+      "ziele": {
+       "text": "Deutschland sagt, das Leben aller Menschen in Malawi solle besser werden.",
+       "q": [
+        9
+       ]
+      },
+      "gegner": null
+     }
+    ]
+   }
+  ],
+  "befunde": [
+   {
+    "zu": "Familien in Malawi",
+    "text": "Der Hunger ist belegt. Millionen Menschen in Malawi haben bis zur nächsten Ernte zu wenig.",
+    "q": [
+     5,
+     11
+    ]
+   },
+   {
+    "zu": "Geflüchtete im Lager",
+    "text": "Die Regel gibt es. Wegen fehlendem Geld bekommt seit November 2026 nur noch ein Teil von ihnen Essen.",
+    "q": [
+     2,
+     6
+    ]
+   },
+   {
+    "zu": "Regierung von Malawi",
+    "text": "Krisen im Ausland und Stürme schadeten Malawi. Kritiker werfen der früheren Regierung auch Fehler vor, etwa Vetternwirtschaft und Korruption.",
+    "q": [
+     1,
+     8
+    ]
+   },
+   {
+    "zu": "Vereinte Nationen",
+    "text": "Ein großer Grund sind Kürzungen der Vereinigten Staaten. Das Geld für das Flüchtlingshilfswerk ist fast verschwunden.",
+    "q": [
+     2,
+     6
+    ]
+   }
+  ],
+  "stimmen": [
+   {
+    "wer": "Familien in Malawi",
+    "text": "Mary Benito hat sechs Kinder. Sie erzählt: Heute gab es nur Mangos zu essen.",
+    "q": [
+     5
+    ]
+   },
+   {
+    "wer": "Familien in Malawi",
+    "text": "Sie steht auf der Liste für Hilfe und wartet noch darauf.",
+    "q": [
+     5
+    ]
+   },
+   {
+    "wer": "Geflüchtete im Lager",
+    "text": "Ihr Fürsprecher Magambi sagt: Lasst Geflüchtete arbeiten, dann können sie sich selbst helfen.",
+    "q": [
+     2,
+     11
+    ]
+   },
+   {
+    "wer": "Geflüchtete im Lager",
+    "text": "Seit 2023 müssen sie im Lager leben. Arbeiten außerhalb ist kaum erlaubt.",
+    "q": [
+     2,
+     11
+    ]
+   },
+   {
+    "wer": "Vereinte Nationen",
+    "text": "Sie sagen: Uns fehlt Geld. Wir können nur noch den Ärmsten im Lager helfen, und auch das nur halb.",
+    "q": [
+     6
+    ]
+   },
+   {
+    "wer": "Vereinte Nationen",
+    "text": "Ohne mehr Geld drohen Hunger und Leid für alle anderen im Lager.",
+    "q": [
+     6,
+     11
+    ]
+   }
+  ],
+  "eckdaten": {
+   "beginn": {
+    "text": "2023",
+    "hinweis": "Geldkrise, gekürzte Hilfe und zerstörte Ernten",
+    "q": [
+     2
+    ]
+   },
+   "rechte": [
+    {
+     "text": "Geflüchtete müssen im Lager wohnen. Viele dürfen deshalb nicht arbeiten.",
+     "q": [
+      2
+     ]
+    }
+   ],
+   "kein": {
+    "text": "Hier geht es nicht um einen Krieg vor Ort",
+    "hinweis": "Hier geht es um Hunger und gekürzte Hilfe."
+   },
+   "anmerkung": "",
+   "quellen": {},
+   "stand": "2026-12-23"
+  },
+  "zuletzt": [
+   {
+    "d": "2026-12-17",
+    "ort": [
+     "Thyolo",
+     1131.6,
+     617.7
+    ],
+    "q": [
+     {
+      "h": "The Nation (Malawi)",
+      "d": "2026-12-18",
+      "k": "Tageszeitung, berichtet vom Start und nennt auch Lücken; Getreidereserve: 230.000 von 300.000 t fehlen",
+      "u": "https://mwnation.com/govt-launches-food-relief-amid-nfra-maize-shortfall/"
+     }
+    ],
+    "st": 6,
+    "satz": "Die Regierung startet in Thyolo ihr Hilfsprogramm für die Hungermonate. Es soll 2,6 Millionen Menschen erreichen.",
+    "mehr": "Zuerst gibt es Bargeld, ab dem 1. Januar 2027 auch Mais. Ein Bericht rechnet bis März mit vier Millionen Menschen, denen Essen fehlt.",
+    "offen": "Ob der Mais reicht. Der staatlichen Reserve fehlen 230.000 von 300.000 Tonnen."
+   }
+  ],
+  "vl": "Malawi"
+ },
+ "karte": {
+  "id": "malawi",
+  "name": {
+   "$": "/text/name"
+  },
+  "land": {
+   "$": "/text/land"
+  },
+  "region": {
+   "$": "/text/region"
+  },
+  "art": {
+   "$": "/text/art"
+  },
+  "art2": {
+   "$": "/text/art2"
+  },
+  "kurz": {
+   "$": "/text/kurz"
+  },
+  "stand_datum": {
+   "$": "/text/stand_datum"
+  },
+  "beginn_jahr": {
+   "$": "/text/beginn_jahr"
+  },
+  "x": 1129,
+  "y": 608.4,
+  "bekannt": false,
+  "krise": "politik",
+  "unter": "Wirtschaftskrise",
+  "karte": {
+   "wer": "Kein Kampf zweier Seiten;;Betroffen: Familien und Geflüchtete",
+   "seit": {
+    "$": "/text/eckdaten/beginn/text"
+   },
+   "warum": "Stürme, Fluten und Dürren zerstörten immer wieder Ernten. Dazu verlor die Währung an Wert, dem Staat fehlen Dollar für Importe, und Geberländer kürzen ihre Hilfe.",
+   "tote": "Keine geprüfte Zahl.",
+   "folgen": "Rund 2,6 Millionen Menschen haben nicht genug zu essen."
+  },
+  "folgen": [
+   "hunger",
+   "flucht"
+  ],
+  "neu": "2026-12-20",
+  "sb": 35,
+  "nz": {
+   "d": "2026-12-17",
+   "k": "Hilfe für die Hungermonate"
+  },
+  "vl": {
+   "$": "/text/vl"
+  }
+ },
+ "teilen": {
+  "id": "malawi",
+  "name": {
+   "$": "/text/name"
+  },
+  "land": {
+   "$": "/text/land"
+  },
+  "stand": {
+   "$": "/text/stand_datum"
+  },
+  "x": 1129,
+  "y": 608.4,
+  "seit": {
+   "$": "/text/eckdaten/beginn/text"
+  },
+  "wer": {
+   "$": "/karte/karte/wer"
+  },
+  "warum": {
+   "$": "/karte/karte/warum"
+  },
+  "worum": {
+   "$": "/text/verlauf/worum"
+  },
+  "q": [
+   "FEWS NET",
+   "African Arguments",
+   "The Nation"
+  ],
+  "st": [
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/0/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/0/satz"
+    },
+    "q": [
+     "The Nation"
+    ],
+    "f": null,
+    "p": []
+   },
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/1/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/1/satz"
+    },
+    "q": [
+     "The Nation"
+    ],
+    "f": {
+     "d": "malawi/1/0",
+     "cap": "Lager Dzaleka, 2. November 2024: Häuser der Geflüchteten.",
+     "von": "Lameck Masina",
+     "liz": "gemeinfrei",
+     "a": 1
+    },
+    "p": []
+   },
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/2/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/2/satz"
+    },
+    "q": [
+     "African Arguments"
+    ],
+    "f": null,
+    "p": []
+   },
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/3/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/3/satz"
+    },
+    "q": [
+     "African Arguments"
+    ],
+    "f": null,
+    "p": []
+   },
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/4/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/4/satz"
+    },
+    "q": [
+     "African Arguments"
+    ],
+    "f": null,
+    "p": []
+   },
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/5/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/5/satz"
+    },
+    "q": [
+     "The Nation",
+     {
+      "$": "/text/verlauf/gruppen/1/helfer/0/wer"
+     }
+    ],
+    "f": null,
+    "p": []
+   },
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/6/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/6/satz"
+    },
+    "q": [
+     "The Nation"
+    ],
+    "f": null,
+    "p": []
+   }
+  ],
+  "tote": [],
+  "totq": [],
+  "zeitraum": "",
+  "anm": "",
+  "totst": {
+   "$": "/text/eckdaten/stand"
+  },
+  "narr": [
+   {
+    "n": {
+     "$": "/text/verlauf/gruppen/2/name"
+    },
+    "t": {
+     "$": "/text/narrative/0/konflikt/text"
+    },
+    "q": [
+     "Nyasa Times"
+    ]
+   }
+  ],
+  "n": [
+   [
+    "Lager Dzaleka",
+    1125.3,
+    600
+   ],
+   [
+    "Lilongwe",
+    1124.8,
+    602.2
+   ],
+   [
+    "Blantyre",
+    1131,
+    615.6
+   ]
+  ],
+  "vl": {
+   "$": "/text/vl"
+  }
+ },
+ "suche": {
+  "g": [
+   "Regierung von Malawi",
+   "Vereinte Nationen"
+  ],
+  "w": "Abhängigkeit Abwertung Advocacy Arbeiten Aufträgen Bargeld Bedarfs Benito Bewässerung CARE Devisen Dzaleka Dürren Einfuhren Einkäufe Entlastung Ernährung Essens Fehler Findet Flüchtling Flüchtlingshilfswerk Flüchtlingslager Fähigkeiten Fürsprecher Geldkrise Geldnot Gelegenheitsarbeit Gesundheit Getreidereserve Großen Hilfsgruppen Hilfsprogramm Hungermonate Hungerzeit Importe Importen Innocent Inua Journalist Kayira Keine Knollen Korruption Kreditprogramm Kürzungen Lasst Leid Längerem Magambi Mais Mais- Maisernte Maises Malawi Malawisee Mangos Mary Mosambik Niño Nötigen Oberhaupts Online-Medien Pflicht Presse Rationen Reformen Regel Reicht Salima Schwerpunkte Seen Skandale Stürme Südliches Thyolo Topf Treibstoffkrise Ungefähr Verzweiflung Vetternwirtschaft Vorgängerregierung Vorrat Weitere Weltbank Welternährungsprogramms Weltwährungsfonds Wetterphänomens Wiener Wirbelstürme Währung Währungsfonds Zentralbank Zögern Ärmsten Österreich Überblick"
+ }
+}

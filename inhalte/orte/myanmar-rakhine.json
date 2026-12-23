@@ -1,0 +1,1800 @@
+{
+ "id": "myanmar-rakhine",
+ "text": {
+  "id": "myanmar-rakhine",
+  "name": "Myanmar, Rakhine",
+  "land": "Myanmar",
+  "region": "Südostasien und Pazifik",
+  "lat": 20.4,
+  "lon": 93.2,
+  "alltag_land": "Myanmar",
+  "art": "krieg",
+  "art2": "herrschaft",
+  "kurz": "In Rakhine kämpfen das Militär und die Arakan-Armee um die letzten Städte. Die muslimischen Rohingya geraten zwischen beide. Waren und Hilfe sind blockiert.",
+  "beginn_jahr": 2023,
+  "dauer_worte": "So lange, wie eine Berufsausbildung dauert. Die Gewalt gegen die Rohingya reicht viel weiter zurück.",
+  "reichweite": "grenzen",
+  "verlauf": {
+   "wo": "Myanmar liegt in Südostasien, zwischen Indien und Thailand. Rakhine ist ein Landesteil an der Westküste.",
+   "worum": "Die Armee und eine Rebellengruppe kämpfen darum, wer dieses Küstengebiet regiert.",
+   "menschen": "Es fehlen Reis und Decken. Viele Familien sind geflohen. Viele Muslime dürfen nicht in ihre Dörfer zurück.",
+   "bleibt": "Beide Seiten wollen das Gebiet. Die Rebellen verlangen, dass die Armee zuerst die Waffen niederlegt.",
+   "gruppen": [
+    {
+     "k": "armee",
+     "typ": "regierung",
+     "name": "Armee von Myanmar",
+     "wer": "Soldaten und die Regierung, die sie führen. An der Spitze steht Min Aung Hlaing.",
+     "will": "Sie plant eine Friedenskonferenz für Februar 2027.",
+     "q": [
+      6,
+      7
+     ],
+     "helfer": [
+      {
+       "wer": "China",
+       "womit": "Es stützt die Militärregierung politisch und spricht mit allen Seiten.",
+       "grund": "China sagt: Es steht fest zu Myanmars Unabhängigkeit und Sicherheit.",
+       "eigen": "Fachleute nennen Leitungen, einen Hafen und den Weg zum Indischen Ozean.",
+       "q": [
+        5,
+        12
+       ],
+       "kurz": "China",
+       "ab": 2021
+      },
+      {
+       "wer": "Russland",
+       "womit": "Es liefert Waffen, Öl und Treibstoff für Flugzeuge. Die Machtübernahme von 2021 erkannte es sofort an.",
+       "grund": null,
+       "eigen": "Fachleute sagen: Es gewinnt einen treuen Partner und einen Käufer für Öl und Waffen.",
+       "q": [
+        14
+       ],
+       "kurz": "Russland",
+       "ab": 2021
+      },
+      {
+       "wer": "Indien",
+       "womit": "Es arbeitet mit der Regierung zusammen und empfing ihren Chef 2026 in Neu-Delhi.",
+       "grund": "Indien sagt: Reden ist der beste Weg. Innere Fragen will es nicht bewerten.",
+       "eigen": "Berichte nennen Sicherheit an der Grenze und Indiens Bauprojekt mit Straße und Hafen in Rakhine.",
+       "q": [
+        5,
+        13
+       ],
+       "kurz": "Indien",
+       "ab": 2025
+      }
+     ],
+     "anders": {
+      "text": "China und Indien geht es um ihre Bauprojekte. Viele davon beherrschen heute die Rebellen. Damit haben die Rebellen ein Druckmittel gegen beide Länder.",
+      "q": [
+       5
+      ]
+     }
+    },
+    {
+     "k": "rebellen",
+     "typ": "bewaffnete",
+     "name": "Rebellen aus Rakhine",
+     "wer": "Sie nennen sich Arakan-Armee. Heute beherrschen sie fast das ganze Gebiet.",
+     "will": "Sie wollen, dass Rakhine sich selbst regiert.",
+     "q": [
+      5
+     ],
+     "helfer": [
+      {
+       "wer": "Verbündete Rebellen im Norden",
+       "womit": "Sie gaben ihnen Platz für Stützpunkte. So kamen sie an Waffen und neue Kämpfer.",
+       "grund": null,
+       "eigen": null,
+       "q": [
+        5
+       ],
+       "kurz": "Verbündete im Norden",
+       "ab": 2009
+      }
+     ],
+     "anders": null
+    },
+    {
+     "k": "rohingya",
+     "typ": "menschen",
+     "name": "Muslimische Minderheit",
+     "wer": "Sie heißen Rohingya. Sehr viele mussten nach Bangladesch fliehen.",
+     "will": "Sie berichten, dass sie nicht nach Hause dürfen.",
+     "q": [
+      3,
+      4
+     ],
+     "helfer": [
+      {
+       "wer": "Bangladesch",
+       "womit": "Das Nachbarland gibt sehr vielen Geflohenen Zuflucht.",
+       "grund": null,
+       "eigen": null,
+       "q": [
+        4,
+        5
+       ],
+       "kurz": "Bangladesch",
+       "ab": 2017
+      },
+      {
+       "wer": "Gambia",
+       "womit": "Das Land verklagte Myanmar wegen der Angriffe von 2017 vor dem Gericht in Den Haag.",
+       "grund": null,
+       "eigen": null,
+       "q": [
+        4
+       ],
+       "kurz": "Gambia (Klage)",
+       "ab": 2019
+      },
+      {
+       "wer": "Deutschland und Großbritannien",
+       "womit": "Sie schlossen sich dem Verfahren gegen Myanmar an.",
+       "grund": null,
+       "eigen": null,
+       "q": [
+        4
+       ],
+       "kurz": null
+      }
+     ],
+     "anders": null
+    },
+    {
+     "k": "familien",
+     "typ": "menschen",
+     "name": "Familien auf der Flucht",
+     "wer": "Menschen in den Orten Ramree und Kyaukphyu. Örtliche Helfer versorgen sie.",
+     "will": "Ihre Helfer sagen, am dringendsten fehle Reis.",
+     "q": [
+      2
+     ],
+     "helfer": [
+      {
+       "wer": "Örtliche Helfer",
+       "womit": "Sie versorgen Geflohene, haben aber selbst kaum noch etwas.",
+       "grund": null,
+       "eigen": null,
+       "q": [
+        2
+       ],
+       "kurz": "Örtliche Helfer",
+       "ab": 2026
+      },
+      {
+       "wer": "Südkorea",
+       "womit": "Es bezahlt Essen, das das Welternährungsprogramm in Myanmar verteilt.",
+       "grund": "Südkorea sagt: Es steht an der Seite der Menschen in Myanmar.",
+       "eigen": null,
+       "q": [
+        9
+       ],
+       "kurz": "Südkorea",
+       "ab": 2026
+      }
+     ],
+     "anders": null
+    }
+   ],
+   "stationen": [
+    {
+     "jahr": "2009",
+     "satz": "Eine Rebellengruppe entsteht. Mit der Armee gibt es danach nur zeitweise Waffenruhen.",
+     "warum": "Die Rebellen wollen, dass ihre Heimat sich selbst regiert.",
+     "q": [
+      5
+     ],
+     "lage": [
+      [
+       "rebellen",
+       "gespräch",
+       "armee"
+      ]
+     ],
+     "nr": "0",
+     "text": "In Rakhine an Myanmars Westküste entsteht 2009 die Arakan-Armee. Sie will, dass sich das Gebiet selbst regiert. Mit dem Militär gelten nur zeitweise Waffenruhen [5]."
+    },
+    {
+     "jahr": "2017",
+     "satz": "Die Armee greift die muslimische Minderheit an. Sehr viele Menschen fliehen nach Bangladesch.",
+     "warum": null,
+     "q": [
+      4
+     ],
+     "lage": [
+      [
+       "armee",
+       "gewalt",
+       "rohingya"
+      ]
+     ],
+     "nr": "1",
+     "text": "In Rakhine lebt auch die muslimische Minderheit der Rohingya. 2017 greift das Militär sie an und treibt Hunderttausende nach Bangladesch [4]."
+    },
+    {
+     "jahr": "15. November 2023",
+     "satz": "Die Kämpfe zwischen der Armee und der Arakan-Armee beginnen erneut.",
+     "warum": null,
+     "q": [
+      11
+     ],
+     "lage": [
+      [
+       "rebellen",
+       "kampf",
+       "armee"
+      ]
+     ],
+     "nr": "n0",
+     "beginn": {
+      "$": "/text/eckdaten/beginn/hinweis"
+     },
+     "text": "Zwischen Militär und Arakan-Armee beginnen im November 2023 erneut Kämpfe [11]."
+    },
+    {
+     "jahr": "2023",
+     "satz": "Der Krieg beginnt neu. Die Rebellen nehmen danach fast das ganze Gebiet ein.",
+     "warum": null,
+     "q": [
+      11,
+      5
+     ],
+     "lage": [
+      [
+       "rebellen",
+       "kampf",
+       "armee"
+      ]
+     ],
+     "nr": "2",
+     "text": "Danach erobert die Arakan-Armee fast den ganzen Bundesstaat [5]. Das UN-Menschenrechtsbüro wirft beiden Seiten schwere Rechtsverletzungen vor [3]."
+    },
+    {
+     "jahr": "2026",
+     "satz": "Ein Gericht in Den Haag nennt die Angriffe von 2017 einen Völkermord.",
+     "warum": null,
+     "q": [
+      4
+     ],
+     "lage": [
+      [
+       "rebellen",
+       "kampf",
+       "armee"
+      ]
+     ],
+     "nr": "3",
+     "text": "Im November 2026 urteilt der Internationale Gerichtshof in Den Haag mehrheitlich, dass die Angriffe auf die Rohingya 2017 ein Völkermord waren, für den Myanmar verantwortlich ist [4]."
+    },
+    {
+     "jahr": "2026",
+     "satz": "Nahe der Hauptstadt des Gebiets wird gekämpft. Zu vielen Familien kommt kaum Hilfe.",
+     "warum": "Helfer sagen, die Armee sperre die Wege.",
+     "q": [
+      1,
+      2,
+      3
+     ],
+     "lage": [
+      [
+       "rebellen",
+       "kampf",
+       "armee"
+      ],
+      [
+       "armee",
+       "druck",
+       "familien"
+      ],
+      [
+       "rebellen",
+       "druck",
+       "rohingya"
+      ]
+     ],
+     "nr": "4",
+     "text": "Der Krieg geht nahe der Hauptstadt Sittwe weiter. Zu vielen Familien kommt kaum Hilfe. Helfer sagen, die Armee sperre die Wege [1][2][3]."
+    },
+    {
+     "jahr": "22. Dezember 2026",
+     "satz": "Ein örtliches Medium berichtet von rund 300 zusätzlichen Soldaten vor der Hauptstadt Sittwe.",
+     "warum": null,
+     "q": [
+      1
+     ],
+     "lage": [
+      [
+       "armee",
+       "kampf",
+       "rebellen"
+      ]
+     ],
+     "nr": "n1",
+     "text": "Im Dezember berichtet ein örtliches Medium von rund 300 zusätzlichen Soldaten vor Sittwe [1]."
+    }
+   ]
+  },
+  "entstehung": "Rakhine liegt an der Westküste Myanmars. Hier leben Rakhine, muslimische Rohingya und weitere Minderheiten. 2017 griff das Militär die Rohingya an und trieb Hunderttausende nach Bangladesch. Der Internationale Gerichtshof in Den Haag stufte das im November 2026 mehrheitlich als Völkermord ein und machte Myanmar dafür verantwortlich. [4] Neben dem Militär wuchs eine zweite Macht heran. 2009 entstand die Arakan-Armee. Sie will, dass Rakhine sich selbst regiert. Zwischen ihr und dem Militär galten zeitweise lose Waffenruhen. [5] Im November 2023 begannen die Kämpfe erneut. [11] Die Arakan-Armee eroberte fast den ganzen Bundesstaat. [5] Das Militär blockiert Waren und schränkt Hilfe ein. Das UN-Menschenrechtsbüro wirft beiden Seiten schwere Rechtsverletzungen vor. [3]",
+  "stand": "Am 22. Dezember 2026 berichtete das örtliche Medium Narinjara von rund 300 zusätzlichen Soldaten an der Front vor der Hauptstadt Sittwe. Die Arakan-Armee rücke auf den Marinestützpunkt Shwe Min Gan vor, das Militär habe zwei Dörfer zurückerobert. [1] Am selben Tag meldeten Helfer aus Kyaukphyu und Ramree, dass den Vertriebenen dort Reis und Decken fehlen. Das Militär habe die Wege zu ihnen gesperrt. Auch aus dem Ausland komme zu wenig Hilfe. [2] Das Militär setzt vor allem auf Luftangriffe, um weitere Verluste zu verhindern. Die Rohingya haben auch unter der neuen Macht kaum Rechte. Laut UN lässt die Arakan-Armee im Norden Vertriebene nicht in ihre Dörfer zurück, siedelt dort andere Familien an und zwingt Rohingya zur Arbeit. [3]",
+  "stand_datum": "2026-12-22",
+  "ausblick": "Am 12. Februar 2027 will die vom Militär geführte Regierung eine Friedenskonferenz abhalten. Die Arakan-Armee hatte am 19. Dezember noch keine Einladung. [6] Das Urteil aus Den Haag verpflichtet Myanmar, den Rohingya eine sichere Rückkehr zu ermöglichen und sie zu entschädigen. Das Gericht kann das nicht selbst durchsetzen. [4] Binnen zwei Jahren muss Myanmar berichten, was es umsetzt. [7] Über viele Dörfer der Rohingya bestimmt heute die Arakan-Armee. [3] Gute Zeichen wären offene Straßen für Lebensmittel und erste freiwillige Heimkehrer.",
+  "umstritten": "Frontmeldungen stammen oft von ungenannten Quellen vor Ort. [1] Die UN halten die belegten Opferzahlen für zu niedrig. [3] Human Rights Watch wirft der Arakan-Armee ein Massaker an Rohingya im Jahr 2024 vor, sie weist die Verantwortung zurück. [11] Wie viele Menschen heute hungern, ist offen.",
+  "blickwinkel": [
+   {
+    "wer": "Helfer bei den Vertriebenen in Ramree und Kyaukphyu",
+    "sicht": "Am dringendsten fehle Reis, sagen sie. Die Ersparnisse der Familien seien aufgebraucht, Spenden aus der Region würden weniger. Ihre Gruppen könnten kaum noch etwas tun, weil die Wege gesperrt sind.",
+    "q": [
+     2
+    ]
+   },
+   {
+    "wer": "Rohingya in Interviews mit den UN",
+    "sicht": "Sie berichten, dass sowohl das Militär als auch die Arakan-Armee Moscheen zerstört haben. Unter der Arakan-Armee müssten sie Lager und Dörfer für andere bauen. Nach Hause dürften sie nicht.",
+    "q": [
+     3
+    ]
+   },
+   {
+    "wer": "Arakan-Armee",
+    "sicht": "Ihr Sprecher sagt, sie sei offen für Frieden. Zuerst müsse aber die Armee unter Min Aung Hlaing die Waffen niederlegen. Kriegsverbrechen an Rohingya bestreitet die Gruppe. Ihre Kämpfer hätten nur auf Soldaten und bewaffnete Rohingya gezielt.",
+    "q": [
+     6,
+     11
+    ]
+   },
+   {
+    "wer": "Vom Militär geführte Regierung",
+    "sicht": "Sie nennt UN-Sitzungen zum Urteil politischen Druck. Im Dezember setzte Präsident Min Aung Hlaing einen Ausschuss ein, der die Umsetzung prüfen soll. Bedingung: Souveränität und Interessen des Landes dürften nicht leiden. Kritiker sehen darin ein Spiel auf Zeit.",
+    "q": [
+     7
+    ]
+   }
+  ],
+  "groesse": [
+   {
+    "worte": "In Rakhine sind etwa anderthalbmal so viele Menschen vertrieben, wie in Bonn leben.",
+    "beleg": {
+     "zahl": "rund 500.000 Vertriebene im eigenen Land",
+     "bezug": "Angabe der UN in Myanmar für den Bundesstaat Rakhine; geteilt durch rund 0,33 Millionen Einwohner von Bonn ergibt etwa 1,5",
+     "stand": "2026-12-07",
+     "q": [
+      8
+     ]
+    }
+   },
+   {
+    "worte": "In den meisten Landkreisen regiert nicht mehr der Staat, sondern eine bewaffnete Gruppe mit eigener Verwaltung.",
+    "beleg": {
+     "zahl": "14 von 17 Landkreisen (Townships) hat das Militär verloren",
+     "bezug": "Angabe des UN-Menschenrechtsbüros für den Berichtszeitraum bis Mai 2026; ACLED nennt dieselbe Verteilung und beschreibt die eigene Verwaltung",
+     "stand": "2026-05-31",
+     "q": [
+      3,
+      5
+     ]
+    }
+   },
+   {
+    "worte": "Innerhalb eines halben Jahres wurden die einfachsten Lebensmittel in Rakhine um deutlich mehr als ein Drittel teurer. In keinem anderen Landesteil stiegen die Preise so stark.",
+    "beleg": {
+     "zahl": "43 Prozent Preisanstieg",
+     "bezug": "Kosten eines einfachen Lebensmittelkorbs im August 2026, verglichen mit Ende Februar 2026; im Landesdurchschnitt waren es 20 Prozent",
+     "stand": "2026-08-20",
+     "q": [
+      9
+     ]
+    }
+   }
+  ],
+  "warum": {
+   "text": "Auf Deutsch kommt Rakhine vor, wenn etwas Einzelnes geschieht: im September ein Luftangriff auf einen Markt, im November das Urteil. Blockade, Hunger und Zwangsarbeit dauern dagegen jeden Tag an. Für sie gibt es keinen Termin, an dem eine Meldung hängen könnte. Dass heute eine andere bewaffnete Gruppe den größten Teil von Rakhine beherrscht und Rohingya auch dort kaum Rechte haben, passt zudem schlecht zum bekannten Bild. Vieles bleibt ungeprüft: Laut UN dringen nur wenige gesicherte Informationen nach außen, besonders über Opfer unter den Rohingya. [3]",
+   "gruende": [
+    "anlass",
+    "zugang"
+   ],
+   "art": "einschätzung"
+  },
+  "deutschland": {
+   "text": "Deutschland schloss sich 2023 mit fünf weiteren Staaten dem Verfahren in Den Haag an. Es ging um die Frage, wie die Völkermordkonvention auszulegen ist. Das Gericht folgte dem gemeinsamen Ansatz in weiten Teilen. [10]"
+  },
+  "deutsch_lesen": [
+   {
+    "medium": "evangelisch.de / epd",
+    "titel": "UN-Gericht macht Myanmar für Völkermord an Rohingya verantwortlich",
+    "datum": "2026-11-19",
+    "url": "https://www.evangelisch.de/inhalte/261192/19-11-2026/un-gericht-macht-myanmar-fuer-voelkermord-rohingya-verantwortlich"
+   },
+   {
+    "medium": "taz",
+    "titel": "Bürgerkrieg in Myanmar: Luftangriff auf einen Markt tötet rund 50 Menschen",
+    "datum": "2026-09-29",
+    "url": "https://taz.de/Buergerkrieg-in-Myanmar/!6217256/"
+   }
+  ],
+  "echo": {
+   "bundestag": {
+    "n": 6,
+    "titel": "„Myanmar“"
+   },
+   "wiki": {
+    "n": 947,
+    "titel": "Arakan Army"
+   }
+  },
+  "quellen": [
+   {
+    "n": 1,
+    "titel": "Myanmar military reinforces frontline with 300 troops as fighting intensifies near Shwe Min Gan Naval Base",
+    "hrsg": "Narinjara / Burma News International",
+    "datum": "2026-12-22",
+    "url": "https://www.bnionline.net/en/news/myanmar-military-reinforces-frontline-300-troops-fighting-intensifies-near-shwe-min-gan-naval",
+    "typ": "medien",
+    "kontext": "Medium aus Rakhine im Exil, der Arakan-Bewegung nah; stützt sich auf anonyme Quellen vor Ort"
+   },
+   {
+    "n": 2,
+    "titel": "Over 70,000 IDPs in Kyaukphyu and Ramree face food shortages, urgent need for winter supplies",
+    "hrsg": "Network Media Group / Burma News International",
+    "datum": "2026-12-22",
+    "url": "https://www.bnionline.net/en/news/over-70000-idps-kyaukphyu-and-ramree-face-food-shortages-urgent-need-winter-supplies",
+    "typ": "betroffene",
+    "kontext": "Exilmedium; gibt örtliche Helfer wieder, die auf Spenden angewiesen sind"
+   },
+   {
+    "n": 3,
+    "titel": "Situation of human rights of Rohingya Muslims and other minorities in Myanmar (A/HRC/63/21)",
+    "hrsg": "UN-Menschenrechtsbüro (OHCHR)",
+    "datum": "2026-09-03",
+    "url": "https://www.ecoi.net/en/file/local/2144355/g2612971.pdf",
+    "typ": "un",
+    "kontext": "Bericht für den UN-Menschenrechtsrat; Interviews aus der Ferne und Satellitenbilder, kein Zugang zum Land"
+   },
+   {
+    "n": 4,
+    "titel": "UN-Gericht macht Myanmar für Völkermord an Rohingya verantwortlich",
+    "hrsg": "evangelisch.de / epd",
+    "datum": "2026-11-19",
+    "url": "https://www.evangelisch.de/inhalte/261192/19-11-2026/un-gericht-macht-myanmar-fuer-voelkermord-rohingya-verantwortlich",
+    "typ": "medien",
+    "kontext": "Evangelische Nachrichtenagentur; fasst Urteil und Reaktionen von UN und Menschenrechtsgruppen zusammen"
+   },
+   {
+    "n": 5,
+    "titel": "From state to nation: The Arakan Army's ascent in post-coup Myanmar",
+    "hrsg": "ACLED",
+    "datum": "2025-10-31",
+    "url": "https://acleddata.com/actor-profile/state-nation-arakan-armys-ascent-post-coup-myanmar",
+    "typ": "forschung",
+    "kontext": "Forschungsprojekt, das Konfliktereignisse aus Medien und örtlichen Quellen auswertet"
+   },
+   {
+    "n": 6,
+    "titel": "Myanmar junta pledges inclusive peace talks, yet Arakan Army remains uninvited",
+    "hrsg": "Narinjara / Burma News International",
+    "datum": "2026-12-19",
+    "url": "https://www.bnionline.net/en/news/myanmar-junta-pledges-inclusive-peace-talks-yet-arakan-army-remains-uninvited",
+    "typ": "medien",
+    "kontext": "Medium aus Rakhine im Exil; gibt den Sprecher der Arakan-Armee direkt wieder"
+   },
+   {
+    "n": 7,
+    "titel": "Observers dismiss junta’s ICJ review committee as a delay tactic",
+    "hrsg": "Than Lwin Times / Burma News International",
+    "datum": "2026-12-15",
+    "url": "https://www.bnionline.net/en/news/observers-dismiss-juntas-icj-review-committee-delay-tactic",
+    "typ": "medien",
+    "kontext": "Exilmedium; beschreibt den Ausschuss der Regierung, lässt aber vor allem deren Kritiker sprechen"
+   },
+   {
+    "n": 8,
+    "titel": "Myanmar: Operational Data Portal",
+    "hrsg": "UNHCR",
+    "datum": "2026-12-07",
+    "url": "https://data.unhcr.org/en/country/mmr",
+    "typ": "un",
+    "kontext": "Fortlaufend aktualisierte Schätzung der UN in Myanmar; schwer zugängliche Gebiete sind unsicher erfasst"
+   },
+   {
+    "n": 9,
+    "titel": "Republic of Korea boosts food and nutrition assistance as millions more risk hunger in Myanmar",
+    "hrsg": "Welternährungsprogramm (WFP)",
+    "datum": "2026-08-20",
+    "url": "https://www.wfp.org/news/republic-korea-boosts-food-and-nutrition-assistance-millions-more-risk-hunger-myanmar",
+    "typ": "un",
+    "kontext": "Meldung zu einer Spende Südkoreas mit eigener Preiserhebung; das WFP wirbt damit um Geld"
+   },
+   {
+    "n": 10,
+    "titel": "Völkermord: Was das Myanmar-Urteil bedeutet",
+    "hrsg": "beck-aktuell",
+    "datum": "2026-12-04",
+    "url": "https://www.beck-aktuell.de/heute-im-recht/rechtsgeschehen/voelkermord-igh-myanmar-urteil-israel-deutschland-2026-12-04",
+    "typ": "medien",
+    "kontext": "Juristisches Fachmagazin; Gastbeitrag einer Juniorprofessorin für internationales Strafrecht"
+   },
+   {
+    "n": 11,
+    "titel": "Myanmar: No Redress for Rohingya Muslims in Arakan Army Massacre",
+    "hrsg": "Human Rights Watch",
+    "datum": "2026-05-18",
+    "url": "https://www.hrw.org/news/2026/05/18/myanmar-no-redress-for-rohingya-muslims-in-arakan-army-massacre",
+    "typ": "ngo",
+    "kontext": "Menschenrechtsorganisation; Gespräche mit Überlebenden, dazu ein Antwortbrief der Arakan-Armee"
+   },
+   {
+    "n": 12,
+    "titel": "China deepens its foothold in post-coup Myanmar",
+    "hrsg": "East Asia Forum",
+    "datum": "2026-06-07",
+    "url": "https://eastasiaforum.org/2026/06/07/china-deepens-its-foothold-in-post-coup-myanmar/",
+    "typ": "forschung",
+    "kontext": "Fachzeitschrift der Australischen Nationaluniversität. Der Beitrag gibt die Einschätzung der Autoren wieder und nennt Chinas eigene Worte."
+   },
+   {
+    "n": 13,
+    "titel": "Indian PM Modi meets Myanmar military gov’t leader in New Delhi",
+    "hrsg": "Al Jazeera",
+    "datum": "2026-06-01",
+    "url": "https://www.aljazeera.com/news/2026/6/1/indian-pm-modi-meets-myanmar-military-govt-leader-in-new-delhi",
+    "typ": "medien",
+    "kontext": "Nachrichtensender aus Katar, den der Staat dort bezahlt. Der Bericht nennt Indiens Begründung und die Kritik daran."
+   },
+   {
+    "n": 14,
+    "titel": "Oil, Arms, and Recognition: How Far Will Russia’s Partnership With Myanmar Go?",
+    "hrsg": "Carnegie Endowment for International Peace",
+    "datum": "2026-11-30",
+    "url": "https://carnegieendowment.org/russia-eurasia/politika/2026/11/russia-myanman-current-relationships",
+    "typ": "forschung",
+    "kontext": "Amerikanisches Forschungsinstitut mit einem eigenen Team zu Russland. Es sieht die russische Regierung kritisch."
+   }
+  ],
+  "opfer": null,
+  "narrative": [
+   {
+    "k": "armee",
+    "konflikt": {
+     "text": "Die Regierung nennt Sitzungen der Vereinten Nationen zum Urteil politischen Druck.",
+     "q": [
+      6,
+      7
+     ]
+    },
+    "ziele": {
+     "text": "Sie sagt, Myanmars Unabhängigkeit und Interessen dürften keinen Schaden nehmen.",
+     "q": [
+      6,
+      7
+     ]
+    },
+    "gegner": {
+     "text": "Sie sagt, die Rebellen sollten den bewaffneten Kampf aufgeben.",
+     "q": [
+      6,
+      7
+     ]
+    },
+    "unterstuetzer": [
+     {
+      "wer": "China",
+      "konflikt": null,
+      "ziele": {
+       "text": "China sagt, es stehe fest zu Myanmars Unabhängigkeit und Sicherheit.",
+       "q": [
+        5,
+        12
+       ]
+      },
+      "gegner": null
+     },
+     {
+      "wer": "Indien",
+      "konflikt": null,
+      "ziele": {
+       "text": "Indien sagt, Reden sei der beste Weg. Innere Fragen wolle es nicht bewerten.",
+       "q": [
+        5,
+        13
+       ]
+      },
+      "gegner": null
+     }
+    ]
+   },
+   {
+    "k": "rebellen",
+    "konflikt": {
+     "text": "Ein Sprecher sagt, es gebe den Kampf nur wegen der Unterdrückung.",
+     "q": [
+      5,
+      6
+     ]
+    },
+    "ziele": {
+     "text": "Die Rebellen wollen, dass Rakhine sich selbst regiert.",
+     "q": [
+      5,
+      6
+     ]
+    },
+    "gegner": {
+     "text": "Er sagt, die Armee unterdrücke Menschen und müsse ihre Waffen zuerst niederlegen.",
+     "q": [
+      5,
+      6
+     ]
+    },
+    "unterstuetzer": []
+   }
+  ],
+  "befunde": [
+   {
+    "zu": "Armee von Myanmar",
+    "text": "Druck aus dem Ausland gibt es. Dahinter steht ein Urteil: Das höchste Gericht der Vereinten Nationen nennt die Angriffe von 2017 einen Völkermord.",
+    "q": [
+     4,
+     7
+    ]
+   },
+   {
+    "zu": "Rebellen aus Rakhine",
+    "text": "Schwere Verbrechen der Armee sind belegt. Human Rights Watch wirft auch den Rebellen vor, viele Rohingya auf einmal getötet zu haben. Die Rebellen bestreiten das.",
+    "q": [
+     3,
+     4,
+     11
+    ]
+   },
+   {
+    "zu": "Muslimische Minderheit",
+    "text": "Die Vereinten Nationen werfen Armee und Rebellen schwere Taten vor. Es gibt auch bewaffnete Rohingya-Gruppen. Die Armee zog einige auf ihre Seite.",
+    "q": [
+     3,
+     5
+    ]
+   },
+   {
+    "zu": "Familien auf der Flucht",
+    "text": "Auch die Vereinten Nationen berichten, dass die Armee Waren und Hilfe nicht durchlässt.",
+    "q": [
+     3
+    ]
+   }
+  ],
+  "stimmen": [
+   {
+    "wer": "Muslimische Minderheit",
+    "text": "Sie berichten: Armee und Rebellen haben Moscheen zerstört. Viele wurden zur Arbeit gezwungen und dürfen nicht nach Hause.",
+    "q": [
+     3
+    ]
+   },
+   {
+    "wer": "Familien auf der Flucht",
+    "text": "Ihre Helfer sagen: Am dringendsten fehlt Reis. Die Armee sperrt Wege, und aus dem Ausland kommt zu wenig Hilfe.",
+    "q": [
+     2
+    ]
+   }
+  ],
+  "eckdaten": {
+   "beginn": {
+    "text": "2023",
+    "hinweis": "Die Arakan-Armee greift wieder an",
+    "q": [
+     11,
+     5
+    ]
+   },
+   "rechte": [
+    {
+     "text": "Das höchste UN-Gericht stuft die Angriffe auf Rohingya von 2017 als Völkermord ein.",
+     "q": [
+      4
+     ]
+    },
+    {
+     "text": "Human Rights Watch wirft auch der Arakan-Armee ein Massaker vor. Sie bestreitet das.",
+     "q": [
+      11
+     ]
+    }
+   ],
+   "zivil": {
+    "text": "rund 1.200",
+    "von": 1210,
+    "bis": null,
+    "hinweis": "",
+    "q": [
+     "U"
+    ]
+   },
+   "soldaten": {
+    "text": "43",
+    "von": 43,
+    "bis": null,
+    "hinweis": "",
+    "q": [
+     "U"
+    ]
+   },
+   "unklar": {
+    "text": "rund 110",
+    "von": 109,
+    "bis": null,
+    "hinweis": "",
+    "q": [
+     "U"
+    ]
+   },
+   "gezaehlt": {
+    "ab": "November 2023",
+    "bis": "November 2026",
+    "gebiet": "Bundesstaat Rakhine",
+    "gesamt": [
+     1308,
+     2034
+    ]
+   },
+   "anmerkung": "Die Zahl der Kämpfer ist wahrscheinlich viel zu niedrig.",
+   "quellen": {
+    "U": {
+     "hrsg": "UCDP, Universität Uppsala",
+     "titel": "Georeferenced Event Dataset 26.1 und Monatsdaten bis November 2026 (CC BY 4.0), eigene Auswertung",
+     "datum": "2026-11",
+     "url": "https://ucdp.uu.se/downloads/",
+     "kontext": "Forschungsprogramm in Schweden, das seit Jahrzehnten Kriegstote zählt."
+    }
+   },
+   "stand": "2026-12-23"
+  },
+  "zuletzt": [
+   {
+    "d": "2026-11-19",
+    "ort": [
+     "Den Haag und Rakhine",
+     1439.1,
+     344.4
+    ],
+    "q": [
+     {
+      "h": "evangelisch.de / epd",
+      "d": "2026-11-19",
+      "k": "Evangelische Nachrichtenagentur; fasst Urteil und Reaktionen von UN und Menschenrechtsgruppen zusammen",
+      "u": "https://www.evangelisch.de/inhalte/261192/19-11-2026/un-gericht-macht-myanmar-fuer-voelkermord-rohingya-verantwortlich"
+     },
+     {
+      "h": "The Daily Star, übernommen von The Star",
+      "d": "2026-12-01",
+      "k": "Analyse einer Zeitung aus Bangladesch, gibt Myanmars Erklärung aus zweiter Hand wieder",
+      "u": "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/12/01/myanmar-rejects-icj-genocide-ruling-what-next-for-the-rohingya"
+     }
+    ],
+    "satz": "Der Internationale Gerichtshof urteilt: Myanmar ist für Völkermord an den Rohingya verantwortlich.",
+    "mehr": "Es geht um die Gewalt der Armee vor allem im Jahr 2017. Nach dem Urteil muss Myanmar die Täter verfolgen, entschädigen und eine sichere Rückkehr möglich machen.",
+    "offen": "Ob das Urteil etwas ändert. Myanmars Militär lehnt es ab. Der Gerichtshof kann es nicht selbst durchsetzen."
+   },
+   {
+    "d": "2026-12-22",
+    "ort": [
+     "Sittwe",
+     1441.6,
+     349.1
+    ],
+    "q": [
+     {
+      "h": "Narinjara / Burma News International",
+      "d": "2026-12-22",
+      "k": "Medium aus Rakhine im Exil, der Arakan-Bewegung nah; stützt sich auf anonyme Quellen vor Ort",
+      "u": "https://www.bnionline.net/en/news/myanmar-military-reinforces-frontline-300-troops-fighting-intensifies-near-shwe-min-gan-naval"
+     }
+    ],
+    "st": 6,
+    "satz": {
+     "$": "/text/verlauf/stationen/6/satz"
+    },
+    "mehr": "Die Arakan-Armee rückt laut dem Bericht auf einen Stützpunkt der Marine vor.",
+    "offen": "Wer gerade vorn ist. Ungenannte Quellen widersprechen einander, geprüft ist nichts davon."
+   }
+  ],
+  "alt": "Rakhine",
+  "vl": "Myanmar",
+  "vo": "Rakhine"
+ },
+ "karte": {
+  "id": "myanmar-rakhine",
+  "name": {
+   "$": "/text/name"
+  },
+  "land": {
+   "$": "/text/land"
+  },
+  "region": {
+   "$": "/text/region"
+  },
+  "art": {
+   "$": "/text/art"
+  },
+  "art2": {
+   "$": "/text/art2"
+  },
+  "kurz": {
+   "$": "/text/kurz"
+  },
+  "stand_datum": {
+   "$": "/text/stand_datum"
+  },
+  "beginn_jahr": {
+   "$": "/text/beginn_jahr"
+  },
+  "x": 1442.9,
+  "y": 347.3,
+  "bekannt": false,
+  "krise": "krieg",
+  "karte": {
+   "wer": "Militär VS Arakan-Armee;;Die Rohingya sind dazwischen",
+   "seit": {
+    "$": "/text/eckdaten/beginn/text"
+   },
+   "warum": "Die Arakan-Armee will, dass Rakhine sich selbst regiert. Seit November 2023 nahm sie fast den ganzen Bundesstaat ein. Die muslimischen Rohingya hatte das Militär schon 2017 vertrieben.",
+   "tote": "Belegt: rund 1.200 Zivilisten, 43 Kämpfer.",
+   "folgen": "Rund 500.000 Vertriebene. Essen kostet 43 Prozent mehr als ein halbes Jahr zuvor."
+  },
+  "folgen": [
+   "hunger",
+   "flucht"
+  ],
+  "neu": "2026-12-22",
+  "sb": 42,
+  "nz": {
+   "d": "2026-12-22",
+   "k": "Kämpfe vor der Hauptstadt",
+   "o": {
+    "$": "/text/name"
+   }
+  },
+  "alt": {
+   "$": "/text/alt"
+  },
+  "vl": {
+   "$": "/text/vl"
+  },
+  "vo": {
+   "$": "/text/vo"
+  }
+ },
+ "teilen": {
+  "id": "myanmar-rakhine",
+  "name": {
+   "$": "/text/name"
+  },
+  "land": {
+   "$": "/text/land"
+  },
+  "stand": {
+   "$": "/text/stand_datum"
+  },
+  "x": 1442.9,
+  "y": 347.3,
+  "seit": {
+   "$": "/text/eckdaten/beginn/text"
+  },
+  "wer": {
+   "$": "/karte/karte/wer"
+  },
+  "warum": {
+   "$": "/karte/karte/warum"
+  },
+  "worum": {
+   "$": "/text/verlauf/worum"
+  },
+  "q": [
+   "evangelisch.de / epd",
+   "ACLED",
+   "Human Rights Watch",
+   "UN-Menschenrechtsbüro"
+  ],
+  "st": [
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/0/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/0/satz"
+    },
+    "q": [
+     "ACLED"
+    ],
+    "f": {
+     "d": "myanmar-rakhine/0/0",
+     "cap": "Laiza, 2019: Rekruten der Arakan-Armee bei der Ausbildung.",
+     "von": "Voice of America",
+     "liz": "gemeinfrei",
+     "a": 1
+    },
+    "p": []
+   },
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/1/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/1/satz"
+    },
+    "q": [
+     "evangelisch.de / epd"
+    ],
+    "f": null,
+    "p": [
+     [
+      1436.4,
+      340.9
+     ],
+     [
+      1436.4,
+      341.6
+     ],
+     [
+      1437.1,
+      340.9
+     ],
+     [
+      1437.1,
+      341.6
+     ],
+     [
+      1437.1,
+      342.3
+     ],
+     [
+      1437.1,
+      343
+     ],
+     [
+      1437.1,
+      343.7
+     ],
+     [
+      1437.8,
+      341.6
+     ],
+     [
+      1437.8,
+      343
+     ],
+     [
+      1437.8,
+      343.7
+     ],
+     [
+      1437.8,
+      344.4
+     ],
+     [
+      1438.5,
+      342.3
+     ],
+     [
+      1438.5,
+      343
+     ],
+     [
+      1438.5,
+      343.7
+     ],
+     [
+      1438.5,
+      344.4
+     ],
+     [
+      1438.5,
+      345.1
+     ],
+     [
+      1439.2,
+      344.4
+     ],
+     [
+      1439.2,
+      345.8
+     ],
+     [
+      1439.2,
+      346.5
+     ],
+     [
+      1439.9,
+      345.8
+     ],
+     [
+      1439.9,
+      347.2
+     ],
+     [
+      1442.7,
+      347.2
+     ],
+     [
+      1450.4,
+      357.7
+     ],
+     [
+      1456.7,
+      376.6
+     ]
+    ]
+   },
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/2/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/2/satz"
+    },
+    "q": [
+     "Human Rights Watch"
+    ],
+    "f": null,
+    "p": [
+     [
+      1437.1,
+      341.6
+     ],
+     [
+      1437.8,
+      343.7
+     ],
+     [
+      1438.5,
+      343.7
+     ],
+     [
+      1440.6,
+      343.7
+     ],
+     [
+      1440.6,
+      346.5
+     ],
+     [
+      1441.3,
+      343.7
+     ],
+     [
+      1441.3,
+      348.6
+     ],
+     [
+      1442.7,
+      345.1
+     ],
+     [
+      1442.7,
+      345.8
+     ],
+     [
+      1442.7,
+      348.6
+     ],
+     [
+      1443.4,
+      347.2
+     ],
+     [
+      1444.1,
+      347.2
+     ],
+     [
+      1446.9,
+      350.7
+     ],
+     [
+      1447.6,
+      350.7
+     ],
+     [
+      1448.3,
+      357
+     ],
+     [
+      1450.4,
+      357.7
+     ]
+    ]
+   },
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/3/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/3/satz"
+    },
+    "q": [
+     "Human Rights Watch",
+     "ACLED"
+    ],
+    "f": {
+     "d": "myanmar-rakhine/3/0",
+     "cap": "Rakhine, Oktober 2019: Kämpferinnen der Arakan-Armee auf einem Wachposten.",
+     "von": "Steve Sandford",
+     "liz": "gemeinfrei",
+     "a": 1
+    },
+    "p": [
+     [
+      1437.1,
+      341.6
+     ],
+     [
+      1437.8,
+      343.7
+     ],
+     [
+      1438.5,
+      343.7
+     ],
+     [
+      1440.6,
+      343.7
+     ],
+     [
+      1440.6,
+      346.5
+     ],
+     [
+      1441.3,
+      343.7
+     ],
+     [
+      1441.3,
+      348.6
+     ],
+     [
+      1442.7,
+      345.1
+     ],
+     [
+      1442.7,
+      345.8
+     ],
+     [
+      1442.7,
+      348.6
+     ],
+     [
+      1443.4,
+      347.2
+     ],
+     [
+      1444.1,
+      347.2
+     ],
+     [
+      1446.9,
+      350.7
+     ],
+     [
+      1447.6,
+      350.7
+     ],
+     [
+      1448.3,
+      357
+     ],
+     [
+      1450.4,
+      357.7
+     ]
+    ]
+   },
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/4/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/4/satz"
+    },
+    "q": [
+     "evangelisch.de / epd"
+    ],
+    "f": null,
+    "p": [
+     [
+      1438.5,
+      342.3
+     ],
+     [
+      1438.5,
+      344.4
+     ],
+     [
+      1439.9,
+      345.1
+     ],
+     [
+      1439.9,
+      345.8
+     ],
+     [
+      1440.6,
+      343.7
+     ],
+     [
+      1440.6,
+      346.5
+     ],
+     [
+      1441.3,
+      343.7
+     ],
+     [
+      1441.3,
+      345.1
+     ],
+     [
+      1441.3,
+      345.8
+     ],
+     [
+      1441.3,
+      346.5
+     ],
+     [
+      1441.3,
+      347.9
+     ],
+     [
+      1441.3,
+      348.6
+     ],
+     [
+      1441.3,
+      349.3
+     ],
+     [
+      1442,
+      346.5
+     ],
+     [
+      1442,
+      347.2
+     ],
+     [
+      1442,
+      347.9
+     ],
+     [
+      1442,
+      349.3
+     ],
+     [
+      1442.7,
+      345.8
+     ],
+     [
+      1442.7,
+      346.5
+     ],
+     [
+      1442.7,
+      347.9
+     ],
+     [
+      1442.7,
+      348.6
+     ],
+     [
+      1442.7,
+      349.3
+     ],
+     [
+      1443.4,
+      346.5
+     ],
+     [
+      1444.1,
+      347.2
+     ],
+     [
+      1446.2,
+      354.9
+     ],
+     [
+      1446.2,
+      355.6
+     ],
+     [
+      1446.9,
+      354.9
+     ],
+     [
+      1446.9,
+      356.3
+     ],
+     [
+      1447.6,
+      355.6
+     ],
+     [
+      1447.6,
+      357
+     ],
+     [
+      1449,
+      354.2
+     ],
+     [
+      1449.7,
+      354.9
+     ],
+     [
+      1450.4,
+      357.7
+     ],
+     [
+      1451.1,
+      357
+     ],
+     [
+      1451.8,
+      361.2
+     ],
+     [
+      1453.2,
+      364.7
+     ],
+     [
+      1453.2,
+      365.4
+     ],
+     [
+      1454.6,
+      366.8
+     ]
+    ]
+   },
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/5/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/5/satz"
+    },
+    "q": [
+     "Narinjara / Burma News International",
+     "Network Media Group / Burma News International",
+     "UN-Menschenrechtsbüro"
+    ],
+    "f": null,
+    "p": [
+     [
+      1438.5,
+      342.3
+     ],
+     [
+      1438.5,
+      344.4
+     ],
+     [
+      1439.9,
+      345.1
+     ],
+     [
+      1439.9,
+      345.8
+     ],
+     [
+      1440.6,
+      343.7
+     ],
+     [
+      1440.6,
+      346.5
+     ],
+     [
+      1441.3,
+      343.7
+     ],
+     [
+      1441.3,
+      345.1
+     ],
+     [
+      1441.3,
+      345.8
+     ],
+     [
+      1441.3,
+      346.5
+     ],
+     [
+      1441.3,
+      347.9
+     ],
+     [
+      1441.3,
+      348.6
+     ],
+     [
+      1441.3,
+      349.3
+     ],
+     [
+      1442,
+      346.5
+     ],
+     [
+      1442,
+      347.2
+     ],
+     [
+      1442,
+      347.9
+     ],
+     [
+      1442,
+      349.3
+     ],
+     [
+      1442.7,
+      345.8
+     ],
+     [
+      1442.7,
+      346.5
+     ],
+     [
+      1442.7,
+      347.9
+     ],
+     [
+      1442.7,
+      348.6
+     ],
+     [
+      1442.7,
+      349.3
+     ],
+     [
+      1443.4,
+      346.5
+     ],
+     [
+      1444.1,
+      347.2
+     ],
+     [
+      1446.2,
+      354.9
+     ],
+     [
+      1446.2,
+      355.6
+     ],
+     [
+      1446.9,
+      354.9
+     ],
+     [
+      1446.9,
+      356.3
+     ],
+     [
+      1447.6,
+      355.6
+     ],
+     [
+      1447.6,
+      357
+     ],
+     [
+      1449,
+      354.2
+     ],
+     [
+      1449.7,
+      354.9
+     ],
+     [
+      1450.4,
+      357.7
+     ],
+     [
+      1451.1,
+      357
+     ],
+     [
+      1451.8,
+      361.2
+     ],
+     [
+      1453.2,
+      364.7
+     ],
+     [
+      1453.2,
+      365.4
+     ],
+     [
+      1454.6,
+      366.8
+     ]
+    ]
+   },
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/6/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/6/satz"
+    },
+    "q": [
+     "Narinjara / Burma News International"
+    ],
+    "f": {
+     "d": "myanmar-rakhine/6/0",
+     "cap": "Myanmar, 17. Februar 2026: Kämpfer der Arakan-Armee und einer verbündeten Gruppe.",
+     "von": "Myanmar Now",
+     "liz": "CC BY 4.0",
+     "a": 0
+    },
+    "p": [
+     [
+      1438.5,
+      342.3
+     ],
+     [
+      1438.5,
+      344.4
+     ],
+     [
+      1439.9,
+      345.1
+     ],
+     [
+      1439.9,
+      345.8
+     ],
+     [
+      1440.6,
+      343.7
+     ],
+     [
+      1440.6,
+      346.5
+     ],
+     [
+      1441.3,
+      343.7
+     ],
+     [
+      1441.3,
+      345.1
+     ],
+     [
+      1441.3,
+      345.8
+     ],
+     [
+      1441.3,
+      346.5
+     ],
+     [
+      1441.3,
+      347.9
+     ],
+     [
+      1441.3,
+      348.6
+     ],
+     [
+      1441.3,
+      349.3
+     ],
+     [
+      1442,
+      346.5
+     ],
+     [
+      1442,
+      347.2
+     ],
+     [
+      1442,
+      347.9
+     ],
+     [
+      1442,
+      349.3
+     ],
+     [
+      1442.7,
+      345.8
+     ],
+     [
+      1442.7,
+      346.5
+     ],
+     [
+      1442.7,
+      347.9
+     ],
+     [
+      1442.7,
+      348.6
+     ],
+     [
+      1442.7,
+      349.3
+     ],
+     [
+      1443.4,
+      346.5
+     ],
+     [
+      1444.1,
+      347.2
+     ],
+     [
+      1446.2,
+      354.9
+     ],
+     [
+      1446.2,
+      355.6
+     ],
+     [
+      1446.9,
+      354.9
+     ],
+     [
+      1446.9,
+      356.3
+     ],
+     [
+      1447.6,
+      355.6
+     ],
+     [
+      1447.6,
+      357
+     ],
+     [
+      1449,
+      354.2
+     ],
+     [
+      1449.7,
+      354.9
+     ],
+     [
+      1450.4,
+      357.7
+     ],
+     [
+      1451.1,
+      357
+     ],
+     [
+      1451.8,
+      361.2
+     ],
+     [
+      1453.2,
+      364.7
+     ],
+     [
+      1453.2,
+      365.4
+     ],
+     [
+      1454.6,
+      366.8
+     ]
+    ]
+   }
+  ],
+  "tote": [
+   {
+    "k": "Zivilisten",
+    "t": {
+     "$": "/text/eckdaten/zivil/text"
+    },
+    "h": ""
+   },
+   {
+    "k": "Soldaten und Kämpfer",
+    "t": {
+     "$": "/text/eckdaten/soldaten/text"
+    },
+    "h": ""
+   },
+   {
+    "k": "Nicht zuzuordnen",
+    "t": {
+     "$": "/text/eckdaten/unklar/text"
+    },
+    "h": ""
+   }
+  ],
+  "totq": [
+   "UCDP"
+  ],
+  "zeitraum": "November 2023 bis November 2026, Bundesstaat Rakhine",
+  "anm": {
+   "$": "/text/eckdaten/anmerkung"
+  },
+  "totst": {
+   "$": "/text/eckdaten/stand"
+  },
+  "narr": [
+   {
+    "n": {
+     "$": "/text/verlauf/gruppen/0/name"
+    },
+    "t": {
+     "$": "/text/narrative/0/konflikt/text"
+    },
+    "q": [
+     "Narinjara / Burma News International",
+     "Than Lwin Times / Burma News International"
+    ]
+   },
+   {
+    "n": {
+     "$": "/text/verlauf/gruppen/1/name"
+    },
+    "t": {
+     "$": "/text/narrative/1/konflikt/text"
+    },
+    "q": [
+     "ACLED",
+     "Narinjara / Burma News International"
+    ]
+   }
+  ],
+  "n": [
+   [
+    "Sittwe",
+    1441.6,
+    349.1
+   ],
+   [
+    "Maungdaw",
+    1437.9,
+    344.2
+   ],
+   [
+    "Mrauk U",
+    1442.6,
+    345.8
+   ],
+   [
+    "Buthidaung",
+    1438.7,
+    343.9
+   ]
+  ],
+  "alt": {
+   "$": "/text/alt"
+  },
+  "vl": {
+   "$": "/text/vl"
+  },
+  "vo": {
+   "$": "/text/vo"
+  }
+ },
+ "suche": {
+  "g": [
+   "Armee von Myanmar",
+   "Rebellen aus Rakhine"
+  ],
+  "w": "Ansatz Arakan-Armee Aung Bangladesch Bauprojekt Bauprojekte Bedingung Berichtszeitraum Berufsausbildung Binnen Dahinter Decken Druckmittel Einladung Einzelnes Ersparnisse Friedenskonferenz Frontmeldungen Gambia Haag Heimkehrer Hlaing Indischen Innere Innerhalb Interviews Klage Kyaukphyu Küstengebiet Landesdurchschnitt Landesteil Landkreisen Lebensmittelkorbs Leitungen Marinestützpunkt Massaker Minderheiten Moscheen Muslimische Nahe Narinjara Neben Neu-Delhi Opferzahlen Ozean Preisanstieg Preise Rakhine Ramree Rechtsverletzungen Reden Rohingya Rohingya-Gruppen Schaden Schwere Shwe Sittwe Sitzungen Spenden Spiel Spitze Südkorea Townships UN-Menschenrechtsbüros UN-Sitzungen Umsetzung Unterdrückung Verteilung Vieles Völkermordkonvention Westküste Zwangsarbeit"
+ }
+}

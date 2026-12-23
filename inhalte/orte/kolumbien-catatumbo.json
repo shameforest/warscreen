@@ -1,0 +1,1445 @@
+{
+ "id": "kolumbien-catatumbo",
+ "text": {
+  "id": "kolumbien-catatumbo",
+  "name": "Kolumbien, Catatumbo",
+  "land": "Kolumbien",
+  "region": "Lateinamerika und Karibik",
+  "lat": 8.6,
+  "lon": -72.9,
+  "alltag_land": "Kolumbien",
+  "art": "krieg",
+  "art2": null,
+  "kurz": "An Kolumbiens Grenze zu Venezuela kämpfen zwei bewaffnete Gruppen um Gebiet und Drogenrouten, greifen mit Drohnen an und vertreiben Familien aus ihren Dörfern.",
+  "beginn_jahr": 2025,
+  "dauer_worte": "Fast zwei Jahre, etwa so lange, wie ein Kind braucht, um laufen und sprechen zu lernen",
+  "reichweite": "region",
+  "verlauf": {
+   "wo": "Kolumbien liegt im Nordwesten von Südamerika. Das Catatumbo ist eine Gegend an der Grenze zu Venezuela.",
+   "worum": "Zwei bewaffnete Gruppen kämpfen um Land und um Wege für den Drogenhandel.",
+   "menschen": "Drohnen treffen Wohnorte mit Sprengsätzen. Familien müssen ihre Dörfer verlassen.",
+   "bleibt": "Hier wächst viel Koka, der Rohstoff für Kokain. Die Gegend ist arm, versprochenes Geld kam nur zum Teil.",
+   "gruppen": [
+    {
+     "k": "alte",
+     "typ": "bewaffnete",
+     "name": "Ältere Rebellengruppe",
+     "wer": "Sie heißt ELN. Es gibt sie länger als die andere Gruppe.",
+     "will": "Sie sagt, ihre Gegner planten Anschläge.",
+     "q": [
+      5,
+      7
+     ],
+     "helfer": [
+      {
+       "wer": "Sicherheitskräfte aus Venezuela",
+       "womit": "Laut Human Rights Watch ließen sie die Gruppe jahrelang gewähren. Ob das noch gilt, ist offen.",
+       "grund": null,
+       "eigen": null,
+       "q": [
+        5
+       ],
+       "kurz": null
+      }
+     ],
+     "anders": null
+    },
+    {
+     "k": "junge",
+     "typ": "bewaffnete",
+     "name": "Jüngere Rebellengruppe",
+     "wer": "Sie heißt Frente 33. Sie entstand aus Resten der früheren Rebellen FARC.",
+     "will": null,
+     "q": [
+      5
+     ],
+     "helfer": [],
+     "anders": null
+    },
+    {
+     "k": "staat",
+     "typ": "regierung",
+     "name": "Kolumbiens Regierung",
+     "wer": "Seit August 2026 ist Abelardo de la Espriella Präsident.",
+     "will": "Sie setzt auf die Armee statt auf Gespräche.",
+     "q": [
+      2,
+      4
+     ],
+     "helfer": [
+      {
+       "wer": "Vereinigte Staaten (USA)",
+       "womit": "Sie arbeiten eng mit der Armee zusammen. 2026 übergaben sie ein großes Transportflugzeug.",
+       "grund": "Ihr Minister sagt: Beide Länder sind sich im Kampf gegen Banden und Drogen einig.",
+       "eigen": null,
+       "q": [
+        11
+       ],
+       "kurz": "USA",
+       "ab": 2026
+      }
+     ],
+     "anders": null
+    },
+    {
+     "k": "dorf",
+     "typ": "menschen",
+     "name": "Menschen in den Dörfern",
+     "wer": "Familien, Mütter und Friedensgruppen im Catatumbo.",
+     "will": "Sie fordern eine Waffenruhe.",
+     "q": [
+      6
+     ],
+     "helfer": [
+      {
+       "wer": "Norwegischer Flüchtlingsrat",
+       "womit": "Die Organisation hilft Vertriebenen und verlangt mehr Schutz und Geld.",
+       "grund": "Sie sagt: Hilfe heute erspart später größere Not und höhere Kosten.",
+       "eigen": null,
+       "q": [
+        9
+       ],
+       "kurz": "Norwegische Helfer",
+       "ab": 2026
+      }
+     ],
+     "anders": null
+    }
+   ],
+   "stationen": [
+    {
+     "jahr": "2016",
+     "satz": "Der Staat schließt Frieden mit einer Rebellengruppe. Der Gegend verspricht er Hilfe.",
+     "warum": "Es fehlen Straßen, Schulen und Krankenhäuser.",
+     "q": [
+      5
+     ],
+     "lage": [],
+     "nr": "0",
+     "text": "Im Catatumbo wird viel Koka angebaut [2], es fehlen Straßen, Schulen und Krankenhäuser. 2016 schließt der Staat Frieden mit der Guerilla FARC und verspricht der Region Hilfe. Ein großer Teil davon kommt nicht an [5]."
+    },
+    {
+     "jahr": "2018",
+     "satz": "Zwei andere Gruppen teilen sich die Gegend auf.",
+     "warum": null,
+     "q": [
+      5
+     ],
+     "lage": [
+      [
+       "alte",
+       "gespräch",
+       "junge"
+      ]
+     ],
+     "nr": "1",
+     "text": "Aus Resten der FARC entsteht die Gruppe Frente 33. Ab 2018 teilt sie sich das Gebiet mit der älteren Guerilla ELN [5]."
+    },
+    {
+     "jahr": "2025",
+     "satz": "Die ältere Gruppe bricht die Absprache. Sie greift Orte an und tötet Menschen.",
+     "warum": "Es geht um Land und um Wege für Drogen.",
+     "q": [
+      5
+     ],
+     "lage": [
+      [
+       "alte",
+       "kampf",
+       "junge"
+      ],
+      [
+       "alte",
+       "gewalt",
+       "dorf"
+      ],
+      [
+       "staat",
+       "kampf",
+       "alte"
+      ]
+     ],
+     "nr": "2",
+     "beginn": {
+      "$": "/text/eckdaten/beginn/hinweis"
+     },
+     "text": "Im Januar 2025 bricht die ELN diese Absprache. Sie greift Orte an und tötet Menschen, die sie der anderen Seite zurechnet. Es geht um Land und um Wege für Drogen [5]."
+    },
+    {
+     "jahr": "2026",
+     "satz": "Ein neuer Präsident setzt auf die Armee statt auf Gespräche.",
+     "warum": "Er hält militärische Härte für nötig.",
+     "q": [
+      1,
+      2,
+      4
+     ],
+     "lage": [
+      [
+       "staat",
+       "kampf",
+       "alte"
+      ],
+      [
+       "staat",
+       "kampf",
+       "junge"
+      ],
+      [
+       "alte",
+       "kampf",
+       "junge"
+      ]
+     ],
+     "nr": "3",
+     "text": "Die frühere Regierung hatte die Gespräche mit der ELN ausgesetzt [5]. Der neue Präsident hält militärische Härte für nötig und setzt auf die Armee [1][2][4]."
+    },
+    {
+     "jahr": "2026",
+     "satz": "Drohnen treffen Wohnorte. Oft ist unklar, wer sie schickt.",
+     "warum": null,
+     "q": [
+      1,
+      7,
+      4
+     ],
+     "lage": [
+      [
+       "alte",
+       "kampf",
+       "junge"
+      ],
+      [
+       "alte",
+       "druck",
+       "dorf"
+      ],
+      [
+       "junge",
+       "druck",
+       "dorf"
+      ]
+     ],
+     "nr": "4",
+     "text": "Die Kämpfe verändern sich: Drohnen treffen Wohnorte, und oft ist unklar, wer sie schickt [1][4][7]."
+    },
+    {
+     "jahr": "August 2026",
+     "satz": "Abelardo de la Espriella wird Präsident. Er setzt auf Militär statt auf Verhandlungen.",
+     "warum": null,
+     "q": [
+      2,
+      4
+     ],
+     "lage": [
+      [
+       "staat",
+       "kampf",
+       "alte"
+      ],
+      [
+       "staat",
+       "kampf",
+       "junge"
+      ]
+     ],
+     "nr": "n0",
+     "text": "Im August tritt Präsident Abelardo de la Espriella sein Amt an. Er setzt auf Militär statt auf Verhandlungen [2][4]."
+    },
+    {
+     "jahr": "19. Dezember 2026",
+     "satz": "In Campo Dos bei Tibú schlagen Sprengsätze von Drohnen ein.",
+     "warum": null,
+     "q": [
+      1
+     ],
+     "lage": [],
+     "nr": "n1",
+     "text": "Für die Bewohner bleibt es gefährlich. Kurz vor Jahresende schlagen in Campo Dos bei Tibú Sprengsätze von Drohnen ein [1]."
+    }
+   ]
+  },
+  "entstehung": "Im Catatumbo wird viel Koka angebaut, der Rohstoff für Kokain [2]. Die Armut ist weit höher als im Landesschnitt, es fehlen Straßen, Schulen und Krankenhäuser. 2016 schloss der Staat Frieden mit der Guerilla FARC und versprach der Region ein Entwicklungsprogramm. Acht Jahre später war nur etwa ein Drittel des Geldes bereitgestellt. Aus Resten der FARC entstand die Gruppe Frente 33. Ab 2018 teilte sie sich das Gebiet mit der älteren Guerilla ELN. Am 16. Januar 2025 brach die ELN diese Absprache. Sie griff mehrere Gemeinden an und tötete Menschen, die sie der anderen Seite zurechnete. Die Regierung setzte die Gespräche mit der ELN aus und rief den Notstand aus [5]. Präsident Abelardo de la Espriella, seit August 2026 im Amt, setzt auf Militär statt auf Verhandlungen [2][4].",
+  "stand": "Am Abend des 19. Dezember 2026 schlugen in Campo Dos bei Tibú Sprengsätze von Drohnen ein. Bei El Tarra traf ein weiterer ein Wohnhaus und verletzte Bewohner, auch Kinder. Präsident de la Espriella ordnete mehr Soldaten und Polizei an [1]. Schon am 9. Dezember traf ein Angriff sechs Stellen in El Tarra. Zivilisten starben, darunter ein Jugendlicher [7]. Am Wochenende danach griffen Drohnen Soldaten in Ábrego an. Die Armee nannte zunächst keinen Täter [2]. Zur selben Zeit zog die staatliche Ombudsstelle für Menschenrechte ihre Leute aus den Dörfern ab, weil sie um deren Sicherheit fürchtete [3]. Human Rights Watch berichtet, dass die Gruppen Zivilisten töten, Kinder anwerben und Minen legen. Die Regierung flog von August bis November drei Luftangriffe. Bewohner sehen davon wenig Wirkung [4].",
+  "stand_datum": "2026-12-20",
+  "ausblick": "Eine Waffenruhe ist nicht in Sicht. Sie hängt davon ab, ob ELN und Frente 33 auf die Forderungen aus den Dörfern eingehen [6] und ob die Regierung wieder verhandelt. Der Friedensforscher Francisco Daza hält es für möglich, dass die Gewalt in Kolumbien 2027 zunimmt, wenn der Staat Zivilisten nicht vorbeugend schützt [2]. Besser würde es, wenn Hilfsgüter und Krankenwagen sicher durchkommen, die Ombudsstelle in die Dörfer zurückkehrt und Vertriebene heimkehren. Ein Warnzeichen wäre, wenn weitere Behörden und Helfer abziehen.",
+  "umstritten": "Strittig ist das Ausmaß: Das Opferregister zählt registrierte Fälle [8], die Vereinten Nationen schätzen deutlich mehr Betroffene [9]. Oft bleibt offen, wer eine Drohne geschickt hat. Eine eigene Darstellung des Frente 33 haben wir nicht gefunden.",
+  "blickwinkel": [
+   {
+    "wer": "Mütter und Friedensgruppen aus den Dörfern",
+    "sicht": "Rund zweitausend Menschen fuhren Ende November in einer Karawane durch die Region und verlangten eine Waffenruhe. Unterwegs schossen Bewaffnete auf ihre Autos. Carmen Elena García vom Verein Mütter des Catatumbo für den Frieden berichtet, man habe aussteigen und eine weiße Fahne schwenken müssen.",
+    "q": [
+     6
+    ]
+   },
+   {
+    "wer": "Die Guerilla ELN",
+    "sicht": "Eine Anführerin mit dem Decknamen Silvana Guerrero stellt die ELN als Warnerin dar. Gegner, die sie Drogenparamilitärs nennt, planten Anschläge auf Weihnachtsfeiern. Belege dafür nennt der Bericht nicht. Human Rights Watch wirft der ELN selbst schwere Gewalt gegen Zivilisten vor.",
+    "q": [
+     7,
+     5
+    ]
+   },
+   {
+    "wer": "Kolumbiens Regierung",
+    "sicht": "Präsident de la Espriella hält militärische Härte für nötig. Er schickt mehr Truppen und lehnt den Weg seines Vorgängers Gustavo Petro ab, der mit den bewaffneten Gruppen verhandeln und das Abkommen von 2016 ganz umsetzen wollte.",
+    "q": [
+     1,
+     2
+    ]
+   },
+   {
+    "wer": "Human Rights Watch",
+    "sicht": "Die Organisation war im November vor Ort und sagt, Militäreinsätze allein reichten nicht. Der Staat müsse bedrohte Bewohner schützen, Täter vor Gericht bringen und die soziale Lage in den Dörfern verbessern.",
+    "q": [
+     4
+    ]
+   }
+  ],
+  "groesse": [
+   {
+    "worte": "Auf zehn Menschen in der Region kommen fast drei, die der Staat für das erste Kriegsjahr als Opfer registriert hat.",
+    "beleg": {
+     "zahl": "112.140 registrierte Opfer durch Ereignisse des Jahres 2025, meist Vertriebene",
+     "bezug": "112.140 geteilt durch 377.746 Einwohner (UN-Angabe, zitiert vom Norwegian Refugee Council) = 29,7 Prozent; das Opferregister zählt einige Randgemeinden mit",
+     "stand": "2026-02-01",
+     "q": [
+      8,
+      9
+     ]
+    }
+   },
+   {
+    "worte": "Von zehn registrierten Betroffenen sind vier Kinder oder Jugendliche.",
+    "beleg": {
+     "zahl": "39,78 Prozent",
+     "bezug": "Anteil an den 112.140 registrierten Opfern; eine Grafik im selben Bericht nennt 39,15 Prozent",
+     "stand": "2026-02-01",
+     "q": [
+      8
+     ]
+    }
+   },
+   {
+    "worte": "Von vier Dollar, die Helfer für ganz Kolumbien brauchten, kam nur einer an.",
+    "beleg": {
+     "zahl": "82,5 von 342 Millionen US-Dollar",
+     "bezug": "82,5 geteilt durch 342 = 24 Prozent; Hilfsplan 2025 für das ganze Land, nicht nur für den Catatumbo",
+     "stand": "2026-01-15",
+     "q": [
+      9
+     ]
+    }
+   }
+  ],
+  "warum": {
+   "text": "Deutschsprachige Medien meldeten den Beginn der Kämpfe im Januar 2025 und den Drohnenangriff auf Soldaten im Dezember 2026. Zum Alltag dazwischen haben wir kaum etwas gefunden. Wir vermuten drei Gründe. Der Krieg zieht sich hin, ohne dass sich etwas sichtbar entscheidet. 2026 zogen der Regierungswechsel und das Erdbeben an der Pazifikküste den Blick auf andere Themen in Kolumbien. Und der Konflikt gilt oft als Drogenkriminalität, obwohl Familien zwischen zwei Gruppen leben. Im Kolumbien-Antrag von Union und SPD vom Dezember 2026 geht es neben dem Friedensabkommen viel um Drogenhandel und Drohnen. Das Wort Catatumbo kommt nicht vor [10].",
+   "gruende": [
+    "dauer",
+    "ueberlagerung",
+    "benennung"
+   ],
+   "art": "einschätzung"
+  },
+  "deutschland": {
+   "text": "Union und SPD schreiben in ihrem Bundestagsantrag vom Dezember 2026, Europa sei inzwischen der größte Absatzmarkt für Kokain. Deutschland soll Kolumbiens Polizei, Justiz und Armee stärken helfen, auch bei der Abwehr von Drohnen, und zugleich auf die Einhaltung der Menschenrechte achten [10]."
+  },
+  "deutsch_lesen": [
+   {
+    "medium": "ORF",
+    "titel": "Kolumbien: Sechs Soldaten bei Sprengstoffangriff getötet",
+    "datum": "2026-12-13",
+    "url": "https://orf.at/stories/3450926/"
+   },
+   {
+    "medium": "amerika21",
+    "titel": "Kolumbiens Militär tötet mindestens sieben ELN-Mitglieder",
+    "datum": "2026-02-07",
+    "url": "https://amerika21.de/2026/02/282619/eln-guerilla-kaempfe-kolumbien"
+   }
+  ],
+  "echo": {
+   "bundestag": {
+    "n": 56,
+    "titel": "„Kolumbien“"
+   },
+   "wiki": {
+    "n": null,
+    "text": "Einen eigenen Artikel zu diesem Konflikt haben wir in der deutschen Wikipedia nicht gefunden."
+   }
+  },
+  "quellen": [
+   {
+    "n": 1,
+    "titel": "Norte de Santander: ataques con drones en Tibú, El Tarra y Santiago",
+    "hrsg": "La Silla Vacía",
+    "datum": "2026-12-20",
+    "url": "https://www.lasillavacia.com/en-vivo/norte-de-santander-ataques-con-drones-en-tibu-el-tarra-y-santiago/",
+    "typ": "medien",
+    "kontext": "Unabhängiges Politikportal aus Bogotá, trägt erste Berichte örtlicher Medien und des Präsidenten zusammen"
+   },
+   {
+    "n": 2,
+    "titel": "Six Colombian soldiers killed in attack near Venezuelan border",
+    "hrsg": "Al Jazeera",
+    "datum": "2026-12-13",
+    "url": "https://aljazeera.com/news/2026/12/13/six-colombian-soldiers-killed-in-attack-near-venezuelan-border",
+    "typ": "medien",
+    "kontext": "Internationaler Sender aus Katar, mit Armeeangaben und einem Forscher der Stiftung PARES in Bogotá"
+   },
+   {
+    "n": 3,
+    "titel": "Defensoría del Pueblo suspende labores en el Catatumbo por amenazas",
+    "hrsg": "El Universal (Cartagena)",
+    "datum": "2026-12-13",
+    "url": "https://www.eluniversal.com.co/colombia/2026/12/13/defensoria-del-pueblo-suspende-labores-en-el-catatumbo-por-amenazas/",
+    "typ": "medien",
+    "kontext": "Regionalzeitung, gibt eine Mitteilung der staatlichen Ombudsstelle wieder"
+   },
+   {
+    "n": 4,
+    "titel": "Continúan los abusos de los grupos armados en la zona fronteriza",
+    "hrsg": "Human Rights Watch",
+    "datum": "2026-11-23",
+    "url": "https://www.hrw.org/es/news/2026/11/23/continuan-los-abusos-de-los-grupos-armados-en-la-zona-fronteriza",
+    "typ": "ngo",
+    "kontext": "Eigener Besuch vom 9. bis 12. November mit Gesprächen vor Ort; Organisation wirbt für Menschenrechte"
+   },
+   {
+    "n": 5,
+    "titel": "Colombia: Armed Groups Batter Border Region",
+    "hrsg": "Human Rights Watch",
+    "datum": "2025-03-26",
+    "url": "https://www.hrw.org/news/2025/03/26/colombia-armed-groups-batter-border-region",
+    "typ": "ngo",
+    "kontext": "Untersuchung zu den ersten Kriegswochen mit Interviews von Betroffenen und Behörden"
+   },
+   {
+    "n": 6,
+    "titel": "Caravana por la Paz atacada en Catatumbo, Colombia: crisis humanitaria y ausencia de corredor",
+    "hrsg": "Pulzo",
+    "datum": "2026-11-30",
+    "url": "https://www.pulzo.com/nacion/caravana-por-la-paz-atacada-en-catatumbo-colombia-crisis-humanitaria-y-ausencia-de-corredor-PP5368598A",
+    "typ": "medien",
+    "kontext": "Nachrichtenportal, fasst Aussagen von Teilnehmerinnen und einen Bericht von El Espectador zusammen"
+   },
+   {
+    "n": 7,
+    "titel": "ELN advierte sobre nuevos hechos violentos y pide evitar fiestas masivas en el Catatumbo",
+    "hrsg": "Vanguardia",
+    "datum": "2026-12-18",
+    "url": "https://www.vanguardia.com/colombia/2026/12/18/eln-advierte-sobre-nuevos-hechos-violentos-y-pide-evitar-fiestas-masivas-en-el-catatumbo/",
+    "typ": "medien",
+    "kontext": "Regionalzeitung gibt ein Propagandavideo der ELN wieder; die Vorwürfe darin sind ungeprüft"
+   },
+   {
+    "n": 8,
+    "titel": "Catatumbo: Balance Crisis Humanitaria",
+    "hrsg": "Unidad para las Víctimas (staatliche Opferbehörde)",
+    "datum": "2026-04",
+    "url": "https://datospaz.unidadvictimas.gov.co/wp-content/uploads/2026/04/Catatumbo_Balance_Crisis_Humanitaria-.pdf",
+    "typ": "staat",
+    "kontext": "Auswertung des amtlichen Opferregisters; wer sich nicht meldet, fehlt darin"
+   },
+   {
+    "n": 9,
+    "titel": "Catatumbo, Colombia: 100,000 displaced after a year of brutal conflict",
+    "hrsg": "Norwegian Refugee Council",
+    "datum": "2026-01-15",
+    "url": "https://www.nrc.no/news/2026/catatumbo-colombia-100000-displaced-after-a-year-of-brutal-conflict",
+    "typ": "ngo",
+    "kontext": "Hilfsorganisation vor Ort, nutzt Zahlen der UN und des Staates und wirbt um Hilfsgelder"
+   },
+   {
+    "n": 10,
+    "titel": "Zehn Jahre Friedensabkommen in Kolumbien, Antrag der Fraktionen CDU/CSU und SPD (Drucksache 21/9864)",
+    "hrsg": "Deutscher Bundestag",
+    "datum": "2026-12-15",
+    "url": "https://dserver.bundestag.de/btd/21/098/2109864.pdf",
+    "typ": "staat",
+    "kontext": "Politischer Antrag der Regierungsfraktionen, gibt deren Ziele und Sicht wieder"
+   },
+   {
+    "n": 11,
+    "titel": "‘On the same page’: Hegseth hails US ties with Colombia’s de la Espriella",
+    "hrsg": "Al Jazeera",
+    "datum": "2026-11-19",
+    "url": "https://www.aljazeera.com/news/2026/11/19/on-the-same-page-hegseth-hails-us-ties-with-colombias-de-la-espriella",
+    "typ": "medien",
+    "kontext": "Nachrichtensender aus Katar, den der Staat dort bezahlt. Der Bericht zitiert den amerikanischen Verteidigungsminister und einen Fachmann aus Kolumbien."
+   }
+  ],
+  "opfer": null,
+  "narrative": [
+   {
+    "k": "junge",
+    "konflikt": null,
+    "ziele": null,
+    "gegner": null,
+    "unterstuetzer": []
+   },
+   {
+    "k": "staat",
+    "konflikt": {
+     "text": "Der Präsident sagt, er lasse Angriffe auf Zivilisten nicht zu.",
+     "q": [
+      1,
+      2,
+      11
+     ]
+    },
+    "ziele": {
+     "text": "Er versprach vor der Wahl, die Banden mit der Armee zu besiegen.",
+     "q": [
+      1,
+      2,
+      11
+     ]
+    },
+    "gegner": {
+     "text": "Er nennt die Gruppen Drogenterroristen und will sie überall verfolgen.",
+     "q": [
+      1,
+      2,
+      11
+     ]
+    },
+    "unterstuetzer": [
+     {
+      "wer": "Vereinigte Staaten (USA)",
+      "konflikt": null,
+      "ziele": {
+       "text": "Der US-Minister sagt, beide Länder seien sich im Kampf gegen Banden und Drogen einig.",
+       "q": [
+        11
+       ]
+      },
+      "gegner": null
+     }
+    ]
+   },
+   {
+    "k": "alte",
+    "konflikt": null,
+    "ziele": null,
+    "gegner": {
+     "text": "Eine Anführerin sagt, Gegner planten Anschläge auf Weihnachtsfeiern. Die Menschen sollten große Feste meiden.",
+     "q": [
+      1,
+      5,
+      7
+     ]
+    },
+    "unterstuetzer": []
+   }
+  ],
+  "befunde": [
+   {
+    "zu": "Ältere Rebellengruppe",
+    "text": "Beweise nannte sie nicht. Ihre eigene Gruppe hat dort Zivilisten getötet, entführt und verschwinden lassen.",
+    "q": [
+     5,
+     7
+    ]
+   },
+   {
+    "zu": "Kolumbiens Regierung",
+    "text": "Die Armee griff mehrmals an und befreite zwei Kinder. Die Gewalt nahm seit seinem Antritt zu. Bewohner merken kaum Besserung.",
+    "q": [
+     2,
+     4
+    ]
+   },
+   {
+    "zu": "Menschen in den Dörfern",
+    "text": "Auf Wagen der Karawane wurde geschossen. Human Rights Watch berichtet von vielen Taten beider bewaffneter Gruppen gegen Bewohner.",
+    "q": [
+     4,
+     6
+    ]
+   }
+  ],
+  "stimmen": [
+   {
+    "wer": "Menschen in den Dörfern",
+    "text": "Sie wollen, dass die Waffen schweigen. Dafür fuhren etwa zweitausend Menschen in einer Karawane los.",
+    "q": [
+     6
+    ]
+   }
+  ],
+  "eckdaten": {
+   "beginn": {
+    "text": "2025",
+    "hinweis": "Zwei Rebellengruppen kämpfen",
+    "q": [
+     5
+    ]
+   },
+   "rechte": [
+    {
+     "text": "Der ELN werden Tötungen und Entführungen von Zivilisten vorgeworfen. Human Rights Watch berichtet von Taten beider Gruppen.",
+     "q": [
+      4,
+      5
+     ]
+    }
+   ],
+   "zivil": {
+    "text": "78",
+    "von": 78,
+    "bis": null,
+    "hinweis": "",
+    "q": [
+     "U"
+    ]
+   },
+   "soldaten": {
+    "text": "86",
+    "von": 86,
+    "bis": null,
+    "hinweis": "",
+    "q": [
+     "U"
+    ]
+   },
+   "unklar": {
+    "text": "65",
+    "von": 65,
+    "bis": null,
+    "hinweis": "",
+    "q": [
+     "U"
+    ]
+   },
+   "gezaehlt": {
+    "ab": "Januar 2025",
+    "bis": "November 2026",
+    "gebiet": "Departamento Norte de Santander",
+    "gesamt": [
+     221,
+     294
+    ]
+   },
+   "anmerkung": "",
+   "quellen": {
+    "U": {
+     "hrsg": "UCDP, Universität Uppsala",
+     "titel": "Georeferenced Event Dataset 26.1 und Monatsdaten bis November 2026 (CC BY 4.0), eigene Auswertung",
+     "datum": "2026-11",
+     "url": "https://ucdp.uu.se/downloads/",
+     "kontext": "Forschungsprogramm in Schweden, das seit Jahrzehnten Kriegstote zählt."
+    }
+   },
+   "stand": "2026-12-23"
+  },
+  "zuletzt": [
+   {
+    "d": "2026-12-13",
+    "ort": [
+     "Ábrego",
+     534.3,
+     437.9
+    ],
+    "q": [
+     {
+      "h": "Al Jazeera",
+      "d": "2026-12-13",
+      "k": "Internationaler Sender aus Katar, mit Armeeangaben und einem Forscher der Stiftung PARES in Bogotá",
+      "u": "https://aljazeera.com/news/2026/12/13/six-colombian-soldiers-killed-in-attack-near-venezuelan-border"
+     }
+    ],
+    "satz": "Bei einem Angriff mit einer Drohne sterben in Ábrego laut Bericht sechs Soldaten.",
+    "mehr": "Vier weitere wurden verletzt. Die Armee sagt, die Soldaten hätten Bewohner geschützt.",
+    "offen": "Wer angriff. Die Armee nannte zunächst niemanden."
+   },
+   {
+    "d": "2026-12-19",
+    "ort": [
+     "Tibú",
+     537.4,
+     433.7
+    ],
+    "q": [
+     {
+      "h": "La Silla Vacía",
+      "d": "2026-12-20",
+      "k": "Unabhängiges Politikportal aus Bogotá, trägt erste Berichte örtlicher Medien und des Präsidenten zusammen",
+      "u": "https://www.lasillavacia.com/en-vivo/norte-de-santander-ataques-con-drones-en-tibu-el-tarra-y-santiago/"
+     }
+    ],
+    "st": 6,
+    "satz": "Drohnen werfen Sprengsätze über Campo Dos und einem Dorf bei El Tarra ab. Eine Frau und zwei Kinder werden verletzt.",
+    "mehr": "Der Präsident sieht den Kampf zwischen der ELN und einer Splittergruppe der FARC als Grund. Er ordnet mehr Soldaten und Polizei an.",
+    "offen": "Welche Gruppe es war. Auch die Zahl der Explosionen schwankt je nach Bericht."
+   }
+  ],
+  "alt": "Catatumbo",
+  "vl": "Kolumbien",
+  "vo": "Catatumbo"
+ },
+ "karte": {
+  "id": "kolumbien-catatumbo",
+  "name": {
+   "$": "/text/name"
+  },
+  "land": {
+   "$": "/text/land"
+  },
+  "region": {
+   "$": "/text/region"
+  },
+  "art": {
+   "$": "/text/art"
+  },
+  "art2": null,
+  "kurz": {
+   "$": "/text/kurz"
+  },
+  "stand_datum": {
+   "$": "/text/stand_datum"
+  },
+  "beginn_jahr": {
+   "$": "/text/beginn_jahr"
+  },
+  "x": 536.4,
+  "y": 434,
+  "bekannt": false,
+  "krise": "krieg",
+  "karte": {
+   "wer": "Rebellen der ELN VS Frente 33;;Auch die Armee kämpft mit",
+   "seit": {
+    "$": "/text/eckdaten/beginn/text"
+   },
+   "warum": "Hier wird viel Koka für Kokain angebaut. Nach dem Frieden mit der FARC 2016 kam wenig vom versprochenen Geld an. ELN und Frente 33 teilten sich das Gebiet, bis die ELN die Absprache im Januar 2025 brach.",
+   "tote": "Belegt: 78 Zivilisten, 86 Kämpfer. Bei 65 weiteren ist es unklar.",
+   "folgen": "Rund 112.000 registrierte Opfer im Jahr 2025, die meisten vertrieben."
+  },
+  "folgen": [
+   "flucht"
+  ],
+  "neu": "2026-12-20",
+  "sb": 26,
+  "nz": {
+   "d": "2026-12-19",
+   "k": "Drohnen werfen Sprengsätze ab",
+   "o": {
+    "$": "/text/name"
+   }
+  },
+  "alt": {
+   "$": "/text/alt"
+  },
+  "vl": {
+   "$": "/text/vl"
+  },
+  "vo": {
+   "$": "/text/vo"
+  }
+ },
+ "teilen": {
+  "id": "kolumbien-catatumbo",
+  "name": {
+   "$": "/text/name"
+  },
+  "land": {
+   "$": "/text/land"
+  },
+  "stand": {
+   "$": "/text/stand_datum"
+  },
+  "x": 536.4,
+  "y": 434,
+  "seit": {
+   "$": "/text/eckdaten/beginn/text"
+  },
+  "wer": {
+   "$": "/karte/karte/wer"
+  },
+  "warum": {
+   "$": "/karte/karte/warum"
+  },
+  "worum": {
+   "$": "/text/verlauf/worum"
+  },
+  "q": [
+   "Al Jazeera",
+   {
+    "$": "/text/blickwinkel/3/wer"
+   }
+  ],
+  "st": [
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/0/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/0/satz"
+    },
+    "q": [
+     {
+      "$": "/text/blickwinkel/3/wer"
+     }
+    ],
+    "f": null,
+    "p": [
+     [
+      533.4,
+      436.8
+     ],
+     [
+      535.5,
+      438.2
+     ],
+     [
+      536.9,
+      437.5
+     ],
+     [
+      537.6,
+      434
+     ],
+     [
+      537.6,
+      434.7
+     ],
+     [
+      538.3,
+      440.3
+     ]
+    ]
+   },
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/1/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/1/satz"
+    },
+    "q": [
+     {
+      "$": "/text/blickwinkel/3/wer"
+     }
+    ],
+    "f": null,
+    "p": [
+     [
+      534.1,
+      432.6
+     ],
+     [
+      534.1,
+      434.7
+     ],
+     [
+      534.8,
+      432.6
+     ],
+     [
+      534.8,
+      435.4
+     ],
+     [
+      534.8,
+      436.1
+     ],
+     [
+      535.5,
+      433.3
+     ],
+     [
+      535.5,
+      434.7
+     ],
+     [
+      535.5,
+      435.4
+     ],
+     [
+      536.9,
+      431.2
+     ],
+     [
+      536.9,
+      445.2
+     ],
+     [
+      537.6,
+      434
+     ],
+     [
+      537.6,
+      434.7
+     ],
+     [
+      537.6,
+      444.5
+     ],
+     [
+      538.3,
+      439.6
+     ],
+     [
+      538.3,
+      440.3
+     ],
+     [
+      539,
+      436.1
+     ]
+    ]
+   },
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/2/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/2/satz"
+    },
+    "q": [
+     {
+      "$": "/text/blickwinkel/3/wer"
+     }
+    ],
+    "f": null,
+    "p": [
+     [
+      533.4,
+      436.8
+     ],
+     [
+      534.1,
+      432.6
+     ],
+     [
+      534.1,
+      433.3
+     ],
+     [
+      534.1,
+      434.7
+     ],
+     [
+      534.1,
+      438.2
+     ],
+     [
+      534.8,
+      432.6
+     ],
+     [
+      534.8,
+      434
+     ],
+     [
+      534.8,
+      435.4
+     ],
+     [
+      534.8,
+      436.1
+     ],
+     [
+      534.8,
+      436.8
+     ],
+     [
+      535.5,
+      433.3
+     ],
+     [
+      535.5,
+      438.2
+     ],
+     [
+      536.2,
+      433.3
+     ],
+     [
+      536.2,
+      434
+     ],
+     [
+      536.2,
+      438.2
+     ],
+     [
+      536.2,
+      438.9
+     ],
+     [
+      536.9,
+      436.8
+     ],
+     [
+      537.6,
+      434
+     ],
+     [
+      537.6,
+      434.7
+     ],
+     [
+      537.6,
+      438.2
+     ],
+     [
+      537.6,
+      439.6
+     ],
+     [
+      538.3,
+      436.8
+     ],
+     [
+      538.3,
+      439.6
+     ],
+     [
+      538.3,
+      442.4
+     ],
+     [
+      538.3,
+      443.8
+     ],
+     [
+      539,
+      436.1
+     ],
+     [
+      539,
+      437.5
+     ],
+     [
+      539.7,
+      437.5
+     ]
+    ]
+   },
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/3/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/3/satz"
+    },
+    "q": [
+     "La Silla Vacía",
+     "Al Jazeera",
+     {
+      "$": "/text/blickwinkel/3/wer"
+     }
+    ],
+    "f": null,
+    "p": [
+     [
+      533.4,
+      434
+     ],
+     [
+      533.4,
+      436.8
+     ],
+     [
+      533.4,
+      443.8
+     ],
+     [
+      534.8,
+      434
+     ],
+     [
+      535.5,
+      433.3
+     ],
+     [
+      535.5,
+      438.2
+     ],
+     [
+      536.2,
+      433.3
+     ],
+     [
+      536.2,
+      434
+     ],
+     [
+      536.9,
+      432.6
+     ],
+     [
+      536.9,
+      436.8
+     ],
+     [
+      536.9,
+      437.5
+     ],
+     [
+      537.6,
+      431.9
+     ],
+     [
+      537.6,
+      434
+     ],
+     [
+      537.6,
+      435.4
+     ],
+     [
+      538.3,
+      438.9
+     ],
+     [
+      538.3,
+      439.6
+     ],
+     [
+      538.3,
+      440.3
+     ]
+    ]
+   },
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/4/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/4/satz"
+    },
+    "q": [
+     "La Silla Vacía",
+     "Vanguardia",
+     {
+      "$": "/text/blickwinkel/3/wer"
+     }
+    ],
+    "f": null,
+    "p": [
+     [
+      533.4,
+      434
+     ],
+     [
+      533.4,
+      436.8
+     ],
+     [
+      533.4,
+      443.8
+     ],
+     [
+      534.8,
+      434
+     ],
+     [
+      535.5,
+      433.3
+     ],
+     [
+      535.5,
+      438.2
+     ],
+     [
+      536.2,
+      433.3
+     ],
+     [
+      536.2,
+      434
+     ],
+     [
+      536.9,
+      432.6
+     ],
+     [
+      536.9,
+      436.8
+     ],
+     [
+      536.9,
+      437.5
+     ],
+     [
+      537.6,
+      431.9
+     ],
+     [
+      537.6,
+      434
+     ],
+     [
+      537.6,
+      435.4
+     ],
+     [
+      538.3,
+      438.9
+     ],
+     [
+      538.3,
+      439.6
+     ],
+     [
+      538.3,
+      440.3
+     ]
+    ]
+   },
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/5/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/5/satz"
+    },
+    "q": [
+     "Al Jazeera",
+     {
+      "$": "/text/blickwinkel/3/wer"
+     }
+    ],
+    "f": null,
+    "p": [
+     [
+      533.4,
+      434
+     ],
+     [
+      533.4,
+      436.8
+     ],
+     [
+      533.4,
+      443.8
+     ],
+     [
+      534.8,
+      434
+     ],
+     [
+      535.5,
+      433.3
+     ],
+     [
+      535.5,
+      438.2
+     ],
+     [
+      536.2,
+      433.3
+     ],
+     [
+      536.2,
+      434
+     ],
+     [
+      536.9,
+      432.6
+     ],
+     [
+      536.9,
+      436.8
+     ],
+     [
+      536.9,
+      437.5
+     ],
+     [
+      537.6,
+      431.9
+     ],
+     [
+      537.6,
+      434
+     ],
+     [
+      537.6,
+      435.4
+     ],
+     [
+      538.3,
+      438.9
+     ],
+     [
+      538.3,
+      439.6
+     ],
+     [
+      538.3,
+      440.3
+     ]
+    ]
+   },
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/6/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/6/satz"
+    },
+    "q": [
+     "La Silla Vacía"
+    ],
+    "f": null,
+    "p": [
+     [
+      533.4,
+      434
+     ],
+     [
+      533.4,
+      436.8
+     ],
+     [
+      533.4,
+      443.8
+     ],
+     [
+      534.8,
+      434
+     ],
+     [
+      535.5,
+      433.3
+     ],
+     [
+      535.5,
+      438.2
+     ],
+     [
+      536.2,
+      433.3
+     ],
+     [
+      536.2,
+      434
+     ],
+     [
+      536.9,
+      432.6
+     ],
+     [
+      536.9,
+      436.8
+     ],
+     [
+      536.9,
+      437.5
+     ],
+     [
+      537.6,
+      431.9
+     ],
+     [
+      537.6,
+      434
+     ],
+     [
+      537.6,
+      435.4
+     ],
+     [
+      538.3,
+      438.9
+     ],
+     [
+      538.3,
+      439.6
+     ],
+     [
+      538.3,
+      440.3
+     ]
+    ]
+   }
+  ],
+  "tote": [
+   {
+    "k": "Zivilisten",
+    "t": {
+     "$": "/text/eckdaten/zivil/text"
+    },
+    "h": ""
+   },
+   {
+    "k": "Soldaten und Kämpfer",
+    "t": {
+     "$": "/text/eckdaten/soldaten/text"
+    },
+    "h": ""
+   },
+   {
+    "k": "Nicht zuzuordnen",
+    "t": {
+     "$": "/text/eckdaten/unklar/text"
+    },
+    "h": ""
+   }
+  ],
+  "totq": [
+   "UCDP"
+  ],
+  "zeitraum": "Januar 2025 bis November 2026, Departamento Norte de Santander",
+  "anm": "",
+  "totst": {
+   "$": "/text/eckdaten/stand"
+  },
+  "narr": [
+   {
+    "n": {
+     "$": "/text/verlauf/gruppen/2/name"
+    },
+    "t": {
+     "$": "/text/narrative/1/konflikt/text"
+    },
+    "q": [
+     "La Silla Vacía",
+     "Al Jazeera"
+    ]
+   }
+  ],
+  "n": [
+   [
+    "Tibú",
+    537.4,
+    433.7
+   ],
+   [
+    "Convención",
+    533.9,
+    435
+   ],
+   [
+    "Cúcuta",
+    538.2,
+    439.3
+   ],
+   [
+    "El Tarra",
+    535.3,
+    434.1
+   ]
+  ],
+  "alt": {
+   "$": "/text/alt"
+  },
+  "vl": {
+   "$": "/text/vl"
+  },
+  "vo": {
+   "$": "/text/vo"
+  }
+ },
+ "suche": {
+  "g": [
+   "Ältere Rebellengruppe",
+   "Jüngere Rebellengruppe",
+   "Kolumbiens Regierung"
+  ],
+  "w": "Abelardo Abend Absatzmarkt Abwehr Acht Anführerin Antritt Autos Belege Blick Bundestagsantrag Campo Carmen Catatumbo Council Daza Decknamen Drogenhandel Drogenkriminalität Drogenparamilitärs Drogenrouten Drogenterroristen Drohnenangriff Einhaltung Elena Entwicklungsprogramm Ereignisse Espriella FARC Fahne Feste Forderungen Francisco Frente Friedensforscher Friedensgruppen García Grafik Guerilla Guerrero Gustavo Härte Jugendlicher Justiz Jüngere Karawane Koka Kokain Kolumbien-Antrag Kolumbiens Krankenhäuser Krankenwagen Kriegsjahr Landesschnitt Mütter Norwegian Norwegischer Ombudsstelle Opfern Opferregister Pazifikküste Petro Randgemeinden Refugee Regierungswechsel Resten Rohstoff Silvana Sprengsätze Sprengsätzen Tarra Themen Tibú Transportflugzeug UN-Angabe US-Minister Unterwegs Venezuela Verein Vorgängers Wagen Warnerin Weihnachtsfeiern Wirkung Wochenende Wohnhaus Wohnorte Ältere"
+ }
+}

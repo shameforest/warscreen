@@ -1,0 +1,1473 @@
+{
+ "id": "sudan-blauer-nil",
+ "text": {
+  "id": "sudan-blauer-nil",
+  "name": "Sudan, Blauer Nil",
+  "land": "Sudan",
+  "region": "Ostafrika und Horn von Afrika",
+  "lat": 11.4,
+  "lon": 34.2,
+  "alltag_land": "Sudan",
+  "art": "krieg",
+  "art2": "zuflucht",
+  "kurz": "An der Grenze zu Äthiopien ist 2026 eine neue Front im Sudan-Krieg entstanden. Viele Familien fliehen in Lager, in denen sauberes Wasser fehlt.",
+  "beginn_jahr": 2011,
+  "dauer_worte": "Fünfzehn Jahre, also eine ganze Kindheit; mit ruhigeren Zeiten dazwischen und seit Januar 2026 wieder als offene Front",
+  "reichweite": "grenzen",
+  "verlauf": {
+   "wo": "Das Gebiet Blauer Nil liegt im Südosten des Sudan in Afrika, an der Grenze zu Äthiopien.",
+   "worum": "Der Krieg um die Macht im Sudan hat jetzt auch dieses Grenzgebiet erreicht.",
+   "menschen": "Viele Familien leben in Lagern ohne genug sauberes Wasser. In Schulen wohnen Geflohene.",
+   "bleibt": "Beide Seiten wollen das Land regieren. Der Sudan streitet außerdem mit Äthiopien.",
+   "gruppen": [
+    {
+     "k": "familien",
+     "typ": "menschen",
+     "name": "Familien am Blauen Nil",
+     "wer": "Menschen in Städten, Dörfern und Lagern. Etwa die Hälfte der Geflohenen sind Kinder.",
+     "will": "Sie wollen nicht noch einmal fliehen müssen.",
+     "q": [
+      4,
+      8
+     ],
+     "helfer": [
+      {
+       "wer": "Kinderhilfswerk der Vereinten Nationen",
+       "womit": "Ärztliche Hilfe, Impfungen und Unterricht für vertriebene Kinder.",
+       "grund": "Das Hilfswerk sagt: Der Bedarf wächst schnell, und viele Kinder sind schwer erreichbar.",
+       "eigen": null,
+       "q": [
+        4
+       ],
+       "kurz": "Kinderhilfswerk",
+       "ab": 2026
+      },
+      {
+       "wer": "Deutschland",
+       "womit": "Geld für Nothilfe im Sudan. 2026 lud es mit anderen zu einer großen Hilfskonferenz ein.",
+       "grund": "Deutschland sagt: Es geht um Nothilfe, eine Waffenruhe und Frieden.",
+       "eigen": null,
+       "q": [
+        10
+       ],
+       "kurz": "Deutschland",
+       "ab": 2026
+      }
+     ],
+     "anders": {
+      "text": "Deutschland fordert ein Ende der Hilfe für die Kriegsparteien. Trotzdem erlaubte es 2026 Waffenverkäufe an die Emirate. Ihnen wird Hilfe für die Miliz vorgeworfen.",
+      "q": [
+       10,
+       12,
+       19
+      ]
+     }
+    },
+    {
+     "k": "armee",
+     "typ": "regierung",
+     "name": "Armee und Regierung",
+     "wer": "Die Soldaten und die Führung des Sudan in der Hauptstadt Khartum.",
+     "will": "Die Regierung sagt, Äthiopien helfe ihren Gegnern.",
+     "q": [
+      1,
+      5
+     ],
+     "helfer": [
+      {
+       "wer": "Ägypten",
+       "womit": "Technik und Nachschub, das geben Beamte nur vertraulich zu. Luftangriffe auf die Miliz stritt Ägypten 2024 ab.",
+       "grund": "Ägypten sagt: Unsere Sicherheit hängt vom Sudan ab. Er darf nicht zerfallen.",
+       "eigen": "Beide Länder teilen sich den Nil und eine lange Grenze.",
+       "q": [
+        14
+       ],
+       "kurz": "Ägypten",
+       "ab": 2025
+      },
+      {
+       "wer": "Türkei",
+       "womit": "Türkische Kampfdrohnen, laut Medienberichten seit 2024. Mehrere Quellen bestätigten das einer Zeitung.",
+       "grund": "Präsident Erdoğan sagt: Er will Frieden und einen Sudan, der nicht zerfällt.",
+       "eigen": "Eine Zeitung nennt die Küste am Roten Meer, Bodenschätze und den Wiederaufbau.",
+       "q": [
+        17,
+        18
+       ],
+       "kurz": "Türkei",
+       "ab": 2024
+      },
+      {
+       "wer": "Iran und Russland",
+       "womit": "Der Iran lieferte laut Fachleuten Waffen und Drohnen. Russland lieferte Treibstoff und Waffenteile.",
+       "grund": null,
+       "eigen": "Beide wollen laut Medienberichten Stützpunkte am Roten Meer.",
+       "q": [
+        15,
+        16
+       ],
+       "kurz": "Iran und Russland",
+       "ab": 2024
+      }
+     ],
+     "anders": {
+      "text": "Ägypten streitet mit Äthiopien auch über einen großen Staudamm am Nil. So kommt ein zweiter Streit in diesen Krieg hinein.",
+      "q": [
+       5
+      ]
+     }
+    },
+    {
+     "k": "gegner",
+     "typ": "bewaffnete",
+     "name": "Kämpfer gegen die Armee",
+     "wer": "Zuerst die Bewegung SPLM-N. Heute kämpft ein Teil von ihr zusammen mit der Miliz RSF.",
+     "will": "Laut Forschern wollen sie einen Weg ins Landesinnere öffnen.",
+     "q": [
+      6,
+      7
+     ],
+     "helfer": [
+      {
+       "wer": "Vereinigte Arabische Emirate",
+       "womit": "Ermittler der Vereinten Nationen fanden dort Firmen und Personen, die mit Kämpfern, Geld und Transporten halfen. Der Staat streitet alles ab.",
+       "grund": "Die Emirate sagen: Wir sind neutral und liefern keiner Seite Waffen.",
+       "eigen": "Fachleute nennen Gold, Häfen und Ackerland. Auch Islamisten bei der Armee stören sie.",
+       "q": [
+        12,
+        13
+       ],
+       "kurz": "Emirate (umstritten)",
+       "ab": 2025
+      },
+      {
+       "wer": "Äthiopien",
+       "womit": "Reuters berichtet von einem geheimen Lager, in dem Kämpfer der Miliz üben. Äthiopien streitet Hilfe ab.",
+       "grund": null,
+       "eigen": null,
+       "q": [
+        5
+       ],
+       "kurz": null
+      }
+     ],
+     "anders": {
+      "text": "Äthiopien sagt: Mehr Krieg im Sudan schadet uns selbst. Die Kämpfer wollen aber weiter ins Landesinnere.",
+      "q": [
+       5,
+       6
+      ]
+     }
+    },
+    {
+     "k": "aethiopien",
+     "typ": "ausland",
+     "name": "Äthiopien",
+     "wer": "Das Nachbarland hinter der Grenze.",
+     "will": "Die Regierung bestreitet, den Kämpfern zu helfen.",
+     "q": [
+      5
+     ],
+     "helfer": [
+      {
+       "wer": "Vereinigte Arabische Emirate",
+       "womit": "Mehrere Quellen sagten Reuters: Die Emirate bezahlten das Lager. Die Emirate streiten das ab.",
+       "grund": null,
+       "eigen": null,
+       "q": [
+        5
+       ],
+       "kurz": "Emirate (umstritten)",
+       "ab": 2026
+      }
+     ],
+     "anders": null
+    }
+   ],
+   "stationen": [
+    {
+     "jahr": "2005",
+     "satz": "Ein Friedensvertrag verspricht den Menschen, dass sie mitreden dürfen.",
+     "warum": "Er beendet einen langen Krieg im Süden des Landes.",
+     "q": [
+      7
+     ],
+     "lage": [],
+     "nr": "0",
+     "text": "2005 endet der lange Krieg zwischen der Regierung und den Rebellen im Süden des Sudan. Der Friedensvertrag verspricht den Menschen am Blauen Nil, dass sie mitreden dürfen, wie sie regiert werden [7]."
+    },
+    {
+     "jahr": "2011",
+     "satz": "Auch am Blauen Nil beginnt Krieg. Die versprochene Befragung fällt aus.",
+     "warum": null,
+     "q": [
+      7
+     ],
+     "lage": [
+      [
+       "armee",
+       "kampf",
+       "gegner"
+      ]
+     ],
+     "nr": "1",
+     "beginn": "Krieg am Blauen Nil",
+     "text": "2011 wird der Südsudan unabhängig, der Blaue Nil bleibt beim Sudan. Die Befragung fällt aus, weil auch hier neuer Krieg beginnt [7]."
+    },
+    {
+     "jahr": "September 2011",
+     "satz": "Der Krieg erreicht die Hauptstadt des Gebiets, ed-Damazin.",
+     "warum": null,
+     "q": [
+      7
+     ],
+     "lage": [
+      [
+       "armee",
+       "kampf",
+       "gegner"
+      ]
+     ],
+     "nr": "n0",
+     "text": "Im September erreichen die Kämpfe die Hauptstadt ed-Damazin. Der Präsident setzt den Gouverneur ab und verbietet dessen Bewegung, die SPLM-N [7]."
+    },
+    {
+     "jahr": "2023",
+     "satz": "Im Sudan beginnt ein Krieg um die Macht. Der Blaue Nil liegt noch am Rand.",
+     "warum": "Die Armee und eine Miliz wollen beide regieren.",
+     "q": [
+      6
+     ],
+     "lage": [
+      [
+       "armee",
+       "kampf",
+       "gegner"
+      ]
+     ],
+     "nr": "2",
+     "text": "2023 beginnt im Sudan ein neuer Krieg: Die Armee und die Miliz RSF kämpfen um die Macht. Der Blaue Nil liegt zunächst am Rand [6]."
+    },
+    {
+     "jahr": "Januar 2026",
+     "satz": "Die Armee bombardiert einen Konvoi.",
+     "warum": null,
+     "q": [
+      6
+     ],
+     "lage": [
+      [
+       "armee",
+       "kampf",
+       "gegner"
+      ]
+     ],
+     "nr": "n1",
+     "text": "Das ändert sich im Januar 2026. Die Armee bombardiert dort einen Konvoi [6]."
+    },
+    {
+     "jahr": "2026",
+     "satz": "Die Gegner der Armee greifen gemeinsam an. Jetzt ist auch hier Krieg.",
+     "warum": "Laut Forschern wollen sie Soldaten binden, die sonst woanders kämpfen.",
+     "q": [
+      6
+     ],
+     "lage": [
+      [
+       "armee",
+       "kampf",
+       "gegner"
+      ]
+     ],
+     "nr": "3",
+     "text": "Zwei Wochen später greifen die RSF und ein Flügel der SPLM-N gemeinsam an. Laut Forschern wollen sie Soldaten binden, die sonst in Kordofan kämpfen [6]."
+    },
+    {
+     "jahr": "2026",
+     "satz": "Die Kämpfer nähern sich der Hauptstadt des Gebiets. Sie rufen die Menschen auf zu gehen.",
+     "warum": "Der Sudan gibt auch Äthiopien die Schuld. Äthiopien bestreitet das.",
+     "q": [
+      1,
+      5,
+      9
+     ],
+     "lage": [
+      [
+       "armee",
+       "kampf",
+       "gegner"
+      ],
+      [
+       "gegner",
+       "druck",
+       "familien"
+      ],
+      [
+       "armee",
+       "streit",
+       "aethiopien"
+      ]
+     ],
+     "nr": "4",
+     "text": "Die Kämpfer nähern sich der Hauptstadt und rufen die Menschen auf zu gehen. Der Sudan gibt auch Äthiopien die Schuld, Äthiopien bestreitet das [1][5][9]."
+    }
+   ]
+  },
+  "entstehung": "Der Blaue Nil ist ein Bundesstaat im Südosten des Sudan. Das Friedensabkommen von 2005 beendete den langen Krieg zwischen Khartum und den Rebellen im Süden. Der Südsudan wurde 2011 unabhängig, der Blaue Nil blieb beim Sudan. Die Menschen dort sollten in einer Befragung mitreden, wie sie regiert werden. Neue Kämpfe brachen das ab: Am 1. September 2011 begann der Krieg auch in der Hauptstadt ed-Damazin. Präsident Baschir setzte Gouverneur Malik Agar ab, seine Bewegung SPLM-N wurde verboten [7]. Seit 2023 kämpfen im Sudan die Armee und die Miliz RSF um die Macht. Der Blaue Nil lag lange am Rand. Am 11. Januar 2026 bombardierte die Armee dort einen Konvoi, am 25. Januar griffen RSF und ein Flügel der SPLM-N gemeinsam an. Laut der Forschungsgruppe ACLED wollen sie einen Weg ins Landesinnere öffnen und Kräfte der Armee binden, die sonst in Kordofan kämpfen [6].",
+  "stand": "Am 21. Dezember 2026 berichteten die UN im Sicherheitsrat, dass RSF und SPLM-N in Richtung ed-Damazin vorgerückt sind. Die Armee hat ihre Stellungen verstärkt [1]. Ende November meldete die RSF-Seite, sie halte einen Ort etwa 40 Kilometer vor der Stadt [9]. Die Grenzstadt al-Kurmuk wechselte in diesem Jahr mehrmals den Besitzer: Im März nahm die RSF sie ein, im Juli die Armee, im August meldete die RSF die Rückeroberung [5]. Drohnen treffen auch Wohngebiete in ed-Damazin. Das sudanesische Menschenrechtszentrum HUDO macht dafür das Bündnis der RSF verantwortlich [9]. Etwa die Hälfte der Geflohenen sind Kinder. Viele Schulen dienen als Unterkunft, deshalb fällt Unterricht aus [4]. Der Sudan wirft Äthiopien vor, der RSF Gelände zu überlassen und Nachschub über seine Flughäfen zu lassen. Äthiopien bestreitet das [5].",
+  "stand_datum": "2026-12-21",
+  "ausblick": "Erreichen die Kämpfe ed-Damazin, müssten viele Menschen in den Lagern ein zweites Mal fliehen [8]. Frankreich warnt vor einer weiteren Front bei Gedaref nahe Äthiopien. Im Februar 2027 berät der UN-Sicherheitsrat wieder über Sanktionen. Russland will sie nicht über Darfur hinaus ausweiten [1]. Der Blaue Nil bliebe dann außen vor. Entspannung wäre daran zu erkennen, dass Sudan und Äthiopien die im November geschlossenen Konsulate wieder öffnen [5] und in Schulen wieder unterrichtet wird.",
+  "umstritten": "Wie viel Hilfe die RSF aus Äthiopien bekommt, ist nicht geklärt. Reuters berichtete im Februar von einem Ausbildungslager dort, konnte dessen Zweck aber nicht unabhängig bestätigen [5]. Geländegewinne melden beide Seiten, oft widersprüchlich [9]. UNICEF und IOM nennen leicht verschiedene Vertriebenenzahlen [4][11].",
+  "blickwinkel": [
+   {
+    "wer": "Gastgeberin und Geflohener im Blauen Nil",
+    "sicht": "Al-Tayia al-Tayeb nahm vor einem Jahr zwei verwandte Familien aus al-Kurmuk auf. Nun rückt die Front näher, und sie fürchtet, selbst gehen zu müssen. Ismail al-Khadir lebt schon in einem Lager. Er weiß nicht, wohin er als Nächstes könnte.",
+    "q": [
+     8
+    ]
+   },
+   {
+    "wer": "Tasis, das politische Bündnis der RSF",
+    "sicht": "Abu Shotal, einer der Anführer, erklärte ed-Damazin zum Kampfgebiet und rief die Menschen auf, die Stadt zu verlassen. Er nannte Wege, die Drohnen der RSF angeblich nicht angreifen. Überprüfen ließ sich das nicht.",
+    "q": [
+     9
+    ]
+   },
+   {
+    "wer": "Regierung des Sudan",
+    "sicht": "Sie sieht den Kampf im Blauen Nil auch als Angriff von außen. Äthiopien lasse Kämpfer der RSF passieren und Drohnen von seinem Boden starten. Im Mai rief sie ihren Botschafter zurück.",
+    "q": [
+     5
+    ]
+   },
+   {
+    "wer": "Regierung Äthiopiens",
+    "sicht": "Sie weist die Vorwürfe zurück. Ein Berater des Ministerpräsidenten sagt, eine Ausweitung des Krieges schade Äthiopien selbst. Er wirft Ägypten vor, die Spannungen zu schüren.",
+    "q": [
+     5
+    ]
+   }
+  ],
+  "groesse": [
+   {
+    "worte": "Im Bundesstaat Blauer Nil leben inzwischen fast so viele Vertriebene, wie Leipzig Einwohner hat.",
+    "beleg": {
+     "zahl": "553.190 Binnenvertriebene",
+     "bezug": "Alle Vertriebenen, die sich im Bundesstaat aufhalten, auch aus anderen Landesteilen; einen Monat zuvor waren es 443.494. Ob die Korrektur der IOM vom 17.12. (siehe nächster Eintrag) darin steckt, ist offen. Zum Vergleich: Leipzig hat rund 0,6 Mio. Einwohner.",
+     "stand": "2026-11-26",
+     "q": [
+      3
+     ]
+    }
+   },
+   {
+    "worte": "In sechs Wochen im Herbst mussten mehr Menschen fliehen als in den neun Monaten davor.",
+    "beleg": {
+     "zahl": "mehr als 137.000 von über 257.000 Vertriebenen",
+     "bezug": "15.10. bis 25.11.2026 gegenüber dem übrigen Jahr laut UNICEF. Die IOM senkte die Gesamtzahl am 17.12. nach einer Prüfung auf 251.385; Mitte Oktober waren es 119.782. Auch dann kamen in den sechs Wochen mehr hinzu als zuvor: 251.385 − 119.782 = 131.603.",
+     "stand": "2026-11-25",
+     "q": [
+      4,
+      11
+     ]
+    }
+   },
+   {
+    "worte": "An drei großen Sammelplätzen bekamen neun von zehn Menschen noch kein sauberes Wasser.",
+    "beleg": {
+     "zahl": "62.500 von 69.500 Menschen",
+     "bezug": "Die Orte al-Karama 10, al-Azaza und die Schule al-Zahra; 62.500 / 69.500 ≈ 90 %",
+     "stand": "2026-12-14",
+     "q": [
+      4
+     ]
+    }
+   }
+  ],
+  "warum": {
+   "text": "Schon der ganze Sudan kam 2024 in der Tagesschau um 20 Uhr auf weniger als elf Minuten, im gesamten Jahr [2]. In diesem kleinen Raum stehen Darfur und Kordofan vorn. Der Blaue Nil wurde erst 2026 zur Front, und kaum ein Bericht erklärt die Gegend. Außerdem heißt es weiter Bürgerkrieg, obwohl ein Nachbarstaat beschuldigt wird. Acht Regierungen mahnten zur Zurückhaltung, ohne Äthiopien zu nennen [5]. Auf Deutsch informieren vor allem Hilfsorganisationen, große Medien nach unserem Eindruck nur vereinzelt.",
+   "gruende": [
+    "ueberlagerung",
+    "benennung"
+   ],
+   "art": "einschätzung"
+  },
+  "deutschland": {
+   "text": "Deutschland hat für 2026 aus seiner Sudan-Hilfe 42,3 Millionen Euro dem Sudan zugeteilt, 26,2 Millionen Äthiopien und 26,5 Millionen dem Südsudan (Stand September) [10]. Eine deutsche Stellungnahme zu den Vorwürfen gegen Äthiopien haben wir nicht gefunden."
+  },
+  "deutsch_lesen": [
+   {
+    "medium": "UNICEF Deutschland",
+    "titel": "Sudan-Krieg: 257.000 Vertriebene, die Hälfte sind Kinder",
+    "datum": "2026-12-22",
+    "url": "https://www.unicef.de/informieren/aktuelles/presse/-/sudan-krieg-vertriebene-kinder/357410"
+   },
+   {
+    "medium": "Ärzte ohne Grenzen",
+    "titel": "Sudan: Im Südosten eskalieren die Kämpfe - Ärzte ohne Grenzen fordert Ausbau der Hilfe",
+    "datum": "2026-12-10",
+    "url": "https://msf-switzerland.prezly.com/sudan-im-sudosten-eskalieren-die-kampfe-arzte-ohne-grenzen-fordert-ausbau-der-hilfe"
+   }
+  ],
+  "echo": {
+   "bundestag": {
+    "n": 0,
+    "titel": "„Blauer Nil“"
+   },
+   "wiki": {
+    "n": 7136,
+    "titel": "Krieg im Sudan (seit 2023)"
+   }
+  },
+  "quellen": [
+   {
+    "n": 1,
+    "titel": "Sharp Sudan-Chad exchange as UNSC warns of regional escalation",
+    "hrsg": "Radio Dabanga",
+    "datum": "2026-12-22",
+    "url": "https://www.dabangasudan.org/en/all-news/article/sharp-sudan-chad-exchange-as-unsc-warns-of-regional-escalation",
+    "typ": "medien",
+    "kontext": "Sudanesischer Exilsender; fasst die Sitzung des UN-Sicherheitsrats mit allen Rednern zusammen."
+   },
+   {
+    "n": 2,
+    "titel": "An den Rand gedrängt: Wie Afrika aus den Nachrichten verschwindet",
+    "hrsg": "Telepolis",
+    "datum": "2025-06-21",
+    "url": "https://www.telepolis.de/article/An-den-Rand-gedraengt-Wie-Afrika-aus-den-Nachrichten-verschwindet-10451126.html",
+    "typ": "medien",
+    "kontext": "Der Autor Ladislaus Ludescher zählt seit Jahren Sendezeiten und wirbt für mehr Berichte aus dem Süden."
+   },
+   {
+    "n": 3,
+    "titel": "IOM Sudan displacement: November marks third-highest monthly toll since war began",
+    "hrsg": "Radio Dabanga",
+    "datum": "2026-12-22",
+    "url": "https://www.dabangasudan.org/en/all-news/article/iom-sudan-displacement-november-marks-third-highest-monthly-toll-since-war-began",
+    "typ": "medien",
+    "kontext": "Fasst den Monatsbericht der UN-Organisation IOM zusammen; die Zahlen sind Schätzungen von Zählteams."
+   },
+   {
+    "n": 4,
+    "titel": "Operational update on escalating conflict in Blue Nile State and its impact on children",
+    "hrsg": "UNICEF Sudan",
+    "datum": "2026-12-14",
+    "url": "https://www.unicef.org/sudan/press-releases/operational-update-escalating-conflict-blue-nile-state-and-its-impact-children",
+    "typ": "un",
+    "kontext": "Lagebericht des UN-Kinderhilfswerks aus eigener Arbeit in den Lagern; wirbt zugleich um Geld."
+   },
+   {
+    "n": 5,
+    "titel": "Could Sudan’s war spill into a wider conflict in the Horn of Africa?",
+    "hrsg": "Al Jazeera",
+    "datum": "2026-12-15",
+    "url": "https://www.aljazeera.com/news/2026/12/15/could-sudans-war-spill-into-a-wider-conflict-in-the-horn-of-africa",
+    "typ": "medien",
+    "kontext": "Stellt Vorwürfe und Gegenrede beider Staaten dar; der Sender gehört dem Staat Katar."
+   },
+   {
+    "n": 6,
+    "titel": "Blue Nile: From peripheral front to central battleground in the Sudan conflict",
+    "hrsg": "ACLED",
+    "datum": "2026-01-26",
+    "url": "https://acleddata.com/report/blue-nile-peripheral-front-central-battleground-sudan-conflict",
+    "typ": "forschung",
+    "kontext": "Forschungsgruppe, die Kämpfe aus Medien und lokalen Quellen erfasst; Analyse direkt nach Beginn."
+   },
+   {
+    "n": 7,
+    "titel": "Under Siege: Indiscriminate Bombing and Abuses in Sudan’s Southern Kordofan and Blue Nile States",
+    "hrsg": "Human Rights Watch",
+    "datum": "2012-12-11",
+    "url": "https://www.hrw.org/report/2012/12/11/under-siege/indiscriminate-bombing-and-abuses-sudans-southern-kordofan-and-blue",
+    "typ": "ngo",
+    "kontext": "Bericht nach Reisen in Rebellengebiet 2011 und 2012; Schwerpunkt auf Taten der Regierungsseite."
+   },
+   {
+    "n": 8,
+    "titel": "In Sudan’s Blue Nile, those offering refuge now fear displacement themselves",
+    "hrsg": "Xinhua (über Times of Oman)",
+    "datum": "2026-12-07",
+    "url": "https://timesofoman.com/article/180070-in-sudans-blue-nile-those-offering-refuge-now-fear-displacement-themselves",
+    "typ": "medien",
+    "kontext": "Chinesische Staatsagentur; Gespräche mit Bewohnern im Gebiet, das die Armee kontrolliert."
+   },
+   {
+    "n": 9,
+    "titel": "Sudan war escalates in Blue Nile: At least 18 civilians killed in latest drone strikes",
+    "hrsg": "Radio Dabanga",
+    "datum": "2026-12-02",
+    "url": "https://www.dabangasudan.org/en/all-news/article/sudan-war-escalates-in-blue-nile-at-least-18-civilians-killed-in-latest-drone-strikes",
+    "typ": "medien",
+    "kontext": "Exilsender; gibt Aussagen beider Seiten wieder und sagt, dass er sie nicht prüfen konnte."
+   },
+   {
+    "n": 10,
+    "titel": "Antwort der Bundesregierung: Ergebnisse der Sudan-Konferenz 2026, Drucksache 21/8059",
+    "hrsg": "Deutscher Bundestag",
+    "datum": "2026-09-18",
+    "url": "https://dserver.bundestag.de/btd/21/080/2108059.pdf",
+    "typ": "staat",
+    "kontext": "Antwort auf Fragen der Linksfraktion; die Regierung stellt darin ihre eigene Hilfe dar."
+   },
+   {
+    "n": 11,
+    "titel": "DTM Focused Flash Alert: Blue Nile State (Update 006)",
+    "hrsg": "IOM, UN-Organisation für Migration",
+    "datum": "2026-11-29",
+    "url": "https://dtm.iom.int/reports/dtm-focused-flash-alert-blue-nile-state-update-006",
+    "typ": "un",
+    "kontext": "Schätzung von Zählteams vor Ort; am 17.12.2026 nach weiterer Prüfung nach unten berichtigt."
+   },
+   {
+    "n": 12,
+    "titel": "Fuelling Sudan’s conflict: weapons, fighters and external support networks",
+    "hrsg": "UN-Untersuchungskommission für den Sudan (Kopie bei GlobalSecurity.org)",
+    "datum": "2026-09-01",
+    "url": "https://www.globalsecurity.org/military/library/report/2026/a-hrc-63-23_fueling-sudans-conflict_hrc_20260901.pdf",
+    "typ": "un",
+    "kontext": "Bericht unabhängiger Ermittler im Auftrag des UN-Menschenrechtsrats. Sudans Regierung arbeitete nicht mit; Angaben zu Lieferanten der Armee sind ausdrücklich vorläufig."
+   },
+   {
+    "n": 13,
+    "titel": "The falcons and the secretary bird: Arab Gulf states in Sudan’s war",
+    "hrsg": "European Council on Foreign Relations (Denkfabrik)",
+    "datum": "2025-07",
+    "url": "https://ecfr.eu/wp-content/uploads/2025/07/The-falcons-and-the-secretary-bird-Arab-Gulf-states-in-Sudans-war.pdf",
+    "typ": "forschung",
+    "kontext": "Analyse des Forschers Jonas Horner für eine europäische Denkfabrik. Sie deutet die Interessen der Golfstaaten, auch gestützt auf Medienberichte."
+   },
+   {
+    "n": 14,
+    "titel": "Egypt’s drone deployment to border raises stakes in Sudan’s civil war",
+    "hrsg": "Reuters, über Al-Monitor",
+    "datum": "2026-02-02",
+    "url": "https://www.al-monitor.com/originals/2026/02/egypts-drone-deployment-border-raises-stakes-sudans-civil-war",
+    "typ": "medien",
+    "kontext": "Recherche der Nachrichtenagentur mit Satellitenbildern und Beamten, die ihren Namen nicht nennen wollten."
+   },
+   {
+    "n": 15,
+    "titel": "Sudan Is Iran’s Opening for a Foothold in the Red Sea",
+    "hrsg": "Arab Gulf States Institute, Washington",
+    "datum": "2025-03-03",
+    "url": "https://agsi.org/sudan-is-irans-opening-for-a-foothold-in-the-red-sea/",
+    "typ": "forschung",
+    "kontext": "Denkfabrik in Washington mit Blick auf die Golfstaaten. Sie ist gegenüber der Führung des Iran kritisch."
+   },
+   {
+    "n": 16,
+    "titel": "Iran fuels Sudanese civil war with arms, seeks Red Sea base – Bloomberg",
+    "hrsg": "Iran International",
+    "datum": "2024-12-18",
+    "url": "https://iranintl.com/en/202412188203",
+    "typ": "medien",
+    "kontext": "Fasst eine Recherche von Bloomberg zusammen. Der Sender arbeitet im Ausland und steht der Führung des Iran sehr kritisch gegenüber."
+   },
+   {
+    "n": 17,
+    "titel": "Turkey’s drones boost Sudanese army against RSF",
+    "hrsg": "Middle East Eye",
+    "datum": "2025-02-26",
+    "url": "https://www.middleeasteye.net/news/turkeys-drones-boost-sudanese-army-against-rsf",
+    "typ": "medien",
+    "kontext": "Londoner Nachrichtenseite mit Schwerpunkt Naher Osten. Sie beruft sich auf mehrere ungenannte Quellen."
+   },
+   {
+    "n": 18,
+    "titel": "The war in Sudan spills over into Chad and sparks a debate on Turkey’s role",
+    "hrsg": "Il Sole 24 Ore",
+    "datum": "2026-08-28",
+    "url": "https://en.ilsole24ore.com/art/the-war-in-sudan-spills-over-into-chad-sparking-debate-over-turkeys-role-AJBOOfw",
+    "typ": "medien",
+    "kontext": "Italienische Wirtschaftszeitung, maschinell übersetzt. Sie stützt sich auf eine Recherche der französischen Zeitung Le Monde."
+   },
+   {
+    "n": 19,
+    "titel": "Bundesregierung zu Beziehungen zu den Vereinigten Arabischen Emiraten",
+    "hrsg": "Deutscher Bundestag",
+    "datum": "2026-10-29",
+    "url": "https://dserver.bundestag.de/btd/21/088/2108849.pdf",
+    "typ": "staat",
+    "kontext": "Antwort der Bundesregierung auf Fragen der Fraktion Die Linke. Der Vorspann gibt die Sicht der Fragenden wieder."
+   }
+  ],
+  "opfer": {
+   "titel": "Getötete im ganzen Sudan, nur im Jahr 2025",
+   "max": 100000,
+   "zeilen": [
+    {
+     "wer": "ACLED zählt nur einzeln belegte Fälle",
+     "was": "rund 19.000",
+     "von": 0,
+     "bis": 19000
+    },
+    {
+     "wer": "UCDP zählt auch belegte Massentötungen",
+     "was": "mehr als 70.000",
+     "von": 0,
+     "bis": 70000
+    },
+    {
+     "wer": "Modell aus Uppsala und Oslo schätzt mit, was fehlt",
+     "was": "73.000 bis 90.000",
+     "von": 73000,
+     "bis": 90000
+    }
+   ],
+   "satz": "Drei Zählweisen, drei Ergebnisse. Sicher ist nur: Es sind Zehntausende. Wer an Hunger und Krankheit starb, ist hier nicht dabei.",
+   "quellen": [
+    [
+     "The Conversation über allAfrica, Oktober 2026",
+     "https://allafrica.com/stories/202610070116.html"
+    ]
+   ]
+  },
+  "narrative": [
+   {
+    "k": "armee",
+    "konflikt": {
+     "text": "Die Regierung sagt, dies sei auch ein Angriff von außen.",
+     "q": [
+      5,
+      6
+     ]
+    },
+    "ziele": null,
+    "gegner": {
+     "text": "Sie sagt, Äthiopien lasse Kämpfer durch und Drohnen starten. Ein bombardierter Wagenzug habe fremde Söldner gebracht.",
+     "q": [
+      5,
+      6
+     ]
+    },
+    "unterstuetzer": [
+     {
+      "wer": "Ägypten",
+      "konflikt": null,
+      "ziele": {
+       "text": "Ägypten sagt, seine Sicherheit hänge vom Sudan ab. Er dürfe nicht zerfallen.",
+       "q": [
+        14
+       ]
+      },
+      "gegner": null
+     },
+     {
+      "wer": "Türkei",
+      "konflikt": null,
+      "ziele": {
+       "text": "Präsident Erdoğan sagt, er wolle Frieden und einen Sudan, der nicht zerfällt.",
+       "q": [
+        17,
+        18
+       ]
+      },
+      "gegner": null
+     }
+    ]
+   },
+   {
+    "k": "gegner",
+    "konflikt": {
+     "text": "Die Kämpfer erklärten ed-Damazin zum Kampfgebiet. Sie sagen, ihre Fluchtwege seien sicher.",
+     "q": [
+      6,
+      9
+     ]
+    },
+    "ziele": null,
+    "gegner": null,
+    "unterstuetzer": [
+     {
+      "wer": "Vereinigte Arabische Emirate",
+      "konflikt": null,
+      "ziele": {
+       "text": "Die Emirate sagen, sie seien neutral und lieferten keiner Seite Waffen.",
+       "q": [
+        12,
+        13
+       ]
+      },
+      "gegner": null
+     }
+    ]
+   },
+   {
+    "k": "aethiopien",
+    "konflikt": {
+     "text": "Ein Berater der Regierung sagt, die RSF plane keinen Angriff von äthiopischem Boden.",
+     "q": [
+      5
+     ]
+    },
+    "ziele": {
+     "text": "Er sagt, mehr Krieg in dieser Gegend schade Äthiopien selbst.",
+     "q": [
+      5
+     ]
+    },
+    "gegner": {
+     "text": "Er sagt, Ägypten heize den Streit an.",
+     "q": [
+      5
+     ]
+    },
+    "unterstuetzer": []
+   }
+  ],
+  "befunde": [
+   {
+    "zu": "Familien am Blauen Nil",
+    "text": "Im November trafen Drohnen Wohngebiete in ed-Damazin. Eine Menschenrechtsgruppe meldete viele Tote und Verletzte.",
+    "q": [
+     9
+    ]
+   },
+   {
+    "zu": "Armee und Regierung",
+    "text": "Reuters fand Hinweise auf ein Lager für Kämpfer in Äthiopien. Äthiopien streitet Hilfe ab. Armeedrohnen trafen laut Ermittlern der Vereinten Nationen auch einen Markt.",
+    "q": [
+     5,
+     12
+    ]
+   },
+   {
+    "zu": "Kämpfer gegen die Armee",
+    "text": "Ob die Wege sicher sind, ließ sich nicht prüfen. Eine Menschenrechtsgruppe gibt ihnen die Schuld an Drohnen auf Wohngebiete.",
+    "q": [
+     9
+    ]
+   },
+   {
+    "zu": "Äthiopien",
+    "text": "Reuters sah ein Papier über ein Lager mit Tausenden Kämpfern. Den Zweck konnte Reuters nicht sicher prüfen. Äthiopien ließ Fragen offen.",
+    "q": [
+     5,
+     12
+    ]
+   }
+  ],
+  "stimmen": [
+   {
+    "wer": "Familien am Blauen Nil",
+    "text": "Geflüchtete und ihre Gastgeber sagen: Wir haben Angst, wieder fliehen zu müssen.",
+    "q": [
+     8
+    ]
+   }
+  ],
+  "eckdaten": {
+   "beginn": {
+    "text": "2011",
+    "hinweis": "Krieg am Blauen Nil",
+    "q": [
+     7
+    ]
+   },
+   "rechte": [
+    {
+     "text": "Drohnen trafen Wohngebiete. Eine Menschenrechtsgruppe gibt dem Bündnis der RSF die Schuld.",
+     "q": [
+      9
+     ]
+    },
+    {
+     "text": "Laut UN-Ermittlern trafen auch Drohnen der Armee einen Markt.",
+     "q": [
+      12
+     ]
+    }
+   ],
+   "zivil": {
+    "text": "rund 440",
+    "von": 442,
+    "bis": null,
+    "hinweis": "",
+    "q": [
+     "U"
+    ]
+   },
+   "soldaten": {
+    "text": "rund 550",
+    "von": 549,
+    "bis": null,
+    "hinweis": "",
+    "q": [
+     "U"
+    ]
+   },
+   "unklar": {
+    "text": "rund 930",
+    "von": 928,
+    "bis": null,
+    "hinweis": "",
+    "q": [
+     "U"
+    ]
+   },
+   "gezaehlt": {
+    "ab": "September 2011",
+    "bis": "November 2026",
+    "gebiet": "Bundesstaat Blauer Nil",
+    "gesamt": [
+     1783,
+     5140
+    ]
+   },
+   "anmerkung": "",
+   "quellen": {
+    "U": {
+     "hrsg": "UCDP, Universität Uppsala",
+     "titel": "Georeferenced Event Dataset 26.1 und Monatsdaten bis November 2026 (CC BY 4.0), eigene Auswertung",
+     "datum": "2026-11",
+     "url": "https://ucdp.uu.se/downloads/",
+     "kontext": "Forschungsprogramm in Schweden, das seit Jahrzehnten Kriegstote zählt."
+    }
+   },
+   "stand": "2026-12-23"
+  },
+  "zuletzt": [
+   {
+    "d": "2026-11-24",
+    "ort": [
+     "ed-Damazin",
+     1128.4,
+     410.5
+    ],
+    "q": [
+     {
+      "h": "Radio Dabanga",
+      "d": "2026-12-02",
+      "k": "Exilsender; gibt Aussagen beider Seiten wieder und sagt, dass er sie nicht prüfen konnte.",
+      "u": "https://www.dabangasudan.org/en/all-news/article/sudan-war-escalates-in-blue-nile-at-least-18-civilians-killed-in-latest-drone-strikes"
+     }
+    ],
+    "satz": "Drohnen treffen die Städte ed-Damazin und er-Roseires. Eine Menschenrechtsgruppe meldet 18 Tote.",
+    "mehr": "Die Gruppe HUDO macht das Bündnis um die Miliz RSF verantwortlich. Ein Vertreter dieses Bündnisses rief die Menschen auf, ed-Damazin zu verlassen.",
+    "offen": "Wie viele Tote es gab und wo die Front verläuft. Radio Dabanga konnte die Angaben beider Seiten nicht prüfen."
+   },
+   {
+    "d": "2026-12-21",
+    "ort": [
+     "ed-Damazin",
+     1128.4,
+     410.5
+    ],
+    "q": [
+     {
+      "h": "Radio Dabanga",
+      "d": "2026-12-22",
+      "k": "Sudanesischer Exilsender; fasst die Sitzung des UN-Sicherheitsrats mit allen Rednern zusammen.",
+      "u": "https://www.dabangasudan.org/en/all-news/article/sharp-sudan-chad-exchange-as-unsc-warns-of-regional-escalation"
+     }
+    ],
+    "satz": "Die UN melden, dass die Miliz RSF und die SPLM-N auf die Hauptstadt des Gebiets vorrücken.",
+    "mehr": "Die Armee verstärkt dort ihre Stellungen. Seit Jahresbeginn wurden hier und im benachbarten Sennar mehr als 250.000 Menschen vertrieben.",
+    "offen": "Ob die Stadt angegriffen wird. Eine Waffenruhe ist laut dem Bericht nicht in Sicht."
+   }
+  ],
+  "alt": "Blauer Nil",
+  "vl": "Sudan",
+  "vo": "Blauer Nil"
+ },
+ "karte": {
+  "id": "sudan-blauer-nil",
+  "name": {
+   "$": "/text/name"
+  },
+  "land": {
+   "$": "/text/land"
+  },
+  "region": {
+   "$": "/text/region"
+  },
+  "art": {
+   "$": "/text/art"
+  },
+  "art2": {
+   "$": "/text/art2"
+  },
+  "kurz": {
+   "$": "/text/kurz"
+  },
+  "stand_datum": {
+   "$": "/text/stand_datum"
+  },
+  "beginn_jahr": {
+   "$": "/text/beginn_jahr"
+  },
+  "x": 1127.7,
+  "y": 413.2,
+  "bekannt": false,
+  "krise": "krieg",
+  "karte": {
+   "wer": "Sudans Armee VS RSF-Miliz und Verbündete",
+   "seit": {
+    "$": "/text/eckdaten/beginn/text"
+   },
+   "warum": "Schon 2011 brach hier Krieg aus, weil die Region nicht wie versprochen mitreden durfte. Seit 2023 kämpfen Armee und RSF um die Macht im Sudan. 2026 erreichte dieser Krieg auch das Grenzgebiet.",
+   "tote": "Belegt: rund 440 Zivilisten, rund 550 Kämpfer. Bei rund 930 weiteren ist es unklar.",
+   "folgen": "Rund 553.000 Vertriebene. Viele Schulen sind Notunterkünfte."
+  },
+  "folgen": [
+   "hunger",
+   "flucht"
+  ],
+  "neu": "2026-12-22",
+  "sb": 55,
+  "nz": {
+   "d": "2026-12-21",
+   "k": "Vormarsch auf ed-Damazin",
+   "o": {
+    "$": "/text/name"
+   }
+  },
+  "alt": {
+   "$": "/text/alt"
+  },
+  "vl": {
+   "$": "/text/vl"
+  },
+  "vo": {
+   "$": "/text/vo"
+  }
+ },
+ "teilen": {
+  "id": "sudan-blauer-nil",
+  "name": {
+   "$": "/text/name"
+  },
+  "land": {
+   "$": "/text/land"
+  },
+  "stand": {
+   "$": "/text/stand_datum"
+  },
+  "x": 1127.7,
+  "y": 413.2,
+  "seit": {
+   "$": "/text/eckdaten/beginn/text"
+  },
+  "wer": {
+   "$": "/karte/karte/wer"
+  },
+  "warum": {
+   "$": "/karte/karte/warum"
+  },
+  "worum": {
+   "$": "/text/verlauf/worum"
+  },
+  "q": [
+   "Human Rights Watch",
+   "ACLED"
+  ],
+  "st": [
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/0/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/0/satz"
+    },
+    "q": [
+     "Human Rights Watch"
+    ],
+    "f": null,
+    "p": []
+   },
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/1/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/1/satz"
+    },
+    "q": [
+     "Human Rights Watch"
+    ],
+    "f": null,
+    "p": [
+     [
+      1126.3,
+      408.8
+     ],
+     [
+      1127,
+      413.7
+     ],
+     [
+      1128.4,
+      410.2
+     ],
+     [
+      1128.4,
+      410.9
+     ],
+     [
+      1128.4,
+      417.2
+     ],
+     [
+      1128.4,
+      419.3
+     ]
+    ]
+   },
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/2/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/2/satz"
+    },
+    "q": [
+     "Human Rights Watch"
+    ],
+    "f": null,
+    "p": [
+     [
+      1126.3,
+      408.8
+     ],
+     [
+      1127,
+      413.7
+     ],
+     [
+      1128.4,
+      410.2
+     ],
+     [
+      1128.4,
+      410.9
+     ],
+     [
+      1128.4,
+      417.2
+     ],
+     [
+      1128.4,
+      419.3
+     ]
+    ]
+   },
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/3/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/3/satz"
+    },
+    "q": [
+     "ACLED"
+    ],
+    "f": null,
+    "p": [
+     [
+      1128.4,
+      419.3
+     ],
+     [
+      1131.2,
+      417.9
+     ]
+    ]
+   },
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/4/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/4/satz"
+    },
+    "q": [
+     "ACLED"
+    ],
+    "f": null,
+    "p": [
+     [
+      1125.6,
+      413.7
+     ],
+     [
+      1126.3,
+      415.8
+     ],
+     [
+      1126.3,
+      420
+     ],
+     [
+      1127,
+      413.7
+     ],
+     [
+      1127,
+      415.1
+     ],
+     [
+      1127,
+      420
+     ],
+     [
+      1127.7,
+      417.9
+     ],
+     [
+      1128.4,
+      409.5
+     ],
+     [
+      1128.4,
+      410.2
+     ],
+     [
+      1128.4,
+      415.8
+     ],
+     [
+      1128.4,
+      417.2
+     ],
+     [
+      1128.4,
+      418.6
+     ],
+     [
+      1128.4,
+      419.3
+     ],
+     [
+      1128.4,
+      424.2
+     ],
+     [
+      1130.5,
+      413.7
+     ],
+     [
+      1130.5,
+      415.8
+     ],
+     [
+      1130.5,
+      416.5
+     ],
+     [
+      1131.2,
+      417.9
+     ],
+     [
+      1131.9,
+      413
+     ],
+     [
+      1132.6,
+      412.3
+     ]
+    ]
+   },
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/5/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/5/satz"
+    },
+    "q": [
+     "ACLED"
+    ],
+    "f": null,
+    "p": [
+     [
+      1125.6,
+      413.7
+     ],
+     [
+      1126.3,
+      415.8
+     ],
+     [
+      1126.3,
+      420
+     ],
+     [
+      1127,
+      413.7
+     ],
+     [
+      1127,
+      415.1
+     ],
+     [
+      1127,
+      420
+     ],
+     [
+      1127.7,
+      417.9
+     ],
+     [
+      1128.4,
+      409.5
+     ],
+     [
+      1128.4,
+      410.2
+     ],
+     [
+      1128.4,
+      415.8
+     ],
+     [
+      1128.4,
+      417.2
+     ],
+     [
+      1128.4,
+      418.6
+     ],
+     [
+      1128.4,
+      419.3
+     ],
+     [
+      1128.4,
+      424.2
+     ],
+     [
+      1130.5,
+      413.7
+     ],
+     [
+      1130.5,
+      415.8
+     ],
+     [
+      1130.5,
+      416.5
+     ],
+     [
+      1131.2,
+      417.9
+     ],
+     [
+      1131.9,
+      413
+     ],
+     [
+      1132.6,
+      412.3
+     ]
+    ]
+   },
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/6/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/6/satz"
+    },
+    "q": [
+     "Radio Dabanga",
+     "Al Jazeera"
+    ],
+    "f": {
+     "d": "sudan-blauer-nil/6/0",
+     "cap": "Bei ed-Damazin, Februar 2025: der Staudamm Roseires am Blauen Nil.",
+     "von": "Mustafa Barrin",
+     "liz": "gemeinfrei",
+     "a": 1
+    },
+    "p": [
+     [
+      1125.6,
+      413.7
+     ],
+     [
+      1126.3,
+      415.8
+     ],
+     [
+      1126.3,
+      420
+     ],
+     [
+      1127,
+      413.7
+     ],
+     [
+      1127,
+      415.1
+     ],
+     [
+      1127,
+      420
+     ],
+     [
+      1127.7,
+      417.9
+     ],
+     [
+      1128.4,
+      409.5
+     ],
+     [
+      1128.4,
+      410.2
+     ],
+     [
+      1128.4,
+      415.8
+     ],
+     [
+      1128.4,
+      417.2
+     ],
+     [
+      1128.4,
+      418.6
+     ],
+     [
+      1128.4,
+      419.3
+     ],
+     [
+      1128.4,
+      424.2
+     ],
+     [
+      1130.5,
+      413.7
+     ],
+     [
+      1130.5,
+      415.8
+     ],
+     [
+      1130.5,
+      416.5
+     ],
+     [
+      1131.2,
+      417.9
+     ],
+     [
+      1131.9,
+      413
+     ],
+     [
+      1132.6,
+      412.3
+     ]
+    ]
+   }
+  ],
+  "tote": [
+   {
+    "k": "Zivilisten",
+    "t": {
+     "$": "/text/eckdaten/zivil/text"
+    },
+    "h": ""
+   },
+   {
+    "k": "Soldaten und Kämpfer",
+    "t": {
+     "$": "/text/eckdaten/soldaten/text"
+    },
+    "h": ""
+   },
+   {
+    "k": "Nicht zuzuordnen",
+    "t": {
+     "$": "/text/eckdaten/unklar/text"
+    },
+    "h": ""
+   }
+  ],
+  "totq": [
+   "UCDP"
+  ],
+  "zeitraum": "September 2011 bis November 2026, Bundesstaat Blauer Nil",
+  "anm": "",
+  "totst": {
+   "$": "/text/eckdaten/stand"
+  },
+  "narr": [
+   {
+    "n": {
+     "$": "/text/verlauf/gruppen/1/name"
+    },
+    "t": {
+     "$": "/text/narrative/0/konflikt/text"
+    },
+    "q": [
+     "Al Jazeera",
+     "ACLED"
+    ]
+   },
+   {
+    "n": {
+     "$": "/text/verlauf/gruppen/2/name"
+    },
+    "t": {
+     "$": "/text/narrative/1/konflikt/text"
+    },
+    "q": [
+     "ACLED",
+     "Radio Dabanga"
+    ]
+   },
+   {
+    "n": "Äthiopien",
+    "t": {
+     "$": "/text/narrative/2/konflikt/text"
+    },
+    "q": [
+     "Al Jazeera"
+    ]
+   }
+  ],
+  "n": [
+   [
+    "Khartum",
+    1117.5,
+    382.2
+   ],
+   [
+    "Kurmuk",
+    1128.3,
+    419.5
+   ],
+   [
+    "ar-Rusayris",
+    1128.6,
+    409.9
+   ],
+   [
+    "ad-Damazin",
+    1128.5,
+    410.3
+   ]
+  ],
+  "alt": {
+   "$": "/text/alt"
+  },
+  "vl": {
+   "$": "/text/vl"
+  },
+  "vo": {
+   "$": "/text/vo"
+  }
+ },
+ "suche": {
+  "g": [
+   "Armee und Regierung",
+   "Kämpfer gegen die Armee",
+   "Äthiopien"
+  ],
+  "w": "Acht Agar Al-Tayia Armeedrohnen Ausbildungslager Ausweitung Außerdem Azaza Baschir Besitzer Blaue Blauen Blauer Bürgerkrieg Damazin Darfur Eintrag Entspannung Erdoğan Ermittlern Erreichen Fluchtwege Flughäfen Fünfzehn Gastgeber Gastgeberin Gedaref Geflohener Gegnern Gelände Geländegewinne HUDO Hilfskonferenz Hinweise Ihnen Impfungen Ismail Kampfgebiet Karama Khadir Khartum Kinderhilfswerk Kindheit Konsulate Konvoi Kordofan Korrektur Krankheit Kurmuk Landesinnere Leipzig Malik Massentötungen Medienberichten Menschenrechtsgruppe Menschenrechtszentrum Ministerpräsidenten Minuten Modell Nachbarstaat Nächstes Oslo Papier RSF-Seite Richtung Rückeroberung SPLM-N Sammelplätzen Shotal Sicher Staudamm Sudan-Hilfe Sudan-Krieg Söldner Tasis Tausenden Tayeb Transporten Türkische UCDP Uppsala Vertriebenenzahlen Waffenteile Waffenverkäufe Wagenzug Wohngebiete Zahra Zeiten Zurückhaltung Zweck Zählweisen Ärztliche Äthiopiens Überprüfen"
+ }
+}

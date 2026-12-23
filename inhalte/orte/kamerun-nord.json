@@ -1,0 +1,1534 @@
+{
+ "id": "kamerun-nord",
+ "text": {
+  "id": "kamerun-nord",
+  "name": "Kamerun, Äußerster Norden",
+  "land": "Kamerun",
+  "region": "Zentralafrika",
+  "lat": 11.1,
+  "lon": 14.3,
+  "alltag_land": "Kamerun",
+  "art": "krieg",
+  "art2": "zuflucht",
+  "kurz": "Im äußersten Norden Kameruns entführen islamistische Gruppen Menschen für Lösegeld. Ganze Dörfer ziehen aus Angst fort.",
+  "beginn_jahr": 2014,
+  "dauer_worte": "So lange, dass Kinder aus den ersten Fluchtjahren heute Jugendliche sind",
+  "reichweite": "region",
+  "verlauf": {
+   "wo": "Das ist der nördlichste Teil von Kamerun in Afrika, am Tschadsee und neben Nigeria.",
+   "worum": "Bewaffnete greifen Dörfer an und entführen Menschen, um Lösegeld zu bekommen.",
+   "menschen": "Familien kommen kaum noch auf ihre Felder. Ganze Dörfer ziehen aus Angst weg.",
+   "bleibt": "Die Kämpfer leben von Raub und Lösegeld. In Bergen und auf Inseln an der Grenze weichen sie aus.",
+   "gruppen": [
+    {
+     "k": "familien",
+     "typ": "menschen",
+     "name": "Familien im Norden",
+     "wer": "Menschen in Dörfern wie Waza und Hilé Alifa.",
+     "will": "Sie haben Angst vor neuen Angriffen.",
+     "q": [
+      1,
+      6
+     ],
+     "helfer": [
+      {
+       "wer": "Caritas",
+       "womit": "Essen für Tausende Familien.",
+       "grund": null,
+       "eigen": null,
+       "q": [
+        10
+       ],
+       "kurz": "Caritas",
+       "ab": 2026
+      }
+     ],
+     "anders": null
+    },
+    {
+     "k": "kaempfer",
+     "typ": "bewaffnete",
+     "name": "Islamistische Kämpfer",
+     "wer": "Zwei Gruppen: Boko Haram und ISWAP. Ihr Aufstand begann in Nigeria.",
+     "will": null,
+     "q": [
+      3,
+      4
+     ],
+     "helfer": [
+      {
+       "wer": "Kein Staat bekannt",
+       "womit": "Sie leben laut Forschern von Raub, gestohlenem Vieh und Erpressung.",
+       "grund": null,
+       "eigen": null,
+       "q": [
+        4
+       ],
+       "kurz": null
+      }
+     ],
+     "anders": null
+    },
+    {
+     "k": "staat",
+     "typ": "regierung",
+     "name": "Regierung und Armee",
+     "wer": "Die Regierung von Kamerun und ihre Soldaten.",
+     "will": "Sie will Soldaten näher an die bedrohten Dörfer bringen.",
+     "q": [
+      3,
+      5
+     ],
+     "helfer": [
+      {
+       "wer": "Truppe der Nachbarländer",
+       "womit": "Mehrere Länder am Tschadsee stellen eine gemeinsame Truppe gegen die Kämpfer.",
+       "grund": null,
+       "eigen": null,
+       "q": [
+        3,
+        7
+       ],
+       "kurz": "Nachbarländer",
+       "ab": 2015
+      },
+      {
+       "wer": "Europäische Union",
+       "womit": "Geld, Drohnen, Boote und Ausbildung für diese gemeinsame Truppe.",
+       "grund": "Die EU sagt: Wir wollen, dass die Gegend wieder sicher und ruhig wird.",
+       "eigen": null,
+       "q": [
+        12
+       ],
+       "kurz": "Europäische Union",
+       "ab": 2022
+      },
+      {
+       "wer": "Vereinigte Staaten (USA)",
+       "womit": "Sie halfen der Armee gegen islamistische Gruppen. 2019 stoppten sie einen Teil wegen Berichten über Folter.",
+       "grund": null,
+       "eigen": null,
+       "q": [
+        13
+       ],
+       "kurz": null
+      }
+     ],
+     "anders": {
+      "text": "Die Vereinigten Staaten nannten als Ziel den Kampf gegen Terror. Berichte über Folter durch Kameruns Eliteeinheit bremsten aber die Zusammenarbeit.",
+      "q": [
+       13
+      ]
+     }
+    }
+   ],
+   "stationen": [
+    {
+     "jahr": "2009",
+     "satz": "Im Nachbarland Nigeria beginnt ein bewaffneter Aufstand.",
+     "warum": null,
+     "q": [
+      3
+     ],
+     "lage": [],
+     "nr": "0",
+     "text": "2009 beginnt im Nachbarland Nigeria der Aufstand der islamistischen Gruppe Boko Haram. Er greift auf die Länder am Tschadsee über [3]."
+    },
+    {
+     "jahr": "2014",
+     "satz": "Der Aufstand erreicht Kamerun. Die Regierung schickt Tausende Soldaten.",
+     "warum": null,
+     "q": [
+      3
+     ],
+     "lage": [
+      [
+       "staat",
+       "kampf",
+       "kaempfer"
+      ],
+      [
+       "kaempfer",
+       "gewalt",
+       "familien"
+      ]
+     ],
+     "nr": "1",
+     "beginn": "Angriffe von Boko Haram",
+     "text": "Seit 2014 trifft er auch Kameruns Region Extremer Norden. Die Regierung schickt Tausende Soldaten [3]."
+    },
+    {
+     "jahr": "2015",
+     "satz": "In keinem Jahr seit 2014 sind hier mehr Tote durch Gewalt belegt: rund 1.300.",
+     "warum": null,
+     "q": [
+      "U"
+     ],
+     "lage": [],
+     "nr": "nu",
+     "text": "2015, ein Jahr später, ist das Jahr mit den meisten belegten Toten seit 2014: rund 1.300."
+    },
+    {
+     "jahr": "2021",
+     "satz": "Dorfbewohner erzählen, Soldaten hätten sie zur Nachtwache gezwungen.",
+     "warum": "Der Staat stützt sich auch auf Wachen aus den Dörfern.",
+     "q": [
+      3
+     ],
+     "lage": [
+      [
+       "staat",
+       "kampf",
+       "kaempfer"
+      ]
+     ],
+     "nr": "2",
+     "text": "Der Staat stützt sich auch auf Dorfwachen aus Freiwilligen. 2021 erzählen Bewohner, Soldaten hätten sie zur Nachtwache gezwungen [3]."
+    },
+    {
+     "jahr": "September 2026",
+     "satz": "Bewaffnete greifen das Dorf Madegoua an. Auch aus Nachbardörfern fliehen die Menschen.",
+     "warum": null,
+     "q": [
+      7
+     ],
+     "lage": [
+      [
+       "kaempfer",
+       "gewalt",
+       "familien"
+      ]
+     ],
+     "nr": "n0",
+     "text": "Boko Haram ist inzwischen gespalten [4], doch die Angriffe gehen weiter. Im September 2026 trifft es das Dorf Madegoua, auch aus Nachbardörfern fliehen die Menschen [7]."
+    },
+    {
+     "jahr": "2026",
+     "satz": "Kämpfer entführen Menschen. Ganze Dörfer sammeln Geld, um sie freizubekommen.",
+     "warum": "Nigerias Armee macht Druck. Den Kämpfern fehlen alte Einnahmen.",
+     "q": [
+      4,
+      6
+     ],
+     "lage": [
+      [
+       "kaempfer",
+       "gewalt",
+       "familien"
+      ],
+      [
+       "staat",
+       "kampf",
+       "kaempfer"
+      ]
+     ],
+     "nr": "3",
+     "text": "Weil Nigerias Armee Druck macht, weichen Kämpfer an die Grenze aus. Dort fehlen ihnen alte Einnahmen, deshalb entführen sie Menschen. Ganze Dörfer sammeln Lösegeld [4][6]."
+    },
+    {
+     "jahr": "2026",
+     "satz": "Familien fliehen aus dem Ort Waza. Die Regierung kündigt eine neue Truppe an.",
+     "warum": "Die Menschen haben Angst vor neuen Angriffen.",
+     "q": [
+      1,
+      5
+     ],
+     "lage": [
+      [
+       "kaempfer",
+       "gewalt",
+       "familien"
+      ],
+      [
+       "staat",
+       "kampf",
+       "kaempfer"
+      ]
+     ],
+     "nr": "4",
+     "text": "Aus Angst vor neuen Angriffen fliehen Familien aus dem Ort Waza. Die Regierung kündigt eine neue Truppe an [1][5]."
+    }
+   ]
+  },
+  "entstehung": "2009 begann in Nigeria der Aufstand der islamistischen Gruppe Boko Haram. Er griff auf die Nachbarländer am Tschadsee über, seit 2014 auch auf Kameruns Region Extremer Norden. Der Staat schickte Tausende Soldaten und stützte sich zusätzlich auf Dorfwachen aus Freiwilligen. Human Rights Watch wirft den Truppen Folter, Tötungen und willkürliche Festnahmen vor [3]. Heute ist Boko Haram gespalten. Ein Teil heißt JAS, der andere ISWAP und gehört zum sogenannten Islamischen Staat [4]. Weil die Armee in Nigeria Druck macht, weichen Kämpfer in die Berge und auf die Inseln an der Grenze aus. Dort fehlen ihnen alte Einnahmen, nun verlangen sie Lösegeld [6]. Beide Gruppen machen Kameruner zu Anführern, die Sprachen und Gelände kennen [4].",
+  "stand": "Zwischen dem 12. und 14. Dezember 2026 kamen Familien aus Waza in Madouli an, wo es ruhiger ist. Sie fürchten neue Angriffe und kommen kaum noch auf ihre Felder, berichtet die UN-Organisation für Migration [1]. Im September hatten Bewaffnete das Dorf Madegoua angegriffen, auch aus Nachbardörfern flohen die Menschen. Niemand bekannte sich dazu, ein Fachmann vermutet ISWAP [7]. Die UN zählen deutlich mehr Entführungen als im Jahr davor [2]. Oft legt das ganze Dorf Geld zusammen, und der Dorfchef handelt die Summe herunter [6]. Die Regierung kündigte im September eine Eliteeinheit am Tschadsee an [5]. Die Cholera, die sich seit Ende Juni ausbreitete, ging nach Impfungen stark zurück [8]. Dafür gehen die Vorräte nach Dürre und Gewalt ungewöhnlich früh zur Neige [9].",
+  "stand_datum": "2026-12-14",
+  "ausblick": "Von Februar bis Mai 2027 erwartet das Frühwarnsystem FEWS NET in drei Bezirken eine Ernährungskrise [9]. Viel hängt davon ab, ob die neue Armeeeinheit Dörfer schützt oder nur ihre Stützpunkte. Der Forscher Célestin Delanga fordert zudem Angebote für Kämpfer, die aussteigen wollen; das bisherige Programm greife kaum [4]. Besser würde es, wenn Familien nach Waza zurückkehren und wieder säen. Neue Angriffe und leere Dörfer wären das Gegenteil.",
+  "umstritten": "Wie viele Menschen entführt wurden, hängt davon ab, wer zählt: Das UN-Nothilfebüro nennt für drei Monate mehr Fälle, als eine Forscherin gegenüber AFP für sieben Monate angab. Auch bei den Vertriebenen weichen die Zahlen der UN-Stellen voneinander ab. Wer Madegoua angriff, ist nicht geklärt.",
+  "blickwinkel": [
+   {
+    "wer": "Ein Entführter und ein Dorfchef in Hilé Alifa",
+    "sicht": "Atom Moussa wurde nachts verschleppt und kam frei, weil sein Dorf Geld sammelte. Dorfchef Mahamat Andris beschreibt seine Aufgabe so: erst die Forderung drücken, dann bei den großen Familien sammeln.",
+    "q": [
+     6
+    ]
+   },
+   {
+    "wer": "Regierung von Kamerun",
+    "sicht": "Verteidigungsminister Joseph Beti Assomo will Soldaten näher an die bedrohten Dörfer bringen. Das soll Angreifer abschrecken und den Vertriebenen später die Rückkehr erlauben.",
+    "q": [
+     5
+    ]
+   },
+   {
+    "wer": "Dorfbewohner in Mozogo",
+    "sicht": "Sie erzählten Human Rights Watch 2021, dass Soldaten sie mit Schlägen und Drohungen zur Nachtwache zwangen. Ausrüstung und Schutz hätten sie nicht bekommen. Die Schläge hörten offenbar auf, die Angst blieb.",
+    "q": [
+     3
+    ]
+   },
+   {
+    "wer": "Bewaffnete Gruppen",
+    "sicht": "Eigene überprüfbare Aussagen zu ihren Zielen in Kamerun fanden wir nicht. Das Institut ISS beschreibt sie als Verbände, die von Raub, Viehdiebstahl und Erpressung an der Grenze leben.",
+    "q": [
+     4
+    ]
+   }
+  ],
+  "groesse": [
+   {
+    "worte": "Von allen Menschen, die innerhalb Kameruns vertrieben sind, lebt etwa jeder zweite in dieser einen Region.",
+    "beleg": {
+     "zahl": "502.216 von 1.004.257 Binnenvertriebenen",
+     "bezug": "Vertriebene im Extremen Norden (OCHA) geteilt durch alle Binnenvertriebenen im Land (UNICEF) = 50 Prozent",
+     "stand": "2026-09-30",
+     "q": [
+      2,
+      8
+     ]
+    }
+   },
+   {
+    "worte": "Im Norden Kameruns leben drei von vier Menschen unter der Armutsgrenze.",
+    "beleg": {
+     "zahl": "drei Viertel",
+     "bezug": "Anteil der Bevölkerung Nordkameruns unter der Armutsgrenze, Angabe Caritas",
+     "stand": "2026-05-26",
+     "q": [
+      10
+     ]
+    }
+   },
+   {
+    "worte": "Innerhalb von etwa einem Jahr hat sich die Zahl der bekannten Entführungen mehr als verdoppelt.",
+    "beleg": {
+     "zahl": "365 statt 141 erfasste Entführungen im Vierteljahr",
+     "bezug": "Juli bis September 2026 gegenüber 2025, Angabe OCHA; im Bericht davor steht die 141 für April bis Juni 2025, auch dann wäre es mehr als das Doppelte",
+     "stand": "2026-09-30",
+     "q": [
+      2
+     ]
+    }
+   }
+  ],
+  "warum": {
+   "text": "Die Hilfsorganisation NRC nennt die Medienreichweite von Kameruns Fluchtkrisen verschwindend gering [11]. Beim Norden kommt aus unserer Sicht dreierlei zusammen. Boko Haram gilt hier als Thema Nigerias, die kamerunische Seite der Grenze bleibt unsichtbar. Entführungen klingen nach Kriminalität und nicht nach Krieg. Und manche Orte sind so schwer erreichbar, dass die UN selbst mit nicht erfassten Vorfällen rechnen [2]. Auf Deutsch fanden wir vor allem Texte von Hilfswerken und kirchlichen Organisationen, etwa der Caritas [10]. Berichte großer deutscher Redaktionen vom Herbst 2026 fanden wir nicht, unsere Suche erfasst aber nicht alle.",
+   "gruende": [
+    "ueberlagerung",
+    "benennung",
+    "zugang"
+   ],
+   "art": "einschätzung"
+  },
+  "deutschland": {
+   "text": "Das Auswärtige Amt bezahlte in den vergangenen Jahren Lebensmittel für Vertriebene in Zamay. Weil Mittel gekürzt werden, droht diese Hilfe zu enden, schreibt die Caritas [10]. Die EU bezahlte den Bericht der UN-Organisation für Migration über die jüngste Flucht aus Waza [1]."
+  },
+  "deutsch_lesen": [
+   {
+    "medium": "Sozialcourage (Caritas)",
+    "titel": "Überleben im Schatten von Boko Haram",
+    "datum": "2026-05-26",
+    "url": "https://www.caritas.de/magazin/zeitschriften/sozialcourage/archiv/jahrgang-2026/artikel/ueberleben-im-schatten-von-boko-haram"
+   }
+  ],
+  "echo": {
+   "bundestag": {
+    "n": 2,
+    "titel": "„Kamerun“"
+   },
+   "wiki": {
+    "n": 4542,
+    "titel": "Boko Haram"
+   }
+  },
+  "quellen": [
+   {
+    "n": 1,
+    "titel": "Cameroun: Suivi des urgences 149 (12 au 14 décembre 2026)",
+    "hrsg": "Internationale Organisation für Migration",
+    "datum": "2026-12-14",
+    "url": "https://dtm.iom.int/reports/cameroun-suivi-des-urgences-149-12-decembre-14-decembre-2026",
+    "typ": "un",
+    "kontext": "Schnellerfassung über Kontaktpersonen vor Ort, Zahlen sind Schätzungen; von der EU bezahlt"
+   },
+   {
+    "n": 2,
+    "titel": "Cameroun: Extrême-Nord, Rapport de situation No 66 (juillet-septembre 2026)",
+    "hrsg": "OCHA",
+    "datum": "2026-12-02",
+    "url": "https://reliefweb.int/report/cameroon/cameroun-extreme-nord-rapport-de-situation-no-66-juillet-septembre-2026",
+    "typ": "un",
+    "kontext": "Quartalsbericht des UN-Nothilfebüros mit Hilfsorganisationen; warnt selbst vor nicht erfassten Fällen"
+   },
+   {
+    "n": 3,
+    "titel": "Cameroon: Boko Haram Attacks Escalate in Far North",
+    "hrsg": "Human Rights Watch",
+    "datum": "2021-04-05",
+    "url": "https://www.hrw.org/news/2021/04/05/cameroon-boko-haram-attacks-escalate-far-north",
+    "typ": "ngo",
+    "kontext": "Gespräche mit Bewohnern und Helfern; die Armee antwortete nicht auf Fragen; Stand 2021"
+   },
+   {
+    "n": 4,
+    "titel": "Les commandants camerounais de Boko Haram étendent la portée du groupe",
+    "hrsg": "Institute for Security Studies",
+    "datum": "2026-08-03",
+    "url": "https://issafrica.org/fr/iss-today/les-commandants-camerounais-de-boko-haram-etendent-la-portee-du-groupe",
+    "typ": "forschung",
+    "kontext": "Afrikanisches Forschungsinstitut, nutzt eigene Quellen und Daten der Konfliktdatenbank ACLED"
+   },
+   {
+    "n": 5,
+    "titel": "Extrême-Nord: une unité du BIR annoncée au lac Tchad",
+    "hrsg": "Journal du Cameroun",
+    "datum": "2026-09-29",
+    "url": "https://fr.journalducameroun.com/extreme-nord-une-unite-du-bir-annoncee-au-lac-tchad-pour-stopper-lhemorragie-securitaire-et-humanitaire/",
+    "typ": "medien",
+    "kontext": "Kamerunisches Portal, gibt die Ankündigungen des Verteidigungsministers wieder"
+   },
+   {
+    "n": 6,
+    "titel": "Dans l'extrême-nord du Cameroun, la recrudescence des enlèvements contre rançon",
+    "hrsg": "AFP, hier bei SeneNews",
+    "datum": "2026-11-27",
+    "url": "https://www.senenews.com/actualites/societe/dans-lextreme-nord-du-cameroun-la-recrudescence-des-enlevements-contre-rancon_607815.html",
+    "typ": "betroffene",
+    "kontext": "Agenturreportage aus einem Vertriebenenlager mit Entführten, Dorfchef und Forschern"
+   },
+   {
+    "n": 7,
+    "titel": "Hundreds flee homes in Far North Cameroon after armed group raid kills 15",
+    "hrsg": "Al Jazeera",
+    "datum": "2026-09-22",
+    "url": "https://www.aljazeera.com/news/2026/9/22/hundreds-flee-homes-in-far-north-cameroon-after-armed-group-raid-kills-15",
+    "typ": "medien",
+    "kontext": "Zusammengestellt aus Berichten von Reuters, RFI und Africanews; der Sender wird vom Staat Katar finanziert"
+   },
+   {
+    "n": 8,
+    "titel": "Cameroon Humanitarian Situation Report No. 3, July-September 2026",
+    "hrsg": "UNICEF",
+    "datum": "2026-11-02",
+    "url": "https://www.unicef.org/media/185341/file/UNICEF-Cameroon-Humanitarian-Situation-Report-No.3,July-September-2026.pdf",
+    "typ": "un",
+    "kontext": "Lagebericht des Kinderhilfswerks, das damit auch um Geld wirbt"
+   },
+   {
+    "n": 9,
+    "titel": "Cameroun: Mise à jour des messages clés, novembre 2026 à mai 2027",
+    "hrsg": "FEWS NET",
+    "datum": "2026-12-11",
+    "url": "https://reliefweb.int/report/cameroon/cameroun-mise-jour-des-messages-cles-les-conflits-et-la-baisse-des-revenus-erodent-les-mecanismes-saisonniers-dadaptation-et-entrainent-crise-novembre-2026-mai-2027",
+    "typ": "forschung",
+    "kontext": "Von den USA finanziertes Frühwarnsystem; Prognose aus Ernte-, Preis- und Konfliktdaten"
+   },
+   {
+    "n": 10,
+    "titel": "Überleben im Schatten von Boko Haram",
+    "hrsg": "Caritas, Magazin Sozialcourage",
+    "datum": "2026-05-26",
+    "url": "https://www.caritas.de/magazin/zeitschriften/sozialcourage/archiv/jahrgang-2026/artikel/ueberleben-im-schatten-von-boko-haram",
+    "typ": "ngo",
+    "kontext": "Reportage des Hilfswerks über eigene Partner vor Ort, das für seine Arbeit Geld braucht"
+   },
+   {
+    "n": 11,
+    "titel": "The world's most neglected displacement crises in 2025",
+    "hrsg": "Norwegian Refugee Council",
+    "datum": "2026-06-04",
+    "url": "https://www.nrc.no/globalassets/pdf/reports/neglected-2025/the-worlds-most-neglected-displacement-crises.pdf",
+    "typ": "ngo",
+    "kontext": "Hilfsorganisation mit Einsatz in Kamerun; misst Medien, Geld und politischen Willen"
+   },
+   {
+    "n": 12,
+    "titel": "The EU strengthens the MNJTF drone capabilities",
+    "hrsg": "Europäische Kommission, Dienst für außenpolitische Instrumente",
+    "datum": "2026-02-06",
+    "url": "https://fpi.ec.europa.eu/news/eu-strengthens-mnjtf-drone-capabilities-fostering-stability-facilitating-cross-border-cooperation-2026-02-06_en",
+    "typ": "staat",
+    "kontext": "Eigene Mitteilung der EU über ihre Hilfe. Sie stellt den Erfolg heraus und nennt keine Kritik."
+   },
+   {
+    "n": 13,
+    "titel": "Cameroon: Overview and U.S. Relations (IF12967)",
+    "hrsg": "Forschungsdienst des amerikanischen Parlaments",
+    "datum": "2025-04-15",
+    "url": "https://www.everycrsreport.com/files/2025-04-15_IF12967_22cdc4c34a0a198a31d60c25a2fe5dd72a3b0fed.html",
+    "typ": "staat",
+    "kontext": "Kurzer Überblick für Abgeordnete in Washington. Er blickt auf das Land vor allem aus amerikanischer Sicht."
+   }
+  ],
+  "opfer": null,
+  "narrative": [
+   {
+    "k": "kaempfer",
+    "konflikt": null,
+    "ziele": null,
+    "gegner": null,
+    "unterstuetzer": []
+   },
+   {
+    "k": "staat",
+    "konflikt": {
+     "text": "Der Verteidigungsminister sagt, mehr Soldaten nahe bei den Dörfern schreckten die Kämpfer ab.",
+     "q": [
+      5
+     ]
+    },
+    "ziele": {
+     "text": "Er sagt, die geflohenen Familien sollten wieder nach Hause können.",
+     "q": [
+      5
+     ]
+    },
+    "gegner": null,
+    "unterstuetzer": [
+     {
+      "wer": "Europäische Union",
+      "konflikt": null,
+      "ziele": {
+       "text": "Die EU sagt, sie wolle, dass die Gegend wieder sicher und ruhig wird.",
+       "q": [
+        12
+       ]
+      },
+      "gegner": null
+     }
+    ]
+   }
+  ],
+  "befunde": [
+   {
+    "zu": "Familien im Norden",
+    "text": "Forscher zählten 2025 dort mehr Angriffe als in jeder anderen Gegend am Tschadsee.",
+    "q": [
+     4
+    ]
+   },
+   {
+    "zu": "Regierung und Armee",
+    "text": "Ob die neue Basis hilft, ist noch offen. Human Rights Watch warf Soldaten 2021 Folter, Tötungen und erzwungene Nachtwachen vor.",
+    "q": [
+     3,
+     5
+    ]
+   }
+  ],
+  "stimmen": [
+   {
+    "wer": "Familien im Norden",
+    "text": "Geflohene Familien sagen: Wir haben Angst vor neuen Angriffen.",
+    "q": [
+     1
+    ]
+   }
+  ],
+  "eckdaten": {
+   "beginn": {
+    "text": "2014",
+    "hinweis": "Angriffe von Boko Haram",
+    "q": [
+     3
+    ]
+   },
+   "rechte": [
+    {
+     "text": "Bewaffnete verschleppen immer mehr Menschen für Lösegeld.",
+     "q": [
+      2
+     ]
+    },
+    {
+     "text": "Human Rights Watch warf 2021 auch Soldaten Folter und Tötungen vor.",
+     "q": [
+      3
+     ]
+    }
+   ],
+   "zivil": {
+    "text": "rund 1.800",
+    "von": 1808,
+    "bis": null,
+    "hinweis": "",
+    "q": [
+     "U"
+    ]
+   },
+   "soldaten": {
+    "text": "rund 2.800",
+    "von": 2834,
+    "bis": null,
+    "hinweis": "",
+    "q": [
+     "U"
+    ]
+   },
+   "gezaehlt": {
+    "ab": "Januar 2014",
+    "bis": "November 2026",
+    "gebiet": "Region Extrême-Nord",
+    "gesamt": [
+     4664,
+     5668
+    ]
+   },
+   "anmerkung": "",
+   "quellen": {
+    "U": {
+     "hrsg": "UCDP, Universität Uppsala",
+     "titel": "Georeferenced Event Dataset 26.1 und Monatsdaten bis November 2026 (CC BY 4.0), eigene Auswertung",
+     "datum": "2026-11",
+     "url": "https://ucdp.uu.se/downloads/",
+     "kontext": "Forschungsprogramm in Schweden, das seit Jahrzehnten Kriegstote zählt."
+    }
+   },
+   "stand": "2026-12-23"
+  },
+  "zuletzt": [
+   {
+    "d": "2026-12-14",
+    "ort": [
+     "Waza",
+     1019.6,
+     413.2
+    ],
+    "q": [
+     {
+      "h": "Internationale Organisation für Migration",
+      "d": "2026-12-14",
+      "k": "Schnellerfassung über Kontaktpersonen vor Ort, Zahlen sind Schätzungen; von der EU bezahlt",
+      "u": "https://dtm.iom.int/reports/cameroun-suivi-des-urgences-149-12-decembre-14-decembre-2026"
+     },
+     {
+      "h": "FEWS NET",
+      "d": "2026-12-11",
+      "k": "Von den USA finanziertes Frühwarnsystem; Prognose aus Ernte-, Preis- und Konfliktdaten",
+      "u": "https://reliefweb.int/report/cameroon/cameroun-mise-jour-des-messages-cles-les-conflits-et-la-baisse-des-revenus-erodent-les-mecanismes-saisonniers-dadaptation-et-entrainent-crise-novembre-2026-mai-2027"
+     }
+    ],
+    "satz": "Familien fliehen aus Waza in ruhigere Orte. Sie fürchten neue Angriffe.",
+    "mehr": "Auf ihre Felder kommen sie kaum noch, berichtet die UN-Organisation für Migration. Zugleich gehen die Vorräte ungewöhnlich früh zu Ende.",
+    "offen": "Wer die Gegend angreift. Zu einem Überfall im September bekannte sich niemand, ein Fachmann vermutet den Ableger des „Islamischen Staats“."
+   }
+  ],
+  "alt": "Extrême-Nord",
+  "vl": "Kamerun",
+  "vo": "Äußerster Norden"
+ },
+ "karte": {
+  "id": "kamerun-nord",
+  "name": {
+   "$": "/text/name"
+  },
+  "land": {
+   "$": "/text/land"
+  },
+  "region": {
+   "$": "/text/region"
+  },
+  "art": {
+   "$": "/text/art"
+  },
+  "art2": {
+   "$": "/text/art2"
+  },
+  "kurz": {
+   "$": "/text/kurz"
+  },
+  "stand_datum": {
+   "$": "/text/stand_datum"
+  },
+  "beginn_jahr": {
+   "$": "/text/beginn_jahr"
+  },
+  "x": 1018.2,
+  "y": 415.4,
+  "bekannt": false,
+  "krise": "krieg",
+  "karte": {
+   "wer": "Kameruns Armee VS Boko Haram und ISWAP",
+   "seit": {
+    "$": "/text/eckdaten/beginn/text"
+   },
+   "warum": "Der Aufstand von Boko Haram begann 2009 in Nigeria und griff 2014 auf Kamerun über. Weil Nigerias Armee Druck macht, weichen Kämpfer über die Grenze aus und leben von Entführungen.",
+   "tote": "Belegt: rund 1.800 Zivilisten, rund 2.800 Kämpfer.",
+   "folgen": "365 Entführungen in drei Monaten. Rund 502.000 Vertriebene."
+  },
+  "folgen": [
+   "flucht"
+  ],
+  "neu": "2026-12-14",
+  "sb": 24,
+  "nz": {
+   "d": "2026-12-14",
+   "k": "Familien fliehen aus Waza",
+   "o": "Kamerun, Norden"
+  },
+  "alt": {
+   "$": "/text/alt"
+  },
+  "vl": {
+   "$": "/text/vl"
+  },
+  "vo": {
+   "$": "/text/vo"
+  }
+ },
+ "teilen": {
+  "id": "kamerun-nord",
+  "name": {
+   "$": "/text/name"
+  },
+  "land": {
+   "$": "/text/land"
+  },
+  "stand": {
+   "$": "/text/stand_datum"
+  },
+  "x": 1018.2,
+  "y": 415.4,
+  "seit": {
+   "$": "/text/eckdaten/beginn/text"
+  },
+  "wer": {
+   "$": "/karte/karte/wer"
+  },
+  "warum": {
+   "$": "/karte/karte/warum"
+  },
+  "worum": {
+   "$": "/text/verlauf/worum"
+  },
+  "q": [
+   "Human Rights Watch",
+   "Institute for Security Studies",
+   "AFP"
+  ],
+  "st": [
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/0/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/0/satz"
+    },
+    "q": [
+     "Human Rights Watch"
+    ],
+    "f": {
+     "d": "kamerun-nord/0/0",
+     "cap": "Maiduguri, Nigeria, August 2016: Geflohene aus dem Nordosten Nigerias.",
+     "von": "VOA",
+     "liz": "gemeinfrei",
+     "a": 1
+    },
+    "p": []
+   },
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/1/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/1/satz"
+    },
+    "q": [
+     "Human Rights Watch"
+    ],
+    "f": {
+     "d": "kamerun-nord/1/0",
+     "cap": "Koutaba in Kamerun, 18. März 2014: Soldat sichert eine Streife bei einer Übung.",
+     "von": "SSG Kaily Brown",
+     "liz": "gemeinfrei",
+     "a": 0
+    },
+    "p": [
+     [
+      1014.3,
+      418.6
+     ],
+     [
+      1015,
+      416.5
+     ],
+     [
+      1015.7,
+      415.1
+     ],
+     [
+      1015.7,
+      415.8
+     ],
+     [
+      1015.7,
+      416.5
+     ],
+     [
+      1015.7,
+      419.3
+     ],
+     [
+      1016.4,
+      414.4
+     ],
+     [
+      1016.4,
+      415.1
+     ],
+     [
+      1016.4,
+      415.8
+     ],
+     [
+      1017.1,
+      414.4
+     ],
+     [
+      1017.1,
+      415.1
+     ],
+     [
+      1017.8,
+      406
+     ],
+     [
+      1017.8,
+      414.4
+     ],
+     [
+      1017.8,
+      415.1
+     ],
+     [
+      1018.5,
+      414.4
+     ],
+     [
+      1019.2,
+      416.5
+     ],
+     [
+      1019.9,
+      410.9
+     ],
+     [
+      1019.9,
+      413
+     ],
+     [
+      1021.3,
+      417.2
+     ],
+     [
+      1022,
+      408.1
+     ]
+    ]
+   },
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/2/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/2/satz"
+    },
+    "q": [
+     "UCDP"
+    ],
+    "f": null,
+    "p": [
+     [
+      1014.3,
+      417.9
+     ],
+     [
+      1015.7,
+      415.1
+     ],
+     [
+      1015.7,
+      415.8
+     ],
+     [
+      1015.7,
+      416.5
+     ],
+     [
+      1016.4,
+      415.1
+     ],
+     [
+      1016.4,
+      415.8
+     ],
+     [
+      1016.4,
+      416.5
+     ],
+     [
+      1017.1,
+      414.4
+     ],
+     [
+      1017.1,
+      415.1
+     ],
+     [
+      1017.1,
+      415.8
+     ],
+     [
+      1017.8,
+      404.6
+     ],
+     [
+      1017.8,
+      406
+     ],
+     [
+      1017.8,
+      415.1
+     ],
+     [
+      1018.5,
+      414.4
+     ],
+     [
+      1018.5,
+      419.3
+     ],
+     [
+      1019.2,
+      406
+     ],
+     [
+      1019.2,
+      416.5
+     ],
+     [
+      1019.9,
+      406
+     ],
+     [
+      1019.9,
+      406.7
+     ],
+     [
+      1019.9,
+      407.4
+     ],
+     [
+      1019.9,
+      408.8
+     ],
+     [
+      1019.9,
+      409.5
+     ],
+     [
+      1019.9,
+      413
+     ],
+     [
+      1021.3,
+      408.1
+     ],
+     [
+      1022,
+      414.4
+     ]
+    ]
+   },
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/3/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/3/satz"
+    },
+    "q": [
+     "Human Rights Watch"
+    ],
+    "f": null,
+    "p": [
+     [
+      1015,
+      416.5
+     ],
+     [
+      1015,
+      417.9
+     ],
+     [
+      1015.7,
+      415.1
+     ],
+     [
+      1015.7,
+      415.8
+     ],
+     [
+      1015.7,
+      416.5
+     ],
+     [
+      1015.7,
+      417.2
+     ],
+     [
+      1015.7,
+      419.3
+     ],
+     [
+      1016.4,
+      415.1
+     ],
+     [
+      1016.4,
+      415.8
+     ],
+     [
+      1016.4,
+      416.5
+     ],
+     [
+      1017.1,
+      414.4
+     ],
+     [
+      1017.1,
+      415.1
+     ],
+     [
+      1017.1,
+      415.8
+     ],
+     [
+      1017.1,
+      416.5
+     ],
+     [
+      1017.8,
+      402.5
+     ],
+     [
+      1017.8,
+      404.6
+     ],
+     [
+      1017.8,
+      405.3
+     ],
+     [
+      1017.8,
+      414.4
+     ],
+     [
+      1017.8,
+      415.8
+     ],
+     [
+      1018.5,
+      406
+     ],
+     [
+      1018.5,
+      414.4
+     ],
+     [
+      1019.2,
+      416.5
+     ],
+     [
+      1019.9,
+      403.9
+     ],
+     [
+      1019.9,
+      406.7
+     ],
+     [
+      1019.9,
+      407.4
+     ],
+     [
+      1019.9,
+      409.5
+     ],
+     [
+      1019.9,
+      410.2
+     ],
+     [
+      1019.9,
+      411.6
+     ],
+     [
+      1021.3,
+      410.2
+     ]
+    ]
+   },
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/4/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/4/satz"
+    },
+    "q": [
+     "Al Jazeera"
+    ],
+    "f": null,
+    "p": [
+     [
+      1015,
+      416.5
+     ],
+     [
+      1015,
+      417.2
+     ],
+     [
+      1015.7,
+      415.1
+     ],
+     [
+      1015.7,
+      415.8
+     ],
+     [
+      1015.7,
+      416.5
+     ],
+     [
+      1015.7,
+      417.2
+     ],
+     [
+      1015.7,
+      417.9
+     ],
+     [
+      1016.4,
+      414.4
+     ],
+     [
+      1016.4,
+      415.1
+     ],
+     [
+      1016.4,
+      415.8
+     ],
+     [
+      1016.4,
+      416.5
+     ],
+     [
+      1017.1,
+      414.4
+     ],
+     [
+      1017.1,
+      415.1
+     ],
+     [
+      1017.1,
+      415.8
+     ],
+     [
+      1017.1,
+      416.5
+     ],
+     [
+      1017.8,
+      402.5
+     ],
+     [
+      1017.8,
+      403.9
+     ],
+     [
+      1017.8,
+      404.6
+     ],
+     [
+      1017.8,
+      405.3
+     ],
+     [
+      1017.8,
+      406
+     ],
+     [
+      1017.8,
+      414.4
+     ],
+     [
+      1017.8,
+      415.1
+     ],
+     [
+      1017.8,
+      415.8
+     ],
+     [
+      1018.5,
+      413.7
+     ],
+     [
+      1019.9,
+      410.9
+     ],
+     [
+      1019.9,
+      412.3
+     ],
+     [
+      1019.9,
+      413
+     ]
+    ]
+   },
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/5/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/5/satz"
+    },
+    "q": [
+     "Institute for Security Studies",
+     "AFP"
+    ],
+    "f": {
+     "d": "kamerun-nord/5/0",
+     "cap": "Maroua, September 2025: Offiziere aus Kamerun und den USA auf dem Stützpunkt.",
+     "von": "U.S. Marine Corps photo by Gunnery Sgt. Donato Maffin",
+     "liz": "gemeinfrei",
+     "a": 1
+    },
+    "p": [
+     [
+      1015,
+      416.5
+     ],
+     [
+      1015,
+      417.2
+     ],
+     [
+      1015.7,
+      415.1
+     ],
+     [
+      1015.7,
+      415.8
+     ],
+     [
+      1015.7,
+      416.5
+     ],
+     [
+      1015.7,
+      417.2
+     ],
+     [
+      1015.7,
+      417.9
+     ],
+     [
+      1016.4,
+      414.4
+     ],
+     [
+      1016.4,
+      415.1
+     ],
+     [
+      1016.4,
+      415.8
+     ],
+     [
+      1016.4,
+      416.5
+     ],
+     [
+      1017.1,
+      414.4
+     ],
+     [
+      1017.1,
+      415.1
+     ],
+     [
+      1017.1,
+      415.8
+     ],
+     [
+      1017.1,
+      416.5
+     ],
+     [
+      1017.8,
+      402.5
+     ],
+     [
+      1017.8,
+      403.9
+     ],
+     [
+      1017.8,
+      404.6
+     ],
+     [
+      1017.8,
+      405.3
+     ],
+     [
+      1017.8,
+      406
+     ],
+     [
+      1017.8,
+      414.4
+     ],
+     [
+      1017.8,
+      415.1
+     ],
+     [
+      1017.8,
+      415.8
+     ],
+     [
+      1018.5,
+      413.7
+     ],
+     [
+      1019.9,
+      410.9
+     ],
+     [
+      1019.9,
+      412.3
+     ],
+     [
+      1019.9,
+      413
+     ]
+    ]
+   },
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/6/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/6/satz"
+    },
+    "q": [
+     "Internationale Organisation für Migration",
+     "Journal du Cameroun"
+    ],
+    "f": null,
+    "p": [
+     [
+      1015,
+      416.5
+     ],
+     [
+      1015,
+      417.2
+     ],
+     [
+      1015.7,
+      415.1
+     ],
+     [
+      1015.7,
+      415.8
+     ],
+     [
+      1015.7,
+      416.5
+     ],
+     [
+      1015.7,
+      417.2
+     ],
+     [
+      1015.7,
+      417.9
+     ],
+     [
+      1016.4,
+      414.4
+     ],
+     [
+      1016.4,
+      415.1
+     ],
+     [
+      1016.4,
+      415.8
+     ],
+     [
+      1016.4,
+      416.5
+     ],
+     [
+      1017.1,
+      414.4
+     ],
+     [
+      1017.1,
+      415.1
+     ],
+     [
+      1017.1,
+      415.8
+     ],
+     [
+      1017.1,
+      416.5
+     ],
+     [
+      1017.8,
+      402.5
+     ],
+     [
+      1017.8,
+      403.9
+     ],
+     [
+      1017.8,
+      404.6
+     ],
+     [
+      1017.8,
+      405.3
+     ],
+     [
+      1017.8,
+      406
+     ],
+     [
+      1017.8,
+      414.4
+     ],
+     [
+      1017.8,
+      415.1
+     ],
+     [
+      1017.8,
+      415.8
+     ],
+     [
+      1018.5,
+      413.7
+     ],
+     [
+      1019.9,
+      410.9
+     ],
+     [
+      1019.9,
+      412.3
+     ],
+     [
+      1019.9,
+      413
+     ]
+    ]
+   }
+  ],
+  "tote": [
+   {
+    "k": "Zivilisten",
+    "t": {
+     "$": "/text/eckdaten/zivil/text"
+    },
+    "h": ""
+   },
+   {
+    "k": "Soldaten und Kämpfer",
+    "t": {
+     "$": "/text/eckdaten/soldaten/text"
+    },
+    "h": ""
+   }
+  ],
+  "totq": [
+   "UCDP"
+  ],
+  "zeitraum": "Januar 2014 bis November 2026, Region Extrême-Nord",
+  "anm": "",
+  "totst": {
+   "$": "/text/eckdaten/stand"
+  },
+  "narr": [
+   {
+    "n": {
+     "$": "/text/verlauf/gruppen/2/name"
+    },
+    "t": {
+     "$": "/text/narrative/1/konflikt/text"
+    },
+    "q": [
+     "Journal du Cameroun"
+    ]
+   }
+  ],
+  "n": [
+   [
+    "Maiduguri",
+    1011.8,
+    410
+   ],
+   [
+    "Kolofata",
+    1016.6,
+    414.9
+   ],
+   [
+    "Mora",
+    1017.3,
+    415.8
+   ],
+   [
+    "Mokolo",
+    1015.4,
+    418.1
+   ]
+  ],
+  "alt": {
+   "$": "/text/alt"
+  },
+  "vl": {
+   "$": "/text/vl"
+  },
+  "vo": {
+   "$": "/text/vo"
+  }
+ },
+ "suche": {
+  "g": [
+   "Islamistische Kämpfer",
+   "Regierung und Armee"
+  ],
+  "w": "Alifa Andris Anführern Angebote Armeeeinheit Armutsgrenze Assomo Atom Aufgabe Aussagen Basis Berge Beti Bezirken Binnenvertriebenen Caritas Cholera Célestin Delanga Doppelte Dorfchef Dorfwachen Eliteeinheit Entführter Ernährungskrise Extremen Extremer Extrême-Nord Fluchtjahren Fluchtkrisen Freiwilligen Ganze Gelände Hilfswerken Hilé ISWAP Impfungen Innerhalb Inseln Institut Kamerun Kameruner Kameruns Madegoua Madouli Mahamat Medienreichweite Moussa Mozogo Nachbardörfern Nachtwache Nachtwachen Neige Nordkameruns Raub Schläge Schlägen Sprachen Summe Tschadsee UN-Stellen Verbände Viehdiebstahl Vierteljahr Vorfällen Wachen Waza Zamay Zielen"
+ }
+}

@@ -1,0 +1,1643 @@
+{
+ "id": "nigeria-plateau",
+ "text": {
+  "id": "nigeria-plateau",
+  "name": "Nigeria, Plateau und Middle Belt",
+  "land": "Nigeria",
+  "region": "Westafrika und Sahel",
+  "lat": 9.2,
+  "lon": 9.3,
+  "alltag_land": "Nigeria",
+  "art": "krieg",
+  "art2": "herrschaft",
+  "kurz": "Im Bundesstaat Plateau in Zentralnigeria greifen Bewaffnete seit 2001 immer wieder Dörfer von Bauern und Viehhirten an. Verurteilt wird nur selten jemand.",
+  "beginn_jahr": 2001,
+  "dauer_worte": "So lange, dass die Kinder von damals heute selbst Kinder haben können",
+  "reichweite": "region",
+  "verlauf": {
+   "wo": "Plateau ist ein Bundesstaat mitten in Nigeria. Nigeria liegt in Westafrika.",
+   "worum": "Bauern und Viehhirten streiten um Land, Ernten und Rinder.",
+   "menschen": "Immer wieder werden Dörfer angegriffen. Familien verlieren Angehörige und ihr Haus.",
+   "bleibt": "Täter werden selten bestraft. Auf einen Angriff folgt oft Vergeltung.",
+   "gruppen": [
+    {
+     "k": "bauern",
+     "typ": "menschen",
+     "name": "Bauern",
+     "wer": "Viele gehören zu christlichen Volksgruppen wie den Berom. Sie gelten als einheimisch.",
+     "will": "Ihre Ältesten fordern Anklagen und Land zurück.",
+     "q": [
+      2,
+      5
+     ],
+     "helfer": [
+      {
+       "wer": "Regierung und Behörden",
+       "womit": "Sie versprach Nothilfe und Material zum Bauen.",
+       "grund": null,
+       "eigen": null,
+       "q": [
+        4
+       ],
+       "kurz": null
+      }
+     ],
+     "anders": null
+    },
+    {
+     "k": "hirten",
+     "typ": "menschen",
+     "name": "Viehhirten",
+     "wer": "Sie sind meist Fulani und Muslime. Oft gelten sie als Zugezogene.",
+     "will": "Ihr Verband sieht sie als Angegriffene und will Ermittlungen.",
+     "q": [
+      1,
+      5
+     ],
+     "helfer": [],
+     "anders": null
+    },
+    {
+     "k": "angreifer",
+     "typ": "bewaffnete",
+     "name": "Bewaffnete Angreifer",
+     "wer": "Wer sie sind, ist nicht unabhängig geklärt.",
+     "will": null,
+     "q": [
+      6
+     ],
+     "helfer": [],
+     "anders": null
+    },
+    {
+     "k": "staat",
+     "typ": "regierung",
+     "name": "Regierung und Behörden",
+     "wer": "Nigerias Regierung und die Behörden in Plateau.",
+     "will": "Sie sagt zu, Festgenommene vor Gericht zu bringen.",
+     "q": [
+      4,
+      5
+     ],
+     "helfer": [
+      {
+       "wer": "Deutschland",
+       "womit": "Projekte für faire Gerichte, Schutz von Minderheiten und besseres Zusammenleben.",
+       "grund": null,
+       "eigen": null,
+       "q": [
+        9
+       ],
+       "kurz": "Deutschland",
+       "ab": 2026
+      },
+      {
+       "wer": "EU-Parlament",
+       "womit": "Es fordert besseren Schutz, Strafen für Täter und Gespräche aller Gruppen.",
+       "grund": "Das Parlament sagt: Vor allem Christen werden dort verfolgt.",
+       "eigen": null,
+       "q": [
+        8
+       ],
+       "kurz": null
+      }
+     ],
+     "anders": {
+      "text": "Das EU-Parlament stellt verfolgte Christen heraus. Die deutsche Regierung sagt: Es geht auch um Land und Banden. Auch Muslime leiden.",
+      "q": [
+       8,
+       9
+      ]
+     }
+    }
+   ],
+   "stationen": [
+    {
+     "jahr": "2001",
+     "satz": "In der Stadt Jos bricht Gewalt aus. Sie breitet sich auf das Land aus.",
+     "warum": "Manche Gruppen gelten als Fremde und werden oft benachteiligt.",
+     "q": [
+      5,
+      6
+     ],
+     "lage": [],
+     "nr": "0",
+     "beginn": {
+      "$": "/text/eckdaten/beginn/hinweis"
+     },
+     "text": "In Plateau gelten vor allem christliche Gruppen als einheimisch, muslimische Hausa und Fulani als zugezogen und werden oft benachteiligt. 2001 bricht in der Stadt Jos Gewalt aus und greift auf das Land über [5][6]."
+    },
+    {
+     "jahr": "2013",
+     "satz": "Menschenrechtler beschreiben einen Kreislauf aus Angriff und Vergeltung.",
+     "warum": "Es geht um zerstörte Ernten und gestohlenes Vieh. Strafen gibt es selten.",
+     "q": [
+      5
+     ],
+     "lage": [
+      [
+       "bauern",
+       "streit",
+       "hirten"
+      ]
+     ],
+     "nr": "1",
+     "text": "Dort streiten Bauern und Hirten über zerstörte Ernten und gestohlenes Vieh. Human Rights Watch beschreibt 2013 einen Kreislauf aus Angriff und Vergeltung, denn Strafen gibt es selten [5]."
+    },
+    {
+     "jahr": "2026",
+     "satz": "Bewaffnete greifen mehrere Dörfer an. Bauern und Hirten verlieren Angehörige.",
+     "warum": "Eine Frau nennt Streit um Weideland und um Rinder, die Felder zerstören.",
+     "q": [
+      3,
+      4
+     ],
+     "lage": [
+      [
+       "angreifer",
+       "gewalt",
+       "bauern"
+      ],
+      [
+       "angreifer",
+       "gewalt",
+       "hirten"
+      ],
+      [
+       "staat",
+       "kampf",
+       "angreifer"
+      ]
+     ],
+     "nr": "2",
+     "text": "Dieser Kreislauf hält an. 2026 greifen Bewaffnete mehrere Dörfer an, Bauern und Hirten verlieren Angehörige. Eine Frau nennt Streit um Weideland und um Rinder, die Felder zerstören [3][4]."
+    },
+    {
+     "jahr": "2026",
+     "satz": "Nach neuen Angriffen beschuldigen sich beide Seiten.",
+     "warum": "Wer die Angreifer waren, ist nicht unabhängig geklärt.",
+     "q": [
+      1,
+      6
+     ],
+     "lage": [
+      [
+       "bauern",
+       "streit",
+       "hirten"
+      ],
+      [
+       "angreifer",
+       "gewalt",
+       "hirten"
+      ],
+      [
+       "staat",
+       "kampf",
+       "angreifer"
+      ]
+     ],
+     "nr": "3",
+     "text": "Nach neuen Angriffen beschuldigen sich beide Seiten. Wer die Angreifer waren, ist nicht unabhängig geklärt [1][6]."
+    },
+    {
+     "jahr": "3. bis 5. Dezember 2026",
+     "satz": "Bewaffnete greifen mehrere Dörfer in Barkin Ladi an und brennen Häuser nieder. Ganze Gemeinden müssen fort.",
+     "warum": null,
+     "q": [
+      3
+     ],
+     "lage": [
+      [
+       "angreifer",
+       "gewalt",
+       "bauern"
+      ]
+     ],
+     "nr": "n0",
+     "text": "Anfang Dezember greifen Bewaffnete Dörfer in Barkin Ladi an und brennen Häuser nieder. Ganze Gemeinden müssen fort [3]."
+    },
+    {
+     "jahr": "21. Dezember 2026",
+     "satz": "Bewaffnete greifen im Gebiet Fan schlafende Menschen an und töten mehrere von ihnen.",
+     "warum": null,
+     "q": [
+      11
+     ],
+     "lage": [
+      [
+       "angreifer",
+       "gewalt",
+       "bauern"
+      ]
+     ],
+     "nr": "n1",
+     "text": "Kurz vor Jahresende greifen Bewaffnete im Gebiet Fan schlafende Menschen an und töten mehrere von ihnen [11]."
+    }
+   ]
+  },
+  "entstehung": "Behörden in Plateau unterscheiden zwischen Einheimischen und Zugezogenen, schrieb Human Rights Watch 2013. Als einheimisch gelten vor allem christliche Volksgruppen wie die Berom. Muslimische Hausa und Fulani gelten als Zugezogene, auch wenn manche Familien seit Generationen dort leben. Bei Stellen im öffentlichen Dienst und bei Stipendien werden sie oft benachteiligt [5]. 2001 brach in Jos, der Hauptstadt des Bundesstaats, offene Gewalt aus. Sie griff danach auf das Land über [6]. Dort streiten Bauern und Viehhirten über zerstörte Ernten und gestohlenes Vieh. Auf Angriffe folgte oft Vergeltung. Kommissionen untersuchten viele Fälle, doch die Behörden setzten ihre Empfehlungen selten um. Nach Human Rights Watch treibt diese Straflosigkeit den Kreislauf an [5].",
+  "stand": "Am späten Abend des 21. Dezember 2026 griffen Bewaffnete im Gebiet Fan im Bezirk Barkin Ladi schlafende Menschen an und töteten mehrere von ihnen [11]. Einen Tag zuvor hatten Bewaffnete den Hirtenort Gambus Kasuwa im Bezirk Mangu angegriffen und Angehörige einer Familie getötet. Der Hirtenverband MACBAN beschuldigt Berom. Deren Jugendverband weist das zurück [1]. Vom 3. bis 5. Dezember hatten Bewaffnete mehrere Dörfer in Barkin Ladi angegriffen, Häuser niedergebrannt und ganze Gemeinden vertrieben [3]. Überlebende aus Bauernfamilien und aus Hirtenfamilien berichten von getöteten Angehörigen. Die Regierung schickte Soldaten und Polizei und meldete neun Festnahmen. Der Gouverneur lässt prüfen, warum Warnungen nicht halfen. Bis Weihnachten sollten die Vertriebenen zurück sein [4].",
+  "stand_datum": "2026-12-21",
+  "ausblick": "Entscheidend ist, ob die neun Festgenommenen vor Gericht kommen, wie der Sicherheitsberater des Präsidenten zusagt [4]. Bisher blieben Untersuchungen meist ohne Folgen [6]. Am 16. Januar 2027 wählt Nigeria Präsident und Parlament, am 6. Februar Gouverneure und Landesparlamente [7]. Besserung wäre an öffentlichen Prozessen gegen Täter aller Gruppen zu erkennen und daran, dass Bauern und Hirten in ihre Orte zurückkehren. Warnzeichen sind neue Vergeltungsangriffe und Dörfer, die leer bleiben.",
+  "umstritten": "Wie viele Menschen Anfang Dezember 2026 getötet wurden, geben Amnesty [3], der Ältestenrat der Berom [2] und die Presse [6] verschieden an. Wer die Angreifer waren, ist nicht unabhängig geklärt. Verbände der Berom und der Hirten beschuldigen sich gegenseitig [6].",
+  "blickwinkel": [
+   {
+    "wer": "Überlebende aus Bauernfamilien in Barkin Ladi",
+    "sicht": "Eine Frau aus Kakuruk verlor den Verwandten, der die Familie versorgte, und ihr Haus. Sie macht Fulani-Hirten verantwortlich. Seit Langem gebe es Streit um Weideland und um Rinder, die Felder zerstören.",
+    "q": [
+     4
+    ]
+   },
+   {
+    "wer": "Überlebende aus Hirtenfamilien in Barkin Ladi",
+    "sicht": "Sie berichten, dass auch ihre Siedlungen angegriffen und Häuser zerstört wurden. Ein Vater, dessen Sohn getötet wurde, will nicht als Fremder gelten. Seine Familie lebe seit Generationen in Plateau.",
+    "q": [
+     4
+    ]
+   },
+   {
+    "wer": "Ältestenrat der Berom",
+    "sicht": "Er spricht von bewaffneten Milizen, die trotz früher Warnungen angreifen konnten. Er fordert Anklagen, die Rückgabe von Land, das den Berom nach seiner Darstellung genommen wurde, und die zugesagte Hilfe für den Wiederaufbau.",
+    "q": [
+     2
+    ]
+   },
+   {
+    "wer": "Hirtenverband MACBAN",
+    "sicht": "Der Verband sieht die Hirten als Angegriffene und gibt Angehörigen der Berom die Schuld am Überfall vom 20. Dezember. Er verlangt Ermittlungen, Festnahmen und Anklagen und ruft seine Mitglieder auf, ruhig zu bleiben und das Gesetz zu achten.",
+    "q": [
+     1
+    ]
+   }
+  ],
+  "groesse": [
+   {
+    "worte": "In mehreren Hundert Orten dieses einen Bundesstaats haben Bewaffnete seit der Jahrtausendwende Menschen angegriffen.",
+    "beleg": {
+     "zahl": "mindestens 420 Gemeinden",
+     "bezug": "angegriffene Orte in Plateau von 2001 bis 2025, gezählt von einem Untersuchungsausschuss aus dem Jahr 2025, berichtet von Daily Trust",
+     "stand": "2026-12-12",
+     "q": [
+      6
+     ]
+    }
+   },
+   {
+    "worte": "In ganz Zentralnigeria sind fast so viele Menschen vertrieben, wie in Leipzig leben. Plateau ist ein Teil dieser Region.",
+    "beleg": {
+     "zahl": "573.953 Vertriebene",
+     "bezug": "Menschen, die innerhalb Nigerias geflohen sind, gesamte Region Nord-Zentral laut UNHCR, nicht nur Plateau. Leipzig hat rund 0,6 Millionen Einwohner.",
+     "stand": "2026-11-01",
+     "q": [
+      10
+     ]
+    }
+   },
+   {
+    "worte": "Mehr als ein Dutzend Untersuchungen gab es in einem Vierteljahrhundert. Ein greifbares Ergebnis brachte nach Einschätzung einer großen Zeitung keine.",
+    "beleg": {
+     "zahl": "15 Untersuchungen",
+     "bezug": "mindestens 14 Kommissionen und Ausschüsse seit 2001 und ein weiterer Ausschuss von 2025, Zählung von Daily Trust",
+     "stand": "2026-12-12",
+     "q": [
+      6
+     ]
+    }
+   }
+  ],
+  "warum": {
+   "text": "Für dieselben Angriffe gibt es mehrere Namen. Das Europaparlament stellt die Verfolgung von Christen voran, nennt aber auch Landstreit und Kriminalität [8]. Viele Meldungen sprechen von Streit zwischen Hirten und Bauern. Der Gouverneur lehnt das ab und spricht von Terror [6]. Die Bundesregierung verweist auf die UN, die ein Zusammenwirken mehrerer Ursachen sehen [9]. Jeder kurze Name lässt etwas weg, etwa die getöteten Hirten oder die untätige Justiz. Auch die Zahlen unterscheiden sich, je nachdem, wer zählt. Im Dezember 2026 berichteten unter anderem ORF, taz und Vatican News. Die Beiträge, die wir prüfen konnten, streifen die lange Vorgeschichte höchstens kurz",
+   "gruende": [
+    "benennung",
+    "zahlen",
+    "dauer"
+   ],
+   "art": "einschätzung"
+  },
+  "deutschland": {
+   "text": "Die Organisation Genocide Watch spricht von einem Völkermord an Christen. Die Bundesregierung folgt dem nicht. Ihr Beauftragter für Religionsfreiheit, Thomas Rachel, reiste im April 2026 nach Abuja und in den Bundesstaat Benue [9]. Das Europaparlament verlangte im Juli 2026, einen Angriff in Plateau unabhängig zu untersuchen [8]."
+  },
+  "deutsch_lesen": [
+   {
+    "medium": "ORF",
+    "titel": "Angriffe auf Dörfer in Nigeria: Mehr als 80 Tote",
+    "datum": "2026-12-06",
+    "url": "https://orf.at/stories/3450273/"
+   },
+   {
+    "medium": "Vatican News",
+    "titel": "Nigeria: Zahl der Todesopfer steigt auf 134",
+    "datum": "2026-12-09",
+    "url": "https://www.vaticannews.va/de/welt/news/2026-12/nigeria-angriffe-todesopfer-kirche-in-not-solidaritaet-christen.html"
+   }
+  ],
+  "echo": {
+   "bundestag": {
+    "n": 17,
+    "titel": "„Nigeria“"
+   },
+   "wiki": {
+    "n": 217,
+    "titel": "Hirten-Bauern-Konflikt in Nigeria"
+   }
+  },
+  "quellen": [
+   {
+    "n": 1,
+    "titel": "Pregnant woman, family members killed in fresh Plateau attack",
+    "hrsg": "Daily Trust",
+    "datum": "2026-12-21",
+    "url": "https://dailytrust.com/pregnant-woman-family-members-killed-in-fresh-plateau-attack/",
+    "typ": "medien",
+    "kontext": "Tageszeitung aus Nordnigeria; zitiert beide Verbände, Polizei und Armee antworteten nicht."
+   },
+   {
+    "n": 2,
+    "titel": "Plateau Killings: Berom Elders Demand Justice, Decry FG’s Unfulfilled Promises",
+    "hrsg": "ThisDay",
+    "datum": "2026-12-21",
+    "url": "https://www.thisdaylive.com/2026/12/21/plateau-killings-berom-elders-demand-justice-decry-fgs-unfulfilled-promises/",
+    "typ": "betroffene",
+    "kontext": "Zeitung aus Lagos; gibt nur die Sicht des Ältestenrats der Berom wieder, ungeprüft."
+   },
+   {
+    "n": 3,
+    "titel": "Nigeria: Authorities must protect communities and ensure justice for victims of Plateau State killings",
+    "hrsg": "Amnesty International",
+    "datum": "2026-12-08",
+    "url": "https://www.amnesty.org/en/latest/news/2026/12/nigeria-plateau-killings/",
+    "typ": "ngo",
+    "kontext": "Menschenrechtsorganisation mit eigenem Büro in Nigeria; will die Regierung zum Handeln drängen."
+   },
+   {
+    "n": 4,
+    "titel": "Plateau attacks: Survivors recount how gunmen killed relatives, burnt homes",
+    "hrsg": "Legit.ng nach Interviews der BBC",
+    "datum": "2026-12-18",
+    "url": "https://legit.ng/nigeria/1747392-plateau-attacks-survivors-recount-how-gunmen-killed-relatives-burnt-homes",
+    "typ": "betroffene",
+    "kontext": "Fasst BBC-Interviews mit Überlebenden beider Gruppen zusammen; Aussagen nicht einzeln geprüft."
+   },
+   {
+    "n": 5,
+    "titel": "Leave Everything to God: Accountability for Inter-Communal Violence in Plateau and Kaduna States",
+    "hrsg": "Human Rights Watch",
+    "datum": "2013-12-12",
+    "url": "https://www.hrw.org/report/2013/12/12/leave-everything-god/accountability-inter-communal-violence-plateau-and-kaduna",
+    "typ": "ngo",
+    "kontext": "Langer Bericht mit vielen Zeugen beider Seiten; Schwerpunkt Straflosigkeit, Stand 2013."
+   },
+   {
+    "n": 6,
+    "titel": "Plateau Killings: 25 years, 15 panels, no solution",
+    "hrsg": "Daily Trust",
+    "datum": "2026-12-12",
+    "url": "https://dailytrust.com/plateau-killings-25-years-15-panels-no-solution/",
+    "typ": "medien",
+    "kontext": "Rückblick einer Zeitung aus Nordnigeria; befragt Regierung und Verbände beider Gruppen."
+   },
+   {
+    "n": 7,
+    "titel": "INEC fixes January 16 for presidential, N'Assembly elections, governorship, Assembly February 6",
+    "hrsg": "ThisDay",
+    "datum": "2026-02-27",
+    "url": "https://www.thisdaylive.com/2026/02/27/inec-fixes-january-16-for-presidential-nassembly-elections-governorship-assembly-february-6",
+    "typ": "medien",
+    "kontext": "Tageszeitung aus Lagos; gibt den Terminplan der staatlichen Wahlkommission wieder."
+   },
+   {
+    "n": 8,
+    "titel": "Entschließung zur anhaltenden Verfolgung von Christen in Nigeria und zum Massaker von Kawel, P10_TA(2026)0268 (englisch)",
+    "hrsg": "Europäisches Parlament",
+    "datum": "2026-07-09",
+    "url": "https://data.europarl.europa.eu/distribution/doc/TA-10-2026-0268_en.pdf",
+    "typ": "staat",
+    "kontext": "Politischer Beschluss ohne Rechtswirkung; setzt den Schwerpunkt auf christliche Opfer."
+   },
+   {
+    "n": 9,
+    "titel": "Antwort der Bundesregierung auf eine Kleine Anfrage der AfD, Drucksache 21/7618",
+    "hrsg": "Deutscher Bundestag / Auswärtiges Amt",
+    "datum": "2026-08-13",
+    "url": "https://dserver.bundestag.de/btd/21/076/2107618.pdf",
+    "typ": "staat",
+    "kontext": "Regierungsantwort auf Fragen der AfD; stützt sich auf UN-Angaben, kaum eigene Erkenntnisse."
+   },
+   {
+    "n": 10,
+    "titel": "Nigeria: Forcibly Displaced Populations Dashboard, 1 November 2026",
+    "hrsg": "UNHCR, Flüchtlingshilfswerk der UN",
+    "datum": "2026-11-30",
+    "url": "https://data.unhcr.org/en/documents/details/125062",
+    "typ": "un",
+    "kontext": "Sammelt Zählungen von Behörden und UN-Stellen; unsichere Gebiete sind lückenhaft erfasst."
+   },
+   {
+    "n": 11,
+    "titel": "Gunmen kill 6 in fresh Plateau attack",
+    "hrsg": "Daily Trust",
+    "datum": "2026-12-22",
+    "url": "https://dailytrust.com/gunmen-kill-6-in-fresh-plateau-attack/",
+    "typ": "medien",
+    "kontext": "Tageszeitung aus Nordnigeria; beruft sich auf einen Anwohner und den Jugendverband der Berom."
+   }
+  ],
+  "opfer": null,
+  "narrative": [
+   {
+    "k": "angreifer",
+    "konflikt": null,
+    "ziele": null,
+    "gegner": null,
+    "unterstuetzer": []
+   },
+   {
+    "k": "staat",
+    "konflikt": {
+     "text": "Der Gouverneur sagt, neun Verdächtige seien festgenommen worden.",
+     "q": [
+      4
+     ]
+    },
+    "ziele": {
+     "text": "Er sagt, alle Vertriebenen sollten bis Weihnachten zurück sein.",
+     "q": [
+      4
+     ]
+    },
+    "gegner": null,
+    "unterstuetzer": [
+     {
+      "wer": "EU-Parlament",
+      "konflikt": null,
+      "ziele": {
+       "text": "Das EU-Parlament sagt, vor allem Christen würden dort verfolgt.",
+       "q": [
+        8
+       ]
+      },
+      "gegner": null
+     }
+    ]
+   }
+  ],
+  "befunde": [
+   {
+    "zu": "Bauern",
+    "text": "Die Angriffe und viele Tote sind belegt. Wer die Täter sind, ist noch nicht unabhängig geklärt.",
+    "q": [
+     4,
+     6
+    ]
+   },
+   {
+    "zu": "Viehhirten",
+    "text": "Auch Hirten wurden angegriffen. Das erzählten Betroffene einem britischen Sender. Wer die Täter waren, ist offen. Ein Verband der Berom weist die Schuld zurück.",
+    "q": [
+     1,
+     4,
+     6
+    ]
+   },
+   {
+    "zu": "Regierung und Behörden",
+    "text": "Festnahmen gab es. Verbände beider Seiten sagen: Frühere Ratschläge wurden kaum umgesetzt. Täter blieben oft ohne Strafe.",
+    "q": [
+     4,
+     5,
+     6
+    ]
+   }
+  ],
+  "stimmen": [
+   {
+    "wer": "Bauern",
+    "text": "Älteste der Berom sagen: Bewaffnete griffen uns an, obwohl alle gewarnt waren.",
+    "q": [
+     2
+    ]
+   },
+   {
+    "wer": "Bauern",
+    "text": "Sie fordern Strafen für die Täter, ihr Land zurück und Hilfe beim Aufbau.",
+    "q": [
+     2
+    ]
+   },
+   {
+    "wer": "Viehhirten",
+    "text": "Der Verband der Hirten sagt: Wir wurden angegriffen. Er gibt Berom die Schuld am Angriff vom 20. Dezember.",
+    "q": [
+     1
+    ]
+   },
+   {
+    "wer": "Viehhirten",
+    "text": "Er fordert eine Untersuchung und bittet die eigenen Leute, ruhig zu bleiben.",
+    "q": [
+     1
+    ]
+   }
+  ],
+  "eckdaten": {
+   "beginn": {
+    "text": "2001",
+    "hinweis": "Gewalt zwischen Volksgruppen",
+    "q": [
+     5,
+     6
+    ]
+   },
+   "rechte": [
+    {
+     "text": "Täter bleiben oft ohne Strafe. Das treibt laut Human Rights Watch die Vergeltung an.",
+     "q": [
+      5
+     ]
+    }
+   ],
+   "zivil": {
+    "text": "rund 1.000",
+    "von": 997,
+    "bis": null,
+    "hinweis": "",
+    "q": [
+     "U"
+    ]
+   },
+   "soldaten": {
+    "text": "rund 6.900",
+    "von": 6940,
+    "bis": null,
+    "hinweis": "",
+    "q": [
+     "U"
+    ]
+   },
+   "unklar": {
+    "text": "rund 5.500",
+    "von": 5532,
+    "bis": null,
+    "hinweis": "",
+    "q": [
+     "U"
+    ]
+   },
+   "gezaehlt": {
+    "ab": "September 2001",
+    "bis": "November 2026",
+    "gebiet": "Plateau, Benue, Nasarawa und Taraba",
+    "gesamt": [
+     12270,
+     19357
+    ]
+   },
+   "anmerkung": "Bei Kämpfen zwischen Volksgruppen zählen auch bewaffnete Dorfbewohner als Kämpfer.",
+   "quellen": {
+    "U": {
+     "hrsg": "UCDP, Universität Uppsala",
+     "titel": "Georeferenced Event Dataset 26.1 und Monatsdaten bis November 2026 (CC BY 4.0), eigene Auswertung",
+     "datum": "2026-11",
+     "url": "https://ucdp.uu.se/downloads/",
+     "kontext": "Forschungsprogramm in Schweden, das seit Jahrzehnten Kriegstote zählt."
+    }
+   },
+   "stand": "2026-12-23"
+  },
+  "zuletzt": [
+   {
+    "d": "2026-12-03",
+    "ort": [
+     "Barkin Ladi",
+     988.4,
+     427.1
+    ],
+    "q": [
+     {
+      "h": "Amnesty International",
+      "d": "2026-12-08",
+      "k": "Menschenrechtsorganisation mit eigenem Büro in Nigeria; will die Regierung zum Handeln drängen.",
+      "u": "https://www.amnesty.org/en/latest/news/2026/12/nigeria-plateau-killings/"
+     },
+     {
+      "h": "Legit.ng nach Interviews der BBC",
+      "d": "2026-12-18",
+      "k": "Fasst BBC-Interviews mit Überlebenden beider Gruppen zusammen; Aussagen nicht einzeln geprüft.",
+      "u": "https://legit.ng/nigeria/1747392-plateau-attacks-survivors-recount-how-gunmen-killed-relatives-burnt-homes"
+     }
+    ],
+    "st": 4,
+    "satz": {
+     "$": "/text/verlauf/stationen/4/satz"
+    },
+    "mehr": "Die Angriffe dauerten bis zum 5. Dezember. Amnesty International zählt mindestens 80 Tote in sieben Dörfern, Dutzende werden vermisst.",
+    "offen": "Wer die Täter sind. Amnesty wirft den Behörden vor, die Menschen nicht geschützt zu haben. Der Gouverneur lässt prüfen, warum Warnungen nicht halfen."
+   },
+   {
+    "d": "2026-12-21",
+    "ort": [
+     "Fan",
+     988.1,
+     427.3
+    ],
+    "q": [
+     {
+      "h": "Daily Trust",
+      "d": "2026-12-22",
+      "k": "Tageszeitung aus Nordnigeria; beruft sich auf einen Anwohner und den Jugendverband der Berom.",
+      "u": "https://dailytrust.com/gunmen-kill-6-in-fresh-plateau-attack/"
+     },
+     {
+      "h": "Daily Trust",
+      "d": "2026-12-21",
+      "k": "Tageszeitung aus Nordnigeria; zitiert beide Verbände, Polizei und Armee antworteten nicht.",
+      "u": "https://dailytrust.com/pregnant-woman-family-members-killed-in-fresh-plateau-attack/"
+     }
+    ],
+    "st": 5,
+    "satz": {
+     "$": "/text/verlauf/stationen/5/satz"
+    },
+    "mehr": "Die Zeitung Daily Trust nennt sechs Tote. Am Tag davor hatte ein Angriff eine Hirtenfamilie im Bezirk Mangu getroffen.",
+    "offen": "Wer angegriffen hat und warum. Polizei und Armee antworteten der Zeitung nicht. Verbände von Bauern und Hirten beschuldigen einander."
+   }
+  ],
+  "alt": "Plateau und Middle Belt",
+  "vl": "Nigeria",
+  "vo": "Plateau und Middle Belt"
+ },
+ "karte": {
+  "id": "nigeria-plateau",
+  "name": {
+   "$": "/text/name"
+  },
+  "land": {
+   "$": "/text/land"
+  },
+  "region": {
+   "$": "/text/region"
+  },
+  "art": {
+   "$": "/text/art"
+  },
+  "art2": {
+   "$": "/text/art2"
+  },
+  "kurz": {
+   "$": "/text/kurz"
+  },
+  "stand_datum": {
+   "$": "/text/stand_datum"
+  },
+  "beginn_jahr": {
+   "$": "/text/beginn_jahr"
+  },
+  "x": 990.6,
+  "y": 429.5,
+  "bekannt": false,
+  "krise": "krieg",
+  "karte": {
+   "wer": "Bewaffnete Hirten VS bewaffnete Bauern",
+   "seit": {
+    "$": "/text/eckdaten/beginn/text"
+   },
+   "warum": "Bauern und Hirten streiten um Land, Ernten und Vieh. Wer als zugezogen gilt, hat weniger Rechte, auch nach Generationen. Seit 2001 folgt auf Angriffe oft Rache, verurteilt wird fast niemand.",
+   "tote": "Belegt: rund 1.000 Zivilisten, rund 6.900 Kämpfer. Bei rund 5.500 weiteren ist es unklar.",
+   "folgen": "Mindestens 420 Gemeinden wurden seit 2001 angegriffen."
+  },
+  "folgen": [
+   "flucht"
+  ],
+  "neu": "2026-12-22",
+  "sb": 49,
+  "nz": {
+   "d": "2026-12-21",
+   "k": "Angriff auf Schlafende",
+   "o": "Nigeria, Plateau"
+  },
+  "alt": {
+   "$": "/text/alt"
+  },
+  "vl": {
+   "$": "/text/vl"
+  },
+  "vo": {
+   "$": "/text/vo"
+  }
+ },
+ "teilen": {
+  "id": "nigeria-plateau",
+  "name": {
+   "$": "/text/name"
+  },
+  "land": {
+   "$": "/text/land"
+  },
+  "stand": {
+   "$": "/text/stand_datum"
+  },
+  "x": 990.6,
+  "y": 429.5,
+  "seit": {
+   "$": "/text/eckdaten/beginn/text"
+  },
+  "wer": {
+   "$": "/karte/karte/wer"
+  },
+  "warum": {
+   "$": "/karte/karte/warum"
+  },
+  "worum": {
+   "$": "/text/verlauf/worum"
+  },
+  "q": [
+   "Human Rights Watch",
+   "Daily Trust"
+  ],
+  "st": [
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/0/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/0/satz"
+    },
+    "q": [
+     "Human Rights Watch",
+     "Daily Trust"
+    ],
+    "f": null,
+    "p": [
+     [
+      987,
+      427
+     ],
+     [
+      987.7,
+      425.6
+     ],
+     [
+      987.7,
+      435.4
+     ],
+     [
+      987.7,
+      443.1
+     ],
+     [
+      988.4,
+      424.2
+     ],
+     [
+      990.5,
+      441
+     ],
+     [
+      991.9,
+      439.6
+     ],
+     [
+      992.6,
+      436.8
+     ],
+     [
+      992.6,
+      441.7
+     ],
+     [
+      992.6,
+      442.4
+     ],
+     [
+      993.3,
+      429.8
+     ],
+     [
+      994,
+      441
+     ],
+     [
+      996.1,
+      441.7
+     ],
+     [
+      996.8,
+      438.9
+     ],
+     [
+      997.5,
+      438.2
+     ]
+    ]
+   },
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/1/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/1/satz"
+    },
+    "q": [
+     "Human Rights Watch"
+    ],
+    "f": null,
+    "p": [
+     [
+      981.4,
+      438.2
+     ],
+     [
+      982.1,
+      438.9
+     ],
+     [
+      982.1,
+      446.6
+     ],
+     [
+      982.8,
+      438.9
+     ],
+     [
+      982.8,
+      439.6
+     ],
+     [
+      982.8,
+      440.3
+     ],
+     [
+      983.5,
+      443.8
+     ],
+     [
+      984.2,
+      439.6
+     ],
+     [
+      984.2,
+      441.7
+     ],
+     [
+      984.9,
+      435.4
+     ],
+     [
+      984.9,
+      436.8
+     ],
+     [
+      984.9,
+      438.9
+     ],
+     [
+      984.9,
+      441
+     ],
+     [
+      985.6,
+      432.6
+     ],
+     [
+      985.6,
+      438.2
+     ],
+     [
+      986.3,
+      436.8
+     ],
+     [
+      986.3,
+      440.3
+     ],
+     [
+      986.3,
+      441
+     ],
+     [
+      987,
+      427
+     ],
+     [
+      987.7,
+      425.6
+     ],
+     [
+      987.7,
+      427.7
+     ],
+     [
+      987.7,
+      429.1
+     ],
+     [
+      987.7,
+      435.4
+     ],
+     [
+      987.7,
+      436.1
+     ],
+     [
+      987.7,
+      437.5
+     ],
+     [
+      987.7,
+      438.9
+     ],
+     [
+      987.7,
+      443.1
+     ],
+     [
+      988.4,
+      425.6
+     ],
+     [
+      988.4,
+      427
+     ],
+     [
+      988.4,
+      434
+     ],
+     [
+      988.4,
+      439.6
+     ],
+     [
+      988.4,
+      440.3
+     ],
+     [
+      989.1,
+      426.3
+     ],
+     [
+      989.1,
+      427
+     ],
+     [
+      989.1,
+      436.8
+     ],
+     [
+      989.1,
+      438.2
+     ],
+     [
+      989.8,
+      436.1
+     ],
+     [
+      989.8,
+      437.5
+     ],
+     [
+      992.6,
+      434.7
+     ],
+     [
+      993.3,
+      434.7
+     ],
+     [
+      993.3,
+      439.6
+     ],
+     [
+      994,
+      430.5
+     ],
+     [
+      994.7,
+      431.9
+     ],
+     [
+      994.7,
+      443.1
+     ],
+     [
+      995.4,
+      430.5
+     ],
+     [
+      996.8,
+      433.3
+     ],
+     [
+      1001,
+      429.1
+     ]
+    ]
+   },
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/2/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/2/satz"
+    },
+    "q": [
+     "Amnesty International",
+     "Legit.ng nach Interviews der BBC"
+    ],
+    "f": null,
+    "p": [
+     [
+      982.1,
+      444.5
+     ],
+     [
+      982.8,
+      439.6
+     ],
+     [
+      982.8,
+      440.3
+     ],
+     [
+      983.5,
+      439.6
+     ],
+     [
+      983.5,
+      440.3
+     ],
+     [
+      984.2,
+      445.2
+     ],
+     [
+      985.6,
+      438.2
+     ],
+     [
+      986.3,
+      440.3
+     ],
+     [
+      987,
+      424.9
+     ],
+     [
+      987,
+      427
+     ],
+     [
+      987,
+      427.7
+     ],
+     [
+      987.7,
+      424.9
+     ],
+     [
+      987.7,
+      427
+     ],
+     [
+      987.7,
+      437.5
+     ],
+     [
+      987.7,
+      438.9
+     ],
+     [
+      988.4,
+      424.9
+     ],
+     [
+      988.4,
+      425.6
+     ],
+     [
+      988.4,
+      426.3
+     ],
+     [
+      988.4,
+      427
+     ],
+     [
+      989.1,
+      426.3
+     ],
+     [
+      989.1,
+      427.7
+     ],
+     [
+      989.8,
+      440.3
+     ],
+     [
+      990.5,
+      441
+     ],
+     [
+      990.5,
+      443.1
+     ],
+     [
+      991.2,
+      447.3
+     ],
+     [
+      994,
+      440.3
+     ],
+     [
+      994,
+      442.4
+     ],
+     [
+      999.6,
+      429.8
+     ],
+     [
+      1000.3,
+      429.8
+     ]
+    ]
+   },
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/3/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/3/satz"
+    },
+    "q": [
+     "Daily Trust"
+    ],
+    "f": null,
+    "p": [
+     [
+      982.1,
+      444.5
+     ],
+     [
+      982.8,
+      439.6
+     ],
+     [
+      982.8,
+      440.3
+     ],
+     [
+      983.5,
+      439.6
+     ],
+     [
+      983.5,
+      440.3
+     ],
+     [
+      984.2,
+      445.2
+     ],
+     [
+      985.6,
+      438.2
+     ],
+     [
+      986.3,
+      440.3
+     ],
+     [
+      987,
+      424.9
+     ],
+     [
+      987,
+      427
+     ],
+     [
+      987,
+      427.7
+     ],
+     [
+      987.7,
+      424.9
+     ],
+     [
+      987.7,
+      427
+     ],
+     [
+      987.7,
+      437.5
+     ],
+     [
+      987.7,
+      438.9
+     ],
+     [
+      988.4,
+      424.9
+     ],
+     [
+      988.4,
+      425.6
+     ],
+     [
+      988.4,
+      426.3
+     ],
+     [
+      988.4,
+      427
+     ],
+     [
+      989.1,
+      426.3
+     ],
+     [
+      989.1,
+      427.7
+     ],
+     [
+      989.8,
+      440.3
+     ],
+     [
+      990.5,
+      441
+     ],
+     [
+      990.5,
+      443.1
+     ],
+     [
+      991.2,
+      447.3
+     ],
+     [
+      994,
+      440.3
+     ],
+     [
+      994,
+      442.4
+     ],
+     [
+      999.6,
+      429.8
+     ],
+     [
+      1000.3,
+      429.8
+     ]
+    ]
+   },
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/4/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/4/satz"
+    },
+    "q": [
+     "Amnesty International"
+    ],
+    "f": null,
+    "p": [
+     [
+      982.1,
+      444.5
+     ],
+     [
+      982.8,
+      439.6
+     ],
+     [
+      982.8,
+      440.3
+     ],
+     [
+      983.5,
+      439.6
+     ],
+     [
+      983.5,
+      440.3
+     ],
+     [
+      984.2,
+      445.2
+     ],
+     [
+      985.6,
+      438.2
+     ],
+     [
+      986.3,
+      440.3
+     ],
+     [
+      987,
+      424.9
+     ],
+     [
+      987,
+      427
+     ],
+     [
+      987,
+      427.7
+     ],
+     [
+      987.7,
+      424.9
+     ],
+     [
+      987.7,
+      427
+     ],
+     [
+      987.7,
+      437.5
+     ],
+     [
+      987.7,
+      438.9
+     ],
+     [
+      988.4,
+      424.9
+     ],
+     [
+      988.4,
+      425.6
+     ],
+     [
+      988.4,
+      426.3
+     ],
+     [
+      988.4,
+      427
+     ],
+     [
+      989.1,
+      426.3
+     ],
+     [
+      989.1,
+      427.7
+     ],
+     [
+      989.8,
+      440.3
+     ],
+     [
+      990.5,
+      441
+     ],
+     [
+      990.5,
+      443.1
+     ],
+     [
+      991.2,
+      447.3
+     ],
+     [
+      994,
+      440.3
+     ],
+     [
+      994,
+      442.4
+     ],
+     [
+      999.6,
+      429.8
+     ],
+     [
+      1000.3,
+      429.8
+     ]
+    ]
+   },
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/5/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/5/satz"
+    },
+    "q": [
+     "Daily Trust"
+    ],
+    "f": null,
+    "p": [
+     [
+      982.1,
+      444.5
+     ],
+     [
+      982.8,
+      439.6
+     ],
+     [
+      982.8,
+      440.3
+     ],
+     [
+      983.5,
+      439.6
+     ],
+     [
+      983.5,
+      440.3
+     ],
+     [
+      984.2,
+      445.2
+     ],
+     [
+      985.6,
+      438.2
+     ],
+     [
+      986.3,
+      440.3
+     ],
+     [
+      987,
+      424.9
+     ],
+     [
+      987,
+      427
+     ],
+     [
+      987,
+      427.7
+     ],
+     [
+      987.7,
+      424.9
+     ],
+     [
+      987.7,
+      427
+     ],
+     [
+      987.7,
+      437.5
+     ],
+     [
+      987.7,
+      438.9
+     ],
+     [
+      988.4,
+      424.9
+     ],
+     [
+      988.4,
+      425.6
+     ],
+     [
+      988.4,
+      426.3
+     ],
+     [
+      988.4,
+      427
+     ],
+     [
+      989.1,
+      426.3
+     ],
+     [
+      989.1,
+      427.7
+     ],
+     [
+      989.8,
+      440.3
+     ],
+     [
+      990.5,
+      441
+     ],
+     [
+      990.5,
+      443.1
+     ],
+     [
+      991.2,
+      447.3
+     ],
+     [
+      994,
+      440.3
+     ],
+     [
+      994,
+      442.4
+     ],
+     [
+      999.6,
+      429.8
+     ],
+     [
+      1000.3,
+      429.8
+     ]
+    ]
+   }
+  ],
+  "tote": [
+   {
+    "k": "Zivilisten",
+    "t": {
+     "$": "/text/eckdaten/zivil/text"
+    },
+    "h": ""
+   },
+   {
+    "k": "Soldaten und Kämpfer",
+    "t": {
+     "$": "/text/eckdaten/soldaten/text"
+    },
+    "h": ""
+   },
+   {
+    "k": "Nicht zuzuordnen",
+    "t": {
+     "$": "/text/eckdaten/unklar/text"
+    },
+    "h": ""
+   }
+  ],
+  "totq": [
+   "UCDP"
+  ],
+  "zeitraum": "September 2001 bis November 2026, Plateau, Benue, Nasarawa und Taraba",
+  "anm": {
+   "$": "/text/eckdaten/anmerkung"
+  },
+  "totst": {
+   "$": "/text/eckdaten/stand"
+  },
+  "narr": [
+   {
+    "n": {
+     "$": "/text/verlauf/gruppen/0/helfer/0/wer"
+    },
+    "t": {
+     "$": "/text/narrative/1/konflikt/text"
+    },
+    "q": [
+     "Legit.ng nach Interviews der BBC"
+    ]
+   }
+  ],
+  "n": [
+   [
+    "Jos",
+    988.4,
+    424.2
+   ],
+   [
+    "Barkin Ladi",
+    988.4,
+    427.1
+   ],
+   [
+    "Bokkos",
+    988.9,
+    428.8
+   ],
+   [
+    "Riyom",
+    987.6,
+    426.3
+   ]
+  ],
+  "alt": {
+   "$": "/text/alt"
+  },
+  "vl": {
+   "$": "/text/vl"
+  },
+  "vo": {
+   "$": "/text/vo"
+  }
+ },
+ "suche": {
+  "g": [
+   "Bewaffnete Angreifer",
+   "Regierung und Behörden"
+  ],
+  "w": "Abend Abuja Angegriffene Anklagen Ausschüsse Barkin Bauen Bauernfamilien Beauftragter Belt Benue Berom Bisher Bundesstaats Daily Deren Dienst Dutzend EU-Parlament Einheimischen Empfehlungen Europaparlament Festgenommene Festgenommenen Fremde Fremder Fulani Fulani-Hirten Gambus Ganze Generationen Genocide Gerichte Gouverneure Hausa Hirtenfamilien Hirtenort Hirtenverband Hundert Immer Jahrtausendwende Jeder Jugendverband Justiz Kakuruk Kasuwa Kommissionen Kreislauf Ladi Landesparlamente Landstreit Leipzig MACBAN Mangu Middle Minderheiten Muslimische Nord-Zentral Plateau Presse Prozessen Rachel Ratschläge Religionsfreiheit Rinder Rückgabe Sicherheitsberater Stipendien Strafe Straflosigkeit Thomas Trust Untersuchungsausschuss Ursachen Vatican Verbände Verdächtige Verfolgung Vergeltung Vergeltungsangriffe Verurteilt Viehhirten Vierteljahrhundert Vorgeschichte Warnungen Zentralnigeria Zugezogene Zugezogenen Zusammenleben Zusammenwirken Älteste Ältesten Ältestenrat Überfall"
+ }
+}

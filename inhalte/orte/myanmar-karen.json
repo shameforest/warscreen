@@ -1,0 +1,1243 @@
+{
+ "id": "myanmar-karen",
+ "text": {
+  "id": "myanmar-karen",
+  "name": "Myanmar, Karen (Kayin)",
+  "land": "Myanmar",
+  "region": "Südostasien und Pazifik",
+  "lat": 16.9,
+  "lon": 98,
+  "alltag_land": "Myanmar",
+  "art": "krieg",
+  "art2": "zuflucht",
+  "kurz": "Im Südosten Myanmars kämpft die Karen National Union seit 1949 für Selbstverwaltung. Im Dezember 2026 rückt das Militär an der Grenze zum Mon-Staat vor.",
+  "beginn_jahr": 1949,
+  "dauer_worte": "Fast so alt wie die Bundesrepublik",
+  "reichweite": "region",
+  "eckdaten": {
+   "beginn": {
+    "text": "1949",
+    "hinweis": "Die Karen National Union greift zu den Waffen",
+    "q": [
+     12
+    ]
+   },
+   "rechte": [
+    {
+     "text": "Die Karen Human Rights Group dokumentierte von April bis Juli 2026 139 Luftangriffe im Südosten, mehr als doppelt so viele wie in den 113 Tagen davor.",
+     "q": [
+      3
+     ]
+    },
+    {
+     "text": "Schulen im Südosten bleiben geschlossen, weil Lehrkräfte, Material und sichere Räume fehlen.",
+     "q": [
+      3
+     ]
+    }
+   ],
+   "zivil": {
+    "text": "rund 1.400",
+    "von": 1364,
+    "bis": null,
+    "hinweis": "",
+    "q": [
+     "U"
+    ]
+   },
+   "soldaten": {
+    "text": "rund 3.800",
+    "von": 3811,
+    "bis": null,
+    "hinweis": "",
+    "q": [
+     "U"
+    ]
+   },
+   "unklar": {
+    "text": "rund 1.400",
+    "von": 1388,
+    "bis": null,
+    "hinweis": "",
+    "q": [
+     "U"
+    ]
+   },
+   "gezaehlt": {
+    "ab": "Januar 1989",
+    "bis": "November 2026",
+    "gebiet": "Karen-Staat und Kämpfe mit bewaffneten Karen",
+    "gesamt": [
+     5532,
+     13012
+    ]
+   },
+   "anmerkung": "Die Datenbank beginnt 1989. Tote aus den Jahren 1949 bis 1988 fehlen. Die Zahl der Kämpfer ist wahrscheinlich viel zu niedrig.",
+   "quellen": {
+    "U": {
+     "hrsg": "UCDP, Universität Uppsala",
+     "titel": "Georeferenced Event Dataset 26.1 und Monatsdaten bis November 2026 (CC BY 4.0), eigene Auswertung",
+     "datum": "2026-11",
+     "url": "https://ucdp.uu.se/downloads/",
+     "kontext": "Forschungsprogramm in Schweden, das seit Jahrzehnten Kriegstote zählt."
+    }
+   },
+   "stand": "2026-12-23"
+  },
+  "verlauf": {
+   "wo": "Der Karen-Staat, amtlich Kayin, liegt im Südosten Myanmars an der Grenze zu Thailand.",
+   "worum": "Die Karen National Union will Selbstverwaltung in einem Bundesstaat. Das Militär will das ganze Land kontrollieren.",
+   "menschen": "Kampfflugzeuge treffen Dörfer, Kirchen und Straßen. Viele Familien sind geflohen, viele Kinder haben keine Schule.",
+   "bleibt": "Das Militär bot Gespräche an. Die Karen National Union lehnte ab, weil das alte Abkommen gebrochen sei.",
+   "gruppen": [
+    {
+     "k": "knu",
+     "typ": "bewaffnete",
+     "name": "Karen National Union",
+     "wer": "Politische Organisation von Karen mit eigener Armee. Sie verwaltet Gebiete an der Grenze.",
+     "will": "Sie will einen selbst verwalteten Karen-Staat in einem Bund.",
+     "q": [
+      11,
+      12,
+      2
+     ],
+     "helfer": [],
+     "sagt": null,
+     "anders": null,
+     "recht": null
+    },
+    {
+     "k": "militaer",
+     "typ": "regierung",
+     "name": "Militär Myanmars",
+     "wer": "Die Armee, die 2021 die Macht übernahm. Ihr früherer Chef Min Aung Hlaing ist seit April 2026 Präsident.",
+     "will": "Sie will, dass bewaffnete Gruppen verhandeln oder aufgeben.",
+     "q": [
+      6,
+      10
+     ],
+     "helfer": [],
+     "sagt": null,
+     "anders": null,
+     "recht": null
+    },
+    {
+     "k": "menschen",
+     "typ": "menschen",
+     "name": "Menschen im Karen-Staat",
+     "wer": "Bauern, Händler und Familien. Viele leben seit Jahren auf der Flucht.",
+     "will": null,
+     "q": [
+      5,
+      3
+     ],
+     "helfer": [],
+     "sagt": {
+      "text": "Ein Bewohner sagt: Frieden heißt, sich ohne Angst zu bewegen und zu arbeiten.",
+      "q": [
+       3
+      ]
+     },
+     "anders": null,
+     "recht": null
+    }
+   ],
+   "stationen": [
+    {
+     "jahr": "1949",
+     "satz": "Die Karen National Union greift zu den Waffen.",
+     "warum": "Myanmar ist seit kurzem unabhängig. Die Karen fühlen sich übergangen.",
+     "q": [
+      12
+     ],
+     "lage": [
+      [
+       "knu",
+       "kampf",
+       "militaer"
+      ]
+     ],
+     "nr": "0",
+     "beginn": {
+      "$": "/text/eckdaten/beginn/hinweis"
+     },
+     "text": "Myanmar ist seit kurzem unabhängig. Die Karen fühlen sich übergangen. 1949 greift die Karen National Union, kurz KNU, zu den Waffen und verlangt Unabhängigkeit oder Selbstverwaltung [12]."
+    },
+    {
+     "jahr": "1989",
+     "satz": "In keinem Jahr seit 1989 sind hier mehr Tote durch Gewalt belegt: rund 1.300.",
+     "warum": null,
+     "q": [
+      "U"
+     ],
+     "lage": [],
+     "nr": "nu",
+     "text": "Vier Jahrzehnte später dauert der Krieg an. 1989 ist das Jahr mit den meisten belegten Toten, seit gezählt wird: rund 1.300."
+    },
+    {
+     "jahr": "1994",
+     "satz": "Die Karen National Union verliert ihr Hauptquartier Manerplaw.",
+     "warum": null,
+     "q": [
+      12
+     ],
+     "lage": [
+      [
+       "militaer",
+       "kampf",
+       "knu"
+      ]
+     ],
+     "nr": "n0",
+     "text": "1994 spaltet sich ein buddhistischer Teil der KNU-Armee ab. Die KNU verliert ihr Hauptquartier Manerplaw [12]."
+    },
+    {
+     "jahr": "2012–2015",
+     "satz": "Beide Seiten vereinbaren eine Waffenruhe. 2015 unterschreiben sie ein größeres Abkommen.",
+     "warum": null,
+     "q": [
+      12,
+      6
+     ],
+     "lage": [
+      [
+       "knu",
+       "gespräch",
+       "militaer"
+      ]
+     ],
+     "nr": "1",
+     "text": "2012 vereinbaren beide Seiten eine Waffenruhe. 2015 unterschreiben sie ein Abkommen für das ganze Land [12]."
+    },
+    {
+     "jahr": "2021",
+     "satz": "Das Militär übernimmt die Macht. Die Karen National Union verlässt das Abkommen.",
+     "warum": "Sie sagt, das Militär habe die Regeln des Abkommens gebrochen.",
+     "q": [
+      6,
+      7
+     ],
+     "lage": [
+      [
+       "knu",
+       "kampf",
+       "militaer"
+      ],
+      [
+       "militaer",
+       "gewalt",
+       "menschen"
+      ]
+     ],
+     "nr": "2",
+     "text": "2021 putscht das Militär. Die KNU verlässt das Abkommen und sagt, das Militär habe dessen Regeln gebrochen [6][7]."
+    },
+    {
+     "jahr": "2025–2026",
+     "satz": "Das Militär nimmt die Straße nach Thailand ein. Luftangriffe nehmen zu.",
+     "warum": "Es will die Grenzstadt Myawaddy und die Handelswege sichern.",
+     "q": [
+      8,
+      3,
+      1
+     ],
+     "lage": [
+      [
+       "knu",
+       "kampf",
+       "militaer"
+      ],
+      [
+       "militaer",
+       "gewalt",
+       "menschen"
+      ]
+     ],
+     "nr": "3",
+     "text": "Im September 2025 nimmt das Militär die Straße zur thailändischen Grenze ein [8]. 2026 nehmen Luftangriffe zu [3]. Seit dem 10. Dezember rückt es an der Grenze zum Mon-Staat vor [1]."
+    }
+   ]
+  },
+  "entstehung": "Die Karen leben vor allem im Osten Myanmars, Schätzungen gehen von rund vier Millionen Menschen aus. Das Panglong-Abkommen versprach vor der Unabhängigkeit einen Bundesstaat, die Karen stimmten ihm nicht zu. 1949 begann die Karen National Union (KNU) den bewaffneten Kampf um Unabhängigkeit oder Autonomie. 1994 verlor sie ihr Hauptquartier Manerplaw, ein buddhistischer Teil ihrer Armee spaltete sich ab [12]. 2012 folgte eine Waffenruhe, 2015 ein landesweites Abkommen [12]. Nach dem Militärputsch von 2021 zog sich die KNU daraus zurück [6]. Im August 2025 erklärte das Militär die KNU zu einer terroristischen Vereinigung [9], im September nahm es die Straße von Kawkareik bis zur thailändischen Grenze ein [8].",
+  "stand": "Seit dem 10. Dezember 2026 rückt das Militär an der Grenze zwischen Karen- und Mon-Staat vor, mit Luftwaffe und Artillerie. Am 17. Dezember verletzte Beschuss im Dorf Kawtbein drei Zivilisten, darunter einen Mönch. Auch südlich der Grenzstadt Myawaddy wird gekämpft [1]. Am 12. Dezember beschädigte ein Luftangriff nach Angaben der KNU-Armee eine Kirche und elf Häuser im Dorf Kalawday [2]. Im Kayin-Staat waren im Oktober 268.200 Menschen vertrieben [5]. Eine Frist des Präsidenten für Friedensgespräche lief Ende Juli ab. Die KNU hatte abgelehnt [6].",
+  "ausblick": "Der Präsident verspricht dauerhaften Frieden binnen fünf Jahren und spricht von Verhandlungen mit nicht genannten Gruppen [10]. Die KNU will nicht auf den Weg des alten Abkommens zurück [6]. Dorfbewohner sagten der Karen Human Rights Group, sie sähen im neuen Präsidentenamt keine Veränderung [3]. Ein Ende der Kämpfe ist nicht vereinbart.",
+  "umstritten": "Beide Seiten nennen einander Terroristen [9]. Ob die Regierung seit der Wahl legitim ist, ist strittig: Nur wenige Staaten erkennen sie an, Kritiker nennen die Wahl eine Scheinwahl [6]. Angaben zu einzelnen Angriffen stammen oft nur von einer Seite. Zum Angriff auf die Kirche in Kalawday lag keine Antwort des Militärs vor [2].",
+  "befunde": [
+   {
+    "text": "Die Karen Human Rights Group dokumentierte einen Luftangriff am 24. Mai 2026 im Distrikt Dooplaya: Zwei Bomben fielen, drei Dorfbewohnerinnen wurden getötet, zwei weitere Menschen verletzt. Eine Stellungnahme des Militärs enthält der Bericht nicht.",
+    "q": [
+     4
+    ]
+   }
+  ],
+  "narrative": [
+   {
+    "k": "knu",
+    "konflikt": {
+     "text": "Die KNU sagt, das Militär habe das Abkommen von 2015 mit dem Putsch gebrochen. Es hole das Abkommen nur hervor, wenn es das brauche.",
+     "q": [
+      7
+     ]
+    },
+    "ziele": {
+     "text": "Ein Berater der KNU beschreibt als Ziel die Selbstregierung der Karen als Gliedstaat eines föderalen Burma.",
+     "q": [
+      11
+     ]
+    },
+    "gegner": {
+     "text": "Ein Sprecher sagte 2025, es brauche keinen Beweis, wer die wahren Terroristen und internationalen Verbrecher seien.",
+     "q": [
+      9
+     ]
+    },
+    "unterstuetzer": []
+   },
+   {
+    "k": "militaer",
+    "konflikt": {
+     "text": "Präsident Min Aung Hlaing sagt, seine Regierung strebe dauerhaften Frieden binnen fünf Jahren an. Bewaffnete Gruppen lade er zu Gesprächen ein.",
+     "q": [
+      10,
+      6
+     ]
+    },
+    "ziele": {
+     "text": "Er will nach eigenen Worten eine föderale Union gewähren, die sich nach Gebieten und nicht nach Volksgruppen gliedert.",
+     "q": [
+      10
+     ]
+    },
+    "gegner": {
+     "text": "Das Militär erklärte die KNU 2025 zur Terrorgruppe. Sie habe Sicherheit, Leben und Eigentum schwer geschadet.",
+     "q": [
+      9
+     ]
+    },
+    "unterstuetzer": []
+   }
+  ],
+  "blickwinkel": [
+   {
+    "wer": "Ein Arzthelfer aus dem Distrikt Dooplaya, Name geschützt",
+    "sicht": "Er wollte gerade Kranke behandeln, als er das Flugzeug hörte. Sonst habe man sich verstecken können, diesmal sei keine Zeit gewesen. Drei Frauen starben im Haus.",
+    "q": [
+     4
+    ]
+   },
+   {
+    "wer": "Naw Z., Bewohnerin aus Mergui-Tavoy, Name geschützt",
+    "sicht": "Wenn eine neue Regierung entsteht, müsse sich in der Gemeinschaft etwas ändern, sagt sie.",
+    "q": [
+     3
+    ]
+   },
+   {
+    "wer": "Saw T., Bewohner aus Doo Tha Htoo, Name geschützt",
+    "sicht": "Über die neue Regierung sagt er: Ob eine Chili rot oder grün ist, sie ist scharf.",
+    "q": [
+     3
+    ]
+   }
+  ],
+  "groesse": [
+   {
+    "worte": "Im Karen-Staat ist mehr als eine Viertelmillion Menschen vertrieben.",
+    "beleg": {
+     "zahl": "268.200 Vertriebene",
+     "bezug": "im Kayin-Staat seit Februar 2021",
+     "stand": "2026-10-19",
+     "q": [
+      5
+     ]
+    }
+   },
+   {
+    "worte": "Die Luftangriffe im Südosten haben sich innerhalb weniger Monate mehr als verdoppelt.",
+    "beleg": {
+     "zahl": "139 Luftangriffe in 113 Tagen, davor 55",
+     "bezug": "10. April bis 31. Juli 2026, verglichen mit den 113 Tagen davor",
+     "stand": "2026-11-12",
+     "q": [
+      3
+     ]
+    }
+   }
+  ],
+  "warum": {
+   "text": "In Myanmar sitzen laut dem Komitee zum Schutz von Journalisten 15 Journalisten in Haft [13]. Viele Berichte über Myanmar kommen deshalb von Medien im Exil, aus Thailand oder von Gruppen der Karen selbst. Die Karen Human Rights Group nennt in ihren Berichten weder Namen noch Dörfer, um die Befragten zu schützen [4]. Manche Angaben stammen nur von einer Kriegspartei: Die Zeitung Khaosod English stützte sich bei einem Luftangriff im Dezember allein auf eine Erklärung der KNU-Armee [2].",
+   "gruende": [
+    "zugang"
+   ],
+   "art": "belegt"
+  },
+  "stand_datum": "2026-12-23",
+  "deutschland": null,
+  "deutsch_lesen": [],
+  "quellen": [
+   {
+    "n": 1,
+    "titel": "Junta launches offensive and steps up airstrikes along Karen–Mon State border",
+    "hrsg": "Karen News",
+    "datum": "2026-12-22",
+    "url": "https://karennews.org/2026/12/junta-launches-offensive-and-steps-up-airstrikes-along-karen-mon-state-border/",
+    "typ": "betroffene",
+    "kontext": "Medium von Karen, zitiert auch Kämpfer der KNLA."
+   },
+   {
+    "n": 2,
+    "titel": "Myanmar airstrikes damage church and 11 homes in Karen area, KNLA says",
+    "hrsg": "Khaosod English",
+    "datum": "2026-12-15",
+    "url": "https://www.khaosodenglish.com/news/international/2026/12/15/myanmar-airstrikes-damage-church-and-11-homes-in-karen-area-knla-says/",
+    "typ": "medien",
+    "kontext": "Thailändische Zeitung, gibt eine Erklärung der KNLA wieder."
+   },
+   {
+    "n": 3,
+    "titel": "“Red or green, a chili is still spicy”: Villagers’ perspectives on the military’s “transition”",
+    "hrsg": "Karen Human Rights Group",
+    "datum": "2026-11-12",
+    "url": "https://khrg.org/2026/11/press-release-%E2%80%9Cred-or-green-chili-still-spicy%E2%80%9D-villagers%E2%80%99-perspectives-military%E2%80%99s-",
+    "typ": "ngo",
+    "kontext": "Menschenrechtsgruppe von Karen. Verschlüsselt Namen zum Schutz der Befragten."
+   },
+   {
+    "n": 4,
+    "titel": "Dooplaya District Incident Report: Burma Army air strike killed three villagers",
+    "hrsg": "Karen Human Rights Group",
+    "datum": "2026-10-02",
+    "url": "https://www.khrg.org/sites/khrg.org/files/report-docs/26-152-i1_wb_1.pdf",
+    "typ": "ngo",
+    "kontext": "Bericht nach einem Besuch vor Ort, mit Interviews."
+   },
+   {
+    "n": 5,
+    "titel": "Myanmar displacement overview",
+    "hrsg": "UN-Flüchtlingshilfswerk über ecoi.net",
+    "datum": "2026-10-19",
+    "url": "https://www.ecoi.net/en/file/local/2146470/261019%20Myanmar%20displacement%20overview%20one%20page.pdf",
+    "typ": "un",
+    "kontext": "Zahlen der Vertriebenen je Bundesstaat seit Februar 2021."
+   },
+   {
+    "n": 6,
+    "titel": "Myanmar’s military government rebuffed on peace talks offer",
+    "hrsg": "Al Jazeera",
+    "datum": "2026-04-21",
+    "url": "https://www.aljazeera.com/news/2026/4/21/myanmars-military-government-rebuffed-on-peace-talk-offer",
+    "typ": "medien",
+    "kontext": "Sender aus Katar, zitiert beide Seiten."
+   },
+   {
+    "n": 7,
+    "titel": "Min Aung Hlaing Gives Armed Groups 100 Days to Join Peace Talks",
+    "hrsg": "The Irrawaddy",
+    "datum": "2026-04-21",
+    "url": "https://www.irrawaddy.com/news/politics/min-aung-hlaing-gives-armed-groups-100-days-to-join-peace-talks.html",
+    "typ": "medien",
+    "kontext": "Exilmedium aus Myanmar, kritisch gegenüber dem Militär."
+   },
+   {
+    "n": 8,
+    "titel": "Myanmar Junta Recaptures Asian Highway to Thai Border",
+    "hrsg": "The Irrawaddy",
+    "datum": "2025-09-06",
+    "url": "https://www.irrawaddy.com/news/war-against-the-junta/myanmar-junta-recaptures-asian-highway-to-thai-border.html",
+    "typ": "medien",
+    "kontext": "Bericht über die Straße zur thailändischen Grenze."
+   },
+   {
+    "n": 9,
+    "titel": "Myanmar’s military government declares Karen ethnic rebels a terrorist group as elections loom",
+    "hrsg": "AP über Arab News",
+    "datum": "2025-08-29",
+    "url": "https://www.arabnews.com/world/myanmars-military-government-declares-karen-ethnic-rebels-a-terrorist-group-as-elections-loom-2613393",
+    "typ": "medien",
+    "kontext": "Agenturbericht mit der Begründung des Militärs und der Antwort der KNU."
+   },
+   {
+    "n": 10,
+    "titel": "Min Aung Hlaing pledges ‘perpetual peace’ in Myanmar within five years",
+    "hrsg": "DVB",
+    "datum": "2026-05-27",
+    "url": "https://english.dvb.no/min-aung-hlaing-pledges-perpetual-peace-within-five-years-amid-nationwide-airstrikes/",
+    "typ": "medien",
+    "kontext": "Exilmedium aus Myanmar. Genutzt für Worte des Präsidenten."
+   },
+   {
+    "n": 11,
+    "titel": "Commemorating the Karen Revolution at 77 – From Resistance to Federal Statecraft",
+    "hrsg": "ISP-Myanmar",
+    "datum": "2026-01-30",
+    "url": "https://ispmyanmar.com/commemorating-the-karen-revolution-at-77-from-resistance-to-federal-statecraft/",
+    "typ": "forschung",
+    "kontext": "Gastbeitrag eines Beraters der KNU, gibt deren Ziele wieder."
+   },
+   {
+    "n": 12,
+    "titel": "Karen in Myanmar",
+    "hrsg": "Minority Rights Group",
+    "datum": "2026",
+    "url": "https://minorityrights.org/communities/karen/",
+    "typ": "ngo",
+    "kontext": "Organisation für Minderheitenrechte aus London, Überblick über die Geschichte."
+   },
+   {
+    "n": 13,
+    "titel": "Myanmar ranks 8th-worst jailer of journalists worldwide with 15 behind bars: CPJ",
+    "hrsg": "DVB",
+    "datum": "2026-12",
+    "url": "https://english.dvb.no/myanmar-ranks-8th-worst-jailer-of-journalists-worldwide-with-15-behind-bars-cpj/",
+    "typ": "medien",
+    "kontext": "Exilmedium, gibt die Jahreszählung des Komitees zum Schutz von Journalisten wieder."
+   }
+  ],
+  "stimmen": [],
+  "echo": [],
+  "zuletzt": [
+   {
+    "d": "2026-12-12",
+    "ort": [
+     "Kalawday",
+     1475.3,
+     374.9
+    ],
+    "q": [
+     {
+      "h": "Khaosod English",
+      "d": "2026-12-15",
+      "k": "Thailändische Zeitung, gibt eine Erklärung der KNLA wieder.",
+      "u": "https://www.khaosodenglish.com/news/international/2026/12/15/myanmar-airstrikes-damage-church-and-11-homes-in-karen-area-knla-says/"
+     },
+     {
+      "h": "UN-Flüchtlingshilfswerk über ecoi.net",
+      "d": "2026-10-19",
+      "k": "Zahlen der Vertriebenen je Bundesstaat seit Februar 2021.",
+      "u": "https://www.ecoi.net/en/file/local/2146470/261019%20Myanmar%20displacement%20overview%20one%20page.pdf"
+     }
+    ],
+    "satz": "Ein Luftangriff beschädigt eine Kirche und elf Häuser im Dorf Kalawday.",
+    "mehr": "Das berichtet die Armee der Karen National Union. Im Kayin-Staat waren im Oktober 268.200 Menschen vertrieben.",
+    "offen": "Eine unabhängige Bestätigung fanden wir nicht."
+   },
+   {
+    "d": "2026-12-17",
+    "ort": [
+     "Kawtbein",
+     1473.5,
+     377.1
+    ],
+    "q": [
+     {
+      "h": "Karen News",
+      "d": "2026-12-22",
+      "k": "Medium von Karen, zitiert auch Kämpfer der KNLA.",
+      "u": "https://karennews.org/2026/12/junta-launches-offensive-and-steps-up-airstrikes-along-karen-mon-state-border/"
+     }
+    ],
+    "satz": "Das Militär rückt an der Grenze zum Mon-Staat vor. Beschuss verletzt drei Zivilisten, darunter einen Mönch.",
+    "mehr": "Der Vormarsch läuft seit dem 10. Dezember, mit Luftwaffe und Artillerie. Auch südlich der Grenzstadt Myawaddy wird gekämpft.",
+    "offen": "Wie weit das Militär vorrückt. Ein Ende der Kämpfe ist nicht vereinbart."
+   }
+  ],
+  "alt": "Karen (Kayin)",
+  "vl": "Myanmar",
+  "vo": "Karen (Kayin)"
+ },
+ "karte": {
+  "id": "myanmar-karen",
+  "x": 1473.3,
+  "y": 372.7,
+  "name": {
+   "$": "/text/name"
+  },
+  "land": {
+   "$": "/text/land"
+  },
+  "region": {
+   "$": "/text/region"
+  },
+  "art": {
+   "$": "/text/art"
+  },
+  "art2": {
+   "$": "/text/art2"
+  },
+  "kurz": {
+   "$": "/text/kurz"
+  },
+  "stand_datum": {
+   "$": "/text/stand_datum"
+  },
+  "beginn_jahr": {
+   "$": "/text/beginn_jahr"
+  },
+  "bekannt": false,
+  "krise": "krieg",
+  "karte": {
+   "wer": "Militär VS Karen National Union (KNU)",
+   "seit": {
+    "$": "/text/eckdaten/beginn/text"
+   },
+   "warum": "Die Karen fühlten sich nach der Unabhängigkeit Myanmars übergangen und griffen 1949 zu den Waffen. Eine Waffenruhe hielt bis zum Putsch des Militärs von 2021.",
+   "tote": "Belegt: rund 1.400 Zivilisten, rund 3.800 Kämpfer, gezählt ab 1989. Bei rund 1.400 weiteren ist es unklar.",
+   "folgen": "268.200 Vertriebene im Kayin-Staat, viele Schulen sind zu."
+  },
+  "folgen": [
+   "flucht"
+  ],
+  "neu": "2026-12-22",
+  "sb": 77,
+  "nz": {
+   "d": "2026-12-17",
+   "k": "Militär rückt zum Mon-Staat vor",
+   "o": "Myanmar, Karen-Staat"
+  },
+  "alt": {
+   "$": "/text/alt"
+  },
+  "vl": {
+   "$": "/text/vl"
+  },
+  "vo": {
+   "$": "/text/vo"
+  }
+ },
+ "teilen": {
+  "id": "myanmar-karen",
+  "name": {
+   "$": "/text/name"
+  },
+  "land": {
+   "$": "/text/land"
+  },
+  "stand": {
+   "$": "/text/stand_datum"
+  },
+  "x": 1473.3,
+  "y": 372.7,
+  "seit": {
+   "$": "/text/eckdaten/beginn/text"
+  },
+  "wer": {
+   "$": "/karte/karte/wer"
+  },
+  "warum": {
+   "$": "/karte/karte/warum"
+  },
+  "worum": {
+   "$": "/text/verlauf/worum"
+  },
+  "q": [
+   "Minority Rights Group",
+   "Al Jazeera",
+   "AP über Arab News",
+   "The Irrawaddy"
+  ],
+  "st": [
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/0/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/0/satz"
+    },
+    "q": [
+     "Minority Rights Group"
+    ],
+    "f": null,
+    "p": []
+   },
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/1/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/1/satz"
+    },
+    "q": [
+     "UCDP"
+    ],
+    "f": null,
+    "p": [
+     [
+      1463.7,
+      373.8
+     ],
+     [
+      1466.5,
+      336
+     ],
+     [
+      1470.7,
+      366.1
+     ],
+     [
+      1470.7,
+      366.8
+     ],
+     [
+      1471.4,
+      368.2
+     ],
+     [
+      1474.9,
+      371
+     ],
+     [
+      1476.3,
+      373.8
+     ],
+     [
+      1476.3,
+      374.5
+     ],
+     [
+      1476.3,
+      375.2
+     ],
+     [
+      1477,
+      375.2
+     ],
+     [
+      1477.7,
+      388.5
+     ]
+    ]
+   },
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/2/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/2/satz"
+    },
+    "q": [
+     "Minority Rights Group"
+    ],
+    "f": {
+     "d": "myanmar-karen/2/0",
+     "cap": "Thailand, 22. März 2007: Mae La, ein Lager für Geflüchtete aus Myanmar.",
+     "von": "Mikhail Esteves",
+     "liz": "CC BY 2.0",
+     "a": 1
+    },
+    "p": [
+     [
+      1466.5,
+      336
+     ],
+     [
+      1468.6,
+      364
+     ],
+     [
+      1469.3,
+      371
+     ],
+     [
+      1470.7,
+      366.1
+     ],
+     [
+      1470.7,
+      366.8
+     ],
+     [
+      1471.4,
+      368.2
+     ],
+     [
+      1471.4,
+      373.1
+     ],
+     [
+      1475.6,
+      380.8
+     ],
+     [
+      1476.3,
+      373.8
+     ],
+     [
+      1476.3,
+      374.5
+     ],
+     [
+      1484,
+      406
+     ]
+    ]
+   },
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/3/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/3/satz"
+    },
+    "q": [
+     "Minority Rights Group",
+     "Al Jazeera"
+    ],
+    "f": null,
+    "p": [
+     [
+      1465.1,
+      362.6
+     ],
+     [
+      1468.6,
+      364
+     ],
+     [
+      1470.7,
+      365.4
+     ],
+     [
+      1470.7,
+      366.8
+     ],
+     [
+      1470.7,
+      369.6
+     ],
+     [
+      1471.4,
+      368.2
+     ],
+     [
+      1472.1,
+      371
+     ],
+     [
+      1472.1,
+      375.9
+     ],
+     [
+      1472.8,
+      376.6
+     ],
+     [
+      1474.9,
+      375.2
+     ],
+     [
+      1475.6,
+      374.5
+     ],
+     [
+      1475.6,
+      380.8
+     ],
+     [
+      1476.3,
+      374.5
+     ],
+     [
+      1477,
+      376.6
+     ]
+    ]
+   },
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/4/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/4/satz"
+    },
+    "q": [
+     "Al Jazeera",
+     "The Irrawaddy"
+    ],
+    "f": null,
+    "p": [
+     [
+      1462.3,
+      362.6
+     ],
+     [
+      1466.5,
+      364.7
+     ],
+     [
+      1467.2,
+      359.1
+     ],
+     [
+      1467.2,
+      368.9
+     ],
+     [
+      1468.6,
+      364
+     ],
+     [
+      1469.3,
+      365.4
+     ],
+     [
+      1469.3,
+      372.4
+     ],
+     [
+      1470,
+      367.5
+     ],
+     [
+      1470.7,
+      366.1
+     ],
+     [
+      1470.7,
+      366.8
+     ],
+     [
+      1471.4,
+      368.2
+     ],
+     [
+      1472.8,
+      377.3
+     ],
+     [
+      1474.2,
+      385.7
+     ],
+     [
+      1474.9,
+      375.2
+     ],
+     [
+      1475.6,
+      374.5
+     ],
+     [
+      1476.3,
+      374.5
+     ],
+     [
+      1477,
+      376.6
+     ],
+     [
+      1477.7,
+      393.4
+     ],
+     [
+      1481.2,
+      401.1
+     ]
+    ]
+   },
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/5/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/5/satz"
+    },
+    "q": [
+     "The Irrawaddy",
+     "Karen Human Rights Group",
+     "Karen News"
+    ],
+    "f": {
+     "d": "myanmar-karen/5/0",
+     "cap": "Grenze bei Myawaddy, 20. April 2024: Menschen sind vor Kämpfen nach Thailand geflohen.",
+     "von": "VOA",
+     "liz": "gemeinfrei",
+     "a": 1
+    },
+    "p": [
+     [
+      1463,
+      359.1
+     ],
+     [
+      1463,
+      361.9
+     ],
+     [
+      1463.7,
+      359.1
+     ],
+     [
+      1463.7,
+      361.2
+     ],
+     [
+      1463.7,
+      361.9
+     ],
+     [
+      1464.4,
+      358.4
+     ],
+     [
+      1464.4,
+      362.6
+     ],
+     [
+      1465.1,
+      361.9
+     ],
+     [
+      1465.1,
+      365.4
+     ],
+     [
+      1465.8,
+      364
+     ],
+     [
+      1466.5,
+      360.5
+     ],
+     [
+      1466.5,
+      364.7
+     ],
+     [
+      1466.5,
+      367.5
+     ],
+     [
+      1466.5,
+      368.2
+     ],
+     [
+      1467.2,
+      368.9
+     ],
+     [
+      1467.9,
+      369.6
+     ],
+     [
+      1468.6,
+      363.3
+     ],
+     [
+      1468.6,
+      364
+     ],
+     [
+      1468.6,
+      364.7
+     ],
+     [
+      1468.6,
+      368.9
+     ],
+     [
+      1468.6,
+      369.6
+     ],
+     [
+      1468.6,
+      370.3
+     ],
+     [
+      1469.3,
+      366.8
+     ],
+     [
+      1469.3,
+      369.6
+     ],
+     [
+      1470,
+      368.2
+     ],
+     [
+      1470.7,
+      366.8
+     ],
+     [
+      1470.7,
+      368.2
+     ],
+     [
+      1470.7,
+      369.6
+     ],
+     [
+      1471.4,
+      368.2
+     ],
+     [
+      1472.1,
+      373.1
+     ],
+     [
+      1472.8,
+      368.9
+     ],
+     [
+      1472.8,
+      371.7
+     ],
+     [
+      1473.5,
+      374.5
+     ],
+     [
+      1474.2,
+      375.2
+     ],
+     [
+      1474.2,
+      378.7
+     ],
+     [
+      1474.9,
+      375.2
+     ],
+     [
+      1474.9,
+      381.5
+     ],
+     [
+      1475.6,
+      387.8
+     ],
+     [
+      1476.3,
+      375.2
+     ],
+     [
+      1476.3,
+      379.4
+     ],
+     [
+      1477.7,
+      376.6
+     ],
+     [
+      1477.7,
+      392.7
+     ],
+     [
+      1478.4,
+      396.2
+     ],
+     [
+      1479.1,
+      393.4
+     ],
+     [
+      1481.2,
+      400.4
+     ],
+     [
+      1483.3,
+      418.6
+     ],
+     [
+      1484,
+      406.7
+     ],
+     [
+      1485.4,
+      410.2
+     ]
+    ]
+   }
+  ],
+  "tote": [
+   {
+    "k": "Zivilisten",
+    "t": {
+     "$": "/text/eckdaten/zivil/text"
+    },
+    "h": ""
+   },
+   {
+    "k": "Soldaten und Kämpfer",
+    "t": {
+     "$": "/text/eckdaten/soldaten/text"
+    },
+    "h": ""
+   },
+   {
+    "k": "Nicht zuzuordnen",
+    "t": {
+     "$": "/text/eckdaten/unklar/text"
+    },
+    "h": ""
+   }
+  ],
+  "totq": [
+   "UCDP"
+  ],
+  "zeitraum": "Januar 1989 bis November 2026, Karen-Staat und Kämpfe mit bewaffneten Karen",
+  "anm": {
+   "$": "/text/eckdaten/anmerkung"
+  },
+  "totst": {
+   "$": "/text/eckdaten/stand"
+  },
+  "narr": [
+   {
+    "n": {
+     "$": "/text/verlauf/gruppen/0/name"
+    },
+    "t": {
+     "$": "/text/narrative/0/konflikt/text"
+    },
+    "q": [
+     "The Irrawaddy"
+    ]
+   },
+   {
+    "n": {
+     "$": "/text/verlauf/gruppen/1/name"
+    },
+    "t": {
+     "$": "/text/narrative/1/konflikt/text"
+    },
+    "q": [
+     "DVB",
+     "Al Jazeera"
+    ]
+   }
+  ],
+  "n": [
+   [
+    "Insein",
+    1463,
+    372.8
+   ],
+   [
+    "Hpa-an",
+    1471.4,
+    372.9
+   ],
+   [
+    "Myawaddy",
+    1476.3,
+    374.3
+   ]
+  ],
+  "alt": {
+   "$": "/text/alt"
+  },
+  "vl": {
+   "$": "/text/vl"
+  },
+  "vo": {
+   "$": "/text/vo"
+  }
+ },
+ "suche": {
+  "g": [
+   "Karen National Union",
+   "Militär Myanmars"
+  ],
+  "w": "Abkommens Artillerie Arzthelfer Aung Autonomie Beschuss Beweis Bundesrepublik Burma Chili Dooplaya Dorfbewohnerinnen Eigentum English Flugzeug Gezählt Gliedstaat Hauptquartier Hlaing Htoo KNU-Armee Kalawday Kampfflugzeuge Karen Karen- Karen-Staat Kawkareik Kawtbein Kayin Kayin-Staat Khaosod Kirche Kranke Luftwaffe Manerplaw Mergui-Tavoy Militärputsch Mon-Staat Myawaddy Mönch National Panglong-Abkommen Politische Präsidentenamt Räume Scheinwahl Selbstregierung Sonst Terrorgruppe Verbrecher Vereinigung Veränderung Viertelmillion"
+ }
+}

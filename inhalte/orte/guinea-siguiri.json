@@ -1,0 +1,859 @@
+{
+ "id": "guinea-siguiri",
+ "text": {
+  "id": "guinea-siguiri",
+  "name": "Guinea, Goldregion Siguiri",
+  "land": "Guinea",
+  "region": "Westafrika und Sahel",
+  "lat": 11.42,
+  "lon": -9.17,
+  "alltag_land": "Guinea",
+  "art": "herrschaft",
+  "art2": "zuflucht",
+  "kurz": "Guinea verbot im Herbst 2026 das Goldschürfen von Hand. Um Siguiri setzten Soldaten das durch, Zehntausende Arbeiter aus Nachbarländern mussten gehen.",
+  "beginn_jahr": 2026,
+  "dauer_worte": "Das Verbot gilt seit knapp zwei Monaten. Vom Gold leben die Menschen hier seit Jahrhunderten.",
+  "reichweite": "grenzen",
+  "verlauf": {
+   "wo": "Goldgebiet im Nordosten von Guinea in Westafrika, nahe der Grenze zu Mali.",
+   "worum": "Der Staat verbietet den Menschen, auf eigene Faust nach Gold zu graben.",
+   "menschen": "Goldgräber verlieren ihre Arbeit, viele mussten das Land verlassen. Händlern fehlen die Kunden.",
+   "bleibt": "Viele Familien leben vom Gold. Wann sie wieder graben dürfen, ist offen.",
+   "gruppen": [
+    {
+     "k": "staat",
+     "typ": "regierung",
+     "name": "Regierung von Guinea",
+     "wer": "Zu ihr gehören auch Soldaten und Polizei.",
+     "will": "Sie sagt, das wilde Graben vergifte Wasser und Böden.",
+     "q": [
+      3
+     ],
+     "helfer": [],
+     "anders": {
+      "text": "Guinea sagt, es habe die Nachbarn vorher informiert. Burkina Faso bestreitet das.",
+      "q": [
+       5,
+       9
+      ]
+     }
+    },
+    {
+     "k": "graeber",
+     "typ": "menschen",
+     "name": "Goldgräber und Händler",
+     "wer": "Menschen aus Guinea und Nachbarländern, viele aus Burkina Faso.",
+     "will": "Ein Goldgräber sagt, er wollte seine Eltern ernähren.",
+     "q": [
+      1,
+      6
+     ],
+     "helfer": [
+      {
+       "wer": "Mali",
+       "womit": "Es stellte Hunderte Fahrzeuge und Ärzte bereit und brachte die Menschen weiter.",
+       "grund": null,
+       "eigen": "Fachleute sagen: Mali und Burkina Faso sind Verbündete. Das könnte die Hilfe erleichtert haben.",
+       "q": [
+        5,
+        8
+       ],
+       "kurz": "Mali",
+       "ab": 2026
+      },
+      {
+       "wer": "Burkina Faso",
+       "womit": "Es holte seine Bürger heim und nahm sie auf.",
+       "grund": null,
+       "eigen": null,
+       "q": [
+        5,
+        8
+       ],
+       "kurz": null
+      }
+     ],
+     "anders": null
+    },
+    {
+     "k": "burkina",
+     "typ": "ausland",
+     "name": "Burkina Faso",
+     "wer": "Aus diesem Land kommen viele der vertriebenen Goldgräber.",
+     "will": "Es wirft Guinea vor, seine Leute entwürdigend zu behandeln.",
+     "q": [
+      5,
+      9
+     ],
+     "helfer": [
+      {
+       "wer": "Mali",
+       "womit": "Es brachte viele Vertriebene mit Lastwagen und Bussen nach Burkina Faso.",
+       "grund": null,
+       "eigen": "Fachleute sagen: Beide sind im selben Bündnis. Das könnte die Hilfe erleichtert haben.",
+       "q": [
+        5,
+        8
+       ],
+       "kurz": "Mali",
+       "ab": 2026
+      }
+     ],
+     "anders": {
+      "text": "Burkina Faso kritisiert Guinea. Fachleute sagen aber: Es will den Goldabbau im eigenen Land selbst strenger regeln.",
+      "q": [
+       5
+      ]
+     }
+    },
+    {
+     "k": "islam",
+     "typ": "bewaffnete",
+     "name": "Kämpfer in Burkina Faso",
+     "wer": "Bewaffnete Islamisten. Man nennt sie auch Dschihadisten.",
+     "will": null,
+     "q": [
+      6
+     ],
+     "helfer": [
+      {
+       "wer": "Kein Staat bekannt",
+       "womit": "Unsere Quellen nennen kein Land. Der heimliche Goldhandel gilt als eine ihrer Geldquellen.",
+       "grund": null,
+       "eigen": null,
+       "q": [
+        6
+       ],
+       "kurz": null
+      }
+     ],
+     "anders": null
+    }
+   ],
+   "stationen": [
+    {
+     "jahr": "2026",
+     "satz": "Viele Menschen leben vom Gold. Zehntausende kamen dafür aus Nachbarländern.",
+     "warum": "Bewaffnete hatten viele von ihnen aus Burkina Faso vertrieben.",
+     "q": [
+      6
+     ],
+     "lage": [
+      [
+       "islam",
+       "gewalt",
+       "graeber"
+      ]
+     ],
+     "nr": "0",
+     "text": "Rund um Siguiri leben Menschen seit Jahrhunderten vom Goldschürfen. Dazu kamen Zehntausende aus Nachbarländern, viele aus Burkina Faso, wo Bewaffnete sie vertrieben hatten [6]."
+    },
+    {
+     "jahr": "2026",
+     "satz": "Im November verbietet der Staat das Graben. Soldaten vertreiben die Goldgräber.",
+     "warum": "Die Regierung sagt, das Graben vergifte Flüsse und Felder.",
+     "q": [
+      3,
+      6
+     ],
+     "lage": [
+      [
+       "staat",
+       "druck",
+       "graeber"
+      ]
+     ],
+     "nr": "1",
+     "beginn": {
+      "$": "/text/eckdaten/beginn/hinweis"
+     },
+     "text": "Die Regierung wirft den Schürfern vor, mit Quecksilber und Zyanid Flüsse und Felder zu vergiften. Im November 2026 verbietet sie das Graben, Sicherheitskräfte vertreiben die Goldgräber [3][6]."
+    },
+    {
+     "jahr": "2026",
+     "satz": "Bei einem Protest fallen Schüsse, Menschen sterben. Wer zuerst schoss, ist umstritten.",
+     "warum": null,
+     "q": [
+      6,
+      7
+     ],
+     "lage": [
+      [
+       "staat",
+       "druck",
+       "graeber"
+      ]
+     ],
+     "nr": "2",
+     "text": "Dagegen gibt es Protest. Im Ort Balato fallen Schüsse, Menschen sterben. Wer die Gewalt begann, ist umstritten [6][7]."
+    },
+    {
+     "jahr": "2026",
+     "satz": "Die Goldgräber sind fort. Der Staat will das Graben später mit festen Regeln erlauben.",
+     "warum": "Er will die Umwelt schützen. Kritiker vermuten, dass Firmen das Land bekommen sollen.",
+     "q": [
+      1,
+      2,
+      6,
+      9
+     ],
+     "lage": [
+      [
+       "staat",
+       "druck",
+       "graeber"
+      ],
+      [
+       "burkina",
+       "streit",
+       "staat"
+      ]
+     ],
+     "nr": "3",
+     "text": "Die Goldgräber sind fort. Der Staat will das Schürfen später mit festen Regeln erlauben, um die Umwelt zu schützen. Kritiker vermuten, dass Firmen das Land bekommen sollen [1][2][6][9]."
+    },
+    {
+     "jahr": "4. Dezember 2026",
+     "satz": "Ein Gericht in Siguiri verurteilt Hunderte Ausländer zu Haft, Geldstrafe und Einreiseverbot.",
+     "warum": null,
+     "q": [
+      4
+     ],
+     "lage": [
+      [
+       "staat",
+       "druck",
+       "graeber"
+      ]
+     ],
+     "nr": "n0",
+     "text": "Anfang Dezember verurteilt ein Gericht in Siguiri Hunderte Ausländer zu Haft, Geldstrafe und Einreiseverbot [4]."
+    },
+    {
+     "jahr": "20. Dezember 2026",
+     "satz": "Händlern in Siguiri fehlen die Kunden, seit die Goldgräber fort sind.",
+     "warum": null,
+     "q": [
+      1
+     ],
+     "lage": [],
+     "nr": "n1",
+     "text": "Auch wer nicht selbst schürfte, spürt das Verbot: Händlern in Siguiri fehlen die Kunden [1]."
+    }
+   ]
+  },
+  "entstehung": "Rund um Siguiri im Nordosten Guineas leben Menschen seit Jahrhunderten vom Goldschürfen [6]. Dazu kamen Zehntausende Arbeiter aus Nachbarländern, viele aus Burkina Faso, wo islamistische Gruppen sie vertrieben hatten [6]. Die Regierung wirft den Schürfern vor, mit Quecksilber und Zyanid Flüsse und Felder zu vergiften und dem Staat Einnahmen zu entziehen [3]. Am 29. Oktober 2026 stoppten die Behörden den ungeregelten Abbau zunächst, am 2. November verboten sie ihn im ganzen Land [3]. Sicherheitskräfte vertrieben Schürfer von den Fundstellen und kontrollierten Straßen [6][9]. Am 11. November starben im Ort Balato Menschen. Nach Angaben der Regierung blockierten Protestierende dort eine Patrouille, dann fielen Schüsse [7]. Die taz berichtet, Soldaten hätten das Feuer eröffnet, nachdem Jugendliche Steine auf ihre Fahrzeuge geworfen hatten [6].",
+  "stand": "Am 20. Dezember 2026 berichtete das Portal Le360 aus Siguiri, dass den Händlern die Kunden fehlen, seit die Schürfer fort sind [1]. Am 8. Dezember kündigte die Regierung an, dass der handwerkliche Abbau wieder beginnen soll. Schürfer müssen sich dafür in Genossenschaften zusammenschließen und Umweltregeln einhalten. Einen Termin nannte sie nicht [2]. Zugleich laufen Strafverfahren. Ein Sondergericht verurteilte im November Schürfer zu Haft, wegen Beihilfe aber auch 22 frühere Verwaltungsbeamte [2]. Am 4. Dezember verurteilte ein Gericht in Siguiri Hunderte Ausländer zu Haft, Geldstrafe und Einreiseverbot [4]. Zehntausende Vertriebene wurden über Mali nach Burkina Faso gebracht [5]. Malische Behörden meldeten auch Todesfälle unter ihnen [8].",
+  "stand_datum": "2026-12-20",
+  "ausblick": "Entscheidend ist, wann der Abbau wieder beginnt und wer mitmachen darf. Zwei Ministerien sollen die Schürfer in Genossenschaften ordnen und beaufsichtigen [2]. Die Justiz soll klären, wer für die Toten von Balato verantwortlich ist [7]. Das Forschungsinstitut ISS warnt, dass Menschen ohne Einkommen leichter von bewaffneten Gruppen angeworben werden. Es rät Guinea, Mali und Burkina Faso, sich vorher abzustimmen [5]. Gut wäre, wenn Einheimische bald legal arbeiten könnten. Schlecht wäre eine neue Räumung ohne Ankündigung.",
+  "umstritten": "Wer in Balato zuerst schoss und wie viele starben, ist ungeklärt. Örtliche Quellen nennen mehr Tote als die Regierung [6][7]. Unklar ist auch, wie viele Menschen abgeschoben wurden und wie viele aus Angst gingen [9]. Kritiker wie Ex-Präsident Alpha Condé vermuten, dass Firmen das Land bekommen sollen [6].",
+  "blickwinkel": [
+   {
+    "wer": "Aminata Condé, Obsthändlerin in Siguiri",
+    "sicht": "Früher verkaufte sie zwei Kisten Obst am Tag. Seit die Schürfer fort sind, wird sie nicht einmal mehr eine Kiste los. Sie beschreibt die Lage als sehr hart.",
+    "q": [
+     1
+    ]
+   },
+   {
+    "wer": "Mory Savané, Goldschürfer",
+    "sicht": "Er war gekommen, um seine Eltern im Dorf zu ernähren. Nach der Gewalt in Balato saß er mittellos am Busbahnhof von Siguiri. Seine Sachen seien verbrannt, er habe Hunger und Angst um sein Leben.",
+    "q": [
+     6
+    ]
+   },
+   {
+    "wer": "General Amara Camara, Sprecher des Präsidenten",
+    "sicht": "Er sagt, die Lage habe das Verbot nötig gemacht. Der wilde Abbau vergifte Wasser und Böden, koste durch Unfälle Leben und könne Unsicherheit fördern. Das Verbot gelte für alle, auch für Guineer, und richte sich gegen keine Nationalität.",
+    "q": [
+     3
+    ]
+   },
+   {
+    "wer": "Mahamadou Sana, Sicherheitsminister von Burkina Faso",
+    "sicht": "Er wirft Guinea vor, seine Landsleute entwürdigend behandelt zu haben. Seine Regierung erklärt außerdem, sie sei vor der Räumung nicht informiert worden. Guinea sagt das Gegenteil.",
+    "q": [
+     5,
+     9
+    ]
+   }
+  ],
+  "groesse": [
+   {
+    "worte": "Innerhalb weniger Tage kamen in Mali etwa so viele Menschen an, wie in Heidelberg leben.",
+    "beleg": {
+     "zahl": "rund 160.000 Ankünfte in Mali",
+     "bezug": "Angabe der malischen Behörden für Anfang November; Heidelberg hat rund 160.000 Einwohner",
+     "stand": "2026-11-09",
+     "q": [
+      5,
+      9
+     ]
+    }
+   },
+   {
+    "worte": "Vier von fünf Francs, die Menschen in Siguiri einnehmen, stammen aus dem Goldschürfen.",
+    "beleg": {
+     "zahl": "80 Prozent der örtlichen Einkommen",
+     "bezug": "Anteil des handwerklichen Goldabbaus nach Angaben eines Umweltfachmanns und der Redaktion",
+     "stand": "2026-12-20",
+     "q": [
+      1
+     ]
+    }
+   },
+   {
+    "worte": "Fast drei Viertel des erfassten Goldes in Guinea förderten zuletzt nicht große Minen, sondern Schürfer mit einfachem Gerät.",
+    "beleg": {
+     "zahl": "50 von 69,3 Tonnen",
+     "bezug": "registrierte Förderung im Jahr 2025; 50 / 69,3 = 72 Prozent",
+     "stand": "2026-11-17",
+     "q": [
+      6
+     ]
+    }
+   }
+  ],
+  "warum": {
+   "text": "Der Fall läuft unter dem Namen illegaler Bergbau. Das klingt nach Polizei und Umweltschutz, nicht danach, dass Zehntausende Menschen in wenigen Tagen gehen mussten. Dazu kommen Zahlen, die nicht zusammenpassen: Guinea spricht von gut 1.500 Ausgewiesenen, Mali von rund 160.000 Angekommenen [1]. Die Aufmerksamkeit galt zugleich den Kriegen in Mali und Burkina Faso. Auf Deutsch fanden wir einen ausführlichen Bericht der taz vom November, danach nichts mehr zur Lage in den Dörfern. Mehrere große deutsche Medien konnten wir nicht durchsuchen.",
+   "gruende": [
+    "benennung",
+    "zahlen",
+    "ueberlagerung"
+   ],
+   "art": "einschätzung"
+  },
+  "deutschland": {
+   "text": "Mit dem Gold aus Siguiri fanden wir keine direkte Verbindung. Deutschland hängt aber bei einem anderen Rohstoff an Guinea. 2025 kamen 93 Prozent der deutschen Bauxitimporte von dort. In Stade wird daraus Tonerde für Aluminium. Der Eigentümer des Werks ist an einer Mine in Guinea beteiligt [10]."
+  },
+  "deutsch_lesen": [
+   {
+    "medium": "taz",
+    "titel": "Krieg ums Gold in Guineas Hochland",
+    "datum": "2026-11-17",
+    "url": "https://taz.de/Bergbau-in-Guinea/!6230386/"
+   }
+  ],
+  "echo": {
+   "bundestag": {
+    "n": 0,
+    "titel": "„Guinea“"
+   },
+   "wiki": {
+    "n": null,
+    "text": "Einen eigenen Artikel zu diesem Konflikt haben wir in der deutschen Wikipedia nicht gefunden."
+   }
+  },
+  "quellen": [
+   {
+    "n": 1,
+    "titel": "Guinée. Siguiri: les commerçants privés de leur mine d'or, les orpailleurs expulsés",
+    "hrsg": "Le360 Afrique",
+    "datum": "2026-12-20",
+    "url": "https://afrique.le360.ma/societe/guinee-siguiri-les-commercants-prives-de-leur-mine-dor-les-orpailleurs-expulses_ODVAKZK47ZCSRMRJGWZIK3SXFU/",
+    "typ": "betroffene",
+    "kontext": "Marokkanisches Portal mit Stimmen aus Siguiri; steht der Reform eher freundlich gegenüber"
+   },
+   {
+    "n": 2,
+    "titel": "La Guinée prépare une reprise encadrée de l'orpaillage artisanal",
+    "hrsg": "AFP bei Le360 Afrique",
+    "datum": "2026-12-11",
+    "url": "https://afrique.le360.ma/societe/la-guinee-prepare-une-reprise-encadree-de-lorpaillage-artisanal_ZASSPCAUE5AX5GTD2JE7MZLTWE/",
+    "typ": "medien",
+    "kontext": "Agenturbericht über die Ankündigung der Regierung mit Rückblick auf die Räumung"
+   },
+   {
+    "n": 3,
+    "titel": "Orpaillage illégal: le Général Amara Camara explique la mesure d'interdiction",
+    "hrsg": "Guinee114",
+    "datum": "2026-12-09",
+    "url": "https://www.guinee114.com/2026/12/09/orpaillage-illegal-le-general-amara-camara-explique-la-mesure-dinterdiction-sous-toutes-ses-facettes-reprise-en-vue-dun-orpaillage-mieux-encadre/",
+    "typ": "medien",
+    "kontext": "Guineisches Onlinemedium; gibt die Pressekonferenz der Regierung ohne Gegenstimme wieder"
+   },
+   {
+    "n": 4,
+    "titel": "Siguiri: 334 ressortissants étrangers condamnés dans une affaire d'exploitation minière illégale",
+    "hrsg": "Journal de Guinée",
+    "datum": "2026-12-06",
+    "url": "https://journaldeguinee.com/2026/12/06/siguiri-334-ressortissants-etrangers-condamnes-exploitation-miniere-illegale/",
+    "typ": "medien",
+    "kontext": "Guineisches Onlinemedium; berichtet über das Urteil, die Verurteilten kommen nicht zu Wort"
+   },
+   {
+    "n": 5,
+    "titel": "Orpaillage en Guinée: Siguiri, un test pour la coopération ouest-africaine",
+    "hrsg": "Institute for Security Studies (ISS)",
+    "datum": "2026-12-18",
+    "url": "https://issafrica.org/fr/iss-today/orpaillage-en-guinee-siguiri-un-test-pour-la-cooperation-ouest-africaine",
+    "typ": "forschung",
+    "kontext": "Afrikanisches Forschungsinstitut; wertet amtliche Zahlen aus und wirbt für Absprachen"
+   },
+   {
+    "n": 6,
+    "titel": "Bergbau in Guinea: Krieg ums Gold in Guineas Hochland",
+    "hrsg": "taz",
+    "datum": "2026-11-17",
+    "url": "https://taz.de/Bergbau-in-Guinea/!6230386/",
+    "typ": "medien",
+    "kontext": "Bericht aus der Ferne; wertet Regierungsangaben und guineische Medien aus"
+   },
+   {
+    "n": 7,
+    "titel": "At least 10 killed in Guinea clashes over gold mining ban",
+    "hrsg": "Al Jazeera",
+    "datum": "2026-11-13",
+    "url": "https://www.aljazeera.com/news/2026/11/13/at-least-10-killed-in-guinea-in-crackdown-on-gold-mining",
+    "typ": "medien",
+    "kontext": "Sender aus Katar; beruht vor allem auf einer Erklärung des guineischen Ministeriums"
+   },
+   {
+    "n": 8,
+    "titel": "Guinée: 13 morts parmi les orpailleurs refoulés, 79 044 personnes convoyées",
+    "hrsg": "Benin Web TV",
+    "datum": "2026-11-17",
+    "url": "https://beninwebtv.bj/guinee-13-morts-parmi-les-orpailleurs-refoules-79-044-personnes-convoyees/",
+    "typ": "medien",
+    "kontext": "Onlinemedium aus Benin; gibt die Bilanz des malischen Krisenzentrums wieder"
+   },
+   {
+    "n": 9,
+    "titel": "Guinée: Comment des milliers d'orpailleurs maliens et burkinabè ont été chassés de Siguiri",
+    "hrsg": "Connection Ivoirienne",
+    "datum": "2026-11-09",
+    "url": "https://connectionivoirienne.net/2026/11/09/guinee-comment-des-milliers-dorpailleurs-maliens-et-burkinabe-ont-ete-chasses-de-siguiri/",
+    "typ": "medien",
+    "kontext": "Onlinemedium der Elfenbeinküste; vergleicht die Angaben von Mali, Burkina Faso und Guinea"
+   },
+   {
+    "n": 10,
+    "titel": "Bauxit: Guineas Erde, Chinas Aluminium",
+    "hrsg": "Dr. Web",
+    "datum": "2026-10-30",
+    "url": "https://www.drweb.de/bauxit/",
+    "typ": "medien",
+    "kontext": "Deutsches Onlinemagazin; wertet Außenhandelsdaten und Firmenangaben aus"
+   }
+  ],
+  "opfer": null,
+  "narrative": [
+   {
+    "k": "burkina",
+    "konflikt": {
+     "text": "Ein Minister sagt, Bürger seines Landes seien erniedrigend behandelt worden.",
+     "q": [
+      5,
+      9
+     ]
+    },
+    "ziele": {
+     "text": "Burkina Faso will seine Bürger im Ausland schützen und heimholen.",
+     "q": [
+      5,
+      9
+     ]
+    },
+    "gegner": {
+     "text": "Er sagt, Guinea habe vorher niemanden informiert.",
+     "q": [
+      5,
+      9
+     ]
+    },
+    "unterstuetzer": []
+   },
+   {
+    "k": "islam",
+    "konflikt": null,
+    "ziele": null,
+    "gegner": null,
+    "unterstuetzer": []
+   },
+   {
+    "k": "staat",
+    "konflikt": {
+     "text": "Die Regierung sagt, ungeregelter Goldabbau vergifte Wasser und Böden. Das Verbot gelte für alle.",
+     "q": [
+      3,
+      6
+     ]
+    },
+    "ziele": {
+     "text": "Das Gold soll in die eigene, neue Raffinerie gehen.",
+     "q": [
+      3,
+      6
+     ]
+    },
+    "gegner": null,
+    "unterstuetzer": []
+   }
+  ],
+  "befunde": [
+   {
+    "zu": "Regierung von Guinea",
+    "text": "Umweltschäden durch Goldabbau sind bekannt. Fachleute sagen: Es geht auch um Kontrolle und Geld. Zehntausende Ausländer mussten gehen.",
+    "q": [
+     5,
+     6
+    ]
+   },
+   {
+    "zu": "Goldgräber und Händler",
+    "text": "Eine Zeitung beschreibt es auch so: Zehntausende aus Burkina Faso arbeiteten dort. Viele waren vor bewaffneten Gruppen geflohen.",
+    "q": [
+     6
+    ]
+   },
+   {
+    "zu": "Burkina Faso",
+    "text": "Verletzte mit Schusswunden kamen an der Grenze an, das stützt den Vorwurf. Guinea sagt: Wir haben die Nachbarn informiert.",
+    "q": [
+     5,
+     9
+    ]
+   }
+  ],
+  "stimmen": [
+   {
+    "wer": "Goldgräber und Händler",
+    "text": "Ein Goldgräber sagt: Ich wollte mit der Arbeit nur meine Eltern ernähren.",
+    "q": [
+     6
+    ]
+   },
+   {
+    "wer": "Goldgräber und Händler",
+    "text": "Viele flohen vor Islamisten aus ihrer Heimat. In der Region sucht man seit Jahrhunderten Gold.",
+    "q": [
+     6
+    ]
+   }
+  ],
+  "eckdaten": {
+   "beginn": {
+    "text": "2026",
+    "hinweis": "Vertreibung der Goldgräber",
+    "q": [
+     6
+    ]
+   },
+   "rechte": [
+    {
+     "text": "Bei einem Protest im Ort Balato fielen Schüsse, Menschen starben. Wer zuerst schoss und wie viele starben, ist umstritten.",
+     "q": [
+      6,
+      7
+     ]
+    }
+   ],
+   "kein": {
+    "text": "Hier geht es nicht um einen Krieg vor Ort",
+    "hinweis": "Im Ort Balato starben Menschen bei einem Protest. Wie viele, ist umstritten."
+   },
+   "anmerkung": "",
+   "quellen": {},
+   "stand": "2026-12-23"
+  },
+  "zuletzt": [
+   {
+    "d": "2026-12-04",
+    "ort": [
+     "Siguiri",
+     889,
+     413.1
+    ],
+    "q": [
+     {
+      "h": "Journal de Guinée",
+      "d": "2026-12-06",
+      "k": "Guineisches Onlinemedium; berichtet über das Urteil, die Verurteilten kommen nicht zu Wort",
+      "u": "https://journaldeguinee.com/2026/12/06/siguiri-334-ressortissants-etrangers-condamnes-exploitation-miniere-illegale/"
+     }
+    ],
+    "st": 4,
+    "satz": "Ein Gericht in Siguiri verurteilt 334 Ausländer zu je einem Jahr Haft, Geldstrafe und Ausweisung.",
+    "mehr": "Es ging um Goldsuche ohne Genehmigung, Aufenthalt ohne Papiere und Umweltschäden. Die Verurteilten kommen aus acht Ländern Westafrikas.",
+    "offen": "Wann sie ausgewiesen werden."
+   },
+   {
+    "d": "2026-12-08",
+    "ort": [
+     "Conakry",
+     863.8,
+     427
+    ],
+    "q": [
+     {
+      "h": "AFP bei Le360 Afrique",
+      "d": "2026-12-11",
+      "k": "Agenturbericht über die Ankündigung der Regierung mit Rückblick auf die Räumung",
+      "u": "https://afrique.le360.ma/societe/la-guinee-prepare-une-reprise-encadree-de-lorpaillage-artisanal_ZASSPCAUE5AX5GTD2JE7MZLTWE/"
+     },
+     {
+      "h": "Guinee114",
+      "d": "2026-12-09",
+      "k": "Guineisches Onlinemedium; gibt die Pressekonferenz der Regierung ohne Gegenstimme wieder",
+      "u": "https://www.guinee114.com/2026/12/09/orpaillage-illegal-le-general-amara-camara-explique-la-mesure-dinterdiction-sous-toutes-ses-facettes-reprise-en-vue-dun-orpaillage-mieux-encadre/"
+     }
+    ],
+    "satz": "Die Regierung kündigt an, dass Goldsuche von Hand mit festen Regeln wieder erlaubt wird.",
+    "mehr": "Schürfer sollen sich in Genossenschaften zusammenschließen und Umweltregeln einhalten.",
+    "offen": "Ab wann. Einen Termin nannte die Regierung nicht."
+   }
+  ],
+  "alt": "Goldregion Siguiri",
+  "vl": "Guinea",
+  "vo": "Goldregion Siguiri"
+ },
+ "karte": {
+  "id": "guinea-siguiri",
+  "name": {
+   "$": "/text/name"
+  },
+  "land": {
+   "$": "/text/land"
+  },
+  "region": {
+   "$": "/text/region"
+  },
+  "art": {
+   "$": "/text/art"
+  },
+  "art2": {
+   "$": "/text/art2"
+  },
+  "kurz": {
+   "$": "/text/kurz"
+  },
+  "stand_datum": {
+   "$": "/text/stand_datum"
+  },
+  "beginn_jahr": {
+   "$": "/text/beginn_jahr"
+  },
+  "x": 889,
+  "y": 413.1,
+  "bekannt": false,
+  "krise": "folgen",
+  "unter": "Abschiebung und Vertreibung",
+  "karte": {
+   "wer": "Guineas Regierung VS Goldgräber",
+   "seit": {
+    "$": "/text/eckdaten/beginn/text"
+   },
+   "warum": "Viele leben dort vom Goldschürfen, auch Zehntausende aus Nachbarländern. Die Regierung sagt, es vergifte Wasser und Felder und koste den Staat Geld. Im November 2026 verbot sie es und ließ die Orte räumen.",
+   "tote": "Bei einem Protest starben Menschen, die Zahl ist offen.",
+   "folgen": "Rund 160.000 Menschen kamen danach in Mali an."
+  },
+  "folgen": [
+   "flucht"
+  ],
+  "neu": "2026-12-20",
+  "sb": 16,
+  "nz": {
+   "d": "2026-12-08",
+   "k": "Goldsuche soll Regeln bekommen",
+   "o": "Guinea, Siguiri"
+  },
+  "alt": {
+   "$": "/text/alt"
+  },
+  "vl": {
+   "$": "/text/vl"
+  },
+  "vo": {
+   "$": "/text/vo"
+  }
+ },
+ "teilen": {
+  "id": "guinea-siguiri",
+  "name": {
+   "$": "/text/name"
+  },
+  "land": {
+   "$": "/text/land"
+  },
+  "stand": {
+   "$": "/text/stand_datum"
+  },
+  "x": 889,
+  "y": 413.1,
+  "seit": {
+   "$": "/text/eckdaten/beginn/text"
+  },
+  "wer": {
+   "$": "/karte/karte/wer"
+  },
+  "warum": {
+   "$": "/karte/karte/warum"
+  },
+  "worum": {
+   "$": "/text/verlauf/worum"
+  },
+  "q": [
+   "taz",
+   "Guinee114",
+   "Connection Ivoirienne",
+   "Al Jazeera"
+  ],
+  "st": [
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/0/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/0/satz"
+    },
+    "q": [
+     "taz"
+    ],
+    "f": null,
+    "p": []
+   },
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/1/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/1/satz"
+    },
+    "q": [
+     "Guinee114",
+     "taz"
+    ],
+    "f": null,
+    "p": []
+   },
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/2/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/2/satz"
+    },
+    "q": [
+     "taz",
+     "Al Jazeera"
+    ],
+    "f": null,
+    "p": []
+   },
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/3/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/3/satz"
+    },
+    "q": [
+     "Le360 Afrique",
+     "AFP bei Le360 Afrique",
+     "taz",
+     "Connection Ivoirienne"
+    ],
+    "f": null,
+    "p": []
+   },
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/4/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/4/satz"
+    },
+    "q": [
+     "Journal de Guinée"
+    ],
+    "f": null,
+    "p": []
+   },
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/5/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/5/satz"
+    },
+    "q": [
+     "Le360 Afrique"
+    ],
+    "f": null,
+    "p": []
+   }
+  ],
+  "tote": [],
+  "totq": [],
+  "zeitraum": "",
+  "anm": "",
+  "totst": {
+   "$": "/text/eckdaten/stand"
+  },
+  "narr": [
+   {
+    "n": {
+     "$": "/text/verlauf/gruppen/1/helfer/1/wer"
+    },
+    "t": {
+     "$": "/text/narrative/0/konflikt/text"
+    },
+    "q": [
+     "Institute for Security Studies",
+     "Connection Ivoirienne"
+    ]
+   },
+   {
+    "n": {
+     "$": "/text/verlauf/gruppen/0/name"
+    },
+    "t": {
+     "$": "/text/narrative/2/konflikt/text"
+    },
+    "q": [
+     "Guinee114",
+     "taz"
+    ]
+   }
+  ],
+  "n": [
+   [
+    "Siguiri",
+    889,
+    413.1
+   ],
+   [
+    "Goldmine bei Siguiri",
+    888,
+    412
+   ],
+   [
+    "Kintinian",
+    887.9,
+    411.7
+   ],
+   [
+    "Doko",
+    885.9,
+    410.3
+   ]
+  ],
+  "alt": {
+   "$": "/text/alt"
+  },
+  "vl": {
+   "$": "/text/vl"
+  },
+  "vo": {
+   "$": "/text/vo"
+  }
+ },
+ "suche": {
+  "g": [
+   "Regierung von Guinea",
+   "Burkina Faso",
+   "Kämpfer in Burkina Faso"
+  ],
+  "w": "Alpha Aluminium Amara Aminata Angekommenen Ankündigung Ankünfte Arbeiter Ausgewiesenen Ausländer Balato Bauxitimporte Beihilfe Busbahnhof Bussen Böden Camara Condé Dschihadisten Eigentümer Einreiseverbot Ex-Präsident Fahrzeuge Faust Feuer Forschungsinstitut Francs Fundstellen Förderung Geldquellen Geldstrafe Genossenschaften Gerät Goldabbau Goldabbaus Goldes Goldgebiet Goldgräber Goldhandel Goldregion Goldschürfen Goldschürfer Graben Guinea Guineas Guineer Hand Heidelberg Händlern Innerhalb Jahrhunderten Justiz Kiste Kisten Kriegen Kunden Landsleute Lastwagen Le360 Mahamadou Malische Mine Ministerien Mory Nationalität Obst Obsthändlerin Patrouille Portal Protestierende Quecksilber Raffinerie Redaktion Rohstoff Räumung Sachen Sana Savané Schlecht Schusswunden Schürfer Schürfern Sicherheitsminister Siguiri Sondergericht Stade Steine Strafverfahren Todesfälle Tonerde Tonnen Umwelt Umweltfachmanns Umweltregeln Umweltschutz Umweltschäden Unfälle Unklar Unsicherheit Verbindung Verwaltungsbeamte Werks Zyanid"
+ }
+}

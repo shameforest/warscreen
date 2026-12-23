@@ -8,17 +8,18 @@ Eine Seite für Smartphone, Tablet und Computer. Sie passt sich der Bildschirmgr
 
 ## Auf dem eigenen Rechner ansehen
 
-Ein Doppelklick auf `index.html` genügt nicht, die Seite braucht einen kleinen Webserver. Mit [Python](https://www.python.org/downloads/) geht das so, im Projektordner:
+Die Seite wird aus den Datensätzen in `inhalte/` gebaut und braucht einen kleinen Webserver. Mit [Node.js](https://nodejs.org) und [Python](https://www.python.org/downloads/) geht das so, im Projektordner:
 
 ```
-python3 -m http.server 8000
+node werkzeug/seite.mjs
+python3 -m http.server 8000 -d ausgabe
 ```
 
 Unter Windows heißt der Befehl `python` statt `python3`. Danach `http://localhost:8000` im Browser öffnen.
 
 ## Ins Netz stellen
 
-Die Seite besteht aus fertigen Dateien. Es muss nichts installiert oder gebaut werden, jeder einfache Webspace genügt.
+`node werkzeug/seite.mjs` legt die fertige Seite in `ausgabe/`. Dieser Ordner läuft auf jedem einfachen Webspace, nur der Knopf „Admin“ führt dort ins Leere.
 
 Für [Vercel](https://vercel.com) ist alles in `vercel.json` eingestellt. Ist dieses Projekt dort verbunden, erscheint jede Änderung auf GitHub nach kurzer Zeit auf der Seite.
 
@@ -44,14 +45,16 @@ GitHub Pages geht im kostenlosen Tarif nur mit einem öffentlichen Projekt.
 | `index.html` | Aufbau der Seite |
 | `app.js`, `funktionen.css` | Karte, Storys, Ortsseiten, Aussehen |
 | `teilen.js`, `karten.js`, `qrcode.js` | Teilen in sozialen Medien |
-| `daten/` | alle Texte, Zahlen, Quellen und Bildnachweise |
+| `inhalte/` | alle Texte, Zahlen, Quellen und Bildnachweise, je Ort ein Datensatz |
+| `aenderungen/` | freigegebene Änderungen aus der Kontrollseite |
+| `werkzeug/`, `kontrolle/` | baut die Seite, Kontrollseite. Siehe [KONTROLLE.md](KONTROLLE.md) |
 | `fotos/`, `videos/` | Bilder und Kurzvideos |
 | `schriften/` | Schriften mit Lizenztexten |
 | `zeichen/`, `manifest.webmanifest` | Symbol und Einstellungen für den Startbildschirm |
 
 ## Rechte
 
-- **Fotos:** überwiegend aus Wikimedia Commons, unter verschiedenen freien Lizenzen. Urheber, Lizenz und Quelle stehen bei jedem Bild auf der Seite und in `daten/bilder.json`. Sie müssen erhalten bleiben.
+- **Fotos:** überwiegend aus Wikimedia Commons, unter verschiedenen freien Lizenzen. Urheber, Lizenz und Quelle stehen bei jedem Bild auf der Seite und in `inhalte/bilder/`. Sie müssen erhalten bleiben.
 - **Karte:** Natural Earth, gemeinfrei.
 - **Konfliktdaten:** Uppsala Conflict Data Program, CC BY 4.0. Weitere Quellen stehen an jedem Ort.
 - **Schriften:** Overpass und Atkinson Hyperlegible Next, SIL Open Font License 1.1.

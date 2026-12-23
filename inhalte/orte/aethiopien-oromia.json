@@ -1,0 +1,3852 @@
+{
+ "id": "aethiopien-oromia",
+ "text": {
+  "id": "aethiopien-oromia",
+  "name": "Äthiopien (Oromia, Arsi und Moyale)",
+  "land": "Äthiopien",
+  "region": "Ostafrika und Horn von Afrika",
+  "lat": 7.6,
+  "lon": 39.6,
+  "alltag_land": "Äthiopien",
+  "art": "krieg",
+  "art2": "zuflucht",
+  "kurz": "In Äthiopiens bevölkerungsreichster Region kämpfen Armee und Oromo-Rebellen seit Jahren, dazu kommen Angriffe auf Dörfer und Vertreibung an der Grenze zu Kenia.",
+  "beginn_jahr": 2019,
+  "dauer_worte": "Gut sieben Jahre, so lange wie von der Einschulung bis in die siebte Klasse",
+  "reichweite": "grenzen",
+  "verlauf": {
+   "wo": "Größte Region von Äthiopien in Ostafrika. Im Süden grenzt sie an Kenia.",
+   "worum": "Regierung und Kämpfer streiten mit Waffen, wie viel eine große Volksgruppe selbst bestimmen darf.",
+   "menschen": "Häuser brennen, und Ernten gehen verloren. Familien fliehen aus ihren Dörfern in die nächste Stadt.",
+   "bleibt": "Friedensgespräche sind gescheitert. Viele aus der Volksgruppe fühlen sich weiter benachteiligt.",
+   "gruppen": [
+    {
+     "k": "regierung",
+     "typ": "regierung",
+     "name": "Regierung und Armee",
+     "wer": "Sie regieren Äthiopien. Ministerpräsident ist Abiy Ahmed, er ist selbst Oromo.",
+     "will": "Sie sehen die Kämpfer als Terroristen.",
+     "q": [
+      3
+     ],
+     "helfer": [
+      {
+       "wer": "Frühere Kämpfer aus Oromia",
+       "womit": "Eine Gruppe schloss 2024 Frieden mit der Region. Nun hilft sie bei Einsätzen gegen die anderen.",
+       "grund": null,
+       "eigen": null,
+       "q": [
+        2
+       ],
+       "kurz": "Frühere Kämpfer",
+       "ab": 2024
+      }
+     ],
+     "anders": {
+      "text": "Die Führung der Kämpfer lehnt dieses Abkommen ab. Der Krieg ging deshalb weiter.",
+      "q": [
+       2
+      ]
+     }
+    },
+    {
+     "k": "ola",
+     "typ": "bewaffnete",
+     "name": "Kämpfer in Oromia",
+     "wer": "Sie gehören zur Volksgruppe Oromo. Wer heute noch kämpft, gehört zur Gruppe OLA.",
+     "will": "Sie wollen, dass die Oromo über sich selbst bestimmen.",
+     "q": [
+      3
+     ],
+     "helfer": [
+      {
+       "wer": "Kämpfer aus Tigray und Amhara",
+       "womit": "Sie gehören seit September 2026 zum selben Bündnis gegen die Regierung.",
+       "grund": null,
+       "eigen": "Sie haben denselben Gegner.",
+       "q": [
+        3
+       ],
+       "kurz": "Tigray und Amhara",
+       "ab": 2026
+      }
+     ],
+     "anders": {
+      "text": "Im Westen von Oromia kämpften sie auch gegen Kämpfer aus Amhara. Nun stehen beide im selben Bündnis.",
+      "q": [
+       3
+      ]
+     }
+    },
+    {
+     "k": "taeter",
+     "typ": "bewaffnete",
+     "name": "Angreifer auf Dörfer",
+     "wer": "Oft ist umstritten, wer sie sind. Die Seiten beschuldigen sich gegenseitig.",
+     "will": null,
+     "q": [
+      1,
+      3,
+      4
+     ],
+     "helfer": [
+      {
+       "wer": "Kein Staat bekannt",
+       "womit": "Unsere Quellen nennen keine Helfer. Oft ist nicht geklärt, wer angegriffen hat.",
+       "grund": null,
+       "eigen": null,
+       "q": [
+        1,
+        4
+       ],
+       "kurz": null
+      }
+     ],
+     "anders": {
+      "text": "Bewohner beschuldigen in einem Fall Kämpfer aus Amhara. Eine staatliche Stelle beschuldigt woanders Kämpfer aus Oromia. Diese bestreiten es.",
+      "q": [
+       1,
+       3
+      ]
+     }
+    },
+    {
+     "k": "menschen",
+     "typ": "menschen",
+     "name": "Familien in den Dörfern",
+     "wer": "Bauern und Kirchengemeinden in Oromia.",
+     "will": "Ein Erzbischof fordert mehr Schutz vom Staat.",
+     "q": [
+      1,
+      4
+     ],
+     "helfer": [
+      {
+       "wer": "Kenia",
+       "womit": "Es nahm Tausende Geflüchtete an der Grenze auf, zuerst auch in Schulen.",
+       "grund": null,
+       "eigen": null,
+       "q": [
+        7
+       ],
+       "kurz": "Kenia",
+       "ab": 2026
+      },
+      {
+       "wer": "Ärzte ohne Grenzen",
+       "womit": "Die Gruppe startete 2026 ein Programm für Kranke im Westen.",
+       "grund": null,
+       "eigen": null,
+       "q": [
+        3
+       ],
+       "kurz": "Ärzte ohne Grenzen",
+       "ab": 2026
+      }
+     ],
+     "anders": {
+      "text": "Kenia will seine Schulen wieder für den Unterricht nutzen. Die Geflüchteten müssen deshalb an andere Orte umziehen.",
+      "q": [
+       7
+      ]
+     }
+    }
+   ],
+   "stationen": [
+    {
+     "jahr": "2018",
+     "satz": "Nach Jahrzehnten schließen Regierung und Kämpfer ein Abkommen.",
+     "warum": null,
+     "q": [
+      3
+     ],
+     "lage": [
+      [
+       "regierung",
+       "gespräch",
+       "ola"
+      ]
+     ],
+     "nr": "0",
+     "text": "Die Oromo sind Äthiopiens größte Volksgruppe, viele fühlen sich benachteiligt. Ihre Befreiungsfront OLF kämpft seit den 1970er Jahren gegen den Staat. 2018 schließen beide ein Abkommen [3]."
+    },
+    {
+     "jahr": "2019",
+     "satz": "Ein Teil der Kämpfer macht trotzdem weiter.",
+     "warum": "Der Inhalt des Abkommens bleibt geheim. Es gibt Streit um das Abgeben der Waffen.",
+     "q": [
+      3
+     ],
+     "lage": [
+      [
+       "regierung",
+       "kampf",
+       "ola"
+      ]
+     ],
+     "nr": "1",
+     "beginn": {
+      "$": "/text/eckdaten/beginn/hinweis"
+     },
+     "text": "Der Inhalt des Abkommens bleibt geheim, und um die Entwaffnung gibt es Streit. 2019 spaltet sich deshalb ein Teil der Kämpfer ab und kämpft als Oromo-Befreiungsarmee OLA weiter [3]."
+    },
+    {
+     "jahr": "2021",
+     "satz": "Die Regierung stuft die Oromo-Befreiungsarmee als Terrorgruppe ein.",
+     "warum": null,
+     "q": [
+      3
+     ],
+     "lage": [
+      [
+       "regierung",
+       "kampf",
+       "ola"
+      ]
+     ],
+     "nr": "n0",
+     "text": "Zwei Jahre später stuft die Regierung die OLA als Terrorgruppe ein [3]."
+    },
+    {
+     "jahr": "2023",
+     "satz": "Zweimal reden beide Seiten miteinander, zweimal ohne Ergebnis.",
+     "warum": null,
+     "q": [
+      3
+     ],
+     "lage": [
+      [
+       "regierung",
+       "gespräch",
+       "ola"
+      ]
+     ],
+     "nr": "2",
+     "text": "Trotzdem reden beide Seiten 2023 zweimal miteinander. Beide Runden enden ohne Ergebnis [3]."
+    },
+    {
+     "jahr": "2024",
+     "satz": "Ein abgespaltener Flügel der Kämpfer schließt mit der Region Frieden. Die anderen kämpfen weiter.",
+     "warum": null,
+     "q": [
+      2
+     ],
+     "lage": [
+      [
+       "regierung",
+       "gespräch",
+       "ola"
+      ],
+      [
+       "regierung",
+       "kampf",
+       "ola"
+      ]
+     ],
+     "nr": "n1",
+     "text": "Ende 2024 schließt nur ein abgespaltener Flügel Frieden mit der Region Oromia. Die übrigen Kämpfer machen weiter [2]."
+    },
+    {
+     "jahr": "2026",
+     "satz": "Die Kämpfer treten im September einem größeren Bündnis bei.",
+     "warum": "Das Bündnis will die Regierung stürzen.",
+     "q": [
+      3
+     ],
+     "lage": [
+      [
+       "regierung",
+       "kampf",
+       "ola"
+      ]
+     ],
+     "nr": "3",
+     "text": "Im September 2026 tritt die OLA einem Bündnis mehrerer Gruppen bei, das die Regierung stürzen will [3]."
+    },
+    {
+     "jahr": "2026",
+     "satz": "Es wird weiter gekämpft. Auch Dörfer werden angegriffen, und Bewohner fliehen.",
+     "warum": null,
+     "q": [
+      1,
+      2,
+      4
+     ],
+     "lage": [
+      [
+       "regierung",
+       "kampf",
+       "ola"
+      ],
+      [
+       "taeter",
+       "gewalt",
+       "menschen"
+      ]
+     ],
+     "nr": "4",
+     "text": "Der Kampf geht damit in größerem Rahmen weiter. Auch Dörfer werden angegriffen, und Bewohner fliehen [1][2][4]."
+    },
+    {
+     "jahr": "Oktober 2026",
+     "satz": "In Moyale an der Grenze zu Kenia lösen Streit um die Stadt und eine Flagge schwere Kämpfe aus.",
+     "warum": null,
+     "q": [
+      8
+     ],
+     "lage": [],
+     "nr": "n2",
+     "text": "In Moyale an der Grenze zu Kenia kommt ein zweiter Konflikt dazu: Die Regionen Oromia und Somali streiten um die Stadt. Eine gehisste Flagge löst schwere Kämpfe aus [8]."
+    }
+   ]
+  },
+  "entstehung": "Die Oromo sind Äthiopiens größte Volksgruppe, viele fühlen sich trotzdem benachteiligt. Ihre Befreiungsfront OLF kämpfte seit den 1970er Jahren gegen wechselnde Regierungen. 2018 schloss sie ein Abkommen mit Ministerpräsident Abiy Ahmed, der selbst Oromo ist. Der Inhalt blieb geheim, um die Entwaffnung gab es Streit. 2019 spaltete sich ein Teil der Kämpfer ab und führt den Kampf seither als Oromo-Befreiungsarmee OLA weiter. Die Regierung stuft sie seit 2021 als Terrorgruppe ein. Zwei Gesprächsrunden scheiterten 2023. Im September 2026 schloss sich die OLA einem Bündnis an, das die Regierung stürzen will [3]. Ein abgespaltener Flügel hatte Ende 2024 mit der Region Frieden geschlossen [2]. In Moyale an der Grenze zu Kenia streiten dagegen die Regionen Oromia und Somali um die geteilte Stadt. Im Oktober 2026 löste eine gehisste Flagge schwere Kämpfe aus [8].",
+  "stand": "Am 19. Dezember 2026 rückten schwere Kämpfe im Westen an die Kleinstadt Tulu Wayu heran. Bewohner berichten von verbrannten Häusern und Gesundheitsposten. Sie machen eine Fano-Gruppe verantwortlich, also Kämpfer aus der Volksgruppe der Amharen. Deren Sicht konnte die Deutsche Welle nicht einholen [1]. Im Zentrum kämpften im Dezember Armee, Regionaltruppen und OLA in mehreren Bezirken [2]. In der Zone Arsi wurden erneut orthodoxe Christen getötet und entführt, der Bericht der Diözese nennt keine Täter [4]. Menschenrechtsorganisationen werfen Regierungstruppen außergerichtliche Tötungen vor [3], Amnesty International wirft OLA-Kämpfern sexualisierte Gewalt vor [9]. Die OLA weist das zurück [3]. Um Moyale hält seit dem 26. November eine Waffenruhe, die Lage bleibt nach UN-Angaben aber unberechenbar [6].",
+  "stand_datum": "2026-12-21",
+  "ausblick": "Am 4. Januar 2027 beginnt in Kenia wieder der Unterricht. Bis dahin sollen Geflüchtete die Schulen räumen, in denen sie leben. Einige kehren schon zurück [7]. Ob das trägt, hängt auch davon ab, ob in Moyale Banken und Strom wie vereinbart wieder laufen [6]. Am 21. Dezember forderte die Partei OLF ein Ende der Kämpfe und international begleitete Gespräche, auch mit der OLA. Sie lehnt die im Dezember geänderte Verfassung ab, die das Recht auf einen eigenen Staat streicht [10]. Laufende Gespräche haben wir nicht gefunden. Sie wären ein Zeichen der Besserung.",
+  "umstritten": "Für Angriffe in Arsi beschuldigen sich OLA und Regierungsseite gegenseitig. In Kenia sind rund 34.000 Geflüchtete in Lagern erfasst, das UN-Nothilfebüro nennt fast 64.000 Vertriebene einschließlich Kenianern. Das Ausmaß der Kämpfe im Zentrum ist wegen gestörter Telefonnetze unklar.",
+  "blickwinkel": [
+   {
+    "wer": "Bewohnerinnen und Bewohner von Tulu Wayu",
+    "sicht": "Sie berichten anonym von schwerem Beschuss am Stadtrand. Vieh sei geraubt, Kaffee und Mais seien vernichtet worden. Geflohene aus den Dörfern drängten sich in der Stadt, und es gebe keinen Weg, der sicher hinausführt.",
+    "q": [
+     1
+    ]
+   },
+   {
+    "wer": "Oromo-Befreiungsarmee OLA",
+    "sicht": "Sie will den Kampf für die Selbstbestimmung der Oromo fortführen. Die staatliche Menschenrechtskommission lastet ihr die meisten Toten eines Angriffs in Arsi im Oktober an. Die OLA weist das zurück und beschuldigt regierungsnahe Kräfte.",
+    "q": [
+     3,
+     4
+    ]
+   },
+   {
+    "wer": "Regierung und Armee",
+    "sicht": "Für die Regierung ist die OLA eine Terrorgruppe. Ein Bezirkschef kündigte an, die Einsätze liefen weiter, bis das Gebiet gesichert sei. Ein General verlangte, dass die Regionaltruppen dabei eine größere Rolle übernehmen.",
+    "q": [
+     2,
+     3
+    ]
+   },
+   {
+    "wer": "Orthodoxe Kirche in Arsi",
+    "sicht": "Erzbischof Abune Elias fordert vom Staat wirksamen Schutz, weil abgelegene Gemeinden immer wieder angegriffen würden. Die Leitung der Diözese verlangt eine dauerhafte Lösung und warnt, dass sich die Lage sonst verschärft.",
+    "q": [
+     4
+    ]
+   }
+  ],
+  "groesse": [
+   {
+    "worte": "Rund um die Grenzstadt Moyale flohen im Herbst mehr Menschen, als in Leipzig leben.",
+    "beleg": {
+     "zahl": "Rund 689.000 Vertriebene, davon etwa 359.800 im Süden Oromias und 329.000 in der Nachbarregion Somali",
+     "bezug": "Schätzung von Islamic Relief, wiedergegeben von FEWS NET; Leipzig hat rund 600.000 Einwohner",
+     "stand": "2026-11",
+     "q": [
+      5
+     ]
+    }
+   },
+   {
+    "worte": "Schon vor diesen Kämpfen lebten in Oromia ungefähr so viele Vertriebene, wie Frankfurt Einwohner hat.",
+    "beleg": {
+     "zahl": "749.534 Binnenvertriebene",
+     "bezug": "Angabe des UN-Flüchtlingswerks; beruht laut ACCORD auf Erhebungen von Juli und August 2024. Frankfurt hat rund 760.000 Einwohner",
+     "stand": "2026-08-31",
+     "q": [
+      3
+     ]
+    }
+   },
+   {
+    "worte": "Weit mehr Kinder, als Hamburg Menschen hat, gingen bei der letzten auffindbaren Zählung nicht zur Schule.",
+    "beleg": {
+     "zahl": "Rund 3,2 Millionen Kinder",
+     "bezug": "UNICEF-Angabe, zitiert bei ACCORD; Gründe sind Konflikt, Naturkatastrophen und Vertreibung. Hamburg hat rund 1,9 Millionen Einwohner",
+     "stand": "2024-12",
+     "q": [
+      3
+     ]
+    }
+   }
+  ],
+  "warum": {
+   "text": "Amnesty International stellt fest, dass der Konflikt international keine Beachtung findet und unabhängige Dokumentation im Land nicht mehr möglich ist [9]. Dazu kommt, dass in Oromia mehrere Konflikte nebeneinander laufen. Die Regierung spricht von Terrorbekämpfung, um Moyale geht es um eine Grenze zwischen zwei Regionen, in Arsi ist die Täterschaft umstritten [3][4][8]. Das passt schlecht in eine kurze Meldung. Deutschsprachige Medien griffen im Oktober die Angriffe auf Christen in Arsi und die Flucht aus Moyale auf. Zu den Kämpfen im Westen und Zentrum fanden wir kaum etwas",
+   "gruende": [
+    "zugang",
+    "benennung",
+    "ueberlagerung"
+   ],
+   "art": "belegt"
+  },
+  "deutschland": {
+   "text": "Amnesty International nennt die Bundesregierung die größte Geberin Äthiopiens. Die Organisation verlangt, dass sie Druck macht, damit Übergriffe in Oromia aufgeklärt und bestraft werden [9]."
+  },
+  "deutsch_lesen": [
+   {
+    "medium": "Berliner Zeitung",
+    "titel": "Kämpfe in Äthiopien: Bis zu 50.000 Menschen fliehen nach Kenia",
+    "datum": "2026-10-30",
+    "url": "https://www.berliner-zeitung.de/article/aethiopien-gebietsstreit-treibt-menschen-nach-kenia-10548413"
+   },
+   {
+    "medium": "taz",
+    "titel": "Massaker an Christen in Äthiopien",
+    "datum": "2026-10-27",
+    "url": "https://taz.de/Massaker-an-Christen-in-Aethiopien/!6225347/"
+   }
+  ],
+  "echo": {
+   "bundestag": {
+    "n": 0,
+    "titel": "„Oromia“"
+   },
+   "wiki": {
+    "n": null,
+    "text": "Einen eigenen Artikel zu diesem Konflikt haben wir in der deutschen Wikipedia nicht gefunden."
+   }
+  },
+  "quellen": [
+   {
+    "n": 1,
+    "titel": "«የጤና ተቋማት ሳይቀሩ ነው የተቃጠሉት» (Amharisch: Selbst Gesundheitsposten wurden verbrannt)",
+    "hrsg": "Deutsche Welle, amharischer Dienst",
+    "datum": "2026-12-19",
+    "url": "https://www.dw.com/am/%E1%8B%A8%E1%89%B3%E1%8C%A3%E1%89%82%E1%8B%8E%E1%89%BD-%E1%8C%A5%E1%89%83%E1%89%B5-%E1%89%A0%E1%8A%A0%E1%89%A4%E1%8B%B0%E1%8A%95%E1%8C%8E%E1%88%AE/a-80266222",
+    "typ": "betroffene",
+    "kontext": "Telefonische Aussagen anonymer Bewohner; der Bezirkschef bestätigt die Kämpfe, die Gegenseite fehlt."
+   },
+   {
+    "n": 2,
+    "titel": "OLA and government forces intensify fighting across central Oromia",
+    "hrsg": "The Abay Times",
+    "datum": "2026-12-18",
+    "url": "https://abaytimes.com/conflict/ola-government-forces-intensify-fighting-central-oromia",
+    "typ": "medien",
+    "kontext": "Kleines Onlinemedium; stellt Aussagen von Bewohnern, OLA und Behörden nebeneinander."
+   },
+   {
+    "n": 3,
+    "titel": "COI report: Ethiopia – Oromia",
+    "hrsg": "ACCORD, Österreichisches Rotes Kreuz",
+    "datum": "2026-11",
+    "url": "https://www.ecoi.net/en/file/local/2147614/ACCORD_Oromia_November2026.pdf",
+    "typ": "ngo",
+    "kontext": "Auswertung öffentlicher Quellen für Asylverfahren; Zeitraum Januar 2025 bis August 2026."
+   },
+   {
+    "n": 4,
+    "titel": "Killings and Abductions of Church Faithful Reported in Jeju and Asako Woredas",
+    "hrsg": "Borkena",
+    "datum": "2026-12-17",
+    "url": "https://borkena.com/ethiopia-killings-and-abductions-of-church-faithful-reported-in-jeju-and-asako-woredas/",
+    "typ": "medien",
+    "kontext": "Exilmedium; der Bericht beruht vor allem auf Angaben der orthodoxen Diözese Arsi."
+   },
+   {
+    "n": 5,
+    "titel": "Ethiopia Key Message Update, November 2026",
+    "hrsg": "FEWS NET",
+    "datum": "2026-11",
+    "url": "https://fews.net/east-africa/ethiopia/key-message-update/november-2026",
+    "typ": "forschung",
+    "kontext": "Von den USA finanziertes Frühwarnsystem; übernimmt die Vertriebenenzahl von Islamic Relief."
+   },
+   {
+    "n": 6,
+    "titel": "Kenya: Humanitarian situation of displaced people in Moyale, Marsabit County Flash Update No. 3",
+    "hrsg": "UN-Nothilfebüro OCHA, über Humara",
+    "datum": "2026-12-17",
+    "url": "https://humara.org/report/51d468b6-c12e-455c-8f2b-1b7cbf720bab",
+    "typ": "un",
+    "kontext": "Lagebericht der UN zur kenianischen Seite; dient auch dazu, fehlendes Geld einzuwerben."
+   },
+   {
+    "n": 7,
+    "titel": "Authorities move Ethiopian refugees from schools ahead of reopening",
+    "hrsg": "Kenya News Agency",
+    "datum": "2026-12-17",
+    "url": "https://www.kenyanews.go.ke/authorities-move-ethiopian-refugees-from-schools-ahead-of-reopening/",
+    "typ": "staat",
+    "kontext": "Staatliche Nachrichtenagentur Kenias; gibt Behörden und UNHCR wieder, keine Geflüchteten."
+   },
+   {
+    "n": 8,
+    "titel": "Where in Ethiopia did a regional flag spark deadly clashes?",
+    "hrsg": "ACLED",
+    "datum": "2026-10-29",
+    "url": "https://acleddata.com/expert-comment/where-ethiopia-did-regional-flag-spark-deadly-clashes",
+    "typ": "forschung",
+    "kontext": "Kurzanalyse einer Konfliktdatenbank; beruht auf Medien und lokalen Quellen."
+   },
+   {
+    "n": 9,
+    "titel": "Äthiopien: Gewalt gegen Mädchen und Frauen in Oromia muss geahndet werden",
+    "hrsg": "Amnesty International Deutschland",
+    "datum": "2026-03-05",
+    "url": "https://www.amnesty.de/pressemitteilung/aethiopien-sexualisierte-gewalt-frauen-maedchen-oromia-amnesty-bericht",
+    "typ": "ngo",
+    "kontext": "Pressemitteilung zu einem Bericht mit Interviews von Überlebenden; richtet Forderungen an Berlin."
+   },
+   {
+    "n": 10,
+    "titel": "Oromo Liberation Front (OLF) demands withdrawal of Ethiopia's constitutional amendments",
+    "hrsg": "The Abay Times, nach Addis Standard",
+    "datum": "2026-12-22",
+    "url": "https://abaytimes.com/politics/olf-demands-ethiopia-withdraw-its-constitutional-amendments",
+    "typ": "medien",
+    "kontext": "Kleines Onlinemedium; gibt eine Erklärung der Oppositionspartei OLF vom 21. Dezember wieder."
+   }
+  ],
+  "opfer": null,
+  "narrative": [
+   {
+    "k": "taeter",
+    "konflikt": null,
+    "ziele": null,
+    "gegner": null,
+    "unterstuetzer": []
+   },
+   {
+    "k": "ola",
+    "konflikt": {
+     "text": "Die OLA sagt, die Angriffe auf Christen seien nicht von ihr gekommen.",
+     "q": [
+      3
+     ]
+    },
+    "ziele": {
+     "text": "Sie sagt, sie kämpfe für die Selbstbestimmung der Oromo.",
+     "q": [
+      3
+     ]
+    },
+    "gegner": {
+     "text": "Sie nennt die Wahl der Regierung von 2026 ein Schauspiel für das Ausland.",
+     "q": [
+      3
+     ]
+    },
+    "unterstuetzer": []
+   },
+   {
+    "k": "regierung",
+    "konflikt": {
+     "text": "Die Regierung sagt, der Einsatz gehe weiter, bis die Gegend sicher sei.",
+     "q": [
+      2,
+      3
+     ]
+    },
+    "ziele": {
+     "text": "Sie will die Kämpfer besiegen.",
+     "q": [
+      2,
+      3
+     ]
+    },
+    "gegner": {
+     "text": "Sie nennt die Kämpfer Terroristen und macht sie für Angriffe auf Dörfer verantwortlich.",
+     "q": [
+      2,
+      3
+     ]
+    },
+    "unterstuetzer": []
+   }
+  ],
+  "befunde": [
+   {
+    "zu": "Regierung und Armee",
+    "text": "Amnesty wirft diesen Kämpfern schwere Verbrechen vor, sie bestreiten das. Menschenrechtler werfen auch Kräften der Regierung Tötungen ohne Gericht vor.",
+    "q": [
+     3,
+     9
+    ]
+   },
+   {
+    "zu": "Kämpfer in Oromia",
+    "text": "Wer die Christen angriff, ist nicht geklärt. Amnesty wirft diesen Kämpfern anderswo Tötungen und Vergewaltigungen vor. Sie weisen das zurück.",
+    "q": [
+     3,
+     9
+    ]
+   }
+  ],
+  "stimmen": [
+   {
+    "wer": "Familien in den Dörfern",
+    "text": "Ein Erzbischof verlangt: Der Staat muss die Menschen vor den Angriffen schützen.",
+    "q": [
+     4
+    ]
+   }
+  ],
+  "eckdaten": {
+   "beginn": {
+    "text": "2019",
+    "hinweis": "Armee gegen Oromo-Rebellen",
+    "q": [
+     3
+    ]
+   },
+   "rechte": [
+    {
+     "text": "Regierungstruppen werden Tötungen ohne Gericht vorgeworfen, den OLA-Kämpfern Tötungen und sexuelle Gewalt. Die OLA bestreitet das.",
+     "q": [
+      3,
+      9
+     ]
+    }
+   ],
+   "zivil": {
+    "text": "rund 2.800",
+    "von": 2814,
+    "bis": null,
+    "hinweis": "",
+    "q": [
+     "U"
+    ]
+   },
+   "soldaten": {
+    "text": "rund 1.900",
+    "von": 1875,
+    "bis": null,
+    "hinweis": "",
+    "q": [
+     "U"
+    ]
+   },
+   "unklar": {
+    "text": "rund 990",
+    "von": 991,
+    "bis": null,
+    "hinweis": "",
+    "q": [
+     "U"
+    ]
+   },
+   "gezaehlt": {
+    "ab": "Januar 2019",
+    "bis": "November 2026",
+    "gebiet": "Region Oromia",
+    "gesamt": [
+     4311,
+     29270
+    ]
+   },
+   "anmerkung": "",
+   "quellen": {
+    "U": {
+     "hrsg": "UCDP, Universität Uppsala",
+     "titel": "Georeferenced Event Dataset 26.1 und Monatsdaten bis November 2026 (CC BY 4.0), eigene Auswertung",
+     "datum": "2026-11",
+     "url": "https://ucdp.uu.se/downloads/",
+     "kontext": "Forschungsprogramm in Schweden, das seit Jahrzehnten Kriegstote zählt."
+    }
+   },
+   "stand": "2026-12-23"
+  },
+  "zuletzt": [
+   {
+    "d": "2026-10-18",
+    "ort": [
+     "Moyale",
+     1155.7,
+     471.8
+    ],
+    "q": [
+     {
+      "h": "ACLED",
+      "d": "2026-10-29",
+      "k": "Kurzanalyse einer Konfliktdatenbank; beruht auf Medien und lokalen Quellen.",
+      "u": "https://acleddata.com/expert-comment/where-ethiopia-did-regional-flag-spark-deadly-clashes"
+     },
+     {
+      "h": "UN-Nothilfebüro OCHA, über Humara",
+      "d": "2026-12-17",
+      "k": "Lagebericht der UN zur kenianischen Seite; dient auch dazu, fehlendes Geld einzuwerben.",
+      "u": "https://humara.org/report/51d468b6-c12e-455c-8f2b-1b7cbf720bab"
+     }
+    ],
+    "st": 7,
+    "satz": {
+     "$": "/text/verlauf/stationen/7/satz"
+    },
+    "mehr": "Die Nachbarregion Somali hatte dort ihre Flagge gehisst und ein Büro eröffnet. Mindestens 30.000 Menschen flohen in etwa einer Woche nach Kenia. Seit dem 26. November gilt eine Waffenruhe.",
+    "offen": "Ob die Ruhe hält. Die UN nennen die Lage unberechenbar."
+   },
+   {
+    "d": "2026-12-19",
+    "ort": [
+     "Tulu Wayu",
+     1141.2,
+     425.8
+    ],
+    "q": [
+     {
+      "h": "Deutsche Welle, amharischer Dienst",
+      "d": "2026-12-19",
+      "k": "Telefonische Aussagen anonymer Bewohner; der Bezirkschef bestätigt die Kämpfe, die Gegenseite fehlt.",
+      "u": "https://www.dw.com/am/%E1%8B%A8%E1%89%B3%E1%8C%A3%E1%89%82%E1%8B%8E%E1%89%BD-%E1%8C%A5%E1%89%83%E1%89%B5-%E1%89%A0%E1%8A%A0%E1%89%A4%E1%8B%B0%E1%8A%95%E1%8C%8E%E1%88%AE/a-80266222"
+     }
+    ],
+    "satz": "Kämpfe im Westen erreichen die Kleinstadt Tulu Wayu. Bewohner berichten von verbrannten Häusern und Gesundheitsposten.",
+    "mehr": "Sie machen eine Fano-Gruppe verantwortlich, also Kämpfer aus der Volksgruppe der Amharen.",
+    "offen": "Was die Kämpfer dazu sagen. Die Deutsche Welle konnte ihre Sicht nicht einholen."
+   }
+  ],
+  "alt": "Oromia, Arsi und Moyale",
+  "vl": "Äthiopien",
+  "vo": "Oromia, Arsi und Moyale"
+ },
+ "karte": {
+  "id": "aethiopien-oromia",
+  "name": {
+   "$": "/text/name"
+  },
+  "land": {
+   "$": "/text/land"
+  },
+  "region": {
+   "$": "/text/region"
+  },
+  "art": {
+   "$": "/text/art"
+  },
+  "art2": {
+   "$": "/text/art2"
+  },
+  "kurz": {
+   "$": "/text/kurz"
+  },
+  "stand_datum": {
+   "$": "/text/stand_datum"
+  },
+  "beginn_jahr": {
+   "$": "/text/beginn_jahr"
+  },
+  "x": 1158.2,
+  "y": 441.4,
+  "bekannt": false,
+  "krise": "krieg",
+  "karte": {
+   "wer": "Äthiopiens Armee VS Oromo-Rebellen (OLA)",
+   "seit": {
+    "$": "/text/eckdaten/beginn/text"
+   },
+   "warum": "Die Oromo sind die größte Volksgruppe, viele fühlen sich benachteiligt. Ein Abkommen von 2018 zerbrach am Streit um die Entwaffnung. Seit 2019 kämpft die OLA weiter für Selbstbestimmung.",
+   "tote": "Belegt: rund 2.800 Zivilisten, rund 1.900 Kämpfer. Bei rund 990 weiteren ist es unklar.",
+   "folgen": "Bewohner berichten von verbrannten Häusern. Rund 750.000 Vertriebene."
+  },
+  "folgen": [
+   "flucht"
+  ],
+  "neu": "2026-12-22",
+  "sb": 2,
+  "nz": {
+   "d": "2026-12-19",
+   "k": "Kämpfe erreichen Kleinstadt",
+   "o": "Äthiopien, Oromia"
+  },
+  "alt": {
+   "$": "/text/alt"
+  },
+  "vl": {
+   "$": "/text/vl"
+  },
+  "vo": {
+   "$": "/text/vo"
+  }
+ },
+ "teilen": {
+  "id": "aethiopien-oromia",
+  "name": {
+   "$": "/text/name"
+  },
+  "land": {
+   "$": "/text/land"
+  },
+  "stand": {
+   "$": "/text/stand_datum"
+  },
+  "x": 1158.2,
+  "y": 441.4,
+  "seit": {
+   "$": "/text/eckdaten/beginn/text"
+  },
+  "wer": {
+   "$": "/karte/karte/wer"
+  },
+  "warum": {
+   "$": "/karte/karte/warum"
+  },
+  "worum": {
+   "$": "/text/verlauf/worum"
+  },
+  "q": [
+   "ACCORD",
+   "The Abay Times",
+   "ACLED"
+  ],
+  "st": [
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/0/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/0/satz"
+    },
+    "q": [
+     "ACCORD"
+    ],
+    "f": null,
+    "p": [
+     [
+      1131.2,
+      432.6
+     ],
+     [
+      1136.1,
+      428.4
+     ],
+     [
+      1136.1,
+      429.1
+     ],
+     [
+      1140.3,
+      430.5
+     ],
+     [
+      1141,
+      430.5
+     ],
+     [
+      1148,
+      431.2
+     ],
+     [
+      1150.1,
+      430.5
+     ],
+     [
+      1150.1,
+      453.6
+     ],
+     [
+      1150.1,
+      462
+     ],
+     [
+      1151.5,
+      457.8
+     ],
+     [
+      1152.9,
+      430.5
+     ],
+     [
+      1152.9,
+      444.5
+     ],
+     [
+      1154.3,
+      436.1
+     ],
+     [
+      1155,
+      438.2
+     ],
+     [
+      1155.7,
+      471.8
+     ],
+     [
+      1158.5,
+      458.5
+     ],
+     [
+      1164.8,
+      430.5
+     ],
+     [
+      1169,
+      428.4
+     ],
+     [
+      1171.8,
+      428.4
+     ],
+     [
+      1171.8,
+      438.9
+     ],
+     [
+      1173.2,
+      429.1
+     ],
+     [
+      1173.2,
+      429.8
+     ],
+     [
+      1174.6,
+      427
+     ]
+    ]
+   },
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/1/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/1/satz"
+    },
+    "q": [
+     "ACCORD"
+    ],
+    "f": null,
+    "p": [
+     [
+      1129.1,
+      431.9
+     ],
+     [
+      1130.5,
+      434
+     ],
+     [
+      1131.2,
+      432.6
+     ],
+     [
+      1131.2,
+      434.7
+     ],
+     [
+      1131.9,
+      429.8
+     ],
+     [
+      1134,
+      429.8
+     ],
+     [
+      1136.1,
+      429.1
+     ],
+     [
+      1136.1,
+      429.8
+     ],
+     [
+      1140.3,
+      422.8
+     ],
+     [
+      1151.5,
+      458.5
+     ],
+     [
+      1152.2,
+      431.9
+     ],
+     [
+      1152.9,
+      470.4
+     ],
+     [
+      1155,
+      438.2
+     ],
+     [
+      1155.7,
+      445.9
+     ],
+     [
+      1156.4,
+      434.7
+     ],
+     [
+      1157.1,
+      456.4
+     ],
+     [
+      1157.1,
+      457.1
+     ],
+     [
+      1157.1,
+      458.5
+     ],
+     [
+      1160.6,
+      445.2
+     ],
+     [
+      1162,
+      431.2
+     ],
+     [
+      1171.1,
+      428.4
+     ]
+    ]
+   },
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/2/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/2/satz"
+    },
+    "q": [
+     "ACCORD"
+    ],
+    "f": {
+     "d": "aethiopien-oromia/2/0",
+     "cap": "Somalia, 30. Juli 2021: äthiopische Soldaten der Afrikanischen Union bei einer Übung.",
+     "von": "AMISOM Public Information",
+     "liz": "gemeinfrei",
+     "a": 0
+    },
+    "p": [
+     [
+      1129.8,
+      429.1
+     ],
+     [
+      1131.2,
+      433.3
+     ],
+     [
+      1131.2,
+      434.7
+     ],
+     [
+      1132.6,
+      427.7
+     ],
+     [
+      1132.6,
+      429.8
+     ],
+     [
+      1133.3,
+      424.9
+     ],
+     [
+      1134,
+      425.6
+     ],
+     [
+      1136.1,
+      429.8
+     ],
+     [
+      1136.1,
+      431.2
+     ],
+     [
+      1136.8,
+      436.1
+     ],
+     [
+      1137.5,
+      429.8
+     ],
+     [
+      1139.6,
+      424.9
+     ],
+     [
+      1139.6,
+      433.3
+     ],
+     [
+      1139.6,
+      436.1
+     ],
+     [
+      1140.3,
+      430.5
+     ],
+     [
+      1141,
+      430.5
+     ],
+     [
+      1141,
+      433.3
+     ],
+     [
+      1142.4,
+      423.5
+     ],
+     [
+      1142.4,
+      433.3
+     ],
+     [
+      1143.1,
+      421.4
+     ],
+     [
+      1143.1,
+      424.9
+     ],
+     [
+      1143.1,
+      441
+     ],
+     [
+      1143.8,
+      424.9
+     ],
+     [
+      1143.8,
+      427
+     ],
+     [
+      1143.8,
+      436.1
+     ],
+     [
+      1143.8,
+      438.2
+     ],
+     [
+      1144.5,
+      424.2
+     ],
+     [
+      1145.2,
+      425.6
+     ],
+     [
+      1145.2,
+      429.1
+     ],
+     [
+      1145.9,
+      434.7
+     ],
+     [
+      1146.6,
+      429.8
+     ],
+     [
+      1147.3,
+      427
+     ],
+     [
+      1148,
+      426.3
+     ],
+     [
+      1148,
+      429.8
+     ],
+     [
+      1148,
+      430.5
+     ],
+     [
+      1148.7,
+      426.3
+     ],
+     [
+      1148.7,
+      430.5
+     ],
+     [
+      1148.7,
+      431.2
+     ],
+     [
+      1150.1,
+      424.2
+     ],
+     [
+      1150.1,
+      427.7
+     ],
+     [
+      1150.1,
+      428.4
+     ],
+     [
+      1150.1,
+      452.9
+     ],
+     [
+      1150.1,
+      453.6
+     ],
+     [
+      1150.1,
+      461.3
+     ],
+     [
+      1150.1,
+      462
+     ],
+     [
+      1150.8,
+      425.6
+     ],
+     [
+      1150.8,
+      426.3
+     ],
+     [
+      1151.5,
+      423.5
+     ],
+     [
+      1151.5,
+      424.2
+     ],
+     [
+      1151.5,
+      424.9
+     ],
+     [
+      1151.5,
+      425.6
+     ],
+     [
+      1151.5,
+      426.3
+     ],
+     [
+      1151.5,
+      427.7
+     ],
+     [
+      1151.5,
+      456.4
+     ],
+     [
+      1151.5,
+      458.5
+     ],
+     [
+      1152.2,
+      422.1
+     ],
+     [
+      1152.2,
+      422.8
+     ],
+     [
+      1152.2,
+      424.9
+     ],
+     [
+      1152.2,
+      425.6
+     ],
+     [
+      1152.2,
+      431.9
+     ],
+     [
+      1153.6,
+      426.3
+     ],
+     [
+      1154.3,
+      434.7
+     ],
+     [
+      1154.3,
+      457.8
+     ],
+     [
+      1155,
+      438.2
+     ],
+     [
+      1155,
+      441.7
+     ],
+     [
+      1155,
+      445.9
+     ],
+     [
+      1155,
+      453.6
+     ],
+     [
+      1155,
+      458.5
+     ],
+     [
+      1155.7,
+      457.8
+     ],
+     [
+      1157.1,
+      454.3
+     ],
+     [
+      1157.1,
+      455
+     ],
+     [
+      1157.1,
+      456.4
+     ],
+     [
+      1157.1,
+      457.1
+     ],
+     [
+      1157.1,
+      462
+     ],
+     [
+      1157.8,
+      433.3
+     ],
+     [
+      1157.8,
+      440.3
+     ],
+     [
+      1157.8,
+      459.2
+     ],
+     [
+      1158.5,
+      458.5
+     ],
+     [
+      1158.5,
+      461.3
+     ],
+     [
+      1159.2,
+      431.9
+     ],
+     [
+      1159.9,
+      431.9
+     ],
+     [
+      1160.6,
+      445.9
+     ],
+     [
+      1163.4,
+      430.5
+     ],
+     [
+      1164.1,
+      429.8
+     ],
+     [
+      1164.1,
+      433.3
+     ],
+     [
+      1164.8,
+      430.5
+     ],
+     [
+      1174.6,
+      427
+     ]
+    ]
+   },
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/3/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/3/satz"
+    },
+    "q": [
+     "ACCORD"
+    ],
+    "f": null,
+    "p": [
+     [
+      1129.1,
+      431.9
+     ],
+     [
+      1129.8,
+      428.4
+     ],
+     [
+      1129.8,
+      430.5
+     ],
+     [
+      1130.5,
+      433.3
+     ],
+     [
+      1130.5,
+      434
+     ],
+     [
+      1130.5,
+      434.7
+     ],
+     [
+      1131.2,
+      427.7
+     ],
+     [
+      1131.2,
+      432.6
+     ],
+     [
+      1131.2,
+      433.3
+     ],
+     [
+      1131.2,
+      434.7
+     ],
+     [
+      1131.9,
+      424.9
+     ],
+     [
+      1131.9,
+      429.8
+     ],
+     [
+      1131.9,
+      432.6
+     ],
+     [
+      1132.6,
+      425.6
+     ],
+     [
+      1132.6,
+      427
+     ],
+     [
+      1132.6,
+      427.7
+     ],
+     [
+      1132.6,
+      429.1
+     ],
+     [
+      1132.6,
+      429.8
+     ],
+     [
+      1132.6,
+      434
+     ],
+     [
+      1133.3,
+      424.9
+     ],
+     [
+      1133.3,
+      427.7
+     ],
+     [
+      1133.3,
+      430.5
+     ],
+     [
+      1133.3,
+      431.9
+     ],
+     [
+      1133.3,
+      432.6
+     ],
+     [
+      1134,
+      424.9
+     ],
+     [
+      1134,
+      427.7
+     ],
+     [
+      1134,
+      429.8
+     ],
+     [
+      1134.7,
+      429.1
+     ],
+     [
+      1134.7,
+      430.5
+     ],
+     [
+      1134.7,
+      434
+     ],
+     [
+      1135.4,
+      427
+     ],
+     [
+      1135.4,
+      431.9
+     ],
+     [
+      1136.1,
+      427.7
+     ],
+     [
+      1136.1,
+      429.1
+     ],
+     [
+      1136.8,
+      432.6
+     ],
+     [
+      1137.5,
+      429.8
+     ],
+     [
+      1137.5,
+      431.2
+     ],
+     [
+      1138.2,
+      433.3
+     ],
+     [
+      1138.9,
+      431.2
+     ],
+     [
+      1139.6,
+      424.9
+     ],
+     [
+      1139.6,
+      433.3
+     ],
+     [
+      1140.3,
+      430.5
+     ],
+     [
+      1140.3,
+      431.9
+     ],
+     [
+      1141,
+      424.2
+     ],
+     [
+      1141,
+      424.9
+     ],
+     [
+      1141,
+      428.4
+     ],
+     [
+      1141,
+      430.5
+     ],
+     [
+      1141,
+      431.9
+     ],
+     [
+      1141,
+      433.3
+     ],
+     [
+      1141.7,
+      424.2
+     ],
+     [
+      1141.7,
+      427
+     ],
+     [
+      1141.7,
+      431.2
+     ],
+     [
+      1142.4,
+      421.4
+     ],
+     [
+      1142.4,
+      423.5
+     ],
+     [
+      1142.4,
+      424.2
+     ],
+     [
+      1142.4,
+      427
+     ],
+     [
+      1142.4,
+      429.8
+     ],
+     [
+      1143.1,
+      422.8
+     ],
+     [
+      1143.1,
+      426.3
+     ],
+     [
+      1143.1,
+      430.5
+     ],
+     [
+      1143.1,
+      441
+     ],
+     [
+      1143.8,
+      422.8
+     ],
+     [
+      1143.8,
+      423.5
+     ],
+     [
+      1143.8,
+      424.2
+     ],
+     [
+      1143.8,
+      424.9
+     ],
+     [
+      1143.8,
+      425.6
+     ],
+     [
+      1143.8,
+      427
+     ],
+     [
+      1145.2,
+      428.4
+     ],
+     [
+      1145.2,
+      432.6
+     ],
+     [
+      1145.9,
+      425.6
+     ],
+     [
+      1145.9,
+      426.3
+     ],
+     [
+      1145.9,
+      427
+     ],
+     [
+      1145.9,
+      433.3
+     ],
+     [
+      1146.6,
+      424.9
+     ],
+     [
+      1146.6,
+      427
+     ],
+     [
+      1146.6,
+      428.4
+     ],
+     [
+      1146.6,
+      429.8
+     ],
+     [
+      1146.6,
+      431.2
+     ],
+     [
+      1147.3,
+      429.1
+     ],
+     [
+      1147.3,
+      432.6
+     ],
+     [
+      1148,
+      426.3
+     ],
+     [
+      1148,
+      428.4
+     ],
+     [
+      1148,
+      429.1
+     ],
+     [
+      1148,
+      429.8
+     ],
+     [
+      1148,
+      431.2
+     ],
+     [
+      1148.7,
+      425.6
+     ],
+     [
+      1148.7,
+      429.1
+     ],
+     [
+      1148.7,
+      429.8
+     ],
+     [
+      1148.7,
+      431.2
+     ],
+     [
+      1148.7,
+      433.3
+     ],
+     [
+      1149.4,
+      428.4
+     ],
+     [
+      1149.4,
+      429.1
+     ],
+     [
+      1149.4,
+      429.8
+     ],
+     [
+      1149.4,
+      430.5
+     ],
+     [
+      1149.4,
+      451.5
+     ],
+     [
+      1150.1,
+      424.2
+     ],
+     [
+      1150.1,
+      427
+     ],
+     [
+      1150.1,
+      428.4
+     ],
+     [
+      1150.1,
+      433.3
+     ],
+     [
+      1150.1,
+      453.6
+     ],
+     [
+      1150.8,
+      425.6
+     ],
+     [
+      1150.8,
+      427
+     ],
+     [
+      1150.8,
+      434
+     ],
+     [
+      1150.8,
+      435.4
+     ],
+     [
+      1150.8,
+      456.4
+     ],
+     [
+      1151.5,
+      422.8
+     ],
+     [
+      1151.5,
+      427.7
+     ],
+     [
+      1151.5,
+      432.6
+     ],
+     [
+      1151.5,
+      434
+     ],
+     [
+      1151.5,
+      443.1
+     ],
+     [
+      1151.5,
+      456.4
+     ],
+     [
+      1151.5,
+      457.8
+     ],
+     [
+      1151.5,
+      458.5
+     ],
+     [
+      1152.2,
+      422.1
+     ],
+     [
+      1152.2,
+      424.9
+     ],
+     [
+      1152.2,
+      432.6
+     ],
+     [
+      1152.2,
+      434
+     ],
+     [
+      1152.9,
+      429.1
+     ],
+     [
+      1152.9,
+      429.8
+     ],
+     [
+      1152.9,
+      439.6
+     ]
+    ]
+   },
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/4/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/4/satz"
+    },
+    "q": [
+     "The Abay Times"
+    ],
+    "f": null,
+    "p": [
+     [
+      1129.1,
+      431.9
+     ],
+     [
+      1129.8,
+      428.4
+     ],
+     [
+      1129.8,
+      429.1
+     ],
+     [
+      1129.8,
+      429.8
+     ],
+     [
+      1129.8,
+      430.5
+     ],
+     [
+      1130.5,
+      427.7
+     ],
+     [
+      1130.5,
+      431.2
+     ],
+     [
+      1130.5,
+      434.7
+     ],
+     [
+      1131.2,
+      427.7
+     ],
+     [
+      1131.2,
+      429.1
+     ],
+     [
+      1131.2,
+      430.5
+     ],
+     [
+      1131.2,
+      432.6
+     ],
+     [
+      1131.2,
+      433.3
+     ],
+     [
+      1131.9,
+      424.9
+     ],
+     [
+      1131.9,
+      425.6
+     ],
+     [
+      1131.9,
+      429.8
+     ],
+     [
+      1131.9,
+      431.9
+     ],
+     [
+      1131.9,
+      432.6
+     ],
+     [
+      1131.9,
+      434
+     ],
+     [
+      1131.9,
+      434.7
+     ],
+     [
+      1132.6,
+      425.6
+     ],
+     [
+      1132.6,
+      427.7
+     ],
+     [
+      1132.6,
+      429.8
+     ],
+     [
+      1132.6,
+      434
+     ],
+     [
+      1133.3,
+      424.9
+     ],
+     [
+      1133.3,
+      427.7
+     ],
+     [
+      1133.3,
+      428.4
+     ],
+     [
+      1133.3,
+      430.5
+     ],
+     [
+      1133.3,
+      432.6
+     ],
+     [
+      1133.3,
+      433.3
+     ],
+     [
+      1134,
+      425.6
+     ],
+     [
+      1134,
+      426.3
+     ],
+     [
+      1134.7,
+      425.6
+     ],
+     [
+      1134.7,
+      426.3
+     ],
+     [
+      1134.7,
+      427
+     ],
+     [
+      1134.7,
+      429.1
+     ],
+     [
+      1134.7,
+      430.5
+     ],
+     [
+      1134.7,
+      431.2
+     ],
+     [
+      1134.7,
+      434
+     ],
+     [
+      1135.4,
+      426.3
+     ],
+     [
+      1135.4,
+      427
+     ],
+     [
+      1135.4,
+      428.4
+     ],
+     [
+      1135.4,
+      429.1
+     ],
+     [
+      1135.4,
+      429.8
+     ],
+     [
+      1135.4,
+      431.2
+     ],
+     [
+      1135.4,
+      431.9
+     ],
+     [
+      1136.1,
+      427.7
+     ],
+     [
+      1136.1,
+      428.4
+     ],
+     [
+      1136.1,
+      429.1
+     ],
+     [
+      1136.1,
+      429.8
+     ],
+     [
+      1136.1,
+      430.5
+     ],
+     [
+      1136.1,
+      432.6
+     ],
+     [
+      1136.8,
+      430.5
+     ],
+     [
+      1137.5,
+      429.8
+     ],
+     [
+      1137.5,
+      430.5
+     ],
+     [
+      1137.5,
+      431.2
+     ],
+     [
+      1137.5,
+      433.3
+     ],
+     [
+      1138.2,
+      432.6
+     ],
+     [
+      1138.9,
+      431.2
+     ],
+     [
+      1139.6,
+      424.9
+     ],
+     [
+      1139.6,
+      428.4
+     ],
+     [
+      1139.6,
+      429.1
+     ],
+     [
+      1139.6,
+      430.5
+     ],
+     [
+      1139.6,
+      433.3
+     ],
+     [
+      1140.3,
+      422.8
+     ],
+     [
+      1140.3,
+      424.9
+     ],
+     [
+      1140.3,
+      425.6
+     ],
+     [
+      1140.3,
+      428.4
+     ],
+     [
+      1140.3,
+      429.1
+     ],
+     [
+      1140.3,
+      429.8
+     ],
+     [
+      1140.3,
+      430.5
+     ],
+     [
+      1140.3,
+      433.3
+     ],
+     [
+      1141,
+      424.9
+     ],
+     [
+      1141,
+      428.4
+     ],
+     [
+      1141,
+      430.5
+     ],
+     [
+      1141,
+      431.9
+     ],
+     [
+      1141,
+      433.3
+     ],
+     [
+      1141,
+      442.4
+     ],
+     [
+      1141.7,
+      422.8
+     ],
+     [
+      1141.7,
+      423.5
+     ],
+     [
+      1141.7,
+      427
+     ],
+     [
+      1141.7,
+      428.4
+     ],
+     [
+      1141.7,
+      429.8
+     ],
+     [
+      1142.4,
+      422.8
+     ],
+     [
+      1142.4,
+      423.5
+     ],
+     [
+      1142.4,
+      424.9
+     ],
+     [
+      1142.4,
+      425.6
+     ],
+     [
+      1142.4,
+      427
+     ],
+     [
+      1142.4,
+      429.8
+     ],
+     [
+      1142.4,
+      430.5
+     ],
+     [
+      1143.1,
+      422.8
+     ],
+     [
+      1143.1,
+      423.5
+     ],
+     [
+      1143.1,
+      424.2
+     ],
+     [
+      1143.1,
+      425.6
+     ],
+     [
+      1143.1,
+      426.3
+     ],
+     [
+      1143.1,
+      429.8
+     ],
+     [
+      1143.1,
+      430.5
+     ],
+     [
+      1143.1,
+      431.9
+     ],
+     [
+      1143.1,
+      432.6
+     ],
+     [
+      1143.1,
+      441
+     ],
+     [
+      1143.8,
+      422.8
+     ],
+     [
+      1143.8,
+      424.9
+     ],
+     [
+      1143.8,
+      426.3
+     ],
+     [
+      1143.8,
+      427.7
+     ],
+     [
+      1143.8,
+      431.9
+     ],
+     [
+      1144.5,
+      424.2
+     ],
+     [
+      1144.5,
+      425.6
+     ],
+     [
+      1144.5,
+      428.4
+     ],
+     [
+      1144.5,
+      429.1
+     ],
+     [
+      1144.5,
+      430.5
+     ],
+     [
+      1144.5,
+      431.9
+     ],
+     [
+      1145.2,
+      428.4
+     ],
+     [
+      1145.2,
+      431.2
+     ],
+     [
+      1145.9,
+      425.6
+     ],
+     [
+      1145.9,
+      429.1
+     ],
+     [
+      1145.9,
+      431.9
+     ],
+     [
+      1145.9,
+      434.7
+     ],
+     [
+      1145.9,
+      435.4
+     ],
+     [
+      1146.6,
+      424.9
+     ],
+     [
+      1146.6,
+      425.6
+     ]
+    ]
+   },
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/5/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/5/satz"
+    },
+    "q": [
+     "ACCORD"
+    ],
+    "f": null,
+    "p": [
+     [
+      1129.8,
+      428.4
+     ],
+     [
+      1131.2,
+      427.7
+     ],
+     [
+      1131.2,
+      432.6
+     ],
+     [
+      1131.9,
+      428.4
+     ],
+     [
+      1131.9,
+      429.8
+     ],
+     [
+      1132.6,
+      428.4
+     ],
+     [
+      1133.3,
+      424.9
+     ],
+     [
+      1133.3,
+      427.7
+     ],
+     [
+      1133.3,
+      432.6
+     ],
+     [
+      1134,
+      429.8
+     ],
+     [
+      1134,
+      431.9
+     ],
+     [
+      1134,
+      434.7
+     ],
+     [
+      1134.7,
+      426.3
+     ],
+     [
+      1134.7,
+      430.5
+     ],
+     [
+      1135.4,
+      429.1
+     ],
+     [
+      1135.4,
+      429.8
+     ],
+     [
+      1135.4,
+      431.9
+     ],
+     [
+      1135.4,
+      432.6
+     ],
+     [
+      1135.4,
+      434.7
+     ],
+     [
+      1135.4,
+      435.4
+     ],
+     [
+      1136.1,
+      432.6
+     ],
+     [
+      1136.1,
+      435.4
+     ],
+     [
+      1136.8,
+      429.8
+     ],
+     [
+      1136.8,
+      430.5
+     ],
+     [
+      1137.5,
+      429.8
+     ],
+     [
+      1139.6,
+      430.5
+     ],
+     [
+      1141,
+      424.9
+     ],
+     [
+      1141,
+      428.4
+     ],
+     [
+      1141,
+      430.5
+     ],
+     [
+      1141,
+      433.3
+     ],
+     [
+      1141.7,
+      426.3
+     ],
+     [
+      1141.7,
+      427
+     ],
+     [
+      1141.7,
+      429.1
+     ],
+     [
+      1141.7,
+      429.8
+     ],
+     [
+      1142.4,
+      422.1
+     ],
+     [
+      1142.4,
+      423.5
+     ],
+     [
+      1142.4,
+      424.2
+     ],
+     [
+      1142.4,
+      425.6
+     ],
+     [
+      1142.4,
+      427
+     ],
+     [
+      1142.4,
+      428.4
+     ],
+     [
+      1142.4,
+      429.8
+     ],
+     [
+      1142.4,
+      433.3
+     ],
+     [
+      1143.1,
+      421.4
+     ],
+     [
+      1143.1,
+      422.8
+     ],
+     [
+      1143.1,
+      426.3
+     ],
+     [
+      1143.1,
+      431.9
+     ],
+     [
+      1143.8,
+      422.8
+     ],
+     [
+      1143.8,
+      424.2
+     ],
+     [
+      1143.8,
+      426.3
+     ],
+     [
+      1143.8,
+      428.4
+     ],
+     [
+      1145.9,
+      425.6
+     ],
+     [
+      1146.6,
+      425.6
+     ],
+     [
+      1146.6,
+      426.3
+     ],
+     [
+      1146.6,
+      433.3
+     ],
+     [
+      1147.3,
+      432.6
+     ],
+     [
+      1148,
+      431.2
+     ],
+     [
+      1148.7,
+      426.3
+     ],
+     [
+      1149.4,
+      428.4
+     ],
+     [
+      1149.4,
+      429.1
+     ],
+     [
+      1149.4,
+      450.8
+     ],
+     [
+      1150.1,
+      424.2
+     ],
+     [
+      1150.1,
+      428.4
+     ],
+     [
+      1150.8,
+      434.7
+     ],
+     [
+      1151.5,
+      424.9
+     ],
+     [
+      1151.5,
+      430.5
+     ],
+     [
+      1151.5,
+      456.4
+     ],
+     [
+      1152.2,
+      422.1
+     ],
+     [
+      1152.2,
+      424.9
+     ],
+     [
+      1152.9,
+      426.3
+     ],
+     [
+      1152.9,
+      430.5
+     ],
+     [
+      1152.9,
+      455
+     ],
+     [
+      1152.9,
+      457.8
+     ],
+     [
+      1153.6,
+      425.6
+     ],
+     [
+      1153.6,
+      426.3
+     ],
+     [
+      1153.6,
+      427.7
+     ],
+     [
+      1153.6,
+      435.4
+     ],
+     [
+      1153.6,
+      436.8
+     ],
+     [
+      1154.3,
+      437.5
+     ],
+     [
+      1154.3,
+      443.1
+     ],
+     [
+      1154.3,
+      457.1
+     ],
+     [
+      1155,
+      438.2
+     ],
+     [
+      1155,
+      438.9
+     ],
+     [
+      1155,
+      441.7
+     ],
+     [
+      1155,
+      445.9
+     ],
+     [
+      1155.7,
+      441
+     ],
+     [
+      1155.7,
+      443.8
+     ],
+     [
+      1156.4,
+      433.3
+     ],
+     [
+      1156.4,
+      440.3
+     ],
+     [
+      1156.4,
+      443.1
+     ],
+     [
+      1157.1,
+      457.1
+     ],
+     [
+      1157.8,
+      433.3
+     ],
+     [
+      1157.8,
+      444.5
+     ],
+     [
+      1158.5,
+      439.6
+     ],
+     [
+      1158.5,
+      441.7
+     ],
+     [
+      1158.5,
+      458.5
+     ],
+     [
+      1159.2,
+      430.5
+     ],
+     [
+      1159.2,
+      433.3
+     ],
+     [
+      1159.2,
+      440.3
+     ],
+     [
+      1159.9,
+      431.9
+     ],
+     [
+      1159.9,
+      433.3
+     ],
+     [
+      1159.9,
+      436.1
+     ],
+     [
+      1160.6,
+      434
+     ],
+     [
+      1160.6,
+      435.4
+     ],
+     [
+      1160.6,
+      438.2
+     ],
+     [
+      1161.3,
+      431.9
+     ],
+     [
+      1161.3,
+      433.3
+     ],
+     [
+      1162,
+      434
+     ],
+     [
+      1162.7,
+      431.9
+     ],
+     [
+      1163.4,
+      432.6
+     ],
+     [
+      1163.4,
+      435.4
+     ],
+     [
+      1164.1,
+      436.1
+     ],
+     [
+      1164.8,
+      434
+     ],
+     [
+      1166.2,
+      429.1
+     ]
+    ]
+   },
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/6/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/6/satz"
+    },
+    "q": [
+     "Deutsche Welle",
+     "The Abay Times",
+     "Borkena"
+    ],
+    "f": null,
+    "p": [
+     [
+      1129.8,
+      428.4
+     ],
+     [
+      1131.2,
+      427.7
+     ],
+     [
+      1131.2,
+      432.6
+     ],
+     [
+      1131.9,
+      428.4
+     ],
+     [
+      1131.9,
+      429.8
+     ],
+     [
+      1132.6,
+      428.4
+     ],
+     [
+      1133.3,
+      424.9
+     ],
+     [
+      1133.3,
+      427.7
+     ],
+     [
+      1133.3,
+      432.6
+     ],
+     [
+      1134,
+      429.8
+     ],
+     [
+      1134,
+      431.9
+     ],
+     [
+      1134,
+      434.7
+     ],
+     [
+      1134.7,
+      426.3
+     ],
+     [
+      1134.7,
+      430.5
+     ],
+     [
+      1135.4,
+      429.1
+     ],
+     [
+      1135.4,
+      429.8
+     ],
+     [
+      1135.4,
+      431.9
+     ],
+     [
+      1135.4,
+      432.6
+     ],
+     [
+      1135.4,
+      434.7
+     ],
+     [
+      1135.4,
+      435.4
+     ],
+     [
+      1136.1,
+      432.6
+     ],
+     [
+      1136.1,
+      435.4
+     ],
+     [
+      1136.8,
+      429.8
+     ],
+     [
+      1136.8,
+      430.5
+     ],
+     [
+      1137.5,
+      429.8
+     ],
+     [
+      1139.6,
+      430.5
+     ],
+     [
+      1141,
+      424.9
+     ],
+     [
+      1141,
+      428.4
+     ],
+     [
+      1141,
+      430.5
+     ],
+     [
+      1141,
+      433.3
+     ],
+     [
+      1141.7,
+      426.3
+     ],
+     [
+      1141.7,
+      427
+     ],
+     [
+      1141.7,
+      429.1
+     ],
+     [
+      1141.7,
+      429.8
+     ],
+     [
+      1142.4,
+      422.1
+     ],
+     [
+      1142.4,
+      423.5
+     ],
+     [
+      1142.4,
+      424.2
+     ],
+     [
+      1142.4,
+      425.6
+     ],
+     [
+      1142.4,
+      427
+     ],
+     [
+      1142.4,
+      428.4
+     ],
+     [
+      1142.4,
+      429.8
+     ],
+     [
+      1142.4,
+      433.3
+     ],
+     [
+      1143.1,
+      421.4
+     ],
+     [
+      1143.1,
+      422.8
+     ],
+     [
+      1143.1,
+      426.3
+     ],
+     [
+      1143.1,
+      431.9
+     ],
+     [
+      1143.8,
+      422.8
+     ],
+     [
+      1143.8,
+      424.2
+     ],
+     [
+      1143.8,
+      426.3
+     ],
+     [
+      1143.8,
+      428.4
+     ],
+     [
+      1145.9,
+      425.6
+     ],
+     [
+      1146.6,
+      425.6
+     ],
+     [
+      1146.6,
+      426.3
+     ],
+     [
+      1146.6,
+      433.3
+     ],
+     [
+      1147.3,
+      432.6
+     ],
+     [
+      1148,
+      431.2
+     ],
+     [
+      1148.7,
+      426.3
+     ],
+     [
+      1149.4,
+      428.4
+     ],
+     [
+      1149.4,
+      429.1
+     ],
+     [
+      1149.4,
+      450.8
+     ],
+     [
+      1150.1,
+      424.2
+     ],
+     [
+      1150.1,
+      428.4
+     ],
+     [
+      1150.8,
+      434.7
+     ],
+     [
+      1151.5,
+      424.9
+     ],
+     [
+      1151.5,
+      430.5
+     ],
+     [
+      1151.5,
+      456.4
+     ],
+     [
+      1152.2,
+      422.1
+     ],
+     [
+      1152.2,
+      424.9
+     ],
+     [
+      1152.9,
+      426.3
+     ],
+     [
+      1152.9,
+      430.5
+     ],
+     [
+      1152.9,
+      455
+     ],
+     [
+      1152.9,
+      457.8
+     ],
+     [
+      1153.6,
+      425.6
+     ],
+     [
+      1153.6,
+      426.3
+     ],
+     [
+      1153.6,
+      427.7
+     ],
+     [
+      1153.6,
+      435.4
+     ],
+     [
+      1153.6,
+      436.8
+     ],
+     [
+      1154.3,
+      437.5
+     ],
+     [
+      1154.3,
+      443.1
+     ],
+     [
+      1154.3,
+      457.1
+     ],
+     [
+      1155,
+      438.2
+     ],
+     [
+      1155,
+      438.9
+     ],
+     [
+      1155,
+      441.7
+     ],
+     [
+      1155,
+      445.9
+     ],
+     [
+      1155.7,
+      441
+     ],
+     [
+      1155.7,
+      443.8
+     ],
+     [
+      1156.4,
+      433.3
+     ],
+     [
+      1156.4,
+      440.3
+     ],
+     [
+      1156.4,
+      443.1
+     ],
+     [
+      1157.1,
+      457.1
+     ],
+     [
+      1157.8,
+      433.3
+     ],
+     [
+      1157.8,
+      444.5
+     ],
+     [
+      1158.5,
+      439.6
+     ],
+     [
+      1158.5,
+      441.7
+     ],
+     [
+      1158.5,
+      458.5
+     ],
+     [
+      1159.2,
+      430.5
+     ],
+     [
+      1159.2,
+      433.3
+     ],
+     [
+      1159.2,
+      440.3
+     ],
+     [
+      1159.9,
+      431.9
+     ],
+     [
+      1159.9,
+      433.3
+     ],
+     [
+      1159.9,
+      436.1
+     ],
+     [
+      1160.6,
+      434
+     ],
+     [
+      1160.6,
+      435.4
+     ],
+     [
+      1160.6,
+      438.2
+     ],
+     [
+      1161.3,
+      431.9
+     ],
+     [
+      1161.3,
+      433.3
+     ],
+     [
+      1162,
+      434
+     ],
+     [
+      1162.7,
+      431.9
+     ],
+     [
+      1163.4,
+      432.6
+     ],
+     [
+      1163.4,
+      435.4
+     ],
+     [
+      1164.1,
+      436.1
+     ],
+     [
+      1164.8,
+      434
+     ],
+     [
+      1166.2,
+      429.1
+     ]
+    ]
+   },
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/7/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/7/satz"
+    },
+    "q": [
+     "ACLED"
+    ],
+    "f": null,
+    "p": [
+     [
+      1129.8,
+      428.4
+     ],
+     [
+      1131.2,
+      427.7
+     ],
+     [
+      1131.2,
+      432.6
+     ],
+     [
+      1131.9,
+      428.4
+     ],
+     [
+      1131.9,
+      429.8
+     ],
+     [
+      1132.6,
+      428.4
+     ],
+     [
+      1133.3,
+      424.9
+     ],
+     [
+      1133.3,
+      427.7
+     ],
+     [
+      1133.3,
+      432.6
+     ],
+     [
+      1134,
+      429.8
+     ],
+     [
+      1134,
+      431.9
+     ],
+     [
+      1134,
+      434.7
+     ],
+     [
+      1134.7,
+      426.3
+     ],
+     [
+      1134.7,
+      430.5
+     ],
+     [
+      1135.4,
+      429.1
+     ],
+     [
+      1135.4,
+      429.8
+     ],
+     [
+      1135.4,
+      431.9
+     ],
+     [
+      1135.4,
+      432.6
+     ],
+     [
+      1135.4,
+      434.7
+     ],
+     [
+      1135.4,
+      435.4
+     ],
+     [
+      1136.1,
+      432.6
+     ],
+     [
+      1136.1,
+      435.4
+     ],
+     [
+      1136.8,
+      429.8
+     ],
+     [
+      1136.8,
+      430.5
+     ],
+     [
+      1137.5,
+      429.8
+     ],
+     [
+      1139.6,
+      430.5
+     ],
+     [
+      1141,
+      424.9
+     ],
+     [
+      1141,
+      428.4
+     ],
+     [
+      1141,
+      430.5
+     ],
+     [
+      1141,
+      433.3
+     ],
+     [
+      1141.7,
+      426.3
+     ],
+     [
+      1141.7,
+      427
+     ],
+     [
+      1141.7,
+      429.1
+     ],
+     [
+      1141.7,
+      429.8
+     ],
+     [
+      1142.4,
+      422.1
+     ],
+     [
+      1142.4,
+      423.5
+     ],
+     [
+      1142.4,
+      424.2
+     ],
+     [
+      1142.4,
+      425.6
+     ],
+     [
+      1142.4,
+      427
+     ],
+     [
+      1142.4,
+      428.4
+     ],
+     [
+      1142.4,
+      429.8
+     ],
+     [
+      1142.4,
+      433.3
+     ],
+     [
+      1143.1,
+      421.4
+     ],
+     [
+      1143.1,
+      422.8
+     ],
+     [
+      1143.1,
+      426.3
+     ],
+     [
+      1143.1,
+      431.9
+     ],
+     [
+      1143.8,
+      422.8
+     ],
+     [
+      1143.8,
+      424.2
+     ],
+     [
+      1143.8,
+      426.3
+     ],
+     [
+      1143.8,
+      428.4
+     ],
+     [
+      1145.9,
+      425.6
+     ],
+     [
+      1146.6,
+      425.6
+     ],
+     [
+      1146.6,
+      426.3
+     ],
+     [
+      1146.6,
+      433.3
+     ],
+     [
+      1147.3,
+      432.6
+     ],
+     [
+      1148,
+      431.2
+     ],
+     [
+      1148.7,
+      426.3
+     ],
+     [
+      1149.4,
+      428.4
+     ],
+     [
+      1149.4,
+      429.1
+     ],
+     [
+      1149.4,
+      450.8
+     ],
+     [
+      1150.1,
+      424.2
+     ],
+     [
+      1150.1,
+      428.4
+     ],
+     [
+      1150.8,
+      434.7
+     ],
+     [
+      1151.5,
+      424.9
+     ],
+     [
+      1151.5,
+      430.5
+     ],
+     [
+      1151.5,
+      456.4
+     ],
+     [
+      1152.2,
+      422.1
+     ],
+     [
+      1152.2,
+      424.9
+     ],
+     [
+      1152.9,
+      426.3
+     ],
+     [
+      1152.9,
+      430.5
+     ],
+     [
+      1152.9,
+      455
+     ],
+     [
+      1152.9,
+      457.8
+     ],
+     [
+      1153.6,
+      425.6
+     ],
+     [
+      1153.6,
+      426.3
+     ],
+     [
+      1153.6,
+      427.7
+     ],
+     [
+      1153.6,
+      435.4
+     ],
+     [
+      1153.6,
+      436.8
+     ],
+     [
+      1154.3,
+      437.5
+     ],
+     [
+      1154.3,
+      443.1
+     ],
+     [
+      1154.3,
+      457.1
+     ],
+     [
+      1155,
+      438.2
+     ],
+     [
+      1155,
+      438.9
+     ],
+     [
+      1155,
+      441.7
+     ],
+     [
+      1155,
+      445.9
+     ],
+     [
+      1155.7,
+      441
+     ],
+     [
+      1155.7,
+      443.8
+     ],
+     [
+      1156.4,
+      433.3
+     ],
+     [
+      1156.4,
+      440.3
+     ],
+     [
+      1156.4,
+      443.1
+     ],
+     [
+      1157.1,
+      457.1
+     ],
+     [
+      1157.8,
+      433.3
+     ],
+     [
+      1157.8,
+      444.5
+     ],
+     [
+      1158.5,
+      439.6
+     ],
+     [
+      1158.5,
+      441.7
+     ],
+     [
+      1158.5,
+      458.5
+     ],
+     [
+      1159.2,
+      430.5
+     ],
+     [
+      1159.2,
+      433.3
+     ],
+     [
+      1159.2,
+      440.3
+     ],
+     [
+      1159.9,
+      431.9
+     ],
+     [
+      1159.9,
+      433.3
+     ],
+     [
+      1159.9,
+      436.1
+     ],
+     [
+      1160.6,
+      434
+     ],
+     [
+      1160.6,
+      435.4
+     ],
+     [
+      1160.6,
+      438.2
+     ],
+     [
+      1161.3,
+      431.9
+     ],
+     [
+      1161.3,
+      433.3
+     ],
+     [
+      1162,
+      434
+     ],
+     [
+      1162.7,
+      431.9
+     ],
+     [
+      1163.4,
+      432.6
+     ],
+     [
+      1163.4,
+      435.4
+     ],
+     [
+      1164.1,
+      436.1
+     ],
+     [
+      1164.8,
+      434
+     ],
+     [
+      1166.2,
+      429.1
+     ]
+    ]
+   }
+  ],
+  "tote": [
+   {
+    "k": "Zivilisten",
+    "t": {
+     "$": "/text/eckdaten/zivil/text"
+    },
+    "h": ""
+   },
+   {
+    "k": "Soldaten und Kämpfer",
+    "t": {
+     "$": "/text/eckdaten/soldaten/text"
+    },
+    "h": ""
+   },
+   {
+    "k": "Nicht zuzuordnen",
+    "t": {
+     "$": "/text/eckdaten/unklar/text"
+    },
+    "h": ""
+   }
+  ],
+  "totq": [
+   "UCDP"
+  ],
+  "zeitraum": "Januar 2019 bis November 2026, Region Oromia",
+  "anm": "",
+  "totst": {
+   "$": "/text/eckdaten/stand"
+  },
+  "narr": [
+   {
+    "n": {
+     "$": "/text/verlauf/gruppen/1/name"
+    },
+    "t": {
+     "$": "/text/narrative/1/konflikt/text"
+    },
+    "q": [
+     "ACCORD"
+    ]
+   },
+   {
+    "n": {
+     "$": "/text/verlauf/gruppen/0/name"
+    },
+    "t": {
+     "$": "/text/narrative/2/konflikt/text"
+    },
+    "q": [
+     "The Abay Times",
+     "ACCORD"
+    ]
+   }
+  ],
+  "n": [
+   [
+    "Addis Abeba",
+    1153.3,
+    430.9
+   ],
+   [
+    "Nekemte",
+    1141.1,
+    430.4
+   ],
+   [
+    "Dembi Dolo",
+    1131.5,
+    434.5
+   ],
+   [
+    "Shambu",
+    1144,
+    426.8
+   ]
+  ],
+  "alt": {
+   "$": "/text/alt"
+  },
+  "vl": {
+   "$": "/text/vl"
+  },
+  "vo": {
+   "$": "/text/vo"
+  }
+ },
+ "suche": {
+  "g": [
+   "Regierung und Armee",
+   "Kämpfer in Oromia",
+   "Angreifer auf Dörfer"
+  ],
+  "w": "ACCORD Abgeben Abiy Abkommens Abune Ahmed Amhara Amharen Arsi Banken Beachtung Befreiungsfront Beschuss Bewohnerinnen Bezirken Bezirkschef Deren Diözese Dokumentation Einschulung Elias Entwaffnung Erhebungen Erzbischof Fano-Gruppe Flagge Frankfurt Geberin Gesprächsrunden Gesundheitsposten Größte Inhalt Islamic Kaffee Kenianern Kirche Kirchengemeinden Kleinstadt Kranke Kräften Laufende Leipzig Leitung Mais Menschenrechtsorganisationen Ministerpräsident Moyale Naturkatastrophen OLA-Kämpfern Oromia Oromias Oromo Oromo-Befreiungsarmee Oromo-Rebellen Orthodoxe Regionaltruppen Relief Schauspiel Somali Stadtrand Telefonnetze Terrorbekämpfung Terrorgruppe Tigray Tulu Täterschaft UN-Angaben UN-Flüchtlingswerks UNICEF-Angabe Vergewaltigungen Wayu Weit Zone Zweimal Äthiopiens"
+ }
+}

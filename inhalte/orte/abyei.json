@@ -1,0 +1,1115 @@
+{
+ "id": "abyei",
+ "text": {
+  "id": "abyei",
+  "name": "Sudan und Südsudan, Abyei",
+  "land": "Sudan / Südsudan",
+  "region": "Ostafrika und Horn von Afrika",
+  "lat": 9.6,
+  "lon": 28.4,
+  "alltag_land": null,
+  "art": "schwebe",
+  "art2": "krieg",
+  "kurz": "Sudan und Südsudan beanspruchen dieselbe Region. Eine versprochene Abstimmung gab es nie, und inzwischen reicht der Krieg im Sudan mit Drohnen hinein.",
+  "beginn_jahr": 2005,
+  "dauer_worte": "Wer beim Versprechen der Abstimmung geboren wurde, ist heute erwachsen",
+  "reichweite": "region",
+  "verlauf": {
+   "wo": "Abyei ist ein kleines Gebiet in Afrika. Es liegt genau zwischen Sudan und Südsudan.",
+   "worum": "Zwei Länder sagen beide, dass dieses Gebiet zu ihnen gehört.",
+   "menschen": "Am Markt gab es Kämpfe und Drohnenangriffe. In manchen Schulen sind Soldaten.",
+   "bleibt": "Eine Abstimmung ist seit Jahrzehnten versprochen. Es gibt Streit, wer mitstimmen darf.",
+   "gruppen": [
+    {
+     "k": "bewohner",
+     "typ": "menschen",
+     "name": "Bewohner von Abyei",
+     "wer": "Hier leben vor allem Menschen der Volksgruppe Ngok Dinka.",
+     "will": "Die meisten wollen zum Süden gehören.",
+     "q": [
+      1
+     ],
+     "helfer": [
+      {
+       "wer": "Friedenstruppe der Vereinten Nationen",
+       "womit": "Soldaten und Polizisten schützen das Gebiet. Sie helfen auch, Streit zwischen den Volksgruppen zu lösen.",
+       "grund": "Das ist Auftrag der Vereinten Nationen: Ihre Charta verlangt, Frieden zu sichern und bei Not zusammenzuarbeiten.",
+       "eigen": null,
+       "q": [
+        1,
+        2,
+        12
+       ],
+       "kurz": "Friedenstruppe",
+       "ab": 2011
+      },
+      {
+       "wer": "Welternährungsprogramm der Vereinten Nationen",
+       "womit": "Geld für Familien, Essen für Kinder und Schulessen.",
+       "grund": {
+        "$": "/text/verlauf/gruppen/0/helfer/0/grund"
+       },
+       "eigen": null,
+       "q": [
+        2,
+        12
+       ],
+       "kurz": "UN-Essenshilfe",
+       "ab": 2026
+      }
+     ],
+     "anders": {
+      "text": "Südsudan hat Soldaten im Gebiet, auch in Schulen und Krankenhäusern. Laut den Vereinten Nationen können Geflüchtete deshalb schlechter heimkehren.",
+      "q": [
+       2
+      ]
+     }
+    },
+    {
+     "k": "hirten",
+     "typ": "menschen",
+     "name": "Hirten aus dem Norden",
+     "wer": "Sie heißen Misseriya und ziehen jede Trockenzeit mit ihren Rindern durch.",
+     "will": "Viele haben Angst, ihr Weideland zu verlieren.",
+     "q": [
+      1
+     ],
+     "helfer": [
+      {
+       "wer": "Hilfsorganisationen",
+       "womit": "Sie bezahlten ein Friedenstreffen mit den Ngok Dinka. Es legte drei Wege für das Vieh fest.",
+       "grund": null,
+       "eigen": null,
+       "q": [
+        8
+       ],
+       "kurz": "Hilfsorganisationen",
+       "ab": 2026
+      },
+      {
+       "wer": "Sudan",
+       "womit": "Im Krieg bis 2005 half die Regierung bewaffneten Gruppen der Hirten.",
+       "grund": null,
+       "eigen": "Laut Forschern zog sie auch Geld aus dem Öl von Abyei.",
+       "q": [
+        1
+       ],
+       "kurz": null
+      }
+     ],
+     "anders": {
+      "text": "Sudans Regierung nutzte die Hirten im Streit um das Gebiet und sein Öl. Den Hirten geht es zuerst um Wasser und Gras.",
+      "q": [
+       1
+      ]
+     }
+    },
+    {
+     "k": "sudan",
+     "typ": "regierung",
+     "name": "Sudan",
+     "wer": "Das Land im Norden, mit seiner Regierung und Armee.",
+     "will": "Die Regierung sagt, Abyei gehöre zum Sudan.",
+     "q": [
+      1,
+      3
+     ],
+     "helfer": [],
+     "anders": null
+    },
+    {
+     "k": "suedsudan",
+     "typ": "regierung",
+     "name": "Südsudan",
+     "wer": "Das Land im Süden. Es wurde 2011 unabhängig.",
+     "will": "Die Regierung sagt, die Menschen in Abyei dürfen dort mitwählen.",
+     "q": [
+      1,
+      4
+     ],
+     "helfer": [],
+     "anders": null
+    }
+   ],
+   "stationen": [
+    {
+     "jahr": "1905",
+     "satz": "Die britisch-ägyptische Verwaltung teilt Abyei dem Norden zu.",
+     "warum": null,
+     "q": [
+      1
+     ],
+     "lage": [],
+     "nr": "0",
+     "text": "Abyei liegt zwischen Nord und Süd. Die britisch-ägyptische Verwaltung schlägt das Gebiet 1905 dem Norden zu, obwohl dort vor allem Ngok Dinka leben, die mehrheitlich zum Süden wollen [1]."
+    },
+    {
+     "jahr": "1972",
+     "satz": "Ein Friedensabkommen verspricht den Menschen eine Abstimmung darüber, ob Abyei zum Norden oder zum Süden gehört.",
+     "warum": null,
+     "q": [
+      1
+     ],
+     "lage": [],
+     "nr": "n0",
+     "text": "Weil diese Zuordnung umstritten bleibt, verspricht ein Friedensabkommen 1972 den Menschen eine Abstimmung: Norden oder Süden? Sie findet nicht statt [1]."
+    },
+    {
+     "jahr": "2005",
+     "satz": "Ein Friedensvertrag verspricht eine Abstimmung. Sie findet nie statt.",
+     "warum": "Es gibt Streit, ob die Hirten aus dem Norden mitstimmen dürfen.",
+     "q": [
+      1
+     ],
+     "lage": [
+      [
+       "sudan",
+       "streit",
+       "suedsudan"
+      ]
+     ],
+     "nr": "1",
+     "beginn": {
+      "$": "/text/eckdaten/beginn/hinweis"
+     },
+     "text": "Auch der Friedensvertrag von 2005 verspricht die Abstimmung. Sie scheitert an der Frage, ob die Misseriya mitstimmen dürfen, Viehhirten aus dem Norden, die um ihr Weideland fürchten [1]."
+    },
+    {
+     "jahr": "2011",
+     "satz": "Sudans Armee rückt in Abyei ein und übernimmt die Kontrolle. Viele Bewohner fliehen.",
+     "warum": "Der Südsudan wird bald unabhängig. Wohin Abyei gehört, ist offen.",
+     "q": [
+      1
+     ],
+     "lage": [
+      [
+       "sudan",
+       "gewalt",
+       "bewohner"
+      ],
+      [
+       "sudan",
+       "streit",
+       "suedsudan"
+      ]
+     ],
+     "nr": "2",
+     "text": "Kurz bevor der Südsudan unabhängig wird, nimmt Sudans Armee Abyei ein. Ein großer Teil der Ngok Dinka flieht. Wohin das Gebiet gehört, bleibt offen [1]."
+    },
+    {
+     "jahr": "Juni 2011",
+     "satz": "Beide Seiten sagen zu, ihre Truppen abzuziehen. Die UN schicken die Friedenstruppe UNISFA.",
+     "warum": null,
+     "q": [
+      1
+     ],
+     "lage": [
+      [
+       "sudan",
+       "gespräch",
+       "suedsudan"
+      ]
+     ],
+     "nr": "n1",
+     "text": "Einen Monat später sagen beide Seiten zu, ihre Truppen abzuziehen. Die UN schicken die Friedenstruppe UNISFA [1]. Eine gemeinsame Polizei gibt es aber bis heute nicht [2]."
+    },
+    {
+     "jahr": "2022",
+     "satz": "In keinem Jahr seit 2005 sind hier mehr Tote durch Gewalt belegt: rund 190.",
+     "warum": null,
+     "q": [
+      "U"
+     ],
+     "lage": [],
+     "nr": "nu",
+     "text": "Ohne Lösung geht die Gewalt weiter. 2022 ist das Jahr mit den meisten belegten Toten seit 2005: rund 190."
+    },
+    {
+     "jahr": "2026",
+     "satz": "Am Markt kämpfen Bewohner und Hirten. Später treffen Drohnen den Markt.",
+     "warum": "Der Krieg im Sudan reicht bis hierher. Wer die Drohnen schickte, ist umstritten.",
+     "q": [
+      2,
+      6
+     ],
+     "lage": [
+      [
+       "bewohner",
+       "kampf",
+       "hirten"
+      ]
+     ],
+     "nr": "3",
+     "text": "Nun reicht auch der Krieg im Sudan bis nach Abyei. Am Markt kämpfen Bewohner und Hirten, später treffen Drohnen den Markt. Wer sie schickte, ist umstritten [2][6]."
+    },
+    {
+     "jahr": "2026",
+     "satz": "Der Südsudan will Abyei 2027 mitwählen lassen. Der Sudan ist dagegen.",
+     "warum": "Beide Länder wollen das Gebiet.",
+     "q": [
+      3,
+      4,
+      8
+     ],
+     "lage": [
+      [
+       "sudan",
+       "streit",
+       "suedsudan"
+      ],
+      [
+       "bewohner",
+       "gespräch",
+       "hirten"
+      ]
+     ],
+     "nr": "4",
+     "text": "Zugleich kehrt die alte Frage zurück: Der Südsudan will Abyei 2027 mitwählen lassen. Der Sudan ist dagegen, denn beide Länder beanspruchen das Gebiet [3][4][8]."
+    },
+    {
+     "jahr": "Dezember 2026",
+     "satz": "Der Sudan weist erneut zurück, dass die Menschen in Abyei 2027 im Südsudan mitwählen.",
+     "warum": null,
+     "q": [
+      3
+     ],
+     "lage": [
+      [
+       "sudan",
+       "streit",
+       "suedsudan"
+      ]
+     ],
+     "nr": "n2",
+     "text": "Der Sudan weist das im Dezember erneut zurück [3]. Mehr als hundert Jahre nach der ersten Zuordnung ist offen, zu welchem Land Abyei gehört [1]."
+    }
+   ]
+  },
+  "entstehung": "Abyei liegt zwischen Sudan und Südsudan. Dort leben vor allem Ngok Dinka, die mehrheitlich zum Süden gehören wollen. Misseriya aus dem Norden ziehen in jeder Trockenzeit mit ihren Rindern hindurch. 1905 schlug die britisch-ägyptische Verwaltung das Gebiet dem Norden zu. Die Friedensabkommen von 1972 und 2005 versprachen den Menschen eine Abstimmung darüber, wohin Abyei gehört. Sie fand nie statt, weil Nord und Süd streiten, ob die Misseriya mitstimmen dürfen. Viele Misseriya fürchten, ihr Weideland zu verlieren [1]. Im Mai 2011, kurz vor der Unabhängigkeit des Südsudan, nahm Sudans Armee Abyei ein. Ein großer Teil der Ngok Dinka floh. Im Juni 2011 sagten beide Seiten zu, alle Truppen abzuziehen. Der UN-Sicherheitsrat schickte die Friedenstruppe UNISFA [1]. Eine gemeinsame Polizei für Abyei gibt es bis heute nicht [2].",
+  "stand": "Am 18. Dezember 2026 wies der Leiter des sudanesischen Abyei-Ausschusses erneut zurück, dass der Südsudan die Menschen dort 2027 mitwählen lässt [3]. Südsudans Regierung sagt, sie hätten ein Recht darauf, der endgültige Status bleibe offen [4]. Im Süden Abyeis stehen südsudanesische Soldaten, auch in Schulen und Krankenhäusern. Ihr Abzug ist zugesagt, hatte bis Anfang Oktober aber nicht begonnen. Im Norden sind Kämpfer der RSF, der Miliz, die im Sudan gegen die Armee Krieg führt. Ihre Zahl sank laut UN. Im September gab es am Markt von Amiet tödliche Kämpfe zwischen Ngok Dinka, Misseriya und bewaffneten Nuba [2]. Am 19. Oktober trafen Drohnen denselben Markt. Er gehört laut Diplomaten zum Treibstoffnetz der RSF. Die Verwaltung von Abyei beschuldigt Sudans Armee, Sudans Regierung bestreitet das [6]. Der UN-Sicherheitsrat verlängerte die Friedenstruppe am 13. November und verlangt den Abzug beider bewaffneter Kräfte [7].",
+  "stand_datum": "2026-12-18",
+  "ausblick": "Im Januar kommen die Misseriya mit ihren Rindern. Nach Angaben eines Chiefs der Ngok Dinka einigte man sich dafür im Dezember auf drei Wege [8]. Die letzte Wanderung verlief laut UN ohne Tote [5]. Die Wahl im Südsudan 2027 kann den Streit mit dem Sudan verschärfen, wenn in Abyei gewählt wird [3]. Bis Mitte Mai 2027 soll die erste geschlossene UN-Polizeieinheit da sein, das UN-Mandat endet am 15. November 2027 [7]. Besserung hieße: Die Soldaten und die RSF ziehen wirklich ab, und die im August wieder aufgenommenen Gespräche [2] bringen beim Status etwas voran.",
+  "umstritten": "Zum 19. Oktober nannten die UN Anfang November deutlich weniger Tote als die örtliche Verwaltung [5][11]. Sie prüfen, ob ihre Zahl zu niedrig ist [5]. Ein anonymer Offizier sagte der Agentur AP, Sudans Armee habe Tanklaster für die RSF beschossen [11]. Die Regierung bestreitet jede Beteiligung [6].",
+  "blickwinkel": [
+   {
+    "wer": "Menschen am Markt von Amiet",
+    "sicht": "Awad Usham Al-Amin ist vor dem Krieg im Sudan hierher geflohen und wurde bei dem Drohnenangriff verletzt. RSF-Kämpfer kämen ab und zu, an diesem Tag seien keine da gewesen. Auch der Chef der Handelskammer sagt das, räumt aber ein, dass die RSF dort Treibstoff holt.",
+    "q": [
+     6
+    ]
+   },
+   {
+    "wer": "Misseriya-Hirten",
+    "sicht": "Jama Sadik vom Friedenskomitee der Misseriya setzt auf Absprachen mit den Ngok Dinka. Viehdiebstahl, Brände und Tötungen sollen die Friedenskomitees klären. Übertriebene Berichte verbreiteten nur Falsches.",
+    "q": [
+     8
+    ]
+   },
+   {
+    "wer": "Regierung des Sudan",
+    "sicht": "Abyei gehört aus Sicht Khartums zum Sudan. Wahlen dort verletzten geltende Abkommen und den besonderen Status des Gebiets. Zu Gesprächen mit dem Südsudan sei man ohne Vorbedingungen bereit.",
+    "q": [
+     3
+    ]
+   },
+   {
+    "wer": "Regierung des Südsudan",
+    "sicht": "Kein Gesetz und kein Abkommen verbiete den Menschen in Abyei zu wählen, sagt die Regierung in Juba. Dass Abyei in der Wahlplanung steht, sei eine organisatorische Frage und nehme die Entscheidung über den Status nicht vorweg.",
+    "q": [
+     4
+    ]
+   }
+  ],
+  "groesse": [
+   {
+    "worte": "Mehr als die Hälfte der Menschen in Abyei hatte zuletzt nicht genug zu essen.",
+    "beleg": {
+     "zahl": "mehr als 88.000 Menschen, 55 %",
+     "bezug": "Anteil der Bevölkerung in Ernährungskrise oder schlimmer (IPC-Stufe 3 und höher), September bis November 2025; für April bis Juli 2026 waren mehr als 96.000 Menschen und 60 % vorhergesagt",
+     "stand": "2025-11",
+     "q": [
+      9
+     ]
+    }
+   },
+   {
+    "worte": "Etwa jedes vierte kleine Kind in Abyei ist akut unterernährt.",
+    "beleg": {
+     "zahl": "23 % (UN-Bericht vom Oktober 2026), 28,1 % (Hilfsplan vom Februar 2026)",
+     "bezug": "Rate der akuten Unterernährung (Global Acute Malnutrition), üblicherweise bei Kindern von sechs Monaten bis fünf Jahren gemessen; für den Norden Abyeis fehlen Daten",
+     "stand": "2026-10",
+     "q": [
+      2,
+      9
+     ]
+    }
+   },
+   {
+    "worte": "Beim Einmarsch der sudanesischen Armee flohen gut halb so viele Menschen, wie in Kassel leben.",
+    "beleg": {
+     "zahl": "rund 110.000 Ngok Dinka",
+     "bezug": "Schätzung für den Mai 2011; Rechenweg: 110.000 geteilt durch rund 200.000 Einwohner Kassels ergibt rund 55 %. Bis Anfang 2013 waren etwa 20.000 zurückgekehrt",
+     "stand": "2013-03",
+     "q": [
+      1
+     ]
+    }
+   }
+  ],
+  "warum": {
+   "text": "In deutschen Medien taucht Abyei meist nur für wenige Tage auf und dann als Nachricht aus dem Sudan. So war es nach dem Drohnenangriff im Oktober 2026: Agenturmeldungen berichteten über den Markt, der alte Streit um das Gebiet kam in wenigen Sätzen vor. Zur Verlängerung der UN-Friedenstruppe im November fand sich bei der Recherche kein Bericht in deutschsprachigen Medien. Der große Krieg im Sudan überdeckt den kleineren, älteren Konflikt. Abyei gehört keinem Staat eindeutig an und fällt deshalb leicht durch jedes Länderraster. Seit 2011 lautet die Nachricht zudem fast jedes Jahr gleich: Der Status ist ungeklärt, die UN bleiben.",
+   "gruende": [
+    "ueberlagerung",
+    "benennung",
+    "dauer"
+   ],
+   "art": "einschätzung"
+  },
+  "deutschland": {
+   "text": "Deutschland bezahlt die Friedenstruppe mit: Es trägt knapp sechs Prozent der Pflichtbeiträge, die alle UN-Mitglieder für den Einsatz in Abyei leisten [10]. Eine eigene deutsche Initiative zum Status von Abyei fand sich bei der Recherche nicht."
+  },
+  "deutsch_lesen": [
+   {
+    "medium": "nau.ch",
+    "titel": "Drohnenangriffe nahe Markt - UN fordern Aufklärung",
+    "datum": "2026-10-24",
+    "url": "https://www.nau.ch/politik/international/drohnenangriffe-nahe-markt-un-fordern-aufklarung-67192849"
+   },
+   {
+    "medium": "Zentrum für Internationale Friedenseinsätze (ZIF)",
+    "titel": "Südsudan/Sudan (Abyei)",
+    "datum": "2026-11-05",
+    "url": "https://www.zif-berlin.org/suedsudansudan-abyei"
+   }
+  ],
+  "echo": {
+   "bundestag": {
+    "n": 0,
+    "titel": "„Abyei“"
+   },
+   "wiki": {
+    "n": 453,
+    "titel": "Abyei"
+   }
+  },
+  "quellen": [
+   {
+    "n": 1,
+    "titel": "The Crisis in Abyei",
+    "hrsg": "Small Arms Survey, Genf",
+    "datum": "2013-03",
+    "url": "https://www.smallarmssurvey.org/sites/default/files/Crisis-in-Abyei-March-2013.pdf",
+    "typ": "forschung",
+    "kontext": "Unabhängiges Forschungsinstitut; Lagebericht von 2013, hier nur für die Vorgeschichte genutzt"
+   },
+   {
+    "n": 2,
+    "titel": "Situation in Abyei. Report of the Secretary-General (S/2026/821)",
+    "hrsg": "UN-Generalsekretär, über ecoi.net",
+    "datum": "2026-10-16",
+    "url": "https://www.ecoi.net/en/file/local/2147354/n2624791.pdf",
+    "typ": "un",
+    "kontext": "Pflichtbericht an den Sicherheitsrat, beruht auf Meldungen der Friedenstruppe; April bis Oktober 2026"
+   },
+   {
+    "n": 3,
+    "titel": "Sudan renews rejection of Abyei's inclusion in South Sudan polls",
+    "hrsg": "Radio Tamazuj",
+    "datum": "2026-12-18",
+    "url": "https://www.radiotamazuj.org/en/news/article/sudan-renews-rejection-of-abyeis-inclusion-in-south-sudan-polls",
+    "typ": "medien",
+    "kontext": "Unabhängiger Sender für beide Sudans; gibt die sudanesische Position wieder, ohne Antwort aus Juba"
+   },
+   {
+    "n": 4,
+    "titel": "Government insists Abyei residents have right to vote in 2027 elections",
+    "hrsg": "Eye Radio, Juba",
+    "datum": "2026-12-16",
+    "url": "https://eyeradio.org/government-insists-abyei-residents-have-right-to-vote-in-2027-elections/",
+    "typ": "medien",
+    "kontext": "Sender aus Südsudans Hauptstadt; berichtet, was die Regierung einer UN-Delegation vortrug"
+   },
+   {
+    "n": 5,
+    "titel": "Abyei: Deadly drone strikes mark ‘new and concerning’ threat, UN peacekeeping chief warns",
+    "hrsg": "UN News",
+    "datum": "2026-11-05",
+    "url": "https://news.un.org/en/story/2026/11/1168749",
+    "typ": "un",
+    "kontext": "Nachrichtendienst der UN; fasst den Vortrag des UN-Friedenschefs im Sicherheitsrat zusammen"
+   },
+   {
+    "n": 6,
+    "titel": "Drone strike on market town exposes reach of trade fueling Sudan war",
+    "hrsg": "Reuters, über Arab News",
+    "datum": "2026-10-23",
+    "url": "https://www.arabnews.com/middle-east/drone-strike-on-market-town-exposes-reach-of-trade-fueling-sudan-war-3007963",
+    "typ": "medien",
+    "kontext": "Agenturrecherche mit Verletzten, Händlern und fünf Diplomaten und Fachleuten, teils anonym"
+   },
+   {
+    "n": 7,
+    "titel": "Security Council Extends United Nations Interim Security Force for Abyei, Adopting Resolution 2838 (2026) (SC/16510)",
+    "hrsg": "Vereinte Nationen, Presseabteilung",
+    "datum": "2026-11-13",
+    "url": "https://press.un.org/en/2026/sc16510.doc.htm",
+    "typ": "un",
+    "kontext": "Amtliche Zusammenfassung der Abstimmung mit den Stellungnahmen der Staaten"
+   },
+   {
+    "n": 8,
+    "titel": "Abyei peace conference discusses challenges ahead of cattle migration",
+    "hrsg": "Radio Tamazuj",
+    "datum": "2026-12-09",
+    "url": "https://www.radiotamazuj.org/en/news/article/abyei-peace-conference-discusses-challenges-ahead-of-cattle-migration",
+    "typ": "medien",
+    "kontext": "Bericht von der Konferenz; Chiefs der Ngok Dinka und ein Vertreter der Misseriya kommen zu Wort"
+   },
+   {
+    "n": 9,
+    "titel": "Sudan Humanitarian Needs and Response Plan 2026: Abyei Response Plan",
+    "hrsg": "OCHA, UN-Büro für Nothilfe",
+    "datum": "2026-02-26",
+    "url": "https://humanitarianaction.info/plan/1514/document/sudan-humanitarian-needs-and-response-plan-2026/article/5-abyei-response-plan",
+    "typ": "un",
+    "kontext": "Hilfsplan und zugleich Spendenaufruf; die Ernährungsdaten stammen aus einer IPC-Analyse"
+   },
+   {
+    "n": 10,
+    "titel": "Peacekeeping Assessments: UNISFA (ST/ADM/SER.B/1093)",
+    "hrsg": "Vereinte Nationen, Sekretariat",
+    "datum": "2025-11",
+    "url": "https://static.un.org/en/ga/contributions/UMOJA_UNISFA_NOV_25.pdf",
+    "typ": "un",
+    "kontext": "Amtliche Zahlliste je Mitgliedstaat vom November 2025; Deutschlands Anteil beträgt 5,692 Prozent"
+   },
+   {
+    "n": 11,
+    "titel": "Drone attack in disputed Sudan-South Sudan border region kills at least 153",
+    "hrsg": "Al Jazeera",
+    "datum": "2026-10-21",
+    "url": "https://www.aljazeera.com/news/2026/10/21/drone-attack-in-disputed-sudan-south-sudan-border-region-kills-at-least-153",
+    "typ": "medien",
+    "kontext": "Sender aus Katar, nutzt Agenturen; die Aussage des Offiziers ist anonym und nicht geprüft"
+   },
+   {
+    "n": 12,
+    "titel": "Charta der Vereinten Nationen, Kapitel I: Ziele und Grundsätze",
+    "hrsg": "Vereinte Nationen",
+    "datum": "1945-06-26",
+    "url": "https://www.un.org/en/about-us/un-charter/chapter-1",
+    "typ": "un",
+    "kontext": "Gründungsvertrag von 1945. Er nennt die Ziele der Vereinten Nationen, nicht diesen Ort."
+   }
+  ],
+  "opfer": null,
+  "narrative": [
+   {
+    "k": "sudan",
+    "konflikt": {
+     "text": "Der Sudan sagt, Abyei gehöre zu seinem Staatsgebiet. Wahlen dort verletzten die Abkommen.",
+     "q": [
+      3,
+      6,
+      11
+     ]
+    },
+    "ziele": null,
+    "gegner": {
+     "text": "Ein ungenannter Offizier sagt, die Armee habe Tankwagen für die RSF getroffen, keine Zivilisten. Offiziell bestreitet die Regierung den Angriff.",
+     "q": [
+      3,
+      6,
+      11
+     ]
+    },
+    "unterstuetzer": []
+   },
+   {
+    "k": "suedsudan",
+    "konflikt": {
+     "text": "Der Südsudan sagt, kein Gesetz verbiete Wahlen in Abyei.",
+     "q": [
+      4
+     ]
+    },
+    "ziele": {
+     "text": "Er sagt, die Wahlen entschieden nicht darüber, wem das Gebiet gehört.",
+     "q": [
+      4
+     ]
+    },
+    "gegner": null,
+    "unterstuetzer": []
+   }
+  ],
+  "befunde": [
+   {
+    "zu": "Bewohner von Abyei",
+    "text": "Forscher aus Genf bestätigen: Die Abstimmung wurde zugesagt und bisher nicht abgehalten.",
+    "q": [
+     1
+    ]
+   },
+   {
+    "zu": "Hirten aus dem Norden",
+    "text": "Forscher bestätigen: Es fehlt an Wasser und Weide. Ein Anführer der anderen Seite sagt: Hirten tragen dort verbotene Waffen.",
+    "q": [
+     1,
+     8
+    ]
+   },
+   {
+    "zu": "Sudan",
+    "text": "Wem Abyei gehört, ist weiter offen. Den Drohnenangriff stritt die Regierung ab. Ein Offizier, der anonym blieb, gab ihn zu.",
+    "q": [
+     4,
+     6,
+     11
+    ]
+   },
+   {
+    "zu": "Südsudan",
+    "text": "Auch Südsudan nennt den Status offen. Sudan sieht die Abkommen verletzt. Laut den Vereinten Nationen stehen noch Soldaten des Südens dort.",
+    "q": [
+     2,
+     3,
+     4
+    ]
+   }
+  ],
+  "stimmen": [
+   {
+    "wer": "Bewohner von Abyei",
+    "text": "Die meisten Ngok Dinka wollen zum Süden gehören. Sie warten seit Jahrzehnten auf eine Abstimmung.",
+    "q": [
+     1
+    ]
+   },
+   {
+    "wer": "Bewohner von Abyei",
+    "text": "Zwei Abkommen von 1972 und 2005 versprachen ihnen, selbst zu entscheiden.",
+    "q": [
+     1
+    ]
+   },
+   {
+    "wer": "Hirten aus dem Norden",
+    "text": "Sie fürchten, Weideland zu verlieren. Ein Vertreter sagt: Unsere Abmachungen sollen Streit verhindern.",
+    "q": [
+     1,
+     8
+    ]
+   },
+   {
+    "wer": "Hirten aus dem Norden",
+    "text": "Ihre Rinder brauchen in der Trockenzeit Wasser und Gras in Abyei.",
+    "q": [
+     1
+    ]
+   }
+  ],
+  "eckdaten": {
+   "beginn": {
+    "text": "2005",
+    "hinweis": "Der Friedensvertrag verspricht eine Abstimmung",
+    "q": [
+     1
+    ]
+   },
+   "rechte": [
+    {
+     "text": "Laut UN stehen Südsudans Soldaten auch in Schulen und Krankenhäusern. Das erschwert die Rückkehr.",
+     "q": [
+      2
+     ]
+    }
+   ],
+   "zivil": {
+    "text": "rund 140",
+    "von": 137,
+    "bis": null,
+    "hinweis": "",
+    "q": [
+     "U"
+    ]
+   },
+   "soldaten": {
+    "text": "rund 550",
+    "von": 551,
+    "bis": null,
+    "hinweis": "",
+    "q": [
+     "U"
+    ]
+   },
+   "unklar": {
+    "text": "rund 790",
+    "von": 791,
+    "bis": null,
+    "hinweis": "",
+    "q": [
+     "U"
+    ]
+   },
+   "gezaehlt": {
+    "ab": "Januar 2005",
+    "bis": "November 2026",
+    "gebiet": "Abyei und Umgebung",
+    "gesamt": [
+     1398,
+     1627
+    ]
+   },
+   "anmerkung": "Bei den meisten Toten ist unbekannt, ob sie gekämpft haben.",
+   "quellen": {
+    "U": {
+     "hrsg": "UCDP, Universität Uppsala",
+     "titel": "Georeferenced Event Dataset 26.1 und Monatsdaten bis November 2026 (CC BY 4.0), eigene Auswertung",
+     "datum": "2026-11",
+     "url": "https://ucdp.uu.se/downloads/",
+     "kontext": "Forschungsprogramm in Schweden, das seit Jahrzehnten Kriegstote zählt."
+    }
+   },
+   "stand": "2026-12-23"
+  },
+  "zuletzt": [
+   {
+    "d": "2026-10-19",
+    "ort": [
+     "Amiet",
+     1096.3,
+     425.5
+    ],
+    "q": [
+     {
+      "h": "Al Jazeera",
+      "d": "2026-10-21",
+      "k": "Sender aus Katar, nutzt Agenturen; die Aussage des Offiziers ist anonym und nicht geprüft",
+      "u": "https://www.aljazeera.com/news/2026/10/21/drone-attack-in-disputed-sudan-south-sudan-border-region-kills-at-least-153"
+     },
+     {
+      "h": "Reuters, über Arab News",
+      "d": "2026-10-23",
+      "k": "Agenturrecherche mit Verletzten, Händlern und fünf Diplomaten und Fachleuten, teils anonym",
+      "u": "https://www.arabnews.com/middle-east/drone-strike-on-market-town-exposes-reach-of-trade-fueling-sudan-war-3007963"
+     }
+    ],
+    "satz": "Drohnen treffen einen großen Markt bei Amiet. Ein südsudanesischer Beamter nennt mindestens 153 Tote.",
+    "mehr": "Die UN sprechen von Dutzenden getöteten Zivilisten. Der Markt gehört laut Diplomaten zum Weg, über den die Miliz RSF Treibstoff bekommt.",
+    "offen": "Wer es war. Der Südsudan beschuldigt Sudans Armee, Sudans Regierung bestreitet das. Ein ungenannter sudanesischer Offizier sagt, die Toten seien Kämpfer und Schmuggler gewesen."
+   },
+   {
+    "d": "2026-12-18",
+    "ort": [
+     "Abyei",
+     1096.2,
+     426.6
+    ],
+    "q": [
+     {
+      "h": "Radio Tamazuj",
+      "d": "2026-12-18",
+      "k": "Unabhängiger Sender für beide Sudans; gibt die sudanesische Position wieder, ohne Antwort aus Juba",
+      "u": "https://www.radiotamazuj.org/en/news/article/sudan-renews-rejection-of-abyeis-inclusion-in-south-sudan-polls"
+     },
+     {
+      "h": "Eye Radio, Juba",
+      "d": "2026-12-16",
+      "k": "Sender aus Südsudans Hauptstadt; berichtet, was die Regierung einer UN-Delegation vortrug",
+      "u": "https://eyeradio.org/government-insists-abyei-residents-have-right-to-vote-in-2027-elections/"
+     }
+    ],
+    "st": 8,
+    "satz": {
+     "$": "/text/verlauf/stationen/8/satz"
+    },
+    "mehr": "Der Leiter des sudanesischen Abyei-Ausschusses sagt, das Gebiet gehöre zum Sudan. Er sei zu Gesprächen ohne Vorbedingungen bereit.",
+    "offen": "Zu welchem Land Abyei gehört. Die Abstimmung darüber, die 2005 zugesagt wurde, gab es nie. Südsudans Regierung sagt, die Menschen dort dürften wählen."
+   }
+  ],
+  "alt": "Abyei",
+  "vl": "Sudan und Südsudan",
+  "vo": "Abyei"
+ },
+ "karte": {
+  "id": "abyei",
+  "name": {
+   "$": "/text/name"
+  },
+  "land": {
+   "$": "/text/land"
+  },
+  "region": {
+   "$": "/text/region"
+  },
+  "art": {
+   "$": "/text/art"
+  },
+  "art2": {
+   "$": "/text/art2"
+  },
+  "kurz": {
+   "$": "/text/kurz"
+  },
+  "stand_datum": {
+   "$": "/text/stand_datum"
+  },
+  "beginn_jahr": {
+   "$": "/text/beginn_jahr"
+  },
+  "x": 1096,
+  "y": 426.6,
+  "bekannt": false,
+  "krise": "politik",
+  "unter": "Streit um Land und Macht",
+  "karte": {
+   "wer": "Sudan VS Südsudan",
+   "seit": {
+    "$": "/text/eckdaten/beginn/text"
+   },
+   "warum": "Beide beanspruchen das Gebiet. 1905 kam es zum Norden, doch viele Bewohner wollen zum Süden. Eine Abstimmung wurde versprochen, aber Nord und Süd streiten, wer mitstimmen darf.",
+   "tote": "Belegt: rund 140 Zivilisten, rund 550 Kämpfer. Bei rund 790 weiteren ist es unklar.",
+   "folgen": "Mehr als jeder zweite Mensch hat nicht genug zu essen."
+  },
+  "folgen": [],
+  "neu": "2026-12-18",
+  "sb": 0,
+  "nz": {
+   "d": "2026-12-18",
+   "k": "Streit um Wahl im Südsudan"
+  },
+  "alt": {
+   "$": "/text/alt"
+  },
+  "vl": {
+   "$": "/text/vl"
+  },
+  "vo": {
+   "$": "/text/vo"
+  }
+ },
+ "teilen": {
+  "id": "abyei",
+  "name": {
+   "$": "/text/name"
+  },
+  "land": {
+   "$": "/text/land"
+  },
+  "stand": {
+   "$": "/text/stand_datum"
+  },
+  "x": 1096,
+  "y": 426.6,
+  "seit": {
+   "$": "/text/eckdaten/beginn/text"
+  },
+  "wer": {
+   "$": "/karte/karte/wer"
+  },
+  "warum": {
+   "$": "/karte/karte/warum"
+  },
+  "worum": {
+   "$": "/text/verlauf/worum"
+  },
+  "q": [
+   "Small Arms Survey",
+   "UN-Generalsekretär"
+  ],
+  "st": [
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/0/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/0/satz"
+    },
+    "q": [
+     "Small Arms Survey"
+    ],
+    "f": null,
+    "p": []
+   },
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/1/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/1/satz"
+    },
+    "q": [
+     "Small Arms Survey"
+    ],
+    "f": null,
+    "p": []
+   },
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/2/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/2/satz"
+    },
+    "q": [
+     "Small Arms Survey"
+    ],
+    "f": {
+     "d": "abyei/2/0",
+     "cap": "Südsudan, April 2006: Milizführer und Beobachter der UN-Mission.",
+     "von": "New Zealand Defence Force",
+     "liz": "CC BY 2.0",
+     "a": 0
+    },
+    "p": []
+   },
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/3/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/3/satz"
+    },
+    "q": [
+     "Small Arms Survey"
+    ],
+    "f": null,
+    "p": [
+     [
+      1096.2,
+      426.3
+     ]
+    ]
+   },
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/4/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/4/satz"
+    },
+    "q": [
+     "Small Arms Survey"
+    ],
+    "f": null,
+    "p": [
+     [
+      1096.2,
+      426.3
+     ]
+    ]
+   },
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/5/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/5/satz"
+    },
+    "q": [
+     "UCDP"
+    ],
+    "f": null,
+    "p": [
+     [
+      1096.2,
+      425.6
+     ],
+     [
+      1096.2,
+      426.3
+     ],
+     [
+      1096.2,
+      427
+     ],
+     [
+      1096.9,
+      427.7
+     ],
+     [
+      1096.9,
+      428.4
+     ],
+     [
+      1096.9,
+      430.5
+     ],
+     [
+      1097.6,
+      427
+     ]
+    ]
+   },
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/6/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/6/satz"
+    },
+    "q": [
+     "UN-Generalsekretär",
+     "Reuters"
+    ],
+    "f": null,
+    "p": [
+     [
+      1096.2,
+      425.6
+     ],
+     [
+      1096.2,
+      426.3
+     ]
+    ]
+   },
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/7/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/7/satz"
+    },
+    "q": [
+     "Radio Tamazuj",
+     "Eye Radio"
+    ],
+    "f": {
+     "d": "abyei/7/0",
+     "cap": "Abyei, November 2009: Menschen stehen an, um sich als Wähler eintragen zu lassen.",
+     "von": "Sudan Envoy",
+     "liz": "CC BY 2.0",
+     "a": 1
+    },
+    "p": [
+     [
+      1096.2,
+      425.6
+     ],
+     [
+      1096.2,
+      426.3
+     ]
+    ]
+   },
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/8/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/8/satz"
+    },
+    "q": [
+     "Radio Tamazuj"
+    ],
+    "f": {
+     "d": "abyei/8/0",
+     "cap": "Abyei, November 2009: Ein Ältester der Misseriya spricht über das Schiedsurteil zur Grenze.",
+     "von": "Sudan Envoy",
+     "liz": "CC BY 2.0",
+     "a": 1
+    },
+    "p": [
+     [
+      1096.2,
+      425.6
+     ],
+     [
+      1096.2,
+      426.3
+     ]
+    ]
+   }
+  ],
+  "tote": [
+   {
+    "k": "Zivilisten",
+    "t": {
+     "$": "/text/eckdaten/zivil/text"
+    },
+    "h": ""
+   },
+   {
+    "k": "Soldaten und Kämpfer",
+    "t": {
+     "$": "/text/eckdaten/soldaten/text"
+    },
+    "h": ""
+   },
+   {
+    "k": "Nicht zuzuordnen",
+    "t": {
+     "$": "/text/eckdaten/unklar/text"
+    },
+    "h": ""
+   }
+  ],
+  "totq": [
+   "UCDP"
+  ],
+  "zeitraum": "Januar 2005 bis November 2026, Abyei und Umgebung",
+  "anm": {
+   "$": "/text/eckdaten/anmerkung"
+  },
+  "totst": {
+   "$": "/text/eckdaten/stand"
+  },
+  "narr": [
+   {
+    "n": "Sudan",
+    "t": {
+     "$": "/text/narrative/0/konflikt/text"
+    },
+    "q": [
+     "Radio Tamazuj",
+     "Reuters",
+     "Al Jazeera"
+    ]
+   },
+   {
+    "n": "Südsudan",
+    "t": {
+     "$": "/text/narrative/1/konflikt/text"
+    },
+    "q": [
+     "Eye Radio"
+    ]
+   }
+  ],
+  "n": [
+   [
+    "Abyei",
+    1096.2,
+    426.6
+   ],
+   [
+    "Amiet-Markt",
+    1096.2,
+    425.3
+   ],
+   [
+    "Agok",
+    1097,
+    428.4
+   ]
+  ],
+  "alt": {
+   "$": "/text/alt"
+  },
+  "vl": {
+   "$": "/text/vl"
+  },
+  "vo": {
+   "$": "/text/vo"
+  }
+ },
+ "suche": {
+  "g": [
+   "Sudan",
+   "Südsudan"
+  ],
+  "w": "Abmachungen Abyei Abyei-Ausschusses Abyeis Acute Agenturmeldungen Al-Amin Amiet Awad Brände Chiefs Dinka Diplomaten Drohnenangriff Drohnenangriffe Ernährungskrise Falsches Friedenskomitee Friedenskomitees Friedenstreffen Friedenstruppe Genf Global Gras Handelskammer Initiative Jama Juba Kassels Khartums Krankenhäusern Länderraster Malnutrition Misseriya Misseriya-Hirten Ngok Nord Nuba Offiziell Offizier Pflichtbeiträge Polizisten RSF-Kämpfer Rate Rinder Rindern Sadik Schulessen Staatsgebiet Status Sudans Sätzen Südens Südsudans Tanklaster Tankwagen Treibstoffnetz Trockenzeit UN-Essenshilfe UN-Friedenstruppe UN-Mandat UN-Mitglieder UN-Polizeieinheit UNISFA Unterernährung Usham Viehdiebstahl Vorbedingungen Wahlplanung Wanderung Weide Wohin Übertriebene"
+ }
+}

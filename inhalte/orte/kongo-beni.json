@@ -1,0 +1,1750 @@
+{
+ "id": "kongo-beni",
+ "text": {
+  "id": "kongo-beni",
+  "name": "DR Kongo, Beni und Lubero",
+  "land": "DR Kongo",
+  "region": "Zentralafrika",
+  "lat": 0.3,
+  "lon": 29.3,
+  "alltag_land": "DR Kongo",
+  "art": "krieg",
+  "art2": null,
+  "kurz": "Rund um Beni und Lubero greift die Miliz ADF, die sich zum „Islamischen Staat“ bekennt, seit Jahren Dörfer an. Zwei Armeen stoppen sie nicht.",
+  "beginn_jahr": 2014,
+  "dauer_worte": "So lange, dass Kinder aus der Zeit der ersten großen Angriffe heute Jugendliche sind",
+  "reichweite": "region",
+  "verlauf": {
+   "wo": "Im Osten der Demokratischen Republik Kongo, mitten in Afrika, nahe der Grenze zu Uganda.",
+   "worum": "Eine bewaffnete Gruppe greift Dörfer an, zwei Armeen gehen gegen sie vor.",
+   "menschen": "Viele Familien sind geflohen. Bauern trauen sich nicht auf ihre Felder.",
+   "bleibt": "Die Kämpfer greifen in kleinen Gruppen an vielen Orten an. Zieht die Armee Soldaten ab, sind Dörfer schlechter geschützt.",
+   "gruppen": [
+    {
+     "k": "kaempfer",
+     "typ": "bewaffnete",
+     "name": "Islamistische Kämpfer",
+     "wer": "Ihre Miliz heißt ADF. Sie kommt aus Uganda und gehört zum „Islamischen Staat“.",
+     "will": null,
+     "q": [
+      2,
+      10
+     ],
+     "helfer": [
+      {
+       "wer": "„Islamischer Staat“",
+       "womit": "Der „Islamische Staat“ gibt Geld, Ausbildung und Ausrüstung.",
+       "grund": null,
+       "eigen": null,
+       "q": [
+        2
+       ],
+       "kurz": "Islamischer Staat",
+       "ab": 2019
+      }
+     ],
+     "anders": null
+    },
+    {
+     "k": "familien",
+     "typ": "menschen",
+     "name": "Familien in den Dörfern",
+     "wer": "Bauern und Geflohene rund um die Orte Beni und Lubero",
+     "will": "Sie wollen sichere Felder und mehr Schutz.",
+     "q": [
+      1,
+      6
+     ],
+     "helfer": [
+      {
+       "wer": "Weltgesundheitsorganisation",
+       "womit": "Ihre Leute bringen Hilfe in das Ebola-Gebiet. Zwei Fahrer mit Hilfsgütern wurden getötet.",
+       "grund": "Sie sagt: Ohne ein Ende der Gewalt lässt sich Ebola kaum stoppen.",
+       "eigen": null,
+       "q": [
+        5
+       ],
+       "kurz": "Vereinte Nationen",
+       "ab": 2026
+      }
+     ],
+     "anders": null
+    },
+    {
+     "k": "kongo",
+     "typ": "regierung",
+     "name": "Regierung des Kongo",
+     "wer": "Die Regierung und ihre Armee",
+     "will": "Sie sagt, sie prüfe Warnungen aus den Dörfern und gebe sie schnell weiter.",
+     "q": [
+      2
+     ],
+     "helfer": [
+      {
+       "wer": "Uganda",
+       "womit": "Ugandas Armee kämpft im Kongo mit gegen die Islamisten.",
+       "grund": "Uganda sagt: Seine Armee schützt die Dörfer und auch die eigenen Geschäfte.",
+       "eigen": "Uganda darf im Kongo Straßen bauen. Darüber sollen mehr Waren rollen.",
+       "q": [
+        2,
+        12
+       ],
+       "kurz": null,
+       "ab": 2021
+      },
+      {
+       "wer": "Vereinte Nationen",
+       "womit": "Ihre Friedenstruppe unterstützt Behörden des Kongo. Gegen die Islamisten hilft sie nur begrenzt.",
+       "grund": "Das ist Auftrag der Vereinten Nationen: Ihre Charta verlangt, Frieden zu sichern und bei Not zusammenzuarbeiten.",
+       "eigen": null,
+       "q": [
+        8,
+        13
+       ],
+       "kurz": null
+      }
+     ],
+     "anders": {
+      "text": "Ugandas Soldaten sind auch dort, wo die Islamisten nicht kämpfen. Ein Forscher aus dem Kongo sagt: Dafür gab es keine Erlaubnis. Ugandas Armee sagt: Der Kongo hat darum gebeten.",
+      "q": [
+       12
+      ]
+     }
+    },
+    {
+     "k": "uganda",
+     "typ": "ausland",
+     "name": "Nachbarland Uganda",
+     "wer": "Ugandas Armee kämpft seit 2021 im Kongo mit.",
+     "will": null,
+     "q": [
+      2
+     ],
+     "helfer": [
+      {
+       "wer": "Regierung des Kongo",
+       "womit": "Sie kämpft gemeinsam mit Uganda und erlaubte ihm, Straßen zu bauen.",
+       "grund": null,
+       "eigen": null,
+       "q": [
+        2,
+        12
+       ],
+       "kurz": null,
+       "ab": 2021
+      }
+     ],
+     "anders": {
+      "text": "Berichte der Vereinten Nationen sagen: Uganda hilft auch einer anderen Rebellengruppe, gegen die der Kongo kämpft. Uganda bestreitet das.",
+      "q": [
+       12
+      ]
+     }
+    }
+   ],
+   "stationen": [
+    {
+     "jahr": "1995",
+     "satz": "Kämpfer aus Uganda tun sich im Kongo mit einer zweiten Gruppe zusammen.",
+     "warum": "Ihre Bewegung hat Streit mit der Regierung von Uganda.",
+     "q": [
+      10
+     ],
+     "lage": [
+      [
+       "kaempfer",
+       "streit",
+       "uganda"
+      ]
+     ],
+     "nr": "0",
+     "text": "Die ADF geht aus einer muslimischen Bewegung in Uganda hervor, die mit der Regierung dort Streit hat. 1995 verbündet sie sich im Ostkongo mit einer zweiten Rebellengruppe [10]."
+    },
+    {
+     "jahr": "2014",
+     "satz": "Die Kämpfer greifen nun öfter Menschen in Dörfern an.",
+     "warum": null,
+     "q": [
+      2
+     ],
+     "lage": [
+      [
+       "kaempfer",
+       "gewalt",
+       "familien"
+      ]
+     ],
+     "nr": "1",
+     "beginn": "Massaker der ADF",
+     "text": "Lange treibt die ADF Handel mit der Bevölkerung [10]. 2014 beginnt sie, verstärkt Menschen in Dörfern anzugreifen. Später bekennt sie sich zum „Islamischen Staat“ [2]."
+    },
+    {
+     "jahr": "2020",
+     "satz": "In keinem Jahr seit 2014 sind hier mehr Tote durch Gewalt belegt: rund 1.300.",
+     "warum": null,
+     "q": [
+      "U"
+     ],
+     "lage": [],
+     "nr": "nu",
+     "text": "Die Angriffe halten über Jahre an. 2020 ist das Jahr mit den meisten belegten Toten seit 2014: rund 1.300."
+    },
+    {
+     "jahr": "2021",
+     "satz": "Kongo und Uganda kämpfen nun gemeinsam gegen sie. Die Angriffe gehen trotzdem weiter.",
+     "warum": null,
+     "q": [
+      2,
+      3
+     ],
+     "lage": [
+      [
+       "kongo",
+       "bund",
+       "uganda"
+      ],
+      [
+       "kongo",
+       "kampf",
+       "kaempfer"
+      ],
+      [
+       "uganda",
+       "kampf",
+       "kaempfer"
+      ]
+     ],
+     "nr": "2",
+     "text": "Seit November 2021 gehen die Armeen Kongos und Ugandas gemeinsam gegen die ADF vor. Sie zerstören Lager, doch die Angriffe auf Dörfer hören nicht auf [2][3]."
+    },
+    {
+     "jahr": "2025",
+     "satz": "Die Armee zieht Soldaten ab. Laut Amnesty International nutzen die Kämpfer das aus.",
+     "warum": "Weiter südlich rückt eine andere bewaffnete Gruppe vor.",
+     "q": [
+      8
+     ],
+     "lage": [
+      [
+       "kongo",
+       "kampf",
+       "kaempfer"
+      ],
+      [
+       "kaempfer",
+       "gewalt",
+       "familien"
+      ]
+     ],
+     "nr": "3",
+     "text": "Anfang 2025 rückt weiter südlich die Rebellengruppe M23 vor. Die Armee zieht deshalb Soldaten ab. Das nutzt die ADF laut Amnesty International aus [8]."
+    },
+    {
+     "jahr": "5. November 2026",
+     "satz": "Kämpfer greifen den Ort Cantine und Gesundheitsstationen an, mitten in einem Ebola-Gebiet.",
+     "warum": null,
+     "q": [
+      2
+     ],
+     "lage": [
+      [
+       "kaempfer",
+       "gewalt",
+       "familien"
+      ]
+     ],
+     "nr": "n0",
+     "text": "Zum Krieg kommt eine Seuche: Im November 2026 greift die ADF den Ort Cantine und Gesundheitsstationen an, mitten in einem Ebola-Gebiet [2]."
+    },
+    {
+     "jahr": "2026",
+     "satz": "Es gibt neue Angriffe. Geflohene Familien zögern mit der Rückkehr.",
+     "warum": "Viele haben Angst um ihr Leben.",
+     "q": [
+      1,
+      2,
+      6
+     ],
+     "lage": [
+      [
+       "kaempfer",
+       "gewalt",
+       "familien"
+      ],
+      [
+       "kongo",
+       "kampf",
+       "kaempfer"
+      ],
+      [
+       "uganda",
+       "kampf",
+       "kaempfer"
+      ]
+     ],
+     "nr": "4",
+     "text": "Neue Angriffe folgen. Geflohene Familien zögern mit der Rückkehr, weil sie um ihr Leben fürchten [1][2][6]."
+    },
+    {
+     "jahr": "15. Dezember 2026",
+     "satz": "In Masoya öffnet das Gesundheitszentrum wieder.",
+     "warum": null,
+     "q": [
+      7
+     ],
+     "lage": [],
+     "nr": "n1",
+     "text": "An einzelnen Orten kehrt etwas Versorgung zurück: In Masoya öffnet im Dezember das Gesundheitszentrum wieder [7]."
+    }
+   ]
+  },
+  "entstehung": "Die ADF ging aus einer muslimischen Bewegung in Uganda hervor, die mit der dortigen Regierung in Streit geraten war. 1995 verbündete sie sich im Ostkongo mit einer zweiten Rebellengruppe. Sie trieb Handel mit der Bevölkerung und verdiente an Holz und Gold. [10] 2014 begann sie, verstärkt Zivilisten anzugreifen. Später bekannte sie sich zum „Islamischen Staat“. Seit November 2021 gehen die Armeen Kongos und Ugandas gemeinsam gegen sie vor. [2] Sie zerstörten mehrere Lager, doch die Angriffe auf Dörfer hörten nicht auf. [3] Heute greift die ADF in kleinen, beweglichen Gruppen in einem größeren Gebiet an. [2] Als Anfang 2025 weiter südlich die Rebellen der M23 vorrückten, zog die Armee Soldaten ab. Das nutzte die ADF nach Angaben von Amnesty International aus. [8]",
+  "stand": "Am 21. Dezember blieben in Mabalako im Gebiet Beni viele Häuser und Läden geschlossen. Familien, die im November vor Angriffen der ADF geflohen waren, zögern mit der Rückkehr. [1] Einen Tag zuvor sollen Kämpfer der ADF einen Ort im Gebiet Lubero angegriffen haben. Nach Angaben der Zivilgesellschaft brannten Häuser, Menschen werden vermisst. [11] Am 5. November hatte die Miliz den Ort Cantine und Gesundheitsstationen angegriffen, mitten in einem Ebola-Gebiet. Bewohner mehrerer Orte sagten Human Rights Watch, sie hätten die Behörden Tage oder Wochen vor den Angriffen gewarnt. [2] In Mabalako begrüßen Bewohner, dass nun mehr kongolesische und ugandische Soldaten da sind. [1] In Masoya im Gebiet Lubero öffnete am 15. Dezember das Gesundheitszentrum wieder. [7]",
+  "stand_datum": "2026-12-21",
+  "ausblick": "Der UN-Sicherheitsrat hat das Mandat der Blauhelme bis zum 20. Dezember 2027 verlängert. Sie dürfen der ADF nun auch in neue Gebiete folgen. [4] Die International Crisis Group glaubt nicht, dass Soldaten allein das Problem lösen. Sie rät, das Kriegsrecht aufzuheben, örtliche Friedensarbeit zu stärken und Gespräche mit ADF-Anführern zu prüfen. [3] Besserung wäre daran zu erkennen, dass Warnungen aus den Dörfern Folgen haben und Bauern wieder ernten. Zieht die Armee erneut Truppen ab, um gegen die M23 zu kämpfen, sind Dörfer schlechter geschützt. [2]",
+  "umstritten": "Zur Zahl der Getöteten in Cantine gehen die Angaben weit auseinander: Die Armee nannte anfangs deutlich weniger als später die Weltgesundheitsorganisation und die taz. [2][5][6] Seit wann die ADF zum „Islamischen Staat“ gehört, hängt von der Zählung ab: 2017 erklärte sie ihm die Treue, 2019 nahm er sie offiziell auf. [2]",
+  "blickwinkel": [
+   {
+    "wer": "Gilbert Kambale, Kakaobauer in Beni",
+    "sicht": "Er sagt, viele Bauern hätten Angst um ihr Leben, wenn sie aufs Feld gehen. Manche waren seit Monaten nicht dort. Die ADF ernte den Kakao selbst und nehme das Geld. Die Bauern verlangen, dass zuerst die Felder gesichert werden.",
+    "q": [
+     6
+    ]
+   },
+   {
+    "wer": "Zivilgesellschaft in Mabalako",
+    "sicht": "Ihr Vorsitzender Justin Kavalami sieht die Menschen doppelt bedroht, durch Angriffe und durch Ebola. Er fordert von den Behörden mehr Schutz vor beidem.",
+    "q": [
+     1
+    ]
+   },
+   {
+    "wer": "Kongos Regierung und Militärverwaltung",
+    "sicht": "Die Regierung sagt, Warnungen aus Dörfern würden geprüft und schnell an Polizei und Armee weitergegeben. Der Militärgouverneur will Einsätze in Nord-Kivu und Ituri besser abstimmen.",
+    "q": [
+     2
+    ]
+   },
+   {
+    "wer": "ADF und „Islamischer Staat“, beschrieben von Human Rights Watch",
+    "sicht": "Eine eigene Erklärung der ADF war nicht zu finden. Medien des „Islamischen Staats“ stellten die Getöteten eines Überfalls bei Beni im Mai als christliche Kämpfer dar. Nach Recherchen von Human Rights Watch waren es fast nur Zivilisten.",
+    "q": [
+     2
+    ]
+   }
+  ],
+  "groesse": [
+   {
+    "worte": "Nach dem Angriff auf einen einzigen Ort flohen so viele Menschen, wie eine mittelgroße deutsche Stadt Einwohner hat.",
+    "beleg": {
+     "zahl": "rund 34.000 Geflohene",
+     "bezug": "Angabe der taz, deren Bericht sich auf die Weltgesundheitsorganisation stützt, zum Angriff auf Cantine im November 2026; Mittelstadt bedeutet 20.000 bis 100.000 Einwohner",
+     "stand": "2026-12-07",
+     "q": [
+      5
+     ]
+    }
+   },
+   {
+    "worte": "Viele Familien leben vom Kakao. Wer sich nicht mehr auf sein Feld traut, verliert das Geld, von dem auch die Schule der Kinder bezahlt wird.",
+    "beleg": {
+     "zahl": "etwa 1.200 US-Dollar für 200 bis 300 Kilogramm Kakao",
+     "bezug": "Angabe eines Kakaobauern und Vertreters der Zivilgesellschaft aus Beni",
+     "stand": "2026-11-09",
+     "q": [
+      6
+     ]
+    }
+   },
+   {
+    "worte": "In Masoya war das Gesundheitszentrum einen Monat lang geschlossen. Bei der Wiedereröffnung war erst etwa jeder dritte Mensch aus der Umgebung zurück.",
+    "beleg": {
+     "zahl": "mehr als 30 Prozent der Bevölkerung zurückgekehrt",
+     "bezug": "Schätzung des leitenden Pflegers für das Einzugsgebiet des Zentrums im Gebiet Lubero",
+     "stand": "2026-12-17",
+     "q": [
+      7
+     ]
+    }
+   }
+  ],
+  "warum": {
+   "text": "Amnesty International stellte im Dezember 2025 fest, dass die meisten Angriffe der ADF kaum Schlagzeilen machen. Die Berichte über den Ostkongo drehten sich damals vor allem um Friedensgespräche zum Krieg mit der M23, während in Lubero eine Woche lang Dörfer überfallen wurden. [8] Auf Deutsch berichtet die taz über die ADF, 2026 oft im Zusammenhang mit Ebola, weil die Angriffe die Helfer vertreiben. [5] Die Miliz trifft meist abgelegene Dörfer, immer wieder und nach ähnlichem Muster. So wirkt ein neuer Angriff wie eine Wiederholung und kaum wie eine Nachricht.",
+   "gruende": [
+    "ueberlagerung",
+    "dauer"
+   ],
+   "art": "belegt"
+  },
+  "deutschland": {
+   "text": "Der Menschenrechtsbeauftragte der Bundesregierung, Lars Castellucci, besuchte Ende April 2026 Beni. Nach seinem Bericht hilft Deutschland dort über das Rote Kreuz dem Krankenhaus, über die UN einem Lager für Vertriebene und mit einem Projekt, das frühere Milizionäre in Dörfer aufnimmt. [9]"
+  },
+  "deutsch_lesen": [
+   {
+    "medium": "taz",
+    "titel": "Angriffe der ADF-Miliz in der DR Kongo: Nachts kehren die Killer zurück",
+    "datum": "2026-06-07",
+    "url": "https://taz.de/Angriffe-der-ADF-Miliz-in-der-DR-Kongo/!6184984/"
+   },
+   {
+    "medium": "taz",
+    "titel": "Dutzende Tote in der DR Kongo: Massaker mitten im Ebola-Gebiet",
+    "datum": "2026-11-08",
+    "url": "https://taz.de/Dutzende-Tote-in-der-DR-Kongo/!6228340/"
+   }
+  ],
+  "echo": {
+   "bundestag": {
+    "n": 27,
+    "titel": "„Kongo“"
+   },
+   "wiki": {
+    "n": 111,
+    "titel": "ADF-Konflikt"
+   }
+  },
+  "quellen": [
+   {
+    "n": 1,
+    "titel": "Unsicherheit und Ebola überschatten die Feiertage in Mabalako, Beni (französisch)",
+    "hrsg": "Radio Okapi",
+    "datum": "2026-12-22",
+    "url": "https://www.radiookapi.net/2026/12/22/actualite/securite/linsecurite-et-ebola-assombrissent-les-fetes-de-fin-dannee-mabalako",
+    "typ": "medien",
+    "kontext": "UN-finanzierter Sender im Kongo; gibt Bewohner und den Vorsitzenden der Zivilgesellschaft wieder"
+   },
+   {
+    "n": 2,
+    "titel": "DR Congo: Islamist Armed Group’s Wave of Killings",
+    "hrsg": "Human Rights Watch",
+    "datum": "2026-12-02",
+    "url": "https://www.hrw.org/news/2026/12/02/dr-congo-islamist-armed-groups-wave-of-killings",
+    "typ": "ngo",
+    "kontext": "40 Interviews, fast alle per Telefon, dazu Auskünfte von Regierung und Gouverneur; fordert mehr Schutz"
+   },
+   {
+    "n": 3,
+    "titel": "Fünf Jahre Ugandas Armee im Kongo: International Crisis Group zieht gemischte Bilanz (französisch)",
+    "hrsg": "Radio Okapi",
+    "datum": "2026-12-22",
+    "url": "https://www.radiookapi.net/2026/12/22/actualite/securite/5-ans-apres-le-deploiement-de-lupdf-en-rdc-international-crisis-group",
+    "typ": "medien",
+    "kontext": "UN-finanzierter Sender; fasst den Bericht der Forschungsorganisation vom 18. Dezember zusammen"
+   },
+   {
+    "n": 4,
+    "titel": "Unanimously Adopting Resolution 2845 (2026), Security Council Renews Mandate of Stabilization Mission in Democratic Republic of Congo",
+    "hrsg": "Vereinte Nationen, Sicherheitsrat",
+    "datum": "2026-12-18",
+    "url": "https://press.un.org/en/2026/sc16550.doc.htm",
+    "typ": "un",
+    "kontext": "Offizielle Zusammenfassung der Sitzung mit Aussagen der Mitgliedstaaten; kein Wortprotokoll"
+   },
+   {
+    "n": 5,
+    "titel": "Ebola in der DR Kongo: Ebola-Todeszahlen auf Dreimonatshoch",
+    "hrsg": "taz",
+    "datum": "2026-12-07",
+    "url": "https://taz.de/Ebola-in-der-DR-Kongo/!6236696/",
+    "typ": "medien",
+    "kontext": "Deutsche Tageszeitung; stützt sich vor allem auf Angaben der Weltgesundheitsorganisation"
+   },
+   {
+    "n": 6,
+    "titel": "Die Kakaoernte leidet unter der Gewalt der ADF (französisch)",
+    "hrsg": "Radio France Internationale, über allAfrica",
+    "datum": "2026-11-09",
+    "url": "https://fr.allafrica.com/stories/202611090398.html",
+    "typ": "medien",
+    "kontext": "Französischer Auslandssender; Hauptquelle ist ein betroffener Kakaobauer aus Beni"
+   },
+   {
+    "n": 7,
+    "titel": "Nord-Kivu: Gesundheitszentrum Masoya öffnet nach einem Monat wieder (französisch)",
+    "hrsg": "Radio Okapi",
+    "datum": "2026-12-17",
+    "url": "https://www.radiookapi.net/2026/12/17/actualite/sante/nord-kivu-le-centre-de-sante-de-masoya-rouvre-apres-un-mois-de-fermeture",
+    "typ": "medien",
+    "kontext": "UN-finanzierter Sender im Kongo; Zahlen stammen vom leitenden Pfleger des Zentrums"
+   },
+   {
+    "n": 8,
+    "titel": "“Tell everyone we are being massacred”: overlooked war crimes in the Democratic Republic of the Congo",
+    "hrsg": "Amnesty International",
+    "datum": "2025-12-19",
+    "url": "https://www.amnesty.org/en/latest/news/2025/12/tell-everyone-we-are-being-massacred-overlooked-war-crimes-in-the-democratic-republic-of-the-congo/",
+    "typ": "ngo",
+    "kontext": "Erfahrungsbericht nach einer Recherchereise; will mehr öffentliche Aufmerksamkeit erreichen"
+   },
+   {
+    "n": 9,
+    "titel": "Reisebericht: Demokratische Republik Kongo, April 2026",
+    "hrsg": "Lars Castellucci, Menschenrechtsbeauftragter der Bundesregierung",
+    "datum": "2026-05-08",
+    "url": "https://lars-castellucci.de/medien/2026/05/20260508-Reisebericht-Kongo.pdf",
+    "typ": "staat",
+    "kontext": "Persönlicher Bericht des SPD-Politikers auf eigener Website; wirbt für mehr deutsches Engagement"
+   },
+   {
+    "n": 10,
+    "titel": "L’Est du Congo: la rébellion perdue des ADF-Nalu (Briefing 93)",
+    "hrsg": "International Crisis Group, über ecoi.net",
+    "datum": "2012-12-19",
+    "url": "https://www.ecoi.net/en/file/local/1256898/1226_1356000396_b093-lest-du-congo-la-rebellion-perdue-des-adf-nalu.pdf",
+    "typ": "forschung",
+    "kontext": "Interviews in Kongo und Uganda; Stand 2012, vor den großen Überfällen; erklärt die Herkunft der Gruppe"
+   },
+   {
+    "n": 11,
+    "titel": "Lubero: Dorfchef in Maikengu erschossen (französisch)",
+    "hrsg": "Actualite.cd",
+    "datum": "2026-12-22",
+    "url": "https://actualite.cd/2026/12/22/lubero-un-chef-coutumier-tue-par-balle-maikengu-dans-le-secteur-de-bapere",
+    "typ": "medien",
+    "kontext": "Kongolesisches Onlinemedium; stützt sich auf die örtliche Zivilgesellschaft, ohne amtliche Bestätigung"
+   },
+   {
+    "n": 12,
+    "titel": "Are commercial interests driving Uganda’s military operations in DR Congo?",
+    "hrsg": "Al Jazeera",
+    "datum": "2025-06-17",
+    "url": "https://www.aljazeera.com/news/2025/6/17/are-commercial-interests-driving-ugandas-military-operations-in-dr-congo",
+    "typ": "medien",
+    "kontext": "Sender aus Katar, vom Staat Katar bezahlt. Der Bericht lässt Ugandas Armeesprecher und Forscher aus dem Kongo zu Wort kommen."
+   },
+   {
+    "n": 13,
+    "titel": "Charta der Vereinten Nationen, Kapitel I: Ziele und Grundsätze",
+    "hrsg": "Vereinte Nationen",
+    "datum": "1945-06-26",
+    "url": "https://www.un.org/en/about-us/un-charter/chapter-1",
+    "typ": "un",
+    "kontext": "Gründungsvertrag von 1945. Er nennt die Ziele der Vereinten Nationen, nicht diesen Ort."
+   }
+  ],
+  "opfer": null,
+  "narrative": [
+   {
+    "k": "kaempfer",
+    "konflikt": {
+     "text": "Medien des „Islamischen Staats“ sagen, bei einem Angriff im Mai seien christliche Kämpfer gestorben.",
+     "q": [
+      2
+     ]
+    },
+    "ziele": null,
+    "gegner": null,
+    "unterstuetzer": []
+   },
+   {
+    "k": "uganda",
+    "konflikt": {
+     "text": "Die Armee sagt, sie schütze Dörfer im Kongo und auch Ugandas Geschäfte dort.",
+     "q": [
+      12
+     ]
+    },
+    "ziele": {
+     "text": "Ein Armeesprecher sagt, ohne Ruhe gebe es keinen Handel.",
+     "q": [
+      12
+     ]
+    },
+    "gegner": null,
+    "unterstuetzer": []
+   },
+   {
+    "k": "kongo",
+    "konflikt": {
+     "text": "Die Regierung sagt, Warnungen aus den Dörfern würden geprüft und schnell weitergegeben.",
+     "q": [
+      2
+     ]
+    },
+    "ziele": null,
+    "gegner": null,
+    "unterstuetzer": [
+     {
+      "wer": "Uganda",
+      "konflikt": null,
+      "ziele": {
+       "text": "Uganda sagt, seine Armee schütze die Dörfer und auch die eigenen Geschäfte.",
+       "q": [
+        2,
+        12
+       ]
+      },
+      "gegner": null
+     }
+    ]
+   }
+  ],
+  "befunde": [
+   {
+    "zu": "Islamistische Kämpfer",
+    "text": "Human Rights Watch hat nachgeforscht. Getötet wurden fast nur Menschen ohne Waffen.",
+    "q": [
+     2
+    ]
+   },
+   {
+    "zu": "Familien in den Dörfern",
+    "text": "Human Rights Watch hat Angriffe auf Menschen bei der Feldarbeit untersucht.",
+    "q": [
+     2
+    ]
+   },
+   {
+    "zu": "Regierung des Kongo",
+    "text": "Bewohner mehrerer Orte sagen: Wir haben Tage oder Wochen vorher gewarnt. Die Angriffe kamen trotzdem.",
+    "q": [
+     2
+    ]
+   },
+   {
+    "zu": "Nachbarland Uganda",
+    "text": "Beide Armeen zerstörten Lager der Islamisten. Die Angriffe gehen weiter. Ugandas Armeechef nennt die Gegend an der Grenze sein Einflussgebiet.",
+    "q": [
+     3,
+     12
+    ]
+   }
+  ],
+  "stimmen": [
+   {
+    "wer": "Familien in den Dörfern",
+    "text": "Ein Bauer erzählt: Viele trauen sich nicht auf ihre Felder. Die Kämpfer ernten dort den Kakao und behalten das Geld.",
+    "q": [
+     6
+    ]
+   },
+   {
+    "wer": "Familien in den Dörfern",
+    "text": "Die Bauern verlangen: Zuerst sollen die Felder sicher werden.",
+    "q": [
+     6
+    ]
+   }
+  ],
+  "eckdaten": {
+   "beginn": {
+    "text": "2014",
+    "hinweis": "Massaker der ADF",
+    "q": [
+     2
+    ]
+   },
+   "rechte": [
+    {
+     "text": "Die ADF greift gezielt Dörfer und Menschen auf den Feldern an. Bewohner sagen, sie hätten die Behörden vorher gewarnt.",
+     "q": [
+      2
+     ]
+    }
+   ],
+   "zivil": {
+    "text": "rund 6.900",
+    "von": 6934,
+    "bis": null,
+    "hinweis": "",
+    "q": [
+     "U"
+    ]
+   },
+   "soldaten": {
+    "text": "rund 2.300",
+    "von": 2300,
+    "bis": null,
+    "hinweis": "",
+    "q": [
+     "U"
+    ]
+   },
+   "gezaehlt": {
+    "ab": "Oktober 2014",
+    "bis": "November 2026",
+    "gebiet": "Angriffe der ADF und Kämpfe gegen sie in Nord-Kivu",
+    "gesamt": [
+     8636,
+     10582
+    ]
+   },
+   "anmerkung": "",
+   "quellen": {
+    "U": {
+     "hrsg": "UCDP, Universität Uppsala",
+     "titel": "Georeferenced Event Dataset 26.1 und Monatsdaten bis November 2026 (CC BY 4.0), eigene Auswertung",
+     "datum": "2026-11",
+     "url": "https://ucdp.uu.se/downloads/",
+     "kontext": "Forschungsprogramm in Schweden, das seit Jahrzehnten Kriegstote zählt."
+    }
+   },
+   "stand": "2026-12-23"
+  },
+  "zuletzt": [
+   {
+    "d": "2026-11-05",
+    "ort": [
+     "Cantine",
+     1100.3,
+     494.1
+    ],
+    "q": [
+     {
+      "h": "Al Jazeera",
+      "d": "2026-11-06",
+      "k": "Sender, der vom Staat Katar finanziert wird; gibt örtliche Behörden und die Zivilgesellschaft wieder.",
+      "u": "https://www.aljazeera.com/news/2026/11/6/armed-men-kill-at-least-33-in-village-in-ebola-hit-eastern-drc"
+     },
+     {
+      "h": "Human Rights Watch",
+      "d": "2026-12-02",
+      "k": "40 Interviews, fast alle per Telefon, dazu Auskünfte von Regierung und Gouverneur; fordert mehr Schutz",
+      "u": "https://www.hrw.org/news/2026/12/02/dr-congo-islamist-armed-groups-wave-of-killings"
+     }
+    ],
+    "satz": "Bewaffnete überfallen nachts das Dorf Cantine. Örtliche Stellen melden mindestens 33 Tote.",
+    "mehr": "Die Behörden machen die Miliz ADF verantwortlich. Mehr als 50 Häuser und ein Gesundheitsposten brannten. Rund 180 Patienten flohen, auch Menschen mit Verdacht auf Ebola.",
+    "offen": "Die Zahl der Toten gilt als vorläufig. Bewohner mehrerer Orte sagten Human Rights Watch, sie hätten die Behörden vorher gewarnt."
+   },
+   {
+    "d": "2026-12-18",
+    "ort": [
+     "Nord-Kivu",
+     1101.1,
+     494.5
+    ],
+    "q": [
+     {
+      "h": "Vereinte Nationen, Sicherheitsrat",
+      "d": "2026-12-18",
+      "k": "Offizielle Zusammenfassung der Sitzung mit Aussagen der Mitgliedstaaten; kein Wortprotokoll",
+      "u": "https://press.un.org/en/2026/sc16550.doc.htm"
+     },
+     {
+      "h": "taz",
+      "d": "2026-12-20",
+      "k": "Deutsche Tageszeitung; sprach mit der M23-Führung und wertete Videos der Rebellen aus",
+      "u": "https://taz.de/Neue-Kaempfe-in-DR-Kongo/!6240057/"
+     },
+     {
+      "h": "Actualite.cd",
+      "d": "2026-12-22",
+      "k": "Kongolesisches Onlinemedium; stützt sich auf die örtliche Zivilgesellschaft, ohne amtliche Bestätigung",
+      "u": "https://actualite.cd/2026/12/22/lubero-un-chef-coutumier-tue-par-balle-maikengu-dans-le-secteur-de-bapere"
+     }
+    ],
+    "satz": "Der UN-Sicherheitsrat verlängert die Blauhelm-Mission im Kongo um ein Jahr und stoppt ihren Abzug vorerst.",
+    "mehr": "Alle Mitglieder stimmten zu. Die Blauhelme dürfen auch in Süd-Kivu wieder einen kleinen Stützpunkt einrichten.",
+    "offen": "Ob das die Menschen bei Beni besser schützt. Am 20. Dezember gab es im Gebiet Lubero laut der Zivilgesellschaft wieder einen Angriff, der der ADF zugeschrieben wird."
+   }
+  ],
+  "alt": "Beni und Lubero",
+  "vl": "DR Kongo",
+  "vo": "Beni und Lubero"
+ },
+ "karte": {
+  "id": "kongo-beni",
+  "name": {
+   "$": "/text/name"
+  },
+  "land": {
+   "$": "/text/land"
+  },
+  "region": {
+   "$": "/text/region"
+  },
+  "art": {
+   "$": "/text/art"
+  },
+  "art2": null,
+  "kurz": {
+   "$": "/text/kurz"
+  },
+  "stand_datum": {
+   "$": "/text/stand_datum"
+  },
+  "beginn_jahr": {
+   "$": "/text/beginn_jahr"
+  },
+  "x": 1101.7,
+  "y": 496,
+  "bekannt": false,
+  "krise": "krieg",
+  "karte": {
+   "wer": "Miliz ADF VS Armeen von Kongo und Uganda",
+   "seit": {
+    "$": "/text/eckdaten/beginn/text"
+   },
+   "warum": "Die ADF entstand im Streit mit Ugandas Regierung und zog in den Ostkongo. Seit 2014 greift sie verstärkt Dörfer an, später bekannte sie sich zum „Islamischen Staat“. Zwei Armeen konnten sie nicht stoppen.",
+   "tote": "Belegt: rund 6.900 Zivilisten, rund 2.300 Kämpfer.",
+   "folgen": "Gesundheitsstationen und Häuser wurden angegriffen. Rund 34.000 flohen nach einem einzigen Angriff."
+  },
+  "folgen": [
+   "hunger",
+   "flucht"
+  ],
+  "neu": "2026-12-22",
+  "sb": 28,
+  "nz": {
+   "d": "2026-12-18",
+   "k": "UN verlängern Einsatz",
+   "o": "DR Kongo, Beni"
+  },
+  "alt": {
+   "$": "/text/alt"
+  },
+  "vl": {
+   "$": "/text/vl"
+  },
+  "vo": {
+   "$": "/text/vo"
+  }
+ },
+ "teilen": {
+  "id": "kongo-beni",
+  "name": {
+   "$": "/text/name"
+  },
+  "land": {
+   "$": "/text/land"
+  },
+  "stand": {
+   "$": "/text/stand_datum"
+  },
+  "x": 1101.7,
+  "y": 496,
+  "seit": {
+   "$": "/text/eckdaten/beginn/text"
+  },
+  "wer": {
+   "$": "/karte/karte/wer"
+  },
+  "warum": {
+   "$": "/karte/karte/warum"
+  },
+  "worum": {
+   "$": "/text/verlauf/worum"
+  },
+  "q": [
+   "International Crisis Group",
+   "Human Rights Watch",
+   "Radio Okapi",
+   "Amnesty International"
+  ],
+  "st": [
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/0/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/0/satz"
+    },
+    "q": [
+     "International Crisis Group"
+    ],
+    "f": null,
+    "p": []
+   },
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/1/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/1/satz"
+    },
+    "q": [
+     "Human Rights Watch"
+    ],
+    "f": null,
+    "p": [
+     [
+      1102.5,
+      492.1
+     ],
+     [
+      1102.5,
+      493.5
+     ],
+     [
+      1102.5,
+      494.2
+     ],
+     [
+      1103.2,
+      492.1
+     ],
+     [
+      1103.2,
+      492.8
+     ],
+     [
+      1103.2,
+      493.5
+     ],
+     [
+      1103.9,
+      492.8
+     ],
+     [
+      1104.6,
+      492.1
+     ],
+     [
+      1104.6,
+      492.8
+     ],
+     [
+      1104.6,
+      493.5
+     ]
+    ]
+   },
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/2/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/2/satz"
+    },
+    "q": [
+     "UCDP"
+    ],
+    "f": null,
+    "p": [
+     [
+      1101.8,
+      492.1
+     ],
+     [
+      1101.8,
+      492.8
+     ],
+     [
+      1101.8,
+      493.5
+     ],
+     [
+      1102.5,
+      492.1
+     ],
+     [
+      1102.5,
+      492.8
+     ],
+     [
+      1102.5,
+      493.5
+     ],
+     [
+      1102.5,
+      494.2
+     ],
+     [
+      1102.5,
+      495.6
+     ],
+     [
+      1102.5,
+      496.3
+     ],
+     [
+      1103.2,
+      492.1
+     ],
+     [
+      1103.2,
+      492.8
+     ],
+     [
+      1103.2,
+      493.5
+     ],
+     [
+      1103.2,
+      494.2
+     ],
+     [
+      1103.2,
+      494.9
+     ],
+     [
+      1103.2,
+      495.6
+     ],
+     [
+      1103.2,
+      496.3
+     ],
+     [
+      1103.2,
+      499.1
+     ],
+     [
+      1103.9,
+      491.4
+     ],
+     [
+      1103.9,
+      492.1
+     ],
+     [
+      1103.9,
+      492.8
+     ],
+     [
+      1103.9,
+      493.5
+     ],
+     [
+      1103.9,
+      494.9
+     ],
+     [
+      1103.9,
+      495.6
+     ],
+     [
+      1103.9,
+      497
+     ],
+     [
+      1104.6,
+      491.4
+     ],
+     [
+      1104.6,
+      492.8
+     ],
+     [
+      1104.6,
+      494.2
+     ],
+     [
+      1104.6,
+      494.9
+     ],
+     [
+      1105.3,
+      493.5
+     ]
+    ]
+   },
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/3/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/3/satz"
+    },
+    "q": [
+     "Human Rights Watch",
+     "Radio Okapi"
+    ],
+    "f": null,
+    "p": [
+     [
+      1101.8,
+      492.1
+     ],
+     [
+      1101.8,
+      492.8
+     ],
+     [
+      1101.8,
+      493.5
+     ],
+     [
+      1101.8,
+      495.6
+     ],
+     [
+      1102.5,
+      492.1
+     ],
+     [
+      1102.5,
+      492.8
+     ],
+     [
+      1102.5,
+      493.5
+     ],
+     [
+      1102.5,
+      494.2
+     ],
+     [
+      1102.5,
+      494.9
+     ],
+     [
+      1102.5,
+      496.3
+     ],
+     [
+      1102.5,
+      497
+     ],
+     [
+      1102.5,
+      497.7
+     ],
+     [
+      1103.2,
+      492.1
+     ],
+     [
+      1103.2,
+      492.8
+     ],
+     [
+      1103.2,
+      493.5
+     ],
+     [
+      1103.2,
+      494.9
+     ],
+     [
+      1103.2,
+      495.6
+     ],
+     [
+      1103.2,
+      496.3
+     ],
+     [
+      1103.2,
+      497.7
+     ],
+     [
+      1103.9,
+      494.9
+     ],
+     [
+      1103.9,
+      495.6
+     ],
+     [
+      1103.9,
+      496.3
+     ],
+     [
+      1103.9,
+      497
+     ],
+     [
+      1104.6,
+      491.4
+     ],
+     [
+      1104.6,
+      492.1
+     ],
+     [
+      1104.6,
+      492.8
+     ],
+     [
+      1104.6,
+      494.2
+     ],
+     [
+      1104.6,
+      494.9
+     ]
+    ]
+   },
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/4/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/4/satz"
+    },
+    "q": [
+     "Amnesty International"
+    ],
+    "f": null,
+    "p": [
+     [
+      1095.5,
+      496.3
+     ],
+     [
+      1096.9,
+      494.2
+     ],
+     [
+      1096.9,
+      494.9
+     ],
+     [
+      1096.9,
+      495.6
+     ],
+     [
+      1096.9,
+      496.3
+     ],
+     [
+      1097.6,
+      495.6
+     ],
+     [
+      1097.6,
+      497
+     ],
+     [
+      1098.3,
+      494.9
+     ],
+     [
+      1098.3,
+      495.6
+     ],
+     [
+      1098.3,
+      497.7
+     ],
+     [
+      1099,
+      494.2
+     ],
+     [
+      1099,
+      494.9
+     ],
+     [
+      1099,
+      495.6
+     ],
+     [
+      1099,
+      496.3
+     ],
+     [
+      1099,
+      497
+     ],
+     [
+      1099.7,
+      495.6
+     ],
+     [
+      1099.7,
+      496.3
+     ],
+     [
+      1099.7,
+      497
+     ],
+     [
+      1099.7,
+      497.7
+     ],
+     [
+      1099.7,
+      498.4
+     ],
+     [
+      1100.4,
+      495.6
+     ],
+     [
+      1100.4,
+      496.3
+     ],
+     [
+      1100.4,
+      497.7
+     ],
+     [
+      1100.4,
+      500.5
+     ],
+     [
+      1100.4,
+      502.6
+     ],
+     [
+      1101.1,
+      499.8
+     ],
+     [
+      1101.8,
+      494.9
+     ],
+     [
+      1102.5,
+      492.1
+     ],
+     [
+      1102.5,
+      492.8
+     ],
+     [
+      1102.5,
+      493.5
+     ],
+     [
+      1102.5,
+      494.2
+     ],
+     [
+      1103.2,
+      492.1
+     ],
+     [
+      1103.2,
+      492.8
+     ],
+     [
+      1103.2,
+      493.5
+     ],
+     [
+      1103.2,
+      494.2
+     ],
+     [
+      1103.2,
+      495.6
+     ],
+     [
+      1103.9,
+      491.4
+     ],
+     [
+      1103.9,
+      494.9
+     ],
+     [
+      1104.6,
+      494.9
+     ]
+    ]
+   },
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/5/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/5/satz"
+    },
+    "q": [
+     "Human Rights Watch"
+    ],
+    "f": null,
+    "p": [
+     [
+      1094.8,
+      495.6
+     ],
+     [
+      1096.9,
+      494.2
+     ],
+     [
+      1096.9,
+      496.3
+     ],
+     [
+      1099,
+      494.9
+     ],
+     [
+      1099,
+      495.6
+     ],
+     [
+      1099.7,
+      494.9
+     ],
+     [
+      1099.7,
+      497.7
+     ],
+     [
+      1100.4,
+      496.3
+     ],
+     [
+      1101.1,
+      494.2
+     ],
+     [
+      1101.1,
+      494.9
+     ],
+     [
+      1101.1,
+      495.6
+     ],
+     [
+      1101.1,
+      499.8
+     ],
+     [
+      1101.8,
+      492.1
+     ],
+     [
+      1101.8,
+      492.8
+     ],
+     [
+      1101.8,
+      493.5
+     ],
+     [
+      1102.5,
+      492.1
+     ],
+     [
+      1102.5,
+      493.5
+     ],
+     [
+      1102.5,
+      494.2
+     ],
+     [
+      1103.2,
+      492.1
+     ],
+     [
+      1103.2,
+      492.8
+     ],
+     [
+      1103.2,
+      493.5
+     ],
+     [
+      1103.2,
+      494.2
+     ],
+     [
+      1103.9,
+      491.4
+     ]
+    ]
+   },
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/6/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/6/satz"
+    },
+    "q": [
+     "Radio Okapi",
+     "Human Rights Watch",
+     "Radio France Internationale"
+    ],
+    "f": null,
+    "p": [
+     [
+      1094.8,
+      495.6
+     ],
+     [
+      1096.9,
+      494.2
+     ],
+     [
+      1096.9,
+      496.3
+     ],
+     [
+      1099,
+      494.9
+     ],
+     [
+      1099,
+      495.6
+     ],
+     [
+      1099.7,
+      494.9
+     ],
+     [
+      1099.7,
+      497.7
+     ],
+     [
+      1100.4,
+      496.3
+     ],
+     [
+      1101.1,
+      494.2
+     ],
+     [
+      1101.1,
+      494.9
+     ],
+     [
+      1101.1,
+      495.6
+     ],
+     [
+      1101.1,
+      499.8
+     ],
+     [
+      1101.8,
+      492.1
+     ],
+     [
+      1101.8,
+      492.8
+     ],
+     [
+      1101.8,
+      493.5
+     ],
+     [
+      1102.5,
+      492.1
+     ],
+     [
+      1102.5,
+      493.5
+     ],
+     [
+      1102.5,
+      494.2
+     ],
+     [
+      1103.2,
+      492.1
+     ],
+     [
+      1103.2,
+      492.8
+     ],
+     [
+      1103.2,
+      493.5
+     ],
+     [
+      1103.2,
+      494.2
+     ],
+     [
+      1103.9,
+      491.4
+     ]
+    ]
+   },
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/7/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/7/satz"
+    },
+    "q": [
+     "Radio Okapi"
+    ],
+    "f": null,
+    "p": [
+     [
+      1094.8,
+      495.6
+     ],
+     [
+      1096.9,
+      494.2
+     ],
+     [
+      1096.9,
+      496.3
+     ],
+     [
+      1099,
+      494.9
+     ],
+     [
+      1099,
+      495.6
+     ],
+     [
+      1099.7,
+      494.9
+     ],
+     [
+      1099.7,
+      497.7
+     ],
+     [
+      1100.4,
+      496.3
+     ],
+     [
+      1101.1,
+      494.2
+     ],
+     [
+      1101.1,
+      494.9
+     ],
+     [
+      1101.1,
+      495.6
+     ],
+     [
+      1101.1,
+      499.8
+     ],
+     [
+      1101.8,
+      492.1
+     ],
+     [
+      1101.8,
+      492.8
+     ],
+     [
+      1101.8,
+      493.5
+     ],
+     [
+      1102.5,
+      492.1
+     ],
+     [
+      1102.5,
+      493.5
+     ],
+     [
+      1102.5,
+      494.2
+     ],
+     [
+      1103.2,
+      492.1
+     ],
+     [
+      1103.2,
+      492.8
+     ],
+     [
+      1103.2,
+      493.5
+     ],
+     [
+      1103.2,
+      494.2
+     ],
+     [
+      1103.9,
+      491.4
+     ]
+    ]
+   }
+  ],
+  "tote": [
+   {
+    "k": "Zivilisten",
+    "t": {
+     "$": "/text/eckdaten/zivil/text"
+    },
+    "h": ""
+   },
+   {
+    "k": "Soldaten und Kämpfer",
+    "t": {
+     "$": "/text/eckdaten/soldaten/text"
+    },
+    "h": ""
+   }
+  ],
+  "totq": [
+   "UCDP"
+  ],
+  "zeitraum": "Oktober 2014 bis November 2026, Angriffe der ADF und Kämpfe gegen sie in Nord-Kivu",
+  "anm": "",
+  "totst": {
+   "$": "/text/eckdaten/stand"
+  },
+  "narr": [
+   {
+    "n": {
+     "$": "/text/verlauf/gruppen/0/name"
+    },
+    "t": {
+     "$": "/text/narrative/0/konflikt/text"
+    },
+    "q": [
+     "Human Rights Watch"
+    ]
+   },
+   {
+    "n": {
+     "$": "/text/verlauf/gruppen/3/name"
+    },
+    "t": {
+     "$": "/text/narrative/1/konflikt/text"
+    },
+    "q": [
+     "Al Jazeera"
+    ]
+   },
+   {
+    "n": {
+     "$": "/text/verlauf/gruppen/2/name"
+    },
+    "t": {
+     "$": "/text/narrative/2/konflikt/text"
+    },
+    "q": [
+     "Human Rights Watch"
+    ]
+   }
+  ],
+  "n": [
+   [
+    "Kasese",
+    1106,
+    496.9
+   ],
+   [
+    "Beni",
+    1102.6,
+    494.6
+   ],
+   [
+    "Oicha",
+    1102.9,
+    493
+   ],
+   [
+    "Butembo",
+    1101.6,
+    497.2
+   ]
+  ],
+  "alt": {
+   "$": "/text/alt"
+  },
+  "vl": {
+   "$": "/text/vl"
+  },
+  "vo": {
+   "$": "/text/vo"
+  }
+ },
+ "suche": {
+  "g": [
+   "Islamistische Kämpfer",
+   "Regierung des Kongo",
+   "Nachbarland Uganda"
+  ],
+  "w": "ADF-Anführern Armeechef Armeesprecher Beni Cantine Castellucci Darüber Ebola Ebola-Gebiet Einflussgebiet Einzugsgebiet Fahrer Feldarbeit Friedensarbeit Friedenstruppe Gesundheitsstationen Gesundheitszentrum Getötet Gilbert Hilfsgütern Holz Ituri Justin Kakao Kakaobauer Kakaobauern Kambale Kavalami Kilogramm Kongos Kriegsrecht Lars Lubero Läden Mabalako Masoya Menschenrechtsbeauftragte Militärgouverneur Militärverwaltung Milizionäre Mittelstadt Muster Nord-Kivu Ostkongo Pflegers Recherchen Rote Treue Ugandas Vertreters Vorsitzender Warnungen Weiter Weltgesundheitsorganisation Wiedereröffnung Wiederholung Zentrums Zieht Zivilgesellschaft Zusammenhang Überfalls"
+ }
+}

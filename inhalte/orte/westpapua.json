@@ -1,0 +1,1477 @@
+{
+ "id": "westpapua",
+ "text": {
+  "id": "westpapua",
+  "name": "Indonesien, Westpapua",
+  "land": "Indonesien",
+  "region": "Südostasien und Pazifik",
+  "lat": -4.1,
+  "lon": 138.9,
+  "alltag_land": "Indonesien",
+  "art": "krieg",
+  "art2": "herrschaft",
+  "kurz": "Im Westen der Insel Neuguinea kämpfen Indonesiens Armee und Papua-Rebellen. Viele Dorfbewohner sind geflohen, und Beobachter von außen kommen kaum hinein.",
+  "beginn_jahr": 1969,
+  "dauer_worte": "Wer bei der umstrittenen Abstimmung geboren wurde, ist heute Ende fünfzig",
+  "reichweite": "region",
+  "verlauf": {
+   "wo": "Neuguinea ist eine große Insel nördlich von Australien. Ihr Westen gehört zu Indonesien.",
+   "worum": "Viele Einheimische wollen neu abstimmen, ob ihre Heimat zu Indonesien gehört.",
+   "menschen": "Viele Dorfbewohner sind vor Soldaten geflohen. Auch Zugezogene haben nach Angriffen ihr Zuhause verloren.",
+   "bleibt": "Viele Einheimische erkennen die alte Abstimmung nicht an. Streit gibt es auch um Land für Minen und Plantagen.",
+   "gruppen": [
+    {
+     "k": "regierung",
+     "typ": "regierung",
+     "name": "Indonesiens Regierung",
+     "wer": "Sie regiert auch den Westen der Insel. Ihre Armee ist dort im Einsatz.",
+     "will": "Sie verspricht Sicherheit und Wohlstand.",
+     "q": [
+      8,
+      3
+     ],
+     "helfer": [
+      {
+       "wer": "Westliche Länder und Südkorea",
+       "womit": "Italien, die Vereinigten Staaten, Frankreich, Deutschland und Südkorea verkaufen Waffen an ganz Indonesien.",
+       "grund": null,
+       "eigen": null,
+       "q": [
+        10
+       ],
+       "kurz": "Waffenverkäufer",
+       "ab": 2021
+      },
+      {
+       "wer": "Indien und China",
+       "womit": "Beide bauten 2026 die Zusammenarbeit mit Indonesiens Armee aus. Indien verkauft Raketen.",
+       "grund": null,
+       "eigen": "Mit China vereinbarte Indonesien auch Zusammenarbeit bei Rohstoffen, Energie und Technik.",
+       "q": [
+        4
+       ],
+       "kurz": "Indien und China",
+       "ab": 2026
+      },
+      {
+       "wer": "Europäische Union",
+       "womit": "Sie hat ein großes Handelsabkommen mit Indonesien vereinbart. Waffen oder Soldaten gehören nicht dazu.",
+       "grund": "Befürworter sagen: Firmen in Europa sparen viel Geld bei Zöllen.",
+       "eigen": "Laut einem Bericht kann das Abkommen Europa Rohstoffe sichern. Indonesien hat sehr viel Nickel für Batterien.",
+       "q": [
+        9
+       ],
+       "kurz": null
+      }
+     ],
+     "anders": {
+      "text": "Das Parlament der EU sorgt sich um die Gewalt in Westpapua. Dem Abkommen stimmte es trotzdem zu.",
+      "q": [
+       9
+      ]
+     }
+    },
+    {
+     "k": "rebellen",
+     "typ": "bewaffnete",
+     "name": "Papua-Rebellen",
+     "wer": "Sie nennen sich Westpapua-Befreiungsarmee, kurz TPNPB.",
+     "will": "Sie drohen mit Vergeltung, falls Papua weiter angegriffen werden.",
+     "q": [
+      5,
+      2
+     ],
+     "helfer": [],
+     "anders": null
+    },
+    {
+     "k": "papua",
+     "typ": "menschen",
+     "name": "Einheimische Papua",
+     "wer": "Die Menschen, die von der Insel stammen. Viele Dorfbewohner sind auf der Flucht.",
+     "will": "Geflohene wollen, dass die Soldaten abziehen.",
+     "q": [
+      3
+     ],
+     "helfer": [
+      {
+       "wer": "Salomonen, Marshallinseln und Vanuatu",
+       "womit": "Sie verlangen, dass die Vereinten Nationen Westpapua besuchen und prüfen dürfen.",
+       "grund": "Sie sagen: Seit Jahrzehnten gibt es Berichte über schwere Verstöße gegen Menschenrechte.",
+       "eigen": null,
+       "q": [
+        4
+       ],
+       "kurz": "Pazifikstaaten",
+       "ab": 2026
+      },
+      {
+       "wer": "Kirchen und Verwandte",
+       "womit": "Sie nehmen Geflohene auf und teilen Essen.",
+       "grund": null,
+       "eigen": null,
+       "q": [
+        3
+       ],
+       "kurz": "Kirchen, Verwandte",
+       "ab": 2026
+      }
+     ],
+     "anders": null
+    },
+    {
+     "k": "zugezogene",
+     "typ": "menschen",
+     "name": "Zugezogene Familien",
+     "wer": "Menschen aus anderen Teilen Indonesiens. Manche führten dort lange einen Laden.",
+     "will": "Zwei Betroffene wollen nicht mehr zurückkehren.",
+     "q": [
+      7
+     ],
+     "helfer": [
+      {
+       "wer": "Polizei, Armee, Kirchen und Moscheen",
+       "womit": "Sie nahmen viele Geflohene auf und gaben ihnen Schutz.",
+       "grund": null,
+       "eigen": null,
+       "q": [
+        7
+       ],
+       "kurz": null
+      }
+     ],
+     "anders": null
+    }
+   ],
+   "stationen": [
+    {
+     "jahr": "1949",
+     "satz": "Indonesien wird unabhängig. Den Westen Neuguineas behalten die Niederlande zunächst.",
+     "warum": null,
+     "q": [
+      6
+     ],
+     "lage": [],
+     "nr": "n0",
+     "text": "Neuguinea ist geteilt. Als Indonesien 1949 unabhängig wird, behalten die Niederlande den Westen der Insel zunächst [6]."
+    },
+    {
+     "jahr": "1962",
+     "satz": "Ein Vertrag spricht das Gebiet Indonesien zu. Die Menschen sollen später selbst abstimmen.",
+     "warum": "Vorher haben es die Niederlande beherrscht.",
+     "q": [
+      6
+     ],
+     "lage": [],
+     "nr": "0",
+     "text": "1962 spricht ein Vertrag, den die USA vermitteln, das Gebiet Indonesien zu. Die Bevölkerung soll später selbst entscheiden [6]."
+    },
+    {
+     "jahr": "1969",
+     "satz": "Nur wenige ausgewählte Papua dürfen abstimmen, und zwar öffentlich. Alle stimmen für Indonesien.",
+     "warum": null,
+     "q": [
+      6,
+      8
+     ],
+     "lage": [
+      [
+       "papua",
+       "streit",
+       "regierung"
+      ]
+     ],
+     "nr": "1",
+     "beginn": {
+      "$": "/text/eckdaten/beginn/hinweis"
+     },
+     "text": "1969 wählen indonesische Behörden dafür gut tausend Papua aus. Sie stimmen öffentlich ab, alle für Indonesien. Viele Papua erkennen das nicht an und verlangen eine neue Abstimmung [6][8]."
+    },
+    {
+     "jahr": "2025",
+     "satz": "In keinem Jahr seit 1989 sind hier mehr Tote durch Gewalt belegt: rund 140.",
+     "warum": null,
+     "q": [
+      "U"
+     ],
+     "lage": [],
+     "nr": "nu",
+     "text": "Eine bewaffnete Gruppe kämpft gegen den Staat [5]. 2025 ist das Jahr mit den meisten belegten Toten seit 1989: rund 140."
+    },
+    {
+     "jahr": "2026",
+     "satz": "Armee und Rebellen kämpfen im Hochland. Dorfbewohner fliehen. Auch die Rebellen töten Unbeteiligte.",
+     "warum": "Gestritten wird auch um Land für Minen, Holz und Plantagen.",
+     "q": [
+      5,
+      3,
+      4,
+      2
+     ],
+     "lage": [
+      [
+       "rebellen",
+       "kampf",
+       "regierung"
+      ],
+      [
+       "regierung",
+       "druck",
+       "papua"
+      ]
+     ],
+     "nr": "2",
+     "text": "2026 kämpfen Armee und Rebellen im Hochland, Dorfbewohner fliehen. Auch die Rebellen töten Unbeteiligte. Gestritten wird auch um Land für Minen, Holz und Plantagen [2][3][4][5]."
+    },
+    {
+     "jahr": "2026",
+     "satz": "Eine Menge greift ein Wohnheim von Papua an. Danach greifen Gruppen von Papua Zugezogene an.",
+     "warum": "Im Netz verbreitet sich eine falsche, viel zu hohe Zahl von Toten.",
+     "q": [
+      2,
+      7,
+      8
+     ],
+     "lage": [
+      [
+       "papua",
+       "streit",
+       "zugezogene"
+      ],
+      [
+       "rebellen",
+       "kampf",
+       "regierung"
+      ]
+     ],
+     "nr": "3",
+     "text": "Auch zwischen Papua und Zugezogenen kommt es zu Gewalt: Eine Menge greift ein Wohnheim von Papua an, danach greifen Gruppen von Papua Zugezogene an. Im Netz kursiert eine falsche, viel zu hohe Zahl von Toten [2][7][8]."
+    },
+    {
+     "jahr": "21. Dezember 2026",
+     "satz": "Indonesiens Menschenrechtskommission verlangt mehr Aufsicht über die Gewalt von Sicherheitskräften.",
+     "warum": null,
+     "q": [
+      1
+     ],
+     "lage": [],
+     "nr": "n1",
+     "text": "Im Dezember verlangt Indonesiens Menschenrechtskommission mehr Aufsicht über die Gewalt von Sicherheitskräften [1]."
+    }
+   ]
+  },
+  "entstehung": "Die Insel Neuguinea ist geteilt. Der Osten ist der Staat Papua-Neuguinea. Der Westen gehört zu Indonesien und wird oft Westpapua genannt. Ihn behielten die Niederlande zunächst, als Indonesien 1949 unabhängig wurde. Ein Abkommen von 1962, das die USA vermittelten, sprach ihn Indonesien zu. Die Bevölkerung sollte später selbst entscheiden [6]. 1969 wählten indonesische Behörden dafür gut tausend Papua aus. Diese stimmten öffentlich und einstimmig für Indonesien [6]. Viele Papua erkennen das nicht an und verlangen eine neue Abstimmung [8]. Eine bewaffnete Gruppe, die Westpapua-Befreiungsarmee TPNPB, kämpft gegen den Staat [5]. Gestritten wird auch über Rassismus und über Land, das für Bergbau, Holz und Plantagen genommen wird [2].",
+  "stand": "Am 21. Dezember 2026 zog Indonesiens staatliche Menschenrechtskommission Komnas HAM Jahresbilanz. Papua gehört zu ihren neun Schwerpunkten. Für Proteste im ganzen Land verlangt sie mehr Aufsicht über die Gewalt von Sicherheitskräften [1]. Am 1. Dezember hatte eine Menge in Kendari auf Sulawesi ein Wohnheim von Papua-Studierenden angegriffen. Danach verbreitete sich im Netz eine falsche, viel zu hohe Todeszahl. In Wamena und anderen Orten griffen Gruppen von Papua daraufhin Zugewanderte aus anderen Landesteilen an. Viele flohen, und die Regierung schickte mehr Sicherheitskräfte [2][7]. Im Hochland geht zugleich der längere Krieg weiter. Nach Angaben von Human Rights Monitor fliehen dort Dorfbewohner vor Einsätzen der Armee. Soldaten nutzen demnach Schulen, Kliniken und Kirchen als Posten [3]. Auch die Rebellen töten Zivilisten, darunter Staatsbedienstete [4][5].",
+  "stand_datum": "2026-12-21",
+  "ausblick": "Vizepräsident Andi Amran Sulaiman hat Wamena schnelle Hilfe beim Wiederaufbau zugesagt. Zugleich plant die Regierung weitere Militärkommandos in Papua [8]. Viel hängt davon ab, ob sie mit Unabhängigkeitsgruppen spricht. 2027 treffen sich die Staaten Melanesiens. Bis dahin wünschen sie sich einen Bericht des UN-Menschenrechtsbüros, wofür Indonesien erst Zugang gewähren müsste [4]. Besserung wäre daran erkennbar, dass UN, Rotes Kreuz und Medien hineindürfen. Schlimmer würde es, wenn die TPNPB ihre Drohung mit Vergeltung wahr macht [2].",
+  "umstritten": "Human Rights Monitor zählt mehr als 133.000 Vertriebene, zum Teil ungeprüft [3]. Staatliche Stellen nannten im Juli rund 122.000 und im Oktober rund 124.000 [3][4]. Auch die Polizeiangaben zu den Toten vom Dezember ließen sich nicht unabhängig prüfen [11].",
+  "blickwinkel": [
+   {
+    "wer": "Geflohene und protestierende Papua",
+    "sicht": "Geflohene aus dem Gebiet der Korowai verlangten im Oktober, dass die Soldaten abziehen. Yobee Yance demonstrierte im Dezember vor dem UN-Büro in Jakarta und beklagt Ausgrenzung und Angst vor dem Militär. Die Gruppe dort will eine neue Abstimmung.",
+    "q": [
+     3,
+     8
+    ]
+   },
+   {
+    "wer": "Zugewanderte Familien aus Wamena",
+    "sicht": "Rindu Hutapea führte dort fast fünfzehn Jahre lang einen Laden und verstand sich gut mit den Nachbarn. Nun ist das Haus abgebrannt, und ein Neuanfang in Wamena kommt nicht mehr infrage. Auch Siti Sumiati will mit ihrer Familie nicht zurück.",
+    "q": [
+     7
+    ]
+   },
+   {
+    "wer": "Indonesiens Regierung",
+    "sicht": "Vizepräsident Amran sagt, Sicherheitskräfte allein reichten nicht. Er verspricht Sicherheit und Wohlstand. Kritik von Pazifikstaaten, die einen UN-Besuch fordern, wies Indonesien zurück. Glaubwürdigen Vorwürfen gehe man mit eigenen Stellen nach.",
+    "q": [
+     8,
+     4
+    ]
+   },
+   {
+    "wer": "Bewaffnete Gruppe TPNPB",
+    "sicht": "Sprecher Sebby Sambom bestreitet eine Schuld an den Ausschreitungen. Er droht aber mit Vergeltung, falls Papua weiter angegriffen werden. Im Juli hatte die Gruppe angekündigt, offen gegen Staatsbedienstete vorzugehen.",
+    "q": [
+     2,
+     5
+    ]
+   }
+  ],
+  "groesse": [
+   {
+    "worte": "Auf der Flucht sind etwa zwei Drittel so viele Menschen, wie in Kassel leben.",
+    "beleg": {
+     "zahl": "mehr als 133.006 Vertriebene",
+     "bezug": "Zählung von Human Rights Monitor; Kassel hat rund 200.000 Einwohner (133.006 : 200.000 = 67 %). Die Zahl ist umstritten.",
+     "stand": "2026-11-30",
+     "q": [
+      3
+     ]
+    }
+   },
+   {
+    "worte": "Über den Anschluss an Indonesien durfte damals nur etwa einer von achthundert Menschen abstimmen.",
+    "beleg": {
+     "zahl": "1.022 ausgewählte Papua",
+     "bezug": "Gemessen an geschätzt 800.000 Einwohnern im Jahr 1969 (800.000 : 1.022 = rund 783)",
+     "stand": "1969-08",
+     "q": [
+      6
+     ]
+    }
+   },
+   {
+    "worte": "Nach Angaben einer örtlichen Jugendbewegung sind im Bezirk Intan Jaya neun von zehn Schulgebäuden nicht nutzbar.",
+    "beleg": {
+     "zahl": "52 von 57 Schulgebäuden",
+     "bezug": "Angabe der örtlichen Studierenden- und Jugendbewegung GPMI-I, wiedergegeben von Human Rights Monitor (52 : 57 = 91 %)",
+     "stand": "2026-09",
+     "q": [
+      3
+     ]
+    }
+   }
+  ],
+  "warum": {
+   "text": "Über die Ausschreitungen Anfang Dezember berichteten auf Deutsch unter anderem SRF und ORF. Zur Flucht aus den Dörfern im Hochland, die seit Jahren andauert, fanden wir auf Deutsch kaum etwas. Ausländische Journalisten brauchen für Papua eine Sondererlaubnis [11]. UN und Rotes Kreuz haben keinen Zugang zu den Vertriebenen [3]. Die Geflohenen sind auf Verwandte und Kirchen angewiesen und werden meist nicht einmal registriert [3]. Ihre Stimmen erreichen uns fast nur über Organisationen. Unbequem ist das Thema auch, weil die EU mit Indonesien gerade ihren Handel ausbaut und dort Rohstoffe wie Nickel sucht [9].",
+   "gruende": [
+    "zugang",
+    "dauer",
+    "verstrickung"
+   ],
+   "art": "einschätzung"
+  },
+  "deutschland": {
+   "text": "Das EU-Parlament stimmte im Dezember 2026 einem Handelsabkommen mit Indonesien zu. Zugleich äußerte es Sorge über Gewalt und Vertreibung in Westpapua [9]. Deutschland genehmigte 2013 den Verkauf von 103 Leopard-Panzern an Indonesien [10]. Einen Einsatz dieser Panzer in Westpapua fanden wir nicht belegt."
+  },
+  "deutsch_lesen": [
+   {
+    "medium": "SRF",
+    "titel": "Unabhängigkeitskonflikt in West-Papua eskaliert – dutzende Tote",
+    "datum": "2026-12-04",
+    "url": "https://www.srf.ch/news/international/nach-protesten-unabhaengigkeitskonflikt-in-west-papua-eskaliert-dutzende-tote"
+   },
+   {
+    "medium": "ORF",
+    "titel": "Dutzende Tote bei Ausschreitungen in Indonesien",
+    "datum": "2026-12-04",
+    "url": "https://orf.at/stories/3450051/"
+   }
+  ],
+  "echo": {
+   "bundestag": {
+    "n": 0,
+    "titel": "„Westpapua“"
+   },
+   "wiki": {
+    "n": 812,
+    "titel": "Papuakonflikt"
+   }
+  },
+  "quellen": [
+   {
+    "n": 1,
+    "titel": "Komnas HAM catat beragam tantangan penegakan HAM selama 2026 (indonesisch)",
+    "hrsg": "Antara",
+    "datum": "2026-12-22",
+    "url": "https://ambon.antaranews.com/berita/360149/komnas-ham-catat-beragam-tantangan-penegakan-ham-selama-2026",
+    "typ": "medien",
+    "kontext": "Staatliche Nachrichtenagentur Indonesiens; gibt die Jahresbilanz der Menschenrechtskommission wieder"
+   },
+   {
+    "n": 2,
+    "titel": "Violence in Indonesia’s Papua Provinces Sparks Unrest",
+    "hrsg": "Human Rights Watch",
+    "datum": "2026-12-17",
+    "url": "https://www.hrw.org/news/2026/12/17/violence-in-indonesias-papua-provinces-sparks-unrest",
+    "typ": "ngo",
+    "kontext": "Menschenrechtsorganisation; stützt sich auf Medien, Polizeiangaben und Kontakte, fordert Zugang"
+   },
+   {
+    "n": 3,
+    "titel": "IDP Update November ’26: Security operations and new troop deployments trigger more displacements across West Papua",
+    "hrsg": "Human Rights Monitor",
+    "datum": "2026-11",
+    "url": "https://humanrightsmonitor.org/reports/idp-update-november26-security-operations-and-new-troop-deployments-trigger-further-displacements-across-west-papua/",
+    "typ": "ngo",
+    "kontext": "Zählt nach Angaben örtlicher Kontakte, Kirchen und Medien; ein Teil ist nicht überprüft"
+   },
+   {
+    "n": 4,
+    "titel": "Papua Monitor Q3 2026: Conflict escalates, civic space shrinks as Pacific leaders renew calls for UN access",
+    "hrsg": "Human Rights Monitor",
+    "datum": "2026-10-26",
+    "url": "https://humanrightsmonitor.org/reports/papua-monitor-q3-2026-conflict-escalates-civic-space-shrinks-as-pacific-leaders-renew-calls-for-un-access/",
+    "typ": "ngo",
+    "kontext": "Vierteljahresbericht; setzt sich für die Rechte der Papua ein und nennt Gewalt beider Seiten"
+   },
+   {
+    "n": 5,
+    "titel": "Who pays the price as a shift in rebel strategy escalates Papua’s conflict?",
+    "hrsg": "ACLED",
+    "datum": "2026-10-20",
+    "url": "https://acleddata.com/expert-comment/who-pays-price-shift-rebel-strategy-escalates-papuas-conflict",
+    "typ": "forschung",
+    "kontext": "Unabhängige Datensammlung zu Gewalt weltweit; wertet vor allem Medienberichte aus"
+   },
+   {
+    "n": 6,
+    "titel": "Indonesia’s 1969 Takeover of West Papua Not by “Free Choice”",
+    "hrsg": "National Security Archive, George-Washington-Universität",
+    "datum": "2004-07-09",
+    "url": "https://nsarchive2.gwu.edu/NSAEBB/NSAEBB128/index.htm",
+    "typ": "forschung",
+    "kontext": "Forschungsarchiv; wertet freigegebene Akten der US-Regierung aus"
+   },
+   {
+    "n": 7,
+    "titel": "After fleeing deadly unrest in Indonesia’s Papua, displaced residents face uncertain future",
+    "hrsg": "The Jakarta Post / Asia News Network",
+    "datum": "2026-12-16",
+    "url": "https://asianews.network/after-fleeing-deadly-unrest-in-indonesias-papua-displaced-residents-face-uncertain-future/",
+    "typ": "medien",
+    "kontext": "Indonesische Zeitung; Gespräche mit Geflohenen aus Wamena, vor allem mit Zugewanderten"
+   },
+   {
+    "n": 8,
+    "titel": "Indonesian VP Amran promises recovery as Papuans demand justice",
+    "hrsg": "The Jakarta Post / The Star",
+    "datum": "2026-12-15",
+    "url": "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/12/15/indonesian-vp-amran-promises-recovery-as-papuans-demand-justice",
+    "typ": "medien",
+    "kontext": "Indonesische Zeitung; lässt Regierung, Protestierende und Fachleute zu Wort kommen"
+   },
+   {
+    "n": 9,
+    "titel": "EU–Indonesia trade deal: Cheaper exports, critical minerals and green dilemma",
+    "hrsg": "EU Perspectives",
+    "datum": "2026-12-16",
+    "url": "https://euperspectives.eu/2026/12/eu-indonesia-trade-deal-parliament-critical-materials/",
+    "typ": "medien",
+    "kontext": "Nachrichtenportal zur EU-Politik; berichtet über die Abstimmung im EU-Parlament"
+   },
+   {
+    "n": 10,
+    "titel": "Länderbericht Indonesien: Informationen zu den Europäischen Kriterien für Rüstungsexporte",
+    "hrsg": "bicc (Bonn International Centre for Conflict Studies)",
+    "datum": "2026-10",
+    "url": "https://www.ruestungsexport.info/user/pages/04.laenderberichte/indonesien/Indonesien.pdf",
+    "typ": "forschung",
+    "kontext": "Friedensforschungsinstitut; prüft Länder an den europäischen Regeln für Waffenexporte"
+   },
+   {
+    "n": 11,
+    "titel": "At least 62 killed in Indonesia’s Papua riots as thousands flee violence",
+    "hrsg": "The Nation (Thailand), nach Reuters",
+    "datum": "2026-12-04",
+    "url": "https://www.nationthailand.com/news/asean/40074279",
+    "typ": "medien",
+    "kontext": "Thailändische Zeitung; fasst Reuters und Polizeiangaben zusammen, nennt Grenzen der Prüfung"
+   }
+  ],
+  "opfer": null,
+  "narrative": [
+   {
+    "k": "regierung",
+    "konflikt": {
+     "text": "Der Vizepräsident sagt, der Staat lasse sein Volk nie im Stich.",
+     "q": [
+      4,
+      8
+     ]
+    },
+    "ziele": {
+     "text": "Er sagt, Papua brauche Sicherheit und Wohlstand, nicht nur Soldaten.",
+     "q": [
+      4,
+      8
+     ]
+    },
+    "gegner": {
+     "text": "Die Regierung weist Kritik aus dem Ausland zurück.",
+     "q": [
+      4,
+      8
+     ]
+    },
+    "unterstuetzer": [
+     {
+      "wer": "Europäische Union",
+      "konflikt": null,
+      "ziele": {
+       "text": "Befürworter in der EU sagen, Firmen in Europa sparten viel Geld bei Zöllen.",
+       "q": [
+        9
+       ]
+      },
+      "gegner": null
+     }
+    ]
+   },
+   {
+    "k": "rebellen",
+    "konflikt": {
+     "text": "Die Rebellen weisen zurück, an den Unruhen schuld zu sein.",
+     "q": [
+      2,
+      5
+     ]
+    },
+    "ziele": null,
+    "gegner": {
+     "text": "Sie drohen bei Angriffen auf Papua mit Vergeltung.",
+     "q": [
+      2,
+      5
+     ]
+    },
+    "unterstuetzer": []
+   }
+  ],
+  "befunde": [
+   {
+    "zu": "Indonesiens Regierung",
+    "text": "Die Regierung verspricht Aufbau. Beobachter berichten: Soldaten nutzen Schulen und Kirchen als Posten. Geflohene bekommen vom Staat kaum Hilfe.",
+    "q": [
+     3,
+     5
+    ]
+   },
+   {
+    "zu": "Papua-Rebellen",
+    "text": "Auslöser waren laut Human Rights Watch ein Angriff auf ein Wohnheim und falsche Meldungen. Belegt sind tödliche Angriffe der Rebellen auf Beamte. Angriffe auf Zivilisten sind nach dem Kriegsrecht verboten.",
+    "q": [
+     2,
+     5
+    ]
+   },
+   {
+    "zu": "Einheimische Papua",
+    "text": "1969 stimmten nur rund tausend ausgesuchte Menschen ab. Auch westliche Beobachter glaubten damals, dass die meisten unabhängig sein wollten.",
+    "q": [
+     6,
+     8
+    ]
+   },
+   {
+    "zu": "Zugezogene Familien",
+    "text": "Tausende mussten im Dezember 2026 fliehen, die meisten waren Zugezogene. Viele Häuser und Läden brannten.",
+    "q": [
+     7,
+     11
+    ]
+   }
+  ],
+  "stimmen": [
+   {
+    "wer": "Einheimische Papua",
+    "text": "Viele sagen: Die Soldaten sollen gehen. Die Abstimmung von 1969 war nicht frei. Es soll eine neue geben.",
+    "q": [
+     3,
+     8
+    ]
+   },
+   {
+    "wer": "Einheimische Papua",
+    "text": "Ein Demonstrant sagt: Seit 1969 leben sie am Rand. Immer mehr Soldaten machen vielen Angst.",
+    "q": [
+     8
+    ]
+   },
+   {
+    "wer": "Zugezogene Familien",
+    "text": "Ein Vater erzählt: Er lebte viele Jahre gut mit den Nachbarn. Dann verletzten ihn Randalierer und zündeten sein Haus an.",
+    "q": [
+     7
+    ]
+   }
+  ],
+  "eckdaten": {
+   "beginn": {
+    "text": "1969",
+    "hinweis": "Umstrittene Abstimmung über den Anschluss",
+    "q": [
+     6,
+     8
+    ]
+   },
+   "rechte": [
+    {
+     "text": "Soldaten nutzen Schulen, Kliniken und Kirchen als Posten.",
+     "q": [
+      3
+     ]
+    },
+    {
+     "text": "Rebellen griffen Beamte tödlich an.",
+     "q": [
+      5
+     ]
+    }
+   ],
+   "zivil": {
+    "text": "rund 330",
+    "von": 331,
+    "bis": null,
+    "hinweis": "",
+    "q": [
+     "U"
+    ]
+   },
+   "soldaten": {
+    "text": "rund 340",
+    "von": 344,
+    "bis": null,
+    "hinweis": "",
+    "q": [
+     "U"
+    ]
+   },
+   "unklar": {
+    "text": "63",
+    "von": 63,
+    "bis": null,
+    "hinweis": "",
+    "q": [
+     "U"
+    ]
+   },
+   "gezaehlt": {
+    "ab": "Januar 1989",
+    "bis": "November 2026",
+    "gebiet": "indonesischer Teil Neuguineas",
+    "gesamt": [
+     551,
+     921
+    ]
+   },
+   "anmerkung": "Die Datenbank beginnt 1989. Tote aus den Jahren 1969 bis 1988 fehlen.",
+   "quellen": {
+    "U": {
+     "hrsg": "UCDP, Universität Uppsala",
+     "titel": "Georeferenced Event Dataset 26.1 und Monatsdaten bis November 2026 (CC BY 4.0), eigene Auswertung",
+     "datum": "2026-11",
+     "url": "https://ucdp.uu.se/downloads/",
+     "kontext": "Forschungsprogramm in Schweden, das seit Jahrzehnten Kriegstote zählt."
+    }
+   },
+   "stand": "2026-12-23"
+  },
+  "zuletzt": [
+   {
+    "d": "2026-12-01",
+    "ort": [
+     "Kendari",
+     1618.8,
+     527.9
+    ],
+    "q": [
+     {
+      "h": "Human Rights Watch",
+      "d": "2026-12-17",
+      "k": "Menschenrechtsorganisation; stützt sich auf Medien, Polizeiangaben und Kontakte, fordert Zugang",
+      "u": "https://www.hrw.org/news/2026/12/17/violence-in-indonesias-papua-provinces-sparks-unrest"
+     }
+    ],
+    "st": 5,
+    "satz": "In Kendari greift eine Menge ein Wohnheim von Papua-Studierenden an. Zwei Menschen sterben, Dutzende werden verletzt.",
+    "mehr": "Im Netz verbreitet sich eine falsche, viel höhere Totenzahl. Danach greifen Gruppen in Papua Zugezogene an. Die Polizei nennt 62 Tote, Zehntausende fliehen.",
+    "offen": "Ob bewaffnete Gruppen beteiligt waren. Einige Politiker sagen das, ein Sprecher der Rebellen weist es zurück."
+   },
+   {
+    "d": "2026-12-21",
+    "ort": [
+     "Jakarta",
+     1530.7,
+     544.6
+    ],
+    "q": [
+     {
+      "h": "Antara",
+      "d": "2026-12-22",
+      "k": "Staatliche Nachrichtenagentur Indonesiens; gibt die Jahresbilanz der Menschenrechtskommission wieder",
+      "u": "https://ambon.antaranews.com/berita/360149/komnas-ham-catat-beragam-tantangan-penegakan-ham-selama-2026"
+     }
+    ],
+    "st": 6,
+    "satz": {
+     "$": "/text/verlauf/stationen/6/satz"
+    },
+    "mehr": "Papua gehört in ihrer Jahresbilanz zu neun Schwerpunkten.",
+    "offen": "Ob die Regierung die Forderung umsetzt."
+   }
+  ],
+  "alt": "Westpapua",
+  "vl": "Indonesien",
+  "vo": "Westpapua"
+ },
+ "karte": {
+  "id": "westpapua",
+  "name": {
+   "$": "/text/name"
+  },
+  "land": {
+   "$": "/text/land"
+  },
+  "region": {
+   "$": "/text/region"
+  },
+  "art": {
+   "$": "/text/art"
+  },
+  "art2": {
+   "$": "/text/art2"
+  },
+  "kurz": {
+   "$": "/text/kurz"
+  },
+  "stand_datum": {
+   "$": "/text/stand_datum"
+  },
+  "beginn_jahr": {
+   "$": "/text/beginn_jahr"
+  },
+  "x": 1709.7,
+  "y": 528.9,
+  "bekannt": false,
+  "krise": "krieg",
+  "karte": {
+   "wer": "Indonesiens Armee VS Papua-Rebellen (TPNPB)",
+   "seit": {
+    "$": "/text/eckdaten/beginn/text"
+   },
+   "warum": "1969 stimmten nur rund 1.000 von Indonesien ausgesuchte Papua über den Anschluss ab, öffentlich und einstimmig. Viele erkennen das nicht an und verlangen eine neue Abstimmung.",
+   "tote": "Belegt: rund 330 Zivilisten, rund 340 Kämpfer, gezählt ab 1989.",
+   "folgen": "Rund 133.000 Vertriebene, die Zahl ist umstritten."
+  },
+  "folgen": [
+   "flucht"
+  ],
+  "neu": "2026-12-22",
+  "sb": 67,
+  "nz": {
+   "d": "2026-12-21",
+   "k": "Kommission fordert Aufsicht",
+   "o": "Indonesien, Papua"
+  },
+  "alt": {
+   "$": "/text/alt"
+  },
+  "vl": {
+   "$": "/text/vl"
+  },
+  "vo": {
+   "$": "/text/vo"
+  }
+ },
+ "teilen": {
+  "id": "westpapua",
+  "name": {
+   "$": "/text/name"
+  },
+  "land": {
+   "$": "/text/land"
+  },
+  "stand": {
+   "$": "/text/stand_datum"
+  },
+  "x": 1709.7,
+  "y": 528.9,
+  "seit": {
+   "$": "/text/eckdaten/beginn/text"
+  },
+  "wer": {
+   "$": "/karte/karte/wer"
+  },
+  "warum": {
+   "$": "/karte/karte/warum"
+  },
+  "worum": {
+   "$": "/text/verlauf/worum"
+  },
+  "q": [
+   "National Security Archive",
+   "The Jakarta Post / The Star",
+   "ACLED",
+   "Human Rights Watch"
+  ],
+  "st": [
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/0/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/0/satz"
+    },
+    "q": [
+     "National Security Archive"
+    ],
+    "f": null,
+    "p": []
+   },
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/1/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/1/satz"
+    },
+    "q": [
+     "National Security Archive"
+    ],
+    "f": null,
+    "p": []
+   },
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/2/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/2/satz"
+    },
+    "q": [
+     "National Security Archive",
+     "The Jakarta Post / The Star"
+    ],
+    "f": {
+     "d": "westpapua/2/0",
+     "cap": "West-Neuguinea, 1965: Der Posten des indonesischen Gouverneurs geht an Frans Kaisiepo über.",
+     "von": "Perpustakaan Nasional Republik Indonesia",
+     "liz": "gemeinfrei",
+     "a": 1
+    },
+    "p": []
+   },
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/3/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/3/satz"
+    },
+    "q": [
+     "UCDP"
+    ],
+    "f": null,
+    "p": [
+     [
+      1668.1,
+      504.7
+     ],
+     [
+      1674.4,
+      508.2
+     ],
+     [
+      1675.8,
+      511
+     ],
+     [
+      1676.5,
+      508.2
+     ],
+     [
+      1690.5,
+      523.6
+     ],
+     [
+      1691.2,
+      523.6
+     ],
+     [
+      1694,
+      527.8
+     ],
+     [
+      1694,
+      528.5
+     ],
+     [
+      1694.7,
+      523.6
+     ],
+     [
+      1695.4,
+      528.5
+     ],
+     [
+      1697.5,
+      523.6
+     ],
+     [
+      1698.2,
+      526.4
+     ],
+     [
+      1698.9,
+      525
+     ],
+     [
+      1698.9,
+      526.4
+     ],
+     [
+      1699.6,
+      524.3
+     ],
+     [
+      1699.6,
+      526.4
+     ],
+     [
+      1701.7,
+      528.5
+     ],
+     [
+      1703.8,
+      527.1
+     ],
+     [
+      1704.5,
+      525.7
+     ],
+     [
+      1704.5,
+      526.4
+     ],
+     [
+      1705.2,
+      525
+     ],
+     [
+      1705.2,
+      525.7
+     ],
+     [
+      1705.2,
+      530.6
+     ],
+     [
+      1705.2,
+      539
+     ],
+     [
+      1705.9,
+      528.5
+     ],
+     [
+      1706.6,
+      530.6
+     ],
+     [
+      1706.6,
+      532.7
+     ],
+     [
+      1707.3,
+      527.8
+     ],
+     [
+      1708.7,
+      532.7
+     ],
+     [
+      1709.4,
+      537.6
+     ],
+     [
+      1710.1,
+      529.2
+     ],
+     [
+      1710.1,
+      529.9
+     ],
+     [
+      1710.8,
+      546.7
+     ],
+     [
+      1712.2,
+      534.8
+     ],
+     [
+      1712.9,
+      526.4
+     ],
+     [
+      1712.9,
+      527.1
+     ],
+     [
+      1712.9,
+      529.9
+     ],
+     [
+      1713.6,
+      531.3
+     ],
+     [
+      1715,
+      535.5
+     ],
+     [
+      1715.7,
+      536.2
+     ],
+     [
+      1717.1,
+      536.2
+     ],
+     [
+      1717.8,
+      534.8
+     ],
+     [
+      1719.9,
+      533.4
+     ],
+     [
+      1720.6,
+      517.3
+     ]
+    ]
+   },
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/4/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/4/satz"
+    },
+    "q": [
+     "ACLED",
+     "Human Rights Monitor",
+     "Human Rights Watch"
+    ],
+    "f": null,
+    "p": [
+     [
+      1674.4,
+      507.5
+     ],
+     [
+      1674.4,
+      508.2
+     ],
+     [
+      1674.4,
+      508.9
+     ],
+     [
+      1693.3,
+      522.2
+     ],
+     [
+      1694,
+      527.8
+     ],
+     [
+      1694,
+      528.5
+     ],
+     [
+      1696.8,
+      532
+     ],
+     [
+      1697.5,
+      523.6
+     ],
+     [
+      1699.6,
+      525.7
+     ],
+     [
+      1699.6,
+      529.9
+     ],
+     [
+      1701.7,
+      523.6
+     ],
+     [
+      1702.4,
+      528.5
+     ],
+     [
+      1702.4,
+      529.2
+     ],
+     [
+      1703.1,
+      530.6
+     ],
+     [
+      1704.5,
+      525.7
+     ],
+     [
+      1705.9,
+      525.7
+     ],
+     [
+      1705.9,
+      530.6
+     ],
+     [
+      1706.6,
+      532.7
+     ],
+     [
+      1710.1,
+      529.2
+     ],
+     [
+      1712.2,
+      534.8
+     ],
+     [
+      1713.6,
+      531.3
+     ],
+     [
+      1715,
+      536.9
+     ],
+     [
+      1715,
+      561.4
+     ],
+     [
+      1715.7,
+      536.2
+     ],
+     [
+      1717.1,
+      528.5
+     ]
+    ]
+   },
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/5/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/5/satz"
+    },
+    "q": [
+     "Human Rights Watch",
+     "The Jakarta Post / Asia News Network",
+     "The Jakarta Post / The Star"
+    ],
+    "f": null,
+    "p": [
+     [
+      1674.4,
+      507.5
+     ],
+     [
+      1674.4,
+      508.2
+     ],
+     [
+      1674.4,
+      508.9
+     ],
+     [
+      1693.3,
+      522.2
+     ],
+     [
+      1694,
+      527.8
+     ],
+     [
+      1694,
+      528.5
+     ],
+     [
+      1696.8,
+      532
+     ],
+     [
+      1697.5,
+      523.6
+     ],
+     [
+      1699.6,
+      525.7
+     ],
+     [
+      1699.6,
+      529.9
+     ],
+     [
+      1701.7,
+      523.6
+     ],
+     [
+      1702.4,
+      528.5
+     ],
+     [
+      1702.4,
+      529.2
+     ],
+     [
+      1703.1,
+      530.6
+     ],
+     [
+      1704.5,
+      525.7
+     ],
+     [
+      1705.9,
+      525.7
+     ],
+     [
+      1705.9,
+      530.6
+     ],
+     [
+      1706.6,
+      532.7
+     ],
+     [
+      1710.1,
+      529.2
+     ],
+     [
+      1712.2,
+      534.8
+     ],
+     [
+      1713.6,
+      531.3
+     ],
+     [
+      1715,
+      536.9
+     ],
+     [
+      1715,
+      561.4
+     ],
+     [
+      1715.7,
+      536.2
+     ],
+     [
+      1717.1,
+      528.5
+     ]
+    ]
+   },
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/6/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/6/satz"
+    },
+    "q": [
+     "Antara"
+    ],
+    "f": {
+     "d": "westpapua/6/0",
+     "cap": "New York, 25. September 2026: Protest für Westpapua vor den Vereinten Nationen.",
+     "von": "Sashimi-b",
+     "liz": "CC BY 4.0",
+     "a": 0
+    },
+    "p": [
+     [
+      1674.4,
+      507.5
+     ],
+     [
+      1674.4,
+      508.2
+     ],
+     [
+      1674.4,
+      508.9
+     ],
+     [
+      1693.3,
+      522.2
+     ],
+     [
+      1694,
+      527.8
+     ],
+     [
+      1694,
+      528.5
+     ],
+     [
+      1696.8,
+      532
+     ],
+     [
+      1697.5,
+      523.6
+     ],
+     [
+      1699.6,
+      525.7
+     ],
+     [
+      1699.6,
+      529.9
+     ],
+     [
+      1701.7,
+      523.6
+     ],
+     [
+      1702.4,
+      528.5
+     ],
+     [
+      1702.4,
+      529.2
+     ],
+     [
+      1703.1,
+      530.6
+     ],
+     [
+      1704.5,
+      525.7
+     ],
+     [
+      1705.9,
+      525.7
+     ],
+     [
+      1705.9,
+      530.6
+     ],
+     [
+      1706.6,
+      532.7
+     ],
+     [
+      1710.1,
+      529.2
+     ],
+     [
+      1712.2,
+      534.8
+     ],
+     [
+      1713.6,
+      531.3
+     ],
+     [
+      1715,
+      536.9
+     ],
+     [
+      1715,
+      561.4
+     ],
+     [
+      1715.7,
+      536.2
+     ],
+     [
+      1717.1,
+      528.5
+     ]
+    ]
+   }
+  ],
+  "tote": [
+   {
+    "k": "Zivilisten",
+    "t": {
+     "$": "/text/eckdaten/zivil/text"
+    },
+    "h": ""
+   },
+   {
+    "k": "Soldaten und Kämpfer",
+    "t": {
+     "$": "/text/eckdaten/soldaten/text"
+    },
+    "h": ""
+   },
+   {
+    "k": "Nicht zuzuordnen",
+    "t": {
+     "$": "/text/eckdaten/unklar/text"
+    },
+    "h": ""
+   }
+  ],
+  "totq": [
+   "UCDP"
+  ],
+  "zeitraum": "Januar 1989 bis November 2026, indonesischer Teil Neuguineas",
+  "anm": {
+   "$": "/text/eckdaten/anmerkung"
+  },
+  "totst": {
+   "$": "/text/eckdaten/stand"
+  },
+  "narr": [
+   {
+    "n": {
+     "$": "/text/verlauf/gruppen/0/name"
+    },
+    "t": {
+     "$": "/text/narrative/0/konflikt/text"
+    },
+    "q": [
+     "Human Rights Monitor",
+     "The Jakarta Post / The Star"
+    ]
+   },
+   {
+    "n": {
+     "$": "/text/verlauf/gruppen/1/name"
+    },
+    "t": {
+     "$": "/text/narrative/1/konflikt/text"
+    },
+    "q": [
+     "Human Rights Watch",
+     "ACLED"
+    ]
+   }
+  ],
+  "n": [
+   [
+    "Kenyam",
+    1706.4,
+    532.7
+   ],
+   [
+    "Jayapura",
+    1720.2,
+    517.2
+   ]
+  ],
+  "alt": {
+   "$": "/text/alt"
+  },
+  "vl": {
+   "$": "/text/vl"
+  },
+  "vo": {
+   "$": "/text/vo"
+  }
+ },
+ "suche": {
+  "g": [
+   "Indonesiens Regierung",
+   "Papua-Rebellen"
+  ],
+  "w": "Amran Andi Anschluss Aufsicht Ausgrenzung Ausländische Ausschreitungen Australien Batterien Befürworter Belegt Demonstrant Drohung EU-Parlament Energie GPMI-I Gemessen Gestritten Glaubwürdigen Handelsabkommen Hochland Holz Hutapea Immer Indonesien Indonesiens Intan Italien Jahresbilanz Jakarta Jaya Jugendbewegung Kendari Komnas Korowai Kriegsrecht Kritik Laden Leopard-Panzern Läden Marshallinseln Melanesiens Menge Militärkommandos Monitor Moscheen Neuanfang Neuguinea Neuguineas Nickel Niederlande Panzer Papua Papua-Neuguinea Papua-Rebellen Papua-Studierenden Pazifikstaaten Plantagen Polizeiangaben Randalierer Rassismus Rindu Rohstoffen Rotes Salomonen Sambom Schlimmer Schulgebäuden Schwerpunkten Sebby Siti Sondererlaubnis Sorge Staatliche Staatsbedienstete Stich Studierenden- Sulaiman Sulawesi Sumiati Südkorea TPNPB Todeszahl UN-Besuch UN-Büro UN-Menschenrechtsbüros Unabhängigkeitsgruppen Unbequem Unruhen Vanuatu Vergeltung Verkauf Verstöße Verwandte Vizepräsident Waffenverkäufer Wamena Westliche Westpapua Westpapua-Befreiungsarmee Wohlstand Wohnheim Yance Yobee Zugewanderte Zugezogene Zöllen"
+ }
+}

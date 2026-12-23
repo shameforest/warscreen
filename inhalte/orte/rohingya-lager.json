@@ -1,0 +1,2046 @@
+{
+ "id": "rohingya-lager",
+ "text": {
+  "id": "rohingya-lager",
+  "name": "Bangladesch, Rohingya-Lager Cox’s Bazar",
+  "land": "Bangladesch",
+  "region": "Zentral- und Südasien",
+  "lat": 21.2,
+  "lon": 92.1,
+  "alltag_land": "Bangladesch",
+  "art": "zuflucht",
+  "art2": "versorgung",
+  "kurz": "Rohingya aus Myanmar leben in Bangladesch in riesigen Lagern. Zurück können sie nicht, das Hilfsgeld schrumpft, und wer neu ankommt, wird kaum noch registriert.",
+  "beginn_jahr": 2017,
+  "dauer_worte": "Wer kurz nach der Flucht im Lager geboren wurde, ist heute neun Jahre alt",
+  "reichweite": "grenzen",
+  "verlauf": {
+   "wo": "Bangladesch liegt in Südasien. Das Nachbarland Myanmar ist die Heimat der Geflüchteten.",
+   "worum": "Eine muslimische Minderheit ist aus Myanmar geflohen und lebt in riesigen Lagern.",
+   "menschen": "Sie dürfen nicht arbeiten und brauchen Hilfe. Viele bekommen jetzt weniger Essen.",
+   "bleibt": "In Myanmar sind ihnen Sicherheit und Bürgerrechte nicht zugesagt. Zugleich zahlen andere Länder weniger Hilfe.",
+   "gruppen": [
+    {
+     "k": "rohingya",
+     "typ": "menschen",
+     "name": "Geflüchtete Familien",
+     "wer": "Sie sind Rohingya, eine muslimische Minderheit aus Myanmar.",
+     "will": "Sie wollen nur zurück, wenn sie sicher sind und Bürgerrechte haben.",
+     "q": [
+      1,
+      9
+     ],
+     "helfer": [
+      {
+       "wer": "Vereinte Nationen",
+       "womit": "Ihre Hilfswerke geben Essen und Schutz. Wer nicht registriert ist, bekommt nichts.",
+       "grund": "Das ist Auftrag der Vereinten Nationen: Ihre Charta verlangt, Frieden zu sichern und bei Not zusammenzuarbeiten.",
+       "eigen": null,
+       "q": [
+        3,
+        4,
+        14
+       ],
+       "kurz": null,
+       "ab": 2017
+      },
+      {
+       "wer": "Bangladesch",
+       "womit": "Es nahm sie auf. Arbeiten dürfen sie dort aber nicht.",
+       "grund": null,
+       "eigen": null,
+       "q": [
+        9,
+        11
+       ],
+       "kurz": null,
+       "ab": 2017
+      }
+     ],
+     "anders": {
+      "text": "Bangladesch will, dass sie zurückgehen. Sie selbst wollen zuerst Sicherheit. Neue Familien werden kaum noch registriert.",
+      "q": [
+       9,
+       2,
+       3
+      ]
+     }
+    },
+    {
+     "k": "militaer",
+     "typ": "regierung",
+     "name": "Militär von Myanmar",
+     "wer": "Die Militärführung des Nachbarlandes",
+     "will": "Sie sagt, die Rohingya seien illegal eingewandert.",
+     "q": [
+      7
+     ],
+     "helfer": [
+      {
+       "wer": "Russland",
+       "womit": "Es liefert Flugzeuge, Drohnen und Öl. Es erkannte die Militärführung sofort an.",
+       "grund": null,
+       "eigen": "Fachleute sagen: Es will Waffen und Öl verkaufen und zeigen, dass es Partner hat.",
+       "q": [
+        12,
+        13
+       ],
+       "kurz": "Russland",
+       "ab": 2021
+      },
+      {
+       "wer": "China",
+       "womit": "Es ist der größte Handelspartner und hat viel Einfluss auf die Generäle. Das Urteil nannte es zu weitgehend.",
+       "grund": null,
+       "eigen": "Fachleute sagen: Es will keine Regierung, die dem Westen nahesteht.",
+       "q": [
+        12,
+        13,
+        7
+       ],
+       "kurz": null
+      }
+     ],
+     "anders": {
+      "text": "Das Militär misstraut China. China half früher auch bewaffneten Gruppen an der Grenze. Fachleute sagen: Mit Russland ist es nur ein Zweckbündnis.",
+      "q": [
+       12
+      ]
+     }
+    },
+    {
+     "k": "bangladesch",
+     "typ": "regierung",
+     "name": "Bangladesch",
+     "wer": "Das Land hat die Geflüchteten aufgenommen.",
+     "will": "Es will, dass Myanmar sie zurücknimmt und schützt.",
+     "q": [
+      9
+     ],
+     "helfer": [
+      {
+       "wer": "EU, Großbritannien, Japan und andere",
+       "womit": "Sie bezahlen Essen und Hilfe in den Lagern.",
+       "grund": null,
+       "eigen": null,
+       "q": [
+        4
+       ],
+       "kurz": "EU und andere",
+       "ab": 2026
+      },
+      {
+       "wer": "Deutschland",
+       "womit": "Es bezahlt Hilfswerke in den Lagern. Viele Projekte sollen bald enden.",
+       "grund": "Deutschlands Regierung sagt allgemein: Helfen entspricht deutschen Werten und Interessen. Wer Hilfe hat, muss seltener fliehen.",
+       "eigen": null,
+       "q": [
+        8,
+        15
+       ],
+       "kurz": "Deutschland",
+       "ab": 2026
+      }
+     ],
+     "anders": {
+      "text": "Bangladesch will die Menschen zurückschicken. Das Flüchtlingshilfswerk meldet: Ohne Registrierung bekommen neue Familien kein Essen.",
+      "q": [
+       9,
+       3
+      ]
+     }
+    },
+    {
+     "k": "helfer",
+     "typ": "helfer",
+     "name": "Hilfsorganisationen",
+     "wer": "Vor allem Hilfswerke der Vereinten Nationen. Andere Länder geben ihnen Geld.",
+     "will": null,
+     "q": [
+      3,
+      4,
+      8
+     ],
+     "helfer": [
+      {
+       "wer": "Amerika (USA)",
+       "womit": "Es zahlt noch für Essen, aber weniger. Für die Schulen zahlt es seit 2025 nichts mehr.",
+       "grund": "Ein hoher Beamter sagt allgemein: Geld gibt es dort, wo es den Interessen der Vereinigten Staaten dient.",
+       "eigen": null,
+       "q": [
+        4,
+        5,
+        11,
+        16
+       ],
+       "kurz": "USA",
+       "ab": 2025
+      },
+      {
+       "wer": "EU, Großbritannien, Japan und andere",
+       "womit": "Sie bezahlen einen Teil des Essens.",
+       "grund": null,
+       "eigen": null,
+       "q": [
+        4
+       ],
+       "kurz": "EU und andere",
+       "ab": 2026
+      },
+      {
+       "wer": "Deutschland",
+       "womit": "Es gab 2026 Geld für Hilfswerke in Bangladesch und Myanmar.",
+       "grund": {
+        "$": "/text/verlauf/gruppen/2/helfer/1/grund"
+       },
+       "eigen": null,
+       "q": [
+        8,
+        15
+       ],
+       "kurz": "Deutschland",
+       "ab": 2026
+      }
+     ],
+     "anders": null
+    }
+   ],
+   "stationen": [
+    {
+     "jahr": "1990er",
+     "satz": "Die ersten Rohingya fliehen nach Bangladesch.",
+     "warum": null,
+     "q": [
+      1
+     ],
+     "lage": [
+      [
+       "militaer",
+       "gewalt",
+       "rohingya"
+      ]
+     ],
+     "nr": "n0",
+     "text": "Die Rohingya sind eine muslimische Minderheit im Westen Myanmars. Schon in den 1990er Jahren fliehen einige nach Bangladesch [1]."
+    },
+    {
+     "jahr": "2017",
+     "satz": "Myanmars Militär geht mit großer Gewalt gegen die Minderheit vor. Sehr viele fliehen.",
+     "warum": null,
+     "q": [
+      1,
+      6
+     ],
+     "lage": [
+      [
+       "militaer",
+       "gewalt",
+       "rohingya"
+      ],
+      [
+       "bangladesch",
+       "hilfe",
+       "rohingya"
+      ]
+     ],
+     "nr": "0",
+     "beginn": "Massenflucht aus Myanmar",
+     "text": "2017 geht Myanmars Militär mit großer Gewalt gegen sie vor. Der größte Teil der heutigen Lagerbewohner ist seitdem gekommen [1][6]."
+    },
+    {
+     "jahr": "2024",
+     "satz": "Wieder fliehen Familien nach Bangladesch.",
+     "warum": "In Myanmar gibt es neue Gewalt.",
+     "q": [
+      1
+     ],
+     "lage": [
+      [
+       "bangladesch",
+       "hilfe",
+       "rohingya"
+      ]
+     ],
+     "nr": "1",
+     "text": "Bangladesch nimmt sie auf, besteht aber auf ihrer Rückkehr [9]. Dazu kommt es nicht: Seit 2024 fliehen weitere Familien vor neuer Gewalt in Myanmar [1]."
+    },
+    {
+     "jahr": "2025",
+     "satz": "Amerika zahlt kein Geld mehr für die Schulen in den Lagern.",
+     "warum": "Mehrere Länder kürzen ihre Hilfe.",
+     "q": [
+      5
+     ],
+     "lage": [
+      [
+       "helfer",
+       "hilfe",
+       "rohingya"
+      ]
+     ],
+     "nr": "2",
+     "text": "Arbeiten dürfen die Menschen nicht, sie leben von Hilfe [11]. 2025 kürzen Geberländer ihr Geld. Die USA stoppen die Zahlungen, mit denen sie die Hälfte der Schulkosten deckten [5]."
+    },
+    {
+     "jahr": "2026",
+     "satz": "Der Internationale Gerichtshof urteilt, Myanmar habe Völkermord begangen. Das Militär widerspricht.",
+     "warum": null,
+     "q": [
+      6,
+      7
+     ],
+     "lage": [
+      [
+       "rohingya",
+       "streit",
+       "militaer"
+      ],
+      [
+       "bangladesch",
+       "streit",
+       "militaer"
+      ]
+     ],
+     "nr": "3",
+     "text": "2026 urteilt der Internationale Gerichtshof, Myanmar habe an den Rohingya Völkermord begangen. Das Militär widerspricht [6][7]."
+    },
+    {
+     "jahr": "2026",
+     "satz": "Neue Familien werden kaum noch registriert. Ohne Registrierung gibt es kein Essen.",
+     "warum": null,
+     "q": [
+      2,
+      3
+     ],
+     "lage": [
+      [
+       "helfer",
+       "hilfe",
+       "rohingya"
+      ],
+      [
+       "bangladesch",
+       "streit",
+       "militaer"
+      ]
+     ],
+     "nr": "4",
+     "text": "Zur gleichen Zeit werden neue Familien in den Lagern kaum noch registriert. Ohne Registrierung gibt es kein Essen [2][3]."
+    },
+    {
+     "jahr": "19. Dezember 2026",
+     "satz": "Bangladesch fordert neuen Druck auf Myanmar, damit die Geflüchteten zurückkönnen.",
+     "warum": null,
+     "q": [
+      10
+     ],
+     "lage": [
+      [
+       "bangladesch",
+       "streit",
+       "militaer"
+      ]
+     ],
+     "nr": "n1",
+     "text": "Kurz vor Jahresende fordert Bangladesch neuen Druck auf Myanmar, damit die Geflüchteten zurückkehren können [10]."
+    }
+   ]
+  },
+  "entstehung": "Die Rohingya sind eine muslimische Minderheit im Westen Myanmars. Einige flohen schon in den 1990er Jahren nach Bangladesch [1]. 2017 ging Myanmars Militär mit großer Gewalt gegen sie vor. Der größte Teil der heutigen Lagerbewohner ist seitdem gekommen [1][6]. Bangladesch nahm sie auf, besteht aber auf ihrer Rückkehr [9]. Die Lager im Distrikt Cox's Bazar sind überfüllt. Die Menschen dürfen in Bangladesch nicht arbeiten und sind weitgehend auf Hilfe angewiesen [11]. Für den Unterricht gibt es keinen staatlich anerkannten Lehrplan [5]. Seit 2024 fliehen weitere Familien vor neuer Gewalt in Myanmar [1]. Zugleich kürzen Geberländer ihre Hilfe. Die USA hatten die Hälfte der Schulkosten bezahlt und stoppten das 2025 [5].",
+  "stand": "Am 19. Dezember 2026 forderte Bangladeschs Innenminister neuen Druck auf Myanmar, damit die Geflüchteten zurückkönnen [10]. Er beruft sich auf den Internationalen Gerichtshof. Dieser urteilte am 19. November mit Mehrheit, dass Myanmar an den Rohingya Völkermord begangen hat und ihre sichere Rückkehr ermöglichen muss [6]. Myanmars Militär weist das zurück [7]. In den Lagern ruht seit dem 15. September die Registrierung von Neuankömmlingen, nur einzelne Lagerbüros machen Ausnahmen. So steht es im jüngsten UNHCR-Bericht, der den Oktober beschreibt [2]. Familien ohne Registrierung bekommen laut UNHCR kein Essen und keine Hilfe [3]. Das Hilfswerk meldet zudem mehr schwere Gewalttaten und Entführungen. Mehr Menschen als im Vorjahr wagen die Flucht über das Meer [3].",
+  "stand_datum": "2026-12-19",
+  "ausblick": "Das Welternährungsprogramm hatte die Essenshilfe nur bis November 2026 gesichert [4]. Was seither gilt, war nicht zu finden. Ein neuer Hilfsplan für 2027 wird vorbereitet [3]. Die meisten deutschen Förderungen enden Ende 2026 oder Mitte 2027 [8]. Für die Registrierung gibt es keinen Zeitplan [2]. Besserung hieße: Neue Familien werden wieder aufgenommen, die Hilfe ist für das ganze Jahr bezahlt, Schulabschlüsse zählen. Eine Rückkehr hängt davon ab, ob Myanmar Sicherheit und Bürgerrechte garantiert.",
+  "umstritten": "Seit April 2026 bekommen zwei Drittel weniger Essenshilfe. Das Welternährungsprogramm will das nicht Kürzung nennen, Bangladeschs Flüchtlingsbeauftragter schon [11]. Der Innenminister nennt mehr als 1,5 Millionen Rohingya, gezählt sind 1,21 Millionen [1][10]. Wie viele nicht registriert sind, ist unbekannt.",
+  "blickwinkel": [
+   {
+    "wer": "Sprecher der Rohingya in den Lagern",
+    "sicht": "Sie begrüßen das Urteil, halten es allein aber nicht für genug. Sie wollen nicht dauerhaft im Lager bleiben. Zurück gehen sie nur, wenn ihnen Sicherheit, Staatsbürgerschaft und Bewegungsfreiheit zugesagt sind.",
+    "q": [
+     9
+    ]
+   },
+   {
+    "wer": "Bewohner in Befragungen von UNHCR und Partnern",
+    "sicht": "Sie wünschen sich eine einfachere Registrierung, verlässliche Essenshilfe, richtige Schulen, Licht und Schutz in der Nacht und die Möglichkeit, selbst Geld zu verdienen.",
+    "q": [
+     2
+    ]
+   },
+   {
+    "wer": "Regierung von Bangladesch",
+    "sicht": "Der Außenminister sagte vor Zehntausenden im Lager Kutupalong, Myanmar müsse sie zurücknehmen und schützen. Bis dahin dürfe die internationale Hilfe nicht enden.",
+    "q": [
+     9
+    ]
+   },
+   {
+    "wer": "Myanmars Militärführung",
+    "sicht": "Sie lehnt das Urteil ab und bezeichnet die Rohingya als illegal eingewanderte Bengalen. Eine Rückkehr stellt sie erst in Aussicht, wenn die Lage es zulasse.",
+    "q": [
+     7
+    ]
+   }
+  ],
+  "groesse": [
+   {
+    "worte": "In den Lagern leben mehr Menschen als in Köln.",
+    "beleg": {
+     "zahl": "1.209.811 Geflüchtete",
+     "bezug": "Gemeinsame Zählung von UNHCR und Regierung für Cox's Bazar und die Insel Bhasan Char; Köln hat rund 1,0 Millionen Einwohner",
+     "stand": "2026-11-30",
+     "q": [
+      1
+     ]
+    }
+   },
+   {
+    "worte": "Von acht Kindern im Schulalter erreichen die Hilfsorganisationen nur fünf mit Unterricht.",
+    "beleg": {
+     "zahl": "312.000 von rund 500.000 Kindern nehmen teil",
+     "bezug": "312.000 geteilt durch 500.000 ergibt 62 Prozent; rund 30.000 Kinder lernen in selbst organisierten Schulen der Rohingya",
+     "stand": "2026-11-16",
+     "q": [
+      5
+     ]
+    }
+   },
+   {
+    "worte": "Etwa jeder achte Mensch in den Lagern kam erst durch die neuen Kämpfe der letzten Jahre.",
+    "beleg": {
+     "zahl": "155.869 Neuankömmlinge seit 2024",
+     "bezug": "155.869 geteilt durch 1.209.811 ergibt 12,9 Prozent",
+     "stand": "2026-11-30",
+     "q": [
+      1
+     ]
+    }
+   }
+  ],
+  "warum": {
+   "text": "Das Urteil gegen Myanmar im November 2026 kam auch in deutschsprachigen Medien vor. Vom Alltag in den Lagern war viel seltener zu lesen, meist wenn eine Hilfsorganisation vor Kürzungen warnte. Der Stopp der Registrierung tauchte in den gefundenen deutschen Beiträgen nicht auf. Er steht in Berichten des UNHCR [2][3]. Nach mehr als neun Jahren gilt das Lager als Dauerzustand. Was sich verschlechtert, tut es in kleinen Schritten: weniger Geld für Essen, weniger Schulplätze, eine Liste, die geschlossen wird. Keiner dieser Schritte ist ein Ereignis, über das Redaktionen von selbst berichten.",
+   "gruende": [
+    "dauer",
+    "anlass"
+   ],
+   "art": "einschätzung"
+  },
+  "deutschland": {
+   "text": "Das Auswärtige Amt gab 2026 bisher 4,54 Millionen Euro für humanitäre Hilfe in Bangladesch. Rund 15 Millionen Euro zahlte die Bundesregierung nach eigenen Angaben für den gemeinsamen Hilfsplan. Die meisten Förderungen laufen Ende 2026 oder Mitte 2027 aus [8]. Dem Verfahren gegen Myanmar hatte sich Deutschland angeschlossen [6]."
+  },
+  "deutsch_lesen": [
+   {
+    "medium": "ORF",
+    "titel": "Rohingya-Flüchtlingen droht schlechtere Versorgungslage",
+    "datum": "2026-08-25",
+    "url": "https://orf.at/stories/3440134/"
+   },
+   {
+    "medium": "Human Rights Watch",
+    "titel": "Weltgericht verurteilt Myanmar wegen Völkermords an den Rohingya",
+    "datum": "2026-11-19",
+    "url": "https://www.hrw.org/de/news/2026/11/19/weltgericht-verurteilt-myanmar-wegen-voelkermords-an-den-rohingya"
+   }
+  ],
+  "echo": {
+   "bundestag": {
+    "n": 1,
+    "titel": "„Rohingya“"
+   },
+   "wiki": {
+    "n": 2092,
+    "titel": "Flüchtlingslager Kutupalong"
+   }
+  },
+  "quellen": [
+   {
+    "n": 1,
+    "titel": "Rohingya Refugee Population Dashboard, 30 November 2026",
+    "hrsg": "UNHCR und Regierung von Bangladesch",
+    "datum": "2026-12-17",
+    "url": "https://data.unhcr.org/en/documents/details/125264",
+    "typ": "un",
+    "kontext": "Gemeinsames Register; Neuankömmlinge seit Mitte September fehlen darin weitgehend"
+   },
+   {
+    "n": 2,
+    "titel": "Bangladesh Operational Update, October 2026",
+    "hrsg": "UNHCR",
+    "datum": "2026-12-21",
+    "url": "https://data.unhcr.org/en/documents/details/125307",
+    "typ": "un",
+    "kontext": "Monatsbericht des Flüchtlingshilfswerks, das vor Ort arbeitet und um Geld wirbt"
+   },
+   {
+    "n": 3,
+    "titel": "Quarterly Protection & Solutions Report, Q3 2026",
+    "hrsg": "UNHCR",
+    "datum": "2026-11-25",
+    "url": "https://data.unhcr.org/en/documents/details/125019",
+    "typ": "un",
+    "kontext": "Auswertung von Meldungen aus den Lagern; erfasst nur, was gemeldet wird"
+   },
+   {
+    "n": 4,
+    "titel": "WFP introduces needs-based food assistance approach for Rohingya refugees in Bangladesh",
+    "hrsg": "Welternährungsprogramm (WFP)",
+    "datum": "2026-04-03",
+    "url": "https://www.wfp.org/news/wfp-introduces-needs-based-food-assistance-approach-rohingya-refugees-bangladesh",
+    "typ": "un",
+    "kontext": "Mitteilung der Organisation, die ihre eigene Umstellung der Hilfe erklärt"
+   },
+   {
+    "n": 5,
+    "titel": "Bangladesh: Education Crisis for Rohingya Refugee Children",
+    "hrsg": "Human Rights Watch",
+    "datum": "2026-11-16",
+    "url": "https://www.hrw.org/news/2026/11/16/bangladesh-education-crisis-for-rohingya-refugee-children",
+    "typ": "ngo",
+    "kontext": "Menschenrechtsorganisation, sprach mit Lehrkräften und Familien in den Lagern"
+   },
+   {
+    "n": 6,
+    "titel": "UN-Gericht macht Myanmar für Völkermord an Rohingya verantwortlich",
+    "hrsg": "evangelisch.de, mit der Agentur epd",
+    "datum": "2026-11-19",
+    "url": "https://www.evangelisch.de/inhalte/261192/19-11-2026/un-gericht-macht-myanmar-fuer-voelkermord-rohingya-verantwortlich",
+    "typ": "medien",
+    "kontext": "Evangelischer Pressedienst, Bericht vom Tag des Urteils mit Reaktionen"
+   },
+   {
+    "n": 7,
+    "titel": "Myanmar rejects ICJ genocide ruling: What next for the Rohingya?",
+    "hrsg": "The Daily Star, übernommen von The Star",
+    "datum": "2026-12-01",
+    "url": "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/12/01/myanmar-rejects-icj-genocide-ruling-what-next-for-the-rohingya",
+    "typ": "medien",
+    "kontext": "Analyse einer Zeitung aus Bangladesch, gibt Myanmars Erklärung aus zweiter Hand wieder"
+   },
+   {
+    "n": 8,
+    "titel": "Humanitäre Hilfen für Rohingya-Flüchtlinge, hib 991/2026",
+    "hrsg": "Deutscher Bundestag",
+    "datum": "2026-12-02",
+    "url": "https://www.bundestag.de/presse/hib/kurzmeldungen-1239582",
+    "typ": "staat",
+    "kontext": "Kurzfassung einer Antwort der Bundesregierung auf eine Kleine Anfrage der Linken"
+   },
+   {
+    "n": 9,
+    "titel": "Rohingyas must be repatriated to Myanmar as per verdict: Foreign Minister",
+    "hrsg": "Prothom Alo",
+    "datum": "2026-11-20",
+    "url": "https://en.prothomalo.com/bangladesh/local-news/gj4f7fj8nv",
+    "typ": "medien",
+    "kontext": "Bericht von einer Kundgebung im Lager, bei der Minister und Rohingya-Sprecher auftraten"
+   },
+   {
+    "n": 10,
+    "titel": "Rohingya Roundup: Refugees Found on Thai Island and Among Those Stranded on Bangladesh Coast",
+    "hrsg": "Rohingya Khobor",
+    "datum": "2026-12-20",
+    "url": "https://rohingyakhobor.com/rohingya-roundup-refugees-found-on-thai-island-and-among-those-stranded-on-bangladesh-coast/",
+    "typ": "betroffene",
+    "kontext": "Nachrichtenseite von und für Rohingya, fasst Meldungen anderer Medien zusammen"
+   },
+   {
+    "n": 11,
+    "titel": "Food assistance slashed for hundreds of thousands of Rohingya refugees trapped in Bangladesh camps",
+    "hrsg": "Associated Press, veröffentlicht von KPBS",
+    "datum": "2026-04-01",
+    "url": "https://www.kpbs.org/news/international/2026/03/31/food-assistance-slashed-for-hundreds-of-thousands-of-rohingya-refugees-trapped-in-bangladesh-camps",
+    "typ": "medien",
+    "kontext": "US-Nachrichtenagentur, sprach mit Bewohnern, Behörden und dem Welternährungsprogramm"
+   },
+   {
+    "n": 12,
+    "titel": "Oil, Arms, and Recognition: How Far Will Russia’s Partnership With Myanmar Go?",
+    "hrsg": "Carnegie Politika",
+    "datum": "2026-11-30",
+    "url": "https://carnegieendowment.org/russia-eurasia/politika/2026/11/russia-myanman-current-relationships",
+    "typ": "forschung",
+    "kontext": "Seite eines Forschungsinstituts aus Amerika zu Russland. Der Autor forscht in Singapur zu Russland und Südostasien."
+   },
+   {
+    "n": 13,
+    "titel": "Russian weapons, tactics seen in Ukraine are shaping Myanmar’s civil war",
+    "hrsg": "Al Jazeera",
+    "datum": "2026-03-24",
+    "url": "https://www.aljazeera.com/news/2026/3/24/russian-weapons-tactics-seen-in-ukraine-are-shaping-myanmars-civil-war",
+    "typ": "medien",
+    "kontext": "Sender aus Katar, vom Staat Katar bezahlt. Der Bericht stützt sich auf mehrere Fachleute."
+   },
+   {
+    "n": 14,
+    "titel": "Charta der Vereinten Nationen, Kapitel I: Ziele und Grundsätze",
+    "hrsg": "Vereinte Nationen",
+    "datum": "1945-06-26",
+    "url": "https://www.un.org/en/about-us/un-charter/chapter-1",
+    "typ": "un",
+    "kontext": "Gründungsvertrag von 1945. Er nennt die Ziele der Vereinten Nationen, nicht diesen Ort."
+   },
+   {
+    "n": 15,
+    "titel": "Bericht der Bundesregierung über die deutsche humanitäre Hilfe im Ausland 2022 bis 2025 (Drucksache 21/6500)",
+    "hrsg": "Deutscher Bundestag",
+    "datum": "2026-06-10",
+    "url": "https://dserver.bundestag.de/btd/21/065/2106500.pdf",
+    "typ": "staat",
+    "kontext": "Die Bundesregierung beschreibt ihre eigene Hilfe. Es geht um Hilfe allgemein, nicht um diesen Ort."
+   },
+   {
+    "n": 16,
+    "titel": "US pledges new humanitarian aid to UN, says it must align with Trump’s interests",
+    "hrsg": "Reuters, veröffentlicht von Internazionale",
+    "datum": "2026-05-14",
+    "url": "https://www.internazionale.it/ultime-notizie-reuters/2026/05/14/us-pledges-new-humanitarian-aid-to-un-says-it-must-align-with-trump-s-interests",
+    "typ": "medien",
+    "kontext": "Nachrichtenagentur, gibt den zuständigen Beamten im Außenministerium wieder. Es geht um Hilfe allgemein, nicht um diesen Ort."
+   }
+  ],
+  "opfer": null,
+  "narrative": [
+   {
+    "k": "bangladesch",
+    "konflikt": {
+     "text": "Bangladesch sagt, bis zur Rückkehr dürfe die Hilfe nicht enden.",
+     "q": [
+      9,
+      10
+     ]
+    },
+    "ziele": {
+     "text": "Es sagt, Myanmar müsse die Rohingya zurücknehmen und schützen.",
+     "q": [
+      9,
+      10
+     ]
+    },
+    "gegner": {
+     "text": "Es verweist auf das Urteil des Internationalen Gerichtshofs gegen Myanmar.",
+     "q": [
+      9,
+      10
+     ]
+    },
+    "unterstuetzer": [
+     {
+      "wer": "Deutschland",
+      "konflikt": null,
+      "ziele": {
+       "text": "Deutschlands Regierung sagt allgemein, Helfen entspreche deutschen Werten und Interessen. Wer Hilfe habe, müsse seltener fliehen.",
+       "q": [
+        8,
+        15
+       ]
+      },
+      "gegner": null
+     }
+    ]
+   },
+   {
+    "k": "militaer",
+    "konflikt": {
+     "text": "Das Militär lehnt das Urteil des Internationalen Gerichtshofs ab.",
+     "q": [
+      7
+     ]
+    },
+    "ziele": {
+     "text": "Es sagt, eine Rückkehr gehe erst, wenn die Lage es erlaubt.",
+     "q": [
+      7
+     ]
+    },
+    "gegner": {
+     "text": "Es nennt die Rohingya illegal eingewanderte Bengalen.",
+     "q": [
+      7
+     ]
+    },
+    "unterstuetzer": []
+   }
+  ],
+  "befunde": [
+   {
+    "zu": "Geflüchtete Familien",
+    "text": "Das höchste Gericht der Vereinten Nationen urteilte 2026: Myanmar beging Völkermord an ihnen.",
+    "q": [
+     6
+    ]
+   },
+   {
+    "zu": "Militär von Myanmar",
+    "text": "Das höchste Gericht der Vereinten Nationen stellte Völkermord fest. Laut Bangladesch hält das Gericht auch fest: Sie sind seit Generationen mit Myanmar verbunden.",
+    "q": [
+     6,
+     9
+    ]
+   },
+   {
+    "zu": "Bangladesch",
+    "text": "Das Gericht verlangt eine sichere Rückkehr. Der Innenminister nennt mehr Geflüchtete, als gezählt wurden.",
+    "q": [
+     6,
+     1,
+     10
+    ]
+   },
+   {
+    "zu": "Hilfsorganisationen",
+    "text": "Zwei von drei Menschen bekommen seit April 2026 weniger. Der Beauftragte von Bangladesch nennt das eine Kürzung.",
+    "q": [
+     11
+    ]
+   }
+  ],
+  "stimmen": [
+   {
+    "wer": "Geflüchtete Familien",
+    "text": "Sprecher sagen: Wir wollen nicht für immer im Lager leben. Zurück gehen wir nur mit Sicherheit und Bürgerrechten.",
+    "q": [
+     9
+    ]
+   },
+   {
+    "wer": "Geflüchtete Familien",
+    "text": "Myanmars Militär vertrieb sie mit Gewalt. Bis heute nennt es sie Fremde.",
+    "q": [
+     6,
+     7
+    ]
+   },
+   {
+    "wer": "Hilfsorganisationen",
+    "text": "Das Welternährungsprogramm sagt: Die neue Verteilung ist keine Kürzung. Wer am meisten braucht, bekommt am meisten.",
+    "q": [
+     4,
+     11
+    ]
+   },
+   {
+    "wer": "Hilfsorganisationen",
+    "text": "Es sagt: Alle können damit ihren wichtigsten Bedarf an Essen decken.",
+    "q": [
+     4
+    ]
+   }
+  ],
+  "eckdaten": {
+   "beginn": {
+    "text": "2017",
+    "hinweis": "Massenflucht aus Myanmar",
+    "q": [
+     1,
+     6
+    ]
+   },
+   "rechte": [
+    {
+     "text": "Das höchste UN-Gericht urteilte 2026: Myanmar beging Völkermord an den Rohingya. Das Militär widerspricht.",
+     "q": [
+      6,
+      7
+     ]
+    }
+   ],
+   "zivil": {
+    "text": "rund 1.800",
+    "von": 1849,
+    "bis": null,
+    "hinweis": "",
+    "q": [
+     "U"
+    ]
+   },
+   "soldaten": {
+    "text": "48",
+    "von": 48,
+    "bis": null,
+    "hinweis": "",
+    "q": [
+     "U"
+    ]
+   },
+   "unklar": {
+    "text": "rund 350",
+    "von": 351,
+    "bis": null,
+    "hinweis": "",
+    "q": [
+     "U"
+    ]
+   },
+   "gezaehlt": {
+    "ab": "August 2017",
+    "bis": "Dezember 2018",
+    "gebiet": "Gewalt in Rakhine (Myanmar), vor der die Menschen flohen",
+    "gesamt": [
+     2123,
+     2391
+    ]
+   },
+   "mehr": [
+    "MSF"
+   ],
+   "anmerkung": "Ärzte ohne Grenzen schätzte nach Umfragen mindestens 6.700 Getötete allein im ersten Monat.",
+   "quellen": {
+    "MSF": {
+     "hrsg": "Ärzte ohne Grenzen",
+     "titel": "Umfragen unter Geflüchteten, mindestens 6.700 getötete Rohingya",
+     "datum": "2017-12",
+     "url": "https://www.msf.org/myanmarbangladesh-msf-surveys-estimate-least-6700-rohingya-were-killed-during-attacks-myanmar",
+     "kontext": ""
+    },
+    "U": {
+     "hrsg": "UCDP, Universität Uppsala",
+     "titel": "Georeferenced Event Dataset 26.1 und Monatsdaten bis November 2026 (CC BY 4.0), eigene Auswertung",
+     "datum": "2026-11",
+     "url": "https://ucdp.uu.se/downloads/",
+     "kontext": "Forschungsprogramm in Schweden, das seit Jahrzehnten Kriegstote zählt."
+    }
+   },
+   "stand": "2026-12-23"
+  },
+  "zuletzt": [
+   {
+    "d": "2026-11-19",
+    "ort": [
+     "Cox’s Bazar",
+     1436.2,
+     341.5
+    ],
+    "q": [
+     {
+      "h": "evangelisch.de, mit der Agentur epd",
+      "d": "2026-11-19",
+      "k": "Evangelischer Pressedienst, Bericht vom Tag des Urteils mit Reaktionen",
+      "u": "https://www.evangelisch.de/inhalte/261192/19-11-2026/un-gericht-macht-myanmar-fuer-voelkermord-rohingya-verantwortlich"
+     },
+     {
+      "h": "The Daily Star, übernommen von The Star",
+      "d": "2026-12-01",
+      "k": "Analyse einer Zeitung aus Bangladesch, gibt Myanmars Erklärung aus zweiter Hand wieder",
+      "u": "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/12/01/myanmar-rejects-icj-genocide-ruling-what-next-for-the-rohingya"
+     }
+    ],
+    "satz": "Der Internationale Gerichtshof urteilt: Myanmar muss den Rohingya eine sichere Rückkehr ermöglichen.",
+    "mehr": "Er macht Myanmar für Völkermord an ihnen verantwortlich. Zum ersten Mal stellt der Gerichtshof das bei einem Staat selbst fest.",
+    "offen": "Ob jemand das durchsetzt. Myanmars Militär lehnt das Urteil ab. Ob die Menschen Staatsbürger werden, ist nicht geklärt."
+   },
+   {
+    "d": "2026-12-19",
+    "ort": [
+     "Dhaka",
+     1423.1,
+     322.8
+    ],
+    "q": [
+     {
+      "h": "Rohingya Khobor",
+      "d": "2026-12-20",
+      "k": "Nachrichtenseite von und für Rohingya, fasst Meldungen anderer Medien zusammen",
+      "u": "https://rohingyakhobor.com/rohingya-roundup-refugees-found-on-thai-island-and-among-those-stranded-on-bangladesh-coast/"
+     },
+     {
+      "h": "UNHCR",
+      "d": "2026-12-21",
+      "k": "Monatsbericht des Flüchtlingshilfswerks, das vor Ort arbeitet und um Geld wirbt",
+      "u": "https://data.unhcr.org/en/documents/details/125307"
+     }
+    ],
+    "st": 6,
+    "satz": {
+     "$": "/text/verlauf/stationen/6/satz"
+    },
+    "mehr": "Der Innenminister beruft sich auf das Urteil. In den Lagern werden neue Familien seit September kaum noch registriert.",
+    "offen": "Wann eine Rückkehr sicher wäre. In ihrer Heimat Rakhine wird weiter gekämpft."
+   }
+  ],
+  "alt": "Rohingya-Lager Cox’s Bazar",
+  "vl": "Bangladesch",
+  "vo": "Rohingya-Lager Cox’s Bazar"
+ },
+ "karte": {
+  "id": "rohingya-lager",
+  "name": {
+   "$": "/text/name"
+  },
+  "land": {
+   "$": "/text/land"
+  },
+  "region": {
+   "$": "/text/region"
+  },
+  "art": {
+   "$": "/text/art"
+  },
+  "art2": {
+   "$": "/text/art2"
+  },
+  "kurz": {
+   "$": "/text/kurz"
+  },
+  "stand_datum": {
+   "$": "/text/stand_datum"
+  },
+  "beginn_jahr": {
+   "$": "/text/beginn_jahr"
+  },
+  "x": 1435.9,
+  "y": 341.5,
+  "bekannt": false,
+  "krise": "folgen",
+  "karte": {
+   "wer": "Myanmars Militär VS Rohingya;;Betroffen: Geflüchtete in Bangladesch",
+   "seit": {
+    "$": "/text/eckdaten/beginn/text"
+   },
+   "warum": "Die Rohingya sind eine muslimische Minderheit in Myanmar. 2017 ging das Militär mit großer Gewalt gegen sie vor, die meisten flohen. Bangladesch will sie zurückschicken, doch sicher ist es dort nicht.",
+   "tote": "Mindestens 6.700 in Myanmar im ersten Monat, schätzt Ärzte ohne Grenzen.",
+   "folgen": "Rund 1,2 Millionen Menschen leben in den Lagern."
+  },
+  "folgen": [
+   "hunger",
+   "flucht"
+  ],
+  "neu": "2026-12-21",
+  "sb": 52,
+  "nz": {
+   "d": "2026-12-19",
+   "k": "Bangladesch fordert Rückkehr",
+   "o": "Bangladesch, Rohingya-Lager"
+  },
+  "alt": {
+   "$": "/text/alt"
+  },
+  "vl": {
+   "$": "/text/vl"
+  },
+  "vo": {
+   "$": "/text/vo"
+  }
+ },
+ "teilen": {
+  "id": "rohingya-lager",
+  "name": {
+   "$": "/text/name"
+  },
+  "land": {
+   "$": "/text/land"
+  },
+  "stand": {
+   "$": "/text/stand_datum"
+  },
+  "x": 1435.9,
+  "y": 341.5,
+  "seit": {
+   "$": "/text/eckdaten/beginn/text"
+  },
+  "wer": {
+   "$": "/karte/karte/wer"
+  },
+  "warum": {
+   "$": "/karte/karte/warum"
+  },
+  "worum": {
+   "$": "/text/verlauf/worum"
+  },
+  "q": [
+   "UNHCR und Regierung von Bangladesch",
+   "evangelisch.de",
+   "Prothom Alo",
+   "Associated Press",
+   "Human Rights Watch"
+  ],
+  "st": [
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/0/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/0/satz"
+    },
+    "q": [
+     "UNHCR und Regierung von Bangladesch"
+    ],
+    "f": null,
+    "p": []
+   },
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/1/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/1/satz"
+    },
+    "q": [
+     "UNHCR und Regierung von Bangladesch",
+     "evangelisch.de"
+    ],
+    "f": {
+     "d": "rohingya-lager/1/0",
+     "cap": "Grenze zu Bangladesch, 2017: Rohingya auf der Flucht aus Myanmar.",
+     "von": "Zlatica Hoke ( VOA )",
+     "liz": "gemeinfrei",
+     "a": 0
+    },
+    "p": [
+     [
+      1436.4,
+      340.9
+     ],
+     [
+      1436.4,
+      341.6
+     ],
+     [
+      1437.1,
+      340.9
+     ],
+     [
+      1437.1,
+      341.6
+     ],
+     [
+      1437.1,
+      342.3
+     ],
+     [
+      1437.1,
+      343
+     ],
+     [
+      1437.1,
+      343.7
+     ],
+     [
+      1437.8,
+      341.6
+     ],
+     [
+      1437.8,
+      343
+     ],
+     [
+      1437.8,
+      343.7
+     ],
+     [
+      1437.8,
+      344.4
+     ],
+     [
+      1438.5,
+      342.3
+     ],
+     [
+      1438.5,
+      343
+     ],
+     [
+      1438.5,
+      343.7
+     ],
+     [
+      1438.5,
+      344.4
+     ],
+     [
+      1438.5,
+      345.1
+     ],
+     [
+      1439.2,
+      344.4
+     ],
+     [
+      1439.2,
+      345.8
+     ],
+     [
+      1439.2,
+      346.5
+     ],
+     [
+      1439.9,
+      345.8
+     ],
+     [
+      1439.9,
+      347.2
+     ],
+     [
+      1442.7,
+      347.2
+     ],
+     [
+      1450.4,
+      357.7
+     ],
+     [
+      1456.7,
+      376.6
+     ]
+    ]
+   },
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/2/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/2/satz"
+    },
+    "q": [
+     "UNHCR und Regierung von Bangladesch"
+    ],
+    "f": null,
+    "p": [
+     [
+      1436.4,
+      340.2
+     ],
+     [
+      1436.4,
+      341.6
+     ],
+     [
+      1437.8,
+      343.7
+     ],
+     [
+      1437.8,
+      344.4
+     ],
+     [
+      1438.5,
+      343.7
+     ],
+     [
+      1438.5,
+      344.4
+     ],
+     [
+      1439.2,
+      344.4
+     ],
+     [
+      1439.9,
+      345.8
+     ],
+     [
+      1440.6,
+      343.7
+     ],
+     [
+      1440.6,
+      346.5
+     ],
+     [
+      1441.3,
+      343
+     ],
+     [
+      1441.3,
+      343.7
+     ],
+     [
+      1441.3,
+      345.1
+     ],
+     [
+      1441.3,
+      345.8
+     ],
+     [
+      1441.3,
+      346.5
+     ],
+     [
+      1441.3,
+      347.9
+     ],
+     [
+      1441.3,
+      348.6
+     ],
+     [
+      1441.3,
+      349.3
+     ],
+     [
+      1442,
+      347.9
+     ],
+     [
+      1442,
+      348.6
+     ],
+     [
+      1442,
+      349.3
+     ],
+     [
+      1442.7,
+      345.1
+     ],
+     [
+      1442.7,
+      345.8
+     ],
+     [
+      1442.7,
+      347.9
+     ],
+     [
+      1443.4,
+      346.5
+     ],
+     [
+      1443.4,
+      347.2
+     ],
+     [
+      1443.4,
+      347.9
+     ],
+     [
+      1443.4,
+      348.6
+     ],
+     [
+      1444.1,
+      347.2
+     ],
+     [
+      1444.1,
+      348.6
+     ],
+     [
+      1445.5,
+      350
+     ],
+     [
+      1446.2,
+      350.7
+     ],
+     [
+      1446.2,
+      351.4
+     ],
+     [
+      1446.2,
+      354.2
+     ],
+     [
+      1446.2,
+      354.9
+     ],
+     [
+      1446.9,
+      350.7
+     ],
+     [
+      1446.9,
+      351.4
+     ],
+     [
+      1447.6,
+      350.7
+     ],
+     [
+      1447.6,
+      355.6
+     ],
+     [
+      1447.6,
+      357
+     ],
+     [
+      1448.3,
+      351.4
+     ],
+     [
+      1448.3,
+      352.1
+     ],
+     [
+      1448.3,
+      353.5
+     ],
+     [
+      1448.3,
+      356.3
+     ],
+     [
+      1448.3,
+      357
+     ],
+     [
+      1449.7,
+      351.4
+     ],
+     [
+      1449.7,
+      357.7
+     ],
+     [
+      1449.7,
+      358.4
+     ],
+     [
+      1450.4,
+      357.7
+     ],
+     [
+      1450.4,
+      358.4
+     ],
+     [
+      1450.4,
+      359.1
+     ],
+     [
+      1451.1,
+      357
+     ],
+     [
+      1451.1,
+      360.5
+     ],
+     [
+      1451.8,
+      361.2
+     ],
+     [
+      1452.5,
+      362.6
+     ],
+     [
+      1452.5,
+      363.3
+     ],
+     [
+      1452.5,
+      364
+     ],
+     [
+      1453.2,
+      336.7
+     ],
+     [
+      1453.2,
+      364.7
+     ],
+     [
+      1453.2,
+      365.4
+     ],
+     [
+      1454.6,
+      366.8
+     ]
+    ]
+   },
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/3/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/3/satz"
+    },
+    "q": [
+     "Human Rights Watch"
+    ],
+    "f": null,
+    "p": [
+     [
+      1440.6,
+      343.7
+     ],
+     [
+      1440.6,
+      346.5
+     ],
+     [
+      1441.3,
+      343.7
+     ],
+     [
+      1441.3,
+      345.8
+     ],
+     [
+      1441.3,
+      346.5
+     ],
+     [
+      1441.3,
+      347.9
+     ],
+     [
+      1441.3,
+      348.6
+     ],
+     [
+      1442,
+      348.6
+     ],
+     [
+      1442.7,
+      345.8
+     ],
+     [
+      1442.7,
+      347.9
+     ],
+     [
+      1444.1,
+      347.2
+     ],
+     [
+      1445.5,
+      354.9
+     ],
+     [
+      1446.2,
+      354.2
+     ],
+     [
+      1446.2,
+      354.9
+     ],
+     [
+      1446.9,
+      351.4
+     ],
+     [
+      1447.6,
+      356.3
+     ],
+     [
+      1449,
+      357.7
+     ],
+     [
+      1449,
+      358.4
+     ],
+     [
+      1451.8,
+      361.2
+     ],
+     [
+      1453.2,
+      364.7
+     ],
+     [
+      1454.6,
+      366.8
+     ]
+    ]
+   },
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/4/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/4/satz"
+    },
+    "q": [
+     "evangelisch.de",
+     "The Daily Star"
+    ],
+    "f": null,
+    "p": [
+     [
+      1438.5,
+      342.3
+     ],
+     [
+      1438.5,
+      344.4
+     ],
+     [
+      1439.9,
+      345.1
+     ],
+     [
+      1439.9,
+      345.8
+     ],
+     [
+      1440.6,
+      343.7
+     ],
+     [
+      1440.6,
+      346.5
+     ],
+     [
+      1441.3,
+      343.7
+     ],
+     [
+      1441.3,
+      345.1
+     ],
+     [
+      1441.3,
+      345.8
+     ],
+     [
+      1441.3,
+      346.5
+     ],
+     [
+      1441.3,
+      347.9
+     ],
+     [
+      1441.3,
+      348.6
+     ],
+     [
+      1441.3,
+      349.3
+     ],
+     [
+      1442,
+      346.5
+     ],
+     [
+      1442,
+      347.2
+     ],
+     [
+      1442,
+      347.9
+     ],
+     [
+      1442,
+      349.3
+     ],
+     [
+      1442.7,
+      345.8
+     ],
+     [
+      1442.7,
+      346.5
+     ],
+     [
+      1442.7,
+      347.9
+     ],
+     [
+      1442.7,
+      348.6
+     ],
+     [
+      1442.7,
+      349.3
+     ],
+     [
+      1443.4,
+      346.5
+     ],
+     [
+      1444.1,
+      347.2
+     ],
+     [
+      1446.2,
+      354.9
+     ],
+     [
+      1446.2,
+      355.6
+     ],
+     [
+      1446.9,
+      354.9
+     ],
+     [
+      1446.9,
+      356.3
+     ],
+     [
+      1447.6,
+      355.6
+     ],
+     [
+      1447.6,
+      357
+     ],
+     [
+      1449,
+      354.2
+     ],
+     [
+      1449.7,
+      354.9
+     ],
+     [
+      1450.4,
+      357.7
+     ],
+     [
+      1451.1,
+      357
+     ],
+     [
+      1451.8,
+      361.2
+     ],
+     [
+      1453.2,
+      364.7
+     ],
+     [
+      1453.2,
+      365.4
+     ],
+     [
+      1454.6,
+      366.8
+     ]
+    ]
+   },
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/5/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/5/satz"
+    },
+    "q": [
+     "UNHCR"
+    ],
+    "f": {
+     "d": "rohingya-lager/5/0",
+     "cap": "Cox’s Bazar, 17. Juli 2026: Blick über das Lager.",
+     "von": "Md shameem ul islam",
+     "liz": "CC BY 4.0",
+     "a": 0
+    },
+    "p": [
+     [
+      1438.5,
+      342.3
+     ],
+     [
+      1438.5,
+      344.4
+     ],
+     [
+      1439.9,
+      345.1
+     ],
+     [
+      1439.9,
+      345.8
+     ],
+     [
+      1440.6,
+      343.7
+     ],
+     [
+      1440.6,
+      346.5
+     ],
+     [
+      1441.3,
+      343.7
+     ],
+     [
+      1441.3,
+      345.1
+     ],
+     [
+      1441.3,
+      345.8
+     ],
+     [
+      1441.3,
+      346.5
+     ],
+     [
+      1441.3,
+      347.9
+     ],
+     [
+      1441.3,
+      348.6
+     ],
+     [
+      1441.3,
+      349.3
+     ],
+     [
+      1442,
+      346.5
+     ],
+     [
+      1442,
+      347.2
+     ],
+     [
+      1442,
+      347.9
+     ],
+     [
+      1442,
+      349.3
+     ],
+     [
+      1442.7,
+      345.8
+     ],
+     [
+      1442.7,
+      346.5
+     ],
+     [
+      1442.7,
+      347.9
+     ],
+     [
+      1442.7,
+      348.6
+     ],
+     [
+      1442.7,
+      349.3
+     ],
+     [
+      1443.4,
+      346.5
+     ],
+     [
+      1444.1,
+      347.2
+     ],
+     [
+      1446.2,
+      354.9
+     ],
+     [
+      1446.2,
+      355.6
+     ],
+     [
+      1446.9,
+      354.9
+     ],
+     [
+      1446.9,
+      356.3
+     ],
+     [
+      1447.6,
+      355.6
+     ],
+     [
+      1447.6,
+      357
+     ],
+     [
+      1449,
+      354.2
+     ],
+     [
+      1449.7,
+      354.9
+     ],
+     [
+      1450.4,
+      357.7
+     ],
+     [
+      1451.1,
+      357
+     ],
+     [
+      1451.8,
+      361.2
+     ],
+     [
+      1453.2,
+      364.7
+     ],
+     [
+      1453.2,
+      365.4
+     ],
+     [
+      1454.6,
+      366.8
+     ]
+    ]
+   },
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/6/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/6/satz"
+    },
+    "q": [
+     "Rohingya Khobor"
+    ],
+    "f": {
+     "d": "rohingya-lager/6/0",
+     "cap": "Cox’s Bazar, 25. August 2023: Geflüchtete fordern eine sichere Rückkehr.",
+     "von": "Md. Jamal / VOA",
+     "liz": "gemeinfrei",
+     "a": 1
+    },
+    "p": [
+     [
+      1438.5,
+      342.3
+     ],
+     [
+      1438.5,
+      344.4
+     ],
+     [
+      1439.9,
+      345.1
+     ],
+     [
+      1439.9,
+      345.8
+     ],
+     [
+      1440.6,
+      343.7
+     ],
+     [
+      1440.6,
+      346.5
+     ],
+     [
+      1441.3,
+      343.7
+     ],
+     [
+      1441.3,
+      345.1
+     ],
+     [
+      1441.3,
+      345.8
+     ],
+     [
+      1441.3,
+      346.5
+     ],
+     [
+      1441.3,
+      347.9
+     ],
+     [
+      1441.3,
+      348.6
+     ],
+     [
+      1441.3,
+      349.3
+     ],
+     [
+      1442,
+      346.5
+     ],
+     [
+      1442,
+      347.2
+     ],
+     [
+      1442,
+      347.9
+     ],
+     [
+      1442,
+      349.3
+     ],
+     [
+      1442.7,
+      345.8
+     ],
+     [
+      1442.7,
+      346.5
+     ],
+     [
+      1442.7,
+      347.9
+     ],
+     [
+      1442.7,
+      348.6
+     ],
+     [
+      1442.7,
+      349.3
+     ],
+     [
+      1443.4,
+      346.5
+     ],
+     [
+      1444.1,
+      347.2
+     ],
+     [
+      1446.2,
+      354.9
+     ],
+     [
+      1446.2,
+      355.6
+     ],
+     [
+      1446.9,
+      354.9
+     ],
+     [
+      1446.9,
+      356.3
+     ],
+     [
+      1447.6,
+      355.6
+     ],
+     [
+      1447.6,
+      357
+     ],
+     [
+      1449,
+      354.2
+     ],
+     [
+      1449.7,
+      354.9
+     ],
+     [
+      1450.4,
+      357.7
+     ],
+     [
+      1451.1,
+      357
+     ],
+     [
+      1451.8,
+      361.2
+     ],
+     [
+      1453.2,
+      364.7
+     ],
+     [
+      1453.2,
+      365.4
+     ],
+     [
+      1454.6,
+      366.8
+     ]
+    ]
+   }
+  ],
+  "tote": [
+   {
+    "k": "Zivilisten",
+    "t": {
+     "$": "/text/eckdaten/zivil/text"
+    },
+    "h": ""
+   },
+   {
+    "k": "Soldaten und Kämpfer",
+    "t": {
+     "$": "/text/eckdaten/soldaten/text"
+    },
+    "h": ""
+   },
+   {
+    "k": "Nicht zuzuordnen",
+    "t": {
+     "$": "/text/eckdaten/unklar/text"
+    },
+    "h": ""
+   }
+  ],
+  "totq": [
+   "UCDP",
+   "Ärzte ohne Grenzen"
+  ],
+  "zeitraum": "August 2017 bis Dezember 2018, Gewalt in Rakhine (Myanmar), vor der die Menschen flohen",
+  "anm": {
+   "$": "/text/eckdaten/anmerkung"
+  },
+  "totst": {
+   "$": "/text/eckdaten/stand"
+  },
+  "narr": [
+   {
+    "n": "Bangladesch",
+    "t": {
+     "$": "/text/narrative/0/konflikt/text"
+    },
+    "q": [
+     "Prothom Alo",
+     "Rohingya Khobor"
+    ]
+   },
+   {
+    "n": {
+     "$": "/text/verlauf/gruppen/1/name"
+    },
+    "t": {
+     "$": "/text/narrative/1/konflikt/text"
+    },
+    "q": [
+     "The Daily Star"
+    ]
+   }
+  ],
+  "n": [
+   [
+    "Lager Kutupalong",
+    1436.2,
+    341.5
+   ],
+   [
+    "Lager Balukhali",
+    1436.2,
+    341.6
+   ],
+   [
+    "Teknaf",
+    1437.4,
+    343.9
+   ]
+  ],
+  "alt": {
+   "$": "/text/alt"
+  },
+  "vl": {
+   "$": "/text/vl"
+  },
+  "vo": {
+   "$": "/text/vo"
+  }
+ },
+ "suche": {
+  "g": [
+   "Militär von Myanmar",
+   "Bangladesch",
+   "Hilfsorganisationen"
+  ],
+  "w": "Arbeiten Ausnahmen Aussicht Bangladesch Bangladeschs Bazar Beauftragte Befragungen Beiträgen Bengalen Bewegungsfreiheit Bhasan Bürgerrechte Bürgerrechten Char Cox's Cox’s Dauerzustand Dieser Ereignis Essens Essenshilfe Flüchtlingsbeauftragter Flüchtlingshilfswerk Fremde Förderungen Geberländer Gemeinsame Generationen Gerichtshofs Gewalttaten Handelspartner Japan Keiner Kutupalong Kürzung Kürzungen Lagerbewohner Lagerbüros Lehrplan Licht Militärführung Möglichkeit Nachbarlandes Neuankömmlinge Neuankömmlingen Registrierung Rohingya Rohingya-Lager Schritten Schulabschlüsse Schulalter Schulkosten Schulplätze Staatsbürgerschaft Stopp UNHCR-Bericht Verteilung Zehntausenden Zeitplan Zurück Zweckbündnis"
+ }
+}

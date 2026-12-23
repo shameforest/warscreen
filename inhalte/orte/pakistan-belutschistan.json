@@ -1,0 +1,3001 @@
+{
+ "id": "pakistan-belutschistan",
+ "text": {
+  "id": "pakistan-belutschistan",
+  "name": "Pakistan, Belutschistan",
+  "land": "Pakistan",
+  "region": "Zentral- und Südasien",
+  "lat": 28.2,
+  "lon": 65.5,
+  "alltag_land": "Pakistan",
+  "art": "krieg",
+  "art2": "herrschaft",
+  "kurz": "In Pakistans flächengrößter Provinz kämpfen Separatisten gegen den Staat. Familien suchen nach Angehörigen, die Sicherheitskräfte entführt haben sollen.",
+  "beginn_jahr": 2000,
+  "dauer_worte": "Seit rund einer Generation",
+  "reichweite": "region",
+  "verlauf": {
+   "wo": "Belutschistan liegt im Südwesten von Pakistan, an den Grenzen zum Iran und zu Afghanistan.",
+   "worum": "Bewaffnete kämpfen dort für einen eigenen Staat und gegen große Bergwerke.",
+   "menschen": "Familien suchen Angehörige, die verschwunden sind. Bei Angriffen sterben auch Unbeteiligte.",
+   "bleibt": "Die Provinz hat Gold und Kupfer, ist aber die ärmste im Land. Die Kämpfer sagen, andere verdienen daran.",
+   "gruppen": [
+    {
+     "k": "kaempfer",
+     "typ": "bewaffnete",
+     "name": "Bewaffnete Kämpfer",
+     "wer": "Ihre Gruppen heißen BLA und BLF. Pakistan nennt sie Terroristen.",
+     "will": "Sie wollen einen eigenen Staat und keinen Bergbau durch fremde Firmen.",
+     "q": [
+      2,
+      4
+     ],
+     "helfer": [
+      {
+       "wer": "Indien",
+       "womit": "Pakistan sagt: Indien gibt Geld und lenkt Angriffe. Indien bestreitet das. Unabhängige Beweise fehlen.",
+       "grund": null,
+       "eigen": null,
+       "q": [
+        1,
+        2,
+        3
+       ],
+       "kurz": null
+      },
+      {
+       "wer": "Afghanistan",
+       "womit": "Ein Fachmann sagt: Kämpfer finden dort Zuflucht, werden aber nicht gelenkt. Die Taliban bestreiten das.",
+       "grund": null,
+       "eigen": null,
+       "q": [
+        2
+       ],
+       "kurz": null
+      }
+     ],
+     "anders": null
+    },
+    {
+     "k": "staat",
+     "typ": "regierung",
+     "name": "Pakistans Regierung",
+     "wer": "Die Regierung und ihre Armee",
+     "will": "Sie sagt, die Kämpfer sprächen nicht für die Bevölkerung.",
+     "q": [
+      1,
+      4
+     ],
+     "helfer": [
+      {
+       "wer": "China",
+       "womit": "Es betreibt den Hafen Gwadar und baut Bodenschätze ab. Es liefert auch die meisten Waffen.",
+       "grund": null,
+       "eigen": "Der Hafen gehört zu Chinas großem Handelsweg, der Neuen Seidenstraße.",
+       "q": [
+        4,
+        12
+       ],
+       "kurz": "China",
+       "ab": 2016
+      },
+      {
+       "wer": "Europäische Union",
+       "womit": "Pakistan darf viele Waren billiger in die EU verkaufen.",
+       "grund": "Die EU sagt: Dafür muss Pakistan Menschenrechte achten.",
+       "eigen": null,
+       "q": [
+        5
+       ],
+       "kurz": "EU",
+       "ab": 2014
+      },
+      {
+       "wer": "Saudi-Arabien und Türkei",
+       "womit": "Sie schlossen 2026 ein Bündnis zur Verteidigung mit Pakistan.",
+       "grund": null,
+       "eigen": "Pakistan schickte danach auch selbst Soldaten nach Saudi-Arabien.",
+       "q": [
+        4
+       ],
+       "kurz": "Saudis und Türkei",
+       "ab": 2026
+      }
+     ],
+     "anders": {
+      "text": "Die EU sagt selbst: Pakistan achtet Menschenrechte in vielem schlechter als früher. Den billigen Handel gibt es bisher trotzdem.",
+      "q": [
+       5
+      ]
+     }
+    },
+    {
+     "k": "familien",
+     "typ": "menschen",
+     "name": "Suchende Familien",
+     "wer": "Sie suchen Verschwundene. Eine bekannte Stimme des Protests ist Mahrang Baloch.",
+     "will": "Ihre Bewegung sagt, sie protestiere friedlich.",
+     "q": [
+      6,
+      11
+     ],
+     "helfer": [
+      {
+       "wer": "Fachleute der Vereinten Nationen",
+       "womit": "Sie nennen das Urteil gegen Mahrang Baloch ein schweres Unrecht.",
+       "grund": "Sie sagen: Friedlicher Protest ist kein Terror.",
+       "eigen": null,
+       "q": [
+        11
+       ],
+       "kurz": "Vereinte Nationen",
+       "ab": 2026
+      }
+     ],
+     "anders": null
+    },
+    {
+     "k": "firma",
+     "typ": "wirtschaft",
+     "name": "Bergbaufirma",
+     "wer": "Das kanadische Unternehmen Barrick baut die Mine Reko Diq.",
+     "will": null,
+     "q": [
+      3,
+      4
+     ],
+     "helfer": [
+      {
+       "wer": "Amerika (USA)",
+       "womit": "Eine staatliche Bank sagte der Mine einen großen Kredit zu.",
+       "grund": "Die Bank sagt: Amerika braucht sichere Quellen für wichtige Metalle.",
+       "eigen": "Amerikas Firmen sollen dafür Maschinen liefern.",
+       "q": [
+        13,
+        14
+       ],
+       "kurz": "USA",
+       "ab": 2025
+      },
+      {
+       "wer": "Entwicklungsbanken",
+       "womit": "Zum Beispiel sagte die Asiatische Entwicklungsbank viel Geld für die Mine zu.",
+       "grund": null,
+       "eigen": null,
+       "q": [
+        14
+       ],
+       "kurz": "Entwicklungsbanken",
+       "ab": 2025
+      },
+      {
+       "wer": "Deutschland",
+       "womit": "Laut PowerShift bekam das Projekt eine Garantie vom Staat. Die Regierung nannte das im Mai 2026 noch offen.",
+       "grund": null,
+       "eigen": "Als Gegenleistung sollen Kupfer und Gold geliefert werden.",
+       "q": [
+        10,
+        9,
+        14
+       ],
+       "kurz": null
+      }
+     ],
+     "anders": {
+      "text": "Den Geldgebern geht es um Kupfer und Gold. PowerShift sagt: Belutschische Gemeinschaften lehnen die Mine ab.",
+      "q": [
+       10,
+       14
+      ]
+     }
+    }
+   ],
+   "stationen": [
+    {
+     "jahr": "1948",
+     "satz": "Ein Teil des Gebiets wird an Pakistan angeschlossen. Danach gibt es mehrere Aufstände.",
+     "warum": null,
+     "q": [
+      3
+     ],
+     "lage": [
+      [
+       "kaempfer",
+       "kampf",
+       "staat"
+      ]
+     ],
+     "nr": "0",
+     "text": "1948 wird Kalat, ein Teil Belutschistans, an Pakistan angeschlossen. Danach gibt es mehrere Aufstände gegen den Staat [3]."
+    },
+    {
+     "jahr": "2000",
+     "satz": "Ein neuer Aufstand beginnt. Er dauert bis heute.",
+     "warum": "Die Kämpfer sagen, die Bevölkerung habe nichts von Gold und Kupfer.",
+     "q": [
+      3,
+      4
+     ],
+     "lage": [
+      [
+       "kaempfer",
+       "kampf",
+       "staat"
+      ]
+     ],
+     "nr": "1",
+     "beginn": "Neuer Aufstand",
+     "text": "Um das Jahr 2000 beginnt der heutige Aufstand. Die Kämpfer wollen einen eigenen Staat. Sie sagen, die Provinz habe Kupfer und Gold und bleibe trotzdem die ärmste des Landes [2][3][4]."
+    },
+    {
+     "jahr": "2026",
+     "satz": "Die Bürgerrechtlerin Mahrang Baloch bekommt lebenslange Haft. Fachleute der Vereinten Nationen nennen das unfair.",
+     "warum": "Das Gericht gibt ihr Schuld am Tod eines Beamten. Sie kämpft gegen Entführungen.",
+     "q": [
+      6,
+      11
+     ],
+     "lage": [
+      [
+       "familien",
+       "streit",
+       "staat"
+      ]
+     ],
+     "nr": "2",
+     "text": "Menschenrechtler werfen dem Militär vor, Menschen zu entführen [4]. Die Bürgerrechtlerin Mahrang Baloch kämpft dagegen. 2026 bekommt sie lebenslange Haft, das Gericht gibt ihr Schuld am Tod eines Beamten. UN-Fachleute nennen das unfair [6][11]."
+    },
+    {
+     "jahr": "2026",
+     "satz": "Kämpfer greifen eine große Mine für Gold und Kupfer an. Die Firma stoppt die Arbeit.",
+     "warum": "Sie lehnen Bergbau durch den Staat und fremde Firmen ab.",
+     "q": [
+      2,
+      3,
+      4
+     ],
+     "lage": [
+      [
+       "kaempfer",
+       "gewalt",
+       "firma"
+      ],
+      [
+       "kaempfer",
+       "kampf",
+       "staat"
+      ]
+     ],
+     "nr": "3",
+     "text": "Die Kämpfer lehnen Bergbau durch den Staat und fremde Firmen ab. Sie greifen eine große Mine für Gold und Kupfer an, die Firma stoppt die Arbeit [2][3][4]."
+    },
+    {
+     "jahr": "2026",
+     "satz": "Pakistan sagt, Indien stecke hinter dem Angriff. Indien weist das zurück.",
+     "warum": null,
+     "q": [
+      1
+     ],
+     "lage": [
+      [
+       "kaempfer",
+       "kampf",
+       "staat"
+      ],
+      [
+       "familien",
+       "streit",
+       "staat"
+      ]
+     ],
+     "nr": "4",
+     "text": "Daraus wird auch ein Streit zwischen Staaten: Pakistan sagt, Indien stecke hinter dem Angriff. Indien weist das zurück [1]."
+    },
+    {
+     "jahr": "Mitte Dezember 2026",
+     "satz": "Bei der Küstenstadt Pasni greifen Kämpfer an. Auch Zivilpersonen kommen ums Leben.",
+     "warum": null,
+     "q": [
+      2
+     ],
+     "lage": [
+      [
+       "kaempfer",
+       "gewalt",
+       "familien"
+      ]
+     ],
+     "nr": "n0",
+     "text": "Mitte Dezember greifen Kämpfer bei der Küstenstadt Pasni an. Auch Zivilpersonen kommen ums Leben [2]."
+    }
+   ]
+  },
+  "entstehung": "Belutschistan liegt im Südwesten Pakistans, an den Grenzen zu Iran und Afghanistan [4]. Seit dem Anschluss des Gebiets Kalat an Pakistan 1948 gab es mehrere Aufstände. Der heutige begann um das Jahr 2000 mit der Belutschischen Befreiungsarmee (BLA). Wenige Jahre später trat die ältere Belutschische Befreiungsfront (BLF) wieder auf [3]. Beide wollen sich von Pakistan abspalten [2]. Die Provinz hat Kupfer und Gold und ist trotzdem die ärmste des Landes. Die Separatisten sagen, große Bergbauprojekte beuteten sie auf Kosten der Bevölkerung aus [4]. Menschenrechtsgruppen werfen dem Militär vor, Menschen zu entführen [4]. Auch die EU-Kommission verweist auf Berichte über eine hohe und steigende Zahl solcher Fälle [5].",
+  "stand": "Am 21. Dezember 2026 legten Militär und Außenministerium in Islamabad abgehörte Gespräche und Angaben zu Geldflüssen vor. Sie sollen zeigen, dass Indien hinter dem Angriff auf die Kupfer- und Goldmine Reko Diq stand und Helfer in Afghanistan ihn lenkten. Indien weist das zurück, auch die Taliban widersprechen [1]. In der Nacht zum 5. Dezember hatten Kämpfer der BLF dort Geiseln genommen, mehrere kamen ums Leben [4]. Der kanadische Konzern Barrick stellte alle Arbeiten ein [3]. Mitte Dezember griff die BLF bei der Küstenstadt Pasni an, auch dort starben Zivilpersonen [2]. Mahrang Baloch, eine bekannte Stimme des Protests gegen Entführungen, sitzt in Haft. Ein Gericht verurteilte sie in diesem Jahr wegen der Tötung eines Sicherheitsbeamten zu lebenslanger Haft. Fachleute der UN nennen den Prozess unfair [11]. Das Obergericht hat ihre Berufung angenommen [7].",
+  "stand_datum": "2026-12-21",
+  "ausblick": "Wann in Reko Diq weitergebaut wird, ist offen. Barrick prüft das Projekt ohnehin bis Mitte 2027 [3]. Über die Berufung von Mahrang Baloch muss das Obergericht in Quetta noch entscheiden, ein Termin ist nicht bekannt [7]. Weitere Verfahren gegen sie laufen [11]. Ab 2027 gelten neue EU-Regeln für Zollvorteile, von denen Pakistan stark profitiert [5]. Besserung wäre zu erkennen, wenn erstmals jemand wegen einer Entführung vor Gericht käme und Protest ohne Haft möglich wäre. Mehr Angriffe auf Straßen und Minen wären ein Zeichen für das Gegenteil.",
+  "umstritten": "Ob Indien die Gruppen unterstützt, ist nicht unabhängig belegt [2][3]. Zum Angriff auf die Mine nennen die Regierung und ein Video der BLF stark abweichende Zahlen [4]. Zur deutschen Garantie schreibt PowerShift, sie sei 2025 bewilligt worden [10]; die Bundesregierung nannte die Entscheidung im Mai 2026 offen [9].",
+  "blickwinkel": [
+   {
+    "wer": "Mahrang Baloch, Bürgerrechtlerin in Haft",
+    "sicht": "Sie erklärte am 10. Dezember aus dem Gefängnis, auch 2026 seien Hunderte verschleppt worden. Ihre Bewegung, das Baloch Yakjehti Committee, handle friedlich. Mit Verweis auf UN-Fachleute nennt sie ihr Urteil einen Missbrauch der Terrorgesetze.",
+    "q": [
+     6
+    ]
+   },
+   {
+    "wer": "Bewaffnete Separatisten (BLF, BLA)",
+    "sicht": "Sie fordern die Abspaltung und lehnen Bergbau durch den Staat und ausländische Firmen ab. Aus ihrer Sicht verliert die Bevölkerung dabei ihre Bodenschätze. Pakistan stuft sie als Terrorgruppen ein.",
+    "q": [
+     2,
+     4
+    ]
+   },
+   {
+    "wer": "Provinzregierung und Zentralstaat",
+    "sicht": "Regierungschef Sarfraz Bugti sagt, die Angreifer verträten nicht die Bevölkerung. Die große Mehrheit der Beschäftigten der Mine komme selbst aus der Provinz. Hinter den Gruppen stehe Indien, auch Afghanistan trage Verantwortung.",
+    "q": [
+     4
+    ]
+   },
+   {
+    "wer": "Menschenrechts- und Rohstoffgruppen",
+    "sicht": "Die deutsche Organisation PowerShift und ihre Partner warnen, die Mine könne Spannungen, Wassermangel und Angriffe auf friedliche Aktive verschärfen. Belutschische Gemeinschaften lehnten sie ab.",
+    "q": [
+     10
+    ]
+   }
+  ],
+  "groesse": [
+   {
+    "worte": "Die Zahl der bewaffneten Angriffe in der Provinz hat sich innerhalb eines Jahres mehr als verdoppelt.",
+    "beleg": {
+     "zahl": "mehr als verdoppelt; landesweit 1.522 Angriffe, plus 53 Prozent",
+     "bezug": "Zählung des Instituts PICSS in Islamabad, Januar bis November 2026 gegenüber demselben Zeitraum 2025",
+     "stand": "2026-11-30",
+     "q": [
+      2
+     ]
+    }
+   },
+   {
+    "worte": "In der Provinz leben etwa viermal so viele Menschen wie in Berlin.",
+    "beleg": {
+     "zahl": "rund 15 Millionen Einwohner",
+     "bezug": "geteilt durch rund 3,7 Millionen Menschen in Berlin ergibt rund vier",
+     "stand": "2026-12-06",
+     "q": [
+      4
+     ]
+    }
+   },
+   {
+    "worte": "Eine staatliche Kommission hat landesweit so viele Fälle von Verschwundenen geschlossen, wie eine kleine Stadt Einwohner hat. Vor Gericht kam deswegen bisher niemand.",
+    "beleg": {
+     "zahl": "mehr als 9.000 geschlossene Fälle, keine Strafverfolgung",
+     "bezug": "ganz Pakistan, nicht nur Belutschistan; laut EU-Bericht häufen sich die Fälle hier und in Khyber Pakhtunkhwa. Die Kommission fand in keinem Fall Belege gegen Staatsbedienstete",
+     "stand": "2026-07-16",
+     "q": [
+      5
+     ]
+    }
+   }
+  ],
+  "warum": {
+   "text": "Deutsche Medien berichten, wenn es einen großen Anschlag gibt, zuletzt beim Angriff auf die Mine [4]. Die Familien der Verschwundenen kommen dabei höchstens am Rand vor. Das liegt auch am Zugang: Pakistans landesweite Sender und Zeitungen haben ihre Büros in der Provinzhauptstadt Quetta verkleinert, außerhalb der Stadt wird kaum berichtet, und Reporter werden von mehreren Seiten bedroht [8]. Der Staat stellt den Konflikt als Terror im Auftrag Indiens dar [4], das überdeckt die Vorwürfe gegen die eigene Armee. Dazu kommen eigene Interessen: Zur Zeit der Geiselnahme war Außenminister Wadephul in Islamabad. Dort ging es auch um Handel und Investitionen [4].",
+   "gruende": [
+    "zugang",
+    "benennung",
+    "verstrickung"
+   ],
+   "art": "einschätzung"
+  },
+  "deutschland": {
+   "text": "Im Mai 2026 lag dem Bund ein Antrag auf eine Kreditgarantie von bis zu 600 Millionen US-Dollar für Kupfer aus Pakistan vor [9]. Laut der Organisation PowerShift geht es um Reko Diq [10]. Die EU erlässt Pakistan Zölle und verlangt dafür, dass es Menschenrechtsabkommen umsetzt [5]."
+  },
+  "deutsch_lesen": [
+   {
+    "medium": "taz",
+    "titel": "Terror in Pakistan: Geiselnahme in Goldminenprojekt endet tödlich",
+    "datum": "2026-12-06",
+    "url": "https://taz.de/Terror-in-Pakistan/!6236473/"
+   },
+   {
+    "medium": "Deutsche Welle",
+    "titel": "Pakistan: Sicherheit in Belutschistan auf neuem Tiefpunkt",
+    "datum": "2026-02-04",
+    "url": "https://www.dw.com/de/pakistan-sicherheit-in-belutschistan-erreicht-neuen-tiefpunkt/a-75789859"
+   }
+  ],
+  "echo": {
+   "bundestag": {
+    "n": 3,
+    "titel": "„Belutschistan“"
+   },
+   "wiki": {
+    "n": 666,
+    "titel": "Belutschistankonflikt"
+   }
+  },
+  "quellen": [
+   {
+    "n": 1,
+    "titel": "India rejects Pakistan’s claims over Reko Diq attack as baseless",
+    "hrsg": "Amu TV",
+    "datum": "2026-12-22",
+    "url": "https://amu.tv/259331/",
+    "typ": "medien",
+    "kontext": "Afghanischer Exilsender, Taliban-kritisch; gibt Pakistans Militär, Indiens Außenministerium und die Taliban wieder."
+   },
+   {
+    "n": 2,
+    "titel": "What's behind Pakistan's claim of Indian, Afghan support for Baloch rebels?",
+    "hrsg": "Al Jazeera",
+    "datum": "2026-12-18",
+    "url": "https://www.aljazeera.com/news-analysis/2026/12/18/whats-behind-pakistans-claim-of-indian-afghan-support-for-baloch-rebels",
+    "typ": "medien",
+    "kontext": "Vom Staat Katar finanzierter Sender; Analyse mit Stimmen aus Pakistan, Indien und Afghanistan."
+   },
+   {
+    "n": 3,
+    "titel": "Reko Diq: Anatomy Of An Attack On Pakistan's Flagship Mineral Project",
+    "hrsg": "The Friday Times",
+    "datum": "2026-12-11",
+    "url": "https://www.thefridaytimes.com/11-Dec-2026/reko-diq-anatomy-attack-pakistan-s-flagship-mineral-project",
+    "typ": "medien",
+    "kontext": "Unabhängiges pakistanisches Magazin; Hintergrund mit Blick auf Investoren."
+   },
+   {
+    "n": 4,
+    "titel": "Terror in Pakistan: Geiselnahme in Goldminenprojekt endet tödlich",
+    "hrsg": "taz",
+    "datum": "2026-12-06",
+    "url": "https://taz.de/Terror-in-Pakistan/!6236473/",
+    "typ": "medien",
+    "kontext": "Deutsche Tageszeitung; nennt Regierung, Separatisten und belutschische Menschenrechtsgruppen."
+   },
+   {
+    "n": 5,
+    "titel": "GSP+ assessment of Pakistan 2023–2025, SWD(2026) 184",
+    "hrsg": "EU-Kommission und Hoher Vertreter der EU",
+    "datum": "2026-07-16",
+    "url": "https://data.consilium.europa.eu/doc/document/ST-12037-2026-ADD-1/en/pdf",
+    "typ": "staat",
+    "kontext": "Amtlicher Prüfbericht zu Zollvorteilen; die EU ist zugleich Handelspartner."
+   },
+   {
+    "n": 6,
+    "titel": "BYC Leader Mahrang Baloch Urges Global Intervention in Balochistan",
+    "hrsg": "ANI, über Asianet Newsable",
+    "datum": "2026-12-12",
+    "url": "https://newsable.asianetnews.com/world/byc-leader-mahrang-baloch-urges-global-intervention-in-balochistan-articleshow-gpxd4yg",
+    "typ": "betroffene",
+    "kontext": "Erklärung aus der Haft, weitergegeben von einer indischen Agentur; Indien ist Gegner Pakistans."
+   },
+   {
+    "n": 7,
+    "titel": "Balochistan High Court admits Dr Mahrang's plea against life sentence",
+    "hrsg": "Dawn",
+    "datum": "2026-07-16",
+    "url": "https://www.dawn.com/news/2015786",
+    "typ": "medien",
+    "kontext": "Große pakistanische Tageszeitung; Bericht aus dem Obergericht in Quetta."
+   },
+   {
+    "n": 8,
+    "titel": "Pressure, intimidation and violence from multiple actors has erased space for press freedom in Balochistan: report",
+    "hrsg": "Dawn",
+    "datum": "2025-12-28",
+    "url": "https://www.dawn.com/news/1963744",
+    "typ": "medien",
+    "kontext": "Fasst eine Studie der pakistanischen Organisation für Pressefreiheit zusammen."
+   },
+   {
+    "n": 9,
+    "titel": "Antwort der Bundesregierung, Bundestagsdrucksache 21/5977",
+    "hrsg": "Deutscher Bundestag",
+    "datum": "2026-05-15",
+    "url": "https://dserver.bundestag.de/btd/21/059/2105977.pdf",
+    "typ": "staat",
+    "kontext": "Amtliche Antwort; Seite 21 listet offene Anträge, Projektnamen bleiben geheim."
+   },
+   {
+    "n": 10,
+    "titel": "Untangling a Mess: Germany's UFK Guarantee for a Copper and Gold Mining Project in a Conflict Zone",
+    "hrsg": "PowerShift",
+    "datum": "2026-09-01",
+    "url": "https://power-shift.de/termin/untangling-a-mess-germanys-ufk-guarantee-for-a-copper-and-gold-mining-project-in-a-conflict-zone/",
+    "typ": "ngo",
+    "kontext": "Ankündigung einer Veranstaltung mit belutschischer Menschenrechtsgruppe; klar gegen die Garantie."
+   },
+   {
+    "n": 11,
+    "titel": "UN experts condemn life sentence against Baloch woman human rights defender in Pakistan as grave injustice",
+    "hrsg": "UN-Sonderberichterstattung für Menschenrechtsverteidiger",
+    "datum": "2026-07-08",
+    "url": "https://srdefenders.org/un-experts-condemn-life-sentence-against-baloch-woman-human-rights-defender-in-pakistan-as-grave-injustice-press-release/",
+    "typ": "un",
+    "kontext": "Unabhängige Fachleute im Auftrag des UN-Menschenrechtsrats; sprechen nicht für die gesamte UN."
+   },
+   {
+    "n": 12,
+    "titel": "Pakistan’s arms imports ‘grow 66pc with Chinese help’",
+    "hrsg": "Dawn",
+    "datum": "2026-03-10",
+    "url": "https://www.dawn.com/news/1980396",
+    "typ": "medien",
+    "kontext": "Große Zeitung aus Pakistan. Die Zahlen stammen von einem Friedensforschungsinstitut in Stockholm."
+   },
+   {
+    "n": 13,
+    "titel": "US Exim Bank pledges $1.25bn loan for Reko Diq",
+    "hrsg": "Dawn",
+    "datum": "2025-11-24",
+    "url": "https://www.dawn.com/news/1957007",
+    "typ": "medien",
+    "kontext": "Große Zeitung aus Pakistan. Sie gibt ein Gespräch des Bankchefs mit der Financial Times wieder."
+   },
+   {
+    "n": 14,
+    "titel": "Global lenders secure $3.5bn debt package for Reko Diq",
+    "hrsg": "Geo News",
+    "datum": "2025-11-28",
+    "url": "https://www.geo.tv/latest/636072-global-lenders-secure-35bn-debt-package-for-reko-diq",
+    "typ": "medien",
+    "kontext": "Großer Fernsehsender aus Pakistan. Der Bericht sieht die Mine vor allem als Gewinn für das Land."
+   }
+  ],
+  "opfer": null,
+  "narrative": [
+   {
+    "k": "kaempfer",
+    "konflikt": {
+     "text": "Die Kämpfer sagen, der Provinz würden die Bodenschätze genommen.",
+     "q": [
+      2,
+      4
+     ]
+    },
+    "ziele": {
+     "text": "Sie wollen einen eigenen Staat.",
+     "q": [
+      2,
+      4
+     ]
+    },
+    "gegner": {
+     "text": "Sie sagen, der Staat und fremde Firmen nähmen sich den Reichtum.",
+     "q": [
+      2,
+      4
+     ]
+    },
+    "unterstuetzer": []
+   },
+   {
+    "k": "staat",
+    "konflikt": {
+     "text": "Die Regierung sagt, die Angreifer sprächen nicht für die Menschen der Provinz.",
+     "q": [
+      1,
+      4
+     ]
+    },
+    "ziele": {
+     "text": "Sie erhofft sich von der Mine viel Geld. Die meisten Beschäftigten kämen aus der Provinz.",
+     "q": [
+      1,
+      4
+     ]
+    },
+    "gegner": {
+     "text": "Sie sagt, hinter den Kämpfern stecke Indien.",
+     "q": [
+      1,
+      4
+     ]
+    },
+    "unterstuetzer": [
+     {
+      "wer": "Europäische Union",
+      "konflikt": null,
+      "ziele": {
+       "text": "Die EU sagt, dafür müsse Pakistan Menschenrechte achten.",
+       "q": [
+        5
+       ]
+      },
+      "gegner": null
+     }
+    ]
+   }
+  ],
+  "befunde": [
+   {
+    "zu": "Bewaffnete Kämpfer",
+    "text": "Die Provinz ist arm. Die Kämpfer töten auch Arbeiter, Geiseln und andere Menschen ohne Waffen.",
+    "q": [
+     4,
+     2,
+     3
+    ]
+   },
+   {
+    "zu": "Pakistans Regierung",
+    "text": "Unabhängige Beweise gegen Indien fehlen. Die EU berichtet: Immer mehr Menschen werden entführt. Menschenrechtler geben dem Militär die Schuld.",
+    "q": [
+     2,
+     3,
+     5,
+     4
+    ]
+   },
+   {
+    "zu": "Suchende Familien",
+    "text": "Die EU meldet immer mehr Verschwundene. Ein Gericht gab Mahrang Baloch Schuld am Tod eines Beamten. Fachleute der Vereinten Nationen nennen das unfair.",
+    "q": [
+     5,
+     11
+    ]
+   },
+   {
+    "zu": "Bergbaufirma",
+    "text": "Der Angriff ist belegt. Menschenrechtler warnten schon vorher: Die Mine kann Streit und Wassermangel schlimmer machen.",
+    "q": [
+     3,
+     10
+    ]
+   }
+  ],
+  "stimmen": [
+   {
+    "wer": "Suchende Familien",
+    "text": "Mahrang Baloch sagt aus dem Gefängnis: Wir protestieren friedlich. Auch 2026 wurden Hunderte entführt.",
+    "q": [
+     6
+    ]
+   },
+   {
+    "wer": "Suchende Familien",
+    "text": "Sie sagt: Mein Urteil ist ein Missbrauch der Gesetze gegen Terror.",
+    "q": [
+     6
+    ]
+   },
+   {
+    "wer": "Bergbaufirma",
+    "text": "Barrick sagt: Beschäftigte von uns wurden getötet. Alle Arbeiten an der Mine ruhen.",
+    "q": [
+     3
+    ]
+   },
+   {
+    "wer": "Bergbaufirma",
+    "text": "Ihr gehört die Hälfte der Mine. Dort liegen sehr viel Kupfer und Gold.",
+    "q": [
+     4
+    ]
+   }
+  ],
+  "eckdaten": {
+   "beginn": {
+    "text": "2000",
+    "hinweis": "Neuer Aufstand",
+    "q": [
+     3,
+     4
+    ]
+   },
+   "rechte": [
+    {
+     "text": "Die EU meldet immer mehr Verschwundene. Menschenrechtler geben dem Militär die Schuld.",
+     "q": [
+      4,
+      5
+     ]
+    },
+    {
+     "text": "Kämpfer der BLF nahmen Geiseln, mehrere kamen ums Leben.",
+     "q": [
+      4
+     ]
+    }
+   ],
+   "zivil": {
+    "text": "rund 2.000",
+    "von": 2005,
+    "bis": null,
+    "hinweis": "",
+    "q": [
+     "U"
+    ]
+   },
+   "soldaten": {
+    "text": "rund 4.800",
+    "von": 4803,
+    "bis": null,
+    "hinweis": "",
+    "q": [
+     "U"
+    ]
+   },
+   "unklar": {
+    "text": "rund 630",
+    "von": 625,
+    "bis": null,
+    "hinweis": "",
+    "q": [
+     "U"
+    ]
+   },
+   "gezaehlt": {
+    "ab": "Januar 2000",
+    "bis": "November 2026",
+    "gebiet": "Provinz Belutschistan",
+    "gesamt": [
+     6726,
+     11589
+    ]
+   },
+   "anmerkung": "",
+   "quellen": {
+    "U": {
+     "hrsg": "UCDP, Universität Uppsala",
+     "titel": "Georeferenced Event Dataset 26.1 und Monatsdaten bis November 2026 (CC BY 4.0), eigene Auswertung",
+     "datum": "2026-11",
+     "url": "https://ucdp.uu.se/downloads/",
+     "kontext": "Forschungsprogramm in Schweden, das seit Jahrzehnten Kriegstote zählt."
+    }
+   },
+   "stand": "2026-12-23"
+  },
+  "zuletzt": [
+   {
+    "d": "2026-12-05",
+    "ort": [
+     "Reko Diq",
+     1266.5,
+     285.3
+    ],
+    "q": [
+     {
+      "h": "taz",
+      "d": "2026-12-06",
+      "k": "Deutsche Tageszeitung; nennt Regierung, Separatisten und belutschische Menschenrechtsgruppen.",
+      "u": "https://taz.de/Terror-in-Pakistan/!6236473/"
+     },
+     {
+      "h": "The Friday Times",
+      "d": "2026-12-11",
+      "k": "Unabhängiges pakistanisches Magazin; Hintergrund mit Blick auf Investoren.",
+      "u": "https://www.thefridaytimes.com/11-Dec-2026/reko-diq-anatomy-attack-pakistan-s-flagship-mineral-project"
+     }
+    ],
+    "satz": "Kämpfer der BLF überfallen die Mine Reko Diq und nehmen Geiseln. Bei der Befreiung sterben auch Geiseln.",
+    "mehr": "Unter den toten Geiseln waren ein Mann aus Australien und zwei aus Südafrika. Der Konzern Barrick stoppte die Arbeiten.",
+    "offen": "Wie viele Menschen starben. Die Provinz nannte zuerst acht Tote, eine Geisel sprach von 56."
+   },
+   {
+    "d": "2026-12-21",
+    "ort": [
+     "Islamabad",
+     1316.7,
+     253.9
+    ],
+    "q": [
+     {
+      "h": "Amu TV",
+      "d": "2026-12-22",
+      "k": "Afghanischer Exilsender, Taliban-kritisch; gibt Pakistans Militär, Indiens Außenministerium und die Taliban wieder.",
+      "u": "https://amu.tv/259331/"
+     }
+    ],
+    "st": 4,
+    "satz": {
+     "$": "/text/verlauf/stationen/4/satz"
+    },
+    "mehr": "Das Militär legte abgehörte Gespräche und Angaben zu Geldflüssen vor. Auch die Taliban in Afghanistan widersprechen.",
+    "offen": "Ob die Belege stimmen. Unabhängig geprüft sind sie nicht."
+   }
+  ],
+  "alt": "Belutschistan",
+  "vl": "Pakistan",
+  "vo": "Belutschistan"
+ },
+ "karte": {
+  "id": "pakistan-belutschistan",
+  "name": {
+   "$": "/text/name"
+  },
+  "land": {
+   "$": "/text/land"
+  },
+  "region": {
+   "$": "/text/region"
+  },
+  "art": {
+   "$": "/text/art"
+  },
+  "art2": {
+   "$": "/text/art2"
+  },
+  "kurz": {
+   "$": "/text/kurz"
+  },
+  "stand_datum": {
+   "$": "/text/stand_datum"
+  },
+  "beginn_jahr": {
+   "$": "/text/beginn_jahr"
+  },
+  "x": 1285.5,
+  "y": 291.7,
+  "bekannt": false,
+  "krise": "krieg",
+  "karte": {
+   "wer": "Pakistans Staat VS Separatisten (BLA, BLF)",
+   "seit": {
+    "$": "/text/eckdaten/beginn/text"
+   },
+   "warum": "Seit dem Anschluss an Pakistan 1948 gab es mehrere Aufstände, der heutige begann um 2000. Die Provinz hat Kupfer und Gold und ist trotzdem die ärmste. Die Separatisten wollen einen eigenen Staat.",
+   "tote": "Belegt: rund 2.000 Zivilisten, rund 4.800 Kämpfer.",
+   "folgen": "Die Zahl der Angriffe hat sich 2026 mehr als verdoppelt."
+  },
+  "folgen": [],
+  "neu": "2026-12-22",
+  "sb": 50,
+  "nz": {
+   "d": "2026-12-21",
+   "k": "Vorwürfe gegen Indien",
+   "o": {
+    "$": "/text/name"
+   }
+  },
+  "alt": {
+   "$": "/text/alt"
+  },
+  "vl": {
+   "$": "/text/vl"
+  },
+  "vo": {
+   "$": "/text/vo"
+  }
+ },
+ "teilen": {
+  "id": "pakistan-belutschistan",
+  "name": {
+   "$": "/text/name"
+  },
+  "land": {
+   "$": "/text/land"
+  },
+  "stand": {
+   "$": "/text/stand_datum"
+  },
+  "x": 1285.5,
+  "y": 291.7,
+  "seit": {
+   "$": "/text/eckdaten/beginn/text"
+  },
+  "wer": {
+   "$": "/karte/karte/wer"
+  },
+  "warum": {
+   "$": "/karte/karte/warum"
+  },
+  "worum": {
+   "$": "/text/verlauf/worum"
+  },
+  "q": [
+   "taz",
+   "The Friday Times",
+   "Al Jazeera",
+   "EU-Kommission und Hoher Vertreter der EU"
+  ],
+  "st": [
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/0/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/0/satz"
+    },
+    "q": [
+     "The Friday Times"
+    ],
+    "f": null,
+    "p": []
+   },
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/1/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/1/satz"
+    },
+    "q": [
+     "The Friday Times",
+     "taz"
+    ],
+    "f": null,
+    "p": []
+   },
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/2/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/2/satz"
+    },
+    "q": [
+     "ANI",
+     "UN-Sonderberichterstattung für Menschenrechtsverteidiger"
+    ],
+    "f": null,
+    "p": [
+     [
+      1269.1,
+      312.9
+     ],
+     [
+      1269.1,
+      313.6
+     ],
+     [
+      1269.1,
+      315
+     ],
+     [
+      1269.8,
+      306.6
+     ],
+     [
+      1270.5,
+      287
+     ],
+     [
+      1270.5,
+      313.6
+     ],
+     [
+      1271.2,
+      306.6
+     ],
+     [
+      1271.2,
+      308.7
+     ],
+     [
+      1271.9,
+      304.5
+     ],
+     [
+      1271.9,
+      306.6
+     ],
+     [
+      1271.9,
+      313.6
+     ],
+     [
+      1272.6,
+      293.3
+     ],
+     [
+      1272.6,
+      303.8
+     ],
+     [
+      1272.6,
+      304.5
+     ],
+     [
+      1273.3,
+      306.6
+     ],
+     [
+      1273.3,
+      308
+     ],
+     [
+      1273.3,
+      308.7
+     ],
+     [
+      1274,
+      306.6
+     ],
+     [
+      1274.7,
+      286.3
+     ],
+     [
+      1274.7,
+      305.2
+     ],
+     [
+      1274.7,
+      310.8
+     ],
+     [
+      1275.4,
+      298.9
+     ],
+     [
+      1275.4,
+      302.4
+     ],
+     [
+      1275.4,
+      307.3
+     ],
+     [
+      1276.1,
+      307.3
+     ],
+     [
+      1276.1,
+      311.5
+     ],
+     [
+      1276.8,
+      306.6
+     ],
+     [
+      1277.5,
+      287.7
+     ],
+     [
+      1278.2,
+      282.1
+     ],
+     [
+      1278.2,
+      301
+     ],
+     [
+      1278.2,
+      307.3
+     ],
+     [
+      1278.2,
+      312.2
+     ],
+     [
+      1278.9,
+      286.3
+     ],
+     [
+      1278.9,
+      287
+     ],
+     [
+      1278.9,
+      296.8
+     ],
+     [
+      1278.9,
+      305.9
+     ],
+     [
+      1278.9,
+      307.3
+     ],
+     [
+      1279.6,
+      300.3
+     ],
+     [
+      1279.6,
+      301.7
+     ],
+     [
+      1279.6,
+      302.4
+     ],
+     [
+      1279.6,
+      307.3
+     ],
+     [
+      1280.3,
+      284.9
+     ],
+     [
+      1280.3,
+      301.7
+     ],
+     [
+      1281,
+      286.3
+     ],
+     [
+      1281,
+      293.3
+     ],
+     [
+      1281,
+      294.7
+     ],
+     [
+      1281,
+      298.2
+     ],
+     [
+      1281.7,
+      287
+     ],
+     [
+      1281.7,
+      310.8
+     ],
+     [
+      1282.4,
+      284.9
+     ],
+     [
+      1283.1,
+      287
+     ],
+     [
+      1283.8,
+      305.2
+     ],
+     [
+      1283.8,
+      312.2
+     ],
+     [
+      1284.5,
+      282.8
+     ],
+     [
+      1284.5,
+      283.5
+     ],
+     [
+      1284.5,
+      289.1
+     ],
+     [
+      1284.5,
+      289.8
+     ],
+     [
+      1284.5,
+      297.5
+     ],
+     [
+      1284.5,
+      305.2
+     ],
+     [
+      1285.2,
+      284.2
+     ],
+     [
+      1285.2,
+      287.7
+     ],
+     [
+      1285.2,
+      289.1
+     ],
+     [
+      1285.2,
+      289.8
+     ],
+     [
+      1285.2,
+      304.5
+     ],
+     [
+      1285.9,
+      283.5
+     ],
+     [
+      1285.9,
+      284.2
+     ],
+     [
+      1285.9,
+      289.8
+     ],
+     [
+      1285.9,
+      303.8
+     ],
+     [
+      1286.6,
+      282.1
+     ],
+     [
+      1286.6,
+      282.8
+     ],
+     [
+      1286.6,
+      286.3
+     ],
+     [
+      1286.6,
+      294.7
+     ],
+     [
+      1286.6,
+      303.8
+     ],
+     [
+      1287.3,
+      273
+     ],
+     [
+      1287.3,
+      273.7
+     ],
+     [
+      1287.3,
+      282.1
+     ],
+     [
+      1287.3,
+      294
+     ],
+     [
+      1287.3,
+      299.6
+     ],
+     [
+      1287.3,
+      305.9
+     ],
+     [
+      1288,
+      275.8
+     ],
+     [
+      1288,
+      281.4
+     ],
+     [
+      1288,
+      282.1
+     ],
+     [
+      1288,
+      291.2
+     ],
+     [
+      1288,
+      294
+     ],
+     [
+      1288,
+      304.5
+     ],
+     [
+      1288,
+      305.2
+     ],
+     [
+      1288.7,
+      274.4
+     ],
+     [
+      1288.7,
+      279.3
+     ],
+     [
+      1288.7,
+      280
+     ],
+     [
+      1288.7,
+      280.7
+     ],
+     [
+      1288.7,
+      284.9
+     ],
+     [
+      1288.7,
+      289.8
+     ],
+     [
+      1288.7,
+      290.5
+     ],
+     [
+      1288.7,
+      296.1
+     ],
+     [
+      1289.4,
+      275.1
+     ],
+     [
+      1289.4,
+      277.9
+     ],
+     [
+      1289.4,
+      279.3
+     ],
+     [
+      1289.4,
+      280
+     ],
+     [
+      1289.4,
+      283.5
+     ],
+     [
+      1289.4,
+      287
+     ],
+     [
+      1289.4,
+      287.7
+     ],
+     [
+      1289.4,
+      288.4
+     ],
+     [
+      1289.4,
+      289.1
+     ],
+     [
+      1289.4,
+      289.8
+     ],
+     [
+      1289.4,
+      291.2
+     ],
+     [
+      1289.4,
+      295.4
+     ],
+     [
+      1290.1,
+      278.6
+     ],
+     [
+      1290.1,
+      280
+     ],
+     [
+      1290.1,
+      280.7
+     ],
+     [
+      1290.1,
+      281.4
+     ],
+     [
+      1290.1,
+      283.5
+     ],
+     [
+      1290.1,
+      287
+     ],
+     [
+      1290.1,
+      292.6
+     ],
+     [
+      1290.1,
+      293.3
+     ],
+     [
+      1290.8,
+      273.7
+     ],
+     [
+      1290.8,
+      275.1
+     ],
+     [
+      1290.8,
+      277.9
+     ],
+     [
+      1290.8,
+      278.6
+     ],
+     [
+      1290.8,
+      279.3
+     ],
+     [
+      1290.8,
+      280.7
+     ]
+    ]
+   },
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/3/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/3/satz"
+    },
+    "q": [
+     "Al Jazeera",
+     "The Friday Times",
+     "taz"
+    ],
+    "f": null,
+    "p": [
+     [
+      1269.1,
+      312.9
+     ],
+     [
+      1269.1,
+      313.6
+     ],
+     [
+      1269.1,
+      315
+     ],
+     [
+      1269.8,
+      306.6
+     ],
+     [
+      1270.5,
+      287
+     ],
+     [
+      1270.5,
+      313.6
+     ],
+     [
+      1271.2,
+      306.6
+     ],
+     [
+      1271.2,
+      308.7
+     ],
+     [
+      1271.9,
+      304.5
+     ],
+     [
+      1271.9,
+      306.6
+     ],
+     [
+      1271.9,
+      313.6
+     ],
+     [
+      1272.6,
+      293.3
+     ],
+     [
+      1272.6,
+      303.8
+     ],
+     [
+      1272.6,
+      304.5
+     ],
+     [
+      1273.3,
+      306.6
+     ],
+     [
+      1273.3,
+      308
+     ],
+     [
+      1273.3,
+      308.7
+     ],
+     [
+      1274,
+      306.6
+     ],
+     [
+      1274.7,
+      286.3
+     ],
+     [
+      1274.7,
+      305.2
+     ],
+     [
+      1274.7,
+      310.8
+     ],
+     [
+      1275.4,
+      298.9
+     ],
+     [
+      1275.4,
+      302.4
+     ],
+     [
+      1275.4,
+      307.3
+     ],
+     [
+      1276.1,
+      307.3
+     ],
+     [
+      1276.1,
+      311.5
+     ],
+     [
+      1276.8,
+      306.6
+     ],
+     [
+      1277.5,
+      287.7
+     ],
+     [
+      1278.2,
+      282.1
+     ],
+     [
+      1278.2,
+      301
+     ],
+     [
+      1278.2,
+      307.3
+     ],
+     [
+      1278.2,
+      312.2
+     ],
+     [
+      1278.9,
+      286.3
+     ],
+     [
+      1278.9,
+      287
+     ],
+     [
+      1278.9,
+      296.8
+     ],
+     [
+      1278.9,
+      305.9
+     ],
+     [
+      1278.9,
+      307.3
+     ],
+     [
+      1279.6,
+      300.3
+     ],
+     [
+      1279.6,
+      301.7
+     ],
+     [
+      1279.6,
+      302.4
+     ],
+     [
+      1279.6,
+      307.3
+     ],
+     [
+      1280.3,
+      284.9
+     ],
+     [
+      1280.3,
+      301.7
+     ],
+     [
+      1281,
+      286.3
+     ],
+     [
+      1281,
+      293.3
+     ],
+     [
+      1281,
+      294.7
+     ],
+     [
+      1281,
+      298.2
+     ],
+     [
+      1281.7,
+      287
+     ],
+     [
+      1281.7,
+      310.8
+     ],
+     [
+      1282.4,
+      284.9
+     ],
+     [
+      1283.1,
+      287
+     ],
+     [
+      1283.8,
+      305.2
+     ],
+     [
+      1283.8,
+      312.2
+     ],
+     [
+      1284.5,
+      282.8
+     ],
+     [
+      1284.5,
+      283.5
+     ],
+     [
+      1284.5,
+      289.1
+     ],
+     [
+      1284.5,
+      289.8
+     ],
+     [
+      1284.5,
+      297.5
+     ],
+     [
+      1284.5,
+      305.2
+     ],
+     [
+      1285.2,
+      284.2
+     ],
+     [
+      1285.2,
+      287.7
+     ],
+     [
+      1285.2,
+      289.1
+     ],
+     [
+      1285.2,
+      289.8
+     ],
+     [
+      1285.2,
+      304.5
+     ],
+     [
+      1285.9,
+      283.5
+     ],
+     [
+      1285.9,
+      284.2
+     ],
+     [
+      1285.9,
+      289.8
+     ],
+     [
+      1285.9,
+      303.8
+     ],
+     [
+      1286.6,
+      282.1
+     ],
+     [
+      1286.6,
+      282.8
+     ],
+     [
+      1286.6,
+      286.3
+     ],
+     [
+      1286.6,
+      294.7
+     ],
+     [
+      1286.6,
+      303.8
+     ],
+     [
+      1287.3,
+      273
+     ],
+     [
+      1287.3,
+      273.7
+     ],
+     [
+      1287.3,
+      282.1
+     ],
+     [
+      1287.3,
+      294
+     ],
+     [
+      1287.3,
+      299.6
+     ],
+     [
+      1287.3,
+      305.9
+     ],
+     [
+      1288,
+      275.8
+     ],
+     [
+      1288,
+      281.4
+     ],
+     [
+      1288,
+      282.1
+     ],
+     [
+      1288,
+      291.2
+     ],
+     [
+      1288,
+      294
+     ],
+     [
+      1288,
+      304.5
+     ],
+     [
+      1288,
+      305.2
+     ],
+     [
+      1288.7,
+      274.4
+     ],
+     [
+      1288.7,
+      279.3
+     ],
+     [
+      1288.7,
+      280
+     ],
+     [
+      1288.7,
+      280.7
+     ],
+     [
+      1288.7,
+      284.9
+     ],
+     [
+      1288.7,
+      289.8
+     ],
+     [
+      1288.7,
+      290.5
+     ],
+     [
+      1288.7,
+      296.1
+     ],
+     [
+      1289.4,
+      275.1
+     ],
+     [
+      1289.4,
+      277.9
+     ],
+     [
+      1289.4,
+      279.3
+     ],
+     [
+      1289.4,
+      280
+     ],
+     [
+      1289.4,
+      283.5
+     ],
+     [
+      1289.4,
+      287
+     ],
+     [
+      1289.4,
+      287.7
+     ],
+     [
+      1289.4,
+      288.4
+     ],
+     [
+      1289.4,
+      289.1
+     ],
+     [
+      1289.4,
+      289.8
+     ],
+     [
+      1289.4,
+      291.2
+     ],
+     [
+      1289.4,
+      295.4
+     ],
+     [
+      1290.1,
+      278.6
+     ],
+     [
+      1290.1,
+      280
+     ],
+     [
+      1290.1,
+      280.7
+     ],
+     [
+      1290.1,
+      281.4
+     ],
+     [
+      1290.1,
+      283.5
+     ],
+     [
+      1290.1,
+      287
+     ],
+     [
+      1290.1,
+      292.6
+     ],
+     [
+      1290.1,
+      293.3
+     ],
+     [
+      1290.8,
+      273.7
+     ],
+     [
+      1290.8,
+      275.1
+     ],
+     [
+      1290.8,
+      277.9
+     ],
+     [
+      1290.8,
+      278.6
+     ],
+     [
+      1290.8,
+      279.3
+     ],
+     [
+      1290.8,
+      280.7
+     ]
+    ]
+   },
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/4/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/4/satz"
+    },
+    "q": [
+     "Amu TV"
+    ],
+    "f": {
+     "d": "pakistan-belutschistan/4/0",
+     "cap": "Quetta, März 2025: Soldaten am Bahnhof nach der Entführung eines Zuges.",
+     "von": "unbekannt",
+     "liz": "gemeinfrei",
+     "a": 1
+    },
+    "p": [
+     [
+      1269.1,
+      312.9
+     ],
+     [
+      1269.1,
+      313.6
+     ],
+     [
+      1269.1,
+      315
+     ],
+     [
+      1269.8,
+      306.6
+     ],
+     [
+      1270.5,
+      287
+     ],
+     [
+      1270.5,
+      313.6
+     ],
+     [
+      1271.2,
+      306.6
+     ],
+     [
+      1271.2,
+      308.7
+     ],
+     [
+      1271.9,
+      304.5
+     ],
+     [
+      1271.9,
+      306.6
+     ],
+     [
+      1271.9,
+      313.6
+     ],
+     [
+      1272.6,
+      293.3
+     ],
+     [
+      1272.6,
+      303.8
+     ],
+     [
+      1272.6,
+      304.5
+     ],
+     [
+      1273.3,
+      306.6
+     ],
+     [
+      1273.3,
+      308
+     ],
+     [
+      1273.3,
+      308.7
+     ],
+     [
+      1274,
+      306.6
+     ],
+     [
+      1274.7,
+      286.3
+     ],
+     [
+      1274.7,
+      305.2
+     ],
+     [
+      1274.7,
+      310.8
+     ],
+     [
+      1275.4,
+      298.9
+     ],
+     [
+      1275.4,
+      302.4
+     ],
+     [
+      1275.4,
+      307.3
+     ],
+     [
+      1276.1,
+      307.3
+     ],
+     [
+      1276.1,
+      311.5
+     ],
+     [
+      1276.8,
+      306.6
+     ],
+     [
+      1277.5,
+      287.7
+     ],
+     [
+      1278.2,
+      282.1
+     ],
+     [
+      1278.2,
+      301
+     ],
+     [
+      1278.2,
+      307.3
+     ],
+     [
+      1278.2,
+      312.2
+     ],
+     [
+      1278.9,
+      286.3
+     ],
+     [
+      1278.9,
+      287
+     ],
+     [
+      1278.9,
+      296.8
+     ],
+     [
+      1278.9,
+      305.9
+     ],
+     [
+      1278.9,
+      307.3
+     ],
+     [
+      1279.6,
+      300.3
+     ],
+     [
+      1279.6,
+      301.7
+     ],
+     [
+      1279.6,
+      302.4
+     ],
+     [
+      1279.6,
+      307.3
+     ],
+     [
+      1280.3,
+      284.9
+     ],
+     [
+      1280.3,
+      301.7
+     ],
+     [
+      1281,
+      286.3
+     ],
+     [
+      1281,
+      293.3
+     ],
+     [
+      1281,
+      294.7
+     ],
+     [
+      1281,
+      298.2
+     ],
+     [
+      1281.7,
+      287
+     ],
+     [
+      1281.7,
+      310.8
+     ],
+     [
+      1282.4,
+      284.9
+     ],
+     [
+      1283.1,
+      287
+     ],
+     [
+      1283.8,
+      305.2
+     ],
+     [
+      1283.8,
+      312.2
+     ],
+     [
+      1284.5,
+      282.8
+     ],
+     [
+      1284.5,
+      283.5
+     ],
+     [
+      1284.5,
+      289.1
+     ],
+     [
+      1284.5,
+      289.8
+     ],
+     [
+      1284.5,
+      297.5
+     ],
+     [
+      1284.5,
+      305.2
+     ],
+     [
+      1285.2,
+      284.2
+     ],
+     [
+      1285.2,
+      287.7
+     ],
+     [
+      1285.2,
+      289.1
+     ],
+     [
+      1285.2,
+      289.8
+     ],
+     [
+      1285.2,
+      304.5
+     ],
+     [
+      1285.9,
+      283.5
+     ],
+     [
+      1285.9,
+      284.2
+     ],
+     [
+      1285.9,
+      289.8
+     ],
+     [
+      1285.9,
+      303.8
+     ],
+     [
+      1286.6,
+      282.1
+     ],
+     [
+      1286.6,
+      282.8
+     ],
+     [
+      1286.6,
+      286.3
+     ],
+     [
+      1286.6,
+      294.7
+     ],
+     [
+      1286.6,
+      303.8
+     ],
+     [
+      1287.3,
+      273
+     ],
+     [
+      1287.3,
+      273.7
+     ],
+     [
+      1287.3,
+      282.1
+     ],
+     [
+      1287.3,
+      294
+     ],
+     [
+      1287.3,
+      299.6
+     ],
+     [
+      1287.3,
+      305.9
+     ],
+     [
+      1288,
+      275.8
+     ],
+     [
+      1288,
+      281.4
+     ],
+     [
+      1288,
+      282.1
+     ],
+     [
+      1288,
+      291.2
+     ],
+     [
+      1288,
+      294
+     ],
+     [
+      1288,
+      304.5
+     ],
+     [
+      1288,
+      305.2
+     ],
+     [
+      1288.7,
+      274.4
+     ],
+     [
+      1288.7,
+      279.3
+     ],
+     [
+      1288.7,
+      280
+     ],
+     [
+      1288.7,
+      280.7
+     ],
+     [
+      1288.7,
+      284.9
+     ],
+     [
+      1288.7,
+      289.8
+     ],
+     [
+      1288.7,
+      290.5
+     ],
+     [
+      1288.7,
+      296.1
+     ],
+     [
+      1289.4,
+      275.1
+     ],
+     [
+      1289.4,
+      277.9
+     ],
+     [
+      1289.4,
+      279.3
+     ],
+     [
+      1289.4,
+      280
+     ],
+     [
+      1289.4,
+      283.5
+     ],
+     [
+      1289.4,
+      287
+     ],
+     [
+      1289.4,
+      287.7
+     ],
+     [
+      1289.4,
+      288.4
+     ],
+     [
+      1289.4,
+      289.1
+     ],
+     [
+      1289.4,
+      289.8
+     ],
+     [
+      1289.4,
+      291.2
+     ],
+     [
+      1289.4,
+      295.4
+     ],
+     [
+      1290.1,
+      278.6
+     ],
+     [
+      1290.1,
+      280
+     ],
+     [
+      1290.1,
+      280.7
+     ],
+     [
+      1290.1,
+      281.4
+     ],
+     [
+      1290.1,
+      283.5
+     ],
+     [
+      1290.1,
+      287
+     ],
+     [
+      1290.1,
+      292.6
+     ],
+     [
+      1290.1,
+      293.3
+     ],
+     [
+      1290.8,
+      273.7
+     ],
+     [
+      1290.8,
+      275.1
+     ],
+     [
+      1290.8,
+      277.9
+     ],
+     [
+      1290.8,
+      278.6
+     ],
+     [
+      1290.8,
+      279.3
+     ],
+     [
+      1290.8,
+      280.7
+     ]
+    ]
+   },
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/5/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/5/satz"
+    },
+    "q": [
+     "Al Jazeera"
+    ],
+    "f": null,
+    "p": [
+     [
+      1269.1,
+      312.9
+     ],
+     [
+      1269.1,
+      313.6
+     ],
+     [
+      1269.1,
+      315
+     ],
+     [
+      1269.8,
+      306.6
+     ],
+     [
+      1270.5,
+      287
+     ],
+     [
+      1270.5,
+      313.6
+     ],
+     [
+      1271.2,
+      306.6
+     ],
+     [
+      1271.2,
+      308.7
+     ],
+     [
+      1271.9,
+      304.5
+     ],
+     [
+      1271.9,
+      306.6
+     ],
+     [
+      1271.9,
+      313.6
+     ],
+     [
+      1272.6,
+      293.3
+     ],
+     [
+      1272.6,
+      303.8
+     ],
+     [
+      1272.6,
+      304.5
+     ],
+     [
+      1273.3,
+      306.6
+     ],
+     [
+      1273.3,
+      308
+     ],
+     [
+      1273.3,
+      308.7
+     ],
+     [
+      1274,
+      306.6
+     ],
+     [
+      1274.7,
+      286.3
+     ],
+     [
+      1274.7,
+      305.2
+     ],
+     [
+      1274.7,
+      310.8
+     ],
+     [
+      1275.4,
+      298.9
+     ],
+     [
+      1275.4,
+      302.4
+     ],
+     [
+      1275.4,
+      307.3
+     ],
+     [
+      1276.1,
+      307.3
+     ],
+     [
+      1276.1,
+      311.5
+     ],
+     [
+      1276.8,
+      306.6
+     ],
+     [
+      1277.5,
+      287.7
+     ],
+     [
+      1278.2,
+      282.1
+     ],
+     [
+      1278.2,
+      301
+     ],
+     [
+      1278.2,
+      307.3
+     ],
+     [
+      1278.2,
+      312.2
+     ],
+     [
+      1278.9,
+      286.3
+     ],
+     [
+      1278.9,
+      287
+     ],
+     [
+      1278.9,
+      296.8
+     ],
+     [
+      1278.9,
+      305.9
+     ],
+     [
+      1278.9,
+      307.3
+     ],
+     [
+      1279.6,
+      300.3
+     ],
+     [
+      1279.6,
+      301.7
+     ],
+     [
+      1279.6,
+      302.4
+     ],
+     [
+      1279.6,
+      307.3
+     ],
+     [
+      1280.3,
+      284.9
+     ],
+     [
+      1280.3,
+      301.7
+     ],
+     [
+      1281,
+      286.3
+     ],
+     [
+      1281,
+      293.3
+     ],
+     [
+      1281,
+      294.7
+     ],
+     [
+      1281,
+      298.2
+     ],
+     [
+      1281.7,
+      287
+     ],
+     [
+      1281.7,
+      310.8
+     ],
+     [
+      1282.4,
+      284.9
+     ],
+     [
+      1283.1,
+      287
+     ],
+     [
+      1283.8,
+      305.2
+     ],
+     [
+      1283.8,
+      312.2
+     ],
+     [
+      1284.5,
+      282.8
+     ],
+     [
+      1284.5,
+      283.5
+     ],
+     [
+      1284.5,
+      289.1
+     ],
+     [
+      1284.5,
+      289.8
+     ],
+     [
+      1284.5,
+      297.5
+     ],
+     [
+      1284.5,
+      305.2
+     ],
+     [
+      1285.2,
+      284.2
+     ],
+     [
+      1285.2,
+      287.7
+     ],
+     [
+      1285.2,
+      289.1
+     ],
+     [
+      1285.2,
+      289.8
+     ],
+     [
+      1285.2,
+      304.5
+     ],
+     [
+      1285.9,
+      283.5
+     ],
+     [
+      1285.9,
+      284.2
+     ],
+     [
+      1285.9,
+      289.8
+     ],
+     [
+      1285.9,
+      303.8
+     ],
+     [
+      1286.6,
+      282.1
+     ],
+     [
+      1286.6,
+      282.8
+     ],
+     [
+      1286.6,
+      286.3
+     ],
+     [
+      1286.6,
+      294.7
+     ],
+     [
+      1286.6,
+      303.8
+     ],
+     [
+      1287.3,
+      273
+     ],
+     [
+      1287.3,
+      273.7
+     ],
+     [
+      1287.3,
+      282.1
+     ],
+     [
+      1287.3,
+      294
+     ],
+     [
+      1287.3,
+      299.6
+     ],
+     [
+      1287.3,
+      305.9
+     ],
+     [
+      1288,
+      275.8
+     ],
+     [
+      1288,
+      281.4
+     ],
+     [
+      1288,
+      282.1
+     ],
+     [
+      1288,
+      291.2
+     ],
+     [
+      1288,
+      294
+     ],
+     [
+      1288,
+      304.5
+     ],
+     [
+      1288,
+      305.2
+     ],
+     [
+      1288.7,
+      274.4
+     ],
+     [
+      1288.7,
+      279.3
+     ],
+     [
+      1288.7,
+      280
+     ],
+     [
+      1288.7,
+      280.7
+     ],
+     [
+      1288.7,
+      284.9
+     ],
+     [
+      1288.7,
+      289.8
+     ],
+     [
+      1288.7,
+      290.5
+     ],
+     [
+      1288.7,
+      296.1
+     ],
+     [
+      1289.4,
+      275.1
+     ],
+     [
+      1289.4,
+      277.9
+     ],
+     [
+      1289.4,
+      279.3
+     ],
+     [
+      1289.4,
+      280
+     ],
+     [
+      1289.4,
+      283.5
+     ],
+     [
+      1289.4,
+      287
+     ],
+     [
+      1289.4,
+      287.7
+     ],
+     [
+      1289.4,
+      288.4
+     ],
+     [
+      1289.4,
+      289.1
+     ],
+     [
+      1289.4,
+      289.8
+     ],
+     [
+      1289.4,
+      291.2
+     ],
+     [
+      1289.4,
+      295.4
+     ],
+     [
+      1290.1,
+      278.6
+     ],
+     [
+      1290.1,
+      280
+     ],
+     [
+      1290.1,
+      280.7
+     ],
+     [
+      1290.1,
+      281.4
+     ],
+     [
+      1290.1,
+      283.5
+     ],
+     [
+      1290.1,
+      287
+     ],
+     [
+      1290.1,
+      292.6
+     ],
+     [
+      1290.1,
+      293.3
+     ],
+     [
+      1290.8,
+      273.7
+     ],
+     [
+      1290.8,
+      275.1
+     ],
+     [
+      1290.8,
+      277.9
+     ],
+     [
+      1290.8,
+      278.6
+     ],
+     [
+      1290.8,
+      279.3
+     ],
+     [
+      1290.8,
+      280.7
+     ]
+    ]
+   }
+  ],
+  "tote": [
+   {
+    "k": "Zivilisten",
+    "t": {
+     "$": "/text/eckdaten/zivil/text"
+    },
+    "h": ""
+   },
+   {
+    "k": "Soldaten und Kämpfer",
+    "t": {
+     "$": "/text/eckdaten/soldaten/text"
+    },
+    "h": ""
+   },
+   {
+    "k": "Nicht zuzuordnen",
+    "t": {
+     "$": "/text/eckdaten/unklar/text"
+    },
+    "h": ""
+   }
+  ],
+  "totq": [
+   "UCDP"
+  ],
+  "zeitraum": "Januar 2000 bis November 2026, Provinz Belutschistan",
+  "anm": "",
+  "totst": {
+   "$": "/text/eckdaten/stand"
+  },
+  "narr": [
+   {
+    "n": {
+     "$": "/text/verlauf/gruppen/0/name"
+    },
+    "t": {
+     "$": "/text/narrative/0/konflikt/text"
+    },
+    "q": [
+     "Al Jazeera",
+     "taz"
+    ]
+   },
+   {
+    "n": {
+     "$": "/text/verlauf/gruppen/1/name"
+    },
+    "t": {
+     "$": "/text/narrative/1/konflikt/text"
+    },
+    "q": [
+     "Amu TV",
+     "taz"
+    ]
+   }
+  ],
+  "n": [
+   [
+    "Quetta",
+    1290.8,
+    277.9
+   ],
+   [
+    "Mine Reko Diq",
+    1266.2,
+    285.2
+   ],
+   [
+    "Gwadar",
+    1272.2,
+    313.4
+   ]
+  ],
+  "alt": {
+   "$": "/text/alt"
+  },
+  "vl": {
+   "$": "/text/vl"
+  },
+  "vo": {
+   "$": "/text/vo"
+  }
+ },
+ "suche": {
+  "g": [
+   "Bewaffnete Kämpfer",
+   "Pakistans Regierung",
+   "Bergbaufirma"
+  ],
+  "w": "Aktive Amerikas Anschlag Anschluss Antrag Arbeiten Arbeiter Asiatische Aufstände Baloch Bank Barrick Beamten Befreiungsarmee Befreiungsfront Belege Belutschische Belutschischen Belutschistan Bergbaufirma Bergbauprojekte Bergwerke Berlin Berufung Beschäftigte Beschäftigten Bugti Bürgerrechtlerin Büros Chinas Committee EU-Bericht EU-Regeln Entwicklungsbank Entwicklungsbanken Friedlicher Garantie Gegenleistung Geiseln Geiselnahme Geldflüssen Geldgebern Gemeinschaften Generation Gesetze Goldmine Gwadar Handelsweg Hinter Immer Instituts Investitionen Islamabad Kalat Khyber Konzern Kreditgarantie Kupfer Kupfer- Küstenstadt Mahrang Maschinen Mein Menschenrechts- Menschenrechtsabkommen Metalle Mine Missbrauch Neuen Obergericht PICSS Pakhtunkhwa Pasni PowerShift Protests Provinzhauptstadt Provinzregierung Quetta Reichtum Reko Rohstoffgruppen Sarfraz Saudis Seidenstraße Sicherheitsbeamten Staatsbedienstete Stimme Strafverfolgung Suchende Südwesten Taliban Terrorgesetze Tötung Unabhängige Unrecht Unternehmen Verschwundene Verweis Video Wadephul Wassermangel Weitere Wenige Yakjehti Zeitungen Zentralstaat Zivilpersonen Zollvorteile Zölle"
+ }
+}

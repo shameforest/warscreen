@@ -1,0 +1,884 @@
+{
+ "id": "mauretanien",
+ "text": {
+  "id": "mauretanien",
+  "name": "Mauretanien, Hodh Ech Chargui",
+  "land": "Mauretanien",
+  "region": "Westafrika und Sahel",
+  "lat": 16.6,
+  "lon": -7.2,
+  "alltag_land": "Mauretanien",
+  "art": "zuflucht",
+  "art2": null,
+  "kurz": "Im trockenen Südosten Mauretaniens suchen so viele Menschen aus Mali Schutz, dass das große Lager voll ist. In den Dörfern ringsum kommt wenig Hilfe an.",
+  "beginn_jahr": 2012,
+  "dauer_worte": "Wer im ersten Jahr der Flucht geboren wurde, kennt Mali heute oft nur aus Erzählungen",
+  "reichweite": "region",
+  "verlauf": {
+   "wo": "Mauretanien liegt in Westafrika am Atlantik. Im Osten grenzt es an Mali.",
+   "worum": "Viele Menschen fliehen aus Mali hierher, und das große Lager ist voll.",
+   "menschen": "Viele holen ihr Wasser aus kilometerweiter Entfernung. Oft fehlt auch Essen.",
+   "bleibt": "In Mali geht die Gewalt weiter. Wie viel Geld es für Hilfe gibt, ist unklar.",
+   "gruppen": [
+    {
+     "k": "gefluechtete",
+     "typ": "menschen",
+     "name": "Geflüchtete aus Mali",
+     "wer": "Sie leben im Lager Mbera und in den Dörfern ringsum.",
+     "will": null,
+     "q": [
+      1,
+      2
+     ],
+     "helfer": [
+      {
+       "wer": "Ärzte ohne Grenzen",
+       "womit": "Ärztliche Hilfe für Geflüchtete und Einheimische.",
+       "grund": null,
+       "eigen": null,
+       "q": [
+        1
+       ],
+       "kurz": "Ärzte ohne Grenzen",
+       "ab": 2026
+      },
+      {
+       "wer": "Flüchtlingshilfe der Vereinten Nationen",
+       "womit": "Sie meldet Geflüchtete an und hilft im Lager Mbera.",
+       "grund": "Das ist Auftrag der Vereinten Nationen: Ihre Charta verlangt, Frieden zu sichern und bei Not zusammenzuarbeiten.",
+       "eigen": null,
+       "q": [
+        3,
+        7,
+        11
+       ],
+       "kurz": "UN-Flüchtlingshilfe",
+       "ab": 2026
+      },
+      {
+       "wer": "Mauretanien",
+       "womit": "Zuflucht. Geflüchtete dürfen laut Regierung zur Schule, zur Arbeit und zum Arzt.",
+       "grund": null,
+       "eigen": null,
+       "q": [
+        3
+       ],
+       "kurz": null
+      }
+     ],
+     "anders": {
+      "text": "Mauretanien nimmt sie auf. Human Rights Watch berichtet aber: Sicherheitskräfte misshandelten bis Anfang 2025 andere Migranten und schoben viele ab.",
+      "q": [
+       3,
+       6
+      ]
+     }
+    },
+    {
+     "k": "einheimische",
+     "typ": "menschen",
+     "name": "Einheimische",
+     "wer": "Menschen in Grenzorten wie Bassikounou und Fassala.",
+     "will": "Ein Bürgermeister berichtet von Spannungen um Weideland und Wasser.",
+     "q": [
+      1,
+      8
+     ],
+     "helfer": [
+      {
+       "wer": "Europäische Union",
+       "womit": "Geld für Ärzte und Krankenversicherung, auch für Einheimische.",
+       "grund": "Die EU sagt allgemein: Sie hilft aus Solidarität mit Menschen in Not und stellt sich dabei auf keine Seite.",
+       "eigen": null,
+       "q": [
+        3,
+        12
+       ],
+       "kurz": "Europäische Union",
+       "ab": 2026
+      },
+      {
+       "wer": "Weltbank",
+       "womit": "Geld für Städte in der Gegend und eine neue Straße zum Lager.",
+       "grund": null,
+       "eigen": null,
+       "q": [
+        3
+       ],
+       "kurz": "Weltbank",
+       "ab": 2026
+      }
+     ],
+     "anders": null
+    },
+    {
+     "k": "regierung",
+     "typ": "regierung",
+     "name": "Regierung Mauretaniens",
+     "wer": "Sie gibt Geflüchteten das Recht auf Schule, Arbeit und Ärzte.",
+     "will": "Sie will, dass andere Länder verlässlich helfen.",
+     "q": [
+      3
+     ],
+     "helfer": [
+      {
+       "wer": "Europäische Union",
+       "womit": "Viel Geld seit 2024, auch für Grenzen und Polizei. Ein neuer Einsatz gegen Islamisten kommt dazu.",
+       "grund": "Die EU sagt: Wenn wir nicht helfen, füllen andere die Lücke.",
+       "eigen": "Es sollen weniger Menschen mit Booten nach Europa kommen.",
+       "q": [
+        4,
+        6
+       ],
+       "kurz": "Europäische Union",
+       "ab": 2024
+      },
+      {
+       "wer": "Spanien",
+       "womit": "Es hilft seit Jahren beim Überwachen der Grenzen.",
+       "grund": null,
+       "eigen": "Viele Boote zu den Kanarischen Inseln starten in Mauretanien.",
+       "q": [
+        6
+       ],
+       "kurz": null
+      }
+     ],
+     "anders": {
+      "text": "Die EU will vor allem weniger Migration und weniger Terror. Mauretanien will mehr Geld für die Menschen, die schon im Land sind.",
+      "q": [
+       3,
+       4,
+       6
+      ]
+     }
+    },
+    {
+     "k": "islam",
+     "typ": "bewaffnete",
+     "name": "Islamistische Kämpfer",
+     "wer": "Sie heißen JNIM und sperren in Mali Städte ab.",
+     "will": null,
+     "q": [
+      8
+     ],
+     "helfer": [],
+     "anders": null
+    }
+   ],
+   "stationen": [
+    {
+     "jahr": "2012",
+     "satz": "Bewaffnete übernehmen den Norden von Mali. Viele Menschen fliehen nach Mauretanien.",
+     "warum": null,
+     "q": [
+      1
+     ],
+     "lage": [],
+     "nr": "0",
+     "beginn": {
+      "$": "/text/eckdaten/beginn/hinweis"
+     },
+     "text": "2012 übernehmen Separatisten und Islamisten den Norden von Mali. Viele Menschen fliehen über die Grenze nach Mauretanien, wo das Lager Mbera liegt [1]."
+    },
+    {
+     "jahr": "2023",
+     "satz": "In Mali wird wieder gekämpft. Das Lager in Mauretanien ist bald voll.",
+     "warum": "Geflüchtete berichten von Gewalt durch Islamisten und durch Malis Armee.",
+     "q": [
+      1,
+      2
+     ],
+     "lage": [
+      [
+       "einheimische",
+       "hilfe",
+       "gefluechtete"
+      ],
+      [
+       "regierung",
+       "hilfe",
+       "gefluechtete"
+      ]
+     ],
+     "nr": "1",
+     "text": "2023 wird im Norden Malis wieder gekämpft, ganze Dörfer leeren sich, das Lager ist bald voll. Geflüchtete berichten von Gewalt durch Islamisten, Malis Armee und russische Kämpfer [1][2]."
+    },
+    {
+     "jahr": "2025",
+     "satz": "Wieder kommen mehr Menschen über die Grenze.",
+     "warum": "Islamistische Kämpfer sperren in Mali Städte ab.",
+     "q": [
+      8
+     ],
+     "lage": [
+      [
+       "islam",
+       "druck",
+       "gefluechtete"
+      ],
+      [
+       "einheimische",
+       "hilfe",
+       "gefluechtete"
+      ]
+     ],
+     "nr": "2",
+     "text": "Ab Oktober 2025 kommen noch mehr Menschen, weil die islamistische Gruppe JNIM in Mali Städte absperrt [8]."
+    },
+    {
+     "jahr": "2026",
+     "satz": "Neue Familien leben meist außerhalb des Lagers. Dort kommt wenig Hilfe an.",
+     "warum": "Das Lager ist voll, und in den Dörfern sind viele Brunnen defekt.",
+     "q": [
+      1,
+      3
+     ],
+     "lage": [
+      [
+       "islam",
+       "druck",
+       "gefluechtete"
+      ],
+      [
+       "regierung",
+       "hilfe",
+       "gefluechtete"
+      ],
+      [
+       "einheimische",
+       "hilfe",
+       "gefluechtete"
+      ]
+     ],
+     "nr": "3",
+     "text": "Neue Familien leben meist in Dörfern außerhalb des vollen Lagers. Dort kommt wenig Hilfe an, und viele Brunnen sind defekt [1][3]."
+    },
+    {
+     "jahr": "14. Dezember 2026",
+     "satz": "Die EU beschließt eine Mission für Sicherheitskräfte in Mauretanien und im Tschad, auch gegen irreguläre Migration.",
+     "warum": null,
+     "q": [
+      4
+     ],
+     "lage": [],
+     "nr": "n0",
+     "text": "Mauretanien selbst blieb von der Gewalt weitgehend verschont [8]. Nun beschließt die EU eine Mission für Sicherheitskräfte dort und im Tschad, auch gegen irreguläre Migration [4]."
+    }
+   ]
+  },
+  "entstehung": "Im Jahr 2012 übernahmen Separatisten und Islamisten den Norden des Nachbarlandes Mali. Viele Menschen flohen über die Grenze nach Mauretanien, wo nahe der Kleinstadt Bassikounou das Lager Mbera liegt [1]. Als 2023 im Norden Malis wieder gekämpft wurde, leerten sich ganze Dörfer. Das Lager war bald voll. Neuankömmlinge sollen seither bei Familien in den Gemeinden unterkommen [1]. Geflüchtete berichten von Gewalt durch mehrere Seiten: durch Islamisten, durch Malis Armee und durch deren russische Kämpfer [2]. Seit Oktober 2025 kommen wieder mehr Menschen, weil die islamistische Gruppe JNIM Städte in Mali absperrt [8]. Mauretanien selbst blieb von der Gewalt weitgehend verschont [8]. Geflüchtete haben dort das Recht auf Schule, Arbeit und Krankenversorgung wie Einheimische [3].",
+  "stand": "Am 14. Dezember beschloss die EU eine Mission, die Sicherheitskräfte in Mauretanien und im Tschad stärken soll, auch gegen irreguläre Migration [4]. Wenige Tage zuvor hatte Mauretaniens Außenminister Mohamed Salem Ould Merzoug in Genf um verlässliche Hilfe für die Geflüchteten gebeten. Nach seinen Angaben leben rund 305.000 im Land, die meisten aus Mali [3]. Mbera ist nach Angaben des UN-Flüchtlingshilfswerks voll, die meisten neuen Familien lassen sich außerhalb nieder [3]. Dort holen viele ihr Wasser zu Fuß oder mit Karren aus mehreren Kilometern Entfernung, Brunnen sind oft defekt [1]. Im Sommer 2026 hatte ein deutlich größerer Teil der Geflüchteten zu wenig zu essen als ein Jahr zuvor [3]. Mehrmals im Monat kommen Verletzte aus Mali über die Grenze [1].",
+  "stand_datum": "2026-12-14",
+  "ausblick": "Ab 2027 will das UN-Flüchtlingshilfswerk von Nothilfe auf langfristige Entwicklung umstellen, sein Plan reicht bis 2030 [7]. Wie viel Geld es dafür in der Region gibt, ist nicht bekannt [3]. Die Trockenzeit dauert bis Juli, in diesen Monaten wird Wasser knapp [1]. Wann die EU-Mission beginnt, ist offen. Ab dem Start soll sie zwei Jahre laufen [4]. Ein gutes Zeichen wäre Geldhilfe auch in den Dörfern. Neue Absperrungen von Städten in Mali würden wieder mehr Menschen über die Grenze treiben.",
+  "umstritten": "Die Zahlen passen nicht zusammen. Das UN-Flüchtlingshilfswerk nennt für die Region über 290.000 Geflüchtete, der Außenminister kam dort auf rund 178.000. Eine Erklärung für den Abstand fehlt [3]. Amtlich registriert sind im ganzen Land rund 190.000 Menschen [3].",
+  "blickwinkel": [
+   {
+    "wer": "Geflüchtete aus Mali",
+    "sicht": "Der Viehzüchter Massoud erzählt, Bewaffnete hätten seinem Dorf im Januar 2026 eine Frist von 24 Stunden gesetzt. Er wich in ein Nachbardorf aus, wurde erneut bedroht und floh nach Mauretanien. Auch die Armee habe Häuser durchsucht. In seinem Dorf lebe niemand mehr.",
+    "q": [
+     2
+    ]
+   },
+   {
+    "wer": "Bürgermeister der Grenzstadt Fassala",
+    "sicht": "Cheikhna Ould Abdallahi berichtet von Spannungen um Weideland, Wasser und Krankenversorgung. Seine Stadt beherberge 70.000 Geflüchtete. Er sorgt sich, dass die Kämpfe in Mali zunehmen.",
+    "q": [
+     8
+    ]
+   },
+   {
+    "wer": "Malis Armee",
+    "sicht": "Sie erklärte im März 2026, zwei ihrer Soldaten seien aus einem Flüchtlingslager in Mauretanien entkommen, wo bewaffnete Gruppen sie festgehalten hätten. Mauretaniens Außenministerium wies das als haltlos und beleidigend zurück.",
+    "q": [
+     5
+    ]
+   },
+   {
+    "wer": "Regierung Mauretaniens",
+    "sicht": "Außenminister Merzoug verlangt, dass andere Staaten nicht nur Solidarität bekunden. Sie sollen zusätzliche, regelmäßige und planbare Hilfe zusagen.",
+    "q": [
+     3
+    ]
+   }
+  ],
+  "groesse": [
+   {
+    "worte": "In der Grenzregion Hodh Ech Chargui kommt auf zwei Einheimische etwa ein Mensch, der aus Mali geflohen ist.",
+    "beleg": {
+     "zahl": "über 290.000 Geflüchtete aus Mali in der Region",
+     "bezug": "625.643 Einwohner bei der Volkszählung 2023, das Verhältnis liegt bei etwa 1 zu 2,2; das deutsche Hilfsprojekt in der Region setzt den Anteil höher an und spricht von mehr als der Hälfte der Bevölkerung",
+     "stand": "2026-12-08",
+     "q": [
+      7,
+      9,
+      10
+     ]
+    }
+   },
+   {
+    "worte": "Das Lager Mbera ist voll. Nur zwei Städte im ganzen Land haben mehr Einwohner.",
+    "beleg": {
+     "zahl": "rund 120.000 Menschen im Lager",
+     "bezug": "nach Angaben von Ärzte ohne Grenzen faktisch die drittgrößte Stadt Mauretaniens",
+     "stand": "2026-10-14",
+     "q": [
+      1
+     ]
+    }
+   },
+   {
+    "worte": "Von zehn Flüchtlingshaushalten, denen Geldhilfe zusteht, bekommen sieben sie nicht regelmäßig. Außerhalb des Lagers bekommt sie bisher niemand.",
+    "beleg": {
+     "zahl": "31 Prozent von 29.612 berechtigten Haushalten erhalten regelmäßig Geld",
+     "bezug": "69 Prozent bekommen keine regelmäßigen Zahlungen, darunter alle 14.578 berechtigten Haushalte außerhalb des Lagers",
+     "stand": "2026-12-10",
+     "q": [
+      3
+     ]
+    }
+   }
+  ],
+  "warum": {
+   "text": "Dafür versprach die EU im Jahr 2024 insgesamt 210 Millionen Euro [6]. Die Aufnahme der Menschen aus Mali spielt weit im Landesinneren. Sie wächst über Jahre, ohne ein einzelnes Ereignis, das Schlagzeilen macht. Im Juni 2026 sprach der Entwicklungsausschuss des Bundestags darüber. In großen deutschen Medien fanden wir keine aktuelle Reportage aus der Grenzregion. Eine taz-Reportage von 2024 handelt vor allem von der Route zu den Kanaren. Mehr zur Lage steht in einem Bericht der Konrad-Adenauer-Stiftung von 2025.",
+   "gruende": [
+    "benennung",
+    "anlass",
+    "interesse"
+   ],
+   "art": "einschätzung"
+  },
+  "deutschland": {
+   "text": "Das Entwicklungsministerium zahlt 20,8 Millionen Euro für ein Projekt bis 2029, das Geflüchteten und Aufnahmegemeinden hilft [9]. Zugleich gibt Human Rights Watch der EU eine Mitverantwortung für Misshandlungen von Migranten durch mauretanische Sicherheitskräfte. Mauretanien weist das zurück, die EU-Kommission beruft sich auf die Menschenrechte [6]."
+  },
+  "deutsch_lesen": [
+   {
+    "medium": "Deutscher Bundestag",
+    "titel": "Bundesregierung sieht in Mauretanien zentralen Partner",
+    "datum": "2026-06-10",
+    "url": "https://www.bundestag.de/presse/hib/kurzmeldungen-1184100"
+   },
+   {
+    "medium": "Konrad-Adenauer-Stiftung",
+    "titel": "Mali-Konflikt: Mauretanien wird Zufluchtsort und Haupt-Transitland in die Europäische Union",
+    "datum": "2025-04-01",
+    "url": "https://www.kas.de/de/laenderberichte/detail/-/content/mali-konflikt"
+   }
+  ],
+  "echo": {
+   "bundestag": {
+    "n": 0,
+    "titel": "„Mauretanien“"
+   },
+   "wiki": {
+    "n": null,
+    "text": "Einen eigenen Artikel zu diesem Konflikt haben wir in der deutschen Wikipedia nicht gefunden."
+   }
+  },
+  "quellen": [
+   {
+    "n": 1,
+    "titel": "Mauritanie : dans le sud du pays, les réfugiés maliens tentent de survivre",
+    "hrsg": "Ärzte ohne Grenzen (MSF)",
+    "datum": "2026-10-14",
+    "url": "https://www.msf.fr/actualites/mauritanie-dans-le-sud-du-pays-les-refugies-maliens-tentent-de-survivre",
+    "typ": "ngo",
+    "kontext": "Hilfsorganisation, die seit Ende 2024 wieder in der Region behandelt; Berichte von Patienten"
+   },
+   {
+    "n": 2,
+    "titel": "The Malian survivors of the conflict who have been forced into exile",
+    "hrsg": "Amnesty International",
+    "datum": "2026-09",
+    "url": "https://www.amnesty.org/en/latest/campaigns/2026/09/malian-survivors-exile/",
+    "typ": "betroffene",
+    "kontext": "Geflüchtete erzählen unter geändertem Namen, Gespräche in Mauretanien 2025 und 2026"
+   },
+   {
+    "n": 3,
+    "titel": "Réfugiés maliens au Hodh Chargui : 305 000 réfugiés en Mauritanie, un appel au partage du fardeau et 69 % des ménages éligibles sans transferts",
+    "hrsg": "Madar",
+    "datum": "2026-12-10",
+    "url": "https://fr.madar.mr/actualites/mauritanie/mauritania-malian-refugees-hodh-chargui-305000-host-communities-burden-sharing-main-20261210",
+    "typ": "medien",
+    "kontext": "Mauretanisches Nachrichtenportal, vergleicht Angaben der Regierung und der UN"
+   },
+   {
+    "n": 4,
+    "titel": "L'UE relance sa coopération sécuritaire au Sahel, malgré ses divisions",
+    "hrsg": "Nachrichtenagentur AFP, veröffentlicht bei Boursorama",
+    "datum": "2026-12-18",
+    "url": "https://www.boursorama.com/actualite-economique/actualites/l-ue-relance-sa-cooperation-securitaire-au-sahel-malgre-ses-divisions-14019deb2d9af89296f031952dd560ad",
+    "typ": "medien",
+    "kontext": "Französische Nachrichtenagentur, stützt sich auf den Beschluss und Diplomaten"
+   },
+   {
+    "n": 5,
+    "titel": "Mali-Mauritanie : crise diplomatique après l'évasion de deux militaires maliens",
+    "hrsg": "Afrik.com",
+    "datum": "2026-03-16",
+    "url": "https://www.afrik.com/mali-mauritanie-crise-diplomatique-apres-l-evasion-de-deux-militaires-maliens",
+    "typ": "medien",
+    "kontext": "Panafrikanisches Nachrichtenportal, gibt die Erklärungen beider Regierungen wieder"
+   },
+   {
+    "n": 6,
+    "titel": "Mauritania: Years of Migration Control Abuses",
+    "hrsg": "Human Rights Watch",
+    "datum": "2025-08-27",
+    "url": "https://www.hrw.org/news/2025/08/27/mauritania-years-of-migration-control-abuses",
+    "typ": "ngo",
+    "kontext": "Bericht aus 223 Gesprächen von 2020 bis 2025, enthält Antworten der Regierung und der EU"
+   },
+   {
+    "n": 7,
+    "titel": "UNHCR Mauritania: Operational Update Hodh Chargui, Q3 2026",
+    "hrsg": "UN-Flüchtlingshilfswerk UNHCR",
+    "datum": "2026-12-08",
+    "url": "https://data.unhcr.org/en/documents/details/125179",
+    "typ": "un",
+    "kontext": "Vierteljährlicher Lagebericht des Hilfswerks, das die Aufnahme mit organisiert"
+   },
+   {
+    "n": 8,
+    "titel": "In Mauritania, Malian refugees hope to return home",
+    "hrsg": "Africanews mit AFP",
+    "datum": "2026-04-30",
+    "url": "https://www.africanews.com/2026/04/30/in-mauritania-malian-refugees-hope-to-return-home/",
+    "typ": "medien",
+    "kontext": "Reportage aus der Grenzstadt Fassala mit Geflüchteten und dem Bürgermeister"
+   },
+   {
+    "n": 9,
+    "titel": "Unterstützung von Flüchtlingen und vulnerablen Bevölkerungsgruppen in den Aufnahmegemeinden in Mauretanien",
+    "hrsg": "Deutsche Gesellschaft für Internationale Zusammenarbeit (GIZ)",
+    "datum": "2025-03",
+    "url": "https://www.giz.de/de/projekte/unterstuetzung-von-fluechtlingen-und-vulnerablen-bevoelkerungsgruppen-den-aufnahmegemeinden",
+    "typ": "staat",
+    "kontext": "Projektseite der staatlichen Entwicklungsfirma, Auftraggeber ist das Entwicklungsministerium"
+   },
+   {
+    "n": 10,
+    "titel": "Hodh Ech Chargui: Einwohner nach der Volkszählung 2023",
+    "hrsg": "City Population, Daten der mauretanischen Statistikbehörde ANSADE",
+    "datum": "2023",
+    "url": "https://www.citypopulation.de/en/mauritania/admin/01__hodh_ech_chargui",
+    "typ": "staat",
+    "kontext": "Private Sammlung amtlicher Bevölkerungsdaten, hier die Ergebnisse der Volkszählung"
+   },
+   {
+    "n": 11,
+    "titel": "Charta der Vereinten Nationen, Kapitel I: Ziele und Grundsätze",
+    "hrsg": "Vereinte Nationen",
+    "datum": "1945-06-26",
+    "url": "https://www.un.org/en/about-us/un-charter/chapter-1",
+    "typ": "un",
+    "kontext": "Gründungsvertrag von 1945. Er nennt die Ziele der Vereinten Nationen, nicht diesen Ort."
+   },
+   {
+    "n": 12,
+    "titel": "About us: European Civil Protection and Humanitarian Aid Operations",
+    "hrsg": "Europäische Kommission",
+    "datum": "2022-02-23",
+    "url": "https://civil-protection-humanitarian-aid.ec.europa.eu/who/about-echo_en",
+    "typ": "staat",
+    "kontext": "Die EU beschreibt ihre eigenen Grundsätze. Es geht um Hilfe allgemein, nicht um diesen Ort."
+   }
+  ],
+  "opfer": null,
+  "narrative": [
+   {
+    "k": "islam",
+    "konflikt": null,
+    "ziele": null,
+    "gegner": null,
+    "unterstuetzer": []
+   },
+   {
+    "k": "regierung",
+    "konflikt": {
+     "text": "Der Außenminister sagt, das Land nehme sehr viele Menschen auf. Die Hilfe sei echt.",
+     "q": [
+      3
+     ]
+    },
+    "ziele": {
+     "text": "Er sagt, andere Länder müssten die Last mittragen.",
+     "q": [
+      3
+     ]
+    },
+    "gegner": null,
+    "unterstuetzer": [
+     {
+      "wer": "Europäische Union",
+      "konflikt": null,
+      "ziele": {
+       "text": "Die EU sagt, wenn sie nicht helfe, füllten andere die Lücke.",
+       "q": [
+        4,
+        6
+       ]
+      },
+      "gegner": null
+     }
+    ]
+   }
+  ],
+  "befunde": [
+   {
+    "zu": "Geflüchtete aus Mali",
+    "text": "Amnesty und Ärzte ohne Grenzen hörten viele solche Berichte. Islamisten plünderten Dörfer und bedrohten Bewohner.",
+    "q": [
+     1,
+     2
+    ]
+   },
+   {
+    "zu": "Einheimische",
+    "text": "In seiner Gemeinde leben Zehntausende Geflüchtete. Auch die Regierung sagt, dass das Land mehr Hilfe braucht.",
+    "q": [
+     3,
+     8
+    ]
+   },
+   {
+    "zu": "Regierung Mauretaniens",
+    "text": "Die Aufnahme ist belegt. Human Rights Watch fand auch Folter und Massenabschiebungen von Migranten bis 2025. Neue Schritte der Regierung können das bessern.",
+    "q": [
+     3,
+     6
+    ]
+   }
+  ],
+  "stimmen": [
+   {
+    "wer": "Geflüchtete aus Mali",
+    "text": "Ein Mann aus Mali erzählt: Bewaffnete gaben uns einen Tag, um zu gehen. Auch die Armee durchsuchte Häuser.",
+    "q": [
+     2
+    ]
+   },
+   {
+    "wer": "Geflüchtete aus Mali",
+    "text": "Sie fliehen vor Islamisten, vor Malis Armee und vor russischen Kämpfern.",
+    "q": [
+     1,
+     2,
+     8
+    ]
+   },
+   {
+    "wer": "Einheimische",
+    "text": "Der Bürgermeister von Fassala sagt: Es gibt Spannungen um Weideland, Wasser und Ärzte.",
+    "q": [
+     8
+    ]
+   }
+  ],
+  "eckdaten": {
+   "beginn": {
+    "text": "2012",
+    "hinweis": "Flucht vor dem Krieg in Mali",
+    "q": [
+     1
+    ]
+   },
+   "rechte": [
+    {
+     "text": "Human Rights Watch fand bis 2025 Folter und Massenabschiebungen von Migranten. Mauretanien weist das zurück.",
+     "q": [
+      6
+     ]
+    }
+   ],
+   "kein": {
+    "text": "Hier geht es nicht um einen Krieg vor Ort",
+    "hinweis": "Die Menschen flohen vor dem Krieg in Mali."
+   },
+   "anmerkung": "",
+   "quellen": {},
+   "stand": "2026-12-23"
+  },
+  "zuletzt": [
+   {
+    "d": "2026-12-10",
+    "ort": [
+     "Mbera",
+     908.5,
+     380.5
+    ],
+    "q": [
+     {
+      "h": "Madar",
+      "d": "2026-12-10",
+      "k": "Mauretanisches Nachrichtenportal, vergleicht Angaben der Regierung und der UN",
+      "u": "https://fr.madar.mr/actualites/mauritanie/mauritania-malian-refugees-hodh-chargui-305000-host-communities-burden-sharing-main-20261210"
+     }
+    ],
+    "st": 3,
+    "satz": "Mauretanien bittet in Genf um verlässliche Hilfe. Rund 305.000 Geflüchtete leben laut Außenminister im Land.",
+    "mehr": "Die meisten kommen aus Mali. Das Lager Mbera ist voll, viele neue Familien lassen sich außerhalb nieder.",
+    "offen": "Ob andere Länder mehr Geld geben."
+   },
+   {
+    "d": "2026-12-14",
+    "ort": [
+     "Brüssel",
+     969.7,
+     145.5
+    ],
+    "q": [
+     {
+      "h": "Nachrichtenagentur AFP, veröffentlicht bei Boursorama",
+      "d": "2026-12-18",
+      "k": "Französische Nachrichtenagentur, stützt sich auf den Beschluss und Diplomaten",
+      "u": "https://www.boursorama.com/actualite-economique/actualites/l-ue-relance-sa-cooperation-securitaire-au-sahel-malgre-ses-divisions-14019deb2d9af89296f031952dd560ad"
+     }
+    ],
+    "st": 4,
+    "satz": "Die EU beschließt eine Mission, die Sicherheitskräfte in Mauretanien und im Tschad ausbildet und ausrüstet.",
+    "mehr": "Sie soll gegen bewaffnete Islamisten, Schmuggel und irreguläre Migration helfen. Selbst eingreifen darf sie nicht.",
+    "offen": "Wann sie beginnt. Die EU-Länder sind uneins, Frankreich hat Vorbehalte."
+   }
+  ],
+  "alt": "Hodh Ech Chargui",
+  "vl": "Mauretanien",
+  "vo": "Hodh Ech Chargui"
+ },
+ "karte": {
+  "id": "mauretanien",
+  "name": {
+   "$": "/text/name"
+  },
+  "land": {
+   "$": "/text/land"
+  },
+  "region": {
+   "$": "/text/region"
+  },
+  "art": {
+   "$": "/text/art"
+  },
+  "art2": null,
+  "kurz": {
+   "$": "/text/kurz"
+  },
+  "stand_datum": {
+   "$": "/text/stand_datum"
+  },
+  "beginn_jahr": {
+   "$": "/text/beginn_jahr"
+  },
+  "x": 900.9,
+  "y": 374.9,
+  "bekannt": false,
+  "krise": "folgen",
+  "karte": {
+   "wer": "Malis Armee VS Islamisten und Tuareg;;Betroffen: Geflüchtete in Mauretanien",
+   "seit": {
+    "$": "/text/eckdaten/beginn/text"
+   },
+   "warum": "In Mali wird seit 2012 gekämpft, seit 2023 wieder stärker im Norden. Geflüchtete berichten von Gewalt durch mehrere Seiten. Seit 2025 fliehen mehr, weil Islamisten Städte absperren.",
+   "tote": "Hier wird nicht gekämpft.",
+   "folgen": "Über 290.000 Geflüchtete in einer Region mit rund 626.000 Einwohnern."
+  },
+  "folgen": [
+   "flucht"
+  ],
+  "neu": "2026-12-18",
+  "sb": 37,
+  "nz": {
+   "d": "2026-12-14",
+   "k": "EU schickt Ausbilder"
+  },
+  "alt": {
+   "$": "/text/alt"
+  },
+  "vl": {
+   "$": "/text/vl"
+  },
+  "vo": {
+   "$": "/text/vo"
+  }
+ },
+ "teilen": {
+  "id": "mauretanien",
+  "name": {
+   "$": "/text/name"
+  },
+  "land": {
+   "$": "/text/land"
+  },
+  "stand": {
+   "$": "/text/stand_datum"
+  },
+  "x": 900.9,
+  "y": 374.9,
+  "seit": {
+   "$": "/text/eckdaten/beginn/text"
+  },
+  "wer": {
+   "$": "/karte/karte/wer"
+  },
+  "warum": {
+   "$": "/karte/karte/warum"
+  },
+  "worum": {
+   "$": "/text/verlauf/worum"
+  },
+  "q": [
+   {
+    "$": "/text/verlauf/gruppen/0/helfer/0/wer"
+   },
+   "Amnesty International",
+   "Africanews mit AFP",
+   "Madar"
+  ],
+  "st": [
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/0/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/0/satz"
+    },
+    "q": [
+     {
+      "$": "/text/verlauf/gruppen/0/helfer/0/wer"
+     }
+    ],
+    "f": null,
+    "p": []
+   },
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/1/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/1/satz"
+    },
+    "q": [
+     {
+      "$": "/text/verlauf/gruppen/0/helfer/0/wer"
+     },
+     "Amnesty International"
+    ],
+    "f": {
+     "d": "mauretanien/1/0",
+     "cap": "Bassikounou, Juli 2011: Markt nahe der Grenze zu Mali.",
+     "von": "Magharebia",
+     "liz": "CC BY 2.0",
+     "a": 1
+    },
+    "p": []
+   },
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/2/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/2/satz"
+    },
+    "q": [
+     "Africanews mit AFP"
+    ],
+    "f": null,
+    "p": []
+   },
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/3/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/3/satz"
+    },
+    "q": [
+     {
+      "$": "/text/verlauf/gruppen/0/helfer/0/wer"
+     },
+     "Madar"
+    ],
+    "f": null,
+    "p": []
+   },
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/4/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/4/satz"
+    },
+    "q": [
+     "Nachrichtenagentur AFP"
+    ],
+    "f": {
+     "d": "mauretanien/4/0",
+     "cap": "Nouakchott, 27. Februar 2020: mauretanische Soldaten bei einer Übung.",
+     "von": "USAFRICOM",
+     "liz": "CC BY 2.0",
+     "a": 1
+    },
+    "p": []
+   }
+  ],
+  "tote": [],
+  "totq": [],
+  "zeitraum": "",
+  "anm": "",
+  "totst": {
+   "$": "/text/eckdaten/stand"
+  },
+  "narr": [
+   {
+    "n": {
+     "$": "/text/verlauf/gruppen/2/name"
+    },
+    "t": {
+     "$": "/text/narrative/1/konflikt/text"
+    },
+    "q": [
+     "Madar"
+    ]
+   }
+  ],
+  "n": [
+   [
+    "Bamako",
+    895.7,
+    404
+   ],
+   [
+    "Lager Mbera",
+    908.4,
+    380.4
+   ],
+   [
+    "Bassikounou",
+    907.5,
+    380.3
+   ],
+   [
+    "Fassala",
+    909.8,
+    382.6
+   ]
+  ],
+  "alt": {
+   "$": "/text/alt"
+  },
+  "vl": {
+   "$": "/text/vl"
+  },
+  "vo": {
+   "$": "/text/vo"
+  }
+ },
+ "suche": {
+  "g": [
+   "Regierung Mauretaniens",
+   "Islamistische Kämpfer"
+  ],
+  "w": "Abdallahi Absperrungen Abstand Amtlich Atlantik Aufnahmegemeinden Außerhalb Bassikounou Booten Brunnen Bundestags Bürgermeister Chargui Cheikhna EU-Mission Entfernung Entwicklungsausschuss Entwicklungsministerium Ereignis Erzählungen Fassala Flüchtlingshaushalten Flüchtlingshilfe Flüchtlingslager Geldhilfe Gemeinde Genf Grenzorten Hilfsprojekt Hodh Inseln Kanaren Kanarischen Karren Kilometern Kleinstadt Konrad-Adenauer-Stiftung Krankenversicherung Krankenversorgung Lagers Landesinneren Last Lücke Malis Massenabschiebungen Massoud Mauretanien Mauretaniens Mbera Mehrmals Merzoug Misshandlungen Mitverantwortung Nachbardorf Nachbarlandes Neuankömmlinge Ould Route Salem Solidarität Start Stunden Trockenzeit UN-Flüchtlingshilfe Viehzüchter Volkszählung Weltbank Wenige Zahlungen Ärztliche Überwachen"
+ }
+}

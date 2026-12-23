@@ -1,0 +1,916 @@
+{
+ "id": "ostroute",
+ "text": {
+  "id": "ostroute",
+  "name": "Dschibuti und Jemen, Fluchtroute übers Rote Meer",
+  "land": "Dschibuti / Jemen",
+  "region": "Ostafrika und Horn von Afrika",
+  "lat": 12.3,
+  "lon": 43.4,
+  "alltag_land": "Äthiopien",
+  "art": "zuflucht",
+  "art2": "herrschaft",
+  "kurz": "Über Dschibuti und den Jemen suchen vor allem Menschen aus Äthiopien Arbeit in Saudi-Arabien. Unterwegs drohen ihnen Erpressung, Haft, Abschiebung und Schüsse.",
+  "beginn_jahr": 2014,
+  "dauer_worte": "Etwa so lange, wie ein Kind bis zum Abitur in die Schule geht",
+  "reichweite": "grenzen",
+  "verlauf": {
+   "wo": "Reiseweg von Äthiopien in Ostafrika über das Rote Meer und den Jemen nach Saudi-Arabien.",
+   "worum": "Menschen aus Äthiopien suchen Arbeit in Saudi-Arabien und geraten unterwegs in große Gefahr.",
+   "menschen": "Unterwegs drohen Entführung, Haft und Abschiebung. Eine Familie verkaufte für die Reise ihr Land.",
+   "bleibt": "Viele wollen Armut und Kämpfen entkommen. Erlaubte Wege zur Arbeit gibt es kaum.",
+   "gruppen": [
+    {
+     "k": "migranten",
+     "typ": "menschen",
+     "name": "Reisende aus Äthiopien",
+     "wer": "Viele kommen aus den Regionen Amhara und Tigray.",
+     "will": "Sie wollen in Saudi-Arabien arbeiten.",
+     "q": [
+      3,
+      4
+     ],
+     "helfer": [
+      {
+       "wer": "Hilfswerke der Vereinten Nationen",
+       "womit": "Sie geben in Dschibuti warmes Essen aus und betreiben eine Stelle für Migranten.",
+       "grund": "Das ist Auftrag der Vereinten Nationen: Ihre Charta verlangt, Frieden zu sichern und bei Not zusammenzuarbeiten.",
+       "eigen": null,
+       "q": [
+        5,
+        11
+       ],
+       "kurz": "Vereinte Nationen",
+       "ab": 2026
+      }
+     ],
+     "anders": null
+    },
+    {
+     "k": "banden",
+     "typ": "bewaffnete",
+     "name": "Menschenhändler im Jemen",
+     "wer": "Bewaffnete Schleuser, die laut Menschenrechtlern Reisende festhalten und foltern.",
+     "will": "Sie wollen Lösegeld.",
+     "q": [
+      1
+     ],
+     "helfer": [
+      {
+       "wer": "Kein Staat bekannt",
+       "womit": "Sie leben vom Lösegeld. Manche Opfer hielten sie in Gebieten fest, die Jemens Regierung kontrolliert.",
+       "grund": null,
+       "eigen": null,
+       "q": [
+        1
+       ],
+       "kurz": null
+      }
+     ],
+     "anders": null
+    },
+    {
+     "k": "laender",
+     "typ": "regierung",
+     "name": "Länder an der Strecke",
+     "wer": "Vor allem Dschibuti und die Kriegsparteien im Jemen.",
+     "will": null,
+     "q": [
+      1
+     ],
+     "helfer": [
+      {
+       "wer": "Europäische Union",
+       "womit": "Sie hilft der Küstenwache im Jemen schon. Ab 2027 will sie mehr tun.",
+       "grund": "Die EU sagt: Schiffe sollen sicher fahren, und Waffenschmuggel soll aufhören.",
+       "eigen": "Die EU schreibt: Viele ihrer Waren aus Asien kommen durch das Rote Meer.",
+       "q": [
+        8
+       ],
+       "kurz": "Europäische Union",
+       "ab": 2026
+      },
+      {
+       "wer": "Deutschland, Saudi-Arabien und andere",
+       "womit": "Sie gehören zu einer Gruppe von Staaten, die Jemens Küstenwache unterstützt.",
+       "grund": null,
+       "eigen": null,
+       "q": [
+        1
+       ],
+       "kurz": null
+      }
+     ],
+     "anders": {
+      "text": "Europa geht es vor allem um sichere Schiffe. Menschenrechtler warnen: Dieselbe Küstenwache schiebt Menschen über das Meer ab.",
+      "q": [
+       1,
+       8
+      ]
+     }
+    },
+    {
+     "k": "saudi",
+     "typ": "ausland",
+     "name": "Saudi-Arabien",
+     "wer": "Reiches Zielland, in dem viele Arbeit suchen.",
+     "will": "Aus der Regierung hieß es 2023, die Vorwürfe seien haltlos.",
+     "q": [
+      2,
+      6
+     ],
+     "helfer": [
+      {
+       "wer": "Deutschland",
+       "womit": "Die Polizei schulte Grenzer. Nach den Berichten über Tötungen war Schluss.",
+       "grund": "Das Ministerium sagt: Das Ende war Vorsicht. An der Grenze zum Jemen gab es keine Schulung.",
+       "eigen": null,
+       "q": [
+        9
+       ],
+       "kurz": "Deutschland",
+       "ab": 2009,
+       "bis": 2023
+      },
+      {
+       "wer": "Vereinigte Staaten (USA)",
+       "womit": "Sie hatten ein langes Programm zur Schulung der Grenztruppe.",
+       "grund": "Ihr Außenministerium sagt: Geschult wurden nur Wachen auf See, nicht an Land.",
+       "eigen": null,
+       "q": [
+        9
+       ],
+       "kurz": "USA",
+       "ab": 2008,
+       "bis": 2023
+      }
+     ],
+     "anders": {
+      "text": "Die Vereinigten Staaten verlangten 2023 eine gründliche Untersuchung. Dabei hatten sie die Grenztruppe selbst mit ausgebildet.",
+      "q": [
+       6,
+       9
+      ]
+     }
+    }
+   ],
+   "stationen": [
+    {
+     "jahr": "2014",
+     "satz": "Viele Menschen lassen sich heimlich über das Meer in den Jemen bringen.",
+     "warum": "Sie suchen Arbeit. Gründe sind Armut, Konflikte und der Klimawandel.",
+     "q": [
+      1,
+      3
+     ],
+     "lage": [],
+     "nr": "0",
+     "beginn": {
+      "$": "/text/eckdaten/beginn/hinweis"
+     },
+     "text": "Seit mehr als zehn Jahren bringen Schleuser jedes Jahr sehr viele Menschen über das Meer in den Jemen. Fast alle kommen aus Äthiopien und suchen Arbeit in Saudi-Arabien. Gründe sind Armut, Konflikte und der Klimawandel [1][3]."
+    },
+    {
+     "jahr": "2023",
+     "satz": "Menschenrechtler sagen, saudische Grenzschützer schießen auf Reisende. Saudi-Arabien weist das zurück.",
+     "warum": null,
+     "q": [
+      6
+     ],
+     "lage": [],
+     "nr": "1",
+     "text": "Legale Wege gibt es kaum [1], und die Grenze ist gefährlich: 2023 wirft Human Rights Watch saudischen Grenzschützern vor, auf Reisende zu schießen. Saudi-Arabien weist das zurück [6]."
+    },
+    {
+     "jahr": "Anfang 2026",
+     "satz": "Mehr als zwei Drittel der Menschen, die aufbrechen, kommen aus Amhara und Tigray im Norden Äthiopiens.",
+     "warum": null,
+     "q": [
+      4
+     ],
+     "lage": [],
+     "nr": "n0",
+     "text": "Trotzdem brechen weiter viele auf. Anfang 2026 kommen mehr als zwei Drittel aus Amhara und Tigray, zwei Regionen im Norden Äthiopiens [4]."
+    },
+    {
+     "jahr": "2026",
+     "satz": "Menschenrechtler berichten, dass Menschenhändler im Jemen Reisende festhalten und foltern.",
+     "warum": "Sie wollen Geld von den Familien erpressen.",
+     "q": [
+      1
+     ],
+     "lage": [
+      [
+       "banden",
+       "gewalt",
+       "migranten"
+      ]
+     ],
+     "nr": "2",
+     "text": "Im Jemen halten Menschenhändler Reisende fest und foltern sie, berichten Menschenrechtler. Sie wollen so Geld von den Familien erpressen [1]."
+    },
+    {
+     "jahr": "2026",
+     "satz": "Länder an der Strecke nehmen Reisende fest oder schicken sie fort.",
+     "warum": null,
+     "q": [
+      1,
+      7
+     ],
+     "lage": [
+      [
+       "laender",
+       "druck",
+       "migranten"
+      ],
+      [
+       "saudi",
+       "druck",
+       "migranten"
+      ],
+      [
+       "banden",
+       "gewalt",
+       "migranten"
+      ]
+     ],
+     "nr": "3",
+     "text": "Schutz finden die Reisenden selten: Länder an der Strecke nehmen sie fest oder schicken sie fort [1][7]."
+    },
+    {
+     "jahr": "September 2026",
+     "satz": "Bewaffnete Gruppen beginnen in Nordäthiopien eine neue Offensive. Von dort kommen die meisten Reisenden.",
+     "warum": null,
+     "q": [
+      4
+     ],
+     "lage": [],
+     "nr": "n1",
+     "text": "Im September 2026 beginnen bewaffnete Gruppen in Nordäthiopien eine neue Offensive [4]. Im selben Monat erreichen Kämpfe die jemenitische Küste. Seitdem fliehen auch Menschen aus dem Jemen in die Gegenrichtung [2][3]."
+    }
+   ]
+  },
+  "entstehung": "Seit mehr als zehn Jahren fahren jedes Jahr sehr viele Menschen mit Schleusern von Dschibuti und Somalia über das Meer in den Jemen. Fast alle kommen aus Äthiopien und wollen in Saudi-Arabien arbeiten [3]. Die Organisation Human Rights Watch (HRW) nennt Armut, Konflikte und den Klimawandel als Gründe. Legale Wege gibt es kaum [1]. Mehr als zwei Drittel der Ausreisenden stammten Anfang 2026 aus Amhara und Tigray, zwei Regionen im Norden Äthiopiens. Dort begannen bewaffnete Gruppen im September 2026 eine neue Offensive gegen die Regierung [4]. Im selben Monat erreichten Kämpfe die Küste des Jemen am Roten Meer. Seitdem fliehen Menschen aus dem Jemen nach Dschibuti, während andere weiter in die Gegenrichtung fahren [2][3]. Schon 2023 warf HRW saudischen Grenzschützern vor, auf Migranten zu schießen. Aus der saudischen Regierung hieß es, das sei haltlos [6].",
+  "stand": "Am 21. Dezember 2026 veröffentlichte das Mixed Migration Centre (MMC), ein Forschungsinstitut, eine Befragung vom Sommer im Jemen. Fast alle Befragten wollten weiter, die meisten nach Saudi-Arabien. Viele waren unterwegs auf See gestoppt oder eingesperrt worden [2]. Am 16. Dezember legte HRW einen Bericht nach Gesprächen mit Betroffenen vor. Demnach nimmt Dschibuti Menschen willkürlich fest und schiebt sie ab, auch registrierte Flüchtlinge. Im Jemen foltern Menschenhändler, um Lösegeld zu erpressen. Truppen auf Seiten der jemenitischen Regierung schicken Menschen über das Meer zurück, die Huthi-Miliz vertreibt sie nach Süden. Saudische Grenzschützer schießen dem Bericht zufolge auf Unbewaffnete [1]. Am 12. Dezember kamen nach Angaben der somalischen Region Puntland Ausgewiesene aus Saudi-Arabien und dem Jemen an ihrer Küste an, die meisten aus Äthiopien. Die Regionalregierung protestierte, weil niemand sie gefragt habe [7].",
+  "stand_datum": "2026-12-21",
+  "ausblick": "Die EU will die jemenitische Küstenwache stärker unterstützen und das 2027 beschließen [8]. HRW fordert, dass solches Geld nicht zu Abschiebungen in Gefahr beiträgt. Außerdem soll eine unabhängige Untersuchung die Schüsse an der saudischen Grenze klären [1]. Der neue Krieg in Nordäthiopien kann mehr Menschen auf den Weg bringen. Gesperrte Straßen können viele aber auch festhalten oder auf Wege über Somaliland und Puntland drängen [4]. Besserung würde man an legalen Wegen zur Arbeit erkennen und daran, dass Täter vor Gericht kommen.",
+  "umstritten": "Die IOM zählt nur an beobachteten Orten und kann Menschen doppelt zählen oder übersehen [10]. Zum Schiffbruch vor Dschibuti im Oktober 2026 nennen Quellen verschiedene Totenzahlen [2][5]. Zum HRW-Bericht fanden wir keine Stellungnahme aus Dschibuti, dem Jemen oder Saudi-Arabien.",
+  "blickwinkel": [
+   {
+    "wer": "Migranten aus Äthiopien",
+    "sicht": "Ein junger Mann aus der Region Oromia erzählt, dass seine Eltern für die Reise ihr Land verkauften. Im Jemen hielten ihn Entführer fest, bis sein Vater zahlte. Danach wurde er abgeschoben. Viele der Befragten wollen es trotzdem wieder versuchen.",
+    "q": [
+     1
+    ]
+   },
+   {
+    "wer": "UN-Koordinator in Dschibuti",
+    "sicht": "Die kleine Hafenstadt Obock hat selbst zu wenig Wasser und Nahrung. Im September kamen dort Tausende Geflüchtete aus dem Jemen an, zugleich sitzen viele Menschen aus Äthiopien fest. Die Behörden vor Ort helfen, aber Dschibuti könne das nicht unbegrenzt leisten.",
+    "q": [
+     5
+    ]
+   },
+   {
+    "wer": "Regierung Saudi-Arabiens",
+    "sicht": "Zu den Vorwürfen von 2023 sagte eine ungenannte Regierungsquelle, sie seien haltlos und beruhten nicht auf verlässlichen Quellen. Zum Bericht vom Dezember 2026 haben wir keine saudische Stellungnahme gefunden.",
+    "q": [
+     6
+    ]
+   },
+   {
+    "wer": "Regierung von Puntland (Somalia)",
+    "sicht": "Sie lehnt es ab, dass Ausgewiesene ohne Absprache an ihre Küste gebracht werden. Sie verlangt ein geregeltes Verfahren und bittet die USA, Großbritannien und die EU um Hilfe beim Schutz der Küste und der Migranten.",
+    "q": [
+     7
+    ]
+   }
+  ],
+  "groesse": [
+   {
+    "worte": "Im Schnitt kommen jeden Tag so viele Menschen im Jemen an, wie in ungefähr zehn volle Reisebusse passen.",
+    "beleg": {
+     "zahl": "145.777 Ankünfte von Januar bis Oktober 2026",
+     "bezug": "Zählung der UN-Organisation für Migration (IOM), erfasst sind Ankünfte, nicht einzelne Personen; 145.777 geteilt durch 304 Tage sind rund 480 am Tag, bei 50 Plätzen je Bus knapp zehn Busse",
+     "stand": "2026-10-31",
+     "q": [
+      2
+     ]
+    }
+   },
+   {
+    "worte": "Mehr als zwei von drei Befragten sagen, dass ihr Schleuser sie absichtlich über die Reise getäuscht hat.",
+    "beleg": {
+     "zahl": "69 Prozent",
+     "bezug": "2.014 Befragte im Jemen, 29. Juni bis 30. August 2026; Auswahl nicht repräsentativ",
+     "stand": "2026-08-30",
+     "q": [
+      2
+     ]
+    }
+   },
+   {
+    "worte": "Schon nach zehn Monaten waren im Jemen fast ein Drittel mehr Ankünfte gezählt worden als im ganzen Jahr davor.",
+    "beleg": {
+     "zahl": "145.777 gegenüber 110.144, plus 32 Prozent",
+     "bezug": "IOM-Zählung Januar bis Oktober 2026 gegenüber dem ganzen Jahr 2025; den Anstieg Anfang 2026 erklärt die IOM großenteils mit neuen Zählstellen an der Küste",
+     "stand": "2026-10-31",
+     "q": [
+      2,
+      10
+     ]
+    }
+   }
+  ],
+  "warum": {
+   "text": "Über die Meerenge Bab al-Mandab wird vor allem wegen Schifffahrt, Versicherungen und Ölpreisen berichtet. Das schreibt das MMC. Ein Angriff auf ein Handelsschiff bekomme mehr Aufmerksamkeit als ertrunkene Migranten [3]. Deshalb spielt diese Route in der deutschen Debatte über Migration kaum eine Rolle. Die deutschsprachigen Beiträge, die wir fanden, erschienen nach einem Schiffbruch und nach dem Bericht von HRW. Haft, Erpressung und Abschiebung dazwischen liefern selten einen Anlass für eine Meldung.",
+   "gruende": [
+    "ueberlagerung",
+    "interesse",
+    "anlass"
+   ],
+   "art": "belegt"
+  },
+  "deutschland": {
+   "text": "Deutschland bildete ab 2009 saudische Grenzschützer aus. Das Innenministerium gab 2023 an, das sei nach Berichten über Menschenrechtsverletzungen beendet worden. Im Grenzgebiet zum Jemen habe es keine Ausbildung gegeben [9]. Heute sitzen Deutschland und die EU im Lenkungsausschuss einer Partnerschaft für die jemenitische Küstenwache [1]."
+  },
+  "deutsch_lesen": [
+   {
+    "medium": "taz",
+    "titel": "Flüchtlingskatastrophe am Roten Meer: Mehr als 100 Flüchtlinge vor Dschibuti ertrunken",
+    "datum": "2026-10-11",
+    "url": "https://taz.de/Fluechtlingskatastrophe-am-Roten-Meer/!6220669/"
+   },
+   {
+    "medium": "Nau.ch / Keystone-SDA",
+    "titel": "Menschenrechtler: Schüsse gegen Flüchtlinge auf «östlicher Route»",
+    "datum": "2026-12-16",
+    "url": "https://www.nau.ch/politik/international/menschenrechtler-schusse-gegen-fluchtlinge-auf-ostlicher-route-67216030"
+   }
+  ],
+  "echo": {
+   "bundestag": {
+    "n": 5,
+    "titel": "„Dschibuti“"
+   },
+   "wiki": {
+    "n": null,
+    "text": "Einen eigenen Artikel zu diesem Konflikt haben wir in der deutschen Wikipedia nicht gefunden."
+   }
+  },
+  "quellen": [
+   {
+    "n": 1,
+    "titel": "Ethiopian Migrants Abused at Every Border",
+    "hrsg": "Human Rights Watch",
+    "datum": "2026-12-16",
+    "url": "https://www.hrw.org/news/2026/12/16/ethiopian-migrants-abused-at-every-border",
+    "typ": "ngo",
+    "kontext": "40 Gespräche mit Migranten und Asylsuchenden; die Organisation will politischen Druck erzeugen"
+   },
+   {
+    "n": 2,
+    "titel": "Smuggling on the Eastern Route to Yemen",
+    "hrsg": "Mixed Migration Centre",
+    "datum": "2026-12-21",
+    "url": "https://mixedmigration.org/resources/smuggling-risks-eastern-route-yemen/",
+    "typ": "forschung",
+    "kontext": "2.014 Befragte im Jemen, nicht repräsentativ; nutzt auch Zählungen der UN-Organisation IOM"
+   },
+   {
+    "n": 3,
+    "titel": "Bab el-Mandeb strait, Yemenis flee as migrants arrive",
+    "hrsg": "Mixed Migration Centre, Bram Frouws",
+    "datum": "2026-11-10",
+    "url": "https://mixedmigration.org/publications/mmr/2026/bab-el-mandeb-yemenis-flee-migrants-arrive/",
+    "typ": "forschung",
+    "kontext": "Analyse eines Migrationsforschers mit Zahlen der UN; enthält auch eigene Bewertungen"
+   },
+   {
+    "n": 4,
+    "titel": "Renewed hostilities in northern Ethiopia: mixed migration consequences",
+    "hrsg": "Mixed Migration Centre",
+    "datum": "2026-11-10",
+    "url": "https://mixedmigration.org/publications/mmr/2026/renewed-hostilities-northern-ethiopia-mixed-migration/",
+    "typ": "forschung",
+    "kontext": "Einschätzung möglicher Folgen des neuen Kriegs; Herkunftsdaten der IOM von Anfang 2026"
+   },
+   {
+    "n": 5,
+    "titel": "Djibouti : l’afflux de réfugiés du Yémen met Obock sous pression",
+    "hrsg": "ONU Info, Nachrichtendienst der UN",
+    "datum": "2026-10-14",
+    "url": "https://news.un.org/fr/story/2026/10/1159667",
+    "typ": "un",
+    "kontext": "Gibt vor allem den UN-Koordinator in Dschibuti wieder, der zugleich um Hilfsgeld wirbt"
+   },
+   {
+    "n": 6,
+    "titel": "Saudi Arabia rejects accusations of killing Ethiopians at Yemen border",
+    "hrsg": "Al Jazeera",
+    "datum": "2023-08-21",
+    "url": "https://www.aljazeera.com/news/2023/8/21/saudi-arabia-rejects-accusations-of-killing-ethiopians-at-yemen-border",
+    "typ": "medien",
+    "kontext": "Gibt eine ungenannte saudische Regierungsquelle wieder, die mit der Agentur AFP sprach"
+   },
+   {
+    "n": 7,
+    "titel": "Puntland Opposes Deportees Being Brought to Its Territory Without Approval",
+    "hrsg": "Dawan Africa",
+    "datum": "2026-12-13",
+    "url": "https://www.dawan.africa/news/puntland-opposes-deportees-being-brought-to-its-territory-without-approval",
+    "typ": "medien",
+    "kontext": "Gibt eine Mitteilung der Regierung von Puntland wieder; Zahl und Lage der Menschen bleiben offen"
+   },
+   {
+    "n": 8,
+    "titel": "EU will step up cooperation with Yemen on maritime security",
+    "hrsg": "Europäische Kommission",
+    "datum": "2026-11-11",
+    "url": "https://north-africa-middle-east-gulf.ec.europa.eu/news/eu-will-step-cooperation-yemen-maritime-security-2026-11-11_en",
+    "typ": "staat",
+    "kontext": "Eigene Ankündigung der EU; begründet die Hilfe mit freier Schifffahrt und Waffenschmuggel"
+   },
+   {
+    "n": 9,
+    "titel": "Germany ends training of Saudi border forces after alleged atrocities",
+    "hrsg": "Middle East Eye",
+    "datum": "2023-09-04",
+    "url": "https://www.middleeasteye.net/news/saudi-arabia-germany-ends-training-border-forces-atrocities",
+    "typ": "medien",
+    "kontext": "Britisches Onlinemedium; gibt Auskünfte des deutschen Innenministeriums an den Guardian wieder"
+   },
+   {
+    "n": 10,
+    "titel": "Migration along the Eastern Route, Report 63, January–March 2026",
+    "hrsg": "UN-Organisation für Migration (IOM), Regionalbüro Nairobi",
+    "datum": "2026-08",
+    "url": "https://ehsa.iom.int/sites/g/files/tmzbdl2706/files/documents/2026-08/rdh_nairobi_2026_q1_eastern_route_report.pdf",
+    "typ": "un",
+    "kontext": "Zählungen und Befragungen an Beobachtungspunkten; die IOM betreibt auf der Route auch Hilfe"
+   },
+   {
+    "n": 11,
+    "titel": "Charta der Vereinten Nationen, Kapitel I: Ziele und Grundsätze",
+    "hrsg": "Vereinte Nationen",
+    "datum": "1945-06-26",
+    "url": "https://www.un.org/en/about-us/un-charter/chapter-1",
+    "typ": "un",
+    "kontext": "Gründungsvertrag von 1945. Er nennt die Ziele der Vereinten Nationen, nicht diesen Ort."
+   }
+  ],
+  "opfer": null,
+  "narrative": [
+   {
+    "k": "laender",
+    "konflikt": null,
+    "ziele": null,
+    "gegner": null,
+    "unterstuetzer": [
+     {
+      "wer": "Europäische Union",
+      "konflikt": null,
+      "ziele": {
+       "text": "Die EU sagt, Schiffe sollten sicher fahren, und Waffenschmuggel solle aufhören.",
+       "q": [
+        8
+       ]
+      },
+      "gegner": null
+     }
+    ]
+   },
+   {
+    "k": "banden",
+    "konflikt": null,
+    "ziele": null,
+    "gegner": null,
+    "unterstuetzer": []
+   },
+   {
+    "k": "saudi",
+    "konflikt": {
+     "text": "Ein Vertreter der Regierung sagte 2023, die Vorwürfe stimmten nicht.",
+     "q": [
+      6,
+      9
+     ]
+    },
+    "ziele": null,
+    "gegner": {
+     "text": "Er sagte, die Quellen der Vorwürfe seien nicht verlässlich.",
+     "q": [
+      6,
+      9
+     ]
+    },
+    "unterstuetzer": [
+     {
+      "wer": "Deutschland",
+      "konflikt": null,
+      "ziele": {
+       "text": "Das Ministerium nennt das Ende der Schulungen eine Vorsichtsmaßnahme. An der Grenze zum Jemen habe es keine Schulung gegeben.",
+       "q": [
+        9
+       ]
+      },
+      "gegner": null
+     },
+     {
+      "wer": "Vereinigte Staaten (USA)",
+      "konflikt": null,
+      "ziele": {
+       "text": "Das US-Außenministerium sagt, geschult worden seien nur Wachen auf See, nicht an Land.",
+       "q": [
+        9
+       ]
+      },
+      "gegner": null
+     }
+    ]
+   }
+  ],
+  "befunde": [
+   {
+    "zu": "Reisende aus Äthiopien",
+    "text": "Menschenrechtler sprachen mit vielen Betroffenen. Sie berichten von Folter, Lösegeld und Schüssen an der Grenze.",
+    "q": [
+     1
+    ]
+   },
+   {
+    "zu": "Länder an der Strecke",
+    "text": "Die Not in Dschibuti ist belegt. Menschenrechtler beschreiben auch willkürliche Haft und Abschiebungen, sogar von anerkannten Geflüchteten.",
+    "q": [
+     1,
+     5
+    ]
+   },
+   {
+    "zu": "Saudi-Arabien",
+    "text": "Human Rights Watch belegte Tötungen mit Zeugen, Fotos und Satellitenbildern. Auch Fachleute der Vereinten Nationen beklagten sie. Laut neuem Bericht schießen Grenzer weiter.",
+    "q": [
+     1,
+     9
+    ]
+   }
+  ],
+  "stimmen": [
+   {
+    "wer": "Reisende aus Äthiopien",
+    "text": "Ein junger Mann erzählt: Meine Eltern verkauften ihr Land für meine Reise. Dann wurde ich entführt.",
+    "q": [
+     1
+    ]
+   },
+   {
+    "wer": "Reisende aus Äthiopien",
+    "text": "Armut, Krieg und Dürre treiben sie fort. In Saudi-Arabien hoffen sie auf Arbeit.",
+    "q": [
+     1,
+     3
+    ]
+   }
+  ],
+  "eckdaten": {
+   "beginn": {
+    "text": "2014",
+    "hinweis": "Krieg im Jemen, die Route bleibt",
+    "q": [
+     1,
+     3
+    ]
+   },
+   "rechte": [
+    {
+     "text": "Migranten berichten von Folter und Lösegeld im Jemen und von Schüssen an der saudischen Grenze. Saudi-Arabien weist das zurück.",
+     "q": [
+      1,
+      6
+     ]
+    }
+   ],
+   "zivil": {
+    "text": "Hunderte",
+    "von": null,
+    "bis": null,
+    "hinweis": "Migranten aus Äthiopien, laut Berichten von saudischen Grenzern getötet, März 2022 bis Juni 2023. Eine Gesamtzahl für die Route fehlt.",
+    "q": [
+     "HYE"
+    ]
+   },
+   "soldaten": {
+    "text": "entfällt",
+    "von": null,
+    "bis": null,
+    "hinweis": "Auf der Route kämpfen keine Armeen.",
+    "q": []
+   },
+   "anmerkung": "",
+   "quellen": {
+    "HYE": {
+     "hrsg": "Human Rights Watch",
+     "titel": "World Report 2026, Jemen",
+     "datum": "2026",
+     "url": "https://www.hrw.org/world-report/2026/country-chapters/yemen",
+     "kontext": ""
+    }
+   },
+   "stand": "2026-12-23"
+  },
+  "zuletzt": [
+   {
+    "d": "2026-12-12",
+    "ort": [
+     "Küste von Puntland",
+     1213.5,
+     413.2
+    ],
+    "q": [
+     {
+      "h": "Dawan Africa",
+      "d": "2026-12-13",
+      "k": "Gibt eine Mitteilung der Regierung von Puntland wieder; Zahl und Lage der Menschen bleiben offen",
+      "u": "https://www.dawan.africa/news/puntland-opposes-deportees-being-brought-to-its-territory-without-approval"
+     }
+    ],
+    "satz": "An der Küste von Puntland kommen abgeschobene Menschen an, die meisten aus Äthiopien.",
+    "mehr": "Die Region sagt, sie seien aus Saudi-Arabien und dem Jemen gebracht worden. Niemand habe sie vorher gefragt.",
+    "offen": "Wer die Fahrt anordnete."
+   },
+   {
+    "d": "2026-12-16",
+    "ort": [
+     "Grenze zu Saudi-Arabien",
+     1177.2,
+     369.8
+    ],
+    "q": [
+     {
+      "h": "Human Rights Watch",
+      "d": "2026-12-16",
+      "k": "40 Gespräche mit Migranten und Asylsuchenden; die Organisation will politischen Druck erzeugen",
+      "u": "https://www.hrw.org/news/2026/12/16/ethiopian-migrants-abused-at-every-border"
+     }
+    ],
+    "st": 4,
+    "satz": "Human Rights Watch berichtet, dass Reisende aus Äthiopien an jeder Grenze Gewalt erleben.",
+    "mehr": "Grundlage sind Gespräche mit 40 Betroffenen. Sie berichten von Schüssen saudischer Grenzschützer, Erpressung im Jemen und Abschiebungen aus Dschibuti.",
+    "offen": "Was die Regierungen dazu sagen. Der Bericht nennt online keine Antworten."
+   }
+  ],
+  "alt": "Ostroute übers Rote Meer",
+  "vl": "Dschibuti und Jemen",
+  "vo": "Fluchtroute übers Rote Meer"
+ },
+ "karte": {
+  "id": "ostroute",
+  "name": {
+   "$": "/text/name"
+  },
+  "land": {
+   "$": "/text/land"
+  },
+  "region": {
+   "$": "/text/region"
+  },
+  "art": {
+   "$": "/text/art"
+  },
+  "art2": {
+   "$": "/text/art2"
+  },
+  "kurz": {
+   "$": "/text/kurz"
+  },
+  "stand_datum": {
+   "$": "/text/stand_datum"
+  },
+  "beginn_jahr": {
+   "$": "/text/beginn_jahr"
+  },
+  "x": 1178,
+  "y": 406.6,
+  "bekannt": false,
+  "krise": "folgen",
+  "unter": "Gefährliche Fluchtroute",
+  "karte": {
+   "wer": "Schleuser und Grenztruppen VS Migranten",
+   "seit": {
+    "$": "/text/eckdaten/beginn/text"
+   },
+   "warum": "Menschen aus Äthiopien fliehen vor Armut und Kämpfen und suchen Arbeit in Saudi-Arabien. Legale Wege gibt es kaum. Deshalb sind sie Schleusern, Erpressern und Grenztruppen ausgeliefert.",
+   "tote": "Hunderte an der saudischen Grenze, 2022 und 2023. Eine Gesamtzahl fehlt.",
+   "folgen": "Rund 146.000 Ankünfte in zehn Monaten."
+  },
+  "folgen": [],
+  "neu": "2026-12-21",
+  "nz": {
+   "d": "2026-12-16",
+   "k": "Gewalt an jeder Grenze",
+   "o": "Dschibuti und Jemen, Rotes Meer"
+  },
+  "alt": {
+   "$": "/text/alt"
+  },
+  "vl": {
+   "$": "/text/vl"
+  },
+  "vo": {
+   "$": "/text/vo"
+  }
+ },
+ "teilen": {
+  "id": "ostroute",
+  "name": {
+   "$": "/text/name"
+  },
+  "land": {
+   "$": "/text/land"
+  },
+  "stand": {
+   "$": "/text/stand_datum"
+  },
+  "x": 1178,
+  "y": 406.6,
+  "seit": {
+   "$": "/text/eckdaten/beginn/text"
+  },
+  "wer": {
+   "$": "/karte/karte/wer"
+  },
+  "warum": {
+   "$": "/karte/karte/warum"
+  },
+  "worum": {
+   "$": "/text/verlauf/worum"
+  },
+  "q": [
+   "Mixed Migration Centre",
+   "Human Rights Watch",
+   "Al Jazeera"
+  ],
+  "st": [
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/0/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/0/satz"
+    },
+    "q": [
+     "Human Rights Watch",
+     "Mixed Migration Centre"
+    ],
+    "f": null,
+    "p": []
+   },
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/1/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/1/satz"
+    },
+    "q": [
+     "Al Jazeera"
+    ],
+    "f": null,
+    "p": []
+   },
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/2/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/2/satz"
+    },
+    "q": [
+     "Mixed Migration Centre"
+    ],
+    "f": null,
+    "p": []
+   },
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/3/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/3/satz"
+    },
+    "q": [
+     "Human Rights Watch"
+    ],
+    "f": null,
+    "p": []
+   },
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/4/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/4/satz"
+    },
+    "q": [
+     "Human Rights Watch",
+     "Dawan Africa"
+    ],
+    "f": null,
+    "p": []
+   },
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/5/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/5/satz"
+    },
+    "q": [
+     "Mixed Migration Centre"
+    ],
+    "f": null,
+    "p": []
+   }
+  ],
+  "tote": [
+   {
+    "k": "Zivilisten",
+    "t": {
+     "$": "/text/eckdaten/zivil/text"
+    },
+    "h": {
+     "$": "/text/eckdaten/zivil/hinweis"
+    }
+   },
+   {
+    "k": "Soldaten und Kämpfer",
+    "t": {
+     "$": "/text/eckdaten/soldaten/text"
+    },
+    "h": {
+     "$": "/text/eckdaten/soldaten/hinweis"
+    }
+   }
+  ],
+  "totq": [
+   "Human Rights Watch"
+  ],
+  "zeitraum": "",
+  "anm": "",
+  "totst": {
+   "$": "/text/eckdaten/stand"
+  },
+  "narr": [
+   {
+    "n": {
+     "$": "/text/verlauf/gruppen/3/name"
+    },
+    "t": {
+     "$": "/text/narrative/2/konflikt/text"
+    },
+    "q": [
+     "Al Jazeera",
+     "Middle East Eye"
+    ]
+   }
+  ],
+  "n": [
+   [
+    "Obock",
+    1177.5,
+    409.1
+   ],
+   [
+    "Saada",
+    1178.2,
+    372.4
+   ],
+   [
+    "Aden",
+    1186.8,
+    402.9
+   ],
+   [
+    "Bosaso",
+    1210.1,
+    414.1
+   ]
+  ],
+  "alt": {
+   "$": "/text/alt"
+  },
+  "vl": {
+   "$": "/text/vl"
+  },
+  "vo": {
+   "$": "/text/vo"
+  }
+ },
+ "suche": {
+  "g": [
+   "Menschenhändler im Jemen",
+   "Länder an der Strecke",
+   "Saudi-Arabien"
+  ],
+  "w": "Abitur Abschiebung Amhara Ankünfte Anstieg Asien Ausgewiesene Ausreisenden Auswahl Außerdem Busse Centre Debatte Demnach Dschibuti Entführer Erlaubte Flüchtlinge Forschungsinstitut Fotos Gegenrichtung Geschult Gesperrte Grenzer Grenzschützer Grenzschützern Grenztruppe HRW-Bericht Hafenstadt Handelsschiff Huthi-Miliz IOM-Zählung Innenministerium Jemen Jemens Klimawandel Küstenwache Legale Lenkungsausschuss Mandab Meerenge Meine Menschenhändler Menschenrechtlern Menschenrechtsverletzungen Mixed Nordäthiopien Obock Offensive Oromia Ostroute Partnerschaft Plätzen Puntland Regierungsquelle Regionalregierung Reiches Reise Reisebusse Reisende Reisenden Reiseweg Rote Route Satellitenbildern Saudi-Arabiens Saudische Schiffbruch Schifffahrt Schleuser Schleusern Schnitt Schulung Schulungen Schüssen Somaliland Strecke Tigray Totenzahlen UN-Koordinator US-Außenministerium Unbewaffnete Unterwegs Versicherungen Vorsicht Vorsichtsmaßnahme Wachen Waffenschmuggel Zeugen Zielland Zählstellen Äthiopiens Ölpreisen"
+ }
+}

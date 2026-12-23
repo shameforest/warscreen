@@ -1,0 +1,2489 @@
+{
+ "id": "sudan-darfur",
+ "text": {
+  "id": "sudan-darfur",
+  "name": "Sudan, Darfur",
+  "land": "Sudan",
+  "region": "Ostafrika und Horn von Afrika",
+  "lat": 13.6,
+  "lon": 25.3,
+  "alltag_land": "Sudan",
+  "art": "krieg",
+  "art2": "versorgung",
+  "kurz": "Im größten Teil Darfurs, im Westen des Sudan, herrscht die Miliz RSF. UN-Ermittler werfen ihr Gewalt gegen ganze Volksgruppen vor. Drohnen treffen Märkte, viele hungern.",
+  "beginn_jahr": 2003,
+  "dauer_worte": "So lange, dass Kinder aus den ersten Jahren des Konflikts heute erwachsen sind",
+  "reichweite": "grenzen",
+  "verlauf": {
+   "wo": "Darfur ist der Westen des Sudan. Der Sudan liegt in Nordostafrika, südlich von Ägypten.",
+   "worum": "Die Armee und eine bewaffnete Miliz kämpfen darum, wer das Land regiert.",
+   "menschen": "Drohnen treffen Märkte, viele Familien sind geflohen. Viele Kinder bekommen zu wenig zu essen.",
+   "bleibt": "Beide Seiten kämpfen weiter um die Macht. Ohne Strafen droht laut UN-Ermittlern neue Gewalt.",
+   "gruppen": [
+    {
+     "k": "familien",
+     "typ": "menschen",
+     "name": "Familien in Darfur",
+     "wer": "Viele gehören zu den Volksgruppen der Zaghawa, Fur und Masalit.",
+     "will": null,
+     "q": [
+      6,
+      8
+     ],
+     "helfer": [
+      {
+       "wer": "Ärzte ohne Grenzen",
+       "womit": "Sie behandeln Verletzte und hungernde Kinder in Darfur.",
+       "grund": "Die Organisation sagt: Immer mehr Kinder hungern, und zugleich fehlt Hilfsgeld.",
+       "eigen": null,
+       "q": [
+        1,
+        4
+       ],
+       "kurz": "Ärzte ohne Grenzen",
+       "ab": 2026
+      },
+      {
+       "wer": "Tschad",
+       "womit": "Das Nachbarland nimmt sehr viele Geflüchtete auf.",
+       "grund": null,
+       "eigen": null,
+       "q": [
+        6,
+        11
+       ],
+       "kurz": "Tschad",
+       "ab": 2023
+      }
+     ],
+     "anders": {
+      "text": "Der Tschad gibt Familien Schutz. Ermittler der Vereinten Nationen fanden dort aber auch Helfer der Miliz, vor der sie fliehen. Die Regierung im Tschad sagt: Wir sind streng neutral.",
+      "q": [
+       6,
+       12
+      ]
+     }
+    },
+    {
+     "k": "armee",
+     "typ": "regierung",
+     "name": "Armee und Regierung",
+     "wer": "Die Soldaten und die Führung des Sudan in der Hauptstadt Khartum.",
+     "will": null,
+     "q": [
+      3,
+      6
+     ],
+     "helfer": [
+      {
+       "wer": "Türkei",
+       "womit": "Türkische Kampfdrohnen, laut Medienberichten seit 2024. Mehrere Quellen bestätigten das einer Zeitung.",
+       "grund": "Präsident Erdoğan sagt: Er will Frieden und einen Sudan, der nicht zerfällt.",
+       "eigen": "Eine Zeitung nennt die Küste am Roten Meer, Bodenschätze und den Wiederaufbau.",
+       "q": [
+        17,
+        18
+       ],
+       "kurz": "Türkei",
+       "ab": 2024
+      },
+      {
+       "wer": "Ägypten",
+       "womit": "Technik und Nachschub, das geben Beamte nur vertraulich zu. Luftangriffe auf die Miliz stritt Ägypten 2024 ab.",
+       "grund": "Ägypten sagt: Unsere Sicherheit hängt vom Sudan ab. Er darf nicht zerfallen.",
+       "eigen": "Beide Länder teilen sich den Nil und eine lange Grenze.",
+       "q": [
+        14
+       ],
+       "kurz": "Ägypten",
+       "ab": 2025
+      },
+      {
+       "wer": "Iran und Russland",
+       "womit": "Der Iran lieferte laut Fachleuten Waffen und Drohnen. Russland lieferte Treibstoff und Waffenteile.",
+       "grund": null,
+       "eigen": "Beide wollen laut Medienberichten Stützpunkte am Roten Meer.",
+       "q": [
+        15,
+        16
+       ],
+       "kurz": "Iran und Russland",
+       "ab": 2024
+      }
+     ],
+     "anders": {
+      "text": "Die Helfer wollen Verschiedenes. Ägypten will laut Fachleuten keine Islamisten an der Macht. Der Iran wollte einen Hafen für sein Militär. Das lehnte die Armee laut Medien ab.",
+      "q": [
+       13,
+       15
+      ]
+     }
+    },
+    {
+     "k": "miliz",
+     "typ": "bewaffnete",
+     "name": "Bewaffnete Miliz",
+     "wer": "Kämpfer außerhalb der Armee. Aus den Dschandschawid wurde 2013 die RSF. Ihr Anführer heißt Hemeti.",
+     "will": "Hemeti sagt, er habe den Krieg verhindern wollen.",
+     "q": [
+      3,
+      6
+     ],
+     "helfer": [
+      {
+       "wer": "Vereinigte Arabische Emirate",
+       "womit": "Ermittler der Vereinten Nationen fanden dort Firmen und Personen, die mit Kämpfern, Geld und Transporten halfen. Der Staat streitet alles ab.",
+       "grund": "Die Emirate sagen: Wir sind neutral und liefern keiner Seite Waffen.",
+       "eigen": "Fachleute nennen Gold, Häfen und Ackerland. Auch Islamisten bei der Armee stören sie.",
+       "q": [
+        12,
+        13
+       ],
+       "kurz": "Emirate (umstritten)",
+       "ab": 2025
+      },
+      {
+       "wer": "General Haftar im Osten Libyens",
+       "womit": "Laut einer Recherche übt die Miliz dort in Lagern und bekommt Nachschub. Haftars Truppen streiten das ab.",
+       "grund": null,
+       "eigen": "Haftar bekommt laut der Recherche selbst Hilfe aus den Emiraten.",
+       "q": [
+        19,
+        12
+       ],
+       "kurz": "Libyen (umstritten)",
+       "ab": 2023
+      },
+      {
+       "wer": "Tschad",
+       "womit": "Ermittler der Vereinten Nationen fanden auch dort Wege für Nachschub und Kämpfer. Die Regierung sagt, sie sei streng neutral.",
+       "grund": null,
+       "eigen": "Fachleute sagen: Der Tschad bekam große Kredite der Emirate und fürchtet Unruhe an der Grenze.",
+       "q": [
+        12,
+        20
+       ],
+       "kurz": "Tschad (umstritten)",
+       "ab": 2025
+      }
+     ],
+     "anders": {
+      "text": "Die Emirate kaufen laut Fachleuten Gold von beiden Kriegsseiten. Sie halten auch stille Kontakte zur Regierung, gegen die die Miliz kämpft.",
+      "q": [
+       13
+      ]
+     }
+    },
+    {
+     "k": "aufstand",
+     "typ": "bewaffnete",
+     "name": "Aufständische",
+     "wer": "Kämpfer der Volksgruppen Zaghawa und Fur, später auch der Masalit.",
+     "will": "Sie fühlten sich von der Regierung benachteiligt.",
+     "q": [
+      6
+     ],
+     "helfer": [
+      {
+       "wer": "Armee und Regierung",
+       "womit": "Viele Kämpfer der Zaghawa stehen heute auf der Seite der Armee.",
+       "grund": null,
+       "eigen": null,
+       "q": [
+        20
+       ],
+       "kurz": null
+      }
+     ],
+     "anders": {
+      "text": "Früher kämpften viele von ihnen gegen die Armee. Heute verbindet beide vor allem der gemeinsame Gegner, die Miliz.",
+      "q": [
+       6,
+       20
+      ]
+     }
+    }
+   ],
+   "stationen": [
+    {
+     "jahr": "2003",
+     "satz": "Volksgruppen in Darfur erheben sich. Milizen und Armee brennen Dörfer nieder.",
+     "warum": "Die Aufständischen fühlen sich benachteiligt. Auch um Land gibt es lange Streit.",
+     "q": [
+      6
+     ],
+     "lage": [
+      [
+       "armee",
+       "kampf",
+       "aufstand"
+      ],
+      [
+       "armee",
+       "bund",
+       "miliz"
+      ],
+      [
+       "miliz",
+       "gewalt",
+       "familien"
+      ]
+     ],
+     "nr": "0",
+     "beginn": "Krieg in Darfur",
+     "text": "In Darfur streiten Bauern und Viehhalter lange um Land. 2003 erheben sich Volksgruppen, die sich von der Regierung benachteiligt sehen. Arabische Milizen und die Armee brennen Dörfer nieder [6]."
+    },
+    {
+     "jahr": "2013",
+     "satz": "Der Präsident macht aus den Milizen eine eigene Truppe.",
+     "warum": null,
+     "q": [
+      6
+     ],
+     "lage": [
+      [
+       "armee",
+       "bund",
+       "miliz"
+      ]
+     ],
+     "nr": "1",
+     "text": "Zehn Jahre später formt der Präsident aus solchen Milizen eine eigene Truppe, die RSF. Ihr Anführer ist Mohamed Hamdan Daglo, genannt Hemeti [6]."
+    },
+    {
+     "jahr": "2023",
+     "satz": "Die Miliz und die Armee werden Gegner. Ein Krieg beginnt.",
+     "warum": "Beide wollen die Macht im Land.",
+     "q": [
+      6
+     ],
+     "lage": [
+      [
+       "miliz",
+       "kampf",
+       "armee"
+      ],
+      [
+       "miliz",
+       "gewalt",
+       "familien"
+      ]
+     ],
+     "nr": "2",
+     "text": "Im April 2023 werden RSF und Armee zu Gegnern, denn beide wollen die Macht im Land. Ein Krieg beginnt, der den ganzen Sudan erfasst [6]."
+    },
+    {
+     "jahr": "Sommer 2023",
+     "satz": "Die Miliz RSF vertreibt aus al-Dschunaina viele Menschen der Volksgruppe Masalit in den Tschad.",
+     "warum": null,
+     "q": [
+      6
+     ],
+     "lage": [
+      [
+       "miliz",
+       "gewalt",
+       "familien"
+      ]
+     ],
+     "nr": "n0",
+     "text": "In al-Dschunaina vertreibt die RSF viele Menschen der Volksgruppe Masalit in den Tschad. Human Rights Watch nennt das ethnische Säuberung [6]."
+    },
+    {
+     "jahr": "2025",
+     "satz": "Die Miliz erobert al-Faschir. Das war die letzte große Stellung der Armee in Darfur.",
+     "warum": "UN-Ermittler sagen, die Miliz ging gezielt gegen bestimmte Volksgruppen vor.",
+     "q": [
+      3,
+      8
+     ],
+     "lage": [
+      [
+       "miliz",
+       "kampf",
+       "armee"
+      ],
+      [
+       "miliz",
+       "gewalt",
+       "familien"
+      ]
+     ],
+     "nr": "3",
+     "text": "Ende 2025 erobert die RSF al-Faschir, die letzte Hochburg der Armee in Darfur. UN-Ermittler sagen, sie sei gezielt gegen bestimmte Volksgruppen vorgegangen [3][8]."
+    },
+    {
+     "jahr": "2026",
+     "satz": "Drohnen treffen Märkte. Eine Gruppe von Anwälten gibt der Armee die Schuld.",
+     "warum": null,
+     "q": [
+      1,
+      2
+     ],
+     "lage": [
+      [
+       "miliz",
+       "kampf",
+       "armee"
+      ]
+     ],
+     "nr": "4",
+     "text": "Der Krieg geht aus der Luft weiter: 2026 treffen Drohnen Märkte. Eine Gruppe von Anwälten gibt der Armee die Schuld [1][2]."
+    },
+    {
+     "jahr": "19. Dezember 2026",
+     "satz": "Drohnen treffen einen Markt und einen Fußballplatz beim Lager Dereig in Nyala.",
+     "warum": null,
+     "q": [
+      1
+     ],
+     "lage": [],
+     "nr": "n1",
+     "text": "Im Dezember treffen Drohnen in Nyala einen Markt und einen Fußballplatz bei Dereig, einem Lager für Vertriebene [1]."
+    }
+   ]
+  },
+  "entstehung": "Bauern und Viehhalter stritten in Darfur lange um Land, Dürren verschärften das. Anfang der 2000er-Jahre erhoben sich Gruppen der Zaghawa und Fur, später auch der Masalit. Sie sahen sich von der Regierung in Khartum benachteiligt. Präsident Baschir setzte dagegen ab 2003 arabische Milizen ein, die Dschandschawid. Zusammen mit der Armee brannten sie Dörfer nieder. 2013 formte er aus solchen Milizen die Rapid Support Forces (RSF) unter Mohamed Hamdan Daglo, genannt Hemeti [6]. Seit April 2023 kämpfen RSF und Armee gegeneinander um die Macht. In al-Dschunaina vertrieb die RSF 2023 viele Masalit nach Tschad. Human Rights Watch nennt das ethnische Säuberung [6]. Ende 2025 nahm sie al-Faschir ein, die letzte Hochburg der Armee in Darfur [3]. UN-Ermittler sehen dort Kennzeichen eines Völkermords [8]. Der Internationale Strafgerichtshof ermittelt noch [9].",
+  "stand": "Am 19. Dezember 2026 schlugen Drohnen auf einem Markt und einem Fußballplatz beim Vertriebenenlager Dereig in Nyala ein, der Hauptstadt von Süd-Darfur. Auch Kinder starben. Laut Ärzte ohne Grenzen wurden Märkte in Nyala seit Mitte Oktober mindestens viermal getroffen [1]. Die sudanesische Anwaltsgruppe Emergency Lawyers macht die Armeeführung verantwortlich. Auch andere Drohnenangriffe in Darfur werden der Armee zugeschrieben. Die RSF greift ihrerseits andere Landesteile an [2]. Zugleich wächst der Hunger: In den Behandlungszentren von Ärzte ohne Grenzen in Darfur kamen 2026 bis zu anderthalbmal so viele schwer mangelernährte Kleinkinder an wie im Vorjahr [4]. Mehr als die Hälfte derer, die 2026 aus dem Sudan nach Tschad flohen, kam von September bis November [11].",
+  "stand_datum": "2026-12-19",
+  "ausblick": "Das Waffenembargo der UN gilt nur für Darfur und läuft am 12. Februar 2027 aus. Bis dahin muss der Sicherheitsrat neu entscheiden. Russland lehnt mehr als eine einfache Verlängerung ab [7]. Der Internationale Strafgerichtshof entscheidet voraussichtlich in der ersten Jahreshälfte 2027 über die Berufung des verurteilten Milizführers Ali Kuschaib [9]. Ab Mai können Regenfälle Straßen unpassierbar machen. Vorher müssen Hilfsgüter vor Ort sein [4]. Eine Besserung wäre daran zu erkennen, dass Märkte verschont bleiben und Reporter ohne Begleiter reisen dürfen.",
+  "umstritten": "Zu Nyala kursieren verschiedene Totenzahlen, auch weil Klinik, Anwaltsgruppe und RSF-nahe Verwaltung verschiedene Einschlagsorte zählen. Ärzte ohne Grenzen nennt keinen Täter [1][2]. Eine Stellungnahme der Armee fanden wir nicht. Was in al-Faschir geschah, stellen RSF und Überlebende gegensätzlich dar [3].",
+  "blickwinkel": [
+   {
+    "wer": "Überlebende aus al-Faschir im Lager Tawila",
+    "sicht": "Ibrahim Hassan war Patient in einer Klinik in al-Faschir. Er berichtet, die RSF habe ihn gezwungen, Tote zu begraben, darunter Nachbarn und seinen Neffen. Danach habe ein Kommandeur den Friedhof einebnen lassen. Andere vergleichen das Leben unter der RSF mit einem Gefängnis.",
+    "q": [
+     3
+    ]
+   },
+   {
+    "wer": "Hemeti, Anführer der RSF",
+    "sicht": "In einem Interview vom Dezember 2026 bestreitet er jede persönliche Verantwortung. Er habe den Krieg verhindern wollen. Übergriffe in al-Faschir räumt er ein, gibt aber der Armee die Schuld: Sie habe Zivilisten festgehalten. Täter aus den eigenen Reihen seien bestraft worden. Waffenhilfe aus den Emiraten bestreitet er.",
+    "q": [
+     3
+    ]
+   },
+   {
+    "wer": "UN-Ermittlungsmission für den Sudan",
+    "sicht": "Die unabhängigen Fachleute kommen zu dem Schluss, dass die RSF in al-Faschir gezielt gegen nichtarabische Gruppen vorging, vor allem Zaghawa und Fur. Vorausgegangen war eine Belagerung von anderthalb Jahren. Ohne Strafverfolgung drohten weitere Verbrechen dieser Art.",
+    "q": [
+     8
+    ]
+   }
+  ],
+  "groesse": [
+   {
+    "worte": "In Darfur leben etwa so viele Vertriebene, wie Berlin und Hamburg zusammen Einwohner haben.",
+    "beleg": {
+     "zahl": "rund 5,55 Millionen Binnenvertriebene",
+     "bezug": "8.679.478 Binnenvertriebene zählt die IOM (UN-Organisation für Migration) im Sudan, 64 % davon in den fünf Darfur-Bundesstaaten: 8.679.478 × 0,64 ≈ 5,55 Mio. Zum Vergleich: Berlin 3,7 Mio. + Hamburg 1,9 Mio. = 5,6 Mio.",
+     "stand": "2026-11-26",
+     "q": [
+      5
+     ]
+    }
+   },
+   {
+    "worte": "Im Nachbarland Tschad leben fast so viele Geflüchtete aus dem Sudan, wie München Einwohner hat.",
+    "beleg": {
+     "zahl": "rund 1,4 Millionen Geflüchtete aus dem Sudan",
+     "bezug": "Zahl des UN-Flüchtlingshilfswerks UNHCR für alle Geflüchteten aus dem Sudan in Tschad, nicht nur aus Darfur; knapp 994.000 von ihnen kamen seit April 2023. Zum Vergleich: München hat rund 1,5 Mio. Einwohner.",
+     "stand": "2026-12-11",
+     "q": [
+      11
+     ]
+    }
+   },
+   {
+    "worte": "Hirse ist im Zufluchtsort Tawila knapp. Ein Sack kostet ein Vielfaches des Vorjahrespreises. Wer früher einen Sack kaufte, bekommt fürs gleiche Geld nur noch einige Schüsseln.",
+    "beleg": {
+     "zahl": "230.000 statt 15.000 sudanesische Pfund für 70 kg Sorghumhirse",
+     "bezug": "Preis 2026 gegenüber 2025 laut Ärzte ohne Grenzen, gut das Fünfzehnfache in Landeswährung (in US-Dollar gut das Fünffache, weil das Pfund stark an Wert verlor). Für 15.000 Pfund gibt es rechnerisch noch 70 kg × 15.000 / 230.000 ≈ 4,6 kg. Den genauen Messort nennt die Organisation nicht.",
+     "stand": "2026-12-08",
+     "q": [
+      4
+     ]
+    }
+   }
+  ],
+  "warum": {
+   "text": "Reporter kommen kaum hinein. Ein Team der Agentur AP fuhr über tausend Kilometer, meist auf Wüstenpisten, passierte Dutzende Kontrollposten und wurde im RSF-Gebiet durchgehend begleitet [3]. So fehlen Bilder und geprüfte Berichte. Das ZDF erklärte im Dezember 2026 ausführlich, woher die RSF kommt und wer sie ausrüsten soll. Kurze Meldungen lassen das oft weg. Das Thema ist auch unbequem, denn Deutschland genehmigt Rüstungsausfuhren in die Emirate [10].",
+   "gruende": [
+    "zugang",
+    "dauer",
+    "verstrickung"
+   ],
+   "art": "einschätzung"
+  },
+  "deutschland": {
+   "text": "Die Bundesregierung genehmigte vom 1. Juli bis 7. Oktober 2026 Rüstungsausfuhren in die Vereinigten Arabischen Emirate für rund 2,6 Millionen Euro. Ob sie ausschließen kann, dass deutsche Waffen von dort in den Sudan gelangen, ließ sie offen. Sie prüfe vorab den Verbleib [10]. Die Emirate bestreiten, eine Kriegspartei auszurüsten [3]."
+  },
+  "deutsch_lesen": [
+   {
+    "medium": "ZDFheute",
+    "titel": "Krieg im Sudan: Das Ausmaß des Massakers von al-Faschir",
+    "datum": "2026-12-12",
+    "url": "https://www.zdfheute.de/politik/ausland/sudan-krieg-rsf-al-faschir-100.html"
+   },
+   {
+    "medium": "Ärzte ohne Grenzen Schweiz",
+    "titel": "Sudan: Mindestens 43 Tote bei Drohnenangriff in Nyala",
+    "datum": "2026-12-21",
+    "url": "https://www.msf.ch/de/neueste-beitraege/pressemitteilung/sudan-mindestens-43-tote-bei-drohnenangriff-nyala"
+   }
+  ],
+  "echo": {
+   "bundestag": {
+    "n": 2,
+    "titel": "„Darfur“"
+   },
+   "wiki": {
+    "n": 2185,
+    "titel": "Darfur-Konflikt"
+   }
+  },
+  "quellen": [
+   {
+    "n": 1,
+    "titel": "Sudan: MSF condemns drone attack in Nyala that killed at least 43 people",
+    "hrsg": "Ärzte ohne Grenzen (MSF)",
+    "datum": "2026-12-21",
+    "url": "https://www.msf.org/sudan-msf-condemns-drone-attack-nyala-killed-least-43-people",
+    "typ": "ngo",
+    "kontext": "Angaben der Teams im Lehrkrankenhaus Nyala; MSF arbeitet dort und wirbt um Schutz und Spenden."
+   },
+   {
+    "n": 2,
+    "titel": "Sudan war: More civilians die in Darfur drone strikes, UN raises alarm",
+    "hrsg": "Radio Dabanga",
+    "datum": "2026-12-20",
+    "url": "https://www.dabangasudan.org/en/all-news/article/sudan-war-more-civilians-die-in-darfur-drone-strikes-un-raises-alarm",
+    "typ": "medien",
+    "kontext": "Sudanesischer Exilsender in Amsterdam mit Quellen vor Ort; gibt auch Angaben der RSF-Seite wieder."
+   },
+   {
+    "n": 3,
+    "titel": "Exclusive: AP finds traces of a massacre in Sudan as group accused of killings tries to erase them",
+    "hrsg": "Associated Press (über WTOP)",
+    "datum": "2026-12-10",
+    "url": "https://wtop.com/world/2026/12/ap-exclusive-sudan-paramilitary-chief-denies-personal-responsibility-for-atrocities-in-interview/",
+    "typ": "medien",
+    "kontext": "Seltene Reise nach Darfur; die RSF begleitete das Team, beim Gespräch mit Zeugen war sie nicht dabei."
+   },
+   {
+    "n": 4,
+    "titel": "Sudan: Drought and aid cuts worsen malnutrition in Darfur",
+    "hrsg": "Ärzte ohne Grenzen (MSF)",
+    "datum": "2026-12-08",
+    "url": "https://www.msf.org/sudan-drought-and-aid-cuts-worsen-malnutrition-darfur",
+    "typ": "ngo",
+    "kontext": "Eigene Behandlungsdaten aus Kliniken in Darfur; verbunden mit einem Aufruf an Geberstaaten."
+   },
+   {
+    "n": 5,
+    "titel": "IOM Sudan displacement: November marks third-highest monthly toll since war began",
+    "hrsg": "Radio Dabanga",
+    "datum": "2026-12-22",
+    "url": "https://www.dabangasudan.org/en/all-news/article/iom-sudan-displacement-november-marks-third-highest-monthly-toll-since-war-began",
+    "typ": "medien",
+    "kontext": "Fasst den Monatsbericht der UN-Organisation IOM zusammen; die Zahlen sind Schätzungen von Zählteams."
+   },
+   {
+    "n": 6,
+    "titel": "“The Massalit Will Not Come Home”: Ethnic Cleansing and Crimes Against Humanity in El Geneina",
+    "hrsg": "Human Rights Watch",
+    "datum": "2024-05-09",
+    "url": "https://www.hrw.org/report/2024/05/09/massalit-will-not-come-home/ethnic-cleansing-and-crimes-against-humanity-el",
+    "typ": "ngo",
+    "kontext": "Langer Bericht aus Interviews mit Geflohenen, Satellitenbildern und Videos; fordert Strafverfolgung."
+   },
+   {
+    "n": 7,
+    "titel": "Underscoring Need to Protect Civilians, Curb Weapons Flow into Sudan, Security Council Unanimously Adopts Resolution 2841 (2026) to Extend Sanctions Regime",
+    "hrsg": "Vereinte Nationen, Pressedienst",
+    "datum": "2026-12-11",
+    "url": "https://press.un.org/en/2026/sc16536.doc.htm",
+    "typ": "un",
+    "kontext": "Amtliche Zusammenfassung der Sitzung mit den Positionen der Ratsmitglieder und des Sudan."
+   },
+   {
+    "n": 8,
+    "titel": "Sudan: ‘Hallmarks of genocide’ found in El Fasher, UN investigators detail mass killings and ethnic targeting",
+    "hrsg": "UN News, Nachrichtendienst der Vereinten Nationen",
+    "datum": "2026-02-19",
+    "url": "https://news.un.org/en/story/2026/02/1166997",
+    "typ": "un",
+    "kontext": "Fasst den Bericht unabhängiger Ermittler des UN-Menschenrechtsrats zusammen; sie sind kein Gericht."
+   },
+   {
+    "n": 9,
+    "titel": "Forty-third report of the Prosecutor to the UN Security Council on Darfur",
+    "hrsg": "Internationaler Strafgerichtshof, Anklagebehörde",
+    "datum": "2026-07-15",
+    "url": "https://www.icc-cpi.int/sites/default/files/2026-07/2026-07-15-otp-report-unsc-darfur-eng.pdf",
+    "typ": "gericht",
+    "kontext": "Regelmäßiger Bericht der Anklage; sie stellt die eigene Arbeit dar und bittet Staaten um Hilfe."
+   },
+   {
+    "n": 10,
+    "titel": "Antwort der Bundesregierung: Beziehungen zu den Vereinigten Arabischen Emiraten, Drucksache 21/8849",
+    "hrsg": "Deutscher Bundestag",
+    "datum": "2026-10-29",
+    "url": "https://dserver.bundestag.de/btd/21/088/2108849.pdf",
+    "typ": "staat",
+    "kontext": "Antwort auf Fragen der Linksfraktion; die Vorwürfe stehen in den Fragen, die Zahlen in der Antwort."
+   },
+   {
+    "n": 11,
+    "titel": "Sudanese find refuge in Chad again as war upturns West Darfur",
+    "hrsg": "Al Jazeera",
+    "datum": "2026-12-11",
+    "url": "https://www.aljazeera.com/features/2026/12/11/sudanese-find-refuge-in-chad-again-as-war-upturns-west-darfur",
+    "typ": "medien",
+    "kontext": "Gespräche mit Geflohenen im Lager Aboutengue, Zahlen vom UNHCR; der Sender gehört dem Staat Katar."
+   },
+   {
+    "n": 12,
+    "titel": "Fuelling Sudan’s conflict: weapons, fighters and external support networks",
+    "hrsg": "UN-Untersuchungskommission für den Sudan (Kopie bei GlobalSecurity.org)",
+    "datum": "2026-09-01",
+    "url": "https://www.globalsecurity.org/military/library/report/2026/a-hrc-63-23_fueling-sudans-conflict_hrc_20260901.pdf",
+    "typ": "un",
+    "kontext": "Bericht unabhängiger Ermittler im Auftrag des UN-Menschenrechtsrats. Sudans Regierung arbeitete nicht mit; Angaben zu Lieferanten der Armee sind ausdrücklich vorläufig."
+   },
+   {
+    "n": 13,
+    "titel": "The falcons and the secretary bird: Arab Gulf states in Sudan’s war",
+    "hrsg": "European Council on Foreign Relations (Denkfabrik)",
+    "datum": "2025-07",
+    "url": "https://ecfr.eu/wp-content/uploads/2025/07/The-falcons-and-the-secretary-bird-Arab-Gulf-states-in-Sudans-war.pdf",
+    "typ": "forschung",
+    "kontext": "Analyse des Forschers Jonas Horner für eine europäische Denkfabrik. Sie deutet die Interessen der Golfstaaten, auch gestützt auf Medienberichte."
+   },
+   {
+    "n": 14,
+    "titel": "Egypt’s drone deployment to border raises stakes in Sudan’s civil war",
+    "hrsg": "Reuters, über Al-Monitor",
+    "datum": "2026-02-02",
+    "url": "https://www.al-monitor.com/originals/2026/02/egypts-drone-deployment-border-raises-stakes-sudans-civil-war",
+    "typ": "medien",
+    "kontext": "Recherche der Nachrichtenagentur mit Satellitenbildern und Beamten, die ihren Namen nicht nennen wollten."
+   },
+   {
+    "n": 15,
+    "titel": "Sudan Is Iran’s Opening for a Foothold in the Red Sea",
+    "hrsg": "Arab Gulf States Institute, Washington",
+    "datum": "2025-03-03",
+    "url": "https://agsi.org/sudan-is-irans-opening-for-a-foothold-in-the-red-sea/",
+    "typ": "forschung",
+    "kontext": "Denkfabrik in Washington mit Blick auf die Golfstaaten. Sie ist gegenüber der Führung des Iran kritisch."
+   },
+   {
+    "n": 16,
+    "titel": "Iran fuels Sudanese civil war with arms, seeks Red Sea base – Bloomberg",
+    "hrsg": "Iran International",
+    "datum": "2024-12-18",
+    "url": "https://iranintl.com/en/202412188203",
+    "typ": "medien",
+    "kontext": "Fasst eine Recherche von Bloomberg zusammen. Der Sender arbeitet im Ausland und steht der Führung des Iran sehr kritisch gegenüber."
+   },
+   {
+    "n": 17,
+    "titel": "Turkey’s drones boost Sudanese army against RSF",
+    "hrsg": "Middle East Eye",
+    "datum": "2025-02-26",
+    "url": "https://www.middleeasteye.net/news/turkeys-drones-boost-sudanese-army-against-rsf",
+    "typ": "medien",
+    "kontext": "Londoner Nachrichtenseite mit Schwerpunkt Naher Osten. Sie beruft sich auf mehrere ungenannte Quellen."
+   },
+   {
+    "n": 18,
+    "titel": "The war in Sudan spills over into Chad and sparks a debate on Turkey’s role",
+    "hrsg": "Il Sole 24 Ore",
+    "datum": "2026-08-28",
+    "url": "https://en.ilsole24ore.com/art/the-war-in-sudan-spills-over-into-chad-sparking-debate-over-turkeys-role-AJBOOfw",
+    "typ": "medien",
+    "kontext": "Italienische Wirtschaftszeitung, maschinell übersetzt. Sie stützt sich auf eine Recherche der französischen Zeitung Le Monde."
+   },
+   {
+    "n": 19,
+    "titel": "How the UAE continued supporting Sudan’s RSF through Haftar and Libya",
+    "hrsg": "Middle East Eye",
+    "datum": "2026-06-30",
+    "url": "https://www.middleeasteye.net/news/how-uae-continued-supporting-sudans-rsf-through-haftar-and-libya",
+    "typ": "medien",
+    "kontext": "Berichtet über eine gemeinsame Recherche mehrerer Redaktionen, auch mit früheren Kämpfern der Miliz. Alle Beschuldigten streiten ab."
+   },
+   {
+    "n": 20,
+    "titel": "Chad Risks Greater Instability From Engagement in Sudan’s Conflict",
+    "hrsg": "Africa Center for Strategic Studies, über allAfrica",
+    "datum": "2026-03-09",
+    "url": "https://allafrica.com/stories/202603180003.html",
+    "typ": "forschung",
+    "kontext": "Analyse eines Forschungszentrums, das zum amerikanischen Verteidigungsministerium gehört."
+   },
+   {
+    "n": 21,
+    "titel": "Application of the Convention on Genocide in Sudan (Sudan v. United Arab Emirates), Zusammenfassung des Beschlusses",
+    "hrsg": "Internationaler Gerichtshof",
+    "datum": "2025-05-05",
+    "url": "https://api.icj-cij.org/sites/default/files/case-related/197/197-20250505-sum-01-00-en.pdf",
+    "typ": "gericht",
+    "kontext": "Amtliche Zusammenfassung des höchsten UN-Gerichts. Es war nicht zuständig und sagt deshalb nichts zu den Vorwürfen."
+   },
+   {
+    "n": 22,
+    "titel": "Turkish defence firm accused of violating sanctions with Sudan weapons supplies",
+    "hrsg": "Euronews",
+    "datum": "2025-03-09",
+    "url": "https://www.euronews.com/2025/03/09/turkish-defence-firm-linked-to-sudans-devastating-civil-war-after-alleged-secret-arms-ship",
+    "typ": "medien",
+    "kontext": "Europäischer Nachrichtensender. Er fasst eine Recherche der Washington Post und Sudans Klage gegen die Emirate zusammen."
+   }
+  ],
+  "opfer": {
+   "titel": "Getötete im ganzen Sudan, nur im Jahr 2025",
+   "max": 100000,
+   "zeilen": [
+    {
+     "wer": "ACLED zählt nur einzeln belegte Fälle",
+     "was": "rund 19.000",
+     "von": 0,
+     "bis": 19000
+    },
+    {
+     "wer": "UCDP zählt auch belegte Massentötungen",
+     "was": "mehr als 70.000",
+     "von": 0,
+     "bis": 70000
+    },
+    {
+     "wer": "Modell aus Uppsala und Oslo schätzt mit, was fehlt",
+     "was": "73.000 bis 90.000",
+     "von": 73000,
+     "bis": 90000
+    }
+   ],
+   "satz": "Drei Zählweisen, drei Ergebnisse. Sicher ist nur: Es sind Zehntausende. Wer an Hunger und Krankheit starb, ist hier nicht dabei.",
+   "quellen": [
+    [
+     "The Conversation über allAfrica, Oktober 2026",
+     "https://allafrica.com/stories/202610070116.html"
+    ]
+   ]
+  },
+  "narrative": [
+   {
+    "k": "armee",
+    "konflikt": {
+     "text": "Die Regierung sagt, die RSF begehe einen Völkermord. 2025 klagte sie deshalb vor dem Internationalen Gerichtshof.",
+     "q": [
+      2,
+      21,
+      22
+     ]
+    },
+    "ziele": {
+     "text": "Quellen nahe der Armee sagen, Ziel der Angriffe seien die Stellungen der RSF.",
+     "q": [
+      2,
+      21,
+      22
+     ]
+    },
+    "gegner": {
+     "text": "Sie sagt, die Vereinigten Arabischen Emirate hülfen der RSF dabei.",
+     "q": [
+      2,
+      21,
+      22
+     ]
+    },
+    "unterstuetzer": [
+     {
+      "wer": "Türkei",
+      "konflikt": null,
+      "ziele": {
+       "text": "Präsident Erdoğan sagt, er wolle Frieden und einen Sudan, der nicht zerfällt.",
+       "q": [
+        17,
+        18
+       ]
+      },
+      "gegner": null
+     },
+     {
+      "wer": "Ägypten",
+      "konflikt": null,
+      "ziele": {
+       "text": "Ägypten sagt, seine Sicherheit hänge vom Sudan ab. Er dürfe nicht zerfallen.",
+       "q": [
+        14
+       ]
+      },
+      "gegner": null
+     }
+    ]
+   },
+   {
+    "k": "aufstand",
+    "konflikt": {
+     "text": "Die Aufständischen sagten nach 2001, ihre Volksgruppen würden in der eigenen Heimat benachteiligt.",
+     "q": [
+      6
+     ]
+    },
+    "ziele": {
+     "text": "Sie sagten, sie wehrten sich gegen diese Benachteiligung.",
+     "q": [
+      6
+     ]
+    },
+    "gegner": {
+     "text": "Sie sahen die Regierung als Ursache.",
+     "q": [
+      6
+     ]
+    },
+    "unterstuetzer": []
+   },
+   {
+    "k": "miliz",
+    "konflikt": {
+     "text": "Anführer Hemeti sagt, er habe den Krieg verhindern wollen. Er sei der RSF aufgezwungen worden.",
+     "q": [
+      3
+     ]
+    },
+    "ziele": null,
+    "gegner": {
+     "text": "Er sagt, Schuld habe vor allem die Armee. Eigene Täter seien bestraft worden, Waffen aus den Emiraten gebe es nicht.",
+     "q": [
+      3
+     ]
+    },
+    "unterstuetzer": [
+     {
+      "wer": "Vereinigte Arabische Emirate",
+      "konflikt": null,
+      "ziele": {
+       "text": "Die Emirate sagen, sie seien neutral und lieferten keiner Seite Waffen.",
+       "q": [
+        12,
+        13
+       ]
+      },
+      "gegner": null
+     }
+    ]
+   }
+  ],
+  "befunde": [
+   {
+    "zu": "Familien in Darfur",
+    "text": "Ermittler der Vereinten Nationen bestätigen: Die Miliz griff gezielt Zaghawa und Fur an. Sie sehen Merkmale eines Völkermords.",
+    "q": [
+     8
+    ]
+   },
+   {
+    "zu": "Armee und Regierung",
+    "text": "Ermittler der Vereinten Nationen sehen Merkmale eines Völkermords und Spuren in die Emirate. Die streiten es ab. Das Gericht war nicht zuständig und hat nichts davon geprüft.",
+    "q": [
+     2,
+     8,
+     12,
+     21
+    ]
+   },
+   {
+    "zu": "Bewaffnete Miliz",
+    "text": "Ermittler der Vereinten Nationen sehen ein festes Muster von Gewalt gegen ganze Volksgruppen. Sie fanden auch ein Netz von Helfern mit Spuren in die Emirate.",
+    "q": [
+     8,
+     12
+    ]
+   },
+   {
+    "zu": "Aufständische",
+    "text": "Human Rights Watch beschreibt: Viele fühlten sich verdrängt. Ab 2003 verbrannten Armee und Reitermilizen Dörfer. Auch manche Aufständische griffen Zivilisten an.",
+    "q": [
+     6
+    ]
+   }
+  ],
+  "stimmen": [
+   {
+    "wer": "Familien in Darfur",
+    "text": "Überlebende aus al-Faschir erzählen von Angriffen und vielen Toten. Das Leben dort sei wie im Gefängnis gewesen.",
+    "q": [
+     3
+    ]
+   },
+   {
+    "wer": "Familien in Darfur",
+    "text": "Sie fliehen vor Gewalt und Hunger. Sie hoffen, anderswo Schutz und Essen zu finden.",
+    "q": [
+     4
+    ]
+   }
+  ],
+  "eckdaten": {
+   "beginn": {
+    "text": "2003",
+    "hinweis": "Krieg in Darfur",
+    "q": [
+     6
+    ]
+   },
+   "rechte": [
+    {
+     "text": "UN-Ermittler sehen in al-Faschir Merkmale eines Völkermords durch die RSF.",
+     "q": [
+      8
+     ]
+    },
+    {
+     "text": "Anwälte geben der Armee die Schuld an tödlichen Drohnen auf Zivilisten in Nyala.",
+     "q": [
+      2
+     ]
+    }
+   ],
+   "zivil": {
+    "text": "rund 79.000",
+    "von": 78911,
+    "bis": null,
+    "hinweis": "",
+    "q": [
+     "U"
+    ]
+   },
+   "soldaten": {
+    "text": "rund 13.000",
+    "von": 13239,
+    "bis": null,
+    "hinweis": "",
+    "q": [
+     "U"
+    ]
+   },
+   "unklar": {
+    "text": "rund 21.000",
+    "von": 20769,
+    "bis": null,
+    "hinweis": "",
+    "q": [
+     "U"
+    ]
+   },
+   "gezaehlt": {
+    "ab": "Februar 2003",
+    "bis": "November 2026",
+    "gebiet": "ganz Darfur",
+    "gesamt": [
+     57725,
+     146111
+    ]
+   },
+   "mehr": [
+    "USH"
+   ],
+   "anmerkung": "Für 2003 bis 2005 wird meist von etwa 200.000 toten Zivilisten ausgegangen, viele durch Hunger und Krankheit.",
+   "quellen": {
+    "USH": {
+     "hrsg": "United States Holocaust Memorial Museum",
+     "titel": "Darfur",
+     "datum": "2026",
+     "url": "https://encyclopedia.ushmm.org/content/en/article/darfur",
+     "kontext": ""
+    },
+    "U": {
+     "hrsg": "UCDP, Universität Uppsala",
+     "titel": "Georeferenced Event Dataset 26.1 und Monatsdaten bis November 2026 (CC BY 4.0), eigene Auswertung",
+     "datum": "2026-11",
+     "url": "https://ucdp.uu.se/downloads/",
+     "kontext": "Forschungsprogramm in Schweden, das seit Jahrzehnten Kriegstote zählt."
+    }
+   },
+   "stand": "2026-12-23"
+  },
+  "zuletzt": [
+   {
+    "d": "2026-10-26",
+    "ort": [
+     "Nyala",
+     1076.3,
+     408.4
+    ],
+    "satz": "Drohnen treffen einen Markt in Nyala. Ein Krankenhaus zählt 36 Tote, eine Gruppe von Anwälten mehr als 100.",
+    "mehr": "Nyala ist der wichtigste Sitz der RSF. Nach Angaben von Ärzte ohne Grenzen wurden die Märkte der Stadt seit Mitte Oktober mindestens viermal getroffen.",
+    "offen": "Wie viele Menschen starben und ob es Zivilisten waren. Ein Sprecher von Kämpfern an der Seite der Armee sprach von mehr als 150 getöteten Rekruten der Miliz.",
+    "q": [
+     {
+      "h": "Al Jazeera, mit AP",
+      "d": "2026-10-29",
+      "k": "Der Sender wird vom Staat Katar finanziert. Der Artikel nennt keinen Verantwortlichen.",
+      "u": "https://www.aljazeera.com/news/2026/10/29/strikes-on-darfur-market-in-sudan-kill-more-than-100-rights-group-says"
+     },
+     {
+      "h": "Ärzte ohne Grenzen (MSF)",
+      "d": "2026-12-21",
+      "k": "Angaben der Teams im Lehrkrankenhaus Nyala.",
+      "u": "https://www.msf.org/sudan-msf-condemns-drone-attack-nyala-killed-least-43-people"
+     }
+    ]
+   },
+   {
+    "d": "2026-12-11",
+    "ort": [
+     "Sudan",
+     1090,
+     392
+    ],
+    "satz": "Der UN-Sicherheitsrat verlängert das Waffenembargo für Darfur, laut UN nur um zwei Monate.",
+    "mehr": "Es gilt jetzt bis zum 12. Februar 2027. Dazu gehören Reiseverbote und gesperrte Konten für einzelne Personen.",
+    "offen": "Wie es danach weitergeht. Mehrere Länder wollen strengere Regeln, Russland lehnt das ab. Der Sudan hätte ein ganzes Jahr bevorzugt.",
+    "q": [
+     {
+      "h": "Vereinte Nationen, Pressedienst",
+      "d": "2026-12-11",
+      "k": "Amtliche Zusammenfassung der Sitzung mit den Positionen der Ratsmitglieder und des Sudan.",
+      "u": "https://press.un.org/en/2026/sc16536.doc.htm"
+     }
+    ]
+   },
+   {
+    "d": "2026-12-19",
+    "st": 6,
+    "ort": [
+     "Nyala",
+     1076.3,
+     408.4
+    ],
+    "satz": "Drohnen treffen einen Markt und einen Fußballplatz beim Lager Dereig in Nyala. Ein Krankenhaus meldet mindestens 43 Tote.",
+    "mehr": "Unter den Toten sind laut Ärzte ohne Grenzen zehn Kinder, mehr als 150 Menschen wurden verletzt. Im Lager leben Vertriebene.",
+    "offen": "Wer es war und wie viele starben. Eine Gruppe von Anwälten macht die Armeeführung verantwortlich, Ärzte ohne Grenzen nennt keinen Täter. Das Bündnis um die RSF spricht von 80 Toten. Eine Stellungnahme der Armee fanden wir nicht.",
+    "q": [
+     {
+      "h": "Ärzte ohne Grenzen (MSF)",
+      "d": "2026-12-21",
+      "k": "Angaben der Teams im Lehrkrankenhaus Nyala; MSF arbeitet dort und wirbt um Schutz und Spenden.",
+      "u": "https://www.msf.org/sudan-msf-condemns-drone-attack-nyala-killed-least-43-people"
+     },
+     {
+      "h": "Radio Dabanga",
+      "d": "2026-12-20",
+      "k": "Sudanesischer Exilsender in Amsterdam mit Quellen vor Ort; gibt auch Angaben der RSF-Seite wieder.",
+      "u": "https://www.dabangasudan.org/en/all-news/article/sudan-war-more-civilians-die-in-darfur-drone-strikes-un-raises-alarm"
+     }
+    ]
+   }
+  ],
+  "alt": "Darfur",
+  "vl": "Sudan",
+  "vo": "Darfur"
+ },
+ "karte": {
+  "id": "sudan-darfur",
+  "name": {
+   "$": "/text/name"
+  },
+  "land": {
+   "$": "/text/land"
+  },
+  "region": {
+   "$": "/text/region"
+  },
+  "art": {
+   "$": "/text/art"
+  },
+  "art2": {
+   "$": "/text/art2"
+  },
+  "kurz": {
+   "$": "/text/kurz"
+  },
+  "stand_datum": {
+   "$": "/text/stand_datum"
+  },
+  "beginn_jahr": {
+   "$": "/text/beginn_jahr"
+  },
+  "x": 1078.4,
+  "y": 397,
+  "bekannt": false,
+  "krise": "krieg",
+  "karte": {
+   "wer": "Sudans Armee VS RSF-Miliz",
+   "seit": {
+    "$": "/text/eckdaten/beginn/text"
+   },
+   "warum": "2003 erhoben sich benachteiligte Gruppen. Die Regierung setzte arabische Milizen gegen sie ein, daraus wurde die RSF. Seit 2023 kämpft die RSF gegen ihre frühere Verbündete, die Armee, um die Macht im Land.",
+   "tote": "Belegt: rund 79.000 Zivilisten, rund 13.000 Kämpfer. Bei rund 21.000 weiteren ist es unklar.",
+   "folgen": "Rund 5,5 Millionen Vertriebene."
+  },
+  "folgen": [
+   "hunger",
+   "flucht"
+  ],
+  "neu": "2026-12-22",
+  "sb": 56,
+  "nz": {
+   "d": "2026-12-19",
+   "k": "Drohnen treffen einen Markt",
+   "o": {
+    "$": "/text/name"
+   }
+  },
+  "alt": {
+   "$": "/text/alt"
+  },
+  "vl": {
+   "$": "/text/vl"
+  },
+  "vo": {
+   "$": "/text/vo"
+  }
+ },
+ "teilen": {
+  "id": "sudan-darfur",
+  "name": {
+   "$": "/text/name"
+  },
+  "land": {
+   "$": "/text/land"
+  },
+  "stand": {
+   "$": "/text/stand_datum"
+  },
+  "x": 1078.4,
+  "y": 397,
+  "seit": {
+   "$": "/text/eckdaten/beginn/text"
+  },
+  "wer": {
+   "$": "/karte/karte/wer"
+  },
+  "warum": {
+   "$": "/karte/karte/warum"
+  },
+  "worum": {
+   "$": "/text/verlauf/worum"
+  },
+  "q": [
+   "Human Rights Watch",
+   "Associated Press",
+   "UN News",
+   "Internationaler Strafgerichtshof"
+  ],
+  "st": [
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/0/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/0/satz"
+    },
+    "q": [
+     "Human Rights Watch"
+    ],
+    "f": null,
+    "p": [
+     [
+      1059.8,
+      403.2
+     ],
+     [
+      1060.5,
+      401.1
+     ],
+     [
+      1060.5,
+      402.5
+     ],
+     [
+      1061.2,
+      399.7
+     ],
+     [
+      1061.2,
+      400.4
+     ],
+     [
+      1061.2,
+      401.1
+     ],
+     [
+      1061.9,
+      396.9
+     ],
+     [
+      1061.9,
+      399
+     ],
+     [
+      1062.6,
+      391.3
+     ],
+     [
+      1062.6,
+      398.3
+     ],
+     [
+      1062.6,
+      399
+     ],
+     [
+      1063.3,
+      393.4
+     ],
+     [
+      1063.3,
+      394.1
+     ],
+     [
+      1063.3,
+      403.9
+     ],
+     [
+      1064,
+      404.6
+     ],
+     [
+      1064.7,
+      386.4
+     ],
+     [
+      1064.7,
+      394.1
+     ],
+     [
+      1064.7,
+      394.8
+     ],
+     [
+      1065.4,
+      401.8
+     ],
+     [
+      1066.1,
+      401.1
+     ],
+     [
+      1066.8,
+      385.7
+     ],
+     [
+      1066.8,
+      399.7
+     ],
+     [
+      1066.8,
+      408.8
+     ],
+     [
+      1071.7,
+      396.9
+     ],
+     [
+      1073.1,
+      406.7
+     ],
+     [
+      1073.1,
+      410.2
+     ],
+     [
+      1074.5,
+      389.9
+     ],
+     [
+      1074.5,
+      392.7
+     ],
+     [
+      1075.9,
+      395.5
+     ],
+     [
+      1076.6,
+      408.1
+     ],
+     [
+      1076.6,
+      420
+     ],
+     [
+      1077.3,
+      416.5
+     ],
+     [
+      1078.7,
+      396.9
+     ],
+     [
+      1079.4,
+      405.3
+     ],
+     [
+      1081.5,
+      379.4
+     ],
+     [
+      1085.7,
+      408.8
+     ]
+    ]
+   },
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/1/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/1/satz"
+    },
+    "q": [
+     "Human Rights Watch"
+    ],
+    "f": {
+     "d": "sudan-darfur/1/0",
+     "cap": "Al-Dschunaina, 2009: Kinder vor einem Panzerwagen der Friedenstruppe.",
+     "von": "Sudan Envoy",
+     "liz": "CC BY 2.0",
+     "a": 1
+    },
+    "p": [
+     [
+      1065.4,
+      410.2
+     ],
+     [
+      1066.1,
+      415.1
+     ],
+     [
+      1066.8,
+      406
+     ],
+     [
+      1066.8,
+      413.7
+     ],
+     [
+      1067.5,
+      394.1
+     ],
+     [
+      1067.5,
+      415.8
+     ],
+     [
+      1068.2,
+      396.9
+     ],
+     [
+      1068.2,
+      401.8
+     ],
+     [
+      1068.2,
+      406
+     ],
+     [
+      1068.2,
+      413.7
+     ],
+     [
+      1069.6,
+      395.5
+     ],
+     [
+      1070.3,
+      415.8
+     ],
+     [
+      1071.7,
+      396.9
+     ],
+     [
+      1071.7,
+      401.8
+     ],
+     [
+      1073.1,
+      400.4
+     ],
+     [
+      1073.1,
+      405.3
+     ],
+     [
+      1073.8,
+      399
+     ],
+     [
+      1073.8,
+      401.1
+     ],
+     [
+      1073.8,
+      401.8
+     ],
+     [
+      1073.8,
+      414.4
+     ],
+     [
+      1074.5,
+      389.9
+     ],
+     [
+      1074.5,
+      402.5
+     ],
+     [
+      1075.2,
+      399.7
+     ],
+     [
+      1075.2,
+      412.3
+     ],
+     [
+      1075.9,
+      403.2
+     ],
+     [
+      1076.6,
+      406
+     ],
+     [
+      1076.6,
+      408.1
+     ],
+     [
+      1077.3,
+      399
+     ],
+     [
+      1078.7,
+      396.9
+     ],
+     [
+      1079.4,
+      379.4
+     ],
+     [
+      1079.4,
+      392.7
+     ],
+     [
+      1079.4,
+      408.1
+     ],
+     [
+      1080.8,
+      391.3
+     ],
+     [
+      1085,
+      415.1
+     ],
+     [
+      1087.1,
+      413
+     ],
+     [
+      1087.8,
+      413.7
+     ]
+    ]
+   },
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/2/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/2/satz"
+    },
+    "q": [
+     "Human Rights Watch"
+    ],
+    "f": {
+     "d": "sudan-darfur/2/0",
+     "cap": "Tschad, Mai 2023: Lager für Geflüchtete aus dem Sudan.",
+     "von": "Henry Wilkins, VOA",
+     "liz": "gemeinfrei",
+     "a": 0
+    },
+    "p": [
+     [
+      1061.2,
+      396.2
+     ],
+     [
+      1061.2,
+      400.4
+     ],
+     [
+      1061.9,
+      398.3
+     ],
+     [
+      1062.6,
+      391.3
+     ],
+     [
+      1062.6,
+      397.6
+     ],
+     [
+      1062.6,
+      398.3
+     ],
+     [
+      1062.6,
+      400.4
+     ],
+     [
+      1063.3,
+      395.5
+     ],
+     [
+      1064,
+      408.1
+     ],
+     [
+      1065.4,
+      399
+     ],
+     [
+      1065.4,
+      401.8
+     ],
+     [
+      1068.2,
+      401.8
+     ],
+     [
+      1068.2,
+      402.5
+     ],
+     [
+      1070.3,
+      410.2
+     ],
+     [
+      1070.3,
+      412.3
+     ],
+     [
+      1071.7,
+      396.9
+     ],
+     [
+      1073.1,
+      405.3
+     ],
+     [
+      1074.5,
+      392.7
+     ],
+     [
+      1074.5,
+      408.1
+     ],
+     [
+      1075.2,
+      412.3
+     ],
+     [
+      1075.9,
+      397.6
+     ],
+     [
+      1076.6,
+      403.9
+     ],
+     [
+      1076.6,
+      408.1
+     ],
+     [
+      1076.6,
+      408.8
+     ],
+     [
+      1077.3,
+      417.9
+     ],
+     [
+      1078,
+      417.2
+     ],
+     [
+      1078.7,
+      396.2
+     ],
+     [
+      1078.7,
+      396.9
+     ],
+     [
+      1080.1,
+      417.9
+     ],
+     [
+      1082.9,
+      413
+     ]
+    ]
+   },
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/3/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/3/satz"
+    },
+    "q": [
+     "Human Rights Watch"
+    ],
+    "f": null,
+    "p": [
+     [
+      1061.2,
+      396.2
+     ],
+     [
+      1061.2,
+      400.4
+     ],
+     [
+      1061.9,
+      398.3
+     ],
+     [
+      1062.6,
+      391.3
+     ],
+     [
+      1062.6,
+      397.6
+     ],
+     [
+      1062.6,
+      398.3
+     ],
+     [
+      1062.6,
+      400.4
+     ],
+     [
+      1063.3,
+      395.5
+     ],
+     [
+      1064,
+      408.1
+     ],
+     [
+      1065.4,
+      399
+     ],
+     [
+      1065.4,
+      401.8
+     ],
+     [
+      1068.2,
+      401.8
+     ],
+     [
+      1068.2,
+      402.5
+     ],
+     [
+      1070.3,
+      410.2
+     ],
+     [
+      1070.3,
+      412.3
+     ],
+     [
+      1071.7,
+      396.9
+     ],
+     [
+      1073.1,
+      405.3
+     ],
+     [
+      1074.5,
+      392.7
+     ],
+     [
+      1074.5,
+      408.1
+     ],
+     [
+      1075.2,
+      412.3
+     ],
+     [
+      1075.9,
+      397.6
+     ],
+     [
+      1076.6,
+      403.9
+     ],
+     [
+      1076.6,
+      408.1
+     ],
+     [
+      1076.6,
+      408.8
+     ],
+     [
+      1077.3,
+      417.9
+     ],
+     [
+      1078,
+      417.2
+     ],
+     [
+      1078.7,
+      396.2
+     ],
+     [
+      1078.7,
+      396.9
+     ],
+     [
+      1080.1,
+      417.9
+     ],
+     [
+      1082.9,
+      413
+     ]
+    ]
+   },
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/4/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/4/satz"
+    },
+    "q": [
+     "Associated Press",
+     "UN News"
+    ],
+    "f": null,
+    "p": [
+     [
+      1061.9,
+      395.5
+     ],
+     [
+      1061.9,
+      398.3
+     ],
+     [
+      1062.6,
+      397.6
+     ],
+     [
+      1062.6,
+      398.3
+     ],
+     [
+      1063.3,
+      395.5
+     ],
+     [
+      1064,
+      392.7
+     ],
+     [
+      1064,
+      408.1
+     ],
+     [
+      1064.7,
+      386.4
+     ],
+     [
+      1066.8,
+      385.7
+     ],
+     [
+      1067.5,
+      397.6
+     ],
+     [
+      1068.2,
+      401.8
+     ],
+     [
+      1068.2,
+      402.5
+     ],
+     [
+      1068.2,
+      420
+     ],
+     [
+      1068.9,
+      385
+     ],
+     [
+      1069.6,
+      386.4
+     ],
+     [
+      1071,
+      408.8
+     ],
+     [
+      1071.7,
+      396.9
+     ],
+     [
+      1073.8,
+      414.4
+     ],
+     [
+      1074.5,
+      392.7
+     ],
+     [
+      1075.2,
+      394.8
+     ],
+     [
+      1075.2,
+      410.9
+     ],
+     [
+      1075.9,
+      385.7
+     ],
+     [
+      1076.6,
+      403.9
+     ],
+     [
+      1076.6,
+      408.1
+     ],
+     [
+      1076.6,
+      409.5
+     ],
+     [
+      1077.3,
+      396.9
+     ],
+     [
+      1077.3,
+      399
+     ],
+     [
+      1077.3,
+      408.8
+     ],
+     [
+      1078,
+      397.6
+     ],
+     [
+      1078,
+      399
+     ],
+     [
+      1078.7,
+      396.2
+     ],
+     [
+      1078.7,
+      396.9
+     ],
+     [
+      1078.7,
+      397.6
+     ],
+     [
+      1079.4,
+      379.4
+     ],
+     [
+      1079.4,
+      392.7
+     ],
+     [
+      1079.4,
+      410.9
+     ],
+     [
+      1080.8,
+      399.7
+     ],
+     [
+      1080.8,
+      402.5
+     ],
+     [
+      1080.8,
+      403.9
+     ],
+     [
+      1082.2,
+      394.8
+     ],
+     [
+      1082.9,
+      385.7
+     ],
+     [
+      1085,
+      369.6
+     ],
+     [
+      1085.7,
+      396.9
+     ],
+     [
+      1086.4,
+      400.4
+     ],
+     [
+      1087.1,
+      396.9
+     ],
+     [
+      1087.1,
+      397.6
+     ],
+     [
+      1087.1,
+      398.3
+     ],
+     [
+      1087.8,
+      415.1
+     ]
+    ]
+   },
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/5/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/5/satz"
+    },
+    "q": [
+     {
+      "$": "/text/verlauf/gruppen/0/helfer/0/wer"
+     },
+     "Radio Dabanga"
+    ],
+    "f": null,
+    "p": [
+     [
+      1061.9,
+      398.3
+     ],
+     [
+      1062.6,
+      391.3
+     ],
+     [
+      1062.6,
+      398.3
+     ],
+     [
+      1064,
+      394.1
+     ],
+     [
+      1064,
+      407.4
+     ],
+     [
+      1064,
+      408.1
+     ],
+     [
+      1064.7,
+      386.4
+     ],
+     [
+      1064.7,
+      399.7
+     ],
+     [
+      1065.4,
+      401.8
+     ],
+     [
+      1066.1,
+      403.2
+     ],
+     [
+      1066.1,
+      415.1
+     ],
+     [
+      1066.8,
+      385.7
+     ],
+     [
+      1066.8,
+      403.2
+     ],
+     [
+      1066.8,
+      406
+     ],
+     [
+      1067.5,
+      394.1
+     ],
+     [
+      1067.5,
+      397.6
+     ],
+     [
+      1068.2,
+      401.8
+     ],
+     [
+      1068.2,
+      402.5
+     ],
+     [
+      1068.2,
+      420
+     ],
+     [
+      1068.9,
+      384.3
+     ],
+     [
+      1068.9,
+      385
+     ],
+     [
+      1069.6,
+      386.4
+     ],
+     [
+      1070.3,
+      350
+     ],
+     [
+      1070.3,
+      410.2
+     ],
+     [
+      1071,
+      396.9
+     ],
+     [
+      1071.7,
+      394.8
+     ],
+     [
+      1071.7,
+      396.9
+     ],
+     [
+      1071.7,
+      410.9
+     ],
+     [
+      1072.4,
+      429.8
+     ],
+     [
+      1073.1,
+      391.3
+     ],
+     [
+      1073.1,
+      405.3
+     ],
+     [
+      1073.8,
+      424.9
+     ],
+     [
+      1073.8,
+      429.1
+     ],
+     [
+      1074.5,
+      391.3
+     ],
+     [
+      1074.5,
+      392.7
+     ],
+     [
+      1075.2,
+      411.6
+     ],
+     [
+      1075.9,
+      385.7
+     ],
+     [
+      1075.9,
+      401.8
+     ],
+     [
+      1075.9,
+      403.2
+     ],
+     [
+      1076.6,
+      403.9
+     ],
+     [
+      1076.6,
+      408.1
+     ],
+     [
+      1077.3,
+      408.8
+     ],
+     [
+      1078,
+      414.4
+     ],
+     [
+      1078.7,
+      396.9
+     ],
+     [
+      1079.4,
+      392.7
+     ],
+     [
+      1079.4,
+      410.9
+     ],
+     [
+      1080.1,
+      418.6
+     ],
+     [
+      1080.8,
+      392
+     ],
+     [
+      1082.2,
+      394.8
+     ],
+     [
+      1082.9,
+      413
+     ],
+     [
+      1084.3,
+      380.1
+     ],
+     [
+      1085,
+      369.6
+     ],
+     [
+      1085,
+      412.3
+     ],
+     [
+      1085.7,
+      396.9
+     ],
+     [
+      1086.4,
+      413
+     ],
+     [
+      1087.1,
+      387.1
+     ],
+     [
+      1087.1,
+      398.3
+     ],
+     [
+      1087.1,
+      415.8
+     ]
+    ]
+   },
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/6/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/6/satz"
+    },
+    "q": [
+     {
+      "$": "/text/verlauf/gruppen/0/helfer/0/wer"
+     }
+    ],
+    "f": null,
+    "p": [
+     [
+      1061.9,
+      398.3
+     ],
+     [
+      1062.6,
+      391.3
+     ],
+     [
+      1062.6,
+      398.3
+     ],
+     [
+      1064,
+      394.1
+     ],
+     [
+      1064,
+      407.4
+     ],
+     [
+      1064,
+      408.1
+     ],
+     [
+      1064.7,
+      386.4
+     ],
+     [
+      1064.7,
+      399.7
+     ],
+     [
+      1065.4,
+      401.8
+     ],
+     [
+      1066.1,
+      403.2
+     ],
+     [
+      1066.1,
+      415.1
+     ],
+     [
+      1066.8,
+      385.7
+     ],
+     [
+      1066.8,
+      403.2
+     ],
+     [
+      1066.8,
+      406
+     ],
+     [
+      1067.5,
+      394.1
+     ],
+     [
+      1067.5,
+      397.6
+     ],
+     [
+      1068.2,
+      401.8
+     ],
+     [
+      1068.2,
+      402.5
+     ],
+     [
+      1068.2,
+      420
+     ],
+     [
+      1068.9,
+      384.3
+     ],
+     [
+      1068.9,
+      385
+     ],
+     [
+      1069.6,
+      386.4
+     ],
+     [
+      1070.3,
+      350
+     ],
+     [
+      1070.3,
+      410.2
+     ],
+     [
+      1071,
+      396.9
+     ],
+     [
+      1071.7,
+      394.8
+     ],
+     [
+      1071.7,
+      396.9
+     ],
+     [
+      1071.7,
+      410.9
+     ],
+     [
+      1072.4,
+      429.8
+     ],
+     [
+      1073.1,
+      391.3
+     ],
+     [
+      1073.1,
+      405.3
+     ],
+     [
+      1073.8,
+      424.9
+     ],
+     [
+      1073.8,
+      429.1
+     ],
+     [
+      1074.5,
+      391.3
+     ],
+     [
+      1074.5,
+      392.7
+     ],
+     [
+      1075.2,
+      411.6
+     ],
+     [
+      1075.9,
+      385.7
+     ],
+     [
+      1075.9,
+      401.8
+     ],
+     [
+      1075.9,
+      403.2
+     ],
+     [
+      1076.6,
+      403.9
+     ],
+     [
+      1076.6,
+      408.1
+     ],
+     [
+      1077.3,
+      408.8
+     ],
+     [
+      1078,
+      414.4
+     ],
+     [
+      1078.7,
+      396.9
+     ],
+     [
+      1079.4,
+      392.7
+     ],
+     [
+      1079.4,
+      410.9
+     ],
+     [
+      1080.1,
+      418.6
+     ],
+     [
+      1080.8,
+      392
+     ],
+     [
+      1082.2,
+      394.8
+     ],
+     [
+      1082.9,
+      413
+     ],
+     [
+      1084.3,
+      380.1
+     ],
+     [
+      1085,
+      369.6
+     ],
+     [
+      1085,
+      412.3
+     ],
+     [
+      1085.7,
+      396.9
+     ],
+     [
+      1086.4,
+      413
+     ],
+     [
+      1087.1,
+      387.1
+     ],
+     [
+      1087.1,
+      398.3
+     ],
+     [
+      1087.1,
+      415.8
+     ]
+    ]
+   }
+  ],
+  "tote": [
+   {
+    "k": "Zivilisten",
+    "t": {
+     "$": "/text/eckdaten/zivil/text"
+    },
+    "h": ""
+   },
+   {
+    "k": "Soldaten und Kämpfer",
+    "t": {
+     "$": "/text/eckdaten/soldaten/text"
+    },
+    "h": ""
+   },
+   {
+    "k": "Nicht zuzuordnen",
+    "t": {
+     "$": "/text/eckdaten/unklar/text"
+    },
+    "h": ""
+   }
+  ],
+  "totq": [
+   "UCDP",
+   "United States Holocaust Memorial Museum"
+  ],
+  "zeitraum": "Februar 2003 bis November 2026, ganz Darfur",
+  "anm": {
+   "$": "/text/eckdaten/anmerkung"
+  },
+  "totst": {
+   "$": "/text/eckdaten/stand"
+  },
+  "narr": [
+   {
+    "n": {
+     "$": "/text/verlauf/gruppen/1/name"
+    },
+    "t": {
+     "$": "/text/narrative/0/konflikt/text"
+    },
+    "q": [
+     "Radio Dabanga",
+     "Internationaler Gerichtshof",
+     "Euronews"
+    ]
+   },
+   {
+    "n": {
+     "$": "/text/verlauf/gruppen/3/name"
+    },
+    "t": {
+     "$": "/text/narrative/1/konflikt/text"
+    },
+    "q": [
+     "Human Rights Watch"
+    ]
+   },
+   {
+    "n": {
+     "$": "/text/verlauf/gruppen/2/name"
+    },
+    "t": {
+     "$": "/text/narrative/2/konflikt/text"
+    },
+    "q": [
+     "Associated Press"
+    ]
+   }
+  ],
+  "n": [
+   [
+    "Nyala",
+    1076.3,
+    408.4
+   ],
+   [
+    "Zalingei",
+    1068.4,
+    402
+   ],
+   [
+    "al-Faschir",
+    1078.6,
+    396.7
+   ]
+  ],
+  "alt": {
+   "$": "/text/alt"
+  },
+  "vl": {
+   "$": "/text/vl"
+  },
+  "vo": {
+   "$": "/text/vo"
+  }
+ },
+ "suche": {
+  "g": [
+   "Armee und Regierung",
+   "Bewaffnete Miliz",
+   "Aufständische"
+  ],
+  "w": "Anwaltsgruppe Anwälten Armeeführung Aufständische Aufständischen Baschir Begleiter Behandlungszentren Belagerung Berlin Berufung Daglo Darfur Darfur-Bundesstaaten Darfurs Dereig Drohnenangriffe Dschandschawid Dschunaina Dürren Einschlagsorte Emergency Erdoğan Faschir Forces Friedhof Fußballplatz Fünffache Fünfzehnfache Haftar Haftars Hamdan Hassan Helfern Hemeti Hirse Hochburg Ibrahim Immer Interview Jahreshälfte Kennzeichen Khartum Kleinkinder Klinik Kommandeur Kontakte Kontrollposten Krankheit Kredite Kriegsseiten Kurze Kuschaib Landesteile Landeswährung Lawyers Libyens Masalit Massentötungen Medienberichten Merkmale Messort Milizführers Modell Muster Märkte München Neffen Nordostafrika Nyala Oslo Patient Pfund Preis RSF-Gebiet RSF-nahe Rapid Regenfälle Reihen Reitermilizen Rüstungsausfuhren Sack Schüsseln Sicher Sorghumhirse Spuren Stellung Strafgerichtshof Strafverfolgung Support Säuberung Süd-Darfur Tawila Team Totenzahlen Transporten Türkische UCDP UN-Ermittler UN-Ermittlern UN-Ermittlungsmission Unruhe Uppsala Verbleib Verschiedenes Vertriebenenlager Viehhalter Vielfaches Vorausgegangen Vorjahrespreises Völkermords Waffenembargo Waffenhilfe Waffenteile Wüstenpisten Zaghawa Zufluchtsort Zusammen Zählweisen"
+ }
+}

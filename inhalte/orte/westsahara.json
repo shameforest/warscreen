@@ -1,0 +1,1145 @@
+{
+ "id": "westsahara",
+ "text": {
+  "id": "westsahara",
+  "name": "Westsahara und Lager bei Tindouf",
+  "land": "Westsahara / Algerien",
+  "region": "Nordafrika",
+  "lat": 26.5,
+  "lon": -10.5,
+  "alltag_land": null,
+  "art": "schwebe",
+  "art2": "zuflucht",
+  "kurz": "Marokko und die Bewegung Polisario streiten seit 1975 um die Westsahara. Nun sind die UN-Beobachter weg, und in den Flüchtlingslagern wird das Essen knapp.",
+  "beginn_jahr": 1975,
+  "dauer_worte": "Wer damals als Baby floh, ist heute über fünfzig und hat oft schon Enkel",
+  "reichweite": "grenzen",
+  "verlauf": {
+   "wo": "Wüstengebiet in Nordafrika am Atlantik, südlich von Marokko.",
+   "worum": "Marokko sagt, das Gebiet gehöre ihm, andere wollen dort einen eigenen Staat.",
+   "menschen": "Viele Familien leben seit Jahrzehnten in Flüchtlingslagern. Dort wird jetzt das Essen knapp.",
+   "bleibt": "Beide Seiten wollen dasselbe Land. Sie einigen sich nicht, wer darüber abstimmen darf.",
+   "gruppen": [
+    {
+     "k": "marokko",
+     "typ": "regierung",
+     "name": "Marokko",
+     "wer": "Das Land beherrscht heute den größten Teil des Gebiets.",
+     "will": "Es will das Gebiet behalten und bietet Selbstverwaltung an.",
+     "q": [
+      5
+     ],
+     "helfer": [
+      {
+       "wer": "Vereinigte Staaten (USA)",
+       "womit": "Sie unterstützen Marokkos Plan im Sicherheitsrat und erkannten 2020 seinen Anspruch an.",
+       "grund": null,
+       "eigen": "Es war Teil einer Abmachung: Marokko nahm Beziehungen zu Israel auf. Die Regierung sucht laut Fachleuten einen Erfolg.",
+       "q": [
+        5,
+        11,
+        12
+       ],
+       "kurz": "USA",
+       "ab": 2020
+      },
+      {
+       "wer": "Frankreich und Großbritannien",
+       "womit": "Beide stützen Marokkos Haltung, auch im Sicherheitsrat.",
+       "grund": null,
+       "eigen": null,
+       "q": [
+        5
+       ],
+       "kurz": null
+      },
+      {
+       "wer": "Europäische Union",
+       "womit": "Sie nennt Marokko einen wichtigen Partner. 2025 schloss sie ein neues Handelsabkommen, das auch das Gebiet betrifft.",
+       "grund": "Die EU sagt: Sie unterstützt die Gespräche unter Leitung der Vereinten Nationen.",
+       "eigen": "Es geht um Handel und um Fischfang vor der Küste.",
+       "q": [
+        8
+       ],
+       "kurz": "Europäische Union",
+       "ab": 2025
+      }
+     ],
+     "anders": {
+      "text": "Das oberste Gericht der EU kippte 2024 zwei Abkommen. Die Menschen der Westsahara hatten nicht zugestimmt.",
+      "q": [
+       8
+      ]
+     }
+    },
+    {
+     "k": "polisario",
+     "typ": "bewaffnete",
+     "name": "Kämpfer für eigenen Staat",
+     "wer": "Sie nennen sich Polisario. Das Nachbarland Algerien unterstützt sie.",
+     "will": "Sie wollen Unabhängigkeit und eine freie Abstimmung.",
+     "q": [
+      1,
+      5
+     ],
+     "helfer": [
+      {
+       "wer": "Algerien",
+       "womit": "Es stützt sie seit rund fünfzig Jahren und lässt sie die Lager auf seinem Boden verwalten.",
+       "grund": "Algeriens Botschafter verteidigte die Haltung der Kämpfer im Sicherheitsrat und wies auf das Leid hin.",
+       "eigen": "Fachleute sagen: Algerien ist ein Rivale Marokkos und will in der Region Einfluss behalten.",
+       "q": [
+        5,
+        7,
+        12
+       ],
+       "kurz": "Algerien",
+       "ab": 1975
+      },
+      {
+       "wer": "Russland",
+       "womit": "Es stoppte einen Entwurf der Vereinigten Staaten, der das Wort Abstimmung strich.",
+       "grund": null,
+       "eigen": "Fachleute nennen Russland einen engen Partner Algeriens.",
+       "q": [
+        3,
+        5
+       ],
+       "kurz": null
+      }
+     ],
+     "anders": {
+      "text": "Junge Leute in den Lagern drohen mit Kampf. Offen ist, ob Algerien Waffen dafür geben würde. Das könnte Streit mit Marokko auslösen.",
+      "q": [
+       5
+      ]
+     }
+    },
+    {
+     "k": "menschen",
+     "typ": "menschen",
+     "name": "Familien in den Lagern",
+     "wer": "Sie heißen Sahrauis. Sie flohen aus dem Gebiet nach Algerien.",
+     "will": "Eine Mutter will Ruhe und nicht länger Flüchtling sein.",
+     "q": [
+      2,
+      7
+     ],
+     "helfer": [
+      {
+       "wer": "Algerien",
+       "womit": "Es lässt sie seit 1975 auf seinem Boden leben.",
+       "grund": null,
+       "eigen": null,
+       "q": [
+        7,
+        11
+       ],
+       "kurz": "Algerien",
+       "ab": 1975
+      },
+      {
+       "wer": "Hilfswerke der Vereinten Nationen",
+       "womit": "Sie bringen Essen und Hilfe für die Ärmsten.",
+       "grund": "Das ist Auftrag der Vereinten Nationen: Ihre Charta verlangt, Frieden zu sichern und bei Not zusammenzuarbeiten.",
+       "eigen": null,
+       "q": [
+        6,
+        7,
+        13
+       ],
+       "kurz": "Vereinte Nationen",
+       "ab": 2026
+      }
+     ],
+     "anders": {
+      "text": "Marokko sagt: Algerien ist schuld am Elend in den Lagern. Algerien sagt: Die Hilfe von außen wird immer weniger.",
+      "q": [
+       7
+      ]
+     }
+    },
+    {
+     "k": "un",
+     "typ": "helfer",
+     "name": "Vereinte Nationen",
+     "wer": "Sie bewachten die Waffenruhe und bringen Essen in die Lager.",
+     "will": null,
+     "q": [
+      1,
+      6
+     ],
+     "helfer": [],
+     "anders": {
+      "text": "Die Vereinigten Staaten und Russland blockierten sich gegenseitig. Darum bekam die Mission keinen neuen Auftrag.",
+      "q": [
+       3,
+       5,
+       11
+      ]
+     }
+    }
+   ],
+   "stationen": [
+    {
+     "jahr": "1975",
+     "satz": "Spanien gibt seine Kolonie auf. Marokko und Mauretanien übernehmen, und Krieg beginnt.",
+     "warum": "Eine Bewegung kämpft dort für einen eigenen Staat.",
+     "q": [
+      1,
+      5
+     ],
+     "lage": [
+      [
+       "marokko",
+       "kampf",
+       "polisario"
+      ]
+     ],
+     "nr": "0",
+     "beginn": {
+      "$": "/text/eckdaten/beginn/hinweis"
+     },
+     "text": "1975 gibt Spanien seine Kolonie Westsahara auf und überlässt sie Marokko und Mauretanien. Die Polisario, unterstützt von Algerien, kämpft dagegen für einen eigenen Staat. Viele Sahrauis fliehen nach Algerien [1][2][5]."
+    },
+    {
+     "jahr": "1979",
+     "satz": "Mauretanien gibt auf. Marokko und die Polisario kämpfen weiter.",
+     "warum": null,
+     "q": [
+      1
+     ],
+     "lage": [
+      [
+       "marokko",
+       "kampf",
+       "polisario"
+      ]
+     ],
+     "nr": "n0",
+     "text": "Mauretanien gibt 1979 auf. Marokko und die Polisario kämpfen weiter [1]."
+    },
+    {
+     "jahr": "1989",
+     "satz": "In keinem Jahr seit 1989 sind hier mehr Tote durch Gewalt belegt: rund 210.",
+     "warum": null,
+     "q": [
+      "U"
+     ],
+     "lage": [],
+     "nr": "nu",
+     "text": "1989, das erste Jahr dieser Zählung, ist auch das mit den meisten belegten Toten: rund 210."
+    },
+    {
+     "jahr": "1991",
+     "satz": "Die Waffen schweigen. Die Menschen sollen über ihre Zukunft abstimmen.",
+     "warum": "Dazu kommt es nie. Beide Seiten streiten, wer abstimmen darf.",
+     "q": [
+      1
+     ],
+     "lage": [
+      [
+       "marokko",
+       "gespräch",
+       "polisario"
+      ]
+     ],
+     "nr": "1",
+     "text": "1991 schließen beide einen Waffenstillstand. Die Menschen sollen über ihre Zukunft abstimmen. Dazu kommt es nie, weil beide Seiten streiten, wer abstimmen darf [1]."
+    },
+    {
+     "jahr": "2020",
+     "satz": "Die Waffenruhe zerbricht nach fast dreißig Jahren.",
+     "warum": "Marokkos Armee rückte in eine Pufferzone vor. Marokko sagt: Dort war eine Straße gesperrt.",
+     "q": [
+      5,
+      14
+     ],
+     "lage": [
+      [
+       "marokko",
+       "kampf",
+       "polisario"
+      ]
+     ],
+     "nr": "2",
+     "text": "Nach fast dreißig Jahren zerbricht die Waffenruhe 2020. Marokkos Armee rückt in eine Pufferzone vor und sagt, dort sei eine Straße gesperrt gewesen [5][14]."
+    },
+    {
+     "jahr": "2020",
+     "satz": "Auslöser ist ein Einsatz der marokkanischen Armee in der Pufferzone Guerguerat.",
+     "warum": null,
+     "q": [
+      5
+     ],
+     "lage": [
+      [
+       "marokko",
+       "kampf",
+       "polisario"
+      ]
+     ],
+     "nr": "n1",
+     "text": "Der Ort heißt Guerguerat [5]. Marokko kontrolliert heute rund vier Fünftel des Gebiets [5]."
+    },
+    {
+     "jahr": "2026",
+     "satz": "Die letzten Beobachter der Vereinten Nationen gehen. In den Lagern fehlt Essen.",
+     "warum": "Die großen Staaten einigen sich nicht. Geld für die Nahrung kommt zu spät.",
+     "q": [
+      3,
+      5,
+      6
+     ],
+     "lage": [
+      [
+       "marokko",
+       "kampf",
+       "polisario"
+      ],
+      [
+       "un",
+       "hilfe",
+       "menschen"
+      ]
+     ],
+     "nr": "3",
+     "text": "2026 gehen die letzten UN-Beobachter, weil sich die großen Staaten nicht einigen. In den Lagern in Algerien fehlt Essen, denn Geld kommt zu spät [3][5][6]."
+    }
+   ]
+  },
+  "entstehung": "Spanien zog 1975 aus seiner Kolonie Westsahara ab und überließ die Verwaltung Marokko und Mauretanien [1]. Dagegen kämpfte die Polisario, eine von Algerien unterstützte Bewegung, die einen eigenen Staat will [5]. Viele Sahrauis, so heißen die Menschen aus dem Gebiet, flohen nach Algerien. Ihre Familien leben bis heute in Lagern bei der Stadt Tindouf [2][7]. Mauretanien gab 1979 auf. Marokko und die Polisario schlossen 1991 einen Waffenstillstand [1]. Die UN sollten ihn überwachen und eine Abstimmung über die Zukunft des Gebiets vorbereiten. Sie fand nie statt, weil beide Seiten sich nicht einigten, wer abstimmen darf [1]. 2020 zerbrach der Waffenstillstand nach einem marokkanischen Militäreinsatz in der Pufferzone Guerguerat [5]. Marokko kontrolliert heute rund vier Fünftel des Gebiets [5].",
+  "stand": "Am 12. und 13. Dezember 2026 zogen die UN ihre letzten Militärbeobachter aus der Westsahara ab [3]. Nach 35 Jahren beobachtet damit niemand Neutrales mehr die Trennlinie [5]. Ende Oktober hatte Russland im Sicherheitsrat eine Verlängerung blockiert, die Marokkos Plan gestützt hätte. Auch ein russischer Gegenentwurf scheiterte [3]. Geschossen wurde schon vorher: Im Mai trafen Raketen der Polisario die Stadt Smara, im Juni starb ein Kommandeur der Polisario durch eine Drohne, die Marokko zugeschrieben wird [5]. Am 10. November rief die Polisario zur Mobilmachung auf. Marokko sagt, es halte am Waffenstillstand fest [5]. In den Lagern gibt es weniger Essen, weil Geld für das Welternährungsprogramm der UN zu spät kommt [6]. Ein marokkanisches Portal meldet, Kräfte der Polisario hätten am 19. oder 20. Dezember einen Protest junger Lagerbewohner mit Gewalt aufgelöst [10]. Unabhängig bestätigt fanden wir das nicht.",
+  "stand_datum": "2026-12-13",
+  "ausblick": "Bis zum 31. Januar 2027 soll die UN-Mission ganz aufgelöst sein. Der UN-Vermittler Staffan de Mistura bleibt im Amt [3]. Ohne neues Geld erwartet das Welternährungsprogramm ab Januar große Lücken und im April oder Mai das Ende der Verteilung [6]. Eine Besserung wären volle Rationen und neue Gespräche zwischen Marokko, der Polisario und Algerien. Gefährlicher würde es, wenn Angriffe am marokkanischen Sandwall zunehmen oder dort algerische Waffen auftauchen. Dann könnten auch die Armeen Marokkos und Algeriens aneinandergeraten [5].",
+  "umstritten": "Wie viele Menschen in den Lagern leben, ist strittig. Der UN-Hilfsplan nennt 173.600, Algerien und die Polisario sprechen von mehr als 160.000, das UN-Flüchtlingshilfswerk versorgt 90.000. Marokko bestreitet die Zahlen und verlangt eine Zählung [2][7]. Zum gemeldeten Protest fanden wir keine Antwort der Polisario.",
+  "blickwinkel": [
+   {
+    "wer": "Familie im Lager bei Tindouf",
+    "sicht": "Binina Mohamed kam als Baby ins Lager. Sie will Stabilität und nicht länger Flüchtling sein. Ihre Tochter Safia wünscht sich, dass ihre Kinder im eigenen Land aufwachsen und lernen. Die Gespräche fanden bei einer Pressereise statt, die die Polisario organisierte.",
+    "q": [
+     7
+    ]
+   },
+   {
+    "wer": "Junge Protestierende im Lager",
+    "sicht": "Eine Jugendgruppe verlangt laut einem marokkanischen Bericht offene Übergänge, billigeren Treibstoff und einfachere Genehmigungen für Fahrten. Den Kräften der Polisario wirft sie Gewalt vor und fordert eine unabhängige Untersuchung.",
+    "q": [
+     10
+    ]
+   },
+   {
+    "wer": "Polisario",
+    "sicht": "Ihr Vertreter Kamal Fadel gibt Marokko und dessen Verbündeten die Schuld am Ende der Mission. Die Polisario tritt für Unabhängigkeit ein. Sie sagt aber, sie werde jede Entscheidung annehmen, die die Sahrauis in freier Abstimmung treffen.",
+    "q": [
+     1
+    ]
+   },
+   {
+    "wer": "Marokko",
+    "sicht": "Marokko betrachtet das Gebiet als eigenes Land und bietet Selbstverwaltung unter seiner Hoheit an. Für die Not in den Lagern macht sein UN-Botschafter Algerien verantwortlich. Das Land lasse die Menschen weder zählen noch zurückkehren.",
+    "q": [
+     5,
+     7
+    ]
+   }
+  ],
+  "groesse": [
+   {
+    "worte": "Nach Schätzung der UN leben in den Lagern in der algerischen Wüste nur etwas weniger Menschen als in Kassel.",
+    "beleg": {
+     "zahl": "rund 173.600 Geflüchtete in fünf Lagern",
+     "bezug": "Angabe im UN-Hilfsplan 2026/27; Kassel hat rund 200.000 Einwohner (173.600 : 200.000 = 87 %). Die Zahl ist umstritten.",
+     "stand": "2025-11",
+     "q": [
+      2
+     ]
+    }
+   },
+   {
+    "worte": "Von der vorgesehenen Monatsration an Lebensmitteln kam im November weniger als zwei Drittel an.",
+    "beleg": {
+     "zahl": "61,7 % der Standardration, 9,66 kg pro Person",
+     "bezug": "Vom Welternährungsprogramm verteilte Menge im November 2026, gemessen an seiner Standardration. Partner lieferten zusätzlich etwas Öl, Reis, Linsen und Zucker.",
+     "stand": "2026-11-30",
+     "q": [
+      6
+     ]
+    }
+   },
+   {
+    "worte": "Etwa jedes siebte Kleinkind in den Lagern ist akut mangelernährt.",
+    "beleg": {
+     "zahl": "13,6 % (2022: 10,7 %)",
+     "bezug": "Kinder von 6 bis 59 Monaten, vorläufige Ergebnisse der Erhebung 2025; 100 : 13,6 = rund 7,4",
+     "stand": "2025-11",
+     "q": [
+      2
+     ]
+    }
+   }
+  ],
+  "warum": {
+   "text": "Über das Ende der UN-Mission berichteten auch Tagesschau und Deutsche Welle. Über die gekürzten Rationen in den Lagern fanden wir in deutschsprachigen Medien kaum etwas. Der Streit dauert über fünfzig Jahre und gilt selten als neu. Bilder aus dem Gebiet sind rar: Marokko hat laut Reporter ohne Grenzen in den vergangenen Jahrzehnten mehr als hundert Medienleute abgeschoben [9]. In die Lager kommen ausländische Medien ebenfalls nur selten [7]. Unbequem ist das Thema auch, weil die EU mit Marokko ein Handelsabkommen hat, das Waren aus der Westsahara einschließt [8].",
+   "gruende": [
+    "dauer",
+    "zugang",
+    "verstrickung"
+   ],
+   "art": "einschätzung"
+  },
+  "deutschland": {
+   "text": "Die Bundeswehr stellte seit 2013 Militärbeobachter für die UN-Mission, der letzte ging am 6. Dezember 2026 [4]. Der Europäische Gerichtshof kippte 2024 EU-Abkommen mit Marokko für die Westsahara, weil deren Volk nicht zugestimmt hatte. Gegen die Neuregelung hatte die Bundesregierung keine Vorbehalte [8]. Deutschland zahlt auch für die Nahrungshilfe [6]."
+  },
+  "deutsch_lesen": [
+   {
+    "medium": "Deutsche Welle",
+    "titel": "Westsahara: Ungewisse Zukunft nach dem Ende der UN-Mission",
+    "datum": "2026-12-10",
+    "url": "https://www.dw.com/de/westsahara-frieden-ohne-die-un/a-80177332"
+   },
+   {
+    "medium": "tagesschau.de",
+    "titel": "Aus für UN-Friedensmission in der Westsahara nach Veto im UN-Sicherheitsrat",
+    "datum": "2026-10-31",
+    "url": "https://www.tagesschau.de/ausland/afrika/westsahara-un-mission-100.html"
+   }
+  ],
+  "echo": {
+   "bundestag": {
+    "n": 2,
+    "titel": "„Westsahara“"
+   },
+   "wiki": {
+    "n": 4508,
+    "titel": "Westsaharakonflikt"
+   }
+  },
+  "quellen": [
+   {
+    "n": 1,
+    "titel": "Frieden oder Krieg? Was der Abzug der UN-Mission aus der Westsahara bedeutet (arabisch)",
+    "hrsg": "BBC News Arabic",
+    "datum": "2026-12-19",
+    "url": "https://www.bbc.com/arabic/articles/cm9w97q7y7z1o",
+    "typ": "medien",
+    "kontext": "Öffentlich-rechtlicher Sender; befragt Polisario, einen marokkanischen Hochschullehrer und Völkerrechtler"
+   },
+   {
+    "n": 2,
+    "titel": "Sahrawi Refugee Response Plan 2026–2027",
+    "hrsg": "Vereinte Nationen in Algerien",
+    "datum": "2025-11",
+    "url": "https://algeria.un.org/sites/default/files/2025-11/Sahrawi%20Refugee%20Response%20Plan%202026%20-2027%20v.%20site%20web.pdf",
+    "typ": "un",
+    "kontext": "Hilfsplan von UN und Partnern; wirbt um Spenden und beruht zum Teil auf Erhebungen in den Lagern"
+   },
+   {
+    "n": 3,
+    "titel": "UN Pulls Last Military Observers From Western Sahara After 35 Years",
+    "hrsg": "The Defense Post",
+    "datum": "2026-12-15",
+    "url": "https://thedefensepost.com/2026/12/15/un-military-observers-western-sahara/",
+    "typ": "medien",
+    "kontext": "Fachportal für Militärthemen; stützt sich auf UN-Sprecher und marokkanische Medien"
+   },
+   {
+    "n": 4,
+    "titel": "MINURSO: Sicherheit und Stabilität in der Westsahara",
+    "hrsg": "Bundeswehr",
+    "datum": "2026-12",
+    "url": "https://www.bundeswehr.de/de/auftrag/einsaetze/missionen/abgeschlossene-einsaetze-der-bundeswehr/die-bundeswehr-in-marokko",
+    "typ": "staat",
+    "kontext": "Eigene Darstellung der Bundeswehr; Seite vom Juni 2026, im Dezember um das Einsatzende ergänzt"
+   },
+   {
+    "n": 5,
+    "titel": "Without UN observers, Western Sahara risks military escalation",
+    "hrsg": "Institute for Security Studies (ISS Africa)",
+    "datum": "2026-12-03",
+    "url": "https://issafrica.org/iss-today/without-un-observers-western-sahara-risks-military-escalation",
+    "typ": "forschung",
+    "kontext": "Analyse eines afrikanischen Forschungsinstituts; einzelne Angriffe nach Medienberichten"
+   },
+   {
+    "n": 6,
+    "titel": "WFP Algeria Country Brief, December 2026",
+    "hrsg": "Welternährungsprogramm der UN (WFP)",
+    "datum": "2026-12-09",
+    "url": "https://reliefweb.int/report/algeria/wfp-algeria-country-brief-december-2026",
+    "typ": "un",
+    "kontext": "Monatsbericht der Organisation, die das Essen verteilt; soll auch Geldgeber überzeugen"
+   },
+   {
+    "n": 7,
+    "titel": "As peacekeepers leave Western Sahara, refugees yearn to end a half-century wait",
+    "hrsg": "Reuters, veröffentlicht bei Al-Monitor",
+    "datum": "2026-11-02",
+    "url": "https://www.al-monitor.com/originals/2026/11/peacekeepers-leave-western-sahara-refugees-yearn-end-half-century-wait",
+    "typ": "medien",
+    "kontext": "Reportage aus den Lagern; die Reise organisierte die Polisario"
+   },
+   {
+    "n": 8,
+    "titel": "Die Westsahara und die Haltung der Bundesregierung zu EU-Abkommen mit Marokko, Drucksache 21/7703",
+    "hrsg": "Deutscher Bundestag, Antwort der Bundesregierung",
+    "datum": "2026-08-24",
+    "url": "https://kleineanfragen.info/drucksache/21/7703/",
+    "typ": "staat",
+    "kontext": "Amtliche Antwort auf Fragen aus dem Bundestag; die Vorbemerkung stammt von den Fragenden"
+   },
+   {
+    "n": 9,
+    "titel": "RSF kritisiert die Ausweisung ausländischer Medienleute aus der Westsahara (spanisch)",
+    "hrsg": "Reporter ohne Grenzen Spanien",
+    "datum": "2025-08-08",
+    "url": "https://rsf-es.org/sahara-occidental-rsf-denuncia-la-politica-de-expulsion-sistematica-de-periodistas-extranjeros-y-las-abominables-condiciones-de-los-reporteros-saharauis-encarcelados/",
+    "typ": "ngo",
+    "kontext": "Organisation für Pressefreiheit; nutzt auch Angaben des sahrauischen Kollektivs Equipe Media"
+   },
+   {
+    "n": 10,
+    "titel": "Tindouf: Polisario militias forcibly disperse protest demanding freedom of movement",
+    "hrsg": "Yabiladi",
+    "datum": "2026-12-21",
+    "url": "https://en.yabiladi.com/articles/details/211251/tindouf-polisario-militias-forcibly-disperse.html",
+    "typ": "medien",
+    "kontext": "Marokkanisches Portal, der Polisario gegenüber kritisch; keine unabhängige Bestätigung gefunden"
+   },
+   {
+    "n": 11,
+    "titel": "Western Sahara (Backgrounder)",
+    "hrsg": "Middle East Institute, Washington",
+    "datum": "2026-10-06",
+    "url": "https://mei.edu/backgrounder/western-sahara/",
+    "typ": "forschung",
+    "kontext": "Forschungsinstitut in Washington, erklärt die Geschichte des Streits. Fasst die Rechtslage und die Haltung aller Seiten zusammen."
+   },
+   {
+    "n": 12,
+    "titel": "As Washington Embraces Morocco, Regional Rivals Wake Up",
+    "hrsg": "Council on Foreign Relations, New York",
+    "datum": "2026-11-05",
+    "url": "https://www.cfr.org/articles/as-washington-embraces-morocco-regional-rivals-wake-up",
+    "typ": "forschung",
+    "kontext": "Amerikanische Denkfabrik für Außenpolitik. Der Text ist eine Einschätzung und sieht die eigene Regierung kritisch."
+   },
+   {
+    "n": 13,
+    "titel": "Charta der Vereinten Nationen, Kapitel I: Ziele und Grundsätze",
+    "hrsg": "Vereinte Nationen",
+    "datum": "1945-06-26",
+    "url": "https://www.un.org/en/about-us/un-charter/chapter-1",
+    "typ": "un",
+    "kontext": "Gründungsvertrag von 1945. Er nennt die Ziele der Vereinten Nationen, nicht diesen Ort."
+   },
+   {
+    "n": 14,
+    "titel": "Human rights monitoring needed more than ever in Western Sahara",
+    "hrsg": "Amnesty International",
+    "datum": "2020-11-30",
+    "url": "https://www.amnesty.org/en/latest/news/2020/11/human-rights-monitoring-needed-more-than-ever-in-western-sahara/",
+    "typ": "ngo",
+    "kontext": "Menschenrechtsorganisation. Sie nennt die Leute auf der Straße friedlich und gibt auch Marokkos Begründung wieder."
+   }
+  ],
+  "opfer": null,
+  "narrative": [
+   {
+    "k": "polisario",
+    "konflikt": {
+     "text": "Die Polisario sagt, sie kämpfe seit 2020 wieder, weil Marokkos Soldaten in eine Pufferzone vorgerückt seien.",
+     "q": [
+      1,
+      5,
+      14
+     ]
+    },
+    "ziele": {
+     "text": "Sie sagt, das Volk solle frei abstimmen. Jedes Ergebnis erkenne sie an.",
+     "q": [
+      1,
+      5,
+      14
+     ]
+    },
+    "gegner": {
+     "text": "Sie sagt, Marokko sei in die Pufferzone vorgerückt.",
+     "q": [
+      1,
+      5,
+      14
+     ]
+    },
+    "unterstuetzer": [
+     {
+      "wer": "Algerien",
+      "konflikt": null,
+      "ziele": {
+       "text": {
+        "$": "/text/verlauf/gruppen/1/helfer/0/grund"
+       },
+       "q": [
+        5,
+        7,
+        12
+       ]
+      },
+      "gegner": null
+     }
+    ]
+   },
+   {
+    "k": "marokko",
+    "konflikt": {
+     "text": "Marokko sagt, das Gebiet gehöre zu ihm. Es beruft sich auf alte Bindungen und die Zustimmung vieler Staaten.",
+     "q": [
+      5,
+      7,
+      11
+     ]
+    },
+    "ziele": {
+     "text": "Es bietet den Menschen dort eine eigene Verwaltung an.",
+     "q": [
+      5,
+      7,
+      11
+     ]
+    },
+    "gegner": null,
+    "unterstuetzer": [
+     {
+      "wer": "Europäische Union",
+      "konflikt": null,
+      "ziele": {
+       "text": "Die EU sagt, sie unterstütze die Gespräche unter Leitung der Vereinten Nationen.",
+       "q": [
+        8
+       ]
+      },
+      "gegner": null
+     }
+    ]
+   }
+  ],
+  "befunde": [
+   {
+    "zu": "Marokko",
+    "text": "Alte Bindungen gab es. Das höchste Gericht der Vereinten Nationen sagte: Daraus folgt kein Recht auf das Land. Tödliche Drohnenangriffe 2026 werden Marokko zugeschrieben.",
+    "q": [
+     8,
+     11,
+     5
+    ]
+   },
+   {
+    "zu": "Kämpfer für eigenen Staat",
+    "text": "Eine Abstimmung war den Menschen versprochen, sie kam nie. Die Gruppe schoss 2026 auch Raketen auf eine Stadt.",
+    "q": [
+     5,
+     11
+    ]
+   },
+   {
+    "zu": "Vereinte Nationen",
+    "text": "Die Mission endete 2026, weil der Sicherheitsrat sich nicht einigte. Die versprochene Abstimmung gab es nie.",
+    "q": [
+     3,
+     5
+    ]
+   }
+  ],
+  "stimmen": [
+   {
+    "wer": "Familien in den Lagern",
+    "text": "Eine Mutter wünscht sich nach fünfzig Jahren im Lager endlich ein ruhiges Leben.",
+    "q": [
+     7
+    ]
+   },
+   {
+    "wer": "Familien in den Lagern",
+    "text": "Sie leben in der Wüste und hängen fast ganz von Hilfe ab.",
+    "q": [
+     6,
+     7
+    ]
+   },
+   {
+    "wer": "Vereinte Nationen",
+    "text": "Sie sagen: Die Soldaten gehen, aber unser Vermittler bleibt im Amt.",
+    "q": [
+     3
+    ]
+   },
+   {
+    "wer": "Vereinte Nationen",
+    "text": "Sie sollten seit 1991 die Waffenruhe bewachen und eine Abstimmung vorbereiten.",
+    "q": [
+     5
+    ]
+   }
+  ],
+  "eckdaten": {
+   "beginn": {
+    "text": "1975",
+    "hinweis": "Spanien zieht ab, der Krieg beginnt",
+    "q": [
+     1,
+     5
+    ]
+   },
+   "rechte": [
+    {
+     "text": "Marokko geht gegen Menschen vor, die Unabhängigkeit fordern. 19 Aktivisten sitzen nach unfairen Prozessen in Haft.",
+     "q": [
+      "HWS"
+     ]
+    },
+    {
+     "text": "Der Polisario wird in einem marokkanischen Bericht Gewalt gegen Protestierende vorgeworfen.",
+     "q": [
+      10
+     ]
+    }
+   ],
+   "zivil": {
+    "text": "6",
+    "von": 6,
+    "bis": null,
+    "hinweis": "",
+    "q": [
+     "U"
+    ]
+   },
+   "soldaten": {
+    "text": "rund 240",
+    "von": 238,
+    "bis": null,
+    "hinweis": "",
+    "q": [
+     "U"
+    ]
+   },
+   "unklar": {
+    "text": "23",
+    "von": 23,
+    "bis": null,
+    "hinweis": "",
+    "q": [
+     "U"
+    ]
+   },
+   "gezaehlt": {
+    "ab": "Januar 1989",
+    "bis": "November 2026",
+    "gebiet": "Kämpfe zwischen Marokko und Polisario",
+    "gesamt": [
+     267,
+     468
+    ]
+   },
+   "anmerkung": "Die Datenbank beginnt 1989. Tote aus den Jahren 1975 bis 1988 fehlen.",
+   "quellen": {
+    "HWS": {
+     "hrsg": "Human Rights Watch",
+     "titel": "World Report 2026, Marokko und Westsahara",
+     "datum": "2026",
+     "url": "https://www.hrw.org/world-report/2026/country-chapters/morocco-and-western-sahara",
+     "kontext": ""
+    },
+    "U": {
+     "hrsg": "UCDP, Universität Uppsala",
+     "titel": "Georeferenced Event Dataset 26.1 und Monatsdaten bis November 2026 (CC BY 4.0), eigene Auswertung",
+     "datum": "2026-11",
+     "url": "https://ucdp.uu.se/downloads/",
+     "kontext": "Forschungsprogramm in Schweden, das seit Jahrzehnten Kriegstote zählt."
+    }
+   },
+   "stand": "2026-12-23"
+  },
+  "zuletzt": [
+   {
+    "d": "2026-10-30",
+    "ort": [
+     "New York",
+     583.6,
+     207.2
+    ],
+    "q": [
+     {
+      "h": "The Defense Post",
+      "d": "2026-12-15",
+      "k": "Fachportal für Militärthemen; stützt sich auf UN-Sprecher und marokkanische Medien",
+      "u": "https://thedefensepost.com/2026/12/15/un-military-observers-western-sahara/"
+     }
+    ],
+    "satz": "Der UN-Sicherheitsrat verlängert die Mission in der Westsahara nicht. Russland legt ein Veto ein.",
+    "mehr": "Der Entwurf der USA hätte Marokkos Plan für eine Selbstverwaltung gestützt. Auch ein russischer Gegenentwurf scheiterte.",
+    "offen": "Wie es politisch weitergeht. Der UN-Gesandte Staffan de Mistura vermittelt weiter."
+   },
+   {
+    "d": "2026-12-13",
+    "ort": [
+     "Smara",
+     880.5,
+     302
+    ],
+    "q": [
+     {
+      "h": "The Defense Post",
+      "d": "2026-12-15",
+      "k": "Fachportal für Militärthemen; stützt sich auf UN-Sprecher und marokkanische Medien",
+      "u": "https://thedefensepost.com/2026/12/15/un-military-observers-western-sahara/"
+     },
+     {
+      "h": "Institute for Security Studies (ISS Africa)",
+      "d": "2026-12-03",
+      "k": "Analyse eines afrikanischen Forschungsinstituts; einzelne Angriffe nach Medienberichten",
+      "u": "https://issafrica.org/iss-today/without-un-observers-western-sahara-risks-military-escalation"
+     }
+    ],
+    "st": 6,
+    "satz": "Die letzten 40 Militärbeobachter der UN verlassen die Westsahara.",
+    "mehr": "Damit beobachtet niemand Neutrales mehr die Trennlinie. Bis Ende Januar wollen die UN ganz abziehen.",
+    "offen": "Ob die Kämpfe zunehmen. Eine Analyse warnt davor. Marokko sagt, es halte am Waffenstillstand fest."
+   }
+  ],
+  "vl": "Westsahara",
+  "vo": "und Lager bei Tindouf"
+ },
+ "karte": {
+  "id": "westsahara",
+  "name": {
+   "$": "/text/name"
+  },
+  "land": {
+   "$": "/text/land"
+  },
+  "region": {
+   "$": "/text/region"
+  },
+  "art": {
+   "$": "/text/art"
+  },
+  "art2": {
+   "$": "/text/art2"
+  },
+  "kurz": {
+   "$": "/text/kurz"
+  },
+  "stand_datum": {
+   "$": "/text/stand_datum"
+  },
+  "beginn_jahr": {
+   "$": "/text/beginn_jahr"
+  },
+  "x": 886.6,
+  "y": 303.7,
+  "bekannt": false,
+  "krise": "folgen",
+  "karte": {
+   "wer": "Marokko VS Polisario",
+   "seit": {
+    "$": "/text/eckdaten/beginn/text"
+   },
+   "warum": "Spanien zog 1975 ab, Marokko übernahm das Gebiet. Die Polisario will einen eigenen Staat und wird von Algerien unterstützt. 1991 wurde eine Abstimmung versprochen, sie fand nie statt.",
+   "tote": "Belegt: 6 Zivilisten, rund 240 Kämpfer, gezählt ab 1989.",
+   "folgen": "Rund 173.600 Geflüchtete leben in Wüstenlagern. Das Essen ist knapp."
+  },
+  "folgen": [
+   "hunger",
+   "flucht"
+  ],
+  "neu": "2026-12-21",
+  "sb": 68,
+  "nz": {
+   "d": "2026-12-13",
+   "k": "Letzte UN-Beobachter gehen"
+  },
+  "vl": {
+   "$": "/text/vl"
+  },
+  "vo": {
+   "$": "/text/vo"
+  }
+ },
+ "teilen": {
+  "id": "westsahara",
+  "name": {
+   "$": "/text/name"
+  },
+  "land": {
+   "$": "/text/land"
+  },
+  "stand": {
+   "$": "/text/stand_datum"
+  },
+  "x": 886.6,
+  "y": 303.7,
+  "seit": {
+   "$": "/text/eckdaten/beginn/text"
+  },
+  "wer": {
+   "$": "/karte/karte/wer"
+  },
+  "warum": {
+   "$": "/karte/karte/warum"
+  },
+  "worum": {
+   "$": "/text/verlauf/worum"
+  },
+  "q": [
+   "BBC News Arabic",
+   "Institute for Security Studies",
+   "Vereinte Nationen in Algerien",
+   "Reuters"
+  ],
+  "st": [
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/0/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/0/satz"
+    },
+    "q": [
+     "BBC News Arabic",
+     "Institute for Security Studies"
+    ],
+    "f": {
+     "d": "westsahara/0/0",
+     "cap": "Spanische Sahara, 14. November 1975: Lager des marokkanischen „Grünen Marsches“.",
+     "von": "Anefo",
+     "liz": "CC0, gemeinfrei",
+     "a": 0
+    },
+    "p": []
+   },
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/1/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/1/satz"
+    },
+    "q": [
+     "BBC News Arabic"
+    ],
+    "f": null,
+    "p": []
+   },
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/2/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/2/satz"
+    },
+    "q": [
+     "UCDP"
+    ],
+    "f": {
+     "d": "westsahara/2/0",
+     "cap": "Westsahara, 1980er Jahre: zerstörter Panzer der Polisario.",
+     "von": "unbekannt",
+     "liz": "gemeinfrei",
+     "a": 0
+    },
+    "p": [
+     [
+      870.1,
+      314.3
+     ],
+     [
+      876.4,
+      312.9
+     ],
+     [
+      877.8,
+      307.3
+     ],
+     [
+      881.3,
+      304.5
+     ],
+     [
+      883.4,
+      299.6
+     ]
+    ]
+   },
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/3/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/3/satz"
+    },
+    "q": [
+     "BBC News Arabic"
+    ],
+    "f": null,
+    "p": [
+     [
+      877.8,
+      307.3
+     ],
+     [
+      928.2,
+      266.7
+     ]
+    ]
+   },
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/4/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/4/satz"
+    },
+    "q": [
+     "Institute for Security Studies",
+     "Amnesty International"
+    ],
+    "f": {
+     "d": "westsahara/4/0",
+     "cap": "Westsahara, September 2021: Start einer Rakete bei Gefechten.",
+     "von": "Al-Khanka Press",
+     "liz": "CC BY 3.0",
+     "a": 0
+    },
+    "p": [
+     [
+      877.8,
+      307.3
+     ]
+    ]
+   },
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/5/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/5/satz"
+    },
+    "q": [
+     "Institute for Security Studies"
+    ],
+    "f": null,
+    "p": [
+     [
+      877.8,
+      307.3
+     ]
+    ]
+   },
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/6/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/6/satz"
+    },
+    "q": [
+     "The Defense Post",
+     "Institute for Security Studies",
+     "Welternährungsprogramm der UN"
+    ],
+    "f": null,
+    "p": []
+   }
+  ],
+  "tote": [
+   {
+    "k": "Zivilisten",
+    "t": {
+     "$": "/text/eckdaten/zivil/text"
+    },
+    "h": ""
+   },
+   {
+    "k": "Soldaten und Kämpfer",
+    "t": {
+     "$": "/text/eckdaten/soldaten/text"
+    },
+    "h": ""
+   },
+   {
+    "k": "Nicht zuzuordnen",
+    "t": {
+     "$": "/text/eckdaten/unklar/text"
+    },
+    "h": ""
+   }
+  ],
+  "totq": [
+   "UCDP"
+  ],
+  "zeitraum": "Januar 1989 bis November 2026, Kämpfe zwischen Marokko und Polisario",
+  "anm": {
+   "$": "/text/eckdaten/anmerkung"
+  },
+  "totst": {
+   "$": "/text/eckdaten/stand"
+  },
+  "narr": [
+   {
+    "n": {
+     "$": "/text/verlauf/gruppen/1/name"
+    },
+    "t": {
+     "$": "/text/narrative/0/konflikt/text"
+    },
+    "q": [
+     "BBC News Arabic",
+     "Institute for Security Studies",
+     "Amnesty International"
+    ]
+   },
+   {
+    "n": "Marokko",
+    "t": {
+     "$": "/text/narrative/1/konflikt/text"
+    },
+    "q": [
+     "Institute for Security Studies",
+     "Reuters",
+     "Middle East Institute"
+    ]
+   }
+  ],
+  "n": [
+   [
+    "Smara",
+    880.5,
+    302
+   ],
+   [
+    "Guerguerat",
+    849.8,
+    339.9
+   ],
+   [
+    "Lager bei Tindouf",
+    901.1,
+    296.6
+   ]
+  ],
+  "vl": {
+   "$": "/text/vl"
+  },
+  "vo": {
+   "$": "/text/vo"
+  }
+ },
+ "suche": {
+  "g": [
+   "Marokko",
+   "Kämpfer für eigenen Staat",
+   "Vereinte Nationen"
+  ],
+  "w": "Abmachung Algerien Algeriens Anspruch Atlantik Baby Beziehungen Bindungen Binina Dagegen Darum Drohnenangriffe EU-Abkommen Elend Enkel Entwurf Erfolg Fadel Fahrten Fischfang Flüchtling Flüchtlingslagern Gefährlicher Gegenentwurf Genehmigungen Geschossen Guerguerat Haltung Handelsabkommen Hoheit Jedes Jugendgruppe Junge Kamal Kleinkind Kommandeur Kräften Lagerbewohner Lebensmitteln Leid Leitung Linsen Lücken Marokko Marokkos Mauretanien Medienleute Menge Militärbeobachter Militäreinsatz Mistura Mobilmachung Monatsration Neuregelung Neutrales Nordafrika Polisario Portal Pressereise Protestierende Pufferzone Rationen Rivale Safia Sahrauis Sandwall Smara Stabilität Staffan Standardration Tindouf Tochter Trennlinie Tödliche UN-Beobachter UN-Botschafter UN-Hilfsplan UN-Vermittler Unabhängig Unbequem Verteilung Vorbehalte Waffenstillstand Westsahara Wüstengebiet Zucker Zustimmung Ärmsten Übergänge"
+ }
+}

@@ -1,0 +1,1341 @@
+{
+ "id": "el-salvador",
+ "text": {
+  "id": "el-salvador",
+  "name": "El Salvador",
+  "land": "El Salvador",
+  "region": "Lateinamerika und Karibik",
+  "lat": 13.7,
+  "lon": -89,
+  "alltag_land": "El Salvador",
+  "art": "herrschaft",
+  "art2": null,
+  "kurz": "Seit 2022 gilt in El Salvador ein Ausnahmezustand gegen Banden. Grundrechte sind ausgesetzt, und auch viele Unbeteiligte kamen in Haft.",
+  "beginn_jahr": 2022,
+  "dauer_worte": "Länger, als ein Kind in die Grundschule geht",
+  "reichweite": "land",
+  "verlauf": {
+   "wo": "El Salvador ist ein kleines Land in Mittelamerika, am Pazifik neben Guatemala und Honduras.",
+   "worum": "Der Staat sperrt sehr viele Menschen ein, um Banden zu besiegen. Darunter sind auch Menschen ohne Verbindung zu Banden.",
+   "menschen": "Laut Regierung gibt es viel weniger Morde. Doch eine Mutter sieht ihren Sohn in Haft seit Jahren nicht.",
+   "bleibt": "Das Parlament verlängert die Sonderregeln immer wieder. In Umfragen sind die meisten dafür.",
+   "gruppen": [
+    {
+     "k": "staat",
+     "typ": "regierung",
+     "name": "Regierung und Parlament",
+     "wer": "Präsident ist Nayib Bukele. Seine Partei hat die Mehrheit im Parlament.",
+     "will": "Sie sagt, gegen die Banden brauche es besondere Mittel.",
+     "q": [
+      1
+     ],
+     "helfer": [
+      {
+       "wer": "Vereinigte Staaten (USA)",
+       "womit": "Sie zahlten 2025 Geld, damit El Salvador Abgeschobene aus Venezuela einsperrt.",
+       "grund": "Die Regierung Trump sagt: Für gefährliche Straftäter gibt es keinen besseren Ort.",
+       "eigen": "Bukele hilft Trump, mehr Menschen schneller abzuschieben.",
+       "q": [
+        3,
+        11,
+        12
+       ],
+       "kurz": "USA",
+       "ab": 2025
+      },
+      {
+       "wer": "Internationaler Währungsfonds",
+       "womit": "Er vereinbarte 2025 einen großen Kredit mit dem Land.",
+       "grund": null,
+       "eigen": null,
+       "q": [
+        3
+       ],
+       "kurz": "Währungsfonds",
+       "ab": 2025
+      },
+      {
+       "wer": "Europäische Union",
+       "womit": "Sie arbeitet bei Entwicklung, Handel und gegen Drogenschmuggel mit dem Land zusammen.",
+       "grund": "Die EU sagt: Drogenbanden schaden Menschen in El Salvador und in Europa.",
+       "eigen": null,
+       "q": [
+        10
+       ],
+       "kurz": "Europäische Union",
+       "ab": 2023
+      }
+     ],
+     "anders": {
+      "text": "Der Währungsfonds sorgt sich um unabhängige Gerichte. Human Rights Watch sagt: Die Abgeschobenen wurden im Gefängnis misshandelt. Bukele bestreitet solche Vorwürfe.",
+      "q": [
+       3,
+       11
+      ]
+     }
+    },
+    {
+     "k": "banden",
+     "typ": "bewaffnete",
+     "name": "Banden",
+     "wer": "Eine heißt Barrio 18. Banden beherrschten früher ganze Viertel.",
+     "will": null,
+     "q": [
+      2,
+      8
+     ],
+     "helfer": [
+      {
+       "wer": "Regierung von El Salvador (umstritten)",
+       "womit": "Recherchen nennen geheime Absprachen: bessere Haft gegen weniger Morde. Bukele bestreitet jeden Pakt.",
+       "grund": null,
+       "eigen": null,
+       "q": [
+        3,
+        4,
+        12
+       ],
+       "kurz": null
+      }
+     ],
+     "anders": null
+    },
+    {
+     "k": "familien",
+     "typ": "menschen",
+     "name": "Familien der Gefangenen",
+     "wer": "Mütter und andere Angehörige. Viele haben sich als Movir zusammengetan.",
+     "will": "Sie wollen, dass jeder Fall einzeln geprüft wird.",
+     "q": [
+      5,
+      8
+     ],
+     "helfer": [
+      {
+       "wer": "Menschenrechtler",
+       "womit": "Sie sammeln Fälle und verlangen faire Verfahren.",
+       "grund": null,
+       "eigen": null,
+       "q": [
+        7,
+        8
+       ],
+       "kurz": null
+      }
+     ],
+     "anders": null
+    },
+    {
+     "k": "kritiker",
+     "typ": "helfer",
+     "name": "Menschenrechtler",
+     "wer": "Zum Beispiel die Organisation Amnesty International.",
+     "will": "Sie wollen, dass die Sonderregeln enden.",
+     "q": [
+      7
+     ],
+     "helfer": [],
+     "anders": null
+    }
+   ],
+   "stationen": [
+    {
+     "jahr": "2016",
+     "satz": "Die Zahl der Morde beginnt zu sinken.",
+     "warum": null,
+     "q": [
+      4
+     ],
+     "lage": [],
+     "nr": "n0",
+     "text": "Die Zahl der Morde in El Salvador beginnt 2016 zu sinken, also Jahre vor dem späteren Ausnahmezustand [4]."
+    },
+    {
+     "jahr": "2021",
+     "satz": "Das Parlament setzt den Generalstaatsanwalt und fünf Verfassungsrichter ab.",
+     "warum": null,
+     "q": [
+      3
+     ],
+     "lage": [
+      [
+       "staat",
+       "streit",
+       "kritiker"
+      ]
+     ],
+     "nr": "n1",
+     "text": "2021 setzt das Parlament, in dem die Partei von Präsident Nayib Bukele die Mehrheit hat, den Generalstaatsanwalt und fünf Verfassungsrichter ab [1][3]."
+    },
+    {
+     "jahr": "März 2022",
+     "satz": "Banden töten binnen weniger Tage Dutzende Menschen. Danach verhängt das Parlament den Ausnahmezustand.",
+     "warum": null,
+     "q": [
+      1
+     ],
+     "lage": [
+      [
+       "banden",
+       "gewalt",
+       "familien"
+      ],
+      [
+       "staat",
+       "kampf",
+       "banden"
+      ]
+     ],
+     "nr": "n2",
+     "beginn": "Ausnahmezustand",
+     "text": "Im März 2022 töten Banden binnen weniger Tage Dutzende Menschen. Laut der Zeitung El Faro war zuvor eine geheime Absprache mit der Regierung zerbrochen. Das Parlament verhängt den Ausnahmezustand [1][4]."
+    },
+    {
+     "jahr": "2022",
+     "satz": "Der Staat setzt wichtige Rechte aus. Die Polizei darf Menschen länger festhalten.",
+     "warum": "Banden hatten vorher an einem Wochenende Dutzende Menschen getötet.",
+     "q": [
+      1,
+      4
+     ],
+     "lage": [
+      [
+       "staat",
+       "kampf",
+       "banden"
+      ]
+     ],
+     "nr": "0",
+     "text": "Damit setzt der Staat Grundrechte aus. Die Polizei darf Menschen länger als 72 Stunden festhalten, auch das Recht auf Verteidigung ist betroffen [1]."
+    },
+    {
+     "jahr": "2023",
+     "satz": "Nun dürfen Hunderte Menschen in einem einzigen Prozess vor Gericht stehen.",
+     "warum": null,
+     "q": [
+      6
+     ],
+     "lage": [
+      [
+       "staat",
+       "kampf",
+       "banden"
+      ]
+     ],
+     "nr": "1",
+     "text": "Sehr viele Menschen werden eingesperrt. Seit 2023 sind deshalb Prozesse mit bis zu 900 Angeklagten auf einmal erlaubt [6]."
+    },
+    {
+     "jahr": "2025",
+     "satz": "Der Präsident darf sich nun immer wieder wählen lassen.",
+     "warum": "Das Parlament hat die Grenze für Amtszeiten gestrichen.",
+     "q": [
+      3
+     ],
+     "lage": [
+      [
+       "staat",
+       "kampf",
+       "banden"
+      ]
+     ],
+     "nr": "2",
+     "text": "2025 streicht das Parlament die Grenze für Amtszeiten. Der Präsident darf sich nun immer wieder wählen lassen [3]."
+    },
+    {
+     "jahr": "2026",
+     "satz": "Ein Prozess gegen Hunderte endet, das Urteil fehlt noch. Angehörige fordern einzelne Verfahren.",
+     "warum": "Sie sagen, viele seien nur wegen ihres Wohnviertels verhaftet worden.",
+     "q": [
+      2,
+      5,
+      8,
+      7
+     ],
+     "lage": [
+      [
+       "staat",
+       "kampf",
+       "banden"
+      ],
+      [
+       "familien",
+       "streit",
+       "staat"
+      ],
+      [
+       "kritiker",
+       "streit",
+       "staat"
+      ]
+     ],
+     "nr": "3",
+     "text": "Die Mordrate ist nach offiziellen Zahlen stark gefallen [5]. Angehörige sagen aber, viele seien nur wegen ihres Wohnviertels in Haft, und fordern einzelne Verfahren. Nach einem Prozess gegen Hunderte steht das Urteil noch aus [2][7][8]."
+    }
+   ]
+  },
+  "entstehung": "Im März 2022 töteten Banden binnen weniger Tage Dutzende Menschen. Am 27. März rief das Parlament, in dem die Partei von Präsident Nayib Bukele die Mehrheit hat, den Ausnahmezustand aus [1][4]. Nach Recherchen der Zeitung El Faro war zuvor eine geheime Absprache zwischen Regierung und Banden zerbrochen [4]. Seitdem sind Grundrechte ausgesetzt. Die Höchstdauer von 72 Stunden für Polizeihaft gilt nicht mehr, auch das Recht auf Verteidigung ist betroffen [1]. Schon 2021 hatte das Parlament den Generalstaatsanwalt und fünf Verfassungsrichter abgesetzt [3]. Seit 2023 sind Massenprozesse mit bis zu 900 Angeklagten erlaubt [6]. Im Juli 2025 strich das Parlament die Grenze für Amtszeiten des Präsidenten [3]. Die Mordrate ist nach offiziellen Zahlen stark gefallen [5]. Sie sank allerdings schon seit 2016 [4].",
+  "stand": "Am 18. Dezember 2026 endete nach drei Wochen ein Massenprozess gegen 563 Menschen. Sie sollen die Bande Barrio 18 angeführt oder ihr angehört haben. Die Staatsanwaltschaft fordert lebenslange Haft, das Urteil steht aus [2]. Angeklagte wurden per Video aus dem Hochsicherheitsgefängnis CECOT zugeschaltet. Dort sind persönliche Besuche verboten, auch von Anwälten [6]. UN-Fachleute sehen das Recht auf ein faires Verfahren gefährdet [2]. Am 17. Dezember forderte Amnesty International, den Ausnahmezustand zu beenden und jeden Fall einzeln zu prüfen [7]. Das Parlament hatte ihn am 24. November zum 57. Mal verlängert [1]. Im Oktober kündigte Bukele an, Gefangene zu überprüfen, die er als Gelegenheitshelfer einstuft. Etwa die Hälfte von ihnen könnte früher in ein Arbeitsprogramm wechseln. Einen Termin nannte er nicht [5].",
+  "stand_datum": "2026-12-18",
+  "ausblick": "Die laufende Verlängerung endet am 26. Dezember 2026 [1]. Ob das Parlament sie erneuert, war am 22. Dezember noch nicht bekannt. Offen sind auch die Urteile in zwei Massenprozessen [2][6]. Im Februar 2027 wird gewählt, Bukele tritt für eine dritte Amtszeit an [9]. Besserung würde man daran erkennen, dass Gerichte jeden Fall einzeln prüfen, Anwälte und Familien Zugang bekommen und niemand für die Freilassung ein Geständnis ablegen muss. Dass ein Geständnis verlangt wird, befürchten Angehörige bei Bukeles Plan [8].",
+  "umstritten": "Die Regierung nennt 93.694 Festnahmen [1], Amnesty mehr als 96.000 [7]. Wie viele davon nichts mit Banden zu tun haben, ist offen. Bukele räumte mindestens 8.000 ein [4], die Organisation Socorro Jurídico geht von einem Drittel aus [8]. Vorwürfe zu Todesfällen in Haft weist die Regierung zurück [5].",
+  "blickwinkel": [
+   {
+    "wer": "Josefina Elías, Mutter eines Gefangenen",
+    "sicht": "Ihr Sohn René Campos arbeitete als Koch auf einem Kreuzfahrtschiff. Er wurde festgenommen, weil er Banden geholfen haben soll. Sie hat ihn seit mehr als drei Jahren nicht gesehen, hält ihn für unschuldig und will weiter öffentlich für ihn eintreten.",
+    "q": [
+     5
+    ]
+   },
+   {
+    "wer": "Movir, Bewegung der Opfer des Ausnahmezustands",
+    "sicht": "Der Zusammenschluss von Angehörigen rät Gefangenen, sich nicht schuldig zu bekennen, nur um freizukommen. Viele seien verhaftet worden, weil sie in einem Viertel wohnten, das Banden kontrollierten. Movir verlangt Einzelverfahren.",
+    "q": [
+     5,
+     8
+    ]
+   },
+   {
+    "wer": "Regierungspartei Nuevas Ideas",
+    "sicht": "Der Abgeordnete Caleb Navarro nennt den Ausnahmezustand ein außergewöhnliches Mittel für eine außergewöhnliche Lage. Früher hätten Banden entschieden, wer ein Viertel betreten darf. Laut Regierung geben Banden über verschlüsselte Apps weiter Anweisungen und wollen Minderjährige anwerben.",
+    "q": [
+     1
+    ]
+   },
+   {
+    "wer": "Mehrheit der Befragten im Land",
+    "sicht": "In Umfragen sprechen sich rund 85 Prozent dafür aus, den Ausnahmezustand fortzusetzen. Wer genau gefragt hat und wie, geht aus dem Agenturbericht nicht hervor.",
+    "q": [
+     4
+    ]
+   }
+  ],
+  "groesse": [
+   {
+    "worte": "Etwa jeder fünfzigste Mensch im Land sitzt im Gefängnis.",
+    "beleg": {
+     "zahl": "geschätzt 118.000 Gefangene, etwa 1,9 % der Bevölkerung",
+     "bezug": "Schätzung von Human Rights Watch im Jahresbericht 2026, alle Gefangenen im Land. Die Agentur EFE nannte im März 2026 mehr als 107.000, Präsident Bukele im Oktober rund 120.000.",
+     "stand": "2026-10-16",
+     "q": [
+      3,
+      4,
+      5
+     ]
+    }
+   },
+   {
+    "worte": "In den Gefängnissen leben mehr als doppelt so viele Menschen, wie dort Platz haben.",
+    "beleg": {
+     "zahl": "geschätzt 118.000 Gefangene, mehr als das Doppelte der vorgesehenen Plätze",
+     "bezug": "Schätzung von Human Rights Watch, alle Gefängnisse des Landes",
+     "stand": "2025",
+     "q": [
+      3
+     ]
+    }
+   },
+   {
+    "worte": "Nach einer internen Schätzung der Polizei hatte nur etwa jeder vierte Festgenommene mit den Banden zu tun. Die Generalstaatsanwaltschaft ging von gut der Hälfte aus.",
+    "beleg": {
+     "zahl": "etwa 25 % laut Polizei, etwa 60 % laut Generalstaatsanwaltschaft",
+     "bezug": "Anteil der im Ausnahmezustand Festgenommenen; steht in einem Bericht der US-Botschaft vom 24. Juni 2024, den Amnesty International zitiert",
+     "stand": "2024-06-24",
+     "q": [
+      7
+     ]
+    }
+   }
+  ],
+  "warum": {
+   "text": "Zum Massenprozess im Dezember gab es deutschsprachige Meldungen, etwa vom Evangelischen Pressedienst. Er erwähnte auch Menschen, die ohne Beweise in Haft sein sollen. Im Mittelpunkt stehen aber meist Banden und Strafen, denn das Ganze läuft unter dem Namen Verbrechensbekämpfung. Die gesunkene Mordrate lässt Kritik leicht in den Hintergrund treten. Auch im Land werden kritische Stimmen weniger: Der Journalistenverband APES und die Menschenrechtsorganisation Cristosal schlossen 2025 ihre Büros. Ein neues Gesetz belegt Geld aus dem Ausland mit 30 Prozent Abgabe [3]. Und eine Verlängerung, die jeden Monat kommt, gilt nicht mehr als Nachricht.",
+   "gruende": [
+    "benennung",
+    "zugang",
+    "dauer"
+   ],
+   "art": "einschätzung"
+  },
+  "deutschland": {
+   "text": "Die EU sprach im Februar 2026 in Brüssel mit El Salvador über engere Zusammenarbeit gegen organisierte Kriminalität und über den Rechtsstaat. Der Handelsteil des Abkommens mit Zentralamerika gilt für das Land seit 2013 [10]."
+  },
+  "deutsch_lesen": [
+   {
+    "medium": "evangelisch.de / epd",
+    "titel": "Massenprozess gegen mutmaßliche Bandenmitglieder in El Salvador",
+    "datum": "2026-12-02",
+    "url": "https://www.evangelisch.de/inhalte/261622/02-12-2026/massenprozess-gegen-mutmassliche-bandenmitglieder-el-salvador"
+   },
+   {
+    "medium": "Euronews",
+    "titel": "El Salvador: Massenprozess gegen über 500 mutmaßliche Barrio-18-Mitglieder",
+    "datum": "2026-12-02",
+    "url": "https://de.euronews.com/2026/12/02/el-salvador-massenprozess-gegen-uber-500-mutmassliche-barrio18mitglieder"
+   }
+  ],
+  "echo": {
+   "bundestag": {
+    "n": 0,
+    "titel": "„El Salvador“"
+   },
+   "wiki": {
+    "n": null,
+    "text": "Einen eigenen Artikel zu diesem Konflikt haben wir in der deutschen Wikipedia nicht gefunden."
+   }
+  },
+  "quellen": [
+   {
+    "n": 1,
+    "titel": "Asamblea prorroga por 57 vez el régimen de excepción que suma 93,694 capturados",
+    "hrsg": "Diario El Mundo (El Salvador)",
+    "datum": "2026-11-24",
+    "url": "https://diario.elmundo.sv/politica/asamblea-prorroga-por-57-vez-el-regimen-de-excepcion-que-suma-93694-capturados",
+    "typ": "medien",
+    "kontext": "Tageszeitung aus San Salvador; Bericht aus dem Parlament, Festnahmezahl stammt von der Regierung"
+   },
+   {
+    "n": 2,
+    "titel": "Finaliza juicio masivo contra 563 presuntos cabecillas de la pandilla Barrio 18 en El Salvador",
+    "hrsg": "CNN en Español / EFE, veröffentlicht von KEYT",
+    "datum": "2026-12-19",
+    "url": "https://keyt.com/latino/cnn-spanish/2026/12/19/finaliza-juicio-masivo-contra-563-presuntos-cabecillas-de-la-pandilla-barrio-18-en-el-salvador",
+    "typ": "medien",
+    "kontext": "Agenturbericht; stützt sich auf Angaben der Staatsanwaltschaft und von UN-Fachleuten"
+   },
+   {
+    "n": 3,
+    "titel": "World Report 2026: El Salvador",
+    "hrsg": "Human Rights Watch",
+    "datum": "2026-01",
+    "url": "https://www.hrw.org/world-report/2026/country-chapters/el-salvador",
+    "typ": "ngo",
+    "kontext": "Jahresbericht einer internationalen Menschenrechtsorganisation; Gefangenenzahl ist eine Schätzung"
+   },
+   {
+    "n": 4,
+    "titel": "Cuatro años de estado de excepción en El Salvador: por qué se aprobó y por qué se mantiene",
+    "hrsg": "EFE / Infobae",
+    "datum": "2026-03-25",
+    "url": "https://www.infobae.com/america/agencias/2026/03/25/cuatro-anos-de-estado-de-excepcion-en-el-salvador-por-que-se-aprobo-y-por-que-se-mantiene/",
+    "typ": "medien",
+    "kontext": "Rückblick der spanischen Nachrichtenagentur; nennt Regierung, Kritiker und Umfragen"
+   },
+   {
+    "n": 5,
+    "titel": "El Salvador Early Release Plan Names 10,629",
+    "hrsg": "The Rio Times",
+    "datum": "2026-10-20",
+    "url": "https://www.riotimesonline.com/el-salvador-early-release-10629-inmates-2026/",
+    "typ": "medien",
+    "kontext": "Englischsprachiges Portal aus Brasilien; gibt Bukeles Zahlen und Stimmen von Angehörigen wieder"
+   },
+   {
+    "n": 6,
+    "titel": "El Salvador holds second mass trial for hundreds of suspected gang members",
+    "hrsg": "Al Jazeera",
+    "datum": "2026-12-01",
+    "url": "https://www.aljazeera.com/news/2026/12/1/el-salvador-holds-second-mass-trial-for-hundreds-of-suspected-gang-members",
+    "typ": "medien",
+    "kontext": "Sender mit Sitz in Katar; Bericht zum Prozessbeginn mit Agenturmaterial"
+   },
+   {
+    "n": 7,
+    "titel": "El Salvador: The Bukele administration must end the state of exception that perpetuates arbitrary detentions and a justice system without safeguards",
+    "hrsg": "Amnesty International",
+    "datum": "2026-12-17",
+    "url": "https://www.amnesty.org/en/latest/news/2026/12/el-salvador-el-gobierno-de-bukele-debe-poner-fin-al-regimen-de-excepcion-que-perpetua-las-detenciones-arbitrarias-y-un-sistema-de-justicia-sin-garantias/",
+    "typ": "ngo",
+    "kontext": "Menschenrechtsorganisation mit klarer Forderung; zitiert ein Schreiben der US-Botschaft von 2024"
+   },
+   {
+    "n": 8,
+    "titel": "Movimiento llama a reos del régimen de excepción a no declararse culpables de delitos para salir libres",
+    "hrsg": "El Diario de Hoy / AFP",
+    "datum": "2026-10-17",
+    "url": "https://www.eldiariodehoy.com/noticias/nacionales/movimiento-llama-a-reos-a-no-declararse-culpables-de-delitos-para-salir-libres/97202/2026/",
+    "typ": "medien",
+    "kontext": "Salvadorianische Zeitung mit Agenturtext; gibt Aussagen der Angehörigenbewegung Movir wieder"
+   },
+   {
+    "n": 9,
+    "titel": "Nayib Bukele será candidato para un tercer mandato en las elecciones de El Salvador",
+    "hrsg": "Euronews (spanisch)",
+    "datum": "2026-07-13",
+    "url": "https://es.euronews.com/2026/07/13/nayib-bukele-candidato-tercer-mandato-elecciones-el-salvador",
+    "typ": "medien",
+    "kontext": "Europäischer Nachrichtensender; Meldung zur parteiinternen Vorwahl"
+   },
+   {
+    "n": 10,
+    "titel": "El Salvador: 2nd Bilateral Consultations with the EU takes place in Brussels",
+    "hrsg": "Europäischer Auswärtiger Dienst",
+    "datum": "2026-02",
+    "url": "https://www.eeas.europa.eu/eeas/el-salvador-2nd-bilateral-consultations-eu-takes-place-brussels_en",
+    "typ": "staat",
+    "kontext": "Eigene Mitteilung der EU-Diplomatie; betont Zusammenarbeit, Kritik kommt nur am Rand vor"
+   },
+   {
+    "n": 11,
+    "titel": "US deportations to El Salvador double as Bukele aligns himself with Trump agenda",
+    "hrsg": "Associated Press, veröffentlicht von News 6 WKMG",
+    "datum": "2026-05-13",
+    "url": "https://www.clickorlando.com/business/2026/05/13/us-deportations-to-el-salvador-double-as-bukele-aligns-himself-with-trump-agenda/",
+    "typ": "medien",
+    "kontext": "Große Nachrichtenagentur aus den Vereinigten Staaten. Die Zahlen stammen von El Salvadors Behörde für Migration."
+   },
+   {
+    "n": 12,
+    "titel": "How El Salvador is reaping rewards from Trump’s deportation agenda",
+    "hrsg": "The New York Times, veröffentlicht von WLRN",
+    "datum": "2025-07-14",
+    "url": "https://www.wlrn.org/americas/2025-07-14/how-el-salvador-is-reaping-rewards-from-trumps-deportation-agenda",
+    "typ": "medien",
+    "kontext": "Große amerikanische Zeitung mit eigener Recherche. Sie berichtet kritisch über Trump und Bukele, nennt aber auch deren Antworten."
+   }
+  ],
+  "opfer": null,
+  "narrative": [
+   {
+    "k": "banden",
+    "konflikt": null,
+    "ziele": null,
+    "gegner": null,
+    "unterstuetzer": []
+   },
+   {
+    "k": "staat",
+    "konflikt": {
+     "text": "Die Regierung sagt, eine besondere Lage brauche besondere Mittel. Dank der Sonderregeln gebe es viel weniger Morde.",
+     "q": [
+      1
+     ]
+    },
+    "ziele": null,
+    "gegner": {
+     "text": "Sie sagt, früher habe das Land unter Erpressung und Drohungen der Banden gelitten.",
+     "q": [
+      1
+     ]
+    },
+    "unterstuetzer": [
+     {
+      "wer": "Vereinigte Staaten (USA)",
+      "konflikt": null,
+      "ziele": {
+       "text": "Die Regierung Trump sagt, für gefährliche Straftäter gebe es keinen besseren Ort.",
+       "q": [
+        3,
+        11,
+        12
+       ]
+      },
+      "gegner": null
+     },
+     {
+      "wer": "Europäische Union",
+      "konflikt": null,
+      "ziele": {
+       "text": "Die EU sagt, Drogenbanden schadeten Menschen in El Salvador und in Europa.",
+       "q": [
+        10
+       ]
+      },
+      "gegner": null
+     }
+    ]
+   }
+  ],
+  "befunde": [
+   {
+    "zu": "Regierung und Parlament",
+    "text": "Es gibt viel weniger Morde, und in Umfragen sind die meisten Bürger für den Kurs. Bukele räumte ein, dass Tausende Menschen zu Unrecht verhaftet wurden. Die Zahl der Morde sank schon vorher.",
+    "q": [
+     3,
+     4,
+     12
+    ]
+   },
+   {
+    "zu": "Familien der Gefangenen",
+    "text": "Auch Bukele gab zu, dass Tausende Menschen zu Unrecht verhaftet wurden. Wie viele noch in Haft sind, ist umstritten.",
+    "q": [
+     4,
+     8
+    ]
+   },
+   {
+    "zu": "Menschenrechtler",
+    "text": "Auch Human Rights Watch berichtet von Verhaftungen ohne klare Beweise und von Toten in Haft. Die Regierung weist die Vorwürfe zurück.",
+    "q": [
+     3,
+     5
+    ]
+   }
+  ],
+  "stimmen": [
+   {
+    "wer": "Familien der Gefangenen",
+    "text": "Sie sagen: Viele Gefangene haben nichts mit Banden zu tun. Jeder Fall soll einzeln geprüft werden.",
+    "q": [
+     5,
+     8
+    ]
+   },
+   {
+    "wer": "Familien der Gefangenen",
+    "text": "Niemand soll eine Tat gestehen, die er nicht begangen hat, nur um freizukommen.",
+    "q": [
+     5,
+     8
+    ]
+   },
+   {
+    "wer": "Menschenrechtler",
+    "text": "Amnesty sagt: Die Sonderregeln müssen enden. Menschen werden ohne guten Grund verhaftet. Viele starben in Haft.",
+    "q": [
+     7
+    ]
+   },
+   {
+    "wer": "Menschenrechtler",
+    "text": "Amnesty sagt: Den Gerichten fehlen wichtige Regeln, die Unschuldige schützen.",
+    "q": [
+     7
+    ]
+   }
+  ],
+  "eckdaten": {
+   "beginn": {
+    "text": "2022",
+    "hinweis": "Ausnahmezustand",
+    "q": [
+     1,
+     4
+    ]
+   },
+   "rechte": [
+    {
+     "text": "Wichtige Rechte sind ausgesetzt. Auch der Präsident gab zu, dass Tausende Unschuldige verhaftet wurden.",
+     "q": [
+      1,
+      4
+     ]
+    },
+    {
+     "text": "Vorwürfe zu Todesfällen in Haft weist die Regierung zurück.",
+     "q": [
+      5
+     ]
+    }
+   ],
+   "zivil": {
+    "text": "mindestens 554",
+    "von": 554,
+    "bis": null,
+    "hinweis": "Menschen starben im Gefängnis, laut einer Hilfsorganisation, März 2022 bis August 2026",
+    "q": [
+     "SJH"
+    ]
+   },
+   "soldaten": {
+    "text": "keine Angabe",
+    "von": null,
+    "bis": null,
+    "hinweis": "Hier kämpfen keine Armeen.",
+    "q": []
+   },
+   "anmerkung": "",
+   "quellen": {
+    "SJH": {
+     "hrsg": "Última Hora mit Zahlen von Socorro Jurídico Humanitario",
+     "titel": "554 Tote in Gefängnissen",
+     "datum": "2026-08-04",
+     "url": "https://www.ultimahora.com/la-cifra-de-muertes-en-carceles-de-el-salvador-aumenta-a-554-bajo-el-regimen-de-excepcion-segun-ong",
+     "kontext": "Die Zahl stammt von einer Hilfsorganisation in El Salvador. Die Regierung bestreitet Vorwürfe zu Toten in Haft."
+    }
+   },
+   "stand": "2026-12-23"
+  },
+  "zuletzt": [
+   {
+    "d": "2026-12-01",
+    "ort": [
+     "Tecoluca",
+     453,
+     397
+    ],
+    "q": [
+     {
+      "h": "Al Jazeera",
+      "d": "2026-12-01",
+      "k": "Sender mit Sitz in Katar; Bericht zum Prozessbeginn mit Agenturmaterial",
+      "u": "https://www.aljazeera.com/news/2026/12/1/el-salvador-holds-second-mass-trial-for-hundreds-of-suspected-gang-members"
+     }
+    ],
+    "satz": "Ein Prozess gegen 563 mutmaßliche Bandenmitglieder beginnt. Die Angeklagten sind per Video zugeschaltet.",
+    "mehr": "Sie sitzen im Gefängnis CECOT. Besuch ist dort verboten, auch von Anwälten. Die Anklage nennt rund 15.000 Taten seit 2012.",
+    "offen": "Ob ein faires Verfahren so möglich ist. Menschenrechtsgruppen sagen nein."
+   },
+   {
+    "d": "2026-12-18",
+    "ort": [
+     "San Salvador",
+     450.8,
+     396.3
+    ],
+    "q": [
+     {
+      "h": "CNN en Español / EFE, veröffentlicht von KEYT",
+      "d": "2026-12-19",
+      "k": "Agenturbericht; stützt sich auf Angaben der Staatsanwaltschaft und von UN-Fachleuten",
+      "u": "https://keyt.com/latino/cnn-spanish/2026/12/19/finaliza-juicio-masivo-contra-563-presuntos-cabecillas-de-la-pandilla-barrio-18-en-el-salvador"
+     },
+     {
+      "h": "Amnesty International",
+      "d": "2026-12-17",
+      "k": "Menschenrechtsorganisation mit klarer Forderung; zitiert ein Schreiben der US-Botschaft von 2024",
+      "u": "https://www.amnesty.org/en/latest/news/2026/12/el-salvador-el-gobierno-de-bukele-debe-poner-fin-al-regimen-de-excepcion-que-perpetua-las-detenciones-arbitrarias-y-un-sistema-de-justicia-sin-garantias/"
+     }
+    ],
+    "st": 6,
+    "satz": "Der Prozess gegen 563 Menschen endet nach drei Wochen. Die Anklage fordert lebenslange Haft.",
+    "mehr": "Amnesty International verlangt, jeden Fall einzeln zu prüfen und den Ausnahmezustand von 2022 zu beenden.",
+    "offen": "Das Urteil steht noch aus."
+   }
+  ],
+  "vl": "El Salvador"
+ },
+ "karte": {
+  "id": "el-salvador",
+  "name": {
+   "$": "/text/name"
+  },
+  "land": {
+   "$": "/text/land"
+  },
+  "region": {
+   "$": "/text/region"
+  },
+  "art": {
+   "$": "/text/art"
+  },
+  "art2": null,
+  "kurz": {
+   "$": "/text/kurz"
+  },
+  "stand_datum": {
+   "$": "/text/stand_datum"
+  },
+  "beginn_jahr": {
+   "$": "/text/beginn_jahr"
+  },
+  "x": 452,
+  "y": 396.2,
+  "bekannt": false,
+  "krise": "politik",
+  "unter": "Unterdrückung",
+  "karte": {
+   "wer": "Staat VS Banden;;Auch viele Unbeteiligte in Haft",
+   "seit": {
+    "$": "/text/eckdaten/beginn/text"
+   },
+   "warum": "Nachdem Banden im März 2022 in wenigen Tagen Dutzende Menschen getötet hatten, setzte das Parlament Grundrechte aus. Laut der Zeitung El Faro war vorher eine geheime Absprache zwischen Regierung und Banden geplatzt.",
+   "tote": "Mindestens 554 Menschen starben in Haft.",
+   "folgen": "Geschätzt 118.000 Gefangene, doppelt so viele wie vorgesehen."
+  },
+  "folgen": [],
+  "neu": "2026-12-19",
+  "sb": 13,
+  "nz": {
+   "d": "2026-12-18",
+   "k": "Prozess gegen 563 Menschen endet"
+  },
+  "vl": {
+   "$": "/text/vl"
+  }
+ },
+ "teilen": {
+  "id": "el-salvador",
+  "name": {
+   "$": "/text/name"
+  },
+  "land": {
+   "$": "/text/land"
+  },
+  "stand": {
+   "$": "/text/stand_datum"
+  },
+  "x": 452,
+  "y": 396.2,
+  "seit": {
+   "$": "/text/eckdaten/beginn/text"
+  },
+  "wer": {
+   "$": "/karte/karte/wer"
+  },
+  "warum": {
+   "$": "/karte/karte/warum"
+  },
+  "worum": {
+   "$": "/text/verlauf/worum"
+  },
+  "q": [
+   "Diario El Mundo",
+   "EFE / Infobae",
+   "Human Rights Watch",
+   "Al Jazeera",
+   "The Rio Times"
+  ],
+  "st": [
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/0/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/0/satz"
+    },
+    "q": [
+     "EFE / Infobae"
+    ],
+    "f": null,
+    "p": [
+     [
+      450.1,
+      394.8
+     ]
+    ]
+   },
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/1/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/1/satz"
+    },
+    "q": [
+     "Human Rights Watch"
+    ],
+    "f": {
+     "d": "el-salvador/1/0",
+     "cap": "San Salvador, 9. Februar 2020: Soldaten im Parlament.",
+     "von": "La Prensa Gráfica",
+     "liz": "CC BY 3.0",
+     "a": 1
+    },
+    "p": [
+     [
+      450.1,
+      396.9
+     ],
+     [
+      451.5,
+      395.5
+     ],
+     [
+      452.9,
+      395.5
+     ],
+     [
+      456.4,
+      397.6
+     ]
+    ]
+   },
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/2/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/2/satz"
+    },
+    "q": [
+     "Diario El Mundo"
+    ],
+    "f": {
+     "d": "el-salvador/2/0",
+     "cap": "San Salvador, 27. März 2022: Das Parlament stimmt für den Ausnahmezustand.",
+     "von": "La Prensa Gráfica",
+     "liz": "CC BY 3.0",
+     "a": 0
+    },
+    "p": [
+     [
+      446.6,
+      395.5
+     ],
+     [
+      446.6,
+      396.2
+     ],
+     [
+      447.3,
+      394.1
+     ],
+     [
+      447.3,
+      394.8
+     ],
+     [
+      447.3,
+      396.2
+     ],
+     [
+      448,
+      394.1
+     ],
+     [
+      448,
+      394.8
+     ],
+     [
+      448,
+      395.5
+     ],
+     [
+      448,
+      396.2
+     ],
+     [
+      448,
+      396.9
+     ],
+     [
+      448.7,
+      394.1
+     ],
+     [
+      448.7,
+      395.5
+     ],
+     [
+      449.4,
+      394.1
+     ],
+     [
+      449.4,
+      394.8
+     ],
+     [
+      449.4,
+      396.2
+     ],
+     [
+      449.4,
+      396.9
+     ],
+     [
+      450.1,
+      395.5
+     ],
+     [
+      450.1,
+      396.2
+     ],
+     [
+      450.1,
+      396.9
+     ],
+     [
+      450.1,
+      397.6
+     ],
+     [
+      450.8,
+      393.4
+     ],
+     [
+      450.8,
+      394.8
+     ],
+     [
+      450.8,
+      395.5
+     ],
+     [
+      450.8,
+      396.2
+     ],
+     [
+      450.8,
+      396.9
+     ],
+     [
+      451.5,
+      391.3
+     ],
+     [
+      451.5,
+      392.7
+     ],
+     [
+      451.5,
+      395.5
+     ],
+     [
+      451.5,
+      396.2
+     ],
+     [
+      451.5,
+      397.6
+     ],
+     [
+      452.2,
+      392.7
+     ],
+     [
+      452.2,
+      395.5
+     ],
+     [
+      452.2,
+      396.2
+     ],
+     [
+      452.9,
+      394.1
+     ],
+     [
+      452.9,
+      396.2
+     ],
+     [
+      454.3,
+      396.2
+     ],
+     [
+      455,
+      398.3
+     ],
+     [
+      455,
+      399
+     ],
+     [
+      456.4,
+      395.5
+     ],
+     [
+      456.4,
+      397.6
+     ],
+     [
+      456.4,
+      399.7
+     ],
+     [
+      457.8,
+      396.9
+     ]
+    ]
+   },
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/3/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/3/satz"
+    },
+    "q": [
+     "Diario El Mundo",
+     "EFE / Infobae"
+    ],
+    "f": null,
+    "p": [
+     [
+      446.6,
+      395.5
+     ],
+     [
+      446.6,
+      396.2
+     ],
+     [
+      447.3,
+      394.1
+     ],
+     [
+      447.3,
+      394.8
+     ],
+     [
+      447.3,
+      396.2
+     ],
+     [
+      448,
+      394.1
+     ],
+     [
+      448,
+      394.8
+     ],
+     [
+      448,
+      395.5
+     ],
+     [
+      448,
+      396.2
+     ],
+     [
+      448,
+      396.9
+     ],
+     [
+      448.7,
+      394.1
+     ],
+     [
+      448.7,
+      395.5
+     ],
+     [
+      449.4,
+      394.1
+     ],
+     [
+      449.4,
+      394.8
+     ],
+     [
+      449.4,
+      396.2
+     ],
+     [
+      449.4,
+      396.9
+     ],
+     [
+      450.1,
+      395.5
+     ],
+     [
+      450.1,
+      396.2
+     ],
+     [
+      450.1,
+      396.9
+     ],
+     [
+      450.1,
+      397.6
+     ],
+     [
+      450.8,
+      393.4
+     ],
+     [
+      450.8,
+      394.8
+     ],
+     [
+      450.8,
+      395.5
+     ],
+     [
+      450.8,
+      396.2
+     ],
+     [
+      450.8,
+      396.9
+     ],
+     [
+      451.5,
+      391.3
+     ],
+     [
+      451.5,
+      392.7
+     ],
+     [
+      451.5,
+      395.5
+     ],
+     [
+      451.5,
+      396.2
+     ],
+     [
+      451.5,
+      397.6
+     ],
+     [
+      452.2,
+      392.7
+     ],
+     [
+      452.2,
+      395.5
+     ],
+     [
+      452.2,
+      396.2
+     ],
+     [
+      452.9,
+      394.1
+     ],
+     [
+      452.9,
+      396.2
+     ],
+     [
+      454.3,
+      396.2
+     ],
+     [
+      455,
+      398.3
+     ],
+     [
+      455,
+      399
+     ],
+     [
+      456.4,
+      395.5
+     ],
+     [
+      456.4,
+      397.6
+     ],
+     [
+      456.4,
+      399.7
+     ],
+     [
+      457.8,
+      396.9
+     ]
+    ]
+   },
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/4/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/4/satz"
+    },
+    "q": [
+     "Al Jazeera"
+    ],
+    "f": {
+     "d": "el-salvador/4/0",
+     "cap": "El Salvador, 23. November 2022: Hunderte Soldaten vor einem Einsatz gegen Banden.",
+     "von": "Casa Presidencial , El Salvador",
+     "liz": "gemeinfrei",
+     "a": 0
+    },
+    "p": []
+   },
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/5/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/5/satz"
+    },
+    "q": [
+     "Human Rights Watch"
+    ],
+    "f": {
+     "d": "el-salvador/5/0",
+     "cap": "Ilopango, 20. Juni 2025: Soldaten riegeln ein Gebiet ab.",
+     "von": "PresidenciaSV",
+     "liz": "gemeinfrei",
+     "a": 0
+    },
+    "p": []
+   },
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/6/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/6/satz"
+    },
+    "q": [
+     "CNN en Español / EFE",
+     "The Rio Times",
+     "El Diario de Hoy / AFP",
+     "Amnesty International"
+    ],
+    "f": {
+     "d": "el-salvador/6/0",
+     "cap": "San Marcos, Oktober 2024: Soldaten bei der Abriegelung der Stadt.",
+     "von": "Casa Presidencial El Salvador",
+     "liz": "gemeinfrei",
+     "a": 1
+    },
+    "p": [
+     [
+      452.9,
+      395.5
+     ]
+    ]
+   }
+  ],
+  "tote": [
+   {
+    "k": "Zivilisten",
+    "t": {
+     "$": "/text/eckdaten/zivil/text"
+    },
+    "h": {
+     "$": "/text/eckdaten/zivil/hinweis"
+    }
+   },
+   {
+    "k": "Soldaten und Kämpfer",
+    "t": {
+     "$": "/text/eckdaten/soldaten/text"
+    },
+    "h": {
+     "$": "/text/eckdaten/soldaten/hinweis"
+    }
+   }
+  ],
+  "totq": [
+   "Última Hora mit Zahlen von Socorro Jurídico Humanitario"
+  ],
+  "zeitraum": "",
+  "anm": "",
+  "totst": {
+   "$": "/text/eckdaten/stand"
+  },
+  "narr": [
+   {
+    "n": {
+     "$": "/text/verlauf/gruppen/0/name"
+    },
+    "t": {
+     "$": "/text/narrative/1/konflikt/text"
+    },
+    "q": [
+     "Diario El Mundo"
+    ]
+   }
+  ],
+  "n": [
+   [
+    "San Salvador",
+    451,
+    396.3
+   ]
+  ],
+  "vl": {
+   "$": "/text/vl"
+  }
+ },
+ "suche": {
+  "g": [
+   "Regierung und Parlament",
+   "Banden",
+   "Menschenrechtler"
+  ],
+  "w": "APES Abgabe Abgeschobene Abgeschobenen Abkommens Agenturbericht Amtszeiten Angeklagte Angeklagten Anweisungen Anwälte Anwälten Apps Arbeitsprogramm Ausnahmezustands Bande Barrio Besuche Brüssel Bukele Bukeles Büros CECOT Caleb Campos Cristosal Dank Darunter Doppelte Drogenbanden Drogenschmuggel Einzelverfahren Elías Evangelischen Faro Festgenommene Festgenommenen Ganze Gefangenen Gefängnisse Gefängnissen Gelegenheitshelfer Generalstaatsanwalt Generalstaatsanwaltschaft Gerichte Gerichten Geständnis Grundrechte Guatemala Handelsteil Hintergrund Hochsicherheitsgefängnis Honduras Höchstdauer Ideas Internationaler Jahresbericht Jeder Josefina Journalistenverband Jurídico Koch Kreuzfahrtschiff Kritik Kurs Massenprozess Massenprozesse Massenprozessen Minderjährige Mittelamerika Mittelpunkt Mordrate Movir Mütter Navarro Nayib Nuevas Pakt Polizeihaft Pressedienst Recherchen Rechtsstaat René Salvador Socorro Sonderregeln Staatsanwaltschaft Straftäter Stunden Todesfällen US-Botschaft Umfragen Unrecht Unschuldige Urteile Venezuela Verbindung Verbrechensbekämpfung Verfassungsrichter Verhaftungen Video Wochenende Wohnviertels Währungsfonds Zentralamerika Zusammenschluss"
+ }
+}

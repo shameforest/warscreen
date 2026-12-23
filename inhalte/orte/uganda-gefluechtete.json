@@ -1,0 +1,990 @@
+{
+ "id": "uganda-gefluechtete",
+ "text": {
+  "id": "uganda-gefluechtete",
+  "name": "Uganda, Fluchtsiedlungen im Norden",
+  "land": "Uganda",
+  "region": "Ostafrika und Horn von Afrika",
+  "lat": 3.4,
+  "lon": 31.4,
+  "alltag_land": "Uganda",
+  "art": "zuflucht",
+  "art2": "versorgung",
+  "kurz": "Uganda nimmt mehr Geflüchtete auf als jedes andere Land Afrikas. Nun bricht Geld aus dem Ausland weg: Es fehlen Nahrung, Bargeld und Lehrkräfte.",
+  "beginn_jahr": 2013,
+  "dauer_worte": "Aufnahme seit den 1960er Jahren, starker Anstieg seit 2013, Geldmangel verschärft seit 2025",
+  "reichweite": "land",
+  "verlauf": {
+   "wo": "Land in Ostafrika am Victoriasee, zwischen Kenia und dem Kongo.",
+   "worum": "Uganda nimmt sehr viele Geflüchtete auf, aber das Geld für sie fehlt.",
+   "menschen": "Viele Familien bekommen kein Essen und kein Geld mehr. In den Schulen fehlen Lehrkräfte.",
+   "bleibt": "Aus Nachbarländern kommen weiter Menschen. Andere Länder geben aber viel weniger Geld als früher.",
+   "gruppen": [
+    {
+     "k": "gefl",
+     "typ": "menschen",
+     "name": "Geflüchtete in Uganda",
+     "wer": "Viele kommen aus dem Südsudan, dem Kongo und dem Sudan.",
+     "will": "Eine Frau sagt, ihre Schulden fressen jede Zahlung auf.",
+     "q": [
+      3,
+      4,
+      5
+     ],
+     "helfer": [
+      {
+       "wer": "Uganda",
+       "womit": "Es nimmt seit den sechziger Jahren viele Geflüchtete auf und gilt als großzügig.",
+       "grund": null,
+       "eigen": null,
+       "q": [
+        3
+       ],
+       "kurz": null
+      },
+      {
+       "wer": "Europäische Union",
+       "womit": "Sie bezahlt Geld, das Familien auf das Handy bekommen. Damit kaufen sie Essen.",
+       "grund": "Die EU sagt allgemein: Sie hilft aus Solidarität mit Menschen in Not und stellt sich dabei auf keine Seite.",
+       "eigen": null,
+       "q": [
+        7,
+        14
+       ],
+       "kurz": "Europäische Union",
+       "ab": 2026
+      }
+     ],
+     "anders": null
+    },
+    {
+     "k": "regierung",
+     "typ": "regierung",
+     "name": "Regierung von Uganda",
+     "wer": "Sie entscheidet, wer im Land Schutz bekommt.",
+     "will": "Sie begründet strengere Regeln mit fehlendem Geld.",
+     "q": [
+      8
+     ],
+     "helfer": [
+      {
+       "wer": "Deutschland",
+       "womit": "Es sagte 2026 Geld zu: für Strom, Wasser, Bauern und Gebiete mit Geflüchteten.",
+       "grund": "Deutschland sagt: Es will Uganda helfen, kein ganz armes Land mehr zu sein.",
+       "eigen": null,
+       "q": [
+        11
+       ],
+       "kurz": "Deutschland",
+       "ab": 2026
+      },
+      {
+       "wer": "Vereinigte Staaten (USA)",
+       "womit": "Sie gaben 2026 Geld für die Arbeit der Vereinten Nationen in Uganda.",
+       "grund": "Ein hoher Beamter sagt allgemein: Geld gibt es dort, wo es den Interessen der Vereinigten Staaten dient.",
+       "eigen": null,
+       "q": [
+        12,
+        15
+       ],
+       "kurz": "USA",
+       "ab": 2026
+      }
+     ],
+     "anders": {
+      "text": "Einige Länder Europas prüften Uganda als Ort für Abgeschobene. Ein Helfer dort sagt: Schon jetzt reicht die Versorgung nicht.",
+      "q": [
+       10
+      ]
+     }
+    },
+    {
+     "k": "un",
+     "typ": "helfer",
+     "name": "Vereinte Nationen",
+     "wer": "Ihre Hilfswerke verteilen Essen und Geld.",
+     "will": "Sie suchen dringend neues Geld.",
+     "q": [
+      2,
+      7
+     ],
+     "helfer": [
+      {
+       "wer": "Europäische Union",
+       "womit": "Sie bezahlt einen Teil der Hilfe, die das Welternährungsprogramm verteilt.",
+       "grund": {
+        "$": "/text/verlauf/gruppen/0/helfer/1/grund"
+       },
+       "eigen": null,
+       "q": [
+        7,
+        14
+       ],
+       "kurz": "Europäische Union",
+       "ab": 2026
+      },
+      {
+       "wer": "Vereinigte Staaten (USA)",
+       "womit": "Sie sagten im April 2026 Geld für Uganda zu.",
+       "grund": {
+        "$": "/text/verlauf/gruppen/1/helfer/1/grund"
+       },
+       "eigen": null,
+       "q": [
+        12,
+        15
+       ],
+       "kurz": "USA",
+       "ab": 2026
+      }
+     ],
+     "anders": null
+    },
+    {
+     "k": "geber",
+     "typ": "ausland",
+     "name": "Geldgeber im Ausland",
+     "wer": "Andere Staaten, darunter Deutschland. Sie bezahlen einen Teil der Hilfe.",
+     "will": null,
+     "q": [
+      5,
+      11
+     ],
+     "helfer": [
+      {
+       "wer": "Uganda",
+       "womit": "Es nimmt so viele Geflüchtete auf wie kein anderes Land in Afrika.",
+       "grund": null,
+       "eigen": null,
+       "q": [
+        10
+       ],
+       "kurz": null
+      }
+     ],
+     "anders": {
+      "text": "Die Niederlande schlossen 2025 ein Abkommen über Abschiebungen nach Uganda. Laut einer Hilfsgruppe wird daraus nichts mehr.",
+      "q": [
+       10
+      ]
+     }
+    }
+   ],
+   "stationen": [
+    {
+     "jahr": "2006",
+     "satz": "Ein Gesetz gibt Geflüchteten viele Rechte. Sie dürfen arbeiten und bekommen etwas Land.",
+     "warum": null,
+     "q": [
+      3,
+      4
+     ],
+     "lage": [
+      [
+       "regierung",
+       "hilfe",
+       "gefl"
+      ]
+     ],
+     "nr": "0",
+     "text": "Uganda nimmt seit den 1960er Jahren Menschen aus Nachbarländern auf. Ein Gesetz von 2006 gibt ihnen viele Rechte: Sie dürfen arbeiten, sich frei bewegen und bekommen etwas Land [3][4]."
+    },
+    {
+     "jahr": "2013",
+     "satz": "Viel mehr Menschen suchen nun Schutz in Uganda.",
+     "warum": "Sie fliehen vor allem aus dem Südsudan, später auch aus Kongo und Sudan.",
+     "q": [
+      3,
+      4
+     ],
+     "lage": [
+      [
+       "regierung",
+       "hilfe",
+       "gefl"
+      ],
+      [
+       "geber",
+       "hilfe",
+       "regierung"
+      ]
+     ],
+     "nr": "1",
+     "beginn": {
+      "$": "/text/eckdaten/beginn/hinweis"
+     },
+     "text": "Solange wenige kommen, reicht der Boden. Ab 2013 fliehen aber sehr viele Menschen hierher, vor allem aus dem Südsudan [3]."
+    },
+    {
+     "jahr": "2022",
+     "satz": "Viele Menschen kommen aus dem Kongo und aus dem Sudan dazu.",
+     "warum": null,
+     "q": [
+      4
+     ],
+     "lage": [
+      [
+       "regierung",
+       "hilfe",
+       "gefl"
+      ]
+     ],
+     "nr": "n0",
+     "text": "Ab 2022 kommen viele aus dem Kongo und dem Sudan dazu [4]."
+    },
+    {
+     "jahr": "2025",
+     "satz": "Viele Familien verlieren ihre Nahrungshilfe.",
+     "warum": "Es kommt nicht einmal mehr halb so viel Hilfe wie vorher.",
+     "q": [
+      5
+     ],
+     "lage": [
+      [
+       "un",
+       "hilfe",
+       "gefl"
+      ],
+      [
+       "geber",
+       "hilfe",
+       "un"
+      ]
+     ],
+     "nr": "2",
+     "text": "Das Modell braucht Geld aus dem Ausland. 2025 sinkt die Hilfe um mehr als die Hälfte. Viele Familien verlieren die Nahrungshilfe [5]."
+    },
+    {
+     "jahr": "November 2026",
+     "satz": "Die Regierung weist an, wieder Asylsuchende aus dem Südsudan aufzunehmen.",
+     "warum": null,
+     "q": [
+      2
+     ],
+     "lage": [
+      [
+       "regierung",
+       "hilfe",
+       "gefl"
+      ]
+     ],
+     "nr": "n1",
+     "text": "Trotzdem weist die Regierung im November 2026 an, wieder Asylsuchende aus dem Südsudan aufzunehmen [2]."
+    },
+    {
+     "jahr": "2026",
+     "satz": "Nur etwa jeder Dritte bekommt noch Essen oder Geld. Schulen fehlt Geld für Lehrkräfte.",
+     "warum": "Für 2027 fehlen neue Zusagen aus dem Ausland.",
+     "q": [
+      1,
+      2,
+      7
+     ],
+     "lage": [
+      [
+       "un",
+       "hilfe",
+       "gefl"
+      ],
+      [
+       "regierung",
+       "hilfe",
+       "gefl"
+      ],
+      [
+       "geber",
+       "hilfe",
+       "un"
+      ]
+     ],
+     "nr": "3",
+     "text": "Nur etwa jeder Dritte bekommt noch Essen oder Geld, Schulen fehlt Geld für Lehrkräfte. Für 2027 fehlen neue Zusagen [1][2][7]."
+    },
+    {
+     "jahr": "3. Dezember 2026",
+     "satz": "In der Siedlung Kiryandongo greift eine Gruppe eine Familie aus dem Sudan an.",
+     "warum": null,
+     "q": [
+      6
+     ],
+     "lage": [],
+     "nr": "n2",
+     "text": "Auch die Sicherheit ist ein Thema: In der Siedlung Kiryandongo greift eine Gruppe im Dezember eine Familie aus dem Sudan an [6]."
+    }
+   ]
+  },
+  "entstehung": "Uganda nimmt seit den frühen 1960er Jahren Menschen aus Nachbarländern auf und siedelte sie in dünn bewohnten Gebieten an [3]. Ein Gesetz von 2006 gibt ihnen Rechte, die viele andere Länder verweigern: Sie dürfen arbeiten, sich frei bewegen und bekommen in Siedlungen ein kleines Stück Land [3][4]. Solange wenige kamen, reichte der Boden [3]. Seit 2013 flohen vor allem Menschen aus dem Südsudan hierher, die Zahl der Schutzsuchenden vervielfachte sich [3]. Seit 2022 kamen viele aus dem Kongo und aus dem Sudan dazu [4]. Das Modell lebt auch von Geld aus dem Ausland. 2025 sank die humanitäre Hilfe für Uganda laut Welternährungsprogramm um mehr als die Hälfte, viele Familien verloren die allgemeine Nahrungshilfe ganz [5].",
+  "stand": "Am 3. Dezember 2026 griff eine Gruppe in der Siedlung Kiryandongo eine sudanesische Familie an. Die Polizei nahm nach Angaben der sudanesischen Gemeinschaft Dutzende Menschen fest [6]. Vielerorts fehlt zugleich Geld: Für das kommende Schuljahr sind erst wenige Lehrkräfte bezahlt, 92 Schulen könnten ganz ohne Personal bleiben [2]. Nur gut ein Drittel der Geflüchteten bekommt noch Nahrung oder Bargeld vom Welternährungsprogramm, und auch dafür sucht es dringend neues Geld [1][7]. Mitte November wies die Regierung an, wieder Asylsuchende aus dem Südsudan aufzunehmen. Am Grenzübergang Elegu blieb die Aufnahme zunächst eingeschränkt [2]. Wer neu aus Eritrea, Somalia oder Äthiopien kommt, erhält seit Ende 2025 keinen Schutzstatus mehr [8].",
+  "stand_datum": "2026-12-09",
+  "ausblick": "Ob es 2027 weiter Nahrungshilfe gibt, hängt an neuen Zusagen von Geldgebern [7]. Damit der Unterricht weitergeht, fehlen nach UN-Angaben rund 10,5 Millionen US-Dollar. Die Regierung will dafür Geld der Weltbank umlenken, der Beschluss vom Oktober war Ende November noch nicht umgesetzt [2]. Hält der Trend an, rechnet der gemeinsame Plan von Regierung und UN bis 2030 mit fast einer Million Geflüchteten mehr als Ende 2025 [4]. Ein gutes Zeichen wären feste Gehälter für Lehrkräfte, ein schlechtes weitere Aufnahmestopps und neue Gewalt in den Siedlungen.",
+  "umstritten": "Umstritten ist, wer Schutz verdient. Die Regierung verweist auf fehlenden Krieg am Horn von Afrika. Menschenrechtler halten dagegen, dass auch Zwangsdienst, Verfolgung und politische Unterdrückung Asylgründe sind [8]. Auch über den Hergang des Angriffs in Kiryandongo streiten die Gemeinschaften [6].",
+  "blickwinkel": [
+   {
+    "wer": "Jackline, geflohen aus dem Kongo",
+    "sicht": "Als ihre Ration halbiert wurde, dachte sie daran, trotz der Gefahr in den Kongo zurückzugehen. Sie lebt mit Schulden, die jede Zahlung gleich wieder auffrisst. Die Erhöhung in diesem Jahr habe geholfen, sagt sie.",
+    "q": [
+     5
+    ]
+   },
+   {
+    "wer": "Regierung Ugandas",
+    "sicht": "Sie begründet die engeren Regeln mit fehlendem Geld und damit, dass in Eritrea, Somalia und Äthiopien kein Krieg herrsche. Menschen aus dem Südsudan nimmt sie nach einer Unterbrechung seit November wieder auf.",
+    "q": [
+     8,
+     2
+    ]
+   },
+   {
+    "wer": "Apollo Nangumya, Lutherischer Weltbund in Uganda",
+    "sicht": "Er verstand im Frühjahr nicht, dass Europa Uganda als Ort für Abschiebezentren prüfte. Schon die Versorgung der Menschen aus den Nachbarländern sei schwer, zusätzliche Abgeschobene gefährdeten die Stimmung im Land.",
+    "q": [
+     10
+    ]
+   }
+  ],
+  "groesse": [
+   {
+    "worte": "In Uganda leben mehr Geflüchtete, als Hamburg Einwohner hat.",
+    "beleg": {
+     "zahl": "2.076.494 Menschen",
+     "bezug": "registrierte Geflüchtete und Asylsuchende, verglichen mit rund 1,9 Mio. Einwohnern in Hamburg",
+     "stand": "2026-11-30",
+     "q": [
+      1
+     ]
+    }
+   },
+   {
+    "worte": "Etwa sechs von zehn Geflüchteten bekommen vom Welternährungsprogramm weder Nahrung noch Bargeld.",
+    "beleg": {
+     "zahl": "784.000 von 2.076.494 Menschen erhalten Hilfe",
+     "bezug": "Rechenweg: 784.000 Unterstützte (Bericht vom 2. Oktober) geteilt durch 2.076.494 Registrierte (Ende November) = 38 %, also rund 62 % ohne Hilfe",
+     "stand": "2026-10-02",
+     "q": [
+      7,
+      1
+     ]
+    }
+   },
+   {
+    "worte": "Von den Lehrkräften, die für das nächste Schuljahr nötig sind, ist ungefähr jede zwanzigste bezahlt.",
+    "beleg": {
+     "zahl": "152 von 3.096 Lehrkräften",
+     "bezug": "Schulen in den Aufnahmegebieten, gesicherte Finanzierung für 2027; Rechenweg: 152 geteilt durch 3.096 = 4,9 %",
+     "stand": "2026-11-30",
+     "q": [
+      2
+     ]
+    }
+   }
+  ],
+  "warum": {
+   "text": "Uganda gilt international als Vorbild. Der Forscher Naohiko Omata warnt in einem Beitrag für die Bundeszentrale für politische Bildung, der Ansatz werde im Globalen Norden romantisiert, sodass man die Probleme leicht übersehe [3]. In der deutschen Debatte tauchte Uganda zuletzt eher als möglicher Ort für Abschiebezentren auf [10]. Aktuelle deutschsprachige Berichte über Hunger und leere Schulen in den Siedlungen fanden sich bei der Recherche nicht, wohl aber Texte von bpb und Brot für die Welt.",
+   "gruende": [
+    "benennung",
+    "interesse",
+    "anlass"
+   ],
+   "art": "einschätzung"
+  },
+  "deutschland": {
+   "text": "Deutschland sagte Uganda im November 2026 nach Angaben des dortigen Finanzministeriums 50 Millionen Euro für zwei Jahre zu, vor allem für Wasser und Strom, auch in der Aufnahmeregion West Nile [11]. Zeitweise prüften Deutschland und andere EU-Staaten Uganda als Partner für Abschiebezentren [10], das erste ist nun in Ruanda geplant [9]."
+  },
+  "deutsch_lesen": [
+   {
+    "medium": "Bundeszentrale für politische Bildung",
+    "titel": "Ugandas Flüchtlingspolitik: Aktuelle Entwicklungen und Herausforderungen",
+    "datum": "2020-04-16",
+    "url": "https://www.bpb.de/themen/migration-integration/laenderprofile/ostafrika/304251/ugandas-fluechtlingspolitik-aktuelle-entwicklungen-und-herausforderungen/"
+   },
+   {
+    "medium": "Brot für die Welt",
+    "titel": "Return Hubs: Testlabor des (Un-)Möglichen",
+    "datum": "2026-05-08",
+    "url": "https://www.brot-fuer-die-welt.de/blog/2026-return-hubs-testlabor-des-un-moeglichen/"
+   }
+  ],
+  "echo": {
+   "bundestag": {
+    "n": 8,
+    "titel": "„Uganda“"
+   },
+   "wiki": {
+    "n": 59,
+    "titel": "Flüchtlingssiedlung Bidi Bidi"
+   }
+  },
+  "quellen": [
+   {
+    "n": 1,
+    "titel": "Country – Uganda, Datenportal",
+    "hrsg": "UN-Flüchtlingshilfswerk (UNHCR)",
+    "datum": "2026-11-30",
+    "url": "https://data.unhcr.org/en/country/uga",
+    "typ": "un",
+    "kontext": "Laufend erneuerte Registrierungszahlen von UNHCR und dem Amt des Premierministers"
+   },
+   {
+    "n": 2,
+    "titel": "South Sudan Situation: UNHCR External Update #16 – November 2026",
+    "hrsg": "UN-Flüchtlingshilfswerk (UNHCR)",
+    "datum": "2026-12-15",
+    "url": "https://data.unhcr.org/en/documents/details/125342",
+    "typ": "un",
+    "kontext": "Monatsbericht für Geldgeber und Partner, Abschnitt zu Uganda"
+   },
+   {
+    "n": 3,
+    "titel": "Ugandas Flüchtlingspolitik: Aktuelle Entwicklungen und Herausforderungen (Naohiko Omata)",
+    "hrsg": "Bundeszentrale für politische Bildung",
+    "datum": "2020-04-16",
+    "url": "https://www.bpb.de/themen/migration-integration/laenderprofile/ostafrika/304251/ugandas-fluechtlingspolitik-aktuelle-entwicklungen-und-herausforderungen/",
+    "typ": "forschung",
+    "kontext": "Wissenschaftlicher Überblick, gut für die Geschichte; die Zahlen darin enden 2019"
+   },
+   {
+    "n": 4,
+    "titel": "Uganda Country Refugee Response Plan 2026–2030",
+    "hrsg": "Regierung von Uganda und UNHCR",
+    "datum": "2025-12-31",
+    "url": "https://data.unhcr.org/en/documents/details/123506",
+    "typ": "un",
+    "kontext": "Gemeinsamer Plan von Regierung, UN und Hilfswerken, zugleich Bitte um Geld"
+   },
+   {
+    "n": 5,
+    "titel": "Uganda: How pooled funds helped restore cut food rations",
+    "hrsg": "UN-Nothilfebüro (OCHA) / WFP",
+    "datum": "2026",
+    "url": "https://www.unocha.org/news/uganda-how-pooled-funds-helped-restore-cut-food-rations",
+    "typ": "un",
+    "kontext": "Bericht aus Nakivale mit Stimmen Geflüchteter, wirbt für einen Hilfsfonds der UN"
+   },
+   {
+    "n": 6,
+    "titel": "Sudanese Refugees Demand Protection After Family Attacked in Uganda Camp",
+    "hrsg": "Radio Dabanga",
+    "datum": "2026-12-09",
+    "url": "https://www.dabangasudan.org/en/all-news/article/sudanese-refugees-demand-protection-after-family-attacked-in-uganda-camp",
+    "typ": "betroffene",
+    "kontext": "Sudanesischer Exilsender, gibt vor allem die Sicht der sudanesischen Gemeinschaft wieder"
+   },
+   {
+    "n": 7,
+    "titel": "Choice in difficult times: Cash assistance helps refugee families put food on the table",
+    "hrsg": "UN in Uganda / WFP",
+    "datum": "2026-10-02",
+    "url": "https://uganda.un.org/en/323718-choice-difficult-times-cash-assistance-helps-refugee-families-put-food-table",
+    "typ": "un",
+    "kontext": "Reportage des Welternährungsprogramms aus Bidibidi, wirbt zugleich um neues Geld"
+   },
+   {
+    "n": 8,
+    "titel": "Refugees are being pushed into a legal limbo as international support collapses (Fabian Kagimu)",
+    "hrsg": "CIVICUS Lens",
+    "datum": "2025-12-29",
+    "url": "https://lens.civicus.org/interview/refugees-are-being-pushed-into-a-legal-limbo-as-international-support-collapses/",
+    "typ": "ngo",
+    "kontext": "Interview mit einer ugandischen Hilfsinitiative, kritisch gegenüber der Regierung"
+   },
+   {
+    "n": 9,
+    "titel": "Fragen und Antworten zu den geplanten „Return Hubs“ in Ruanda",
+    "hrsg": "Correctiv",
+    "datum": "2026-11-16",
+    "url": "https://correctiv.org/aktuelles/migrationspolitik/2026/11/16/fragen-und-antworten-zu-den-geplanten-return-hubs-in-ruanda/",
+    "typ": "medien",
+    "kontext": "Gemeinnützige Redaktion, erklärt die Pläne von fünf EU-Staaten und die Kritik daran"
+   },
+   {
+    "n": 10,
+    "titel": "Return Hubs: Testlabor des (Un-)Möglichen",
+    "hrsg": "Brot für die Welt",
+    "datum": "2026-05-08",
+    "url": "https://www.brot-fuer-die-welt.de/blog/2026-return-hubs-testlabor-des-un-moeglichen/",
+    "typ": "ngo",
+    "kontext": "Blog des evangelischen Hilfswerks, lehnt Abschiebezentren in Drittstaaten ab"
+   },
+   {
+    "n": 11,
+    "titel": "Uganda Says Germany Pledged US$56 Million",
+    "hrsg": "The Rio Times",
+    "datum": "2026-11-04",
+    "url": "https://www.riotimesonline.com/germany-uganda-grant-water-power-agribusiness-2026/",
+    "typ": "medien",
+    "kontext": "Gibt Angaben des ugandischen Finanzministeriums wieder, Verträge waren noch offen"
+   },
+   {
+    "n": 12,
+    "titel": "Uganda Food Insecurity: 3.6 Million in Crisis Hunger",
+    "hrsg": "The Rio Times",
+    "datum": "2026-10-27",
+    "url": "https://www.riotimesonline.com/uganda-food-insecurity-ipc-report-2026/",
+    "typ": "medien",
+    "kontext": "Zeitung aus Brasilien, fasst einen Bericht über Hunger in Uganda zusammen und nennt auch Hilfsgelder."
+   },
+   {
+    "n": 13,
+    "titel": "Ethiopia Alerts archive",
+    "hrsg": "ACLED",
+    "datum": "2026-12-20",
+    "url": "https://acleddata.com/ethiopia-alerts-archive",
+    "typ": "forschung",
+    "kontext": "Laufende Sammlung gemeldeter Kämpfe in Äthiopien. Beruht auf Medien und örtlichen Quellen."
+   },
+   {
+    "n": 14,
+    "titel": "About us: European Civil Protection and Humanitarian Aid Operations",
+    "hrsg": "Europäische Kommission",
+    "datum": "2022-02-23",
+    "url": "https://civil-protection-humanitarian-aid.ec.europa.eu/who/about-echo_en",
+    "typ": "staat",
+    "kontext": "Die EU beschreibt ihre eigenen Grundsätze. Es geht um Hilfe allgemein, nicht um diesen Ort."
+   },
+   {
+    "n": 15,
+    "titel": "US pledges new humanitarian aid to UN, says it must align with Trump’s interests",
+    "hrsg": "Reuters, veröffentlicht von Internazionale",
+    "datum": "2026-05-14",
+    "url": "https://www.internazionale.it/ultime-notizie-reuters/2026/05/14/us-pledges-new-humanitarian-aid-to-un-says-it-must-align-with-trump-s-interests",
+    "typ": "medien",
+    "kontext": "Nachrichtenagentur, gibt den zuständigen Beamten im Außenministerium wieder. Es geht um Hilfe allgemein, nicht um diesen Ort."
+   }
+  ],
+  "opfer": null,
+  "narrative": [
+   {
+    "k": "geber",
+    "konflikt": {
+     "text": "Deutschland sagt, sein Geld helfe Uganda auf dem Weg aus der größten Armut.",
+     "q": [
+      10,
+      11
+     ]
+    },
+    "ziele": null,
+    "gegner": null,
+    "unterstuetzer": []
+   },
+   {
+    "k": "regierung",
+    "konflikt": {
+     "text": "Die Regierung sagt, ihr fehle das Geld.",
+     "q": [
+      7,
+      8
+     ]
+    },
+    "ziele": {
+     "text": "Sie sagt, in Eritrea, Somalia und Äthiopien sei kein Krieg, also brauche es dort keinen Schutz.",
+     "q": [
+      7,
+      8
+     ]
+    },
+    "gegner": null,
+    "unterstuetzer": [
+     {
+      "wer": "Deutschland",
+      "konflikt": null,
+      "ziele": {
+       "text": "Deutschland sagt, es wolle Uganda helfen, nicht mehr zu den ärmsten Ländern zu gehören.",
+       "q": [
+        11
+       ]
+      },
+      "gegner": null
+     },
+     {
+      "wer": "Vereinigte Staaten (USA)",
+      "konflikt": null,
+      "ziele": {
+       "text": "Ein hoher Beamter der USA sagt allgemein, Geld gebe es dort, wo es den Interessen der Vereinigten Staaten diene.",
+       "q": [
+        12,
+        15
+       ]
+      },
+      "gegner": null
+     }
+    ]
+   }
+  ],
+  "befunde": [
+   {
+    "zu": "Geflüchtete in Uganda",
+    "text": "Die Vereinten Nationen bestätigen: Weil Geld fehlte, wurde das Essen stark gekürzt. Viele Familien leiden Hunger.",
+    "q": [
+     5,
+     7
+    ]
+   },
+   {
+    "zu": "Regierung von Uganda",
+    "text": "Das Geld ist eingebrochen. In Äthiopien wird gekämpft. Auch Verfolgung und Zwangsdienst können Gründe für Schutz sein.",
+    "q": [
+     8,
+     13
+    ]
+   },
+   {
+    "zu": "Vereinte Nationen",
+    "text": "Auch andere Fachleute beschreiben, dass das Geld eingebrochen ist.",
+    "q": [
+     7,
+     8
+    ]
+   },
+   {
+    "zu": "Geldgeber im Ausland",
+    "text": "Deutschland gab 2026 neues Geld. Insgesamt ist die Hilfe für Geflüchtete stark gesunken.",
+    "q": [
+     8,
+     11
+    ]
+   }
+  ],
+  "stimmen": [
+   {
+    "wer": "Geflüchtete in Uganda",
+    "text": "Eine Frau erzählt: Mein Essen wurde halbiert. Ich musste jeden Tag ums Überleben kämpfen.",
+    "q": [
+     5
+    ]
+   },
+   {
+    "wer": "Geflüchtete in Uganda",
+    "text": "Sie sind vor Krieg und Verfolgung geflohen und brauchen Schutz und Nahrung.",
+    "q": [
+     7,
+     8
+    ]
+   },
+   {
+    "wer": "Vereinte Nationen",
+    "text": "Sie sagen: Wegen fehlendem Geld mussten wir das Essen kürzen. Ein Notfonds half, einiges zurückzuholen.",
+    "q": [
+     5
+    ]
+   },
+   {
+    "wer": "Vereinte Nationen",
+    "text": "Ohne mehr Geld hungern noch mehr Menschen. Es kommen auch weiter Geflüchtete an.",
+    "q": [
+     7
+    ]
+   }
+  ],
+  "eckdaten": {
+   "beginn": {
+    "text": "2013",
+    "hinweis": "Flucht vor dem Krieg im Südsudan",
+    "q": [
+     3,
+     4
+    ]
+   },
+   "rechte": [
+    {
+     "text": "Menschenrechtler sagen: Auch wer vor Verfolgung oder Zwangsdienst flieht, braucht Schutz.",
+     "q": [
+      8
+     ]
+    }
+   ],
+   "kein": {
+    "text": "Hier geht es nicht um einen Krieg vor Ort",
+    "hinweis": "Die Menschen flohen vor Kriegen in Nachbarländern."
+   },
+   "anmerkung": "",
+   "quellen": {},
+   "stand": "2026-12-23"
+  },
+  "zuletzt": [
+   {
+    "d": "2026-12-03",
+    "ort": [
+     "Kiryandongo",
+     1117.5,
+     483.6
+    ],
+    "q": [
+     {
+      "h": "Radio Dabanga",
+      "d": "2026-12-09",
+      "k": "Sudanesischer Exilsender, gibt vor allem die Sicht der sudanesischen Gemeinschaft wieder",
+      "u": "https://www.dabangasudan.org/en/all-news/article/sudanese-refugees-demand-protection-after-family-attacked-in-uganda-camp"
+     }
+    ],
+    "st": 6,
+    "satz": {
+     "$": "/text/verlauf/stationen/6/satz"
+    },
+    "mehr": "Ein Ehepaar wurde schwer verletzt. Die Polizei meldete 50 Festnahmen. Vertreter der Geflüchteten aus dem Sudan verlangen mehr Schutz.",
+    "offen": "Was der Auslöser war. Die Gruppen in der Siedlung stellen das verschieden dar."
+   }
+  ],
+  "alt": "Fluchtsiedlungen im Norden",
+  "vl": "Uganda",
+  "vo": "Fluchtsiedlungen im Norden"
+ },
+ "karte": {
+  "id": "uganda-gefluechtete",
+  "name": {
+   "$": "/text/name"
+  },
+  "land": {
+   "$": "/text/land"
+  },
+  "region": {
+   "$": "/text/region"
+  },
+  "art": {
+   "$": "/text/art"
+  },
+  "art2": {
+   "$": "/text/art2"
+  },
+  "kurz": {
+   "$": "/text/kurz"
+  },
+  "stand_datum": {
+   "$": "/text/stand_datum"
+  },
+  "beginn_jahr": {
+   "$": "/text/beginn_jahr"
+  },
+  "x": 1113.2,
+  "y": 472.8,
+  "bekannt": false,
+  "krise": "folgen",
+  "karte": {
+   "wer": "Südsudans Armee VS Rebellen;;Betroffen: Geflüchtete in Uganda",
+   "seit": {
+    "$": "/text/eckdaten/beginn/text"
+   },
+   "warum": "Seit 2013 fliehen viele vor dem Krieg im Südsudan, später auch aus Kongo und Sudan. Uganda gibt ihnen Land und lässt sie arbeiten. Das hängt an Geld aus dem Ausland, und das wird weniger.",
+   "tote": "Hier wird nicht gekämpft.",
+   "folgen": "Rund 2 Millionen Geflüchtete, sechs von zehn ohne Hilfe des Welternährungsprogramms."
+  },
+  "folgen": [
+   "hunger",
+   "flucht"
+  ],
+  "neu": "2026-12-20",
+  "sb": 64,
+  "nz": {
+   "d": "2026-12-03",
+   "k": "Angriff auf eine Familie",
+   "o": "Uganda, Kiryandongo"
+  },
+  "alt": {
+   "$": "/text/alt"
+  },
+  "vl": {
+   "$": "/text/vl"
+  },
+  "vo": {
+   "$": "/text/vo"
+  }
+ },
+ "teilen": {
+  "id": "uganda-gefluechtete",
+  "name": {
+   "$": "/text/name"
+  },
+  "land": {
+   "$": "/text/land"
+  },
+  "stand": {
+   "$": "/text/stand_datum"
+  },
+  "x": 1113.2,
+  "y": 472.8,
+  "seit": {
+   "$": "/text/eckdaten/beginn/text"
+  },
+  "wer": {
+   "$": "/karte/karte/wer"
+  },
+  "warum": {
+   "$": "/karte/karte/warum"
+  },
+  "worum": {
+   "$": "/text/verlauf/worum"
+  },
+  "q": [
+   "Bundeszentrale für politische Bildung",
+   "Regierung von Uganda und UNHCR",
+   "UN-Nothilfebüro / WFP"
+  ],
+  "st": [
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/0/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/0/satz"
+    },
+    "q": [
+     "Bundeszentrale für politische Bildung",
+     "Regierung von Uganda und UNHCR"
+    ],
+    "f": null,
+    "p": []
+   },
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/1/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/1/satz"
+    },
+    "q": [
+     "Bundeszentrale für politische Bildung",
+     "Regierung von Uganda und UNHCR"
+    ],
+    "f": null,
+    "p": []
+   },
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/2/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/2/satz"
+    },
+    "q": [
+     "Regierung von Uganda und UNHCR"
+    ],
+    "f": null,
+    "p": []
+   },
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/3/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/3/satz"
+    },
+    "q": [
+     "UN-Nothilfebüro / WFP"
+    ],
+    "f": null,
+    "p": []
+   },
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/4/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/4/satz"
+    },
+    "q": [
+     "UN-Flüchtlingshilfswerk"
+    ],
+    "f": null,
+    "p": []
+   },
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/5/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/5/satz"
+    },
+    "q": [
+     "UN-Flüchtlingshilfswerk",
+     "UN in Uganda / WFP"
+    ],
+    "f": null,
+    "p": []
+   },
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/6/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/6/satz"
+    },
+    "q": [
+     "Radio Dabanga"
+    ],
+    "f": null,
+    "p": []
+   }
+  ],
+  "tote": [],
+  "totq": [],
+  "zeitraum": "",
+  "anm": "",
+  "totst": {
+   "$": "/text/eckdaten/stand"
+  },
+  "narr": [
+   {
+    "n": {
+     "$": "/text/verlauf/gruppen/3/name"
+    },
+    "t": {
+     "$": "/text/narrative/0/konflikt/text"
+    },
+    "q": [
+     "Brot für die Welt",
+     "The Rio Times"
+    ]
+   },
+   {
+    "n": {
+     "$": "/text/verlauf/gruppen/1/name"
+    },
+    "t": {
+     "$": "/text/narrative/1/konflikt/text"
+    },
+    "q": [
+     "UN in Uganda / WFP",
+     "CIVICUS Lens"
+    ]
+   }
+  ],
+  "n": [
+   [
+    "Lager Nakivale",
+    1110.8,
+    504.1
+   ],
+   [
+    "Adjumani",
+    1115.4,
+    472.9
+   ],
+   [
+    "Lager Bidibidi",
+    1113,
+    471.8
+   ],
+   [
+    "Lager Rhino Camp",
+    1112.3,
+    475.4
+   ]
+  ],
+  "alt": {
+   "$": "/text/alt"
+  },
+  "vl": {
+   "$": "/text/vl"
+  },
+  "vo": {
+   "$": "/text/vo"
+  }
+ },
+ "suche": {
+  "g": [
+   "Regierung von Uganda",
+   "Vereinte Nationen",
+   "Geldgeber im Ausland"
+  ],
+  "w": "Abgeschobene Abschiebezentren Afrikas Aktuelle Ansatz Anstieg Apollo Asylgründe Asylsuchende Aufnahmegebieten Aufnahmeregion Aufnahmestopps Bargeld Beschluss Brot Bundeszentrale Debatte Dritte EU-Staaten Elegu Erhöhung Eritrea Finanzierung Finanzministeriums Fluchtsiedlungen Gehälter Geldgebern Geldmangel Gemeinschaften Globalen Grenzübergang Handy Hergang Hilfsgruppe Hält Insgesamt Jackline Kiryandongo Lehrkräften Lutherischer Mein Modell Nangumya Naohiko Niederlande Nile Notfonds Omata Personal Probleme Ration Registrierte Schulden Schuljahr Schutzstatus Schutzsuchenden Siedlung Solange Solidarität Stimmung Stück Trend UN-Angaben Ugandas Unterbrechung Unterdrückung Unterstützte Verfolgung Victoriasee Vielerorts Vorbild Weltbank Weltbund West Zahlung Zeitweise Zwangsdienst Überleben"
+ }
+}

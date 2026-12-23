@@ -1,0 +1,1019 @@
+{
+ "id": "togo-savanes",
+ "text": {
+  "id": "togo-savanes",
+  "name": "Togo, Savanes",
+  "land": "Togo",
+  "region": "Westafrika und Sahel",
+  "lat": 10.7,
+  "lon": 0.4,
+  "alltag_land": "Togo",
+  "art": "krieg",
+  "art2": "zuflucht",
+  "kurz": "In Togos Nordregion Savanes greifen islamistische Gruppen an, es gilt Ausnahmezustand. Über die Angriffe dringt nur wenig nach außen.",
+  "beginn_jahr": 2021,
+  "dauer_worte": "Der Ausnahmezustand dauert schon länger als eine ganze Grundschulzeit",
+  "reichweite": "region",
+  "verlauf": {
+   "wo": "Togo ist ein schmales Land in Westafrika. Savanes ist seine nördlichste Region.",
+   "worum": "Islamistische Kämpfer greifen den Norden an, und die Regierung antwortet mit strengen Regeln.",
+   "menschen": "Abends leeren sich die Straßen. Viele kommen schwer zu ihren Feldern und Märkten.",
+   "bleibt": "Die Region ist sehr arm, der Staat dort kaum da. Kämpfer nutzen Streit um Land aus.",
+   "gruppen": [
+    {
+     "k": "familien",
+     "typ": "menschen",
+     "name": "Familien in Savanes",
+     "wer": "Menschen in der ärmsten Region des Landes.",
+     "will": "Manche klagen, dass der Viehmarkt geschlossen ist.",
+     "q": [
+      5,
+      7
+     ],
+     "helfer": [
+      {
+       "wer": "Regierung und Armee",
+       "womit": "Ein Notprogramm mit Saatgut, Essen, Wasser und Ärzten.",
+       "grund": null,
+       "eigen": null,
+       "q": [
+        5
+       ],
+       "kurz": null
+      },
+      {
+       "wer": "Europäische Union",
+       "womit": "Ein Programm gegen Streit um Land. Junge Leute und Frauen sollen leichter Felder bekommen.",
+       "grund": null,
+       "eigen": null,
+       "q": [
+        1
+       ],
+       "kurz": null
+      }
+     ],
+     "anders": null
+    },
+    {
+     "k": "kaempfer",
+     "typ": "bewaffnete",
+     "name": "Islamistische Kämpfer",
+     "wer": "Die wichtigste Gruppe heißt JNIM und ist mit al-Qaida verbunden.",
+     "will": null,
+     "q": [
+      7
+     ],
+     "helfer": [
+      {
+       "wer": "Dieselbe Gruppe in Burkina Faso",
+       "womit": "Sie hat dort eine starke Einheit gleich hinter der Grenze.",
+       "grund": null,
+       "eigen": null,
+       "q": [
+        7
+       ],
+       "kurz": null
+      }
+     ],
+     "anders": null
+    },
+    {
+     "k": "staat",
+     "typ": "regierung",
+     "name": "Regierung und Armee",
+     "wer": "Regierungschef ist Faure Gnassingbé.",
+     "will": "Sie sagt, die strengen Regeln seien weiter nötig.",
+     "q": [
+      6
+     ],
+     "helfer": [
+      {
+       "wer": "Russland",
+       "womit": "Ein Abkommen von 2025 erlaubt Ausbilder, Schiffe und Flugzeuge. Togo sagt: Russische Söldner sind nicht hier.",
+       "grund": null,
+       "eigen": "Laut Medien will Russland Togo als festen Punkt an der Küste.",
+       "q": [
+        12
+       ],
+       "kurz": "Russland",
+       "ab": 2025
+      },
+      {
+       "wer": "Europäische Union",
+       "womit": "Geld für ein Programm gegen Streit um Land.",
+       "grund": "Die EU sagt: Wir wollen Streit früh erkennen und friedlich lösen.",
+       "eigen": null,
+       "q": [
+        1
+       ],
+       "kurz": null
+      }
+     ],
+     "anders": {
+      "text": "Die EU setzt hier auf Gespräche zwischen den Dörfern. Die Opposition sorgt sich, dass fremde Kämpfer die Armee im Norden unterstützen.",
+      "q": [
+       1,
+       12
+      ]
+     }
+    },
+    {
+     "k": "europa",
+     "typ": "ausland",
+     "name": "Europäische Union",
+     "wer": "Deutschland und andere Staaten in Europa. Sie bezahlen ein Hilfsprogramm.",
+     "will": null,
+     "q": [
+      1
+     ],
+     "helfer": [],
+     "anders": null
+    }
+   ],
+   "stationen": [
+    {
+     "jahr": "2021",
+     "satz": "Bewaffnete greifen zum ersten Mal einen Posten in Togo an.",
+     "warum": null,
+     "q": [
+      5,
+      7
+     ],
+     "lage": [
+      [
+       "kaempfer",
+       "kampf",
+       "staat"
+      ]
+     ],
+     "nr": "0",
+     "beginn": "Angriffe von Islamisten",
+     "text": "Im Nachbarland Burkina Faso ist JNIM stark, ein mit Al-Kaida verbundenes Bündnis. Im November 2021 greifen Bewaffnete erstmals einen Posten in Togo an [5][7]."
+    },
+    {
+     "jahr": "Mai 2022",
+     "satz": "Kämpfer töten in Kpinkankandi erstmals Soldaten.",
+     "warum": null,
+     "q": [
+      5
+     ],
+     "lage": [
+      [
+       "kaempfer",
+       "kampf",
+       "staat"
+      ]
+     ],
+     "nr": "n0",
+     "text": "Ein halbes Jahr später töten Kämpfer in Kpinkankandi erstmals Soldaten [5]."
+    },
+    {
+     "jahr": "2022",
+     "satz": "Die Regierung verhängt den Ausnahmezustand. Damit hat die Armee mehr Möglichkeiten.",
+     "warum": "Kurz vorher gab es den ersten tödlichen Angriff auf Soldaten.",
+     "q": [
+      5,
+      6
+     ],
+     "lage": [
+      [
+       "kaempfer",
+       "kampf",
+       "staat"
+      ]
+     ],
+     "nr": "1",
+     "text": "Die Regierung verhängt daraufhin den Ausnahmezustand über die ganze Region. Die Armee bekommt damit mehr Möglichkeiten [5][6]."
+    },
+    {
+     "jahr": "2022",
+     "satz": "Die Armee tötet bei einem Luftangriff Unbeteiligte.",
+     "warum": "Sie sagt, sie habe die Menschen mit Kämpfern verwechselt.",
+     "q": [
+      4
+     ],
+     "lage": [
+      [
+       "kaempfer",
+       "kampf",
+       "staat"
+      ],
+      [
+       "staat",
+       "gewalt",
+       "familien"
+      ]
+     ],
+     "nr": "2",
+     "text": "Im Juli 2022 tötet die Armee bei einem Luftangriff Zivilisten. Sie sagt, sie habe sie mit Kämpfern verwechselt [4]. Wenige Tage später töten Angreifer Bewohner mehrerer Dörfer [5]."
+    },
+    {
+     "jahr": "2024",
+     "satz": "Die Gewalt reicht jetzt weiter nach Süden.",
+     "warum": null,
+     "q": [
+      7
+     ],
+     "lage": [
+      [
+       "kaempfer",
+       "kampf",
+       "staat"
+      ],
+      [
+       "kaempfer",
+       "gewalt",
+       "familien"
+      ]
+     ],
+     "nr": "3",
+     "text": "Trotz des Einsatzes breitet sich die Gewalt aus. Seit Mai 2024 reicht sie weiter nach Süden [7]."
+    },
+    {
+     "jahr": "März 2026",
+     "satz": "Die Regierung beschließt, den Ausnahmezustand zu verlängern.",
+     "warum": null,
+     "q": [
+      11
+     ],
+     "lage": [
+      [
+       "staat",
+       "kampf",
+       "kaempfer"
+      ]
+     ],
+     "nr": "n1",
+     "text": "Im März 2026 beschließt die Regierung deshalb, den Ausnahmezustand zu verlängern [11]."
+    },
+    {
+     "jahr": "2026",
+     "satz": "Der Ausnahmezustand gilt weiter. Ein neues Programm soll Streit um Land schlichten.",
+     "warum": "Bewaffnete Gruppen nutzen solchen Streit aus.",
+     "q": [
+      1,
+      11
+     ],
+     "lage": [
+      [
+       "kaempfer",
+       "kampf",
+       "staat"
+      ],
+      [
+       "europa",
+       "hilfe",
+       "familien"
+      ]
+     ],
+     "nr": "4",
+     "text": "Savanes ist die ärmste Region des Landes [7]. Ein neues Programm soll nun Streit um Land schlichten, weil bewaffnete Gruppen solchen Streit ausnutzen [1][11]."
+    }
+   ]
+  },
+  "entstehung": "In der Nacht zum 10. November 2021 griffen Bewaffnete im Grenzdorf Sanloaga erstmals einen Posten in Togo an [5]. Im Mai 2022 folgte in Kpinkankandi der erste tödliche Angriff auf Soldaten. Im Juni 2022 verhängte die Regierung den Ausnahmezustand über die ganze Region [5]. Im Juli tötete die Armee bei einem Luftangriff Zivilisten. Sie räumte ein, sie mit Kämpfern verwechselt zu haben [4]. Wenige Tage später töteten Angreifer Bewohner mehrerer Dörfer [5]. Hinter den Angriffen steht vor allem JNIM, ein mit Al-Kaida verbundenes Bündnis, das im Osten von Burkina Faso stark ist [7]. Seit Mai 2024 reicht die Gewalt weiter nach Süden [7]. Savanes ist die ärmste Region des Landes, und der Staat ist in den betroffenen Bezirken seit Langem kaum präsent [7]. Zugleich fliehen Menschen aus Burkina Faso hierher, zu Familien, die selbst wenig haben [2][3].",
+  "stand": "Am 1. Dezember 2026 startete in der Regionalhauptstadt Dapaong ein von der EU bezahltes Programm. Es soll Streit um Land schlichten und jungen Menschen und Frauen Zugang zu Feldern verschaffen, weil bewaffnete Gruppen solche Konflikte ausnutzen [1]. Der Ausnahmezustand gilt weiter. Ende Februar 2026 stimmten die Abgeordneten in erster Lesung für weitere zwölf Monate [6]. Im März beschloss die Regierung die Verlängerung [11]. Aus ihrem Umfeld hieß es, die Zahl der Angriffe sei gesunken, die Bedrohung aber nicht vorbei [6]. Auch die Analysestelle ACAPS sieht eine etwas ruhigere Lage und gute Ernten. Ausgangssperren und Kontrollposten hindern viele aber daran, ihre Felder und Märkte zu erreichen [2]. Berichte über einzelne Angriffe von Oktober bis Dezember 2026 haben wir nicht gefunden.",
+  "stand_datum": "2026-12-01",
+  "ausblick": "Mitte März 2027 läuft die jetzige Verlängerung aus [11]. Dann muss neu entschieden werden, ob der Ausnahmezustand bleibt. Von März bis Mai 2027 werden nach Prognosen landesweit Hunderttausende Menschen Nahrungshilfe brauchen, die meisten davon in Savanes [2]. Besserung hieße, dass Ausgangssperren fallen, Märkte öffnen und die Regierung offen über Angriffe berichtet. Schlechter würde es, wenn Kämpfer weiter nach Süden vordringen und mehr Dörfer in den Bezirken Oti und Oti-Sud treffen [7].",
+  "umstritten": "Wie viele Angriffe und Tote es 2026 gab, ist unbekannt. Regierungschef Faure Gnassingbé ehrte gefallene Soldaten, ohne ihre Zahl zu nennen [6]. Regierung und ACAPS sehen eine ruhigere Lage [2][6]. Vor Ort prüfen lässt sich das kaum, weil Berichte aus der Region behindert werden [7][8].",
+  "blickwinkel": [
+   {
+    "wer": "Ein Bewohner von Koundjoaré, der anonym bleiben will",
+    "sicht": "Er sagte 2025, seit Beginn des Ausnahmezustands sei die Nacht für ihn zum Feind geworden. Sobald es dunkel wird, leeren sich die Straßen. Andere im Ort klagen, dass der Viehmarkt geschlossen ist und kaum noch jemand ihre Ernte kauft.",
+    "q": [
+     5
+    ]
+   },
+   {
+    "wer": "Regierung und Regierungsmehrheit",
+    "sicht": "Sie halten den Ausnahmezustand für nötig. Er gebe der Armee mehr Möglichkeiten, und auch Schulen würden besser geschützt. Die Angriffe seien weniger geworden, die Bedrohung bestehe aber fort.",
+    "q": [
+     6
+    ]
+   },
+   {
+    "wer": "Brigitte Adjamagbo-Johnson, Abgeordnete der Opposition",
+    "sicht": "Sie stimmte gegen die Verlängerung. Die Regierung müsse erklären, was der Ausnahmezustand bewirkt und was er für Rechte und Alltag der Menschen bedeutet. Das Parlament solle sich vor Ort selbst ein Bild machen.",
+    "q": [
+     6
+    ]
+   }
+  ],
+  "groesse": [
+   {
+    "worte": "Neun von zehn Menschen, die in Togo Schutz vor Gewalt in anderen Ländern suchen, leben in Savanes, der ärmsten Region des Landes.",
+    "beleg": {
+     "zahl": "61.484 von 67.448 Geflüchteten in Togo",
+     "bezug": "61.484 / 67.448 = 91 Prozent, noch nicht Registrierte mitgezählt; dazu kommen landesweit 13.409 Menschen, die im eigenen Land vertrieben wurden",
+     "stand": "2026-10-31",
+     "q": [
+      3,
+      7
+     ]
+    }
+   },
+   {
+    "worte": "Mehr als die Hälfte der registrierten Geflüchteten in Togo sind Kinder.",
+    "beleg": {
+     "zahl": "55 Prozent unter 18 Jahren",
+     "bezug": "Anteil an 64.961 registrierten Flüchtlingen und Asylsuchenden, die meisten davon in Savanes",
+     "stand": "2026-10-31",
+     "q": [
+      3
+     ]
+    }
+   }
+  ],
+  "warum": {
+   "text": "Aus der Region dringt wenig nach außen. Laut dem Politikwissenschaftler Madi Djabakate verbot die Medienaufsicht Journalisten, Angriffe und Verluste zu erwähnen, damit die Truppe nicht den Mut verliert [7]. Im Juli 2026 nahmen Behörden zwei Filmemacher und ihren togoischen Begleiter fest, die in der Nachbarregion Kara drehten. Reporter ohne Grenzen zufolge hatten sie eine Drehgenehmigung. Erst nach über einem Monat kamen sie vorläufig frei [8]. Auf Deutsch fanden wir Berichte vor allem aus dem Sommer 2022, danach wenig. Die großen Kriege in Mali und Burkina Faso stehen davor. Mehrere große deutsche Medien konnten wir nicht durchsuchen.",
+   "gruende": [
+    "zugang",
+    "ueberlagerung",
+    "zahlen"
+   ],
+   "art": "belegt"
+  },
+  "deutschland": {
+   "text": "Togo war von 1884 bis 1914 deutsche Kolonie [10]. Seit 2023 bezahlte das Auswärtige Amt zusammen mit den USA ein Programm, das Gewalt im Norden von Togo, Benin und Ghana vorbeugen soll. Geplant war es bis April 2026 [9]. Was danach kommt, konnten wir nicht klären. Die EU bezahlt das neue Programm in Dapaong [1]."
+  },
+  "deutsch_lesen": [
+   {
+    "medium": "Konrad-Adenauer-Stiftung",
+    "titel": "Eine Frontlinie im Sand: Wie sich der Dschihadismus nach Nordbenin und Nordtogo ausbreitet",
+    "datum": "2025-03-19",
+    "url": "https://www.kas.de/de/web/sipodi-west/publikationen/einzeltitel/-/content/eine-frontlinie-im-sand-wie-sich-der-dschihadismus-nach-nordbenin-und-nordtogo-ausbreitet"
+   },
+   {
+    "medium": "SRF",
+    "titel": "Militär in Togo tötet versehentlich zivile Personen",
+    "datum": "2022-07-15",
+    "url": "https://www.srf.ch/news/international/luftschlag-in-westafrika-militaer-in-togo-toetet-versehentlich-zivile-personen"
+   }
+  ],
+  "echo": {
+   "bundestag": {
+    "n": 0,
+    "titel": "„Togo“"
+   },
+   "wiki": {
+    "n": null,
+    "text": "Einen eigenen Artikel zu diesem Konflikt haben wir in der deutschen Wikipedia nicht gefunden."
+   }
+  },
+  "quellen": [
+   {
+    "n": 1,
+    "titel": "Un programme européen pour apaiser les tensions",
+    "hrsg": "République Togolaise (republicoftogo.com)",
+    "datum": "2026-12-02",
+    "url": "https://www.republicoftogo.com/toutes-les-rubriques/societe/un-programme-europeen-pour-apaiser-les-tensions",
+    "typ": "medien",
+    "kontext": "Regierungsnahes togoisches Portal; meldet den Start, nicht die Wirkung des Programms"
+   },
+   {
+    "n": 2,
+    "titel": "Togo: country overview",
+    "hrsg": "ACAPS",
+    "datum": "2026-11-25",
+    "url": "https://www.acaps.org/en/countries/togo",
+    "typ": "forschung",
+    "kontext": "Unabhängige Analysestelle für Hilfsorganisationen; wertet fremde Daten aus"
+   },
+   {
+    "n": 3,
+    "titel": "Togo: statistiques mensuelles au 31 octobre 2026",
+    "hrsg": "UNHCR",
+    "datum": "2026-11-10",
+    "url": "https://www.ecoi.net/en/file/local/2147853/FR-Monthly%20Statistics%20Dashboard%20TOGO_October%202026.pdf",
+    "typ": "un",
+    "kontext": "Registrierungsdaten von UN und Behörden; das UNHCR wirbt damit auch um Spenden"
+   },
+   {
+    "n": 4,
+    "titel": "Militär in Togo tötet versehentlich zivile Personen",
+    "hrsg": "SRF",
+    "datum": "2022-07-15",
+    "url": "https://www.srf.ch/news/international/luftschlag-in-westafrika-militaer-in-togo-toetet-versehentlich-zivile-personen",
+    "typ": "medien",
+    "kontext": "Schweizer Rundfunk; gibt die Erklärung der togoischen Armee zu ihrem eigenen Angriff wieder"
+   },
+   {
+    "n": 5,
+    "titel": "No Peace, No Bread: Northern Togo in the Grip of a Three-year State of Emergency",
+    "hrsg": "Afrique XXI",
+    "datum": "2025-07-31",
+    "url": "https://www.afriquexxi.info/No-Peace-No-Bread-Northern-Togo-in-the-Grip-of-a-Three-year-State-of-Emergency",
+    "typ": "betroffene",
+    "kontext": "Reportage vor Ort in einem unabhängigen Magazin; viele Befragte bleiben anonym"
+   },
+   {
+    "n": 6,
+    "titel": "Togo: des opposants demandent des précisions après l'adoption en première lecture d'un projet prorogeant l'Etat d'urgence dans les Savanes",
+    "hrsg": "Benin Web TV",
+    "datum": "2026-03-03",
+    "url": "https://beninwebtv.bj/togo-des-opposants-demandent-des-precisions-apres-ladoption-en-premiere-lecture-dun-projet-prorogeant-letat-durgence-dans-les-savanes/",
+    "typ": "medien",
+    "kontext": "Onlinemedium aus dem Nachbarland Benin; stellt Opposition und Regierung nebeneinander"
+   },
+   {
+    "n": 7,
+    "titel": "Dans le nord du Togo, une discrète poussée jihadiste depuis le Burkina",
+    "hrsg": "AFP bei Le360 Afrique",
+    "datum": "2025-08-19",
+    "url": "https://afrique.le360.ma/societe/dans-le-nord-du-togo-une-discrete-poussee-jihadiste-depuis-le-burkina_ERY2SLIAFBCSHB5WBPEZKIFPFM/",
+    "typ": "medien",
+    "kontext": "Agenturbericht mit Forschern und Ministern; nutzt auch eine Studie der Adenauer-Stiftung"
+   },
+   {
+    "n": 8,
+    "titel": "Togo: RSF soulagée de la liberté provisoire de Gaël Mocaër, Sebastian Perez Pezzani et Fred Vedomey",
+    "hrsg": "Reporter ohne Grenzen",
+    "datum": "2026-09-03",
+    "url": "https://rsf.org/fr/togo-rsf-soulag%C3%A9e-de-la-libert%C3%A9-provisoire-de-ga%C3%ABl-moca%C3%ABr-sebastian-perez-pezzani-et-fred-vedomey",
+    "typ": "ngo",
+    "kontext": "Organisation für Pressefreiheit; setzte sich für die Freilassung der drei ein"
+   },
+   {
+    "n": 9,
+    "titel": "United States, Germany Launch $40 million Joint Initiative to Prevent Conflict in Northern Ghana",
+    "hrsg": "Ghana News Agency",
+    "datum": "2024-10-12",
+    "url": "https://gna.org.gh/2024/10/united-states-germany-launch-40-million-joint-initiative-to-prevent-conflict-in-northern-ghana/",
+    "typ": "medien",
+    "kontext": "Staatliche Nachrichtenagentur Ghanas; gibt die Angaben der Geldgeber wieder"
+   },
+   {
+    "n": 10,
+    "titel": "Bilaterale Beziehungen zwischen Deutschland und Ghana: Sicherheit und Verteidigung",
+    "hrsg": "Deutscher Bundestag, Fachbereich Europa",
+    "datum": "2026-08-10",
+    "url": "https://www.bundestag.de/resource/blob/1210042/EU-6-0007-0006_bilaterale-beziehungen.pdf",
+    "typ": "staat",
+    "kontext": "Ausarbeitung für einen Abgeordneten; erwähnt die Kolonie Togo als Vorgeschichte"
+   },
+   {
+    "n": 11,
+    "titel": "Togo: sécurité et EDS au menu du dernier du Conseil des ministres",
+    "hrsg": "APA",
+    "datum": "2026-03-12",
+    "url": "https://fr.apanews.net/?p=287557",
+    "typ": "medien",
+    "kontext": "Afrikanische Nachrichtenagentur; fasst die Beschlüsse der togoischen Regierung zusammen"
+   },
+   {
+    "n": 12,
+    "titel": "A Lomé, le Togo et la Russie décident d’élargir leur partenariat",
+    "hrsg": "La DH mit Agentur Belga",
+    "datum": "2026-10-02",
+    "url": "https://www.dhnet.be/dernieres-depeches/2026/10/02/a-lome-le-togo-et-la-russie-decident-delargir-leur-partenariat-EEDXZYWMWZBP5NG4K7L2FGV3A4/",
+    "typ": "medien",
+    "kontext": "Meldung einer belgischen Zeitung auf Grundlage von Agenturtexten."
+   }
+  ],
+  "opfer": null,
+  "narrative": [
+   {
+    "k": "europa",
+    "konflikt": {
+     "text": "Das EU-Programm geht davon aus, dass Streit um Land und fehlende Arbeit den Kämpfern helfen.",
+     "q": [
+      1
+     ]
+    },
+    "ziele": {
+     "text": "Die EU will deshalb Gespräche, Felder und Mitsprache für junge Menschen und Frauen fördern.",
+     "q": [
+      1
+     ]
+    },
+    "gegner": null,
+    "unterstuetzer": []
+   },
+   {
+    "k": "kaempfer",
+    "konflikt": null,
+    "ziele": null,
+    "gegner": null,
+    "unterstuetzer": []
+   },
+   {
+    "k": "staat",
+    "konflikt": {
+     "text": "Die Regierungsseite sagt, es gebe weniger Angriffe, die Gefahr sei aber nicht vorbei.",
+     "q": [
+      6
+     ]
+    },
+    "ziele": {
+     "text": "Sie sagt, der Ausnahmezustand stärke die Armee und schütze Schulen.",
+     "q": [
+      6
+     ]
+    },
+    "gegner": null,
+    "unterstuetzer": [
+     {
+      "wer": "Europäische Union",
+      "konflikt": null,
+      "ziele": {
+       "text": "Die EU sagt, sie wolle Streit früh erkennen und friedlich lösen.",
+       "q": [
+        1
+       ]
+      },
+      "gegner": null
+     }
+    ]
+   }
+  ],
+  "befunde": [
+   {
+    "zu": "Familien in Savanes",
+    "text": "Auch Beobachter sagen: Sperren und Angst erschweren den Weg zu Feldern und Märkten.",
+    "q": [
+     2,
+     5
+    ]
+   },
+   {
+    "zu": "Regierung und Armee",
+    "text": "Auch Beobachter sehen etwas mehr Ruhe. Prüfen lässt es sich schwer, weil Reporter behindert werden. 2022 tötete die Armee versehentlich Zivilisten.",
+    "q": [
+     2,
+     4,
+     8
+    ]
+   },
+   {
+    "zu": "Europäische Union",
+    "text": "Dass Kämpfer Streit um Land ausnutzen, sagt auch Togos Regierung. Ob das Programm hilft, weiß noch niemand. Es begann erst Ende 2026.",
+    "q": [
+     1
+    ]
+   }
+  ],
+  "stimmen": [
+   {
+    "wer": "Familien in Savanes",
+    "text": "Ein Bewohner von Koundjoaré sagt: Die Nacht ist unser Feind geworden. Kaum jemand kauft noch unsere Ernte.",
+    "q": [
+     5
+    ]
+   }
+  ],
+  "eckdaten": {
+   "beginn": {
+    "text": "2021",
+    "hinweis": "Angriffe von Islamisten",
+    "q": [
+     5,
+     7
+    ]
+   },
+   "rechte": [
+    {
+     "text": "Die Medienaufsicht soll Journalisten verboten haben, über Angriffe und Verluste zu berichten.",
+     "q": [
+      7
+     ]
+    }
+   ],
+   "zivil": {
+    "text": "rund 180",
+    "von": 178,
+    "bis": null,
+    "hinweis": "",
+    "q": [
+     "U"
+    ]
+   },
+   "soldaten": {
+    "text": "95",
+    "von": 95,
+    "bis": null,
+    "hinweis": "",
+    "q": [
+     "U"
+    ]
+   },
+   "gezaehlt": {
+    "ab": "Januar 2021",
+    "bis": "November 2026",
+    "gebiet": "ganzes Land",
+    "gesamt": [
+     209,
+     326
+    ]
+   },
+   "anmerkung": "",
+   "quellen": {
+    "U": {
+     "hrsg": "UCDP, Universität Uppsala",
+     "titel": "Georeferenced Event Dataset 26.1 und Monatsdaten bis November 2026 (CC BY 4.0), eigene Auswertung",
+     "datum": "2026-11",
+     "url": "https://ucdp.uu.se/downloads/",
+     "kontext": "Forschungsprogramm in Schweden, das seit Jahrzehnten Kriegstote zählt."
+    }
+   },
+   "stand": "2026-12-23"
+  },
+  "zuletzt": [
+   {
+    "d": "2026-03-12",
+    "kein": 1,
+    "ort": [
+     "Savanes",
+     941,
+     417.3
+    ],
+    "satz": "In den letzten 90 Tagen haben wir keine größere Meldung gefunden.",
+    "mehr": "Letzte größere Meldung: Im März 2026 verlängerte die Regierung den Ausnahmezustand um zwölf Monate. Kleinere Meldungen gab es zu einem Programm der EU gegen Streit um Land.",
+    "offen": "Ob es seitdem Angriffe gab. Berichte aus der Region sind selten.",
+    "q": [
+     {
+      "h": "APA",
+      "d": "2026-03-12",
+      "k": "Afrikanische Nachrichtenagentur; fasst die Beschlüsse der togoischen Regierung zusammen",
+      "u": "https://fr.apanews.net/?p=287557"
+     },
+     {
+      "h": "République Togolaise (republicoftogo.com)",
+      "d": "2026-12-02",
+      "k": "Regierungsnahes togoisches Portal; meldet den Start, nicht die Wirkung des Programms",
+      "u": "https://www.republicoftogo.com/toutes-les-rubriques/societe/un-programme-europeen-pour-apaiser-les-tensions"
+     }
+    ]
+   }
+  ],
+  "alt": "Savanes",
+  "vl": "Togo",
+  "vo": "Savanes"
+ },
+ "karte": {
+  "id": "togo-savanes",
+  "name": {
+   "$": "/text/name"
+  },
+  "land": {
+   "$": "/text/land"
+  },
+  "region": {
+   "$": "/text/region"
+  },
+  "art": {
+   "$": "/text/art"
+  },
+  "art2": {
+   "$": "/text/art2"
+  },
+  "kurz": {
+   "$": "/text/kurz"
+  },
+  "stand_datum": {
+   "$": "/text/stand_datum"
+  },
+  "beginn_jahr": {
+   "$": "/text/beginn_jahr"
+  },
+  "x": 941.6,
+  "y": 418.4,
+  "bekannt": false,
+  "krise": "krieg",
+  "karte": {
+   "wer": "Togos Armee VS Islamisten (JNIM)",
+   "seit": {
+    "$": "/text/eckdaten/beginn/text"
+   },
+   "warum": "Die JNIM ist im benachbarten Burkina Faso stark und dringt seit 2021 über die Grenze vor. Die Regierung verhängte 2022 den Ausnahmezustand. Bewohner leiden unter Angriffen und strengen Regeln.",
+   "tote": "Belegt: rund 180 Zivilisten, 95 Kämpfer.",
+   "folgen": "Rund 61.500 Geflüchtete leben in der Region."
+  },
+  "folgen": [],
+  "neu": "2026-12-02",
+  "alt": {
+   "$": "/text/alt"
+  },
+  "vl": {
+   "$": "/text/vl"
+  },
+  "vo": {
+   "$": "/text/vo"
+  }
+ },
+ "teilen": {
+  "id": "togo-savanes",
+  "name": {
+   "$": "/text/name"
+  },
+  "land": {
+   "$": "/text/land"
+  },
+  "stand": {
+   "$": "/text/stand_datum"
+  },
+  "x": 941.6,
+  "y": 418.4,
+  "seit": {
+   "$": "/text/eckdaten/beginn/text"
+  },
+  "wer": {
+   "$": "/karte/karte/wer"
+  },
+  "warum": {
+   "$": "/karte/karte/warum"
+  },
+  "worum": {
+   "$": "/text/verlauf/worum"
+  },
+  "q": [
+   "Afrique XXI",
+   "SRF",
+   "AFP bei Le360 Afrique",
+   "ACAPS",
+   "UNHCR"
+  ],
+  "st": [
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/0/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/0/satz"
+    },
+    "q": [
+     "Afrique XXI",
+     "AFP bei Le360 Afrique"
+    ],
+    "f": null,
+    "p": []
+   },
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/1/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/1/satz"
+    },
+    "q": [
+     "Afrique XXI"
+    ],
+    "f": null,
+    "p": [
+     [
+      941.5,
+      416.5
+     ],
+     [
+      942.9,
+      416.5
+     ],
+     [
+      942.9,
+      417.2
+     ],
+     [
+      944.3,
+      416.5
+     ]
+    ]
+   },
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/2/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/2/satz"
+    },
+    "q": [
+     "Afrique XXI",
+     "Benin Web TV"
+    ],
+    "f": null,
+    "p": [
+     [
+      941.5,
+      416.5
+     ],
+     [
+      942.9,
+      416.5
+     ],
+     [
+      942.9,
+      417.2
+     ],
+     [
+      944.3,
+      416.5
+     ]
+    ]
+   },
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/3/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/3/satz"
+    },
+    "q": [
+     "SRF"
+    ],
+    "f": null,
+    "p": [
+     [
+      941.5,
+      416.5
+     ],
+     [
+      942.9,
+      416.5
+     ],
+     [
+      942.9,
+      417.2
+     ],
+     [
+      944.3,
+      416.5
+     ]
+    ]
+   },
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/4/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/4/satz"
+    },
+    "q": [
+     "AFP bei Le360 Afrique"
+    ],
+    "f": null,
+    "p": [
+     [
+      940.8,
+      417.2
+     ],
+     [
+      940.8,
+      420.7
+     ],
+     [
+      941.5,
+      415.8
+     ],
+     [
+      941.5,
+      416.5
+     ],
+     [
+      942.2,
+      415.8
+     ],
+     [
+      942.2,
+      416.5
+     ],
+     [
+      942.2,
+      417.9
+     ],
+     [
+      942.2,
+      419.3
+     ],
+     [
+      942.2,
+      420.7
+     ],
+     [
+      942.2,
+      423.5
+     ],
+     [
+      942.9,
+      416.5
+     ],
+     [
+      943.6,
+      416.5
+     ]
+    ]
+   },
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/5/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/5/satz"
+    },
+    "q": [
+     "APA"
+    ],
+    "f": null,
+    "p": []
+   },
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/6/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/6/satz"
+    },
+    "q": [
+     "République Togolaise",
+     "APA"
+    ],
+    "f": null,
+    "p": []
+   }
+  ],
+  "tote": [
+   {
+    "k": "Zivilisten",
+    "t": {
+     "$": "/text/eckdaten/zivil/text"
+    },
+    "h": ""
+   },
+   {
+    "k": "Soldaten und Kämpfer",
+    "t": {
+     "$": "/text/eckdaten/soldaten/text"
+    },
+    "h": ""
+   }
+  ],
+  "totq": [
+   "UCDP"
+  ],
+  "zeitraum": "Januar 2021 bis November 2026, ganzes Land",
+  "anm": "",
+  "totst": {
+   "$": "/text/eckdaten/stand"
+  },
+  "narr": [
+   {
+    "n": {
+     "$": "/text/verlauf/gruppen/0/helfer/1/wer"
+    },
+    "t": {
+     "$": "/text/narrative/0/konflikt/text"
+    },
+    "q": [
+     "République Togolaise"
+    ]
+   },
+   {
+    "n": {
+     "$": "/text/verlauf/gruppen/0/helfer/0/wer"
+    },
+    "t": {
+     "$": "/text/narrative/2/konflikt/text"
+    },
+    "q": [
+     "Benin Web TV"
+    ]
+   }
+  ],
+  "n": [
+   [
+    "Mandouri",
+    944,
+    417.3
+   ],
+   [
+    "Dapaong",
+    940.6,
+    417.2
+   ],
+   [
+    "Tône",
+    940,
+    416.3
+   ],
+   [
+    "Sansanné-Mango",
+    942,
+    420.9
+   ]
+  ],
+  "alt": {
+   "$": "/text/alt"
+  },
+  "vl": {
+   "$": "/text/vl"
+  },
+  "vo": {
+   "$": "/text/vo"
+  }
+ },
+ "suche": {
+  "g": [
+   "Islamistische Kämpfer",
+   "Regierung und Armee",
+   "Europäische Union"
+  ],
+  "w": "ACAPS Abends Abgeordneten Adjamagbo-Johnson Al-Kaida Analysestelle Asylsuchenden Ausbilder Ausgangssperren Ausnahmezustands Begleiter Benin Bezirken Brigitte Dapaong Djabakate Drehgenehmigung EU-Programm Faure Feind Filmemacher Flüchtlingen Geplant Ghana Gnassingbé Grenzdorf Grundschulzeit Hilfsprogramm Hinter Junge Kara Kaum Kontrollposten Koundjoaré Kpinkankandi Lesung Madi Medienaufsicht Mitsprache Märkte Märkten Möglichkeiten Neun Nordregion Notprogramm Oti-Sud Politikwissenschaftler Prognosen Prüfen Punkt Qaida Regierungsmehrheit Regionalhauptstadt Registrierte Saatgut Sanloaga Savanes Sobald Söldner Togo Togos Umfeld Viehmarkt Wenige Ärzten"
+ }
+}

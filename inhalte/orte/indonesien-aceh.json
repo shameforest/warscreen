@@ -1,0 +1,498 @@
+{
+ "id": "indonesien-aceh",
+ "text": {
+  "id": "indonesien-aceh",
+  "name": "Indonesien, Aceh nach den Fluten",
+  "land": "Indonesien",
+  "region": "Südostasien und Pazifik",
+  "lat": 4.9,
+  "lon": 96.8,
+  "alltag_land": "Indonesien",
+  "art": "natur",
+  "art2": "zuflucht",
+  "kurz": "Ein Jahr nach schweren Fluten sind in Aceh im Westen Indonesiens nur wenige neue Häuser fertig. Viele Familien leben in Hütten, und die Regenzeit beginnt wieder.",
+  "beginn_jahr": 2025,
+  "dauer_worte": "Seit gut einem Jahr",
+  "reichweite": "region",
+  "eckdaten": {
+   "beginn": {
+    "text": "2025",
+    "hinweis": "Der Zyklon Senyar bringt Fluten",
+    "q": [
+     1
+    ]
+   },
+   "zivil": {
+    "text": "1.204 in Aceh, Nord- und Westsumatra",
+    "von": 1204,
+    "bis": 1204,
+    "hinweis": "Angabe von Amnesty International. AFP nennt rund 1.200.",
+    "q": [
+     1,
+     2
+    ]
+   },
+   "rechte": [
+    {
+     "text": "In mehr als 15 Notunterkünften fand Amnesty überfüllte Räume, zu wenig Wasser, kaputte Toiletten und gefährliche Hitze.",
+     "q": [
+      1
+     ]
+    },
+    {
+     "text": "Weniger als ein Viertel der Berechtigten hatte nach Zählung der Regierung die versprochene Zahlung bekommen.",
+     "q": [
+      2
+     ]
+    }
+   ],
+   "anmerkung": "",
+   "quellen": {},
+   "not": 1,
+   "stand": "2026-12-23"
+  },
+  "verlauf": {
+   "wo": "Aceh liegt an der Nordspitze der Insel Sumatra in Indonesien.",
+   "worum": "Fluten und Erdrutsche zerstörten Häuser und Straßen. Der Wiederaufbau kommt kaum voran.",
+   "menschen": "Familien leben in Holzhütten oder engen Notunterkünften. Viele haben auch ihre Arbeit verloren.",
+   "bleibt": "Neue Häuser fehlen, und versprochenes Geld kommt oft nicht an. Neue Fluten trafen dieselben Gegenden.",
+   "gruppen": [
+    {
+     "k": "regierung",
+     "typ": "regierung",
+     "name": "Regierung von Indonesien",
+     "wer": "Sie plant den Wiederaufbau in drei Provinzen auf Sumatra.",
+     "will": "Sie will Häuser und Straßen in drei Jahren wieder aufbauen.",
+     "q": [
+      2
+     ],
+     "helfer": [],
+     "sagt": null,
+     "anders": null,
+     "recht": null
+    },
+    {
+     "k": "menschen",
+     "typ": "menschen",
+     "name": "Familien in Aceh",
+     "wer": "Viele haben Haus und Einkommen verloren.",
+     "will": null,
+     "q": [
+      2
+     ],
+     "helfer": [],
+     "sagt": {
+      "text": "Eine Frau in einer Holzhütte sagt, es kümmere sich wohl niemand um sie.",
+      "q": [
+       2
+      ]
+     },
+     "anders": null,
+     "recht": null
+    }
+   ],
+   "stationen": [
+    {
+     "jahr": "November 2025",
+     "satz": "Ein Zyklon bringt starken Regen. Fluten tragen Schlamm und Baumstämme in die Dörfer.",
+     "warum": null,
+     "q": [
+      1,
+      2
+     ],
+     "lage": [],
+     "nr": "0",
+     "beginn": {
+      "$": "/text/eckdaten/beginn/hinweis"
+     },
+     "text": "Ende November 2025 bringt der Zyklon Senyar starken Regen. Fluten tragen Schlamm und Baumstämme in die Dörfer [2]. 1.204 Menschen sterben auf Sumatra, mehr als 880.000 verlassen ihr Zuhause [1]."
+    },
+    {
+     "jahr": "2026",
+     "satz": "Zwischen April und Oktober treffen neue Fluten die Provinz.",
+     "warum": null,
+     "q": [
+      1
+     ],
+     "lage": [],
+     "nr": "1",
+     "text": "Von April bis Oktober 2026 treffen Dutzende neue Fluten dieselbe Provinz [1]. Im Mai verklagen Überlebende die Regierung [3]."
+    },
+    {
+     "jahr": "November 2026",
+     "satz": "Ein Jahr danach fehlen fast alle neuen Häuser. Der Präsident besucht das Gebiet.",
+     "warum": null,
+     "q": [
+      1,
+      2
+     ],
+     "lage": [
+      [
+       "regierung",
+       "hilfe",
+       "menschen"
+      ]
+     ],
+     "nr": "2",
+     "text": "Ein Jahr danach fehlen fast alle neuen Häuser. Bis September waren in Aceh 649 von 34.777 fertig [1]. Der Präsident besucht das Gebiet [2]."
+    }
+   ]
+  },
+  "entstehung": "Ende November 2025 brachte der Zyklon Senyar starken Regen nach Aceh, Nord- und Westsumatra. Fluten, Sturzfluten und Erdrutsche trafen 53 Bezirke und Städte. Laut Amnesty International gab es vorher kaum oder keine Warnung. 1.204 Menschen starben, mehr als 880.000 mussten ihr Zuhause verlassen [1]. Nach Angaben von AFP wurden mehr als 200.000 Häuser zerstört oder schwer beschädigt. Das Wasser trug Schlamm und Baumstämme in die Dörfer [2]. Die örtliche Organisation Bytra schätzt, dass Aceh in zehn Jahren rund 82.000 Hektar Wald verloren hat [4].",
+  "stand": "Bis September 2026 waren laut Amnesty 649 von 34.777 nötigen Häusern in Aceh fertig. Von April bis Oktober gab es dort Dutzende neue Fluten, im November waren wieder Tausende Menschen betroffen [1]. Weniger als ein Viertel der Berechtigten hatte die zugesagten 15 bis 70 Millionen Rupiah je Haushalt bekommen. Im Bezirk Mesidah sammelten Bewohner selbst Geld und reparierten eine Straße für 14 Dörfer [2]. Die Regierung entzog 28 Firmen Genehmigungen und verklagte sechs. Überlebende verklagten im Mai 2026 die Regierung [3].",
+  "ausblick": "Für den Wiederaufbau in drei Provinzen sind über drei Jahre mehr als 100 Billionen Rupiah eingeplant, rund 5,5 Milliarden Dollar [2]. Amnesty fordert schnellere Häuser, besseren Schutz und eine Untersuchung möglicher Korruption [1]. Ein Bündnis in Aceh verlangt, Flüsse auszubaggern und Dämme zu reparieren, bevor die Regenzeit stärker wird [2].",
+  "umstritten": "Diskutiert wird, was die Fluten so schwer machte. Bytra und der Umweltverband Walhi sehen eine Mitschuld im Abholzen der Wälder [4]. Die Zahlen gehen auseinander. Amnesty nennt mehr als 880.000 Vertriebene, AFP über zwei Millionen. Für Aceh sind laut Amnesty 34.777 Häuser nötig, laut AFP rund 50.000 [1][2]. Präsident Prabowo sagt, viele Gebiete hätten sich schon erholt. Bewohner und Kritiker sagen, die Hilfe komme zu langsam [2]. Amnesty berichtet von Vorwürfen, Hilfsgelder seien missbraucht worden [1].",
+  "blickwinkel": [
+   {
+    "wer": "Asmiati, 63, aus Bireuen",
+    "sicht": "Seit Januar lebt sie in einer Holzhütte. Von der Regierung ist sie enttäuscht. Mit Besenbinden verdient sie weniger als drei Dollar am Tag.",
+    "q": [
+     2
+    ]
+   },
+   {
+    "wer": "Prabowo Subianto, Präsident von Indonesien",
+    "sicht": "Die Regierung arbeite hart daran, alles zu reparieren. Viele Gebiete hätten sich schon erholt.",
+    "q": [
+     2
+    ]
+   },
+   {
+    "wer": "Safrizal Zakaria Ali, leitet den Wiederaufbau in Aceh",
+    "sicht": "Die Arbeit gehe Schritt für Schritt voran. Dafür brauche es Verständnis.",
+    "q": [
+     2
+    ]
+   }
+  ],
+  "groesse": [
+   {
+    "worte": "Von hundert nötigen Häusern waren im September nicht einmal zwei fertig.",
+    "beleg": {
+     "zahl": "649 von 34.777 Häusern",
+     "bezug": "dauerhafte Häuser in Aceh, Stand September 2026",
+     "stand": "2026-11-26",
+     "q": [
+      1
+     ]
+    }
+   },
+   {
+    "worte": "Weit mehr als hunderttausend Häuser wurden zerstört oder schwer beschädigt.",
+    "beleg": {
+     "zahl": "mehr als 200.000 Häuser",
+     "bezug": "Fluten vom November 2025",
+     "stand": "2026-11-25",
+     "q": [
+      2
+     ]
+    }
+   }
+  ],
+  "klima": {
+   "stand": "unklar",
+   "text": "Messungen zeigen, dass so starker Regen in der Region heute 9 bis 50 Prozent heftiger ausfällt als früher. Klimamodelle bestätigen das nicht einheitlich. Wie groß der Anteil der Erwärmung ist, konnten die Forschenden nicht beziffern.",
+   "q": [
+    5
+   ]
+  },
+  "warum": {
+   "text": "Zum Jahrestag erschienen Berichte von Agenturen und Organisationen [1][2]. Dazwischen geht es um Baufortschritt, Anträge und Genehmigungen, also um einen langsamen Vorgang. Die Regierung rief keinen nationalen Notstand aus und wies ausländische Hilfe zunächst zurück [3]. Damit gab es weniger Anlässe, über die Lage zu berichten. Die neuen Fluten von April bis Oktober trafen dieselben Gegenden [1].",
+   "gruende": [
+    "dauer",
+    "anlass"
+   ],
+   "art": "einschätzung"
+  },
+  "stand_datum": "2026-12-23",
+  "deutschland": null,
+  "deutsch_lesen": [],
+  "quellen": [
+   {
+    "n": 1,
+    "titel": "Indonesia: One year after devastating Aceh floods, communities face renewed flood risk as recovery stalls",
+    "hrsg": "Amnesty International",
+    "datum": "2026-11-26",
+    "url": "https://www.amnesty.org/en/latest/news/2026/11/indonesia-one-year-after-aceh-floods-communities-face-flood-risk-as-recovery-stalls/",
+    "typ": "ngo",
+    "kontext": "Untersuchung in mehr als 40 Dörfern, mit 35 Gesprächen."
+   },
+   {
+    "n": 2,
+    "titel": "‘It’s like nobody cares’: Aceh flood victims still in makeshift shacks a year on",
+    "hrsg": "AFP über Malay Mail",
+    "datum": "2026-11-25",
+    "url": "https://www.malaymail.com/news/world/2026/11/25/its-like-nobody-cares-aceh-flood-victims-still-in-makeshift-shacks-a-year-on/244539",
+    "typ": "medien",
+    "kontext": "Agenturreportage aus Aceh."
+   },
+   {
+    "n": 3,
+    "titel": "One Year After Asia’s Cyclone Floods: Rights and Rebuilding in Indonesia and Sri Lanka",
+    "hrsg": "Climate Rights International",
+    "datum": "2026-12-04",
+    "url": "https://climaterightsinternational.substack.com/p/one-year-after-asias-cyclone-floods",
+    "typ": "ngo",
+    "kontext": "Menschenrechtsorganisation zu Klima, Rückblick nach einem Jahr."
+   },
+   {
+    "n": 4,
+    "titel": "Penggundulan Hutan dan Janji-janji Kosong Mengubah Badai Dahsyat Berubah Mematikan",
+    "hrsg": "ABC Indonesia",
+    "datum": "2026-04-05",
+    "url": "https://www.abc.net.au/indonesian/2026-04-05/banjir-sumatra-akibat-deforestasi/106516210",
+    "typ": "medien",
+    "kontext": "Australischer Sender auf Indonesisch, Reportage aus Nord-Aceh."
+   },
+   {
+    "n": 5,
+    "titel": "Increasing heavy rainfall and extreme flood heights in a warming climate threaten densely populated regions across Sri Lanka and the Malacca Strait",
+    "hrsg": "World Weather Attribution",
+    "datum": "2025-12-10",
+    "url": "https://www.worldweatherattribution.org/increasing-heavy-rainfall-and-extreme-flood-heights-in-a-warming-climate-threaten-densely-populated-regions-across-sri-lanka-and-the-malacca-strait/",
+    "typ": "forschung",
+    "kontext": "Forschungsgruppe, die den Einfluss der Erwärmung auf einzelne Wetterereignisse untersucht."
+   }
+  ],
+  "narrative": [],
+  "befunde": [],
+  "stimmen": [],
+  "echo": [],
+  "zuletzt": [
+   {
+    "d": "2026-11-26",
+    "ort": [
+     "Aceh Tamiang",
+     1483,
+     466.6
+    ],
+    "q": [
+     {
+      "h": "Amnesty International",
+      "d": "2026-11-26",
+      "k": "Untersuchung in mehr als 40 Dörfern, mit 35 Gesprächen.",
+      "u": "https://www.amnesty.org/en/latest/news/2026/11/indonesia-one-year-after-aceh-floods-communities-face-flood-risk-as-recovery-stalls/"
+     },
+     {
+      "h": "AFP über Malay Mail",
+      "d": "2026-11-25",
+      "k": "Agenturreportage aus Aceh.",
+      "u": "https://www.malaymail.com/news/world/2026/11/25/its-like-nobody-cares-aceh-flood-victims-still-in-makeshift-shacks-a-year-on/244539"
+     }
+    ],
+    "st": 2,
+    "satz": "Ein Jahr nach der Flut meldet Amnesty: 649 von 34.777 nötigen Häusern in Aceh sind fertig.",
+    "mehr": "Die Zahl stammt vom September. In mehr als 15 Notunterkünften fand Amnesty überfüllte Räume, zu wenig Wasser und kaputte Toiletten.",
+    "offen": "Wann das versprochene Geld ankommt. Weniger als ein Viertel der Berechtigten hatte es bekommen."
+   }
+  ],
+  "alt": "Aceh nach den Fluten",
+  "vl": "Indonesien",
+  "vo": "Aceh nach den Fluten"
+ },
+ "karte": {
+  "id": "indonesien-aceh",
+  "x": 1475.8,
+  "y": 461.6,
+  "name": {
+   "$": "/text/name"
+  },
+  "land": {
+   "$": "/text/land"
+  },
+  "region": {
+   "$": "/text/region"
+  },
+  "art": {
+   "$": "/text/art"
+  },
+  "art2": {
+   "$": "/text/art2"
+  },
+  "kurz": {
+   "$": "/text/kurz"
+  },
+  "stand_datum": {
+   "$": "/text/stand_datum"
+  },
+  "beginn_jahr": {
+   "$": "/text/beginn_jahr"
+  },
+  "bekannt": false,
+  "krise": "natur",
+  "unter": "Flut und Erdrutsch",
+  "karte": {
+   "wer": "Kein Kampf zweier Seiten;;Betroffen: Familien in Aceh",
+   "seit": {
+    "$": "/text/eckdaten/beginn/text"
+   },
+   "warum": "Ende November 2025 brachte der Zyklon Senyar starken Regen. Fluten und Erdrutsche zerstörten Häuser und Straßen. Neue Häuser und versprochenes Geld kommen nur langsam.",
+   "tote": "1.204 in Aceh, Nord- und Westsumatra.",
+   "folgen": "649 von 34.777 nötigen Häusern waren im September 2026 fertig."
+  },
+  "folgen": [
+   "flucht"
+  ],
+  "neu": "2026-12-04",
+  "sb": 86,
+  "nz": {
+   "d": "2026-11-26",
+   "k": "Ein Jahr nach der Flut",
+   "o": "Indonesien, Aceh"
+  },
+  "alt": {
+   "$": "/text/alt"
+  },
+  "vl": {
+   "$": "/text/vl"
+  },
+  "vo": {
+   "$": "/text/vo"
+  }
+ },
+ "teilen": {
+  "id": "indonesien-aceh",
+  "name": {
+   "$": "/text/name"
+  },
+  "land": {
+   "$": "/text/land"
+  },
+  "stand": {
+   "$": "/text/stand_datum"
+  },
+  "x": 1475.8,
+  "y": 461.6,
+  "seit": {
+   "$": "/text/eckdaten/beginn/text"
+  },
+  "wer": {
+   "$": "/karte/karte/wer"
+  },
+  "warum": {
+   "$": "/karte/karte/warum"
+  },
+  "worum": {
+   "$": "/text/verlauf/worum"
+  },
+  "q": [
+   "Amnesty International",
+   "AFP über Malay Mail",
+   "ABC Indonesia"
+  ],
+  "st": [
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/0/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/0/satz"
+    },
+    "q": [
+     "Amnesty International",
+     "AFP über Malay Mail"
+    ],
+    "f": {
+     "d": "indonesien-aceh/0/0",
+     "cap": "Südost-Aceh, November 2025: überflutete Häuser.",
+     "von": "Indonesian National Board for Disaster Management",
+     "liz": "gemeinfrei",
+     "a": 0
+    },
+    "p": []
+   },
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/1/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/1/satz"
+    },
+    "q": [
+     "Amnesty International"
+    ],
+    "f": {
+     "d": "indonesien-aceh/1/0",
+     "cap": "Aceh Tamiang, 19. Dezember 2025: Ein Militärhubschrauber bringt Hilfe.",
+     "von": "Dispenau",
+     "liz": "gemeinfrei",
+     "a": 1
+    },
+    "p": []
+   },
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/2/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/2/satz"
+    },
+    "q": [
+     "Amnesty International",
+     "AFP über Malay Mail"
+    ],
+    "f": {
+     "d": "indonesien-aceh/2/0",
+     "cap": "Nord-Tapanuli in der Nachbarprovinz, 25. November 2025: eine zerstörte Brücke.",
+     "von": "Indonesian National Board for Disaster Management",
+     "liz": "gemeinfrei",
+     "a": 1
+    },
+    "p": []
+   }
+  ],
+  "tote": [
+   {
+    "k": "Zivilisten",
+    "t": {
+     "$": "/text/eckdaten/zivil/text"
+    },
+    "h": {
+     "$": "/text/eckdaten/zivil/hinweis"
+    }
+   }
+  ],
+  "totq": [
+   "Amnesty International",
+   "AFP über Malay Mail"
+  ],
+  "zeitraum": "",
+  "anm": "",
+  "totst": {
+   "$": "/text/eckdaten/stand"
+  },
+  "narr": [],
+  "n": [
+   [
+    "Aceh Tamiang",
+    1483,
+    466.6
+   ],
+   [
+    "Bireuen",
+    1475.2,
+    459.3
+   ],
+   [
+    "Mesidah",
+    1476.7,
+    462
+   ]
+  ],
+  "alt": {
+   "$": "/text/alt"
+  },
+  "vl": {
+   "$": "/text/vl"
+  },
+  "vo": {
+   "$": "/text/vo"
+  }
+ },
+ "suche": {
+  "g": [
+   "Regierung von Indonesien"
+  ],
+  "w": "Abholzen Aceh Agenturen Anlässe Anträge Asmiati Baufortschritt Baumstämme Berechtigten Besenbinden Billionen Bireuen Bytra Dazwischen Diskutiert Dämme Erdrutsche Forschenden Genehmigungen Hektar Hilfsgelder Hitze Holzhütte Holzhütten Hütten Indonesien Indonesiens Klimamodelle Korruption Mesidah Messungen Mitschuld Nord- Nordspitze Prabowo Regenzeit Rupiah Räume Safrizal Schlamm Senyar Sturzfluten Subianto Sumatra Toiletten Umweltverband Verständnis Vorgang Wald Walhi Warnung Weit Westsumatra Wälder Zahlung Zakaria Zyklon"
+ }
+}

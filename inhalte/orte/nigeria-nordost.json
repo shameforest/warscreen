@@ -1,0 +1,3484 @@
+{
+ "id": "nigeria-nordost",
+ "text": {
+  "id": "nigeria-nordost",
+  "name": "Nigeria, Borno",
+  "land": "Nigeria",
+  "region": "Westafrika und Sahel",
+  "lat": 11.7,
+  "lon": 13.1,
+  "alltag_land": "Nigeria",
+  "art": "krieg",
+  "art2": "versorgung",
+  "kurz": "Im Nordosten Nigerias kämpfen Boko Haram und ein Ableger des Islamischen Staats gegen Armee und Dörfer. Vertriebene sollen trotzdem zurückkehren.",
+  "beginn_jahr": 2009,
+  "dauer_worte": "So lange, dass ein Kind aus dem ersten Jahr heute fast volljährig ist",
+  "reichweite": "grenzen",
+  "verlauf": {
+   "wo": "Es geht um den Nordosten von Nigeria. Nigeria liegt in Westafrika, neben Kamerun.",
+   "worum": "Zwei islamistische Gruppen kämpfen gegen den Staat und auch gegeneinander.",
+   "menschen": "Kinder wurden aus Schulen entführt. Geflohene sollen zurück, obwohl viele Angst haben.",
+   "bleibt": "Eine Gruppe sagt, es gebe keine Waffenruhe. Viele Orte sind noch nicht sicher.",
+   "gruppen": [
+    {
+     "k": "familien",
+     "typ": "menschen",
+     "name": "Familien in Borno",
+     "wer": "Borno ist ein Bundesstaat im Nordosten. Viele Menschen dort mussten fliehen.",
+     "will": "Manche wollen erst zurück, wenn ihr Ort sicher ist.",
+     "q": [
+      4,
+      6
+     ],
+     "helfer": [
+      {
+       "wer": "Deutschland, Frankreich und die EU",
+       "womit": "Geld für den Wiederaufbau, zusammen mit den Vereinten Nationen.",
+       "grund": "Die EU sagt: Die Hilfe soll Menschen stark machen und für Ruhe sorgen.",
+       "eigen": null,
+       "q": [
+        10
+       ],
+       "kurz": "EU und Deutschland",
+       "ab": 2026
+      }
+     ],
+     "anders": null
+    },
+    {
+     "k": "alt",
+     "typ": "bewaffnete",
+     "name": "Alte Kämpfergruppe",
+     "wer": "Sie ist als Boko Haram bekannt.",
+     "will": "Sie lehnt den demokratischen Staat ab.",
+     "q": [
+      2,
+      8
+     ],
+     "helfer": [
+      {
+       "wer": "Kein Staat bekannt",
+       "womit": "Unsere Quellen nennen kein Land, das ihr hilft. Sie finanziert sich durch geraubte Güter.",
+       "grund": null,
+       "eigen": null,
+       "q": [
+        3
+       ],
+       "kurz": null
+      }
+     ],
+     "anders": null
+    },
+    {
+     "k": "neu",
+     "typ": "bewaffnete",
+     "name": "Neue Kämpfergruppe",
+     "wer": "Sie heißt ISWAP und gehört zum Islamischen Staat.",
+     "will": "Sie lässt Handel zu und verlangt dafür Abgaben.",
+     "q": [
+      3
+     ],
+     "helfer": [
+      {
+       "wer": "Islamischer Staat",
+       "womit": "Er erkannte die Gruppe an. Am Anfang gab er Geld und Rat.",
+       "grund": null,
+       "eigen": null,
+       "q": [
+        3
+       ],
+       "kurz": "Islamischer Staat",
+       "ab": 2016
+      }
+     ],
+     "anders": null
+    },
+    {
+     "k": "staat",
+     "typ": "regierung",
+     "name": "Regierung und Armee",
+     "wer": "Nigerias Regierung, die Armee und die Regierung von Borno.",
+     "will": "Der Gouverneur will, dass die Orte wieder bewohnt werden.",
+     "q": [
+      2,
+      6
+     ],
+     "helfer": [
+      {
+       "wer": "Vereinigte Staaten (USA)",
+       "womit": "Soldaten als Berater und gemeinsame Luftangriffe.",
+       "grund": "Präsident Trump sagte: Christen werden in Nigeria gezielt angegriffen.",
+       "eigen": null,
+       "q": [
+        12,
+        13
+       ],
+       "kurz": "USA",
+       "ab": 2026
+      },
+      {
+       "wer": "Nachbarländer Kamerun, Tschad, Niger",
+       "womit": "Sie kämpfen seit 2015 in einer gemeinsamen Truppe mit.",
+       "grund": null,
+       "eigen": null,
+       "q": [
+        2
+       ],
+       "kurz": "Nachbarländer",
+       "ab": 2015
+      },
+      {
+       "wer": "Europäische Union",
+       "womit": "Geld für Nigerias Armee: Schutz vor Bomben und Drohnen, Geräte für die Nacht, keine Waffen.",
+       "grund": "Die EU sagt: Wir wollen Frieden und Sicherheit in der Gegend stärken.",
+       "eigen": null,
+       "q": [
+        14
+       ],
+       "kurz": "Europäische Union",
+       "ab": 2026
+      }
+     ],
+     "anders": {
+      "text": "Trump spricht vor allem vom Schutz der Christen. Dem Gouverneur geht es darum, dass alle Vertriebenen in ihre Orte zurückkehren.",
+      "q": [
+       6,
+       12
+      ]
+     }
+    }
+   ],
+   "stationen": [
+    {
+     "jahr": "2002",
+     "satz": "Der Prediger Mohammed Yusuf gründet in Maiduguri die Gruppe, die als Boko Haram bekannt wird.",
+     "warum": null,
+     "q": [
+      2
+     ],
+     "lage": [
+      [
+       "alt",
+       "streit",
+       "staat"
+      ]
+     ],
+     "nr": "n0",
+     "text": "2002 gründet der Prediger Mohammed Yusuf in Maiduguri die Gruppe, die als Boko Haram bekannt wird [2]."
+    },
+    {
+     "jahr": "2009",
+     "satz": "Eine islamistische Gruppe greift Polizeiwachen an. Seitdem kämpft sie gegen den Staat.",
+     "warum": null,
+     "q": [
+      2,
+      3
+     ],
+     "lage": [
+      [
+       "alt",
+       "kampf",
+       "staat"
+      ]
+     ],
+     "nr": "0",
+     "beginn": "Aufstand von Boko Haram",
+     "text": "2009 greift sie Polizeiwachen und Regierungsgebäude an. Sicherheitskräfte stürmen ihr Zentrum und töten Yusuf. Seitdem kämpft die Gruppe gegen den Staat [2][3]."
+    },
+    {
+     "jahr": "2012–2015",
+     "satz": "Menschenrechtler werfen der Armee vor, Gefangene gefoltert und getötet zu haben.",
+     "warum": null,
+     "q": [
+      2
+     ],
+     "lage": [
+      [
+       "alt",
+       "kampf",
+       "staat"
+      ]
+     ],
+     "nr": "1",
+     "text": "Auch die Armee gerät in die Kritik. Amnesty International wirft ihr vor, zwischen 2012 und 2015 Gefangene gefoltert und getötet zu haben [2]."
+    },
+    {
+     "jahr": "2016",
+     "satz": "Die Gruppe zerbricht. Beide Teile kämpfen jetzt auch gegeneinander.",
+     "warum": "Ein Teil hält Angriffe auf unbewaffnete Menschen für schädlich.",
+     "q": [
+      3
+     ],
+     "lage": [
+      [
+       "alt",
+       "kampf",
+       "neu"
+      ],
+      [
+       "alt",
+       "kampf",
+       "staat"
+      ],
+      [
+       "neu",
+       "kampf",
+       "staat"
+      ]
+     ],
+     "nr": "2",
+     "text": "2016 spaltet sich ein Teil der Kämpfer ab, auch weil er Angriffe auf Zivilisten für schädlich hält. Er gehört zum Islamischen Staat. Beide Teile bekämpfen seither auch einander [3]."
+    },
+    {
+     "jahr": "2021",
+     "satz": "Die Regierung schließt Lager für Geflohene. Die Menschen werden umgesiedelt.",
+     "warum": "Der Gouverneur sagt, es sei sicherer geworden. Manche Geflohene sehen das anders.",
+     "q": [
+      2,
+      6
+     ],
+     "lage": [
+      [
+       "staat",
+       "streit",
+       "familien"
+      ],
+      [
+       "alt",
+       "kampf",
+       "staat"
+      ],
+      [
+       "neu",
+       "kampf",
+       "staat"
+      ]
+     ],
+     "nr": "3",
+     "text": "2021 beginnt die Regierung, Lager für Geflohene zu schließen und Menschen umzusiedeln. Der Gouverneur sagt, es sei sicherer geworden. Manche Geflohene sehen das anders [2][6]."
+    },
+    {
+     "jahr": "2026",
+     "satz": "Bewaffnete entführen Schulkinder. Eltern sagen, für andere Kinder habe die Regierung mehr getan.",
+     "warum": null,
+     "q": [
+      4
+     ],
+     "lage": [
+      [
+       "staat",
+       "streit",
+       "familien"
+      ],
+      [
+       "alt",
+       "kampf",
+       "staat"
+      ],
+      [
+       "neu",
+       "kampf",
+       "staat"
+      ]
+     ],
+     "nr": "4",
+     "text": "Die Gefahr bleibt: 2026 entführen Bewaffnete Schulkinder. Eltern sagen, für andere Kinder habe die Regierung mehr getan [4]."
+    },
+    {
+     "jahr": "Dezember 2026",
+     "satz": "Bewaffnete greifen vier Dörfer im Süden von Borno an, mitten in der Ernte.",
+     "warum": null,
+     "q": [
+      5
+     ],
+     "lage": [],
+     "nr": "n1",
+     "text": "Im Dezember greifen Bewaffnete vier Dörfer im Süden von Borno an, mitten in der Ernte [5]."
+    }
+   ]
+  },
+  "entstehung": "2002 gründete der Prediger Mohammed Yusuf in der Großstadt Maiduguri die Gruppe, die als Boko Haram bekannt wurde. 2009 griff sie Polizeiwachen und Regierungsgebäude an. Sicherheitskräfte stürmten ihr Zentrum und töteten Yusuf [2]. Seitdem kämpft die Gruppe bewaffnet gegen den Staat, inzwischen auch in Kamerun, Tschad und Niger [3]. Amnesty International wirft auch der Armee schwere Verbrechen vor: Sie habe zwischen 2012 und 2015 Gefangene getötet und gefoltert und viele junge Männer willkürlich eingesperrt [2]. 2016 spaltete sich ein Teil der Kämpfer ab, auch weil er die Angriffe auf Zivilisten für schädlich hielt. Er gehört zum Islamischen Staat und nennt sich ISWAP. ISWAP lässt Handel zu und verlangt dafür Abgaben. Beide Gruppen bekämpfen auch einander [3].",
+  "stand": "Am 22. Dezember 2026 berichtete die Zeitung Premium Times über neue Videos entführter Schulkinder. Bewaffnete hatten sie im Mai und Juni aus Schulen in Mussa und Lassa in Borno entführt. In den Aufnahmen vom 19. und 20. Dezember bitten Gefangene den Präsidenten und den Gouverneur um Rettung [4]. Anfang Dezember griffen Bewaffnete vier Dörfer im Süden von Borno an, mitten in der Ernte. Sie brannten Häuser nieder und plünderten oder zerstörten Vorräte. Ein Bewohner sagte, wegen schlechter Straßen kämen Sicherheitskräfte kaum durch [5]. Seit 2021 lässt die Regierung von Borno Lager für Vertriebene schließen und siedelt die Menschen um [2]. Nach ihren Angaben sind nun alle Lager zu [11]. In solchen neuen Orten bei Bama waren die kleinen Ernten schon im November aufgebraucht. Der Hunger-Warndienst FEWS NET spricht dort von einem Notfall, der zweithöchsten von fünf Stufen [7].",
+  "stand_datum": "2026-12-22",
+  "ausblick": "FEWS NET erwartet in Teilen von Borno bis Mai 2027 einen Hunger-Notfall, weiter reicht die Vorhersage nicht. In Maiduguri verschärft sich die Lage voraussichtlich ab Februar [7]. 2027 wird in Nigeria gewählt. Die Wahlbehörde konnte am 9. Dezember noch nicht zusagen, dass in allen Bezirken von Borno abgestimmt wird [11]. Besserung hieße, dass die Kinder freikommen, Bauern auch abseits der gesicherten Orte säen können und niemand gegen seinen Willen zurückmuss. Ein Warnzeichen wäre, wenn Menschen aus den neuen Siedlungen erneut fliehen.",
+  "umstritten": "Medien berichteten im September von einer geheimen Waffenruhe seit Juni. Boko Haram bestreitet sie, die Regierung hat sie nicht bestätigt [8]. Die Zahl der entführten Kinder geben Behörden und Medien verschieden an [4]. Strittig ist auch, wie freiwillig die Rückkehr ist: In Muna bauten Behörden die Wasserversorgung ab [6].",
+  "blickwinkel": [
+   {
+    "wer": "Vertriebene im Lager Muna in Maiduguri (September 2025)",
+    "sicht": "Eine Witwe will nicht in ihren Heimatort zurück, weil dort weiter Menschen getötet werden. Ein alter Bauer aus Marte würde gern wieder säen, aber erst, wenn der Ort sicher ist. Andere sagen, man habe sie bei der Umsiedlung zurückgelassen.",
+    "q": [
+     6
+    ]
+   },
+   {
+    "wer": "Eltern der Kinder aus Mussa und Lassa",
+    "sicht": "Sie werfen der Regierung in Abuja vor, mit zweierlei Maß zu messen: Schulkinder, die am selben Tag wie die Kinder aus Mussa im Bundesstaat Oyo entführt wurden, kamen nach knapp zwei Monaten frei. Ein Vater sagt, Behörden vertrösteten sie bei jedem Treffen.",
+    "q": [
+     4
+    ]
+   },
+   {
+    "wer": "Gouverneur von Borno, Babagana Zulum",
+    "sicht": "Er begründet die Schließung der Lager mit mehr Sicherheit und mit der Würde der Menschen. In den Lagern nähmen Kriminalität und Missbrauch zu. Boko Haram lasse sich nur besiegen, wenn die Orte wieder bewohnt seien.",
+    "q": [
+     6
+    ]
+   },
+   {
+    "wer": "Boko Haram",
+    "sicht": "Ein religiöser Richter der Gruppe erklärte im September 2026 in einem Video, es gebe keine Waffenruhe. Die Regierung täusche vor der Wahl die Öffentlichkeit. Die Gruppe lehne den demokratischen Staat weiter ab, sei für eine Aussöhnung aber grundsätzlich offen.",
+    "q": [
+     8
+    ]
+   }
+  ],
+  "groesse": [
+   {
+    "worte": "Mehr Menschen, als in Hamburg leben, sind im Nordosten Nigerias aus ihren Orten vertrieben.",
+    "beleg": {
+     "zahl": "2.368.731 Vertriebene",
+     "bezug": "Menschen, die innerhalb Nigerias geflohen sind, Region Nordost, laut UNHCR; bei 92 Prozent war der Aufstand der Grund. Hamburg hat rund 1,9 Millionen Einwohner.",
+     "stand": "2026-11-01",
+     "q": [
+      1
+     ]
+    }
+   },
+   {
+    "worte": "Fast zwei von drei Vertriebenen in ganz Nigeria leben in dieser einen Region.",
+    "beleg": {
+     "zahl": "64 Prozent",
+     "bezug": "2.368.731 Vertriebene im Nordosten geteilt durch 3.679.757 Vertriebene in ganz Nigeria",
+     "stand": "2026-11-01",
+     "q": [
+      1
+     ]
+    }
+   },
+   {
+    "worte": "Von dem Geld, das die UN für die Hilfe in Nigeria erbeten hatten, kam weniger als ein Drittel zusammen.",
+    "beleg": {
+     "zahl": "31 Prozent",
+     "bezug": "Anteil des eingegangenen Geldes am UN-Hilfsaufruf für das Jahr 2025",
+     "stand": "2026-03-09",
+     "q": [
+      9
+     ]
+    }
+   }
+  ],
+  "warum": {
+   "text": "Der Aufstand läuft seit 2009. Große Anschläge oder Entführungen werden auch auf Deutsch gemeldet. Der Alltag dazwischen kommt kaum vor: unerreichbare Felder, geschlossene Lager, Rückkehr in unsichere Orte. Mit den Lagern verschwinden auch die Plätze, an denen das Ausmaß zu sehen war. Der Norwegische Flüchtlingsrat zählte Nigeria für 2025 zu den zehn am stärksten vernachlässigten Vertreibungskrisen. Die Reichweite in den Medien nannte er verschwindend gering, für politisches Engagement gab er einen von dreißig Punkten. Deutschsprachige Medien wertete er nicht aus [9]",
+   "gruende": [
+    "dauer",
+    "anlass"
+   ],
+   "art": "einschätzung"
+  },
+  "deutschland": {
+   "text": "Im Februar 2026 reiste eine Abordnung der EU, der deutschen und der französischen Botschaft und der UN fünf Tage lang durch Borno. Auch die deutsche Entwicklungsorganisation GIZ war dabei. Die deutsche Botschaft warb dafür, von der Nothilfe zu langfristiger Entwicklung überzugehen [10]."
+  },
+  "deutsch_lesen": [
+   {
+    "medium": "taz",
+    "titel": "Klimawandel und Islamismus in Nigeria: Boko Haram bestellt das Feld",
+    "datum": "2026-11-13",
+    "url": "https://taz.de/Klimawandel-und-Islamismus-in-Nigeria/!6229096/"
+   },
+   {
+    "medium": "ORF",
+    "titel": "UNO: 17 Millionen in Nordnigeria von Hunger bedroht",
+    "datum": "2026-07-02",
+    "url": "https://orf.at/stories/3435105/"
+   }
+  ],
+  "echo": {
+   "bundestag": {
+    "n": 17,
+    "titel": "„Nigeria“"
+   },
+   "wiki": {
+    "n": 4542,
+    "titel": "Boko Haram"
+   }
+  },
+  "quellen": [
+   {
+    "n": 1,
+    "titel": "Nigeria: Forcibly Displaced Populations Dashboard, 1 November 2026",
+    "hrsg": "UNHCR, Flüchtlingshilfswerk der UN",
+    "datum": "2026-11-30",
+    "url": "https://data.unhcr.org/en/documents/details/125062",
+    "typ": "un",
+    "kontext": "Sammelt Zählungen von Behörden und UN-Stellen; unsichere Gebiete sind lückenhaft erfasst."
+   },
+   {
+    "n": 2,
+    "titel": "Those Who Returned Are Suffering: Impact of Camp Shutdowns on People Displaced by Boko Haram",
+    "hrsg": "Human Rights Watch",
+    "datum": "2022-11-02",
+    "url": "https://www.hrw.org/report/2022/11/02/those-who-returned-are-suffering/impact-camp-shutdowns-people-displaced-boko",
+    "typ": "ngo",
+    "kontext": "Bericht mit Interviews in Borno; die Organisation setzt sich für die Rechte der Vertriebenen ein."
+   },
+   {
+    "n": 3,
+    "titel": "Fighting among Boko Haram Splinters Rages On",
+    "hrsg": "International Crisis Group (über ecoi.net)",
+    "datum": "2023-05-30",
+    "url": "https://www.ecoi.net/en/document/2094133.html",
+    "typ": "forschung",
+    "kontext": "Analyse einer Denkfabrik für Konfliktlösung; stützt sich auch auf Gespräche mit früheren Kämpfern."
+   },
+   {
+    "n": 4,
+    "titel": "Abducted Borno students, teacher beg Tinubu, Zulum for rescue in new videos",
+    "hrsg": "Premium Times",
+    "datum": "2026-12-22",
+    "url": "https://www.premiumtimesng.com/news/headlines/934016-abducted-borno-students-teacher-beg-tinubu-zulum-for-rescue-in-new-videos.html",
+    "typ": "medien",
+    "kontext": "Nigerianisches Recherchemedium; wertet Videos der Entführer aus, die Familien erhalten haben."
+   },
+   {
+    "n": 5,
+    "titel": "B/Haram kills 11, burns houses as troops neutralise 22 terrorists in Borno",
+    "hrsg": "Daily Trust",
+    "datum": "2026-12-04",
+    "url": "https://dailytrust.com/b-haram-kills-11-burns-houses-as-troops-neutralise-22-terrorists-in-borno/",
+    "typ": "medien",
+    "kontext": "Nigerianische Tageszeitung; spricht mit Bewohnern und dem Senator der Region."
+   },
+   {
+    "n": 6,
+    "titel": "'We will stay': Displaced Nigerians fear Boko Haram, stay in closing camps",
+    "hrsg": "Al Jazeera",
+    "datum": "2025-09-19",
+    "url": "https://www.aljazeera.com/features/2025/9/19/we-will-stay-displaced-nigerians-fear-boko-haram-stay-in-closing-camps",
+    "typ": "betroffene",
+    "kontext": "Reportage aus dem Lager Muna mit Stimmen der Bewohner; der Sender wird von Katar finanziert."
+   },
+   {
+    "n": 7,
+    "titel": "Nigeria Key Message Update, November 2026 to May 2027",
+    "hrsg": "FEWS NET",
+    "datum": "2026-11",
+    "url": "https://fews.net/west-africa/nigeria/key-message-update/november-2026",
+    "typ": "forschung",
+    "kontext": "Frühwarndienst für Hunger, von der US-Regierung finanziert; schätzt, wo Zählungen unmöglich sind."
+   },
+   {
+    "n": 8,
+    "titel": "Boko Haram 'Judge' denies reported ceasefire deal with Nigerian govt",
+    "hrsg": "Premium Times",
+    "datum": "2026-09-15",
+    "url": "https://www.premiumtimesng.com/news/top-news/909775-boko-haram-judge-denies-reported-ceasefire-deal-with-nigerian-govt.html",
+    "typ": "medien",
+    "kontext": "Nigerianisches Recherchemedium; wertet ein Propagandavideo der Gruppe aus."
+   },
+   {
+    "n": 9,
+    "titel": "The World's Most Neglected Displacement Crises (Bericht für 2025)",
+    "hrsg": "Norwegian Refugee Council (NRC)",
+    "datum": "2026-06-04",
+    "url": "https://www.nrc.no/globalassets/pdf/reports/neglected-2025/the-worlds-most-neglected-displacement-crises.pdf",
+    "typ": "ngo",
+    "kontext": "Jährliche Rangliste einer Hilfsorganisation, die in Borno arbeitet und um Spenden wirbt."
+   },
+   {
+    "n": 10,
+    "titel": "EU, Germany, France, UN agencies and partners conclude joint mission to Borno State",
+    "hrsg": "UNICEF Nigeria",
+    "datum": "2026-02-13",
+    "url": "https://www.unicef.org/nigeria/press-releases/eu-germany-france-un-agencies-and-partners-conclude-joint-mission-borno-state",
+    "typ": "un",
+    "kontext": "Gemeinsame Pressemitteilung der Geber und UN-Stellen; stellt die eigene Arbeit positiv dar."
+   },
+   {
+    "n": 11,
+    "titel": "INEC yet to confirm 2027 elections in all 27 Borno LGAs as insurgency raises security concerns",
+    "hrsg": "Daily Times Nigeria",
+    "datum": "2026-12-10",
+    "url": "https://dailytimesng.com/inec-yet-to-confirm-2027-elections-in-all-27-borno-lgas-as-insurgency-raises-security-concerns/",
+    "typ": "medien",
+    "kontext": "Nigerianische Zeitung; gibt Aussagen von Wahlbehörde, Regierung und Polizei in Borno wieder."
+   },
+   {
+    "n": 12,
+    "titel": "Trump says Islamic State group leader was killed in a joint U.S.-Nigerian mission",
+    "hrsg": "Associated Press, über GPB",
+    "datum": "2026-05-16",
+    "url": "https://www.gpb.org/node/1481691",
+    "typ": "medien",
+    "kontext": "Amerikanische Nachrichtenagentur. Viele Angaben stammen von den Regierungen beider Länder."
+   },
+   {
+    "n": 13,
+    "titel": "Nigeria says joint US strikes kill 175 ISIL fighters in country’s northeast",
+    "hrsg": "Al Jazeera",
+    "datum": "2026-05-20",
+    "url": "https://www.aljazeera.com/news/2026/5/20/nigeria-says-joint-us-strikes-kill-175-isil-fighters-in-countrys-northeast",
+    "typ": "medien",
+    "kontext": "Die Zahl der Getöteten nennt Nigerias Armee. Unabhängig geprüft ist sie nicht."
+   },
+   {
+    "n": 14,
+    "titel": "EU adopts €20 million assistance measure to bolster Nigeria’s defence capacities",
+    "hrsg": "DevelopmentAid",
+    "datum": "2026-10-20",
+    "url": "https://www.developmentaid.org/news-stream/post/211562/eu-adopts-e20-million-assistance-measure-to-bolster-nigerias-defence-capacities",
+    "typ": "medien",
+    "kontext": "Nachrichtendienst für die Hilfsbranche. Der Text gibt vor allem die Mitteilung der EU wieder."
+   }
+  ],
+  "opfer": null,
+  "narrative": [
+   {
+    "k": "alt",
+    "konflikt": {
+     "text": "Ein Richter der Gruppe sagt im Video, es gebe keine Waffenruhe.",
+     "q": [
+      8
+     ]
+    },
+    "ziele": {
+     "text": "Er lehnt einen demokratischen Staat ab. Versöhnung schließt er nicht ganz aus.",
+     "q": [
+      8
+     ]
+    },
+    "gegner": {
+     "text": "Er sagt, die Regierung täusche das Volk vor der Wahl.",
+     "q": [
+      8
+     ]
+    },
+    "unterstuetzer": []
+   },
+   {
+    "k": "neu",
+    "konflikt": {
+     "text": "Die Gruppe trennte sich 2016 mit der Begründung, Gewalt gegen Zivilisten schade der eigenen Sache.",
+     "q": [
+      3
+     ]
+    },
+    "ziele": null,
+    "gegner": null,
+    "unterstuetzer": []
+   },
+   {
+    "k": "staat",
+    "konflikt": {
+     "text": "Der Gouverneur sagt, es sei sicherer geworden.",
+     "q": [
+      6
+     ]
+    },
+    "ziele": {
+     "text": "Er sagt, Menschen sollten in Würde zu Hause leben, nicht in Lagern.",
+     "q": [
+      6
+     ]
+    },
+    "gegner": {
+     "text": "Er sagt, Boko Haram verliere nur, wenn die Orte wieder bewohnt seien.",
+     "q": [
+      6
+     ]
+    },
+    "unterstuetzer": [
+     {
+      "wer": "Vereinigte Staaten (USA)",
+      "konflikt": null,
+      "ziele": {
+       "text": "Präsident Trump sagte, Christen würden in Nigeria gezielt angegriffen.",
+       "q": [
+        12,
+        13
+       ]
+      },
+      "gegner": null
+     },
+     {
+      "wer": "Europäische Union",
+      "konflikt": null,
+      "ziele": {
+       "text": "Die EU sagt, sie wolle Frieden und Sicherheit in der Gegend stärken.",
+       "q": [
+        14
+       ]
+      },
+      "gegner": null
+     }
+    ]
+   }
+  ],
+  "befunde": [
+   {
+    "zu": "Familien in Borno",
+    "text": "Kinder aus Oyo kamen nach etwa zwei Monaten frei, andere warten noch. Ob die Regierung weniger tut, ist nicht bewiesen.",
+    "q": [
+     4
+    ]
+   },
+   {
+    "zu": "Alte Kämpfergruppe",
+    "text": "Medien meldeten eine geheime Waffenruhe. Die Regierung hat sie nicht bestätigt. Dass sie das Volk vor der Wahl täuscht, ist nicht belegt.",
+    "q": [
+     8
+    ]
+   },
+   {
+    "zu": "Neue Kämpfergruppe",
+    "text": "Laut Fachleuten lässt sie Handel zu, verlangt Abgaben. Auch sie kämpft weiter mit Gewalt um die Macht.",
+    "q": [
+     3
+    ]
+   },
+   {
+    "zu": "Regierung und Armee",
+    "text": "2025 griffen Kämpfer wieder solche Orte an, und Tausende flohen erneut. In manchen Orten hungern die Rückkehrer.",
+    "q": [
+     6,
+     7
+    ]
+   }
+  ],
+  "stimmen": [
+   {
+    "wer": "Familien in Borno",
+    "text": "Eltern entführter Kinder sagen: Für Kinder in einer anderen Gegend tat die Regierung viel mehr.",
+    "q": [
+     4
+    ]
+   },
+   {
+    "wer": "Familien in Borno",
+    "text": "Vertriebene in Muna sagen: Wir gehen erst zurück, wenn es zu Hause sicher ist.",
+    "q": [
+     6
+    ]
+   }
+  ],
+  "eckdaten": {
+   "beginn": {
+    "text": "2009",
+    "hinweis": "Aufstand von Boko Haram",
+    "q": [
+     2,
+     3
+    ]
+   },
+   "rechte": [
+    {
+     "text": "Bewaffnete entführen Schulkinder.",
+     "q": [
+      4
+     ]
+    },
+    {
+     "text": "Der Armee wird vorgeworfen, Gefangene gefoltert und getötet zu haben.",
+     "q": [
+      2
+     ]
+    }
+   ],
+   "zivil": {
+    "text": "rund 14.000",
+    "von": 14447,
+    "bis": null,
+    "hinweis": "",
+    "q": [
+     "U"
+    ]
+   },
+   "soldaten": {
+    "text": "rund 28.000",
+    "von": 27929,
+    "bis": null,
+    "hinweis": "",
+    "q": [
+     "U"
+    ]
+   },
+   "unklar": {
+    "text": "rund 3.400",
+    "von": 3363,
+    "bis": null,
+    "hinweis": "",
+    "q": [
+     "U"
+    ]
+   },
+   "gezaehlt": {
+    "ab": "Juli 2009",
+    "bis": "November 2026",
+    "gebiet": "Borno, Yobe und Adamawa",
+    "gesamt": [
+     42273,
+     57613
+    ]
+   },
+   "anmerkung": "",
+   "quellen": {
+    "U": {
+     "hrsg": "UCDP, Universität Uppsala",
+     "titel": "Georeferenced Event Dataset 26.1 und Monatsdaten bis November 2026 (CC BY 4.0), eigene Auswertung",
+     "datum": "2026-11",
+     "url": "https://ucdp.uu.se/downloads/",
+     "kontext": "Forschungsprogramm in Schweden, das seit Jahrzehnten Kriegstote zählt."
+    }
+   },
+   "stand": "2026-12-23"
+  },
+  "zuletzt": [
+   {
+    "d": "2026-12-02",
+    "ort": [
+     "Süd-Borno",
+     1010.5,
+     418.8
+    ],
+    "q": [
+     {
+      "h": "Daily Trust",
+      "d": "2026-12-04",
+      "k": "Nigerianische Tageszeitung; spricht mit Bewohnern und dem Senator der Region.",
+      "u": "https://dailytrust.com/b-haram-kills-11-burns-houses-as-troops-neutralise-22-terrorists-in-borno/"
+     }
+    ],
+    "st": 6,
+    "satz": {
+     "$": "/text/verlauf/stationen/6/satz"
+    },
+    "mehr": "Rund 40 Häuser brannten. Am selben Tag explodierte auf einer Straße in Borno eine Sprengfalle. Die Zeitung Daily Trust nennt zusammen elf Tote.",
+    "offen": "Wie viele Menschen entführt wurden. Die Angaben stammen von Bewohnern und ungenannten Quellen, eine amtliche Erklärung fehlte."
+   },
+   {
+    "d": "2026-12-22",
+    "ort": [
+     "Mussa",
+     1010.5,
+     417.7
+    ],
+    "q": [
+     {
+      "h": "Premium Times",
+      "d": "2026-12-22",
+      "k": "Nigerianisches Recherchemedium; wertet Videos der Entführer aus, die Familien erhalten haben.",
+      "u": "https://www.premiumtimesng.com/news/headlines/934016-abducted-borno-students-teacher-beg-tinubu-zulum-for-rescue-in-new-videos.html"
+     }
+    ],
+    "satz": "Neue Videos zeigen entführte Schulkinder und eine Lehrerin. Sie bitten den Präsidenten um Rettung.",
+    "mehr": "Bewaffnete hatten die Kinder im Mai und im Sommer aus Schulen in Mussa und Lassa verschleppt. Laut der Schulbehörde sind noch 36 Schüler gefangen.",
+    "offen": "Wie viele es genau sind. Die Angaben gehen auseinander. Eltern sagen, für andere Kinder habe die Regierung mehr getan."
+   }
+  ],
+  "alt": "Borno",
+  "vl": "Nigeria",
+  "vo": "Borno"
+ },
+ "karte": {
+  "id": "nigeria-nordost",
+  "name": {
+   "$": "/text/name"
+  },
+  "land": {
+   "$": "/text/land"
+  },
+  "region": {
+   "$": "/text/region"
+  },
+  "art": {
+   "$": "/text/art"
+  },
+  "art2": {
+   "$": "/text/art2"
+  },
+  "kurz": {
+   "$": "/text/kurz"
+  },
+  "stand_datum": {
+   "$": "/text/stand_datum"
+  },
+  "beginn_jahr": {
+   "$": "/text/beginn_jahr"
+  },
+  "x": 1011.6,
+  "y": 411,
+  "bekannt": false,
+  "krise": "krieg",
+  "karte": {
+   "wer": "Armee VS Boko Haram und ISWAP",
+   "seit": {
+    "$": "/text/eckdaten/beginn/text"
+   },
+   "warum": "Boko Haram entstand 2002 um einen islamistischen Prediger. 2009 griff die Gruppe Polizeiwachen an, Sicherheitskräfte töteten ihn. Seither kämpft sie gegen den Staat, 2016 spaltete sich ISWAP ab.",
+   "tote": "Belegt: rund 14.000 Zivilisten, rund 28.000 Kämpfer.",
+   "folgen": "Rund 2,4 Millionen Vertriebene. Hunger fast auf der höchsten Stufe."
+  },
+  "folgen": [
+   "hunger",
+   "flucht"
+  ],
+  "neu": "2026-12-22",
+  "sb": 47,
+  "nz": {
+   "d": "2026-12-22",
+   "k": "Neue Videos entführter Kinder",
+   "o": {
+    "$": "/text/name"
+   }
+  },
+  "alt": {
+   "$": "/text/alt"
+  },
+  "vl": {
+   "$": "/text/vl"
+  },
+  "vo": {
+   "$": "/text/vo"
+  }
+ },
+ "teilen": {
+  "id": "nigeria-nordost",
+  "name": {
+   "$": "/text/name"
+  },
+  "land": {
+   "$": "/text/land"
+  },
+  "stand": {
+   "$": "/text/stand_datum"
+  },
+  "x": 1011.6,
+  "y": 411,
+  "seit": {
+   "$": "/text/eckdaten/beginn/text"
+  },
+  "wer": {
+   "$": "/karte/karte/wer"
+  },
+  "warum": {
+   "$": "/karte/karte/warum"
+  },
+  "worum": {
+   "$": "/text/verlauf/worum"
+  },
+  "q": [
+   "Human Rights Watch",
+   "International Crisis Group"
+  ],
+  "st": [
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/0/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/0/satz"
+    },
+    "q": [
+     "Human Rights Watch"
+    ],
+    "f": null,
+    "p": []
+   },
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/1/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/1/satz"
+    },
+    "q": [
+     "Human Rights Watch",
+     "International Crisis Group"
+    ],
+    "f": {
+     "d": "nigeria-nordost/1/0",
+     "cap": "Sambisa-Wald, März 2017: Hubschrauber der nigerianischen Armee bei einer Übung.",
+     "von": "Hussaina Muhammad (VOA)",
+     "liz": "gemeinfrei",
+     "a": 1
+    },
+    "p": [
+     [
+      1000.3,
+      410.9
+     ],
+     [
+      1002.4,
+      408.8
+     ],
+     [
+      1008,
+      428.4
+     ],
+     [
+      1010.8,
+      412.3
+     ],
+     [
+      1012.2,
+      410.2
+     ],
+     [
+      1017.8,
+      406
+     ]
+    ]
+   },
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/2/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/2/satz"
+    },
+    "q": [
+     "Human Rights Watch"
+    ],
+    "f": {
+     "d": "nigeria-nordost/2/0",
+     "cap": "Nigeria, August 2015: Frauen und Kinder nach ihrer Befreiung aus der Gewalt von Boko Haram.",
+     "von": "VOA",
+     "liz": "gemeinfrei",
+     "a": 0
+    },
+    "p": [
+     [
+      998.9,
+      401.8
+     ],
+     [
+      1000.3,
+      402.5
+     ],
+     [
+      1000.3,
+      409.5
+     ],
+     [
+      1000.3,
+      410.9
+     ],
+     [
+      1000.3,
+      412.3
+     ],
+     [
+      1001,
+      410.9
+     ],
+     [
+      1001,
+      413
+     ],
+     [
+      1001.7,
+      410.9
+     ],
+     [
+      1001.7,
+      414.4
+     ],
+     [
+      1002.4,
+      408.8
+     ],
+     [
+      1002.4,
+      410.9
+     ],
+     [
+      1002.4,
+      413
+     ],
+     [
+      1002.4,
+      415.1
+     ],
+     [
+      1003.1,
+      415.1
+     ],
+     [
+      1003.8,
+      408.1
+     ],
+     [
+      1003.8,
+      416.5
+     ],
+     [
+      1003.8,
+      427
+     ],
+     [
+      1004.5,
+      413.7
+     ],
+     [
+      1004.5,
+      426.3
+     ],
+     [
+      1005.2,
+      401.8
+     ],
+     [
+      1005.2,
+      410.9
+     ],
+     [
+      1005.2,
+      412.3
+     ],
+     [
+      1005.2,
+      413
+     ],
+     [
+      1005.2,
+      414.4
+     ],
+     [
+      1005.2,
+      424.2
+     ],
+     [
+      1005.9,
+      400.4
+     ],
+     [
+      1005.9,
+      403.2
+     ],
+     [
+      1005.9,
+      415.8
+     ],
+     [
+      1005.9,
+      416.5
+     ],
+     [
+      1005.9,
+      417.2
+     ],
+     [
+      1005.9,
+      417.9
+     ],
+     [
+      1005.9,
+      422.1
+     ],
+     [
+      1005.9,
+      435.4
+     ],
+     [
+      1006.6,
+      410.9
+     ],
+     [
+      1006.6,
+      412.3
+     ],
+     [
+      1006.6,
+      416.5
+     ],
+     [
+      1006.6,
+      417.2
+     ],
+     [
+      1006.6,
+      417.9
+     ],
+     [
+      1006.6,
+      418.6
+     ],
+     [
+      1006.6,
+      419.3
+     ],
+     [
+      1006.6,
+      420.7
+     ],
+     [
+      1006.6,
+      427.7
+     ],
+     [
+      1007.3,
+      412.3
+     ],
+     [
+      1007.3,
+      417.9
+     ],
+     [
+      1007.3,
+      420
+     ],
+     [
+      1008,
+      400.4
+     ],
+     [
+      1008,
+      402.5
+     ],
+     [
+      1008,
+      410.2
+     ],
+     [
+      1008,
+      411.6
+     ],
+     [
+      1008,
+      412.3
+     ],
+     [
+      1008,
+      413.7
+     ],
+     [
+      1008,
+      417.2
+     ],
+     [
+      1008,
+      417.9
+     ],
+     [
+      1008,
+      419.3
+     ],
+     [
+      1008,
+      420
+     ],
+     [
+      1008,
+      422.8
+     ],
+     [
+      1008,
+      428.4
+     ],
+     [
+      1008,
+      429.8
+     ],
+     [
+      1008.7,
+      407.4
+     ],
+     [
+      1008.7,
+      410.2
+     ],
+     [
+      1008.7,
+      410.9
+     ],
+     [
+      1008.7,
+      411.6
+     ],
+     [
+      1008.7,
+      412.3
+     ],
+     [
+      1008.7,
+      418.6
+     ],
+     [
+      1008.7,
+      420.7
+     ],
+     [
+      1008.7,
+      422.1
+     ],
+     [
+      1009.4,
+      415.1
+     ],
+     [
+      1009.4,
+      415.8
+     ],
+     [
+      1009.4,
+      417.2
+     ],
+     [
+      1009.4,
+      417.9
+     ],
+     [
+      1009.4,
+      418.6
+     ],
+     [
+      1009.4,
+      422.1
+     ],
+     [
+      1010.1,
+      399
+     ],
+     [
+      1010.1,
+      405.3
+     ],
+     [
+      1010.1,
+      410.2
+     ],
+     [
+      1010.1,
+      413
+     ],
+     [
+      1010.1,
+      414.4
+     ],
+     [
+      1010.1,
+      415.1
+     ],
+     [
+      1010.1,
+      415.8
+     ],
+     [
+      1010.1,
+      417.2
+     ],
+     [
+      1010.1,
+      418.6
+     ],
+     [
+      1010.1,
+      420.7
+     ],
+     [
+      1010.8,
+      397.6
+     ],
+     [
+      1010.8,
+      408.8
+     ],
+     [
+      1010.8,
+      411.6
+     ],
+     [
+      1010.8,
+      412.3
+     ],
+     [
+      1010.8,
+      413
+     ],
+     [
+      1010.8,
+      415.1
+     ],
+     [
+      1010.8,
+      418.6
+     ],
+     [
+      1010.8,
+      420
+     ],
+     [
+      1010.8,
+      420.7
+     ],
+     [
+      1010.8,
+      421.4
+     ],
+     [
+      1010.8,
+      422.1
+     ],
+     [
+      1010.8,
+      422.8
+     ],
+     [
+      1011.5,
+      397.6
+     ],
+     [
+      1011.5,
+      403.2
+     ],
+     [
+      1011.5,
+      405.3
+     ],
+     [
+      1011.5,
+      406.7
+     ],
+     [
+      1011.5,
+      407.4
+     ],
+     [
+      1011.5,
+      410.2
+     ],
+     [
+      1011.5,
+      410.9
+     ],
+     [
+      1011.5,
+      411.6
+     ],
+     [
+      1011.5,
+      414.4
+     ],
+     [
+      1011.5,
+      417.9
+     ],
+     [
+      1011.5,
+      419.3
+     ],
+     [
+      1011.5,
+      420.7
+     ],
+     [
+      1012.2,
+      396.9
+     ],
+     [
+      1012.2,
+      401.8
+     ],
+     [
+      1012.2,
+      403.9
+     ],
+     [
+      1012.2,
+      404.6
+     ],
+     [
+      1012.2,
+      405.3
+     ],
+     [
+      1012.2,
+      409.5
+     ],
+     [
+      1012.2,
+      410.2
+     ],
+     [
+      1012.2,
+      410.9
+     ],
+     [
+      1012.2,
+      417.9
+     ],
+     [
+      1012.2,
+      420
+     ],
+     [
+      1012.2,
+      420.7
+     ],
+     [
+      1012.2,
+      421.4
+     ],
+     [
+      1012.2,
+      423.5
+     ],
+     [
+      1012.2,
+      424.9
+     ]
+    ]
+   },
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/3/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/3/satz"
+    },
+    "q": [
+     "International Crisis Group"
+    ],
+    "f": {
+     "d": "nigeria-nordost/3/0",
+     "cap": "Maiduguri, August 2016: Vertriebene warten in einem Lager.",
+     "von": "VOA",
+     "liz": "gemeinfrei",
+     "a": 0
+    },
+    "p": [
+     [
+      1002.4,
+      408.8
+     ],
+     [
+      1003.8,
+      408.1
+     ],
+     [
+      1003.8,
+      416.5
+     ],
+     [
+      1004.5,
+      407.4
+     ],
+     [
+      1004.5,
+      415.8
+     ],
+     [
+      1005.9,
+      400.4
+     ],
+     [
+      1005.9,
+      403.2
+     ],
+     [
+      1005.9,
+      417.2
+     ],
+     [
+      1006.6,
+      410.9
+     ],
+     [
+      1006.6,
+      411.6
+     ],
+     [
+      1006.6,
+      415.8
+     ],
+     [
+      1006.6,
+      417.2
+     ],
+     [
+      1006.6,
+      419.3
+     ],
+     [
+      1006.6,
+      427.7
+     ],
+     [
+      1007.3,
+      412.3
+     ],
+     [
+      1007.3,
+      415.1
+     ],
+     [
+      1007.3,
+      427.7
+     ],
+     [
+      1007.3,
+      428.4
+     ],
+     [
+      1008,
+      402.5
+     ],
+     [
+      1008,
+      410.2
+     ],
+     [
+      1008,
+      427.7
+     ],
+     [
+      1008.7,
+      410.2
+     ],
+     [
+      1008.7,
+      410.9
+     ],
+     [
+      1009.4,
+      399
+     ],
+     [
+      1009.4,
+      403.9
+     ],
+     [
+      1009.4,
+      415.1
+     ],
+     [
+      1009.4,
+      415.8
+     ],
+     [
+      1009.4,
+      417.2
+     ],
+     [
+      1009.4,
+      422.1
+     ],
+     [
+      1010.1,
+      399
+     ],
+     [
+      1010.1,
+      409.5
+     ],
+     [
+      1010.1,
+      416.5
+     ],
+     [
+      1010.1,
+      417.2
+     ],
+     [
+      1010.1,
+      418.6
+     ],
+     [
+      1010.8,
+      410.2
+     ],
+     [
+      1010.8,
+      411.6
+     ],
+     [
+      1010.8,
+      412.3
+     ],
+     [
+      1010.8,
+      413
+     ],
+     [
+      1010.8,
+      414.4
+     ],
+     [
+      1010.8,
+      416.5
+     ],
+     [
+      1010.8,
+      417.2
+     ],
+     [
+      1011.5,
+      410.9
+     ],
+     [
+      1011.5,
+      416.5
+     ],
+     [
+      1011.5,
+      417.2
+     ],
+     [
+      1011.5,
+      417.9
+     ],
+     [
+      1012.2,
+      396.9
+     ],
+     [
+      1012.2,
+      401.8
+     ],
+     [
+      1012.2,
+      405.3
+     ],
+     [
+      1012.2,
+      409.5
+     ],
+     [
+      1012.2,
+      410.2
+     ],
+     [
+      1012.2,
+      417.9
+     ],
+     [
+      1012.2,
+      418.6
+     ],
+     [
+      1012.9,
+      396.2
+     ],
+     [
+      1012.9,
+      398.3
+     ],
+     [
+      1012.9,
+      409.5
+     ],
+     [
+      1012.9,
+      410.9
+     ],
+     [
+      1012.9,
+      411.6
+     ],
+     [
+      1012.9,
+      415.1
+     ],
+     [
+      1012.9,
+      415.8
+     ],
+     [
+      1012.9,
+      416.5
+     ],
+     [
+      1012.9,
+      417.2
+     ],
+     [
+      1013.6,
+      398.3
+     ],
+     [
+      1013.6,
+      407.4
+     ],
+     [
+      1013.6,
+      414.4
+     ],
+     [
+      1013.6,
+      415.1
+     ],
+     [
+      1013.6,
+      417.9
+     ],
+     [
+      1014.3,
+      399.7
+     ],
+     [
+      1014.3,
+      401.8
+     ],
+     [
+      1014.3,
+      403.9
+     ],
+     [
+      1014.3,
+      404.6
+     ],
+     [
+      1014.3,
+      406
+     ],
+     [
+      1014.3,
+      408.8
+     ],
+     [
+      1014.3,
+      409.5
+     ],
+     [
+      1014.3,
+      413.7
+     ],
+     [
+      1014.3,
+      415.1
+     ],
+     [
+      1014.3,
+      415.8
+     ],
+     [
+      1014.3,
+      417.2
+     ],
+     [
+      1015,
+      403.2
+     ],
+     [
+      1015,
+      408.1
+     ],
+     [
+      1015,
+      410.2
+     ],
+     [
+      1015,
+      412.3
+     ],
+     [
+      1015,
+      413
+     ],
+     [
+      1015,
+      414.4
+     ],
+     [
+      1015,
+      415.1
+     ],
+     [
+      1015,
+      416.5
+     ],
+     [
+      1015.7,
+      401.8
+     ],
+     [
+      1015.7,
+      402.5
+     ],
+     [
+      1015.7,
+      406
+     ],
+     [
+      1015.7,
+      408.8
+     ],
+     [
+      1015.7,
+      413
+     ],
+     [
+      1015.7,
+      413.7
+     ],
+     [
+      1015.7,
+      415.1
+     ],
+     [
+      1016.4,
+      407.4
+     ],
+     [
+      1016.4,
+      408.1
+     ],
+     [
+      1016.4,
+      409.5
+     ],
+     [
+      1016.4,
+      410.2
+     ],
+     [
+      1016.4,
+      413
+     ],
+     [
+      1016.4,
+      413.7
+     ],
+     [
+      1017.1,
+      409.5
+     ],
+     [
+      1017.1,
+      410.9
+     ],
+     [
+      1017.1,
+      411.6
+     ],
+     [
+      1017.1,
+      412.3
+     ],
+     [
+      1017.1,
+      413
+     ],
+     [
+      1017.1,
+      413.7
+     ],
+     [
+      1017.1,
+      414.4
+     ],
+     [
+      1017.8,
+      406
+     ],
+     [
+      1017.8,
+      407.4
+     ],
+     [
+      1017.8,
+      412.3
+     ],
+     [
+      1017.8,
+      413.7
+     ],
+     [
+      1018.5,
+      406
+     ],
+     [
+      1018.5,
+      406.7
+     ],
+     [
+      1018.5,
+      413.7
+     ],
+     [
+      1019.2,
+      406.7
+     ],
+     [
+      1019.2,
+      408.1
+     ]
+    ]
+   },
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/4/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/4/satz"
+    },
+    "q": [
+     "Human Rights Watch",
+     "Al Jazeera"
+    ],
+    "f": null,
+    "p": [
+     [
+      1002.4,
+      408.8
+     ],
+     [
+      1003.1,
+      400.4
+     ],
+     [
+      1003.1,
+      403.2
+     ],
+     [
+      1003.8,
+      408.1
+     ],
+     [
+      1004.5,
+      400.4
+     ],
+     [
+      1004.5,
+      438.2
+     ],
+     [
+      1005.2,
+      401.8
+     ],
+     [
+      1005.2,
+      412.3
+     ],
+     [
+      1005.2,
+      413
+     ],
+     [
+      1005.2,
+      414.4
+     ],
+     [
+      1005.9,
+      400.4
+     ],
+     [
+      1005.9,
+      401.1
+     ],
+     [
+      1005.9,
+      410.9
+     ],
+     [
+      1005.9,
+      414.4
+     ],
+     [
+      1005.9,
+      415.8
+     ],
+     [
+      1006.6,
+      410.9
+     ],
+     [
+      1006.6,
+      414.4
+     ],
+     [
+      1006.6,
+      415.1
+     ],
+     [
+      1006.6,
+      417.9
+     ],
+     [
+      1006.6,
+      418.6
+     ],
+     [
+      1007.3,
+      410.2
+     ],
+     [
+      1007.3,
+      412.3
+     ],
+     [
+      1007.3,
+      414.4
+     ],
+     [
+      1008,
+      400.4
+     ],
+     [
+      1008,
+      402.5
+     ],
+     [
+      1008,
+      411.6
+     ],
+     [
+      1008,
+      413.7
+     ],
+     [
+      1008,
+      414.4
+     ],
+     [
+      1008.7,
+      402.5
+     ],
+     [
+      1008.7,
+      409.5
+     ],
+     [
+      1008.7,
+      410.2
+     ],
+     [
+      1008.7,
+      414.4
+     ],
+     [
+      1009.4,
+      403.9
+     ],
+     [
+      1009.4,
+      410.2
+     ],
+     [
+      1009.4,
+      415.1
+     ],
+     [
+      1009.4,
+      417.2
+     ],
+     [
+      1009.4,
+      418.6
+     ],
+     [
+      1010.1,
+      405.3
+     ],
+     [
+      1010.1,
+      407.4
+     ],
+     [
+      1010.1,
+      410.2
+     ],
+     [
+      1010.1,
+      413.7
+     ],
+     [
+      1010.1,
+      414.4
+     ],
+     [
+      1010.1,
+      416.5
+     ],
+     [
+      1010.1,
+      417.2
+     ],
+     [
+      1010.1,
+      417.9
+     ],
+     [
+      1010.1,
+      420
+     ],
+     [
+      1010.1,
+      420.7
+     ],
+     [
+      1010.8,
+      408.8
+     ],
+     [
+      1010.8,
+      409.5
+     ],
+     [
+      1010.8,
+      411.6
+     ],
+     [
+      1010.8,
+      412.3
+     ],
+     [
+      1010.8,
+      413
+     ],
+     [
+      1010.8,
+      418.6
+     ],
+     [
+      1011.5,
+      406
+     ],
+     [
+      1011.5,
+      408.8
+     ],
+     [
+      1011.5,
+      409.5
+     ],
+     [
+      1011.5,
+      410.2
+     ],
+     [
+      1011.5,
+      410.9
+     ],
+     [
+      1011.5,
+      419.3
+     ],
+     [
+      1011.5,
+      420
+     ],
+     [
+      1012.2,
+      396.9
+     ],
+     [
+      1012.2,
+      398.3
+     ],
+     [
+      1012.2,
+      401.8
+     ],
+     [
+      1012.2,
+      402.5
+     ],
+     [
+      1012.2,
+      403.9
+     ],
+     [
+      1012.2,
+      405.3
+     ],
+     [
+      1012.2,
+      409.5
+     ],
+     [
+      1012.2,
+      410.2
+     ],
+     [
+      1012.2,
+      418.6
+     ],
+     [
+      1012.9,
+      396.2
+     ],
+     [
+      1012.9,
+      397.6
+     ],
+     [
+      1012.9,
+      398.3
+     ],
+     [
+      1012.9,
+      403.9
+     ],
+     [
+      1012.9,
+      409.5
+     ],
+     [
+      1012.9,
+      413
+     ],
+     [
+      1013.6,
+      398.3
+     ],
+     [
+      1013.6,
+      414.4
+     ],
+     [
+      1014.3,
+      404.6
+     ],
+     [
+      1014.3,
+      409.5
+     ],
+     [
+      1014.3,
+      411.6
+     ],
+     [
+      1014.3,
+      412.3
+     ],
+     [
+      1014.3,
+      413.7
+     ],
+     [
+      1014.3,
+      417.2
+     ],
+     [
+      1014.3,
+      417.9
+     ],
+     [
+      1015,
+      398.3
+     ],
+     [
+      1015,
+      401.1
+     ],
+     [
+      1015,
+      403.2
+     ],
+     [
+      1015,
+      408.8
+     ],
+     [
+      1015,
+      412.3
+     ],
+     [
+      1015,
+      413
+     ],
+     [
+      1015,
+      413.7
+     ],
+     [
+      1015,
+      415.1
+     ],
+     [
+      1015,
+      415.8
+     ],
+     [
+      1015,
+      416.5
+     ],
+     [
+      1015.7,
+      400.4
+     ],
+     [
+      1015.7,
+      402.5
+     ],
+     [
+      1015.7,
+      406
+     ],
+     [
+      1015.7,
+      406.7
+     ],
+     [
+      1015.7,
+      407.4
+     ],
+     [
+      1015.7,
+      408.8
+     ],
+     [
+      1015.7,
+      413
+     ],
+     [
+      1015.7,
+      413.7
+     ],
+     [
+      1015.7,
+      415.1
+     ],
+     [
+      1016.4,
+      400.4
+     ],
+     [
+      1016.4,
+      408.1
+     ],
+     [
+      1016.4,
+      409.5
+     ],
+     [
+      1016.4,
+      413.7
+     ],
+     [
+      1017.1,
+      403.2
+     ],
+     [
+      1017.1,
+      403.9
+     ],
+     [
+      1017.1,
+      404.6
+     ],
+     [
+      1017.1,
+      406.7
+     ],
+     [
+      1017.1,
+      412.3
+     ],
+     [
+      1017.1,
+      414.4
+     ],
+     [
+      1017.8,
+      405.3
+     ],
+     [
+      1017.8,
+      406
+     ],
+     [
+      1017.8,
+      407.4
+     ],
+     [
+      1017.8,
+      413.7
+     ],
+     [
+      1019.2,
+      406.7
+     ]
+    ]
+   },
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/5/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/5/satz"
+    },
+    "q": [
+     "Premium Times"
+    ],
+    "f": null,
+    "p": [
+     [
+      1002.4,
+      408.8
+     ],
+     [
+      1003.1,
+      403.2
+     ],
+     [
+      1003.1,
+      427.7
+     ],
+     [
+      1003.8,
+      401.1
+     ],
+     [
+      1003.8,
+      408.1
+     ],
+     [
+      1003.8,
+      427
+     ],
+     [
+      1003.8,
+      427.7
+     ],
+     [
+      1004.5,
+      400.4
+     ],
+     [
+      1004.5,
+      407.4
+     ],
+     [
+      1004.5,
+      426.3
+     ],
+     [
+      1004.5,
+      427
+     ],
+     [
+      1005.2,
+      401.1
+     ],
+     [
+      1005.2,
+      412.3
+     ],
+     [
+      1005.2,
+      413
+     ],
+     [
+      1005.2,
+      414.4
+     ],
+     [
+      1005.9,
+      400.4
+     ],
+     [
+      1005.9,
+      403.2
+     ],
+     [
+      1005.9,
+      412.3
+     ],
+     [
+      1005.9,
+      413
+     ],
+     [
+      1005.9,
+      417.2
+     ],
+     [
+      1006.6,
+      412.3
+     ],
+     [
+      1006.6,
+      417.2
+     ],
+     [
+      1007.3,
+      412.3
+     ],
+     [
+      1007.3,
+      415.1
+     ],
+     [
+      1007.3,
+      417.9
+     ],
+     [
+      1007.3,
+      418.6
+     ],
+     [
+      1008,
+      400.4
+     ],
+     [
+      1008,
+      410.2
+     ],
+     [
+      1008,
+      417.2
+     ],
+     [
+      1008,
+      417.9
+     ],
+     [
+      1008,
+      419.3
+     ],
+     [
+      1008,
+      428.4
+     ],
+     [
+      1008.7,
+      402.5
+     ],
+     [
+      1008.7,
+      403.2
+     ],
+     [
+      1008.7,
+      410.2
+     ],
+     [
+      1008.7,
+      416.5
+     ],
+     [
+      1008.7,
+      420.7
+     ],
+     [
+      1008.7,
+      422.1
+     ],
+     [
+      1008.7,
+      422.8
+     ],
+     [
+      1009.4,
+      400.4
+     ],
+     [
+      1009.4,
+      411.6
+     ],
+     [
+      1009.4,
+      415.1
+     ],
+     [
+      1009.4,
+      415.8
+     ],
+     [
+      1009.4,
+      417.2
+     ],
+     [
+      1009.4,
+      420.7
+     ],
+     [
+      1009.4,
+      421.4
+     ],
+     [
+      1010.1,
+      399
+     ],
+     [
+      1010.1,
+      405.3
+     ],
+     [
+      1010.1,
+      406.7
+     ],
+     [
+      1010.1,
+      408.1
+     ],
+     [
+      1010.1,
+      410.2
+     ],
+     [
+      1010.1,
+      417.9
+     ],
+     [
+      1010.1,
+      420
+     ],
+     [
+      1010.1,
+      420.7
+     ],
+     [
+      1010.1,
+      421.4
+     ],
+     [
+      1010.8,
+      399
+     ],
+     [
+      1010.8,
+      410.2
+     ],
+     [
+      1010.8,
+      411.6
+     ],
+     [
+      1010.8,
+      412.3
+     ],
+     [
+      1010.8,
+      417.2
+     ],
+     [
+      1010.8,
+      419.3
+     ],
+     [
+      1010.8,
+      420
+     ],
+     [
+      1011.5,
+      399
+     ],
+     [
+      1011.5,
+      406.7
+     ],
+     [
+      1011.5,
+      408.8
+     ],
+     [
+      1011.5,
+      409.5
+     ],
+     [
+      1011.5,
+      410.2
+     ],
+     [
+      1011.5,
+      411.6
+     ],
+     [
+      1011.5,
+      417.9
+     ],
+     [
+      1012.2,
+      403.9
+     ],
+     [
+      1012.2,
+      405.3
+     ],
+     [
+      1012.2,
+      409.5
+     ],
+     [
+      1012.2,
+      410.2
+     ],
+     [
+      1012.2,
+      411.6
+     ],
+     [
+      1012.2,
+      418.6
+     ],
+     [
+      1012.9,
+      396.2
+     ],
+     [
+      1012.9,
+      397.6
+     ],
+     [
+      1012.9,
+      398.3
+     ],
+     [
+      1012.9,
+      403.2
+     ],
+     [
+      1012.9,
+      410.9
+     ],
+     [
+      1012.9,
+      413
+     ],
+     [
+      1012.9,
+      417.9
+     ],
+     [
+      1012.9,
+      422.1
+     ],
+     [
+      1013.6,
+      397.6
+     ],
+     [
+      1013.6,
+      398.3
+     ],
+     [
+      1013.6,
+      399
+     ],
+     [
+      1013.6,
+      403.2
+     ],
+     [
+      1013.6,
+      410.9
+     ],
+     [
+      1013.6,
+      411.6
+     ],
+     [
+      1013.6,
+      414.4
+     ],
+     [
+      1013.6,
+      415.8
+     ],
+     [
+      1013.6,
+      417.2
+     ],
+     [
+      1014.3,
+      399.7
+     ],
+     [
+      1014.3,
+      401.8
+     ],
+     [
+      1014.3,
+      403.9
+     ],
+     [
+      1014.3,
+      409.5
+     ],
+     [
+      1014.3,
+      412.3
+     ],
+     [
+      1014.3,
+      417.2
+     ],
+     [
+      1015,
+      399.7
+     ],
+     [
+      1015,
+      412.3
+     ],
+     [
+      1015,
+      413
+     ],
+     [
+      1015,
+      414.4
+     ],
+     [
+      1015,
+      415.1
+     ],
+     [
+      1015,
+      415.8
+     ],
+     [
+      1015.7,
+      400.4
+     ],
+     [
+      1015.7,
+      401.8
+     ],
+     [
+      1015.7,
+      402.5
+     ],
+     [
+      1015.7,
+      406
+     ],
+     [
+      1015.7,
+      413
+     ],
+     [
+      1015.7,
+      413.7
+     ],
+     [
+      1015.7,
+      415.1
+     ],
+     [
+      1016.4,
+      403.9
+     ],
+     [
+      1016.4,
+      405.3
+     ],
+     [
+      1016.4,
+      406
+     ],
+     [
+      1016.4,
+      407.4
+     ],
+     [
+      1016.4,
+      412.3
+     ],
+     [
+      1016.4,
+      413
+     ],
+     [
+      1016.4,
+      413.7
+     ],
+     [
+      1017.1,
+      403.2
+     ],
+     [
+      1017.1,
+      404.6
+     ]
+    ]
+   },
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/6/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/6/satz"
+    },
+    "q": [
+     "Daily Trust"
+    ],
+    "f": null,
+    "p": [
+     [
+      1002.4,
+      408.8
+     ],
+     [
+      1003.1,
+      403.2
+     ],
+     [
+      1003.1,
+      427.7
+     ],
+     [
+      1003.8,
+      401.1
+     ],
+     [
+      1003.8,
+      408.1
+     ],
+     [
+      1003.8,
+      427
+     ],
+     [
+      1003.8,
+      427.7
+     ],
+     [
+      1004.5,
+      400.4
+     ],
+     [
+      1004.5,
+      407.4
+     ],
+     [
+      1004.5,
+      426.3
+     ],
+     [
+      1004.5,
+      427
+     ],
+     [
+      1005.2,
+      401.1
+     ],
+     [
+      1005.2,
+      412.3
+     ],
+     [
+      1005.2,
+      413
+     ],
+     [
+      1005.2,
+      414.4
+     ],
+     [
+      1005.9,
+      400.4
+     ],
+     [
+      1005.9,
+      403.2
+     ],
+     [
+      1005.9,
+      412.3
+     ],
+     [
+      1005.9,
+      413
+     ],
+     [
+      1005.9,
+      417.2
+     ],
+     [
+      1006.6,
+      412.3
+     ],
+     [
+      1006.6,
+      417.2
+     ],
+     [
+      1007.3,
+      412.3
+     ],
+     [
+      1007.3,
+      415.1
+     ],
+     [
+      1007.3,
+      417.9
+     ],
+     [
+      1007.3,
+      418.6
+     ],
+     [
+      1008,
+      400.4
+     ],
+     [
+      1008,
+      410.2
+     ],
+     [
+      1008,
+      417.2
+     ],
+     [
+      1008,
+      417.9
+     ],
+     [
+      1008,
+      419.3
+     ],
+     [
+      1008,
+      428.4
+     ],
+     [
+      1008.7,
+      402.5
+     ],
+     [
+      1008.7,
+      403.2
+     ],
+     [
+      1008.7,
+      410.2
+     ],
+     [
+      1008.7,
+      416.5
+     ],
+     [
+      1008.7,
+      420.7
+     ],
+     [
+      1008.7,
+      422.1
+     ],
+     [
+      1008.7,
+      422.8
+     ],
+     [
+      1009.4,
+      400.4
+     ],
+     [
+      1009.4,
+      411.6
+     ],
+     [
+      1009.4,
+      415.1
+     ],
+     [
+      1009.4,
+      415.8
+     ],
+     [
+      1009.4,
+      417.2
+     ],
+     [
+      1009.4,
+      420.7
+     ],
+     [
+      1009.4,
+      421.4
+     ],
+     [
+      1010.1,
+      399
+     ],
+     [
+      1010.1,
+      405.3
+     ],
+     [
+      1010.1,
+      406.7
+     ],
+     [
+      1010.1,
+      408.1
+     ],
+     [
+      1010.1,
+      410.2
+     ],
+     [
+      1010.1,
+      417.9
+     ],
+     [
+      1010.1,
+      420
+     ],
+     [
+      1010.1,
+      420.7
+     ],
+     [
+      1010.1,
+      421.4
+     ],
+     [
+      1010.8,
+      399
+     ],
+     [
+      1010.8,
+      410.2
+     ],
+     [
+      1010.8,
+      411.6
+     ],
+     [
+      1010.8,
+      412.3
+     ],
+     [
+      1010.8,
+      417.2
+     ],
+     [
+      1010.8,
+      419.3
+     ],
+     [
+      1010.8,
+      420
+     ],
+     [
+      1011.5,
+      399
+     ],
+     [
+      1011.5,
+      406.7
+     ],
+     [
+      1011.5,
+      408.8
+     ],
+     [
+      1011.5,
+      409.5
+     ],
+     [
+      1011.5,
+      410.2
+     ],
+     [
+      1011.5,
+      411.6
+     ],
+     [
+      1011.5,
+      417.9
+     ],
+     [
+      1012.2,
+      403.9
+     ],
+     [
+      1012.2,
+      405.3
+     ],
+     [
+      1012.2,
+      409.5
+     ],
+     [
+      1012.2,
+      410.2
+     ],
+     [
+      1012.2,
+      411.6
+     ],
+     [
+      1012.2,
+      418.6
+     ],
+     [
+      1012.9,
+      396.2
+     ],
+     [
+      1012.9,
+      397.6
+     ],
+     [
+      1012.9,
+      398.3
+     ],
+     [
+      1012.9,
+      403.2
+     ],
+     [
+      1012.9,
+      410.9
+     ],
+     [
+      1012.9,
+      413
+     ],
+     [
+      1012.9,
+      417.9
+     ],
+     [
+      1012.9,
+      422.1
+     ],
+     [
+      1013.6,
+      397.6
+     ],
+     [
+      1013.6,
+      398.3
+     ],
+     [
+      1013.6,
+      399
+     ],
+     [
+      1013.6,
+      403.2
+     ],
+     [
+      1013.6,
+      410.9
+     ],
+     [
+      1013.6,
+      411.6
+     ],
+     [
+      1013.6,
+      414.4
+     ],
+     [
+      1013.6,
+      415.8
+     ],
+     [
+      1013.6,
+      417.2
+     ],
+     [
+      1014.3,
+      399.7
+     ],
+     [
+      1014.3,
+      401.8
+     ],
+     [
+      1014.3,
+      403.9
+     ],
+     [
+      1014.3,
+      409.5
+     ],
+     [
+      1014.3,
+      412.3
+     ],
+     [
+      1014.3,
+      417.2
+     ],
+     [
+      1015,
+      399.7
+     ],
+     [
+      1015,
+      412.3
+     ],
+     [
+      1015,
+      413
+     ],
+     [
+      1015,
+      414.4
+     ],
+     [
+      1015,
+      415.1
+     ],
+     [
+      1015,
+      415.8
+     ],
+     [
+      1015.7,
+      400.4
+     ],
+     [
+      1015.7,
+      401.8
+     ],
+     [
+      1015.7,
+      402.5
+     ],
+     [
+      1015.7,
+      406
+     ],
+     [
+      1015.7,
+      413
+     ],
+     [
+      1015.7,
+      413.7
+     ],
+     [
+      1015.7,
+      415.1
+     ],
+     [
+      1016.4,
+      403.9
+     ],
+     [
+      1016.4,
+      405.3
+     ],
+     [
+      1016.4,
+      406
+     ],
+     [
+      1016.4,
+      407.4
+     ],
+     [
+      1016.4,
+      412.3
+     ],
+     [
+      1016.4,
+      413
+     ],
+     [
+      1016.4,
+      413.7
+     ],
+     [
+      1017.1,
+      403.2
+     ],
+     [
+      1017.1,
+      404.6
+     ]
+    ]
+   }
+  ],
+  "tote": [
+   {
+    "k": "Zivilisten",
+    "t": {
+     "$": "/text/eckdaten/zivil/text"
+    },
+    "h": ""
+   },
+   {
+    "k": "Soldaten und Kämpfer",
+    "t": {
+     "$": "/text/eckdaten/soldaten/text"
+    },
+    "h": ""
+   },
+   {
+    "k": "Nicht zuzuordnen",
+    "t": {
+     "$": "/text/eckdaten/unklar/text"
+    },
+    "h": ""
+   }
+  ],
+  "totq": [
+   "UCDP"
+  ],
+  "zeitraum": "Juli 2009 bis November 2026, Borno, Yobe und Adamawa",
+  "anm": "",
+  "totst": {
+   "$": "/text/eckdaten/stand"
+  },
+  "narr": [
+   {
+    "n": {
+     "$": "/text/verlauf/gruppen/1/name"
+    },
+    "t": {
+     "$": "/text/narrative/0/konflikt/text"
+    },
+    "q": [
+     "Premium Times"
+    ]
+   },
+   {
+    "n": {
+     "$": "/text/verlauf/gruppen/2/name"
+    },
+    "t": {
+     "$": "/text/narrative/1/konflikt/text"
+    },
+    "q": [
+     "International Crisis Group"
+    ]
+   },
+   {
+    "n": {
+     "$": "/text/verlauf/gruppen/3/name"
+    },
+    "t": {
+     "$": "/text/narrative/2/konflikt/text"
+    },
+    "q": [
+     "Al Jazeera"
+    ]
+   }
+  ],
+  "n": [
+   [
+    "Maiduguri",
+    1011.8,
+    410
+   ],
+   [
+    "Bama",
+    1014.8,
+    412.3
+   ],
+   [
+    "Dikwa",
+    1016.1,
+    408.5
+   ]
+  ],
+  "alt": {
+   "$": "/text/alt"
+  },
+  "vl": {
+   "$": "/text/vl"
+  },
+  "vo": {
+   "$": "/text/vo"
+  }
+ },
+ "suche": {
+  "g": [
+   "Alte Kämpfergruppe",
+   "Neue Kämpfergruppe",
+   "Regierung und Armee"
+  ],
+  "w": "Ableger Abordnung Abuja Aufnahmen Aussöhnung Babagana Bama Begründung Bezirken Borno Botschaft Engagement Entwicklungsorganisation Geräte Güter Heimatort Hunger-Notfall Hunger-Warndienst ISWAP Kamerun Kämpfergruppe Lassa Maiduguri Marte Missbrauch Mohammed Muna Mussa Nordost Notfall Polizeiwachen Prediger Premium Punkten Regierungsgebäude Reichweite Rettung Sache Schließung Schulkinder Stufen Times UN-Hilfsaufruf Umsiedlung Versöhnung Vertreibungskrisen Video Videos Vorhersage Wahlbehörde Wasserversorgung Willen Witwe Würde Yusuf Zulum Öffentlichkeit"
+ }
+}

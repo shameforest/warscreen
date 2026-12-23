@@ -1,0 +1,1311 @@
+{
+ "id": "syrien-nordost",
+ "text": {
+  "id": "syrien-nordost",
+  "name": "Syrien, Nordosten",
+  "land": "Syrien",
+  "region": "Naher Osten und Kaukasus",
+  "lat": 36.6,
+  "lon": 40.4,
+  "alltag_land": "Syrien",
+  "art": "zuflucht",
+  "art2": "schwebe",
+  "kurz": "Im Nordosten Syriens warten Tausende Familien seit 2019 auf die Rückkehr nach Ras al-Ain. In vielen ihrer Häuser wohnen inzwischen andere.",
+  "beginn_jahr": 2019,
+  "dauer_worte": "Ein Kind, das während der Flucht geboren wurde, geht heute zur Schule",
+  "reichweite": "region",
+  "verlauf": {
+   "wo": "Syrien liegt im Nahen Osten. Die Stadt Ras al-Ain liegt im Nordosten an der Grenze zur Türkei.",
+   "worum": "Tausende Familien wollen zurück, aber in vielen ihrer Häuser wohnen jetzt andere.",
+   "menschen": "Viele leben in Lagern und Schulen. Jetzt im Winter fehlt dort Brennstoff zum Heizen.",
+   "bleibt": "Viele heutige Bewohner wurden selbst vertrieben. Es ist offen, wohin sie gehen und wer sie entschädigt.",
+   "gruppen": [
+    {
+     "k": "vertriebene",
+     "typ": "menschen",
+     "name": "Vertriebene Familien",
+     "wer": "Sie lebten in der Stadt Ras al-Ain und warten seit 2019 auf die Rückkehr.",
+     "will": "Sie wollen sicher nach Hause und dass ihre Häuser frei werden.",
+     "q": [
+      1,
+      3,
+      6
+     ],
+     "helfer": [
+      {
+       "wer": "Opferverband Synergy",
+       "womit": "Er sammelt Beweise und fordert Schutz und Entschädigung.",
+       "grund": "Er sagt: Eine Rückkehr muss sicher und würdig sein.",
+       "eigen": null,
+       "q": [
+        6
+       ],
+       "kurz": "Opferverband",
+       "ab": 2026
+      }
+     ],
+     "anders": null
+    },
+    {
+     "k": "bewohner",
+     "typ": "menschen",
+     "name": "Heutige Bewohner",
+     "wer": "Viele wurden selbst vertrieben. Andere gehören zu Familien früherer Kämpfer.",
+     "will": "Laut einem Komitee der Vertriebenen wollen sie erst eine Entschädigung.",
+     "q": [
+      1,
+      2,
+      3
+     ],
+     "helfer": [
+      {
+       "wer": "Kein Helfer bekannt",
+       "womit": "Laut einem Komitee der Vertriebenen wollen sie erst Geld, dann ausziehen. Niemand habe darauf geantwortet.",
+       "grund": null,
+       "eigen": null,
+       "q": [
+        1
+       ],
+       "kurz": null
+      }
+     ],
+     "anders": null
+    },
+    {
+     "k": "tuerkei",
+     "typ": "ausland",
+     "name": "Türkei",
+     "wer": "Das Nachbarland griff 2019 mit syrischen Milizen das kurdisch geführte Bündnis SDF an.",
+     "will": "Sie sah das Bündnis als Ableger der kurdischen Partei PKK.",
+     "q": [
+      2,
+      5
+     ],
+     "helfer": [
+      {
+       "wer": "Verbündete syrische Milizen",
+       "womit": "Sie kämpften 2019 an der Seite der Türkei. Heute gehören sie zu Syriens Armee.",
+       "grund": null,
+       "eigen": null,
+       "q": [
+        2,
+        5
+       ],
+       "kurz": "Syrische Milizen",
+       "ab": 2019
+      }
+     ],
+     "anders": {
+      "text": "Amerika kämpfte zusammen mit dem kurdisch geführten Bündnis gegen den „Islamischen Staat“. Die Türkei bekämpfte dieses Bündnis. Heute wollen beide, dass es im Staat aufgeht.",
+      "q": [
+       5
+      ]
+     }
+    },
+    {
+     "k": "regierung",
+     "typ": "regierung",
+     "name": "Regierung Syriens",
+     "wer": "Die neue Regierung sitzt in der Hauptstadt Damaskus.",
+     "will": "Sie sagt, erst müssten die heutigen Bewohner ausziehen.",
+     "q": [
+      2,
+      5
+     ],
+     "helfer": [
+      {
+       "wer": "Türkei",
+       "womit": "Sie ist einer der engsten Verbündeten und bildet Syriens Armee aus.",
+       "grund": "Die Türkei sagt: Syrien soll sicher werden und Terrorgruppen bekämpfen.",
+       "eigen": null,
+       "q": [
+        5,
+        12
+       ],
+       "kurz": null,
+       "ab": 2025
+      },
+      {
+       "wer": "Amerika und Golfstaaten",
+       "womit": "Sie unterstützen den neuen Präsidenten. Strafen gegen Syrien fielen weg.",
+       "grund": null,
+       "eigen": "Fachleute sagen: Mit ihm wollen sie Irans Einfluss bremsen.",
+       "q": [
+        5
+       ],
+       "kurz": "USA, Golfstaaten",
+       "ab": 2025
+      },
+      {
+       "wer": "EU und Deutschland",
+       "womit": "Sie geben Geld für den Wiederaufbau Syriens.",
+       "grund": "Die Bundesregierung sagt: Erst wenn der Staat überall gilt, wird Syrien ruhig.",
+       "eigen": "Abgeordnete werfen Deutschland vor, es gehe ihm vor allem um Abschiebungen.",
+       "q": [
+        10
+       ],
+       "kurz": "EU und Deutschland",
+       "ab": 2025
+      }
+     ],
+     "anders": {
+      "text": "Viele Kurden wollen ihre Gebiete selbst verwalten. Amerika bremste im Januar den Angriff der Regierung. Es verlangt aber auch, dass die Kurden in den Staat eintreten.",
+      "q": [
+       5
+      ]
+     }
+    }
+   ],
+   "stationen": [
+    {
+     "jahr": "2019",
+     "satz": "Die Türkei greift an und nimmt Ras al-Ain ein. Tausende Familien verlieren ihr Zuhause.",
+     "warum": "Dort herrschen kurdische Kämpfer. Die Türkei sieht in ihnen einen Ableger einer kurdischen Partei.",
+     "q": [
+      2,
+      5
+     ],
+     "lage": [
+      [
+       "tuerkei",
+       "gewalt",
+       "vertriebene"
+      ]
+     ],
+     "nr": "0",
+     "beginn": "Türkischer Angriff",
+     "text": "2019 greift die Türkei mit syrischen Milizen den Nordosten Syriens an und nimmt Ras al-Ain ein. Dort herrschen kurdisch geführte Kräfte, in denen die Türkei einen Ableger der PKK sieht. Tausende Familien verlieren ihr Zuhause [2][5]."
+    },
+    {
+     "jahr": "Januar 2026",
+     "satz": "Truppen der Regierung in Damaskus nehmen den größten Teil des Gebiets der kurdisch geführten Truppen ein.",
+     "warum": null,
+     "q": [
+      5
+     ],
+     "lage": [
+      [
+       "regierung",
+       "druck",
+       "bewohner"
+      ]
+     ],
+     "nr": "n0",
+     "text": "Die meisten können jahrelang nicht zurück [2]. Im Januar 2026 nimmt die neue Regierung in Damaskus den größten Teil des übrigen kurdisch geführten Gebiets ein [5]."
+    },
+    {
+     "jahr": "2026",
+     "satz": "Syriens neue Regierung übernimmt große Teile des Nordostens. Danach beginnt die Rückkehr.",
+     "warum": null,
+     "q": [
+      5,
+      6
+     ],
+     "lage": [
+      [
+       "regierung",
+       "hilfe",
+       "vertriebene"
+      ]
+     ],
+     "nr": "1",
+     "text": "Ende Januar einigen sich beide Seiten: Die kurdisch geführten Kräfte sollen im Staat aufgehen [5]. Danach beginnt die Rückkehr der Vertriebenen [6]."
+    },
+    {
+     "jahr": "2026",
+     "satz": "Erste Familien fahren heim. Es gibt Gewalt, und etwa fünfzig Familien gehen wieder.",
+     "warum": "Ein Opferverband spricht von Angriffen, die Sicherheitskräfte von einer Schlägerei.",
+     "q": [
+      6
+     ],
+     "lage": [],
+     "nr": "2",
+     "text": "Im August fahren erste Familien heim. Es kommt zu Gewalt, etwa fünfzig Familien gehen wieder. Ein Opferverband spricht von Angriffen, die Sicherheitskräfte von einer Schlägerei [6]."
+    },
+    {
+     "jahr": "2026",
+     "satz": "Die Rückkehr stockt. In die Stadt selbst fährt zurzeit niemand heim.",
+     "warum": "Die Behörden sagen, erst müssten dort andere Familien ausziehen.",
+     "q": [
+      1,
+      2,
+      4
+     ],
+     "lage": [
+      [
+       "vertriebene",
+       "streit",
+       "bewohner"
+      ],
+      [
+       "regierung",
+       "hilfe",
+       "vertriebene"
+      ]
+     ],
+     "nr": "3",
+     "text": "Nun stockt die Rückkehr. In vielen Häusern wohnen andere Familien. Die Behörden sagen, erst müssten diese ausziehen. In die Stadt selbst fährt zurzeit niemand heim [1][2][4]."
+    },
+    {
+     "jahr": "9. Dezember 2026",
+     "satz": "Der neunte Konvoi bringt Familien nach Hause. Danach stockt die Rückkehr.",
+     "warum": null,
+     "q": [
+      1,
+      11
+     ],
+     "lage": [],
+     "nr": "n1",
+     "text": "Am 9. Dezember bringt der neunte Konvoi noch Familien nach Hause, danach fährt vorerst keiner mehr [1][11]."
+    }
+   ]
+  },
+  "entstehung": "Am 9. Oktober 2019 griff die Türkei mit verbündeten syrischen Milizen den Nordosten Syriens an. Sie nahm unter anderem Ras al-Ain ein, auf Kurdisch Serê Kaniyê [2]. Die Gegend hielten bis dahin die Syrischen Demokratischen Kräfte (SDF), ein kurdisch geführtes Militärbündnis. Die Türkei sah darin einen Ableger der kurdischen Arbeiterpartei PKK [5]. Die meisten früheren Bewohner konnten bis heute nicht zurück [2]. Im Januar 2026 eroberte die neue Regierung in Damaskus den größten Teil des übrigen SDF-Gebiets. Ende Januar einigten sich beide Seiten: Die SDF und ihre Verwaltung sollen im Staat aufgehen [5]. Danach begann die Rückkehr der Vertriebenen. Am 10. August fuhr der erste Konvoi. In Ras al-Ain griffen Bewaffnete vor allem kurdische Rückkehrer an, etwa fünfzig Familien gingen wieder. Das dokumentierte der Opferverband Synergy [6].",
+  "stand": "Am 22. Dezember 2026 meldete das Komitee der Vertriebenen von Ras al-Ain, dass die Rückkehr seit dem neunten Konvoi vom 9. Dezember stockt [1][11]. In Lagern, Schulen und Unterkünften gebe es nur noch Trinkwasser, Heizdiesel sei nicht verteilt. Viele Familien gehen wegen der Kälte oder suchen bessere Schulen, manche mieten Wohnungen [1]. Nach den Angriffen vom August fuhren die Konvois nur noch in Dörfer der Umgebung, nicht in die Stadt [4]. Dort müssen laut Bezirksleiter zuerst andere Vertriebene ausziehen, etwa aus Hasaka und Deir ez-Zor. Am 12. Dezember stellte er dafür einen Plan binnen zehn Tagen in Aussicht [2]. Die SDF haben ihre Auflösung erklärt. Offen sind laut UN die örtliche Verwaltung, die Zukunft der kurdischen Frauenverbände und die Zusagen für die kurdische Sprache [7].",
+  "stand_datum": "2026-12-22",
+  "ausblick": "Der nächste Konvoi könnte am 5. Januar 2027 fahren und wieder in die Stadt selbst führen [1]. Das war schon für Dezember erwartet worden [11]. Das Komitee fürchtet Verzögerungen, weil viele Mitarbeiter des UN-Flüchtlingshilfswerks über den Jahreswechsel frei haben [1]. Entscheidend ist, ob die heutigen Bewohner der Häuser eine Entschädigung oder eine sichere Rückkehr in ihre eigenen Orte bekommen [1][2]. Besserung wäre daran zu erkennen, dass Rückkehrer in der Stadt bleiben und Schulen wieder für Unterricht frei werden.",
+  "umstritten": "Wie viele noch fehlen, ist unklar: ANF nennt rund 14.000 für die Rückkehr registrierte und 4.700 zurückgekehrte Familien [11]. Der Bezirksleiter schätzt, dass noch etwa 12.000 fehlen [2]. Den 10. August schildern Synergy als gezielte Angriffe und die Sicherheitskräfte als Schlägerei [6].",
+  "blickwinkel": [
+   {
+    "wer": "Vertriebene aus Ras al-Ain",
+    "sicht": "Ein Vater von acht Kindern nahm sein Zelt mit ins Heimatdorf, weil sein Haus zerstört ist. Eine Frau im Lager verlangt, dass die Regierung die Häuser räumen lässt. Das staatliche Geld für Rückkehrer reiche vielen nicht für den Wiederaufbau.",
+    "q": [
+     3
+    ]
+   },
+   {
+    "wer": "Kurdische Rückkehrer und der Opferverband Synergy",
+    "sicht": "Nach den Angriffen im August gingen Familien aus Angst wieder fort. Der Verband sagt, es habe an Schutz gefehlt. Schon vorher hatten Vertriebene in einer Umfrage Sicherheit als wichtigste Bedingung für die Rückkehr genannt.",
+    "q": [
+     6
+    ]
+   },
+   {
+    "wer": "Syrische Behörden in Hasaka",
+    "sicht": "Der Bezirksleiter sagt, die Rückkehr hänge vom Auszug der Familien ab, die heute in der Stadt leben. Diese seien gezählt und benachrichtigt. Die Sicherheitskräfte sprachen im August von einer Schlägerei nach einer nicht abgestimmten Rückkehr.",
+    "q": [
+     2,
+     6
+    ]
+   },
+   {
+    "wer": "Familien, die heute in den Häusern leben",
+    "sicht": "Viele von ihnen wurden selbst vertrieben, andere sind Familien früherer protürkischer Kämpfer. Laut dem Komitee wollen sie erst gegen eine Entschädigung ausziehen, darauf habe niemand reagiert. Ihre eigene Stimme fehlt in den ausgewerteten Berichten.",
+    "q": [
+     1,
+     2,
+     3
+    ]
+   }
+  ],
+  "groesse": [
+   {
+    "worte": "Mehr als jeder vierte Mensch, der in der Provinz Hasaka lebt, lebt dort als Vertriebener.",
+    "beleg": {
+     "zahl": "rund 382.000 von etwa 1,4 Millionen Menschen (27 %)",
+     "bezug": "Binnenvertriebene in der Provinz Hasaka, Erhebung der Internationalen Organisation für Migration (IOM), wiedergegeben von der EU-Asylagentur. Erfasst sind alle Vertreibungen, nicht nur die von 2019.",
+     "stand": "2026-04-30",
+     "q": [
+      8
+     ]
+    }
+   },
+   {
+    "worte": "Aus Ras al-Ain und Tell Abyad flohen mindestens so viele Menschen, wie in Kassel leben. Nach höheren Schätzungen waren es fast so viele, wie in Bonn leben.",
+    "beleg": {
+     "zahl": "mehr als 200.000 (UN) bis etwa 300.000 (Menschenrechtsorganisationen)",
+     "bezug": "Vertriebene durch den türkischen Angriff ab dem 9. Oktober 2019. Vergleich: Kassel rund 0,2 Millionen, Bonn rund 0,33 Millionen Einwohner.",
+     "stand": "2026-12-12",
+     "q": [
+      2,
+      4
+     ]
+    }
+   },
+   {
+    "worte": "In einem großen Viertel der Provinzhauptstadt ist nur etwa jede sechste Schule offen. In anderen Schulgebäuden wohnen vertriebene Familien.",
+    "beleg": {
+     "zahl": "2 von 13 Schulen geöffnet, rund 55 Kinder in einer Klasse",
+     "bezug": "Viertel Ghuwairan in der Stadt Hasaka, Angabe eines örtlichen Medienaktivisten. Rechnung: 2 geteilt durch 13 ergibt rund 15 %.",
+     "stand": "2026-12-01",
+     "q": [
+      9
+     ]
+    }
+   }
+  ],
+  "warum": {
+   "text": "Im Januar 2026 war die Region auch in Deutschland Thema, weil Damaskus die kurdisch geführten Gebiete angriff und Kurden weltweit protestierten [5]. Mit dem Abkommen und dem Ende der SDF wirkte die Sache geklärt. Übrig blieb ein zäher Streit um Häuser, Schulen und Ämter, der selten einen Anlass für eine Meldung liefert. Die Vertreibung selbst liegt sieben Jahre zurück. Wer hier von Rückkehr nach Syrien spricht, meint zudem meist Geflüchtete in Deutschland und nicht Vertriebene im eigenen Land. Über die Konvois berichtet auf Deutsch die kurdische Agentur ANF [11]. In großen deutschen Medien fand die Recherche dazu nichts.",
+   "gruende": [
+    "anlass",
+    "dauer",
+    "ueberlagerung"
+   ],
+   "art": "einschätzung"
+  },
+  "deutschland": {
+   "text": "Die Bundesregierung nennt Hasaka als Ort eines Wasserprojekts der KfW mit UNICEF und mehrerer Vorhaben der Entwicklungsagentur GIZ. Ein weiteres GIZ-Vorhaben soll landesweit Wohn-, Land- und Eigentumsrechte stärken. Genau daran hängt die Rückkehr. Ras al-Ain wird nicht eigens genannt [10]."
+  },
+  "deutsch_lesen": [
+   {
+    "medium": "Bundeszentrale für politische Bildung",
+    "titel": "Rojava unter Druck",
+    "datum": "2026-05-27",
+    "url": "https://www.bpb.de/themen/kriege-konflikte/dossier-kriege-konflikte/578048/rojava-unter-druck/"
+   },
+   {
+    "medium": "Rosa-Luxemburg-Stiftung",
+    "titel": "Rojava: Diktatfrieden oder Neubeginn?",
+    "datum": "2026-02-02",
+    "url": "https://www.rosalux.de/news/id/54433/rojava-diktatfrieden-oder-neubeginn"
+   }
+  ],
+  "echo": {
+   "bundestag": {
+    "n": 9,
+    "titel": "„Nordostsyrien oder Rojava“"
+   },
+   "wiki": {
+    "n": 4198,
+    "titel": "Selbstverwaltung von Nord- und Ostsyrien"
+   }
+  },
+  "quellen": [
+   {
+    "n": 1,
+    "titel": "Displaced Sere Kaniye families face worsening conditions as returns stall",
+    "hrsg": "North Press Agency",
+    "datum": "2026-12-22",
+    "url": "https://npasyria.com/en/144836/",
+    "typ": "medien",
+    "kontext": "Agentur aus Nordostsyrien, Gespräch mit dem Sprecher des Vertriebenenkomitees, dessen Sicht überwiegt"
+   },
+   {
+    "n": 2,
+    "titel": "Syria’s Sere Kaniye residents await return as displacement file remains unresolved",
+    "hrsg": "North Press Agency",
+    "datum": "2026-12-12",
+    "url": "https://npasyria.com/en/144568/",
+    "typ": "medien",
+    "kontext": "Interview mit dem Bezirksleiter von Ras al-Ain, der die staatliche Verwaltung vertritt"
+   },
+   {
+    "n": 3,
+    "titel": "Displaced Kurds Return to Destroyed Homes in Northeast Syria",
+    "hrsg": "Voice of America",
+    "datum": "2026-11-06",
+    "url": "https://www.voanews.com/a/displaced-kurds-return-to-destroyed-homes-in-northeast-syria/8219775.html",
+    "typ": "medien",
+    "kontext": "Vom US-Staat finanzierter Sender, Gespräche mit Rückkehrern und Lagerbewohnern vor Ort"
+   },
+   {
+    "n": 4,
+    "titel": "Nearly 400 Syrian families return to Ras Al-Ain countryside",
+    "hrsg": "Shafaq News",
+    "datum": "2026-11-12",
+    "url": "https://shafaq.com/en/Middle-East/Nearly-400-Syrian-families-return-to-Ras-Al-Ain-countryside",
+    "typ": "medien",
+    "kontext": "Irakische Nachrichtenagentur, Zahlen vom Vertriebenenkomitee und den UN"
+   },
+   {
+    "n": 5,
+    "titel": "Rojava unter Druck",
+    "hrsg": "Bundeszentrale für politische Bildung (Gülistan Gürbey)",
+    "datum": "2026-05-27",
+    "url": "https://www.bpb.de/themen/kriege-konflikte/dossier-kriege-konflikte/578048/rojava-unter-druck/",
+    "typ": "forschung",
+    "kontext": "Analyse einer Politikwissenschaftlerin für die staatliche deutsche Bildungsarbeit"
+   },
+   {
+    "n": 6,
+    "titel": "Return Under Threat: Violations Against Returnees to Ras al-Ayn/Serê Kaniyê",
+    "hrsg": "Synergy Association for Victims (Hevdestî)",
+    "datum": "2026-08-26",
+    "url": "https://hevdesti.org/en/?p=6775",
+    "typ": "betroffene",
+    "kontext": "Opferverband aus Nordsyrien, wertet Aussagen, Videos und Fotos aus und vertritt die Vertriebenen"
+   },
+   {
+    "n": 7,
+    "titel": "Remarks by Deputy Special Envoy for Syria to the Security Council",
+    "hrsg": "UN-Hauptabteilung Politische Angelegenheiten (DPPA)",
+    "datum": "2026-12-11",
+    "url": "https://dppa.un.org/en/speeches-and-statements/remarks-by-deputy-special-envoy-for-syria-to-the-security-council-as-delivered",
+    "typ": "un",
+    "kontext": "Rede von Claudio Cordone im Sicherheitsrat, diplomatisch formuliert, die UN wollen vermitteln"
+   },
+   {
+    "n": 8,
+    "titel": "Syria: Security Situation, 2.7.7. Conflict-induced displacement and return (Hasaka)",
+    "hrsg": "Asylagentur der Europäischen Union (EUAA)",
+    "datum": "2026-07",
+    "url": "https://www.euaa.europa.eu/syria-security-situation/277-conflict-induced-displacement-and-return",
+    "typ": "forschung",
+    "kontext": "Länderbericht für europäische Asylbehörden, fasst Zählungen von IOM und UNHCR zusammen"
+   },
+   {
+    "n": 9,
+    "titel": "Textbook Shortages and School Closures Hit al-Hasakah",
+    "hrsg": "Enab Baladi",
+    "datum": "2026-12-01",
+    "url": "https://english.enabbaladi.net/archives/2026/12/textbook-shortages-and-school-closures-hit-al-hasakah/",
+    "typ": "medien",
+    "kontext": "Unabhängiges syrisches Medium, Gespräche mit Schülern und einem örtlichen Medienaktivisten"
+   },
+   {
+    "n": 10,
+    "titel": "Antwort der Bundesregierung auf eine Kleine Anfrage zu Syrien, Drucksache 21/9816",
+    "hrsg": "Deutscher Bundestag",
+    "datum": "2026-12-14",
+    "url": "https://dserver.bundestag.de/btd/21/098/2109816.pdf",
+    "typ": "staat",
+    "kontext": "Antwort auf Fragen der Grünen mit Projektliste, stellt die Sicht der Regierung dar"
+   },
+   {
+    "n": 11,
+    "titel": "Weitere 375 vertriebene Familien aus Serêkaniyê in ihre Heimat zurückgekehrt",
+    "hrsg": "ANF News (deutsche Ausgabe)",
+    "datum": "2026-12-09",
+    "url": "https://deutsch.anf-news.com/rojava-syrien/weitere-375-vertriebene-familien-aus-serekaniye-in-ihre-heimat-zuruckgekehrt-53884",
+    "typ": "medien",
+    "kontext": "Agentur aus dem Umfeld der kurdischen Bewegung, ergreift Partei für die frühere Selbstverwaltung"
+   },
+   {
+    "n": 12,
+    "titel": "Türkiye begins military training, support for Syrian army",
+    "hrsg": "Daily Sabah",
+    "datum": "2025-09-11",
+    "url": "https://www.dailysabah.com/politics/turkiye-begins-military-training-support-for-syrian-army/news",
+    "typ": "medien",
+    "kontext": "Türkische Zeitung, die der Regierung sehr nahesteht. Sie zeigt gut, wie die Regierung selbst denkt."
+   }
+  ],
+  "opfer": null,
+  "narrative": [
+   {
+    "k": "regierung",
+    "konflikt": {
+     "text": "Die Regierung sagt, im August habe es nur eine Schlägerei gegeben.",
+     "q": [
+      2,
+      6
+     ]
+    },
+    "ziele": {
+     "text": "Sie sagt, erst müssten die heutigen Bewohner ausziehen. Die Rückkehr solle geordnet laufen.",
+     "q": [
+      2,
+      6
+     ]
+    },
+    "gegner": null,
+    "unterstuetzer": [
+     {
+      "wer": "Türkei",
+      "konflikt": null,
+      "ziele": {
+       "text": "Die Türkei sagt, Syrien solle sicher werden und Terrorgruppen bekämpfen.",
+       "q": [
+        5,
+        12
+       ]
+      },
+      "gegner": null
+     },
+     {
+      "wer": "EU und Deutschland",
+      "konflikt": null,
+      "ziele": {
+       "text": "Die Bundesregierung sagt, erst wenn der Staat überall gelte, werde Syrien ruhig.",
+       "q": [
+        10
+       ]
+      },
+      "gegner": null
+     }
+    ]
+   },
+   {
+    "k": "tuerkei",
+    "konflikt": null,
+    "ziele": {
+     "text": "Die Türkei will keine kurdischen Kämpfer an ihrer Grenze. Syrien solle ein Staat mit nur einer Armee sein.",
+     "q": [
+      5,
+      12
+     ]
+    },
+    "gegner": {
+     "text": "Sie sagt, das kurdisch geführte Bündnis gehöre zu einer Terrorgruppe aus der Türkei.",
+     "q": [
+      5,
+      12
+     ]
+    },
+    "unterstuetzer": []
+   }
+  ],
+  "befunde": [
+   {
+    "zu": "Vertriebene Familien",
+    "text": "In ihren Häusern wohnen andere Familien. Ein Opferverband hat Angriffe auf Heimkehrer dokumentiert. Die Sicherheitskräfte sprechen von einer Schlägerei.",
+    "q": [
+     2,
+     6
+    ]
+   },
+   {
+    "zu": "Türkei",
+    "text": "Kontakte zum Anführer dieser Gruppe gibt es. Das Bündnis kämpfte auch mit Amerika gegen den „Islamischen Staat“. Fachleute nennen den Angriff rechtswidrig.",
+    "q": [
+     5
+    ]
+   },
+   {
+    "zu": "Regierung Syriens",
+    "text": "In den Häusern wohnen andere Familien. Ein Opferverband hat im August Angriffe auf Heimkehrer dokumentiert.",
+    "q": [
+     2,
+     6
+    ]
+   }
+  ],
+  "stimmen": [
+   {
+    "wer": "Vertriebene Familien",
+    "text": "Sie sagen: Wir wollen nach Hause. Die Regierung soll unsere Häuser räumen lassen und uns schützen.",
+    "q": [
+     3,
+     6
+    ]
+   },
+   {
+    "wer": "Vertriebene Familien",
+    "text": "Seit sieben Jahren leben viele in Lagern, mit Hunger und Kälte. Ihr Komitee sagt: Heimkehr ist ein Recht.",
+    "q": [
+     3
+    ]
+   }
+  ],
+  "eckdaten": {
+   "beginn": {
+    "text": "2019",
+    "hinweis": "Türkischer Angriff",
+    "q": [
+     2,
+     5
+    ]
+   },
+   "rechte": [
+    {
+     "text": "In den Häusern der Vertriebenen wohnen heute andere. Ein Opferverband berichtet von Angriffen auf Heimkehrer.",
+     "q": [
+      2,
+      6
+     ]
+    }
+   ],
+   "zivil": {
+    "text": "rund 570",
+    "von": 567,
+    "bis": null,
+    "hinweis": "",
+    "q": [
+     "U"
+    ]
+   },
+   "soldaten": {
+    "text": "rund 2.300",
+    "von": 2333,
+    "bis": null,
+    "hinweis": "",
+    "q": [
+     "U"
+    ]
+   },
+   "gezaehlt": {
+    "ab": "Oktober 2019",
+    "bis": "November 2026",
+    "gebiet": "Provinzen Hasaka und Rakka",
+    "gesamt": [
+     2953,
+     3369
+    ]
+   },
+   "anmerkung": "",
+   "quellen": {
+    "U": {
+     "hrsg": "UCDP, Universität Uppsala",
+     "titel": "Georeferenced Event Dataset 26.1 und Monatsdaten bis November 2026 (CC BY 4.0), eigene Auswertung",
+     "datum": "2026-11",
+     "url": "https://ucdp.uu.se/downloads/",
+     "kontext": "Forschungsprogramm in Schweden, das seit Jahrzehnten Kriegstote zählt."
+    }
+   },
+   "stand": "2026-12-23"
+  },
+  "zuletzt": [
+   {
+    "d": "2026-12-09",
+    "ort": [
+     "Ras al-Ain",
+     1145.9,
+     232.7
+    ],
+    "q": [
+     {
+      "h": "North Press Agency",
+      "d": "2026-12-22",
+      "k": "Agentur aus Nordostsyrien, Gespräch mit dem Sprecher des Vertriebenenkomitees, dessen Sicht überwiegt",
+      "u": "https://npasyria.com/en/144836/"
+     },
+     {
+      "h": "ANF News (deutsche Ausgabe)",
+      "d": "2026-12-09",
+      "k": "Agentur aus dem Umfeld der kurdischen Bewegung, ergreift Partei für die frühere Selbstverwaltung",
+      "u": "https://deutsch.anf-news.com/rojava-syrien/weitere-375-vertriebene-familien-aus-serekaniye-in-ihre-heimat-zuruckgekehrt-53884"
+     }
+    ],
+    "st": 5,
+    "satz": {
+     "$": "/text/verlauf/stationen/5/satz"
+    },
+    "mehr": "Das Komitee der Vertriebenen sagt, in den Lagern gebe es nur noch Trinkwasser. Diesel zum Heizen sei nicht verteilt worden. Viele Familien ziehen wegen der Kälte weg.",
+    "offen": "Wann es weitergeht. Das Komitee hält einen nächsten Konvoi am 5. Januar für möglich. Wer für besetzte Häuser entschädigt wird, ist nicht geklärt."
+   }
+  ],
+  "alt": "Nordostsyrien",
+  "vl": "Syrien",
+  "vo": "Nordosten"
+ },
+ "karte": {
+  "id": "syrien-nordost",
+  "name": {
+   "$": "/text/name"
+  },
+  "land": {
+   "$": "/text/land"
+  },
+  "region": {
+   "$": "/text/region"
+  },
+  "art": {
+   "$": "/text/art"
+  },
+  "art2": {
+   "$": "/text/art2"
+  },
+  "kurz": {
+   "$": "/text/kurz"
+  },
+  "stand_datum": {
+   "$": "/text/stand_datum"
+  },
+  "beginn_jahr": {
+   "$": "/text/beginn_jahr"
+  },
+  "x": 1147.7,
+  "y": 234.3,
+  "bekannt": false,
+  "krise": "folgen",
+  "karte": {
+   "wer": "Türkei und verbündete Milizen VS Kurdisch geführte SDF;;Betroffen: Vertriebene Familien",
+   "seit": {
+    "$": "/text/eckdaten/beginn/text"
+   },
+   "warum": "Die Türkei sieht in der SDF einen Ableger der kurdischen PKK. 2019 griff sie an und nahm Ras al-Ain ein. 2026 einigten sich SDF und Syriens Regierung, doch in vielen Häusern wohnen inzwischen andere.",
+   "tote": "Belegt: rund 570 Zivilisten, rund 2.300 Kämpfer.",
+   "folgen": "Mehr als 200.000 Menschen wurden damals vertrieben."
+  },
+  "folgen": [
+   "flucht"
+  ],
+  "neu": "2026-12-22",
+  "sb": 60,
+  "nz": {
+   "d": "2026-12-09",
+   "k": "Rückkehr stockt",
+   "o": {
+    "$": "/text/name"
+   }
+  },
+  "alt": {
+   "$": "/text/alt"
+  },
+  "vl": {
+   "$": "/text/vl"
+  },
+  "vo": {
+   "$": "/text/vo"
+  }
+ },
+ "teilen": {
+  "id": "syrien-nordost",
+  "name": {
+   "$": "/text/name"
+  },
+  "land": {
+   "$": "/text/land"
+  },
+  "stand": {
+   "$": "/text/stand_datum"
+  },
+  "x": 1147.7,
+  "y": 234.3,
+  "seit": {
+   "$": "/text/eckdaten/beginn/text"
+  },
+  "wer": {
+   "$": "/karte/karte/wer"
+  },
+  "warum": {
+   "$": "/karte/karte/warum"
+  },
+  "worum": {
+   "$": "/text/verlauf/worum"
+  },
+  "q": [
+   "North Press Agency",
+   "Bundeszentrale für politische Bildung",
+   "Synergy Association for Victims"
+  ],
+  "st": [
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/0/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/0/satz"
+    },
+    "q": [
+     "North Press Agency",
+     "Bundeszentrale für politische Bildung"
+    ],
+    "f": {
+     "d": "syrien-nordost/0/0",
+     "cap": "Baghus, 12. Februar 2019: kurdisch geführte Truppen im Kampf gegen den IS.",
+     "von": "VOA",
+     "liz": "gemeinfrei",
+     "a": 0
+    },
+    "p": [
+     [
+      1138.9,
+      233.8
+     ],
+     [
+      1138.9,
+      239.4
+     ],
+     [
+      1139.6,
+      233.8
+     ],
+     [
+      1139.6,
+      234.5
+     ],
+     [
+      1139.6,
+      235.2
+     ],
+     [
+      1139.6,
+      235.9
+     ],
+     [
+      1140.3,
+      233.8
+     ],
+     [
+      1140.3,
+      235.2
+     ],
+     [
+      1140.3,
+      235.9
+     ],
+     [
+      1140.3,
+      239.4
+     ],
+     [
+      1140.3,
+      240.8
+     ],
+     [
+      1141,
+      234.5
+     ],
+     [
+      1141,
+      235.2
+     ],
+     [
+      1141,
+      235.9
+     ],
+     [
+      1141,
+      238.7
+     ],
+     [
+      1141.7,
+      235.2
+     ],
+     [
+      1141.7,
+      235.9
+     ],
+     [
+      1142.4,
+      235.9
+     ],
+     [
+      1143.8,
+      235.2
+     ],
+     [
+      1143.8,
+      239.4
+     ],
+     [
+      1144.5,
+      233.1
+     ],
+     [
+      1144.5,
+      233.8
+     ],
+     [
+      1144.5,
+      240.1
+     ],
+     [
+      1145.2,
+      233.1
+     ],
+     [
+      1145.2,
+      238
+     ],
+     [
+      1145.9,
+      232.4
+     ],
+     [
+      1145.9,
+      233.1
+     ],
+     [
+      1145.9,
+      234.5
+     ],
+     [
+      1146.6,
+      232.4
+     ],
+     [
+      1146.6,
+      233.1
+     ],
+     [
+      1146.6,
+      233.8
+     ],
+     [
+      1146.6,
+      234.5
+     ],
+     [
+      1147.3,
+      232.4
+     ],
+     [
+      1147.3,
+      233.1
+     ],
+     [
+      1147.3,
+      233.8
+     ],
+     [
+      1148.7,
+      231
+     ],
+     [
+      1148.7,
+      233.1
+     ],
+     [
+      1148.7,
+      235.9
+     ],
+     [
+      1149.4,
+      235.2
+     ],
+     [
+      1150.1,
+      231
+     ],
+     [
+      1150.1,
+      235.2
+     ],
+     [
+      1150.1,
+      236.6
+     ],
+     [
+      1150.1,
+      238
+     ],
+     [
+      1150.1,
+      240.1
+     ],
+     [
+      1150.8,
+      235.9
+     ],
+     [
+      1151.5,
+      231.7
+     ],
+     [
+      1151.5,
+      235.9
+     ],
+     [
+      1151.5,
+      238
+     ],
+     [
+      1152.9,
+      231.7
+     ],
+     [
+      1152.9,
+      233.1
+     ],
+     [
+      1155.7,
+      230.3
+     ]
+    ]
+   },
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/1/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/1/satz"
+    },
+    "q": [
+     "Bundeszentrale für politische Bildung"
+    ],
+    "f": {
+     "d": "syrien-nordost/1/0",
+     "cap": "Nordosten Syriens, 31. Oktober 2024: Streife der kurdisch geführten Truppen mit US-Soldaten.",
+     "von": "U.S. Army photo by Staff Sgt. Emma Scearce",
+     "liz": "gemeinfrei",
+     "a": 1
+    },
+    "p": [
+     [
+      1141,
+      238.7
+     ],
+     [
+      1141.7,
+      235.9
+     ],
+     [
+      1143.1,
+      233.8
+     ],
+     [
+      1143.1,
+      240.1
+     ],
+     [
+      1147.3,
+      235.2
+     ],
+     [
+      1149.4,
+      235.2
+     ],
+     [
+      1150.1,
+      238
+     ],
+     [
+      1155,
+      232.4
+     ]
+    ]
+   },
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/2/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/2/satz"
+    },
+    "q": [
+     "Bundeszentrale für politische Bildung",
+     "Synergy Association for Victims"
+    ],
+    "f": {
+     "d": "syrien-nordost/2/0",
+     "cap": "Nordosten Syriens, 12. Dezember 2024: Panzerwagen in einer Kleinstadt.",
+     "von": "U.S. Army photo by Sgt. Keyona Smith",
+     "liz": "gemeinfrei",
+     "a": 1
+    },
+    "p": [
+     [
+      1141,
+      238.7
+     ],
+     [
+      1141.7,
+      235.9
+     ],
+     [
+      1143.1,
+      233.8
+     ],
+     [
+      1143.1,
+      240.1
+     ],
+     [
+      1147.3,
+      235.2
+     ],
+     [
+      1149.4,
+      235.2
+     ],
+     [
+      1150.1,
+      238
+     ],
+     [
+      1155,
+      232.4
+     ]
+    ]
+   },
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/3/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/3/satz"
+    },
+    "q": [
+     "Synergy Association for Victims"
+    ],
+    "f": null,
+    "p": [
+     [
+      1141,
+      238.7
+     ],
+     [
+      1141.7,
+      235.9
+     ],
+     [
+      1143.1,
+      233.8
+     ],
+     [
+      1143.1,
+      240.1
+     ],
+     [
+      1147.3,
+      235.2
+     ],
+     [
+      1149.4,
+      235.2
+     ],
+     [
+      1150.1,
+      238
+     ],
+     [
+      1155,
+      232.4
+     ]
+    ]
+   },
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/4/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/4/satz"
+    },
+    "q": [
+     "North Press Agency",
+     "Shafaq News"
+    ],
+    "f": null,
+    "p": [
+     [
+      1141,
+      238.7
+     ],
+     [
+      1141.7,
+      235.9
+     ],
+     [
+      1143.1,
+      233.8
+     ],
+     [
+      1143.1,
+      240.1
+     ],
+     [
+      1147.3,
+      235.2
+     ],
+     [
+      1149.4,
+      235.2
+     ],
+     [
+      1150.1,
+      238
+     ],
+     [
+      1155,
+      232.4
+     ]
+    ]
+   },
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/5/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/5/satz"
+    },
+    "q": [
+     "North Press Agency",
+     "ANF News"
+    ],
+    "f": null,
+    "p": [
+     [
+      1141,
+      238.7
+     ],
+     [
+      1141.7,
+      235.9
+     ],
+     [
+      1143.1,
+      233.8
+     ],
+     [
+      1143.1,
+      240.1
+     ],
+     [
+      1147.3,
+      235.2
+     ],
+     [
+      1149.4,
+      235.2
+     ],
+     [
+      1150.1,
+      238
+     ],
+     [
+      1155,
+      232.4
+     ]
+    ]
+   }
+  ],
+  "tote": [
+   {
+    "k": "Zivilisten",
+    "t": {
+     "$": "/text/eckdaten/zivil/text"
+    },
+    "h": ""
+   },
+   {
+    "k": "Soldaten und Kämpfer",
+    "t": {
+     "$": "/text/eckdaten/soldaten/text"
+    },
+    "h": ""
+   }
+  ],
+  "totq": [
+   "UCDP"
+  ],
+  "zeitraum": "Oktober 2019 bis November 2026, Provinzen Hasaka und Rakka",
+  "anm": "",
+  "totst": {
+   "$": "/text/eckdaten/stand"
+  },
+  "narr": [
+   {
+    "n": {
+     "$": "/text/verlauf/gruppen/3/name"
+    },
+    "t": {
+     "$": "/text/narrative/0/konflikt/text"
+    },
+    "q": [
+     "North Press Agency",
+     "Synergy Association for Victims"
+    ]
+   }
+  ],
+  "n": [
+   [
+    "Ras al-Ain",
+    1145.9,
+    232.7
+   ],
+   [
+    "Hasaka",
+    1149.6,
+    235
+   ]
+  ],
+  "alt": {
+   "$": "/text/alt"
+  },
+  "vl": {
+   "$": "/text/vl"
+  },
+  "vo": {
+   "$": "/text/vo"
+  }
+ },
+ "suche": {
+  "g": [
+   "Türkei",
+   "Regierung Syriens"
+  ],
+  "w": "Ableger Abyad Arbeiterpartei Auflösung Aussicht Auszug Bedingung Bezirksleiter Brennstoff Damaskus Deir EU-Asylagentur Eigentumsrechte Entwicklungsagentur Erfasst Erste Frauenverbände GIZ-Vorhaben Genau Ghuwairan Golfstaaten Hasaka Heimatdorf Heimkehrer Heizdiesel Heizen Heutige Irans Jahreswechsel Kaniyê Kontakte Konvoi Konvois Kurden Kurdisch Kurdische Kälte Land- Medienaktivisten Menschenrechtsorganisationen Militärbündnis Mitarbeiter Nordostens Nordostsyrien Opferverband Provinzhauptstadt Rechnung SDF-Gebiets Sache Schlägerei Schulgebäuden Serê Sprache Stimme Synergy Syriens Syrische Syrischen Tell Terrorgruppe Umfrage Vertreibungen Verzögerungen Vorhaben Wasserprojekts Wohn- Zelt Übrig"
+ }
+}

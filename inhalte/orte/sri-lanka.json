@@ -1,0 +1,2014 @@
+{
+ "id": "sri-lanka",
+ "text": {
+  "id": "sri-lanka",
+  "name": "Sri Lanka, Chemmani und die Verschwundenen",
+  "land": "Sri Lanka",
+  "region": "Zentral- und Südasien",
+  "lat": 9.65,
+  "lon": 80.1,
+  "alltag_land": "Sri Lanka",
+  "art": "herrschaft",
+  "art2": null,
+  "kurz": "Familien suchen seit dem Bürgerkrieg nach Verschwundenen. Ein Gräberfeld bei Jaffna könnte Antworten geben, doch um seine Deutung wird vor Gericht gestritten.",
+  "beginn_jahr": 1983,
+  "dauer_worte": "Wer zu Beginn sein Kind suchte, ist heute im Rentenalter",
+  "reichweite": "region",
+  "verlauf": {
+   "wo": "Sri Lanka ist eine Insel im Indischen Ozean, südlich von Indien.",
+   "worum": "Familien suchen Angehörige, die im Bürgerkrieg verschwunden sind.",
+   "menschen": "Viele wissen bis heute nicht, was geschah. Manche werden laut Vereinten Nationen überwacht.",
+   "bleibt": "Vor Gericht gibt es Streit um gefundene Gräber. Viele Familien trauen den Behörden nicht.",
+   "gruppen": [
+    {
+     "k": "familien",
+     "typ": "menschen",
+     "name": "Suchende Familien",
+     "wer": "Vor allem Tamilen, eine Minderheit im Land",
+     "will": "Ihr Verband will eine unabhängige Untersuchung aus dem Ausland.",
+     "q": [
+      5,
+      7,
+      8
+     ],
+     "helfer": [
+      {
+       "wer": "Vereinte Nationen",
+       "womit": "Ihr Büro für Menschenrechte prüft das Land und macht Druck auf Angehörige bekannt.",
+       "grund": "Das ist Auftrag der Vereinten Nationen: Ihre Charta verlangt, Frieden zu sichern und bei Not zusammenzuarbeiten.",
+       "eigen": null,
+       "q": [
+        4,
+        12
+       ],
+       "kurz": "Vereinte Nationen",
+       "ab": 2026
+      },
+      {
+       "wer": "Human Rights Watch",
+       "womit": "Die Gruppe sammelt Berichte. Sie fordert von anderen Ländern Hilfe bei Tests an Knochen.",
+       "grund": null,
+       "eigen": null,
+       "q": [
+        5,
+        9
+       ],
+       "kurz": "Menschenrechtler",
+       "ab": 2025
+      }
+     ],
+     "anders": null
+    },
+    {
+     "k": "staat",
+     "typ": "regierung",
+     "name": "Staat Sri Lanka",
+     "wer": "Die Regierung, die Armee und die Geheimdienste",
+     "will": "Die Regierung will Hilfe bei der Technik, verspricht aber keine Untersuchung von außen.",
+     "q": [
+      3,
+      4
+     ],
+     "helfer": [
+      {
+       "wer": "Europäische Union",
+       "womit": "Sri Lanka darf viele Waren billiger in die EU verkaufen.",
+       "grund": "Die EU sagt: Dafür muss Sri Lanka Menschenrechte achten.",
+       "eigen": null,
+       "q": [
+        10
+       ],
+       "kurz": "EU",
+       "ab": 2017
+      },
+      {
+       "wer": "Internationaler Währungsfonds",
+       "womit": "Er leiht dem Staat Geld, seit das Land in einer schweren Krise war.",
+       "grund": null,
+       "eigen": null,
+       "q": [
+        4,
+        10
+       ],
+       "kurz": "Währungsfonds",
+       "ab": 2023
+      },
+      {
+       "wer": "Indien",
+       "womit": "Es schickte 1987 Soldaten. Sie sollten einen Frieden mit den Kämpfern sichern. 1990 zogen sie ab.",
+       "grund": null,
+       "eigen": null,
+       "q": [
+        8
+       ],
+       "kurz": "Indien",
+       "ab": 1987,
+       "bis": 1990
+      }
+     ],
+     "anders": {
+      "text": "Der Verband der Familien will eine Untersuchung von außen. Auch Human Rights Watch drängt andere Länder dazu. Die Regierung sagt nur Hilfe bei der Technik zu.",
+      "q": [
+       3,
+       5,
+       7
+      ]
+     }
+    },
+    {
+     "k": "kaempfer",
+     "typ": "bewaffnete",
+     "name": "Tamilische Kämpfer",
+     "wer": "Sie hießen Tamil Tigers, kurz LTTE. Sie kämpften bis 2009.",
+     "will": "Sie wollten einen eigenen Staat für die Tamilen.",
+     "q": [
+      8
+     ],
+     "helfer": [],
+     "anders": null
+    },
+    {
+     "k": "muslime",
+     "typ": "menschen",
+     "name": "Muslimische Familien",
+     "wer": "Sie leben im Osten. Die tamilischen Kämpfer töteten 1990 Angehörige von ihnen.",
+     "will": "Eine Frau möchte ihre Brüder nach ihrem Glauben begraben.",
+     "q": [
+      8
+     ],
+     "helfer": [],
+     "anders": null
+    }
+   ],
+   "stationen": [
+    {
+     "jahr": "1983",
+     "satz": "Ein Bürgerkrieg beginnt. Er dauert bis 2009.",
+     "warum": "Tamilische Kämpfer wollen einen eigenen Staat für ihre Minderheit.",
+     "q": [
+      8
+     ],
+     "lage": [
+      [
+       "kaempfer",
+       "kampf",
+       "staat"
+      ],
+      [
+       "kaempfer",
+       "gewalt",
+       "muslime"
+      ]
+     ],
+     "nr": "0",
+     "beginn": "Bürgerkrieg, bis 2009",
+     "text": "1983 beginnt in Sri Lanka ein Bürgerkrieg. Die Tamil Tigers kämpfen für einen eigenen Staat der tamilischen Minderheit. Der Krieg dauert bis 2009 [8]."
+    },
+    {
+     "jahr": "1995",
+     "satz": "Die Armee nimmt Ende des Jahres die Halbinsel Jaffna ein.",
+     "warum": null,
+     "q": [
+      6
+     ],
+     "lage": [
+      [
+       "staat",
+       "kampf",
+       "kaempfer"
+      ]
+     ],
+     "nr": "n0",
+     "text": "Zwölf Jahre nach Kriegsbeginn, Ende 1995, nimmt die Armee die Halbinsel Jaffna ein [6]."
+    },
+    {
+     "jahr": "1996",
+     "satz": "Soldaten nehmen auf der Halbinsel Jaffna viele Tamilen fest. Sie tauchen nie wieder auf.",
+     "warum": "Kurz vorher hat die Armee das Gebiet eingenommen.",
+     "q": [
+      6
+     ],
+     "lage": [
+      [
+       "staat",
+       "gewalt",
+       "familien"
+      ],
+      [
+       "kaempfer",
+       "kampf",
+       "staat"
+      ]
+     ],
+     "nr": "1",
+     "text": "Im Jahr darauf nehmen Soldaten dort viele Tamilen fest, von denen seither jede Spur fehlt [6]. Auch die Tamil Tigers entführen und töten Menschen [8]."
+    },
+    {
+     "jahr": "1998",
+     "satz": "Ein verurteilter Soldat sagt vor Gericht, in Chemmani am Rand von Jaffna lägen viele Leichen.",
+     "warum": null,
+     "q": [
+      6
+     ],
+     "lage": [
+      [
+       "familien",
+       "vorwurf",
+       "staat"
+      ]
+     ],
+     "nr": "n1",
+     "text": "Einen Hinweis gibt es 1998: Ein verurteilter Soldat sagt vor Gericht, in Chemmani am Rand von Jaffna lägen viele Leichen. Er habe auf Befehl gehandelt [6]."
+    },
+    {
+     "jahr": "1999",
+     "satz": "Eine erste Grabung bringt Tote ans Licht. Darunter sind junge Männer, die 1996 verschwanden.",
+     "warum": null,
+     "q": [
+      6
+     ],
+     "lage": [],
+     "nr": "n2",
+     "text": "Eine erste Grabung bestätigt 1999, dass dort Tote liegen. Darunter sind junge Männer, die 1996 verschwanden. Dann ruht der Fall [6]."
+    },
+    {
+     "jahr": "2009",
+     "satz": "Der Bürgerkrieg endet nach 26 Jahren.",
+     "warum": null,
+     "q": [
+      8
+     ],
+     "lage": [
+      [
+       "staat",
+       "kampf",
+       "kaempfer"
+      ]
+     ],
+     "nr": "n3",
+     "text": "2009 endet der Krieg nach 26 Jahren [8]. Viele Familien suchen ihre verschwundenen Angehörigen weiter [5]."
+    },
+    {
+     "jahr": "2025",
+     "satz": "Bauarbeiter finden Knochen bei Jaffna. Schon 1999 wurden dort Tote entdeckt.",
+     "warum": null,
+     "q": [
+      5,
+      6
+     ],
+     "lage": [],
+     "nr": "2",
+     "text": "Erst 2025 kommt Bewegung in den Fall: Bauarbeiter stoßen bei Jaffna, wo schon 1999 Tote gefunden wurden, erneut auf Knochen [5][6]."
+    },
+    {
+     "jahr": "2026",
+     "satz": "Fachleute untersuchen die Knochen. Wer die Toten sind, ist noch offen.",
+     "warum": "Ein Forscher hält eine Seuche für möglich. Anwälte der Familien widersprechen.",
+     "q": [
+      2,
+      3
+     ],
+     "lage": [
+      [
+       "familien",
+       "streit",
+       "staat"
+      ]
+     ],
+     "nr": "3",
+     "text": "Fachleute untersuchen die Knochen nun. Wer die Toten sind, ist offen. Ein Forscher hält eine Seuche für möglich, Anwälte der Familien widersprechen [2][3]."
+    }
+   ]
+  },
+  "entstehung": "Von 1983 bis 2009 kämpften die Tamil Tigers (LTTE) für einen eigenen Staat der tamilischen Minderheit [8]. Laut Human Rights Watch ließen Sicherheitskräfte und verbündete Milizen sehr viele Menschen verschwinden, vor allem Tamilen, bei linken Aufständen auch Singhalesen [5]. Ende 1995 nahm die Armee die Halbinsel Jaffna ein. Im Jahr darauf nahmen Soldaten dort zahlreiche Tamilen fest, von denen seither jede Spur fehlt [6]. 1998 sagte ein wegen Mordes verurteilter Soldat vor Gericht aus, in Chemmani am Stadtrand von Jaffna lägen viele Leichen; er habe auf Befehl gehandelt [6]. Eine erste Grabung 1999 brachte Tote ans Licht, darunter junge Männer, die 1996 verschwunden waren. Dann ruhte der Fall [6], bis Bauarbeiter dort 2025 auf Knochen stießen [5]. Auch die LTTE tötete und entführte Menschen, darunter Muslime im Osten [8].",
+  "stand": "Am 18. Dezember 2026 wurden erste Einzelheiten der Knochenuntersuchung in Jaffna bekannt. Seit dem 7. Dezember hatten Fachleute zehn Tage lang Skelette geprüft, schafften aber nur wenige. Ihr Bericht geht allein an das Gericht [2]. Dieses hatte am 14. Dezember erste Schritte eingeleitet, um DNA-Proben von Angehörigen zu nehmen [1]. Umstritten bleibt, was Chemmani ist. Der leitende Archäologe hält eine Seuche oder Naturkatastrophe für möglich [2]. Anwälte der Familien widersprachen, und der Richter will sich auf diesen Bericht allein nicht stützen [3]. Die Regierung wünscht technische Hilfe aus dem Ausland, sagt aber keine internationale Untersuchung zu [3]. Laut UN-Bericht vom September hat das staatliche Büro für Vermisste noch kein Schicksal geklärt, und Geheimdienste überwachen und bedrängen Angehörige weiter [4].",
+  "stand_datum": "2026-12-18",
+  "ausblick": "Am 20. Januar 2027 berät das Gericht weiter. Bis dahin soll das Büro für Vermisste darlegen, wie DNA-Proben nach anerkannten Regeln genommen werden; auch neue Grabungen sind im Gespräch [1]. Offen ist, ob das Gericht die übrigen Knochen untersuchen lässt [2]. Im Herbst 2027 legt das UN-Menschenrechtsbüro seinen nächsten großen Bericht vor; danach muss der Menschenrechtsrat neu über dessen Auftrag entscheiden [11]. Besserung hieße: Tote bekommen Namen, und es gibt Anklagen. Ein schlechtes Zeichen wäre, wenn die Funde im Streit um Gutachten liegen bleiben.",
+  "umstritten": "Wie viele Menschen verschwanden, ist nur geschätzt [5]. In Chemmani ist offen, wer die Toten sind, wann und woran sie starben. Auch die Zahl der geborgenen Skelette weicht je nach Quelle leicht ab [3][5].",
+  "blickwinkel": [
+   {
+    "wer": "Angehörige der Verschwundenen (Verband ARED)",
+    "sicht": "Der Verband aus dem Norden und Osten vertraut keiner Stelle im eigenen Land. Viele Eltern und Verwandte seien gestorben, ohne zu erfahren, was mit den Verschwundenen geschah. Bevor es noch mehr werden, soll eine unabhängige internationale Untersuchung beginnen.",
+    "q": [
+     7
+    ]
+   },
+   {
+    "wer": "Regierung Sri Lankas",
+    "sicht": "Justizminister Harshana Nanayakkara betont, der umstrittene Bericht sei eine archäologische und keine gerichtsmedizinische Arbeit. Woran die Menschen starben, sollten Gerichtsmediziner klären. Hilfe aus dem Ausland sei bei DNA-Tests willkommen.",
+    "q": [
+     3
+    ]
+   },
+   {
+    "wer": "Muslimische Familien im Osten",
+    "sicht": "In Kurukkalmadam lässt ein Gericht nach Muslimen graben, die die LTTE 1990 tötete. Eine Angehörige sagt, auf Gerechtigkeit hoffe sie nicht mehr. Sie möchte ihre Brüder aber nach muslimischem Brauch bestatten können.",
+    "q": [
+     8
+    ]
+   }
+  ],
+  "groesse": [
+   {
+    "worte": "Rechnerisch fehlt in jedem Ort mit vierhundert Einwohnern mindestens ein Mensch, der seit den achtziger Jahren verschwunden ist.",
+    "beleg": {
+     "zahl": "60.000 bis 100.000 Verschwundene (Schätzung)",
+     "bezug": "Rund 22 Millionen Einwohner; geteilt durch die Schätzung ergibt das etwa eine Person je 220 bis 370 Einwohner. Zeitraum: seit den 1980er-Jahren, Kriegsende 2009.",
+     "stand": "2026-09-01",
+     "q": [
+      5
+     ]
+    }
+   },
+   {
+    "worte": "Zwischen dem Verschwinden vieler Menschen in Jaffna und den ersten Schritten zu einer DNA-Probe liegt mehr als ein halbes Berufsleben.",
+    "beleg": {
+     "zahl": "rund 30 Jahre",
+     "bezug": "Festnahmen durch das Militär auf der Halbinsel Jaffna 1996; Gericht leitet im Dezember 2026 erste Schritte für DNA-Proben von Angehörigen ein. Rechnung: 2026 minus 1996.",
+     "stand": "2026-12-14",
+     "q": [
+      1,
+      6
+     ]
+    }
+   },
+   {
+    "worte": "Bei fast jeder zweiten willkürlichen Festnahme, die der staatlichen Menschenrechtskommission bekannt wurde, unternahm die Polizei nichts.",
+    "beleg": {
+     "zahl": "530 von 1.125 Fällen",
+     "bezug": "Fälle willkürlicher Festnahme und Haft, die die staatliche Menschenrechtskommission für 2025 erfasste und den UN meldete; 530 geteilt durch 1.125 ergibt 47 Prozent.",
+     "stand": "2025-12-31",
+     "q": [
+      4
+     ]
+    }
+   }
+  ],
+  "warum": {
+   "text": "Der Krieg endete 2009, seither gilt das Land hier als befriedet. Was danach kam, sind Gerichtstermine, Gutachten und Knochenfunde in kleinen Schritten. Kein einzelner Tag davon trägt eine Meldung. Soldaten, die nach der Grabung von 1999 als Verdächtige galten, sind laut einem Anwalt der Familien bis heute gegen Kaution frei. Die Gerichtsakte sei leer [2]. Auch politisch trat Deutschland zurück: Bei der UN-Resolution zu Sri Lanka gab es um 2022 seine führende Rolle ab [9]. Auf Deutsch fanden sich bei gezielter Suche ein Hintergrundstück des Schweizer Rundfunks und Texte von Human Rights Watch, aber kein Bericht großer deutscher Medien über die Untersuchung im Dezember 2026.",
+   "gruende": [
+    "dauer",
+    "anlass"
+   ],
+   "art": "einschätzung"
+  },
+  "deutschland": {
+   "text": "Deutschland gab bei der UN-Resolution zu Sri Lanka laut Human Rights Watch um 2022 seine führende Rolle ab [9], stellte die Fassung von 2025 aber mit vor [11]. Die EU erlässt Sri Lanka Zölle und verlangt dafür, dass 27 Abkommen etwa zu Menschenrechten gelten [9]. Ihr Prüfbericht von 2026 sieht Fortschritte, nennt die Umsetzung aber langsam und ungleich [10]."
+  },
+  "deutsch_lesen": [
+   {
+    "medium": "SRF",
+    "titel": "Tamilen und Singhalesen: Sri Lanka – ein Land kommt nicht zur Ruhe",
+    "datum": "2024-02-03",
+    "url": "https://www.srf.ch/news/international/tamilen-und-singhalesen-sri-lanka-ein-land-kommt-nicht-zur-ruhe"
+   },
+   {
+    "medium": "Human Rights Watch",
+    "titel": "Gipfeltreffen zwischen Deutschland und Sri Lanka sollte Menschenrechte und Rechenschaftspflicht thematisieren",
+    "datum": "2025-06-10",
+    "url": "https://www.hrw.org/de/news/2025/06/10/gipfeltreffen-zwischen-deutschland-und-sri-lanka-sollte-menschenrechte-und"
+   }
+  ],
+  "echo": {
+   "bundestag": {
+    "n": 3,
+    "titel": "„Sri Lanka“"
+   },
+   "wiki": {
+    "n": null,
+    "text": "Einen eigenen Artikel zu diesem Konflikt haben wir in der deutschen Wikipedia nicht gefunden."
+   }
+  },
+  "quellen": [
+   {
+    "n": 1,
+    "titel": "Chemmani mass grave: Court directs preliminary steps for DNA testing",
+    "hrsg": "Newswire",
+    "datum": "2026-12-16",
+    "url": "https://www.newswire.lk/2026/12/16/chemmani-mass-grave-court-directs-preliminary-steps-for-dna-testing/",
+    "typ": "medien",
+    "kontext": "Privates Nachrichtenportal; gibt eine Mitteilung des staatlichen Büros für Vermisste wieder."
+   },
+   {
+    "n": 2,
+    "titel": "First Chemmani remains analysed as court weighs halting examinations",
+    "hrsg": "Tamil Guardian",
+    "datum": "2026-12-18",
+    "url": "https://www.tamilguardian.com/content/woman-among-chemmani-mass-grave-dead-first-forensic-analysis-concludes",
+    "typ": "betroffene",
+    "kontext": "Tamilisches Nachrichtenportal; stützt sich auf Anwälte der Familien, die dabei waren."
+   },
+   {
+    "n": 3,
+    "titel": "Justice Minister clarifies Chemmani report following controversy over Raj Somadeva’s findings",
+    "hrsg": "Newswire",
+    "datum": "2026-11-21",
+    "url": "https://www.newswire.lk/2026/11/21/justice-minister-clarifies-chemmani-report-following-controversy-over-raj-somadevas-findings/",
+    "typ": "medien",
+    "kontext": "Gibt Aussagen des Justizministers im Parlament wieder, also die Sicht der Regierung."
+   },
+   {
+    "n": 4,
+    "titel": "Situation of human rights in Sri Lanka (A/HRC/63/18)",
+    "hrsg": "UN-Menschenrechtsbüro (OHCHR)",
+    "datum": "2026-09-17",
+    "url": "https://www.ecoi.net/en/file/local/2144795/g2613820.pdf",
+    "typ": "un",
+    "kontext": "Bericht im Auftrag des Menschenrechtsrats; Sri Lanka lehnt die zugrunde liegende Resolution ab."
+   },
+   {
+    "n": 5,
+    "titel": "“Not Genuine with Justice”: Sri Lanka’s Lack of Will to Prosecute Past Abuses",
+    "hrsg": "Human Rights Watch",
+    "datum": "2026-09-01",
+    "url": "https://www.hrw.org/report/2026/09/01/not-genuine-with-justice/sri-lankas-lack-of-will-to-prosecute-past-abuses",
+    "typ": "ngo",
+    "kontext": "Bericht mit Interviews und Akten; HRW wirbt offen für internationale Strafverfolgung."
+   },
+   {
+    "n": 6,
+    "titel": "Chemmani mass grave: Excavation controversies and the quest for justice",
+    "hrsg": "The Morning",
+    "datum": "2026-12-06",
+    "url": "https://www.themorning.lk/articles/Zidjq1jnspbO0iFOX3p8",
+    "typ": "medien",
+    "kontext": "Meinungsbeitrag eines Journalisten aus Colombo; fasst ältere Gerichtsaussagen zusammen."
+   },
+   {
+    "n": 7,
+    "titel": "‘Before we too pass away’: Tamil families appeal to UN over Chemmani mass graves",
+    "hrsg": "Tamil Guardian",
+    "datum": "2026-06-22",
+    "url": "https://www.tamilguardian.com/node/955099",
+    "typ": "betroffene",
+    "kontext": "Tamilisches Nachrichtenportal; gibt den Brief des Angehörigenverbands wieder."
+   },
+   {
+    "n": 8,
+    "titel": "Sri Lanka mass grave revives quest for answers to forgotten Muslim massacre",
+    "hrsg": "Al Jazeera",
+    "datum": "2026-11-26",
+    "url": "https://www.aljazeera.com/news/2026/11/26/sri-lanka-mass-grave-revives-quest-for-answers-to-forgotten-muslim-massacre",
+    "typ": "medien",
+    "kontext": "Reportage mit Überlebenden vor Ort; Sender wird vom Staat Katar finanziert."
+   },
+   {
+    "n": 9,
+    "titel": "Gipfeltreffen zwischen Deutschland und Sri Lanka sollte Menschenrechte und Rechenschaftspflicht thematisieren",
+    "hrsg": "Human Rights Watch",
+    "datum": "2025-06-10",
+    "url": "https://www.hrw.org/de/news/2025/06/10/gipfeltreffen-zwischen-deutschland-und-sri-lanka-sollte-menschenrechte-und",
+    "typ": "ngo",
+    "kontext": "Appell vor dem Besuch des Präsidenten in Berlin; will auf die Bundesregierung einwirken."
+   },
+   {
+    "n": 10,
+    "titel": "GSP+ assessment of Sri Lanka covering the period 2023-2025 (SWD(2026) 192 final)",
+    "hrsg": "EU-Kommission und EU-Außenbeauftragte",
+    "datum": "2026-07-16",
+    "url": "https://data.consilium.europa.eu/doc/document/ST-12037-2026-ADD-9/en/pdf",
+    "typ": "staat",
+    "kontext": "Prüfbericht der EU über Zollvorteile, die sie selbst gewährt."
+   },
+   {
+    "n": 11,
+    "titel": "UNHRC adopts new resolution on Sri Lanka without vote",
+    "hrsg": "Daily FT",
+    "datum": "2025-10-07",
+    "url": "https://www.ft.lk/front-page/UNHRC-adopts-new-resolution-on-Sri-Lanka-without-vote/44-782658",
+    "typ": "medien",
+    "kontext": "Wirtschaftszeitung aus Colombo; fasst Resolution 60/1 und Sri Lankas Ablehnung zusammen."
+   },
+   {
+    "n": 12,
+    "titel": "Charta der Vereinten Nationen, Kapitel I: Ziele und Grundsätze",
+    "hrsg": "Vereinte Nationen",
+    "datum": "1945-06-26",
+    "url": "https://www.un.org/en/about-us/un-charter/chapter-1",
+    "typ": "un",
+    "kontext": "Gründungsvertrag von 1945. Er nennt die Ziele der Vereinten Nationen, nicht diesen Ort."
+   }
+  ],
+  "opfer": null,
+  "narrative": [
+   {
+    "k": "staat",
+    "konflikt": {
+     "text": "Die Regierung sagt, der umstrittene Bericht kläre nicht, woran die Toten starben.",
+     "q": [
+      3
+     ]
+    },
+    "ziele": {
+     "text": "Sie sagt, Ärzte sollten die Todesursache klären. Hilfe von außen bei Tests sei willkommen.",
+     "q": [
+      3
+     ]
+    },
+    "gegner": null,
+    "unterstuetzer": [
+     {
+      "wer": "Europäische Union",
+      "konflikt": null,
+      "ziele": {
+       "text": "Die EU sagt, dafür müsse Sri Lanka Menschenrechte achten.",
+       "q": [
+        10
+       ]
+      },
+      "gegner": null
+     }
+    ]
+   },
+   {
+    "k": "kaempfer",
+    "konflikt": {
+     "text": "Die Kämpfer sagten, Norden und Osten seien die Heimat der Tamilen.",
+     "q": [
+      8
+     ]
+    },
+    "ziele": {
+     "text": "Sie wollten dort einen eigenen Staat.",
+     "q": [
+      8
+     ]
+    },
+    "gegner": null,
+    "unterstuetzer": []
+   }
+  ],
+  "befunde": [
+   {
+    "zu": "Suchende Familien",
+    "text": "Die Vereinten Nationen sagen: Das Amt für Vermisste klärte noch keinen Fall. Geheimdienste überwachen Angehörige.",
+    "q": [
+     4
+    ]
+   },
+   {
+    "zu": "Staat Sri Lanka",
+    "text": "Auch der Richter will sich nicht nur auf diesen Bericht stützen. Geheimdienste setzen Familien unter Druck. Das sagen die Vereinten Nationen.",
+    "q": [
+     3,
+     4
+    ]
+   },
+   {
+    "zu": "Tamilische Kämpfer",
+    "text": "Laut Menschenrechtlern ließ der Staat viele Tamilen verschwinden. Auch die Kämpfer töteten viele Zivilisten.",
+    "q": [
+     5,
+     8
+    ]
+   },
+   {
+    "zu": "Muslimische Familien",
+    "text": "Dass die tamilischen Kämpfer 1990 viele Muslime töteten, ist belegt. Ein Gericht lässt nun nach den Toten graben.",
+    "q": [
+     8
+    ]
+   }
+  ],
+  "stimmen": [
+   {
+    "wer": "Suchende Familien",
+    "text": "Ihr Verband sagt: Wir trauen keiner Stelle im eigenen Land. Fachleute aus dem Ausland sollen alles untersuchen.",
+    "q": [
+     7
+    ]
+   },
+   {
+    "wer": "Suchende Familien",
+    "text": "Viele Angehörige starben, ohne zu erfahren, was mit den Verschwundenen geschah.",
+    "q": [
+     7
+    ]
+   },
+   {
+    "wer": "Muslimische Familien",
+    "text": "Eine Frau sagt: Auf Gerechtigkeit hoffe ich nicht mehr. Ich möchte meine Brüder nach unserem Glauben begraben.",
+    "q": [
+     8
+    ]
+   }
+  ],
+  "eckdaten": {
+   "beginn": {
+    "text": "1983",
+    "hinweis": "Bürgerkrieg, bis 2009",
+    "q": [
+     8
+    ]
+   },
+   "rechte": [
+    {
+     "text": "60.000 bis 100.000 Menschen gelten nach Schätzung als verschwunden, vor allem Tamilen. Auch die LTTE tötete und verschleppte Menschen.",
+     "q": [
+      5,
+      8
+     ]
+    }
+   ],
+   "zivil": {
+    "text": "rund 11.000",
+    "von": 11191,
+    "bis": null,
+    "hinweis": "",
+    "q": [
+     "U"
+    ]
+   },
+   "soldaten": {
+    "text": "rund 53.000",
+    "von": 52948,
+    "bis": null,
+    "hinweis": "",
+    "q": [
+     "U"
+    ]
+   },
+   "gezaehlt": {
+    "ab": "Januar 1989",
+    "bis": "November 2026",
+    "gebiet": "ganzes Land",
+    "gesamt": [
+     65405,
+     80694
+    ]
+   },
+   "anmerkung": "Die Datenbank beginnt 1989. Tote aus den Jahren 1983 bis 1988 fehlen.",
+   "quellen": {
+    "U": {
+     "hrsg": "UCDP, Universität Uppsala",
+     "titel": "Georeferenced Event Dataset 26.1 und Monatsdaten bis November 2026 (CC BY 4.0), eigene Auswertung",
+     "datum": "2026-11",
+     "url": "https://ucdp.uu.se/downloads/",
+     "kontext": "Forschungsprogramm in Schweden, das seit Jahrzehnten Kriegstote zählt."
+    }
+   },
+   "stand": "2026-12-23"
+  },
+  "zuletzt": [
+   {
+    "d": "2026-12-18",
+    "ort": [
+     "Jaffna",
+     1381.1,
+     426.2
+    ],
+    "q": [
+     {
+      "h": "Tamil Guardian",
+      "d": "2026-12-18",
+      "k": "Tamilisches Nachrichtenportal; stützt sich auf Anwälte der Familien, die dabei waren.",
+      "u": "https://www.tamilguardian.com/content/woman-among-chemmani-mass-grave-dead-first-forensic-analysis-concludes"
+     },
+     {
+      "h": "Newswire",
+      "d": "2026-12-16",
+      "k": "Privates Nachrichtenportal; gibt eine Mitteilung des staatlichen Büros für Vermisste wieder.",
+      "u": "https://www.newswire.lk/2026/12/16/chemmani-mass-grave-court-directs-preliminary-steps-for-dna-testing/"
+     }
+    ],
+    "satz": "Fachleute haben die ersten Skelette aus dem Massengrab bei Jaffna untersucht. Eines gehörte wohl einer Frau.",
+    "mehr": "Seit Februar 2025 wurden dort fast 600 Tote geborgen. In zehn Tagen schafften die Fachleute nur wenige. Das Gericht bereitet auch DNA-Tests vor.",
+    "offen": "Wer die Toten sind und wie alt die Knochen sind. Anwälte der Familien lehnen die bisherige Methode ab. Der nächste Termin ist am 20. Januar."
+   }
+  ],
+  "alt": "Chemmani und die Verschwundenen",
+  "vl": "Sri Lanka",
+  "vo": "Chemmani und die Verschwundenen"
+ },
+ "karte": {
+  "id": "sri-lanka",
+  "name": {
+   "$": "/text/name"
+  },
+  "land": {
+   "$": "/text/land"
+  },
+  "region": {
+   "$": "/text/region"
+  },
+  "art": {
+   "$": "/text/art"
+  },
+  "art2": null,
+  "kurz": {
+   "$": "/text/kurz"
+  },
+  "stand_datum": {
+   "$": "/text/stand_datum"
+  },
+  "beginn_jahr": {
+   "$": "/text/beginn_jahr"
+  },
+  "x": 1381.3,
+  "y": 426.2,
+  "bekannt": false,
+  "krise": "politik",
+  "unter": "Verschwundene nach dem Krieg",
+  "karte": {
+   "wer": "Staat VS Tamil Tigers, bis 2009;;Heute suchen Familien die Verschwundenen",
+   "seit": {
+    "$": "/text/eckdaten/beginn/text"
+   },
+   "warum": "Die Tamil Tigers wollten einen eigenen Staat für die tamilische Minderheit. In dem Krieg ließen Sicherheitskräfte viele Menschen verschwinden. Was mit ihnen geschah, ist bis heute nicht aufgeklärt.",
+   "tote": "Belegt: rund 11.000 Zivilisten, rund 53.000 Kämpfer, gezählt ab 1989.",
+   "folgen": "60.000 bis 100.000 Menschen gelten als verschwunden."
+  },
+  "folgen": [],
+  "neu": "2026-12-18",
+  "sb": 54,
+  "nz": {
+   "d": "2026-12-18",
+   "k": "Erste Tote untersucht"
+  },
+  "alt": {
+   "$": "/text/alt"
+  },
+  "vl": {
+   "$": "/text/vl"
+  },
+  "vo": {
+   "$": "/text/vo"
+  }
+ },
+ "teilen": {
+  "id": "sri-lanka",
+  "name": {
+   "$": "/text/name"
+  },
+  "land": {
+   "$": "/text/land"
+  },
+  "stand": {
+   "$": "/text/stand_datum"
+  },
+  "x": 1381.3,
+  "y": 426.2,
+  "seit": {
+   "$": "/text/eckdaten/beginn/text"
+  },
+  "wer": {
+   "$": "/karte/karte/wer"
+  },
+  "warum": {
+   "$": "/karte/karte/warum"
+  },
+  "worum": {
+   "$": "/text/verlauf/worum"
+  },
+  "q": [
+   "Al Jazeera",
+   {
+    "$": "/text/verlauf/gruppen/0/helfer/1/wer"
+   },
+   "The Morning"
+  ],
+  "st": [
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/0/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/0/satz"
+    },
+    "q": [
+     "Al Jazeera"
+    ],
+    "f": null,
+    "p": []
+   },
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/1/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/1/satz"
+    },
+    "q": [
+     "The Morning"
+    ],
+    "f": null,
+    "p": [
+     [
+      1379.7,
+      425.6
+     ],
+     [
+      1380.4,
+      424.9
+     ],
+     [
+      1380.4,
+      425.6
+     ],
+     [
+      1380.4,
+      426.3
+     ],
+     [
+      1380.4,
+      431.2
+     ],
+     [
+      1381.1,
+      424.9
+     ],
+     [
+      1381.1,
+      425.6
+     ],
+     [
+      1381.1,
+      426.3
+     ],
+     [
+      1381.1,
+      436.1
+     ],
+     [
+      1381.1,
+      438.2
+     ],
+     [
+      1381.1,
+      446.6
+     ],
+     [
+      1381.8,
+      427
+     ],
+     [
+      1381.8,
+      431.9
+     ],
+     [
+      1382.5,
+      427
+     ],
+     [
+      1383.2,
+      427
+     ],
+     [
+      1383.2,
+      428.4
+     ],
+     [
+      1383.2,
+      429.8
+     ],
+     [
+      1383.2,
+      436.1
+     ],
+     [
+      1383.9,
+      429.1
+     ],
+     [
+      1383.9,
+      431.9
+     ],
+     [
+      1383.9,
+      432.6
+     ],
+     [
+      1383.9,
+      436.1
+     ],
+     [
+      1385.3,
+      429.1
+     ],
+     [
+      1385.3,
+      430.5
+     ],
+     [
+      1385.3,
+      431.9
+     ],
+     [
+      1385.3,
+      433.3
+     ],
+     [
+      1385.3,
+      434
+     ],
+     [
+      1386,
+      429.1
+     ],
+     [
+      1386,
+      430.5
+     ],
+     [
+      1386.7,
+      431.2
+     ],
+     [
+      1386.7,
+      431.9
+     ],
+     [
+      1387.4,
+      432.6
+     ],
+     [
+      1387.4,
+      433.3
+     ],
+     [
+      1387.4,
+      434
+     ],
+     [
+      1387.4,
+      438.2
+     ],
+     [
+      1387.4,
+      445.9
+     ],
+     [
+      1388.1,
+      433.3
+     ],
+     [
+      1388.1,
+      434
+     ],
+     [
+      1388.1,
+      435.4
+     ],
+     [
+      1388.1,
+      440.3
+     ],
+     [
+      1388.8,
+      435.4
+     ],
+     [
+      1388.8,
+      438.9
+     ],
+     [
+      1388.8,
+      443.1
+     ],
+     [
+      1389.5,
+      438.2
+     ],
+     [
+      1389.5,
+      438.9
+     ],
+     [
+      1389.5,
+      439.6
+     ],
+     [
+      1389.5,
+      440.3
+     ],
+     [
+      1389.5,
+      441.7
+     ],
+     [
+      1390.2,
+      438.9
+     ],
+     [
+      1390.2,
+      439.6
+     ],
+     [
+      1390.2,
+      440.3
+     ],
+     [
+      1390.2,
+      441.7
+     ],
+     [
+      1390.9,
+      440.3
+     ],
+     [
+      1390.9,
+      441.7
+     ],
+     [
+      1390.9,
+      443.8
+     ],
+     [
+      1390.9,
+      446.6
+     ],
+     [
+      1391.6,
+      442.4
+     ],
+     [
+      1391.6,
+      443.1
+     ],
+     [
+      1391.6,
+      445.2
+     ]
+    ]
+   },
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/2/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/2/satz"
+    },
+    "q": [
+     "The Morning"
+    ],
+    "f": null,
+    "p": [
+     [
+      1378.3,
+      430.5
+     ],
+     [
+      1379.7,
+      425.6
+     ],
+     [
+      1380.4,
+      424.9
+     ],
+     [
+      1380.4,
+      425.6
+     ],
+     [
+      1380.4,
+      427
+     ],
+     [
+      1380.4,
+      431.2
+     ],
+     [
+      1381.1,
+      425.6
+     ],
+     [
+      1381.1,
+      426.3
+     ],
+     [
+      1381.1,
+      431.9
+     ],
+     [
+      1381.1,
+      436.1
+     ],
+     [
+      1381.1,
+      446.6
+     ],
+     [
+      1381.1,
+      447.3
+     ],
+     [
+      1381.8,
+      424.9
+     ],
+     [
+      1381.8,
+      425.6
+     ],
+     [
+      1381.8,
+      426.3
+     ],
+     [
+      1382.5,
+      426.3
+     ],
+     [
+      1382.5,
+      434.7
+     ],
+     [
+      1383.2,
+      427
+     ],
+     [
+      1383.2,
+      428.4
+     ],
+     [
+      1383.2,
+      429.8
+     ],
+     [
+      1383.9,
+      427.7
+     ],
+     [
+      1383.9,
+      431.9
+     ],
+     [
+      1383.9,
+      432.6
+     ],
+     [
+      1383.9,
+      436.1
+     ],
+     [
+      1385.3,
+      429.1
+     ],
+     [
+      1385.3,
+      430.5
+     ],
+     [
+      1385.3,
+      434
+     ],
+     [
+      1386,
+      429.1
+     ],
+     [
+      1386,
+      429.8
+     ],
+     [
+      1386.7,
+      431.2
+     ],
+     [
+      1386.7,
+      434
+     ],
+     [
+      1387.4,
+      432.6
+     ],
+     [
+      1387.4,
+      434
+     ],
+     [
+      1387.4,
+      435.4
+     ],
+     [
+      1387.4,
+      437.5
+     ],
+     [
+      1387.4,
+      438.2
+     ],
+     [
+      1388.1,
+      434
+     ],
+     [
+      1388.1,
+      438.9
+     ],
+     [
+      1388.8,
+      436.1
+     ],
+     [
+      1388.8,
+      438.9
+     ],
+     [
+      1389.5,
+      437.5
+     ],
+     [
+      1389.5,
+      438.9
+     ],
+     [
+      1389.5,
+      440.3
+     ],
+     [
+      1389.5,
+      441.7
+     ],
+     [
+      1390.2,
+      438.9
+     ],
+     [
+      1390.2,
+      439.6
+     ],
+     [
+      1390.2,
+      440.3
+     ],
+     [
+      1390.9,
+      440.3
+     ],
+     [
+      1390.9,
+      441
+     ],
+     [
+      1390.9,
+      441.7
+     ],
+     [
+      1391.6,
+      442.4
+     ],
+     [
+      1391.6,
+      443.1
+     ],
+     [
+      1391.6,
+      445.2
+     ],
+     [
+      1392.3,
+      443.1
+     ]
+    ]
+   },
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/3/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/3/satz"
+    },
+    "q": [
+     "The Morning"
+    ],
+    "f": null,
+    "p": [
+     [
+      1378.3,
+      430.5
+     ],
+     [
+      1379,
+      428.4
+     ],
+     [
+      1379.7,
+      426.3
+     ],
+     [
+      1380.4,
+      423.5
+     ],
+     [
+      1380.4,
+      427
+     ],
+     [
+      1381.1,
+      425.6
+     ],
+     [
+      1381.1,
+      426.3
+     ],
+     [
+      1381.1,
+      446.6
+     ],
+     [
+      1381.8,
+      424.9
+     ],
+     [
+      1381.8,
+      426.3
+     ],
+     [
+      1381.8,
+      431.9
+     ],
+     [
+      1382.5,
+      426.3
+     ],
+     [
+      1382.5,
+      427.7
+     ],
+     [
+      1382.5,
+      428.4
+     ],
+     [
+      1383.2,
+      427
+     ],
+     [
+      1383.2,
+      427.7
+     ],
+     [
+      1383.2,
+      428.4
+     ],
+     [
+      1383.2,
+      429.8
+     ],
+     [
+      1383.2,
+      433.3
+     ],
+     [
+      1383.9,
+      429.8
+     ],
+     [
+      1383.9,
+      430.5
+     ],
+     [
+      1383.9,
+      431.9
+     ],
+     [
+      1384.6,
+      428.4
+     ],
+     [
+      1384.6,
+      429.8
+     ],
+     [
+      1384.6,
+      430.5
+     ],
+     [
+      1385.3,
+      443.8
+     ],
+     [
+      1386,
+      429.1
+     ],
+     [
+      1386,
+      431.2
+     ],
+     [
+      1386.7,
+      431.2
+     ],
+     [
+      1386.7,
+      432.6
+     ],
+     [
+      1387.4,
+      433.3
+     ],
+     [
+      1387.4,
+      434
+     ],
+     [
+      1387.4,
+      434.7
+     ],
+     [
+      1387.4,
+      435.4
+     ],
+     [
+      1387.4,
+      438.2
+     ],
+     [
+      1387.4,
+      445.9
+     ],
+     [
+      1388.1,
+      433.3
+     ],
+     [
+      1388.1,
+      434
+     ],
+     [
+      1388.1,
+      435.4
+     ],
+     [
+      1388.1,
+      436.8
+     ],
+     [
+      1388.8,
+      436.8
+     ],
+     [
+      1388.8,
+      443.1
+     ],
+     [
+      1389.5,
+      436.8
+     ],
+     [
+      1390.2,
+      438.9
+     ],
+     [
+      1390.2,
+      439.6
+     ],
+     [
+      1390.2,
+      440.3
+     ],
+     [
+      1390.9,
+      441.7
+     ],
+     [
+      1391.6,
+      441.7
+     ],
+     [
+      1391.6,
+      442.4
+     ],
+     [
+      1391.6,
+      443.1
+     ],
+     [
+      1391.6,
+      445.2
+     ],
+     [
+      1392.3,
+      445.9
+     ],
+     [
+      1394.4,
+      439.6
+     ]
+    ]
+   },
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/4/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/4/satz"
+    },
+    "q": [
+     "The Morning"
+    ],
+    "f": null,
+    "p": [
+     [
+      1379.7,
+      429.8
+     ],
+     [
+      1380.4,
+      427
+     ],
+     [
+      1380.4,
+      431.2
+     ],
+     [
+      1381.1,
+      425.6
+     ],
+     [
+      1381.1,
+      426.3
+     ],
+     [
+      1381.1,
+      431.9
+     ],
+     [
+      1381.1,
+      446.6
+     ],
+     [
+      1381.8,
+      431.2
+     ],
+     [
+      1382.5,
+      427
+     ],
+     [
+      1382.5,
+      427.7
+     ],
+     [
+      1382.5,
+      431.9
+     ],
+     [
+      1383.2,
+      427
+     ],
+     [
+      1383.2,
+      427.7
+     ],
+     [
+      1383.2,
+      429.8
+     ],
+     [
+      1383.2,
+      433.3
+     ],
+     [
+      1383.9,
+      427.7
+     ],
+     [
+      1383.9,
+      429.8
+     ],
+     [
+      1383.9,
+      431.9
+     ],
+     [
+      1383.9,
+      432.6
+     ],
+     [
+      1383.9,
+      443.8
+     ],
+     [
+      1384.6,
+      429.8
+     ],
+     [
+      1384.6,
+      430.5
+     ],
+     [
+      1384.6,
+      431.2
+     ],
+     [
+      1385.3,
+      429.8
+     ],
+     [
+      1385.3,
+      430.5
+     ],
+     [
+      1385.3,
+      431.9
+     ],
+     [
+      1385.3,
+      442.4
+     ],
+     [
+      1385.3,
+      443.8
+     ],
+     [
+      1386,
+      429.1
+     ],
+     [
+      1386,
+      430.5
+     ],
+     [
+      1386.7,
+      430.5
+     ],
+     [
+      1386.7,
+      431.2
+     ],
+     [
+      1386.7,
+      437.5
+     ],
+     [
+      1387.4,
+      431.9
+     ],
+     [
+      1387.4,
+      434
+     ],
+     [
+      1387.4,
+      435.4
+     ],
+     [
+      1387.4,
+      438.2
+     ],
+     [
+      1387.4,
+      445.9
+     ],
+     [
+      1388.1,
+      446.6
+     ],
+     [
+      1389.5,
+      437.5
+     ],
+     [
+      1389.5,
+      438.9
+     ],
+     [
+      1389.5,
+      441.7
+     ],
+     [
+      1390.2,
+      438.9
+     ],
+     [
+      1390.2,
+      440.3
+     ],
+     [
+      1390.9,
+      440.3
+     ],
+     [
+      1390.9,
+      441.7
+     ],
+     [
+      1391.6,
+      440.3
+     ],
+     [
+      1391.6,
+      445.2
+     ],
+     [
+      1392.3,
+      443.1
+     ]
+    ]
+   },
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/5/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/5/satz"
+    },
+    "q": [
+     "Al Jazeera"
+    ],
+    "f": {
+     "d": "sri-lanka/5/0",
+     "cap": "Vanni, Januar 2009: Menschen fliehen vor der Offensive der Armee.",
+     "von": "trokilinochchi Mr K.Sathees",
+     "liz": "CC BY 2.0",
+     "a": 0
+    },
+    "p": [
+     [
+      1378.3,
+      438.2
+     ],
+     [
+      1381.1,
+      424.9
+     ],
+     [
+      1381.1,
+      425.6
+     ],
+     [
+      1381.1,
+      433.3
+     ],
+     [
+      1381.1,
+      446.6
+     ],
+     [
+      1381.8,
+      426.3
+     ],
+     [
+      1382.5,
+      426.3
+     ],
+     [
+      1382.5,
+      427.7
+     ],
+     [
+      1383.2,
+      427
+     ],
+     [
+      1383.2,
+      427.7
+     ],
+     [
+      1383.2,
+      428.4
+     ],
+     [
+      1383.2,
+      429.8
+     ],
+     [
+      1383.9,
+      427
+     ],
+     [
+      1383.9,
+      427.7
+     ],
+     [
+      1383.9,
+      428.4
+     ],
+     [
+      1383.9,
+      429.1
+     ],
+     [
+      1383.9,
+      431.2
+     ],
+     [
+      1383.9,
+      431.9
+     ],
+     [
+      1383.9,
+      432.6
+     ],
+     [
+      1384.6,
+      427.7
+     ],
+     [
+      1384.6,
+      428.4
+     ],
+     [
+      1384.6,
+      429.8
+     ],
+     [
+      1384.6,
+      452.9
+     ],
+     [
+      1385.3,
+      428.4
+     ],
+     [
+      1385.3,
+      429.1
+     ],
+     [
+      1385.3,
+      429.8
+     ],
+     [
+      1386,
+      429.1
+     ],
+     [
+      1386,
+      429.8
+     ],
+     [
+      1386.7,
+      434
+     ],
+     [
+      1387.4,
+      434.7
+     ],
+     [
+      1388.1,
+      434
+     ],
+     [
+      1388.8,
+      436.1
+     ],
+     [
+      1388.8,
+      438.9
+     ],
+     [
+      1388.8,
+      448
+     ],
+     [
+      1389.5,
+      448
+     ],
+     [
+      1389.5,
+      448.7
+     ],
+     [
+      1390.2,
+      440.3
+     ],
+     [
+      1390.2,
+      441
+     ],
+     [
+      1390.2,
+      444.5
+     ],
+     [
+      1390.9,
+      440.3
+     ],
+     [
+      1391.6,
+      440.3
+     ],
+     [
+      1391.6,
+      442.4
+     ],
+     [
+      1391.6,
+      445.2
+     ],
+     [
+      1392.3,
+      445.9
+     ],
+     [
+      1392.3,
+      446.6
+     ],
+     [
+      1392.3,
+      448
+     ]
+    ]
+   },
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/6/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/6/satz"
+    },
+    "q": [
+     {
+      "$": "/text/verlauf/gruppen/0/helfer/1/wer"
+     },
+     "The Morning"
+    ],
+    "f": null,
+    "p": []
+   },
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/7/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/7/satz"
+    },
+    "q": [
+     "Tamil Guardian",
+     "Newswire"
+    ],
+    "f": null,
+    "p": []
+   }
+  ],
+  "tote": [
+   {
+    "k": "Zivilisten",
+    "t": {
+     "$": "/text/eckdaten/zivil/text"
+    },
+    "h": ""
+   },
+   {
+    "k": "Soldaten und Kämpfer",
+    "t": {
+     "$": "/text/eckdaten/soldaten/text"
+    },
+    "h": ""
+   }
+  ],
+  "totq": [
+   "UCDP"
+  ],
+  "zeitraum": "Januar 1989 bis November 2026, ganzes Land",
+  "anm": {
+   "$": "/text/eckdaten/anmerkung"
+  },
+  "totst": {
+   "$": "/text/eckdaten/stand"
+  },
+  "narr": [
+   {
+    "n": {
+     "$": "/text/verlauf/gruppen/1/name"
+    },
+    "t": {
+     "$": "/text/narrative/0/konflikt/text"
+    },
+    "q": [
+     "Newswire"
+    ]
+   },
+   {
+    "n": {
+     "$": "/text/verlauf/gruppen/2/name"
+    },
+    "t": {
+     "$": "/text/narrative/1/konflikt/text"
+    },
+    "q": [
+     "Al Jazeera"
+    ]
+   }
+  ],
+  "n": [
+   [
+    "Jaffna",
+    1380.8,
+    426
+   ],
+   [
+    "Chemmani",
+    1381.1,
+    426
+   ]
+  ],
+  "alt": {
+   "$": "/text/alt"
+  },
+  "vl": {
+   "$": "/text/vl"
+  },
+  "vo": {
+   "$": "/text/vo"
+  }
+ },
+ "suche": {
+  "g": [
+   "Staat Sri Lanka",
+   "Tamilische Kämpfer"
+  ],
+  "w": "ARED Anklagen Antworten Anwalt Anwälte Archäologe Aufständen Bauarbeiter Befehl Berufsleben Bevor Brauch Brüder Bürgerkrieg Büro Chemmani DNA-Probe DNA-Proben DNA-Tests Darunter Deutung Dieses Einzelheiten Fassung Funde Fällen Geheimdienste Gerichtsakte Gerichtsmediziner Gerichtstermine Gespräch Glauben Grabung Grabungen Gräber Gräberfeld Gutachten Halbinsel Harshana Hintergrundstück Indischen Internationaler Jaffna Justizminister Kaution Knochen Knochenfunde Knochenuntersuchung Kriegsende Kurukkalmadam LTTE Lanka Lankas Leichen Licht Menschenrechten Menschenrechtlern Menschenrechtsrat Mordes Muslimen Muslimische Nanayakkara Naturkatastrophe Ozean Prüfbericht Quelle Rechnerisch Rechnung Rentenalter Rundfunks Schicksal Schritten Schweizer Seuche Singhalesen Skelette Soldat Spur Stadtrand Suchende Tamil Tamilen Tamilische Tests Tigers Todesursache UN-Resolution Umsetzung Verdächtige Verschwinden Verschwundene Verwandte Woran Währungsfonds Zölle"
+ }
+}

@@ -1,0 +1,1239 @@
+{
+ "id": "grenze-afghanistan-pakistan",
+ "text": {
+  "id": "grenze-afghanistan-pakistan",
+  "name": "Afghanistan und Pakistan, Grenzgebiet",
+  "land": "Afghanistan und Pakistan",
+  "region": "Zentral- und Südasien",
+  "lat": 32.3,
+  "lon": 69,
+  "alltag_land": "Afghanistan",
+  "art": "krieg",
+  "kurz": "Pakistan und die Taliban-Regierung in Afghanistan greifen einander seit Oktober 2025 an. Am 23. Dezember 2026 wurden bei pakistanischen Luftangriffen Zivilisten getötet.",
+  "beginn_jahr": 2025,
+  "dauer_worte": "Seit gut einem Jahr",
+  "reichweite": "grenzen",
+  "eckdaten": {
+   "beginn": {
+    "text": "2025",
+    "hinweis": "Kämpfe zwischen beiden Staaten",
+    "q": [
+     7
+    ]
+   },
+   "rechte": [
+    {
+     "text": "Bei einem Angriff auf eine Klinik für Suchtkranke in Kabul wurden im März 2026 laut UN-Mission mindestens 269 Menschen getötet.",
+     "q": [
+      3
+     ]
+    },
+    {
+     "text": "Weil die Grenzübergänge weitgehend geschlossen sind, sind Familien getrennt.",
+     "q": [
+      9
+     ]
+    }
+   ],
+   "zivil": {
+    "text": "rund 310",
+    "von": 312,
+    "bis": null,
+    "hinweis": "",
+    "q": [
+     "U"
+    ]
+   },
+   "soldaten": {
+    "text": "rund 210",
+    "von": 212,
+    "bis": null,
+    "hinweis": "",
+    "q": [
+     "U"
+    ]
+   },
+   "unklar": {
+    "text": "46",
+    "von": 46,
+    "bis": null,
+    "hinweis": "",
+    "q": [
+     "U"
+    ]
+   },
+   "gezaehlt": {
+    "ab": "Oktober 2025",
+    "bis": "November 2026",
+    "gebiet": "Kämpfe und Angriffe zwischen beiden Staaten",
+    "gesamt": [
+     432,
+     1079
+    ]
+   },
+   "mehr": [
+    4
+   ],
+   "anmerkung": "Die UN-Mission in Afghanistan zählte von Oktober 2025 bis September 2026 mindestens 512 getötete Zivilisten in Afghanistan, also mehr als UCDP.",
+   "quellen": {
+    "U": {
+     "hrsg": "UCDP, Universität Uppsala",
+     "titel": "Georeferenced Event Dataset 26.1 und Monatsdaten bis November 2026 (CC BY 4.0), eigene Auswertung",
+     "datum": "2026-11",
+     "url": "https://ucdp.uu.se/downloads/",
+     "kontext": "Forschungsprogramm in Schweden, das seit Jahrzehnten Kriegstote zählt."
+    }
+   },
+   "stand": "2026-12-23"
+  },
+  "verlauf": {
+   "wo": "Gekämpft wird an der langen Berggrenze zwischen Afghanistan und Pakistan.",
+   "worum": "Pakistan sagt, von Afghanistan aus griffen Kämpfer an. Die afghanischen Taliban bestreiten, dass sie ihnen helfen.",
+   "menschen": "Luftangriffe treffen auch Häuser und eine Klinik. Wegen der geschlossenen Grenze sehen Familien einander nicht.",
+   "bleibt": "Mehrere Waffenruhen hielten nicht. Die Grenze ist seit mehr als einem Jahr weitgehend zu.",
+   "gruppen": [
+    {
+     "k": "taliban",
+     "typ": "regierung",
+     "name": "Afghanische Taliban",
+     "wer": "Regieren Afghanistan seit 2021.",
+     "will": "Sie wollen, dass Pakistan keine Ziele in Afghanistan mehr angreift.",
+     "q": [
+      7,
+      5
+     ],
+     "helfer": [],
+     "sagt": null,
+     "anders": null,
+     "recht": null
+    },
+    {
+     "k": "pakistan",
+     "typ": "regierung",
+     "name": "Pakistan",
+     "wer": "Die Regierung in Islamabad und ihre Armee.",
+     "will": "Es will, dass Angriffe von afghanischem Boden aufhören.",
+     "q": [
+      1,
+      7
+     ],
+     "helfer": [],
+     "sagt": null,
+     "anders": null,
+     "recht": null
+    },
+    {
+     "k": "ttp",
+     "typ": "bewaffnete",
+     "name": "Pakistanische Taliban",
+     "wer": "Bewaffnete Gruppe, gegründet 2007. Sie kämpft gegen den pakistanischen Staat.",
+     "will": null,
+     "q": [
+      7
+     ],
+     "helfer": [],
+     "sagt": null,
+     "anders": null,
+     "recht": null
+    },
+    {
+     "k": "menschen",
+     "typ": "menschen",
+     "name": "Menschen an der Grenze",
+     "wer": "Händler, Fahrer und Familien auf beiden Seiten.",
+     "will": null,
+     "q": [
+      9
+     ],
+     "helfer": [
+      {
+       "wer": "Katar",
+       "womit": "Katar vermittelte 2025 zusammen mit der Türkei eine Waffenruhe. Im März 2026 bat es um eine Pause zum Fest Eid.",
+       "grund": null,
+       "eigen": null,
+       "q": [
+        7
+       ],
+       "ab": 2025,
+       "kurz": "Katar"
+      },
+      {
+       "wer": "Türkei",
+       "womit": "Die Türkei vermittelte 2025 zusammen mit Katar eine Waffenruhe. Im März 2026 bat sie um eine Pause zum Fest Eid.",
+       "grund": null,
+       "eigen": null,
+       "q": [
+        7
+       ],
+       "ab": 2025,
+       "kurz": "Türkei"
+      },
+      {
+       "wer": "Saudi-Arabien",
+       "womit": "Saudi-Arabien bat im März 2026 um eine Pause der Kämpfe zum Fest Eid.",
+       "grund": null,
+       "eigen": null,
+       "q": [
+        7
+       ],
+       "ab": 2026,
+       "kurz": "Saudi-Arabien"
+      },
+      {
+       "wer": "China",
+       "womit": "China vermittelt zwischen beiden Staaten.",
+       "grund": null,
+       "eigen": null,
+       "q": [
+        7
+       ],
+       "ab": 2026,
+       "kurz": "China"
+      }
+     ],
+     "sagt": {
+      "text": "Ein Mann in Torkham hat seine Verwandten ein Jahr lang nicht gesehen.",
+      "q": [
+       9
+      ]
+     },
+     "anders": null,
+     "recht": null
+    }
+   ],
+   "stationen": [
+    {
+     "jahr": "1893",
+     "satz": "Die Briten ziehen die Grenze. Afghanistan erkennt sie bis heute nicht an.",
+     "warum": null,
+     "q": [
+      8
+     ],
+     "lage": [
+      [
+       "taliban",
+       "streit",
+       "pakistan"
+      ]
+     ],
+     "nr": "0",
+     "text": "1893 ziehen die Briten eine Grenze zwischen Afghanistan und ihrem Kolonialgebiet, die Durand-Linie. Afghanische Regierungen erkennen sie bis heute nicht an [8]."
+    },
+    {
+     "jahr": "2021–2022",
+     "satz": "Die afghanischen Taliban übernehmen die Macht. Die pakistanischen Taliban beenden Ende 2022 eine Waffenruhe.",
+     "warum": null,
+     "q": [
+      7
+     ],
+     "lage": [
+      [
+       "ttp",
+       "kampf",
+       "pakistan"
+      ]
+     ],
+     "nr": "1",
+     "text": "2021 übernehmen die Taliban in Kabul die Macht. Danach nehmen Angriffe in Pakistan zu. Ende 2022 beenden die pakistanischen Taliban eine Waffenruhe mit Pakistan [7]."
+    },
+    {
+     "jahr": "2025",
+     "satz": "Im Oktober kämpfen beide Staaten gegeneinander. Pakistan schließt die Grenze.",
+     "warum": "Pakistan macht Kabul für Angriffe verantwortlich. Katar und die Türkei vermitteln eine Waffenruhe.",
+     "q": [
+      7,
+      9
+     ],
+     "lage": [
+      [
+       "pakistan",
+       "kampf",
+       "taliban"
+      ],
+      [
+       "pakistan",
+       "vorwurf",
+       "taliban"
+      ]
+     ],
+     "nr": "2",
+     "beginn": {
+      "$": "/text/eckdaten/beginn/hinweis"
+     },
+     "text": "Pakistan sagt, die Kämpfer hätten Stützpunkte in Afghanistan. Kabul bestreitet das. Im Oktober 2025 kämpfen beide Staaten gegeneinander. Katar und die Türkei vermitteln eine Waffenruhe [7]. Die Grenze bleibt zu [9]."
+    },
+    {
+     "jahr": "2026",
+     "satz": "Im Februar beginnt ein offener Krieg. Im Dezember greift Pakistan wieder aus der Luft an.",
+     "warum": null,
+     "q": [
+      7,
+      1
+     ],
+     "lage": [
+      [
+       "pakistan",
+       "kampf",
+       "taliban"
+      ],
+      [
+       "pakistan",
+       "gewalt",
+       "menschen"
+      ]
+     ],
+     "nr": "3",
+     "text": "Sie hält nicht. Im Februar 2026 spricht Pakistan von offenem Krieg [7]. Am 23. Dezember greift es wieder aus der Luft an. Die UN zählen mindestens 8 getötete Zivilisten, Pakistan spricht von 19 Kämpfern [1][2][3]."
+    }
+   ]
+  },
+  "entstehung": "Die Grenze, die Durand-Linie, zogen die Briten 1893. Afghanische Regierungen erkennen sie nicht an [8]. Pakistan unterstützte lange die afghanischen Taliban. 2007 entstanden die pakistanischen Taliban (TTP), die gegen den pakistanischen Staat kämpfen. Seit die Taliban 2021 in Kabul regieren, nahmen Angriffe in Pakistan zu. Ende 2022 endete eine Waffenruhe zwischen der TTP und Pakistan [7]. Pakistan sagt, die TTP habe Stützpunkte in Afghanistan, Kabul bestreitet das. Im Oktober 2025 kam es zu den bis dahin schwersten Kämpfen. Katar und die Türkei vermittelten eine Waffenruhe. Im Februar 2026 sprach Pakistan von offenem Krieg [7].",
+  "stand": "Am 23. Dezember 2026 griff Pakistan den Bezirk Barmal in der afghanischen Provinz Paktika aus der Luft an. Die Taliban-Regierung nennt 12 Getötete und 20 Verletzte, Pakistan spricht von 19 getöteten Kämpfern [1][2]. Die UN-Mission zählte mindestens 8 getötete und 19 verletzte Zivilisten und rief zu Waffenruhe und Gesprächen auf [3]. Anfang Dezember hatte ein pakistanischer Angriff in Nimrus drei afghanische Soldaten getötet, danach meldete Kabul Gegenangriffe [5]. Die Grenze ist seit dem 12. Oktober 2025 weitgehend geschlossen [9].",
+  "ausblick": "Eine dauerhafte Einigung gibt es nicht. Im März 2026 ruhten die Kämpfe über das Fest Eid, auf Bitte Saudi-Arabiens, Katars und der Türkei. Auch China vermittelt [7]. Kabul nennt die TTP eine innere Angelegenheit Pakistans [10]. Pakistan verlangt, dass Angriffe von afghanischem Boden aufhören [1].",
+  "umstritten": "Beide Seiten nennen verschiedene Zahlen: Nach dem Angriff vom 23. Dezember sprach Kabul von getöteten Zivilisten, Islamabad von getöteten Kämpfern [2]. Umstritten ist, ob die afghanischen Taliban die TTP unterstützen. Pakistan wirft außerdem Indien vor, der TTP zu helfen [7]. Dass Kabul bei Gegenangriffen 24 pakistanische Offiziere getötet habe, ist nur eine Angabe der Taliban [5].",
+  "befunde": [
+   {
+    "text": "Die UN-Mission in Afghanistan zählte von Oktober 2025 bis September 2026 mindestens 512 getötete und 1.236 verletzte Zivilisten in Afghanistan durch die Kämpfe mit Pakistan.",
+    "q": [
+     4
+    ]
+   }
+  ],
+  "narrative": [
+   {
+    "k": "taliban",
+    "konflikt": {
+     "text": "Die Taliban-Regierung nennt die Luftangriffe feige und eine Verletzung der afghanischen Souveränität. Getroffen würden Zivilisten.",
+     "q": [
+      1,
+      5
+     ]
+    },
+    "ziele": {
+     "text": "Außenminister Muttaqi sagte, man ziehe Stabilität und Dialog der Gewalt vor.",
+     "q": [
+      10
+     ]
+    },
+    "gegner": {
+     "text": "Die TTP sei ein inneres Problem Pakistans.",
+     "q": [
+      10
+     ]
+    },
+    "unterstuetzer": []
+   },
+   {
+    "k": "pakistan",
+    "konflikt": {
+     "text": "Informationsminister Tarar sagt, afghanischer Boden werde dauernd als Basis für Terrorismus über die Grenze genutzt. Das sei eine nicht hinnehmbare Bedrohung.",
+     "q": [
+      1
+     ]
+    },
+    "ziele": {
+     "text": "Pakistan will die Kämpfer treffen, die es für Angriffe im eigenen Land verantwortlich macht.",
+     "q": [
+      1,
+      7
+     ]
+    },
+    "gegner": {
+     "text": "Es wirft der Regierung in Kabul vor, die TTP zu dulden, und Indien, sie zu unterstützen.",
+     "q": [
+      7
+     ]
+    },
+    "unterstuetzer": []
+   },
+   {
+    "k": "ttp",
+    "konflikt": null,
+    "ziele": null,
+    "gegner": null,
+    "unterstuetzer": []
+   }
+  ],
+  "blickwinkel": [
+   {
+    "wer": "Hakeem Khan, 30, Gastwirt in Landi Kotal, Pakistan",
+    "sicht": "Sein Restaurant ist geschlossen, seit die Grenze zu ist. Elf Angestellte verloren ihre Arbeit.",
+    "q": [
+     9
+    ]
+   },
+   {
+    "wer": "Safarash Khan, 25, aus Torkham",
+    "sicht": "Er hat seine Verwandten auf der anderen Seite ein Jahr lang nicht gesehen.",
+    "q": [
+     9
+    ]
+   }
+  ],
+  "groesse": [
+   {
+    "worte": "Der Handel durch Pakistan nach Afghanistan ist fast zum Erliegen gekommen.",
+    "beleg": {
+     "zahl": "367 Millionen Dollar 2026, 2023 waren es 6,7 Milliarden",
+     "bezug": "Wert der Waren im Transit",
+     "stand": "2026-10-04",
+     "q": [
+      9
+     ]
+    }
+   },
+   {
+    "worte": "Innerhalb eines Jahres mussten Millionen Menschen nach Afghanistan zurückkehren.",
+    "beleg": {
+     "zahl": "2,7 Millionen Rückkehrer",
+     "bezug": "im Jahr 2025",
+     "stand": "2026-03-04",
+     "q": [
+      8
+     ]
+    }
+   }
+  ],
+  "warum": {
+   "text": "Kabul und Islamabad nennen nach fast jedem Angriff verschiedene Zahlen [2][5]. Aus Afghanistan berichten vor allem Medien im Exil und die UN-Mission [3][4]. Pakistan verlangt seit August 2026 eine Genehmigung für Reporter ausländischer Medien, wenn sie außerhalb von drei Großstädten arbeiten, also auch im Grenzgebiet [11]. Der Krieg begann zudem in einer Zeit, in der Gaza, die Ukraine und der Iran die Nachrichten bestimmten.",
+   "gruende": [
+    "zugang",
+    "ueberlagerung"
+   ],
+   "art": "einschätzung"
+  },
+  "stand_datum": "2026-12-23",
+  "deutschland": null,
+  "deutsch_lesen": [],
+  "art2": null,
+  "quellen": [
+   {
+    "n": 1,
+    "titel": "Pakistan launches deadly air raids on Afghanistan",
+    "hrsg": "Al Jazeera",
+    "datum": "2026-12-23",
+    "url": "https://www.aljazeera.com/news/2026/12/23/afghan-taliban-says-12-killed-in-pakistani-air-strike",
+    "typ": "medien",
+    "kontext": "Sender aus Katar, zitiert beide Regierungen."
+   },
+   {
+    "n": 2,
+    "titel": "Afghanistan says 12 civilians killed in Pakistani airstrikes as Islamabad reports 19 militants dead",
+    "hrsg": "Euronews",
+    "datum": "2026-12-23",
+    "url": "https://www.euronews.com/2026/12/23/afghanistan-says-12-civilians-killed-in-pakistani-airstrikes-as-islamabad-reports-19-milit",
+    "typ": "medien",
+    "kontext": "Europäischer Nachrichtensender."
+   },
+   {
+    "n": 3,
+    "titel": "UNAMA says 8 civilians killed in Pakistan airstrike in Afghanistan",
+    "hrsg": "Amu TV",
+    "datum": "2026-12-23",
+    "url": "https://amu.tv/259423/",
+    "typ": "medien",
+    "kontext": "Afghanisches Exilmedium, gibt Angaben der UN-Mission wieder."
+   },
+   {
+    "n": 4,
+    "titel": "UN Records Over 1,700 Civilian Casualties in Afghanistan Amid Pakistan-Taliban Clashes",
+    "hrsg": "KabulNow",
+    "datum": "2026-10-15",
+    "url": "https://kabulnow.com/2026/10/un-documents-1748-civilian-casualties-in-afghanistan-from-cross-border-attacks/",
+    "typ": "medien",
+    "kontext": "Afghanisches Exilmedium, gibt die Zählung der UN-Mission wieder."
+   },
+   {
+    "n": 5,
+    "titel": "Afghanistan claims retaliatory raids in Pakistan after border strikes",
+    "hrsg": "Al Jazeera",
+    "datum": "2026-12-08",
+    "url": "https://www.aljazeera.com/news/2026/12/8/pakistani-air-strike-kills-three-afghan-soldiers-in-nimroz-official-says",
+    "typ": "medien",
+    "kontext": "Bericht über Angriffe beider Seiten Anfang Dezember."
+   },
+   {
+    "n": 6,
+    "titel": "Pakistan sees 12pc decline in terrorist attacks in November, but KP posts increase by same margin: PICSS",
+    "hrsg": "Dawn",
+    "datum": "2026-12-01",
+    "url": "https://www.dawn.com/news/2048342/pakistan-sees-12pc-decline-in-terrorist-attacks-in-november-but-kp-posts-increase-by-same-margin-picss",
+    "typ": "medien",
+    "kontext": "Pakistanische Zeitung mit Zahlen des Instituts PICSS für ganz Pakistan."
+   },
+   {
+    "n": 7,
+    "titel": "Why Are the Afghan Taliban and Pakistan in an ‘Open War’?",
+    "hrsg": "Council on Foreign Relations",
+    "datum": "2026-03-18",
+    "url": "https://www.cfr.org/articles/why-are-the-afghan-taliban-and-pakistan-in-an-open-war",
+    "typ": "forschung",
+    "kontext": "US-Denkfabrik, Überblick über Ursachen und Verlauf."
+   },
+   {
+    "n": 8,
+    "titel": "Afghanistan and Pakistan are facing open war. De-escalation is needed",
+    "hrsg": "Chatham House",
+    "datum": "2026-03-04",
+    "url": "https://www.chathamhouse.org/2026/03/afghanistan-and-pakistan-are-facing-open-war-de-escalation-needed",
+    "typ": "forschung",
+    "kontext": "Britische Denkfabrik."
+   },
+   {
+    "n": 9,
+    "titel": "Families Torn Apart, Trade At A Standstill: One Year Of The Afghan-Pakistan Border Closure",
+    "hrsg": "Radio Free Europe",
+    "datum": "2026-10-04",
+    "url": "https://www.rferl.org/a/afghanistan-pakistan-border-closure-year-taliban/33868985.html",
+    "typ": "medien",
+    "kontext": "Vom US-Staat finanzierter Sender, Gespräche mit Bewohnern der Grenze."
+   },
+   {
+    "n": 10,
+    "titel": "Taliban foreign minister urges Pakistan to prioritize dialogue over force",
+    "hrsg": "Amu TV",
+    "datum": "2025-11-27",
+    "url": "https://amu.tv/212960/",
+    "typ": "medien",
+    "kontext": "Exilmedium. Genutzt für Worte des Außenministers der Taliban."
+   },
+   {
+    "n": 11,
+    "titel": "Pakistan introduces sweeping rules to restrict foreign media amid Kashmir unrest",
+    "hrsg": "Committee to Protect Journalists",
+    "datum": "2026-08-06",
+    "url": "https://cpj.org/2026/08/pakistan-introduces-sweeping-rules-to-restrict-foreign-media-amid-kashmir-unrest/",
+    "typ": "ngo",
+    "kontext": "Organisation zum Schutz von Journalisten aus New York."
+   }
+  ],
+  "stimmen": [],
+  "echo": [],
+  "zuletzt": [
+   {
+    "d": "2026-12-08",
+    "ort": [
+     "Nimrus",
+     1265.9,
+     272.3
+    ],
+    "q": [
+     {
+      "h": "Al Jazeera",
+      "d": "2026-12-08",
+      "k": "Bericht über Angriffe beider Seiten Anfang Dezember.",
+      "u": "https://www.aljazeera.com/news/2026/12/8/pakistani-air-strike-kills-three-afghan-soldiers-in-nimroz-official-says"
+     }
+    ],
+    "satz": "Kabul meldet Gegenangriffe. Zuvor tötete ein pakistanischer Angriff in Nimrus drei afghanische Soldaten.",
+    "mehr": "Es sind Kämpfe zwischen den Armeen beider Staaten, nicht nur mit bewaffneten Gruppen.",
+    "offen": "Wie viele Menschen bei den Gegenangriffen getroffen wurden."
+   },
+   {
+    "d": "2026-12-23",
+    "ort": [
+     "Barmal",
+     1299.2,
+     261.3
+    ],
+    "q": [
+     {
+      "h": "Al Jazeera",
+      "d": "2026-12-23",
+      "k": "Sender aus Katar, zitiert beide Regierungen.",
+      "u": "https://www.aljazeera.com/news/2026/12/23/afghan-taliban-says-12-killed-in-pakistani-air-strike"
+     },
+     {
+      "h": "Euronews",
+      "d": "2026-12-23",
+      "k": "Europäischer Nachrichtensender.",
+      "u": "https://www.euronews.com/2026/12/23/afghanistan-says-12-civilians-killed-in-pakistani-airstrikes-as-islamabad-reports-19-milit"
+     },
+     {
+      "h": "Amu TV",
+      "d": "2026-12-23",
+      "k": "Afghanisches Exilmedium, gibt Angaben der UN-Mission wieder.",
+      "u": "https://amu.tv/259423/"
+     }
+    ],
+    "st": 3,
+    "satz": "Pakistan greift den Bezirk Barmal aus der Luft an. Die UN zählen mindestens 8 getötete Zivilisten.",
+    "mehr": "Die Taliban-Regierung nennt 12 Getötete und 20 Verletzte. Pakistan spricht von 19 getöteten Kämpfern. Die UN-Mission ruft zu Waffenruhe und Gesprächen auf.",
+    "offen": "Wer die Getöteten waren. Darüber gibt es drei verschiedene Angaben."
+   }
+  ],
+  "alt": "Grenze Afghanistan–Pakistan",
+  "vl": "Afghanistan und Pakistan",
+  "vo": "Grenzgebiet"
+ },
+ "karte": {
+  "id": "grenze-afghanistan-pakistan",
+  "x": 1298.1,
+  "y": 263.3,
+  "name": {
+   "$": "/text/name"
+  },
+  "land": {
+   "$": "/text/land"
+  },
+  "region": {
+   "$": "/text/region"
+  },
+  "art": {
+   "$": "/text/art"
+  },
+  "art2": null,
+  "kurz": {
+   "$": "/text/kurz"
+  },
+  "stand_datum": {
+   "$": "/text/stand_datum"
+  },
+  "beginn_jahr": {
+   "$": "/text/beginn_jahr"
+  },
+  "bekannt": false,
+  "krise": "krieg",
+  "karte": {
+   "wer": "Pakistan VS Afghanische Taliban",
+   "seit": {
+    "$": "/text/eckdaten/beginn/text"
+   },
+   "warum": "Pakistan sagt, Kämpfer der pakistanischen Taliban griffen von Afghanistan aus an. Kabul bestreitet, ihnen zu helfen. Im Oktober 2025 kämpften beide Staaten, im Februar 2026 sprach Pakistan von offenem Krieg.",
+   "tote": "Belegt: rund 310 Zivilisten, rund 210 Kämpfer.",
+   "folgen": "Die Grenze ist seit Oktober 2025 weitgehend zu, der Handel liegt fast still."
+  },
+  "folgen": [],
+  "neu": "2026-12-23",
+  "sb": 74,
+  "nz": {
+   "d": "2026-12-23",
+   "k": "Pakistan greift aus der Luft an",
+   "o": "Afghanistan und Pakistan, Paktika"
+  },
+  "alt": {
+   "$": "/text/alt"
+  },
+  "vl": {
+   "$": "/text/vl"
+  },
+  "vo": {
+   "$": "/text/vo"
+  }
+ },
+ "teilen": {
+  "id": "grenze-afghanistan-pakistan",
+  "name": {
+   "$": "/text/name"
+  },
+  "land": {
+   "$": "/text/land"
+  },
+  "stand": {
+   "$": "/text/stand_datum"
+  },
+  "x": 1298.1,
+  "y": 263.3,
+  "seit": {
+   "$": "/text/eckdaten/beginn/text"
+  },
+  "wer": {
+   "$": "/karte/karte/wer"
+  },
+  "warum": {
+   "$": "/karte/karte/warum"
+  },
+  "worum": {
+   "$": "/text/verlauf/worum"
+  },
+  "q": [
+   "Chatham House",
+   "Council on Foreign Relations"
+  ],
+  "st": [
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/0/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/0/satz"
+    },
+    "q": [
+     "Chatham House"
+    ],
+    "f": {
+     "d": "grenze-afghanistan-pakistan/0/0",
+     "cap": "Torkham, Ende 1939: Ein Schild markiert die Grenze von Britisch-Indien.",
+     "von": "Annemarie Schwarzenbach",
+     "liz": "gemeinfrei",
+     "a": 1
+    },
+    "p": []
+   },
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/1/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/1/satz"
+    },
+    "q": [
+     "Council on Foreign Relations"
+    ],
+    "f": {
+     "d": "grenze-afghanistan-pakistan/1/0",
+     "cap": "Torkham, 24. April 2013: Reisende am Grenzübergang.",
+     "von": "SPC Margaret Taylor",
+     "liz": "gemeinfrei",
+     "a": 1
+    },
+    "p": [
+     [
+      1285.2,
+      272.3
+     ],
+     [
+      1286.6,
+      272.3
+     ],
+     [
+      1287.3,
+      273
+     ],
+     [
+      1292.9,
+      268.1
+     ],
+     [
+      1295.7,
+      248.5
+     ],
+     [
+      1297.8,
+      254.1
+     ],
+     [
+      1299.2,
+      260.4
+     ],
+     [
+      1299.9,
+      258.3
+     ],
+     [
+      1300.6,
+      252.7
+     ],
+     [
+      1300.6,
+      262.5
+     ],
+     [
+      1302,
+      249.2
+     ],
+     [
+      1302,
+      256.9
+     ],
+     [
+      1304.8,
+      245
+     ],
+     [
+      1305.5,
+      245.7
+     ]
+    ]
+   },
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/2/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/2/satz"
+    },
+    "q": [
+     "Council on Foreign Relations",
+     "Radio Free Europe"
+    ],
+    "f": null,
+    "p": [
+     [
+      1276.1,
+      282.8
+     ],
+     [
+      1281.7,
+      233.8
+     ],
+     [
+      1285.2,
+      272.3
+     ],
+     [
+      1286.6,
+      272.3
+     ],
+     [
+      1294.3,
+      267.4
+     ],
+     [
+      1295.7,
+      248.5
+     ],
+     [
+      1296.4,
+      262.5
+     ],
+     [
+      1297.8,
+      259
+     ],
+     [
+      1297.8,
+      262.5
+     ],
+     [
+      1299.2,
+      257.6
+     ],
+     [
+      1299.2,
+      260.4
+     ],
+     [
+      1299.2,
+      261.8
+     ],
+     [
+      1301.3,
+      257.6
+     ],
+     [
+      1302,
+      254.1
+     ],
+     [
+      1302.7,
+      253.4
+     ],
+     [
+      1302.7,
+      256.2
+     ],
+     [
+      1303.4,
+      255.5
+     ],
+     [
+      1304.1,
+      251.3
+     ],
+     [
+      1304.8,
+      251.3
+     ],
+     [
+      1305.5,
+      246.4
+     ],
+     [
+      1306.2,
+      242.9
+     ],
+     [
+      1306.2,
+      245
+     ],
+     [
+      1306.2,
+      245.7
+     ],
+     [
+      1306.2,
+      246.4
+     ],
+     [
+      1306.2,
+      247.8
+     ],
+     [
+      1306.2,
+      251.3
+     ]
+    ]
+   },
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/3/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/3/satz"
+    },
+    "q": [
+     "Council on Foreign Relations",
+     "Al Jazeera"
+    ],
+    "f": null,
+    "p": [
+     [
+      1262.8,
+      272.3
+     ],
+     [
+      1282.4,
+      268.1
+     ],
+     [
+      1283.1,
+      272.3
+     ],
+     [
+      1283.8,
+      270.2
+     ],
+     [
+      1285.2,
+      272.3
+     ],
+     [
+      1286.6,
+      272.3
+     ],
+     [
+      1286.6,
+      273
+     ],
+     [
+      1286.6,
+      277.9
+     ],
+     [
+      1287.3,
+      273
+     ],
+     [
+      1294.3,
+      267.4
+     ],
+     [
+      1296.4,
+      247.8
+     ],
+     [
+      1297.8,
+      254.1
+     ],
+     [
+      1298.5,
+      261.8
+     ],
+     [
+      1299.2,
+      257.6
+     ],
+     [
+      1299.2,
+      260.4
+     ],
+     [
+      1299.2,
+      261.1
+     ],
+     [
+      1299.2,
+      261.8
+     ],
+     [
+      1299.9,
+      253.4
+     ],
+     [
+      1299.9,
+      259
+     ],
+     [
+      1299.9,
+      261.1
+     ],
+     [
+      1300.6,
+      252.7
+     ],
+     [
+      1300.6,
+      253.4
+     ],
+     [
+      1300.6,
+      257.6
+     ],
+     [
+      1301.3,
+      250.6
+     ],
+     [
+      1301.3,
+      253.4
+     ],
+     [
+      1301.3,
+      254.1
+     ],
+     [
+      1301.3,
+      256.2
+     ],
+     [
+      1301.3,
+      263.2
+     ],
+     [
+      1302,
+      249.2
+     ],
+     [
+      1302,
+      252.7
+     ],
+     [
+      1302,
+      255.5
+     ],
+     [
+      1302,
+      256.9
+     ],
+     [
+      1302,
+      257.6
+     ],
+     [
+      1302.7,
+      252.7
+     ],
+     [
+      1302.7,
+      253.4
+     ],
+     [
+      1302.7,
+      256.2
+     ],
+     [
+      1303.4,
+      249.2
+     ],
+     [
+      1304.1,
+      245.7
+     ],
+     [
+      1304.1,
+      252.7
+     ],
+     [
+      1304.8,
+      241.5
+     ],
+     [
+      1304.8,
+      245.7
+     ],
+     [
+      1304.8,
+      246.4
+     ],
+     [
+      1304.8,
+      247.8
+     ],
+     [
+      1304.8,
+      250.6
+     ],
+     [
+      1304.8,
+      252.7
+     ],
+     [
+      1305.5,
+      245
+     ],
+     [
+      1305.5,
+      245.7
+     ],
+     [
+      1305.5,
+      246.4
+     ],
+     [
+      1305.5,
+      249.2
+     ],
+     [
+      1305.5,
+      250.6
+     ],
+     [
+      1305.5,
+      251.3
+     ],
+     [
+      1305.5,
+      254.1
+     ],
+     [
+      1306.2,
+      242.9
+     ],
+     [
+      1306.2,
+      243.6
+     ],
+     [
+      1306.2,
+      245
+     ],
+     [
+      1306.2,
+      246.4
+     ],
+     [
+      1306.2,
+      250.6
+     ],
+     [
+      1306.2,
+      252
+     ],
+     [
+      1306.9,
+      245.7
+     ],
+     [
+      1306.9,
+      246.4
+     ],
+     [
+      1306.9,
+      279.3
+     ],
+     [
+      1307.6,
+      249.9
+     ],
+     [
+      1307.6,
+      252
+     ],
+     [
+      1308.3,
+      252.7
+     ],
+     [
+      1309.7,
+      253.4
+     ],
+     [
+      1317.4,
+      273
+     ]
+    ]
+   }
+  ],
+  "tote": [
+   {
+    "k": "Zivilisten",
+    "t": {
+     "$": "/text/eckdaten/zivil/text"
+    },
+    "h": ""
+   },
+   {
+    "k": "Soldaten und Kämpfer",
+    "t": {
+     "$": "/text/eckdaten/soldaten/text"
+    },
+    "h": ""
+   },
+   {
+    "k": "Nicht zuzuordnen",
+    "t": {
+     "$": "/text/eckdaten/unklar/text"
+    },
+    "h": ""
+   }
+  ],
+  "totq": [
+   "UCDP",
+   "KabulNow"
+  ],
+  "zeitraum": "Oktober 2025 bis November 2026, Kämpfe und Angriffe zwischen beiden Staaten",
+  "anm": {
+   "$": "/text/eckdaten/anmerkung"
+  },
+  "totst": {
+   "$": "/text/eckdaten/stand"
+  },
+  "narr": [
+   {
+    "n": {
+     "$": "/text/verlauf/gruppen/0/name"
+    },
+    "t": {
+     "$": "/text/narrative/0/konflikt/text"
+    },
+    "q": [
+     "Al Jazeera"
+    ]
+   },
+   {
+    "n": "Pakistan",
+    "t": {
+     "$": "/text/narrative/1/konflikt/text"
+    },
+    "q": [
+     "Al Jazeera"
+    ]
+   }
+  ],
+  "n": [
+   [
+    "Kabul",
+    1295.6,
+    248.2
+   ],
+   [
+    "Torkham",
+    1306,
+    251
+   ],
+   [
+    "Barmal",
+    1299.2,
+    261.3
+   ]
+  ],
+  "alt": {
+   "$": "/text/alt"
+  },
+  "vl": {
+   "$": "/text/vl"
+  },
+  "vo": {
+   "$": "/text/vo"
+  }
+ },
+ "suche": {
+  "g": [
+   "Afghanische Taliban",
+   "Pakistan",
+   "Pakistanische Taliban"
+  ],
+  "w": "Afghanische Angelegenheit Angestellte Barmal Basis Berggrenze Bitte Briten Durand-Linie Erliegen Fahrer Fest Gastwirt Gaza Gegenangriffe Gegenangriffen Getroffen Gezählt Grenzübergänge Großstädten Hakeem Informationsminister Innerhalb Instituts Islamabad Kabul Katar Katars Khan Klinik Kotal Landi Muttaqi Nimrus Offiziere PICSS Pakistanische Paktika Regieren Restaurant Safarash Saudi-Arabiens Stabilität Suchtkranke Taliban Taliban-Regierung Tarar Torkham Transit Verletzung"
+ }
+}

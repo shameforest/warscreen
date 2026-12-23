@@ -1,0 +1,1131 @@
+{
+ "id": "ghana-bawku",
+ "text": {
+  "id": "ghana-bawku",
+  "name": "Ghana, Bawku",
+  "land": "Ghana",
+  "region": "Westafrika und Sahel",
+  "lat": 11.06,
+  "lon": -0.24,
+  "alltag_land": "Ghana",
+  "art": "schwebe",
+  "art2": "krieg",
+  "kurz": "In Bawku im Norden Ghanas streiten zwei Volksgruppen darum, wer den Häuptling stellt. Seit Monaten schweigen die Waffen, gelöst ist nichts.",
+  "beginn_jahr": 2021,
+  "dauer_worte": "Die jüngste Gewalt begann vor fünf Jahren. Der Streit selbst ist so alt wie der Staat Ghana.",
+  "reichweite": "region",
+  "verlauf": {
+   "wo": "Stadt im Norden von Ghana in Westafrika, nahe der Grenze zu Burkina Faso und Togo.",
+   "worum": "Zwei Volksgruppen streiten, wer in der Stadt Bawku den Häuptling stellen darf.",
+   "menschen": "Nachts gilt eine Ausgangssperre. Zurzeit ist es ruhig, Kinder gehen wieder zur Schule.",
+   "bleibt": "Eine Seite findet die Lösung unfair. Beide erzählen die Geschichte der Stadt verschieden.",
+   "gruppen": [
+    {
+     "k": "kusasi",
+     "typ": "menschen",
+     "name": "Gruppe des Häuptlings",
+     "wer": "Sie heißen Kusasi. Aus ihren Reihen kommt seit 1983 der Häuptling.",
+     "will": "Ihr Häuptling will, dass alle den Friedensplan umsetzen.",
+     "q": [
+      3,
+      6
+     ],
+     "helfer": [
+      {
+       "wer": "Regierung von Ghana",
+       "womit": "Sie erkennt nur ihren Häuptling an. Niemand darf seine Stellung angreifen.",
+       "grund": "Die Regierung sagt: So hat es das höchste Gericht entschieden.",
+       "eigen": null,
+       "q": [
+        4
+       ],
+       "kurz": null
+      }
+     ],
+     "anders": {
+      "text": "Der Häuptling wünscht sich faire und unparteiische Polizei und Soldaten. Er warnt: Schon der Eindruck von Parteilichkeit schadet dem Vertrauen.",
+      "q": [
+       6
+      ]
+     }
+    },
+    {
+     "k": "mamprusi",
+     "typ": "menschen",
+     "name": "Gruppe des Rivalen",
+     "wer": "Sie heißen Mamprusi. Sie setzten 2023 einen eigenen Häuptling ein.",
+     "will": "Sie fühlen sich benachteiligt und wollen ihren Häuptling zurück.",
+     "q": [
+      4,
+      5
+     ],
+     "helfer": [],
+     "anders": null
+    },
+    {
+     "k": "staat",
+     "typ": "regierung",
+     "name": "Regierung von Ghana",
+     "wer": "Sie regiert das Land aus der Hauptstadt Accra.",
+     "will": "Sie unterstützt den Friedensplan.",
+     "q": [
+      4
+     ],
+     "helfer": [
+      {
+       "wer": "Europäische Union",
+       "womit": "Sie liefert der Armee Ausrüstung. 2026 schlossen beide ein Abkommen über Sicherheit.",
+       "grund": "Die EU sagt: Sie will Terror und Unruhe in der Region gemeinsam mit Ghana bekämpfen.",
+       "eigen": null,
+       "q": [
+        9
+       ],
+       "kurz": "Europäische Union",
+       "ab": 2026
+      },
+      {
+       "wer": "Deutschland",
+       "womit": "Es bezahlte mit den Vereinigten Staaten ein Projekt gegen Gewalt im Norden. Auch die Polizei bekam Ausrüstung.",
+       "grund": "Der Botschafter sagt: Ghanas Demokratie soll gelingen. Die Lage in Nachbarländern macht Sorgen.",
+       "eigen": null,
+       "q": [
+        10
+       ],
+       "kurz": "Deutschland",
+       "ab": 2023,
+       "bis": 2026
+      },
+      {
+       "wer": "Vereinigte Staaten (USA)",
+       "womit": "Sie bezahlten dieses Projekt zusammen mit Deutschland.",
+       "grund": "Sie sagten: Westafrika soll stabil bleiben und nicht an Extremisten fallen.",
+       "eigen": null,
+       "q": [
+        10
+       ],
+       "kurz": "USA",
+       "ab": 2023,
+       "bis": 2026
+      }
+     ],
+     "anders": {
+      "text": "Geldgeber blicken vor allem auf Islamisten. Reporter fanden 2023 aber vor allem einen alten Streit um die Macht. Fachleute raten, beides zu trennen.",
+      "q": [
+       3,
+       9,
+       10
+      ]
+     }
+    },
+    {
+     "k": "menschen",
+     "typ": "menschen",
+     "name": "Familien in Bawku",
+     "wer": "Eltern, Kinder und Händler in der Stadt.",
+     "will": "Eine Mutter will nie wieder Schüsse hören.",
+     "q": [
+      1
+     ],
+     "helfer": [
+      {
+       "wer": "Regierung von Ghana",
+       "womit": "Sie verspricht Geld für Straßen, Gesundheit und Wiederaufbau bis 2028.",
+       "grund": "Sie sagt: Bawku soll wieder ein wichtiger Ort für den Handel werden.",
+       "eigen": null,
+       "q": [
+        4
+       ],
+       "kurz": null
+      }
+     ],
+     "anders": null
+    }
+   ],
+   "stationen": [
+    {
+     "jahr": "1957",
+     "satz": "Ghana wird unabhängig. Danach wechselt das Amt des Häuptlings dreimal die Seite.",
+     "warum": "Jedes Mal gab es vorher einen Machtwechsel in der Hauptstadt.",
+     "q": [
+      3
+     ],
+     "lage": [
+      [
+       "kusasi",
+       "streit",
+       "mamprusi"
+      ]
+     ],
+     "nr": "0",
+     "text": "In Bawku leben vor allem Kusasi und Mamprusi. Die Briten erkennen einen Mamprusi als Häuptling an. Nach Ghanas Unabhängigkeit 1957 wechselt das Amt dreimal die Seite, immer nach einem Machtwechsel in der Hauptstadt [3]."
+    },
+    {
+     "jahr": "1983",
+     "satz": "Seit diesem Jahr stellt die Volksgruppe der Kusasi den Häuptling.",
+     "warum": null,
+     "q": [
+      3
+     ],
+     "lage": [
+      [
+       "kusasi",
+       "streit",
+       "mamprusi"
+      ]
+     ],
+     "nr": "n0",
+     "text": "Seit 1983 stellen die Kusasi den Häuptling [3]. Die Mamprusi erheben weiter Anspruch auf das Amt [4]."
+    },
+    {
+     "jahr": "2021",
+     "satz": "Zwischen beiden Gruppen bricht neue Gewalt aus.",
+     "warum": "Es heißt, die zweite Gruppe wolle einen eigenen Häuptling einsetzen.",
+     "q": [
+      3
+     ],
+     "lage": [
+      [
+       "kusasi",
+       "kampf",
+       "mamprusi"
+      ]
+     ],
+     "nr": "1",
+     "beginn": {
+      "$": "/text/eckdaten/beginn/hinweis"
+     },
+     "text": "Im November 2021 heißt es, die Mamprusi wollten einen eigenen Häuptling einsetzen. Zwischen beiden Gruppen bricht neue Gewalt aus [3]."
+    },
+    {
+     "jahr": "2023",
+     "satz": "Nun gibt es zwei Häuptlinge für eine Stadt.",
+     "warum": "Die zweite Gruppe hat ihren eigenen Mann eingesetzt.",
+     "q": [
+      4
+     ],
+     "lage": [
+      [
+       "kusasi",
+       "streit",
+       "mamprusi"
+      ]
+     ],
+     "nr": "2",
+     "text": "Im Februar 2023 tun sie es: Mit Seidu Abagre hat die Stadt nun zwei Häuptlinge [4]."
+    },
+    {
+     "jahr": "2025",
+     "satz": "Ein Vermittler sagt: Der erste Häuptling bleibt, der Rivale geht. Soldaten bringen den Rivalen weg.",
+     "warum": "Die Regierung stimmt dem Plan zu. Sie sagt, sie schütze den Rivalen.",
+     "q": [
+      4,
+      11
+     ],
+     "lage": [
+      [
+       "kusasi",
+       "streit",
+       "mamprusi"
+      ]
+     ],
+     "nr": "3",
+     "text": "Ein Vermittler entscheidet 2025, dass der Kusasi-Häuptling bleibt und der Rivale geht. Die Regierung stimmt diesem Plan zu [4]."
+    },
+    {
+     "jahr": "24. Dezember 2025",
+     "satz": "Soldaten holen den Rivalen Seidu Abagre aus Bawku. Laut Regierung ist er in sicherer Obhut.",
+     "warum": null,
+     "q": [
+      11
+     ],
+     "lage": [
+      [
+       "staat",
+       "druck",
+       "mamprusi"
+      ]
+     ],
+     "nr": "n1",
+     "text": "Am 24. Dezember setzen Soldaten das um und holen Seidu Abagre aus Bawku. Laut Regierung geschieht das zu seinem Schutz [11]."
+    },
+    {
+     "jahr": "April 2026",
+     "satz": "Bewaffnete greifen bei Binduri einen Konvoi mit Zivilisten an, den das Militär begleitet.",
+     "warum": null,
+     "q": [
+      7
+     ],
+     "lage": [],
+     "nr": "n2",
+     "text": "Die Gewalt endet damit noch nicht: Bei Binduri greifen Bewaffnete einen Konvoi mit Zivilisten an, den das Militär begleitet [7]."
+    },
+    {
+     "jahr": "2026",
+     "satz": "Seit Monaten fallen keine Schüsse. Die Regierung verspricht Geld für Schulen und Straßen.",
+     "warum": "Der Streit bleibt trotzdem. Die Gruppe des Rivalen findet den Plan unfair.",
+     "q": [
+      1,
+      4,
+      5
+     ],
+     "lage": [
+      [
+       "kusasi",
+       "streit",
+       "mamprusi"
+      ],
+      [
+       "mamprusi",
+       "streit",
+       "staat"
+      ],
+      [
+       "staat",
+       "hilfe",
+       "menschen"
+      ]
+     ],
+     "nr": "4",
+     "text": "Seit Monaten fallen nun keine Schüsse, die Regierung verspricht Geld für Schulen und Straßen. Der Streit bleibt, denn die Gruppe des Rivalen findet den Plan unfair [1][4][5]."
+    }
+   ]
+  },
+  "entstehung": "Bawku ist eine Handelsstadt nahe der Grenze zu Burkina Faso und Togo. Hier leben vor allem Kusasi und Mamprusi. Die britische Kolonialmacht erkannte einen Mamprusi als Häuptling an und gab ihm Macht über Streitfälle, Abgaben und Ämter [3]. Seit der Unabhängigkeit 1957 wechselte das Amt dreimal die Seite, jedes Mal nach einem Machtwechsel in der Hauptstadt Accra [3]. Seit 1983 stellt es die Kusasi-Seite [3]. Im November 2021 brach die Gewalt neu aus, als es hieß, die Mamprusi wollten einen eigenen Häuptling einsetzen [3]. Im Februar 2023 taten sie das mit Seidu Abagre [4]. Beide Gruppen stehen verschiedenen Parteien nahe, deshalb wird der Streit bei Wahlen oft schärfer [3]. Nach Angaben der Regierung hat das Oberste Gericht den Kusasi-Häuptling bestätigt [4].",
+  "stand": "Anfang Dezember 2026 wurde bekannt, dass der Häuptling der Kusasi beim Präsidialamt eine eigene Verwaltungsregion für das Gebiet um Bawku beantragt hat [8]. Kurz zuvor berichtete die Zeitung Daily Graphic, dass in der Stadt seit rund sieben Monaten keine Schüsse mehr gefallen sind. Läden öffnen wieder, Kinder gehen zur Schule [1]. Die nächtliche Ausgangssperre gilt weiter, wurde aber verkürzt [2]. Davor lag ein schweres Jahr. Im Dezember 2025 legte der König der Asante, der Asantehene, einen Vermittlungsbericht vor. Danach soll der Häuptling der Kusasi bleiben und sein Rivale gehen. Die Regierung nahm alles an [4]. Am 24. Dezember 2025 holten Soldaten den Rivalen Seidu Abagre aus Bawku, laut Regierung in sichere Obhut [11]. Der oberste Häuptling der Mamprusi, der Nayiri, sprach im Mai 2026 von Haft [5]. Im April 2026 griffen Bewaffnete bei Binduri einen vom Militär begleiteten Konvoi mit Zivilisten an [7].",
+  "stand_datum": "2026-12-01",
+  "ausblick": "Die Regierung prüft, ob sie die Ausgangssperre ganz aufhebt [2]. Bis 2028 sollen Straßen, Schulen, Kliniken und Dämme aus einem staatlichen Fonds bezahlt werden [4]. Offen ist, was der Präsident zum Wunsch nach einer eigenen Region sagt [8]. Ob die Ruhe hält, hängt auch davon ab, ob die Mamprusi eine Lösung mittragen, die sie bisher als unfair kritisieren [5]. Der Nationale Friedensrat wirbt für weitere Gespräche [1]. Ein gutes Zeichen wären gemeinsame Versöhnungsrituale, ein schlechtes neue Angriffe auf der Straße nach Bolgatanga.",
+  "umstritten": "Beide Gruppen erzählen die Geschichte der Stadt verschieden [3]. Auch die Zählungen passen nicht zusammen: Der Minister nannte am 10. November 173 Tage ohne Schüsse, die Zeitung 18 Tage später schon 209 [1][2]. Einwohner halten die amtliche Zahl der Toten für zu niedrig [1].",
+  "blickwinkel": [
+   {
+    "wer": "Hawa Aminu, Mutter in Bawku",
+    "sicht": "Sie ist froh über die Ruhe und will nie wieder Schüsse hören. Hätte Blutvergießen den Streit lösen können, dann wäre er nach den Toten früherer Generationen längst vorbei, sagt sie.",
+    "q": [
+     1
+    ]
+   },
+   {
+    "wer": "Naa Bohagu Mahami Abdulai Sheriga, Nayiri der Mamprusi",
+    "sicht": "Er sieht seine Leute benachteiligt und den Frieden nicht erreicht. Er spricht von willkürlichen Festnahmen, Entführungen und Tötungen von Mamprusi und wirft dem Staat Machtmissbrauch vor. Er verlangt eine unabhängige Untersuchung und die Rückkehr von Seidu Abagre.",
+    "q": [
+     5
+    ]
+   },
+   {
+    "wer": "Asigri Abugrago Azoka II., Häuptling von Bawku, Kusasi",
+    "sicht": "Er verlangt, dass die Mamprusi in Bawku alte Rituale vollziehen, mit denen Blutvergießen gesühnt und Frieden besiegelt wird. Gespräche allein reichten nicht. Alle Seiten müssten den Fahrplan des Asantehene umsetzen.",
+    "q": [
+     6
+    ]
+   }
+  ],
+  "groesse": [
+   {
+    "worte": "In Bawku leben etwa so viele Menschen wie in Bamberg. Sie alle müssen ihren Alltag nach einer nächtlichen Ausgangssperre richten.",
+    "beleg": {
+     "zahl": "rund 80.000 Einwohner; Ausgangssperre von 22 bis 4 Uhr",
+     "bezug": "Bamberg hat ebenfalls knapp 80.000 Einwohner; Angabe zu Bawku aus einer Reportage von 2023",
+     "stand": "2026-11-10",
+     "q": [
+      2,
+      3
+     ]
+    }
+   },
+   {
+    "worte": "Fast fünf Jahre lang war in Bawku das Motorradfahren verboten. In dieser Zeit wird aus einem Neugeborenen ein Kind, das bald zur Schule kommt.",
+    "beleg": {
+     "zahl": "fast fünf Jahre Fahrverbot; inzwischen von 6 bis 18 Uhr erlaubt",
+     "bezug": "Angabe des Innenministers",
+     "stand": "2026-11-10",
+     "q": [
+      2
+     ]
+    }
+   }
+  ],
+  "warum": {
+   "text": "Der Konflikt läuft unter dem Namen Häuptlingsstreit. Das klingt nach Brauchtum, dabei geht es um Land, Ämter, Parteien und Waffen. Wenn das Ausland hinsah, dann meist mit der Frage, ob Dschihadisten aus dem Sahel dahinterstecken. Eine Reportage vor Ort nannte 2023 aber einen örtlichen Machtkampf als wichtigste Ursache [3]. Damit passt Bawku in keine der üblichen Meldungen. Ghana gilt zudem als stabiles Land. In den deutschsprachigen Medien, die wir durchsuchen konnten, fanden wir nur eine kurze Erwähnung bei Vatican News von 2022. Mehrere große Medien ließen sich nicht durchsuchen.",
+   "gruende": [
+    "benennung",
+    "ueberlagerung",
+    "interesse"
+   ],
+   "art": "einschätzung"
+  },
+  "deutschland": {
+   "text": "Im März 2026 schloss die EU mit Ghana eine Sicherheitspartnerschaft und übergab Militärtechnik für die Armee [9]. Deutschland bezahlte mit den USA ab 2023 ein Programm gegen Gewalt im Norden Ghanas, das auch Bezirke in Bawkus Region erreichen sollte [10]. Einen eigenen deutschen Beitrag zum Frieden in Bawku fanden wir nicht."
+  },
+  "deutsch_lesen": [
+   {
+    "medium": "Vatican News",
+    "titel": "Ghana: Alle böse Handlungen ablehnen",
+    "datum": "2022-04-16",
+    "url": "https://www.vaticannews.va/de/welt/news/2022-04/ghana-bischofskonferenz-ostern-botschaft-krieg-gewalt-ablehnen.html"
+   }
+  ],
+  "echo": {
+   "bundestag": {
+    "n": 5,
+    "titel": "„Ghana“"
+   },
+   "wiki": {
+    "n": null,
+    "text": "Einen eigenen Artikel zu diesem Konflikt haben wir in der deutschen Wikipedia nicht gefunden."
+   }
+  },
+  "quellen": [
+   {
+    "n": 1,
+    "titel": "Bawku beyond bullets: Fading echoes of gunfire, rebuilding of peace",
+    "hrsg": "Daily Graphic",
+    "datum": "2026-11-28",
+    "url": "https://www.graphic.com.gh/news/general-news/ghana-news-bawku-beyond-bullets-fading-echoes-of-gunfire-rebuilding-of-peace.html",
+    "typ": "medien",
+    "kontext": "Staatliche Tageszeitung; viele Stimmen aus der Stadt, betont den Erfolg der Regierung"
+   },
+   {
+    "n": 2,
+    "titel": "Interior Minister discloses 571 security hotspots nationwide",
+    "hrsg": "3News",
+    "datum": "2026-11-10",
+    "url": "https://3news.com/news/interior-minister-discloses-571-security-hotspots-nationwide",
+    "typ": "medien",
+    "kontext": "Privater Sender; gibt eine Rede des Innenministers wieder, der Erfolge zeigen will"
+   },
+   {
+    "n": 3,
+    "titel": "A Small Town in Ghana Erupted in Violence. Were Jihadists Fueling the Fight?",
+    "hrsg": "New Lines Magazine",
+    "datum": "2023-01-25",
+    "url": "https://newlinesmag.com/reportage/a-small-town-in-ghana-erupted-in-violence-were-jihadists-fueling-the-fight/",
+    "typ": "medien",
+    "kontext": "Reportage vor Ort in einem US-Magazin; spricht mit Vertretern beider Gruppen"
+   },
+   {
+    "n": 4,
+    "titel": "Government endorses Otumfuo's Bawku report, sets up GH¢1bn revitalisation fund",
+    "hrsg": "Daily Graphic",
+    "datum": "2025-12-17",
+    "url": "https://www.graphic.com.gh/news/general-news/government-endorses-otumfuos-bawku-report-sets-up-ghc1bn-revitalisation-fund.html",
+    "typ": "medien",
+    "kontext": "Staatliche Zeitung; gibt die Erklärung der Regierung wieder, Mamprusi kommen nicht zu Wort"
+   },
+   {
+    "n": 5,
+    "titel": "Mamprugu Traditional Council calls for probe into alleged abuses linked to Bawku conflict",
+    "hrsg": "Ghana News Agency",
+    "datum": "2026-05-21",
+    "url": "https://gna.org.gh/2026/05/mamprugu-traditional-council-calls-for-probe-into-alleged-abuses-linked-to-bawku-conflict/",
+    "typ": "betroffene",
+    "kontext": "Agenturbericht über eine Pressekonferenz der Mamprusi-Seite; Vorwürfe nicht geprüft"
+   },
+   {
+    "n": 6,
+    "titel": "Bawku peace process: Mamprusis must perform blood-cleansing rites — Bawku Naba to Nayiri",
+    "hrsg": "Daily Graphic",
+    "datum": "2026-06-06",
+    "url": "https://www.graphic.com.gh/news/general-news/ghana-news-bawku-peace-process-mamprusis-must-perform-blood-cleansing-rites-bawku-naba.html",
+    "typ": "betroffene",
+    "kontext": "Bericht über eine Pressekonferenz des Kusasi-Häuptlings; Sicht einer Konfliktpartei"
+   },
+   {
+    "n": 7,
+    "titel": "Attack against Ghana military convoy kills three civilians",
+    "hrsg": "Africanews",
+    "datum": "2026-04-28",
+    "url": "https://www.africanews.com/2026/04/28/attack-against-ghana-military-convoy-kills-three-civilians/",
+    "typ": "medien",
+    "kontext": "Europäisch-afrikanischer Sender; stützt sich auf eine Erklärung der Armee"
+   },
+   {
+    "n": 8,
+    "titel": "Bawku Naba petitions Presidency for creation of Kusaug Region",
+    "hrsg": "Ghana News Agency",
+    "datum": "2026-12-01",
+    "url": "https://gna.org.gh/2026/12/bawku-naba-petitions-presidency-for-creation-of-kusaug-region/",
+    "typ": "betroffene",
+    "kontext": "Agenturbericht nach einer Erklärung des Jugendverbands der Kusasi; Sicht einer Konfliktpartei"
+   },
+   {
+    "n": 9,
+    "titel": "Ghana: signing of a Security and Defence Partnership and handover of EPF military equipment",
+    "hrsg": "Europäischer Auswärtiger Dienst",
+    "datum": "2026-03-24",
+    "url": "https://www.eeas.europa.eu/eeas/ghana-press-release-signing-security-and-defence-partnership-and-handover-epf-military-equipment_en",
+    "typ": "staat",
+    "kontext": "Pressemitteilung der EU über das eigene Abkommen; Bawku wird darin nicht erwähnt"
+   },
+   {
+    "n": 10,
+    "titel": "United States, Germany Launch $40 million Joint Initiative to Prevent Conflict in Northern Ghana",
+    "hrsg": "Ghana News Agency",
+    "datum": "2024-10-12",
+    "url": "https://gna.org.gh/2024/10/united-states-germany-launch-40-million-joint-initiative-to-prevent-conflict-in-northern-ghana/",
+    "typ": "medien",
+    "kontext": "Staatliche Nachrichtenagentur; gibt die Angaben der Geldgeber wieder"
+   },
+   {
+    "n": 11,
+    "titel": "Military removes Alhaji Seidu Abagre from Bawku as Otumfuo's mediation recommendation takes effect",
+    "hrsg": "Daily Graphic",
+    "datum": "2025-12-25",
+    "url": "https://www.graphic.com.gh/news/general-news/military-removes-alhaji-abagre-from-bawku-after-asantehene-mediation.html",
+    "typ": "medien",
+    "kontext": "Staatliche Zeitung; stützt sich auf eine Erklärung des Innenministers"
+   }
+  ],
+  "opfer": null,
+  "narrative": [
+   {
+    "k": "kusasi",
+    "konflikt": {
+     "text": "Der Häuptling sagt, Frieden brauche alte Reinigungsrituale und den Plan des Vermittlers.",
+     "q": [
+      3,
+      4,
+      6
+     ]
+    },
+    "ziele": {
+     "text": "Er sagt, alle müssten daran mitwirken.",
+     "q": [
+      3,
+      4,
+      6
+     ]
+    },
+    "gegner": null,
+    "unterstuetzer": [
+     {
+      "wer": "Regierung von Ghana",
+      "konflikt": null,
+      "ziele": {
+       "text": "Die Regierung sagt, so habe es das höchste Gericht entschieden.",
+       "q": [
+        4
+       ]
+      },
+      "gegner": null
+     }
+    ]
+   },
+   {
+    "k": "mamprusi",
+    "konflikt": {
+     "text": "Das Oberhaupt sagt, die eigenen Leute würden willkürlich verhaftet und getötet.",
+     "q": [
+      3,
+      5
+     ]
+    },
+    "ziele": {
+     "text": "Es sagt, Frieden komme durch Fairness, nicht durch Zwang.",
+     "q": [
+      3,
+      5
+     ]
+    },
+    "gegner": {
+     "text": "Es nennt den Staat parteiisch.",
+     "q": [
+      3,
+      5
+     ]
+    },
+    "unterstuetzer": []
+   },
+   {
+    "k": "staat",
+    "konflikt": {
+     "text": "Der Innenminister sagt, die Gewalt sei zurückgedrängt. In Bawku gebe es kein Problem mehr.",
+     "q": [
+      2
+     ]
+    },
+    "ziele": {
+     "text": "Die Regierung will verhindern, dass Ghana wie manche Nachbarländer große Gebiete an Bewaffnete verliert.",
+     "q": [
+      2
+     ]
+    },
+    "gegner": null,
+    "unterstuetzer": [
+     {
+      "wer": "Europäische Union",
+      "konflikt": null,
+      "ziele": {
+       "text": "Die EU sagt, sie wolle Terror und Unruhe in der Region gemeinsam mit Ghana bekämpfen.",
+       "q": [
+        9
+       ]
+      },
+      "gegner": null
+     },
+     {
+      "wer": "Deutschland",
+      "konflikt": null,
+      "ziele": {
+       "text": "Der deutsche Botschafter sagt, Ghanas Demokratie solle gelingen. Die Lage in den Nachbarländern mache Sorgen.",
+       "q": [
+        10
+       ]
+      },
+      "gegner": null
+     },
+     {
+      "wer": "Vereinigte Staaten (USA)",
+      "konflikt": null,
+      "ziele": {
+       "text": "Die USA sagten, Westafrika solle stabil bleiben und nicht an Extremisten fallen.",
+       "q": [
+        10
+       ]
+      },
+      "gegner": null
+     }
+    ]
+   }
+  ],
+  "befunde": [
+   {
+    "zu": "Gruppe des Häuptlings",
+    "text": "Welche Rituale Frieden bringen, ist eine Frage der Überzeugung. Der Häuptling verurteilt Gewalt gegen beide Gruppen.",
+    "q": [
+     6
+    ]
+   },
+   {
+    "zu": "Gruppe des Rivalen",
+    "text": "Das Oberhaupt nennt Namen von Toten. Eine unabhängige Prüfung kennen wir nicht. Er verlangt sie selbst.",
+    "q": [
+     5
+    ]
+   },
+   {
+    "zu": "Regierung von Ghana",
+    "text": "In der Stadt fielen monatelang keine Schüsse mehr. Im April 2026 wurde ein Konvoi beschossen. Der Streit selbst ist nicht gelöst.",
+    "q": [
+     1,
+     5,
+     7
+    ]
+   },
+   {
+    "zu": "Familien in Bawku",
+    "text": "Ein Reporter fand Ende 2026 offene Läden und mehr Ruhe. Einige Bewohner glauben, dass mehr Menschen starben als amtlich gezählt.",
+    "q": [
+     1
+    ]
+   }
+  ],
+  "stimmen": [
+   {
+    "wer": "Familien in Bawku",
+    "text": "Eine Bewohnerin sagt: Die Zeit für Frieden ist jetzt. Wir wollen keine Schüsse mehr hören.",
+    "q": [
+     1
+    ]
+   },
+   {
+    "wer": "Familien in Bawku",
+    "text": "Ohne Gewalt können Kinder zur Schule gehen und Händler wieder verkaufen.",
+    "q": [
+     1
+    ]
+   }
+  ],
+  "eckdaten": {
+   "beginn": {
+    "text": "2021",
+    "hinweis": "Der alte Streit wird wieder blutig",
+    "q": [
+     3
+    ]
+   },
+   "rechte": [
+    {
+     "text": "Der oberste Häuptling der Mamprusi wirft dem Staat willkürliche Festnahmen und Tötungen vor und verlangt eine unabhängige Untersuchung.",
+     "q": [
+      5
+     ]
+    }
+   ],
+   "zivil": {
+    "text": "1",
+    "von": 1,
+    "bis": null,
+    "hinweis": "",
+    "q": [
+     "U"
+    ]
+   },
+   "soldaten": {
+    "text": "24",
+    "von": 24,
+    "bis": null,
+    "hinweis": "",
+    "q": [
+     "U"
+    ]
+   },
+   "unklar": {
+    "text": "rund 110",
+    "von": 107,
+    "bis": null,
+    "hinweis": "",
+    "q": [
+     "U"
+    ]
+   },
+   "gezaehlt": {
+    "ab": "Januar 2021",
+    "bis": "November 2026",
+    "gebiet": "Streit um Bawku",
+    "gesamt": [
+     93,
+     156
+    ]
+   },
+   "anmerkung": "Bei den meisten Toten ist unbekannt, ob sie gekämpft haben.",
+   "quellen": {
+    "U": {
+     "hrsg": "UCDP, Universität Uppsala",
+     "titel": "Georeferenced Event Dataset 26.1 und Monatsdaten bis November 2026 (CC BY 4.0), eigene Auswertung",
+     "datum": "2026-11",
+     "url": "https://ucdp.uu.se/downloads/",
+     "kontext": "Forschungsprogramm in Schweden, das seit Jahrzehnten Kriegstote zählt."
+    }
+   },
+   "stand": "2026-12-23"
+  },
+  "zuletzt": [
+   {
+    "d": "2026-11-28",
+    "ort": [
+     "Bawku",
+     938.1,
+     415.7
+    ],
+    "q": [
+     {
+      "h": "Daily Graphic",
+      "d": "2026-11-28",
+      "k": "Staatliche Tageszeitung; viele Stimmen aus der Stadt, betont den Erfolg der Regierung",
+      "u": "https://www.graphic.com.gh/news/general-news/ghana-news-bawku-beyond-bullets-fading-echoes-of-gunfire-rebuilding-of-peace.html"
+     }
+    ],
+    "st": 7,
+    "satz": "Eine Zeitung berichtet: Seit rund sieben Monaten fallen in Bawku keine Schüsse mehr.",
+    "mehr": "Märkte und Schulen sind wieder offen, die Ausgangssperre wurde verkürzt. Die Regierung verspricht Geld für den Aufbau.",
+    "offen": "Ob der Streit gelöst ist. Ein Friedensberater sagt, ohne Schüsse sei der Konflikt noch nicht vorbei."
+   },
+   {
+    "d": "2026-12-01",
+    "ort": [
+     "Accra",
+     938,
+     456.4
+    ],
+    "q": [
+     {
+      "h": "Ghana News Agency",
+      "d": "2026-12-01",
+      "k": "Agenturbericht nach einer Erklärung des Jugendverbands der Kusasi; Sicht einer Konfliktpartei",
+      "u": "https://gna.org.gh/2026/12/bawku-naba-petitions-presidency-for-creation-of-kusaug-region/"
+     }
+    ],
+    "satz": "Das Oberhaupt der Kusasi beantragt beim Präsidialamt eine eigene Region für das Gebiet um Bawku.",
+    "mehr": "Ein Jugendverband der Kusasi verspricht sich davon bessere Verwaltung und mehr Geld für das Gebiet.",
+    "offen": "Was die Mamprusi dazu sagen. Der Bericht nennt keine Reaktion."
+   }
+  ],
+  "alt": "Bawku",
+  "vl": "Ghana",
+  "vo": "Bawku"
+ },
+ "karte": {
+  "id": "ghana-bawku",
+  "name": {
+   "$": "/text/name"
+  },
+  "land": {
+   "$": "/text/land"
+  },
+  "region": {
+   "$": "/text/region"
+  },
+  "art": {
+   "$": "/text/art"
+  },
+  "art2": {
+   "$": "/text/art2"
+  },
+  "kurz": {
+   "$": "/text/kurz"
+  },
+  "stand_datum": {
+   "$": "/text/stand_datum"
+  },
+  "beginn_jahr": {
+   "$": "/text/beginn_jahr"
+  },
+  "x": 938.1,
+  "y": 415.7,
+  "bekannt": false,
+  "krise": "politik",
+  "unter": "Streit um Land und Macht",
+  "karte": {
+   "wer": "Kusasi VS Mamprusi",
+   "seit": {
+    "$": "/text/eckdaten/beginn/text"
+   },
+   "warum": "Die zwei Volksgruppen streiten, wer den Häuptling stellt. Die Kolonialmacht gab das Amt den Mamprusi, später wechselte es mit den Regierungen. 2021 brach die Gewalt wieder aus.",
+   "tote": "Belegt: 1 Zivilist, 24 Kämpfer. Bei rund 110 weiteren ist es unklar.",
+   "folgen": "Ausgangssperre in der Stadt mit rund 80.000 Menschen."
+  },
+  "folgen": [],
+  "neu": "2026-12-01",
+  "sb": 14,
+  "nz": {
+   "d": "2026-12-01",
+   "k": "Antrag auf eine eigene Region",
+   "o": {
+    "$": "/text/name"
+   }
+  },
+  "alt": {
+   "$": "/text/alt"
+  },
+  "vl": {
+   "$": "/text/vl"
+  },
+  "vo": {
+   "$": "/text/vo"
+  }
+ },
+ "teilen": {
+  "id": "ghana-bawku",
+  "name": {
+   "$": "/text/name"
+  },
+  "land": {
+   "$": "/text/land"
+  },
+  "stand": {
+   "$": "/text/stand_datum"
+  },
+  "x": 938.1,
+  "y": 415.7,
+  "seit": {
+   "$": "/text/eckdaten/beginn/text"
+  },
+  "wer": {
+   "$": "/karte/karte/wer"
+  },
+  "warum": {
+   "$": "/karte/karte/warum"
+  },
+  "worum": {
+   "$": "/text/verlauf/worum"
+  },
+  "q": [
+   "New Lines Magazine",
+   "Daily Graphic"
+  ],
+  "st": [
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/0/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/0/satz"
+    },
+    "q": [
+     "New Lines Magazine"
+    ],
+    "f": null,
+    "p": []
+   },
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/1/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/1/satz"
+    },
+    "q": [
+     "New Lines Magazine"
+    ],
+    "f": null,
+    "p": []
+   },
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/2/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/2/satz"
+    },
+    "q": [
+     "New Lines Magazine"
+    ],
+    "f": null,
+    "p": []
+   },
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/3/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/3/satz"
+    },
+    "q": [
+     "Daily Graphic"
+    ],
+    "f": null,
+    "p": [
+     [
+      935.2,
+      420.7
+     ],
+     [
+      938,
+      415.8
+     ],
+     [
+      938,
+      416.5
+     ],
+     [
+      938.7,
+      415.8
+     ]
+    ]
+   },
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/4/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/4/satz"
+    },
+    "q": [
+     "Daily Graphic"
+    ],
+    "f": {
+     "d": "ghana-bawku/4/0",
+     "cap": "Ghana, 8. Mai 2025: Soldat bei einer Übung.",
+     "von": "U.S. Army Reserve photo by Sgt. William China",
+     "liz": "gemeinfrei",
+     "a": 0
+    },
+    "p": [
+     [
+      929.6,
+      446.6
+     ],
+     [
+      930.3,
+      448.7
+     ],
+     [
+      935.2,
+      421.4
+     ],
+     [
+      937.3,
+      416.5
+     ],
+     [
+      938,
+      415.8
+     ],
+     [
+      938,
+      416.5
+     ]
+    ]
+   },
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/5/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/5/satz"
+    },
+    "q": [
+     "Daily Graphic"
+    ],
+    "f": null,
+    "p": [
+     [
+      929.6,
+      446.6
+     ],
+     [
+      930.3,
+      448.7
+     ],
+     [
+      935.2,
+      421.4
+     ],
+     [
+      937.3,
+      416.5
+     ],
+     [
+      938,
+      415.8
+     ],
+     [
+      938,
+      416.5
+     ]
+    ]
+   },
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/6/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/6/satz"
+    },
+    "q": [
+     "Africanews"
+    ],
+    "f": null,
+    "p": [
+     [
+      935.2,
+      422.1
+     ],
+     [
+      938,
+      415.8
+     ]
+    ]
+   },
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/7/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/7/satz"
+    },
+    "q": [
+     "Daily Graphic",
+     "Ghana News Agency"
+    ],
+    "f": null,
+    "p": [
+     [
+      935.2,
+      422.1
+     ],
+     [
+      938,
+      415.8
+     ]
+    ]
+   }
+  ],
+  "tote": [
+   {
+    "k": "Zivilisten",
+    "t": {
+     "$": "/text/eckdaten/zivil/text"
+    },
+    "h": ""
+   },
+   {
+    "k": "Soldaten und Kämpfer",
+    "t": {
+     "$": "/text/eckdaten/soldaten/text"
+    },
+    "h": ""
+   },
+   {
+    "k": "Nicht zuzuordnen",
+    "t": {
+     "$": "/text/eckdaten/unklar/text"
+    },
+    "h": ""
+   }
+  ],
+  "totq": [
+   "UCDP"
+  ],
+  "zeitraum": "Januar 2021 bis November 2026, Streit um Bawku",
+  "anm": {
+   "$": "/text/eckdaten/anmerkung"
+  },
+  "totst": {
+   "$": "/text/eckdaten/stand"
+  },
+  "narr": [
+   {
+    "n": {
+     "$": "/text/verlauf/gruppen/0/name"
+    },
+    "t": {
+     "$": "/text/narrative/0/konflikt/text"
+    },
+    "q": [
+     "New Lines Magazine",
+     "Daily Graphic"
+    ]
+   },
+   {
+    "n": {
+     "$": "/text/verlauf/gruppen/1/name"
+    },
+    "t": {
+     "$": "/text/narrative/1/konflikt/text"
+    },
+    "q": [
+     "New Lines Magazine",
+     "Ghana News Agency"
+    ]
+   },
+   {
+    "n": {
+     "$": "/text/verlauf/gruppen/0/helfer/0/wer"
+    },
+    "t": {
+     "$": "/text/narrative/2/konflikt/text"
+    },
+    "q": [
+     "3News"
+    ]
+   }
+  ],
+  "n": [
+   [
+    "Bawku",
+    938.1,
+    415.7
+   ],
+   [
+    "Nalerigu",
+    937.3,
+    419.7
+   ]
+  ],
+  "alt": {
+   "$": "/text/alt"
+  },
+  "vl": {
+   "$": "/text/vl"
+  },
+  "vo": {
+   "$": "/text/vo"
+  }
+ },
+ "suche": {
+  "g": [
+   "Regierung von Ghana"
+  ],
+  "w": "Abagre Abdulai Abugrago Accra Aminu Asante Asantehene Asigri Ausgangssperre Azoka Bamberg Bawku Bawkus Binduri Blutvergießen Bohagu Bolgatanga Brauchtum Daily Davor Demokratie Dschihadisten Dämme Erwähnung Extremisten Fahrplan Fahrverbot Fairness Friedensplan Friedensrat Generationen Geschichte Gesundheit Ghana Ghanas Graphic Handelsstadt Hawa Hätte Häuptling Häuptlinge Häuptlings Häuptlingsstreit Innenministers Jedes Kolonialmacht Konvoi Kusasi Kusasi-Häuptling Kusasi-Seite König Läden Machtkampf Machtmissbrauch Machtwechsel Mahami Mamprusi Militärtechnik Motorradfahren Nachts Nationale Nayiri Neugeborenen Oberhaupt Oberste Obhut Parteien Parteilichkeit Präsidialamt Reihen Reinigungsrituale Rituale Rivale Rivalen Seidu Sheriga Sicherheitspartnerschaft Sorgen Stellung Streitfälle Togo Unruhe Vatican Vermittlers Vermittlungsbericht Versöhnungsrituale Vertrauen Verwaltungsregion Zurzeit Zwang Zählungen Überzeugung"
+ }
+}

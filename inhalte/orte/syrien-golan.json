@@ -1,0 +1,1465 @@
+{
+ "id": "syrien-golan",
+ "text": {
+  "id": "syrien-golan",
+  "name": "Syrien, Trennungszone am Golan",
+  "land": "Syrien",
+  "region": "Naher Osten und Kaukasus",
+  "lat": 33.1,
+  "lon": 35.9,
+  "alltag_land": "Syrien",
+  "art": "krieg",
+  "art2": "herrschaft",
+  "kurz": "Seit Dezember 2024 steht Israels Armee in einem Streifen im Südwesten Syriens. Soldaten durchsuchen Dörfer, sperren Felder und nehmen Menschen fest.",
+  "beginn_jahr": 2024,
+  "dauer_worte": "Zwei Jahre, etwa so lange wie eine kurze Berufsausbildung",
+  "reichweite": "grenzen",
+  "verlauf": {
+   "wo": "Syrien liegt im Nahen Osten. Der Südwesten grenzt an die Golanhöhen, die Israel seit 1967 kontrolliert. Die Vereinten Nationen sehen sie als besetztes syrisches Gebiet.",
+   "worum": "Israels Armee steht seit 2024 in einem Streifen im Südwesten Syriens.",
+   "menschen": "Soldaten durchsuchen Häuser und nehmen Menschen fest. Manche Bauern dürfen nicht auf ihre Felder.",
+   "bleibt": "Israel sagt, dort drohe Gefahr, und will bleiben. Die Gespräche mit Syrien sind offenbar abgebrochen.",
+   "gruppen": [
+    {
+     "k": "israel",
+     "typ": "ausland",
+     "name": "Israel",
+     "wer": "Das Nachbarland und seine Armee",
+     "will": "Es sagt, es schütze sich vor Gefahren aus Südsyrien.",
+     "q": [
+      2,
+      4
+     ],
+     "helfer": [
+      {
+       "wer": "Amerika (USA)",
+       "womit": "Es gibt Israel jedes Jahr viel Geld für Waffen. Es vermittelt auch zwischen beiden Ländern.",
+       "grund": "Viele Abgeordnete der Republikaner sagen: Die Hilfe macht auch Amerika sicherer.",
+       "eigen": "Fachleute nennen gemeinsame Ziele gegen Iran und Aufträge für Waffenfirmen.",
+       "q": [
+        12,
+        4
+       ],
+       "kurz": "USA",
+       "ab": 1971
+      }
+     ],
+     "anders": {
+      "text": "Amerika will, dass beide Länder sich einigen. Die Gespräche brachen offenbar ab, nachdem Israel einen syrischen Flugplatz bombardiert hatte.",
+      "q": [
+       4,
+       3
+      ]
+     }
+    },
+    {
+     "k": "syrien",
+     "typ": "regierung",
+     "name": "Regierung Syriens",
+     "wer": "Sie sitzt in Damaskus. Der frühere Präsident Baschar al-Assad wurde 2024 gestürzt.",
+     "will": "Sie hält am alten Abkommen von 1974 fest.",
+     "q": [
+      3,
+      4
+     ],
+     "helfer": [
+      {
+       "wer": "Vereinte Nationen",
+       "womit": "Ihre Blauhelme bewachen die Zone zwischen beiden Ländern.",
+       "grund": "Das ist Auftrag der Vereinten Nationen: Ihre Charta verlangt, Frieden zu sichern und bei Not zusammenzuarbeiten.",
+       "eigen": null,
+       "q": [
+        4,
+        3,
+        14
+       ],
+       "kurz": "Vereinte Nationen",
+       "ab": 1974
+      },
+      {
+       "wer": "Türkei",
+       "womit": "Sie bildet Syriens Armee aus und hilft beim Kauf von Waffen.",
+       "grund": "Sie verurteilt Israels Angriffe in Syrien und will Terrorgruppen bekämpfen.",
+       "eigen": "Sie sieht kurdische Kämpfer in Syrien als Teil ihres Gegners.",
+       "q": [
+        13
+       ],
+       "kurz": "Türkei",
+       "ab": 2025
+      },
+      {
+       "wer": "EU",
+       "womit": "Sie verlangt von Israel, die Zone zu achten.",
+       "grund": "Die EU sagt: Das Abkommen von 1974 muss gelten.",
+       "eigen": null,
+       "q": [
+        8
+       ],
+       "kurz": null
+      }
+     ],
+     "anders": {
+      "text": "Amerika lobt Syriens Zurückhaltung. Präsident Trump schlug aber vor, dass Syrien im Libanon gegen die Hisbollah kämpft. Das lehnt Syrien ab.",
+      "q": [
+       3,
+       11
+      ]
+     }
+    },
+    {
+     "k": "familien",
+     "typ": "menschen",
+     "name": "Familien in den Dörfern",
+     "wer": "Bauern und Angehörige von Festgenommenen im Südwesten Syriens",
+     "will": "Sie wollen auf ihre Felder und wissen, wo ihre festgenommenen Kinder sind.",
+     "q": [
+      5,
+      6
+     ],
+     "helfer": [
+      {
+       "wer": "Vereinte Nationen",
+       "womit": "Ihre Blauhelme bewachen die Zone. Ihre Fachleute zählen Festgenommene.",
+       "grund": {
+        "$": "/text/verlauf/gruppen/1/helfer/0/grund"
+       },
+       "eigen": null,
+       "q": [
+        4,
+        14
+       ],
+       "kurz": "Vereinte Nationen",
+       "ab": 1974
+      }
+     ],
+     "anders": null
+    }
+   ],
+   "stationen": [
+    {
+     "jahr": "1967",
+     "satz": "Israel übernimmt die Kontrolle über die Golanhöhen. Die Vereinten Nationen bezeichnen sie als besetzt.",
+     "warum": null,
+     "q": [
+      4
+     ],
+     "lage": [
+      [
+       "israel",
+       "kampf",
+       "syrien"
+      ]
+     ],
+     "nr": "n0",
+     "text": "Seit 1967 kontrolliert Israel die Golanhöhen im Südwesten Syriens. Die Vereinten Nationen bezeichnen sie als besetzt [4]."
+    },
+    {
+     "jahr": "1974",
+     "satz": "Israel und Syrien vereinbaren nach einem Krieg eine Zone ohne Militär.",
+     "warum": null,
+     "q": [
+      4
+     ],
+     "lage": [
+      [
+       "israel",
+       "gespräch",
+       "syrien"
+      ]
+     ],
+     "nr": "0",
+     "text": "Nach einem weiteren Krieg vereinbaren beide Länder 1974 östlich davon eine Zone ohne Militär. Blauhelme der UN überwachen sie [4]."
+    },
+    {
+     "jahr": "Dezember 2024",
+     "satz": "Der syrische Präsident Baschar al-Assad wird gestürzt.",
+     "warum": null,
+     "q": [
+      3
+     ],
+     "lage": [],
+     "nr": "n1",
+     "text": "Diese Ordnung hält fünfzig Jahre. Im Dezember 2024 wird Syriens Präsident Baschar al-Assad gestürzt [3]."
+    },
+    {
+     "jahr": "2024",
+     "satz": "Israels Armee rückt in diese Zone vor.",
+     "warum": "Syriens Präsident ist gestürzt. Israel sagt, dort sorge niemand mehr für Sicherheit.",
+     "q": [
+      3,
+      4
+     ],
+     "lage": [
+      [
+       "israel",
+       "druck",
+       "familien"
+      ],
+      [
+       "israel",
+       "druck",
+       "syrien"
+      ]
+     ],
+     "nr": "1",
+     "beginn": {
+      "$": "/text/eckdaten/beginn/hinweis"
+     },
+     "text": "Israels Armee rückt daraufhin in die Zone und auf den Berg Hermon vor. Israel begründet das damit, dass dort niemand mehr für Sicherheit sorge [3][4]."
+    },
+    {
+     "jahr": "2025",
+     "satz": "Israel und Syrien reden direkt miteinander. Amerika vermittelt.",
+     "warum": null,
+     "q": [
+      4
+     ],
+     "lage": [
+      [
+       "israel",
+       "gespräch",
+       "syrien"
+      ]
+     ],
+     "nr": "2",
+     "text": "2025 beginnen beide Länder direkte Gespräche, die USA vermitteln. Israel erklärt aber, auf unbestimmte Zeit zu bleiben [4]."
+    },
+    {
+     "jahr": "2026",
+     "satz": "Die Gespräche brechen offenbar ab.",
+     "warum": "Israel hat einen syrischen Militärflugplatz bombardiert.",
+     "q": [
+      4
+     ],
+     "lage": [
+      [
+       "israel",
+       "gewalt",
+       "syrien"
+      ]
+     ],
+     "nr": "3",
+     "text": "Im August 2026 bombardiert Israel einen syrischen Militärflugplatz. Danach brechen die Gespräche offenbar ab [4]."
+    },
+    {
+     "jahr": "2026",
+     "satz": "Israels Soldaten durchsuchen weiter Dörfer. Laut einem Bericht hindern sie Bauern am Säen.",
+     "warum": "Israel sagt, aus Südsyrien drohe Gefahr.",
+     "q": [
+      1,
+      4,
+      5
+     ],
+     "lage": [
+      [
+       "israel",
+       "druck",
+       "familien"
+      ],
+      [
+       "israel",
+       "streit",
+       "syrien"
+      ]
+     ],
+     "nr": "4",
+     "text": "Israels Soldaten durchsuchen weiter Dörfer, laut einem Bericht hindern sie Bauern am Säen. Israel sagt, aus Südsyrien drohe Gefahr [1][4][5]."
+    }
+   ]
+  },
+  "entstehung": "Israel und Syrien vereinbarten 1974 nach einem Krieg eine Pufferzone ohne Militär. Sie liegt östlich der Golanhöhen, die Israel seit 1967 kontrolliert und die Vereinten Nationen als besetzt bezeichnen. Blauhelme der UN-Mission UNDOF überwachen sie [4]. Im Dezember 2024 stürzte der syrische Präsident Baschar al-Assad. Israels Armee rückte in die Zone und auf den syrischen Gipfel des Bergs Hermon vor. Sie begründete das mit einem Sicherheitsvakuum [3]. Seither baut sie Stellungen aus und dringt auch in Dörfer jenseits der Zone ein. Israel hat erklärt, auf unbestimmte Zeit zu bleiben. Direkte Gespräche unter Vermittlung der USA begannen 2025. Sie brachen offenbar ab, nachdem Israel am 18. August 2026 einen syrischen Militärflugplatz bombardiert hatte [4].",
+  "stand": "Am 22. Dezember 2026 fuhren israelische Soldaten laut syrischem Staatsfernsehen mit acht Fahrzeugen in das Dorf Samdanija al-Gharbija und durchsuchten Häuser [1]. Am 16. Dezember hatte eine israelische Granate einen UN-Posten am Berg Hermon getroffen. Blauhelme aus Nepal wurden getötet und verletzt. Die Armee nennt falsch eingegebene Daten als Ursache und setzte den Artilleriebeschuss in ihrer Zone in Südsyrien vorerst aus [3]. Einen Tag später verlängerte der UN-Sicherheitsrat das Mandat der Blauhelme einstimmig [2]. Zur Winteraussaat hindern Soldaten laut dem Medium Enab Baladi Bauern in mehreren Dörfern am Pflügen und schießen in ihre Richtung [5].",
+  "stand_datum": "2026-12-22",
+  "ausblick": "Das UN-Mandat gilt nun bis zum 30. Juni 2027 [2]. UNDOF und Israels Armee untersuchen den Treffer auf den UN-Posten. Syrien und Nepal fordern eine unabhängige Untersuchung der UN [3]. Am 22. Dezember wollten US-Präsident Trump und Israels neuer Regierungschef Eisenkot auch über Syrien sprechen. Trump wünscht weniger Einsätze und ein Sicherheitsabkommen. Eisenkot ist offen dafür, sagt aber keinen Abzug zu [11]. Besserung hieße: Die UN können beide Armeen wieder kontrollieren [3], Bauern dürfen auf ihre Felder und Familien erfahren, wo ihre Angehörigen sind.",
+  "umstritten": "Wie viele Menschen in israelischer Haft sind, ist unklar: Sijil nennt 36 neue und fünf ältere Fälle [6], die UN-Untersuchungskommission hatte bis Juni 49 ermittelt [4]. Zum Treffer auf den UN-Posten gibt es bisher nur vorläufige Ergebnisse der israelischen Armee [3].",
+  "blickwinkel": [
+   {
+    "wer": "Bauern in den Grenzdörfern",
+    "sicht": "Ein Bauer aus al-Asbah hatte sein Saatgut schon dabei, als Soldaten ihn vom Feld schickten. Die meisten im Dorf dürften westlich des Ortes nicht mehr anbauen. Er bittet die Behörden um Hilfe.",
+    "q": [
+     5
+    ]
+   },
+   {
+    "wer": "Familien von Festgenommenen",
+    "sicht": "Angehörige von Jugendlichen berichten, dass sie teils seit vielen Monaten nicht wissen, wo ihre Kinder festgehalten werden. Sie bestreiten die Vorwürfe und bitten Syriens Regierung und die UN, die Freilassung zu erreichen.",
+    "q": [
+     6
+    ]
+   },
+   {
+    "wer": "Israels Regierung und Armee",
+    "sicht": "Israel begründet die Einsätze mit Gefahren aus Südsyrien und verweist auf Bewaffnete, die Anfang Dezember an die Grenze kamen. Den Treffer auf den UN-Posten nennt es unbeabsichtigt und bedauert ihn.",
+    "q": [
+     2,
+     4
+    ]
+   },
+   {
+    "wer": "Syriens Regierung",
+    "sicht": "Syriens UN-Botschafter sagt, die Granate möge ein Irrtum gewesen sein, die Truppenpräsenz sei aber gewollte Politik. Damaskus bekennt sich zum Abkommen von 1974 und hat bisher nicht militärisch zurückgeschlagen.",
+    "q": [
+     2,
+     3,
+     4
+    ]
+   }
+  ],
+  "groesse": [
+   {
+    "worte": "Im Schnitt mehrmals am Tag verzeichnet eine syrische Dokumentationsstelle einen israelischen Militäreinsatz im Grenzgebiet.",
+    "beleg": {
+     "zahl": "185 Vorfälle in 20 Tagen, also rund neun am Tag",
+     "bezug": "Zählung der Gruppe Sijil für Quneitra, Daraa und das Umland von Damaskus: 130 Vorfälle vom 27.11. bis 10.12. und 55 vom 11. bis 16.12.2026. Zum Vergleich: Das UN-Menschenrechtsbüro zählte im September rund 280 Vorstöße.",
+     "stand": "2026-12-16",
+     "q": [
+      3,
+      4
+     ]
+    }
+   },
+   {
+    "worte": "Die meisten israelischen Stellungen auf syrischer Seite stehen in einem Streifen, in dem laut Abkommen nur UN-Soldaten sein dürfen.",
+    "beleg": {
+     "zahl": "8 von 11 Stellungen",
+     "bezug": "Bericht des UN-Generalsekretärs an den Sicherheitsrat vom 1. Dezember 2026, wiedergegeben von The Media Line",
+     "stand": "2026-11-10",
+     "q": [
+      3
+     ]
+    }
+   },
+   {
+    "worte": "Von den Menschen, die israelische Soldaten seit Assads Sturz mitnahmen, war in diesem Herbst etwa jeder achte noch in Haft.",
+    "beleg": {
+     "zahl": "36 von 287 dokumentierten Festgenommenen",
+     "bezug": "Zählung der Gruppe Sijil vom 8. Dezember 2024 bis Ende Oktober 2026. Rechnung: 36 geteilt durch 287 ergibt rund 13 %. Dazu kommen fünf ältere Fälle.",
+     "stand": "2026-10-31",
+     "q": [
+      6
+     ]
+    }
+   }
+  ],
+  "warum": {
+   "text": "Über den getroffenen UN-Posten berichteten auch deutsche Medien, etwa ZDFheute. Die taz schrieb im Juli und Oktober über Razzien in den Dörfern. Der Alltag dort kommt sonst selten vor, ein gesperrter Acker gilt kaum als Nachricht. Davor stehen Israels größere Kriege. In der Regierungspressekonferenz vom 21. Dezember 2026 ging es beim Thema Syrien um Abschiebungen, der Golan kam nicht vor [10]. Dazu ist die Arbeit vor Ort riskant: Anfang 2025 hielten israelische Soldaten einen französischen Journalisten und seinen syrischen Begleiter stundenlang fest. Beide berichten von Schlägen. Die Armee sagte, sie seien den Soldaten zu nahe gekommen [7].",
+   "gruende": [
+    "ueberlagerung",
+    "anlass",
+    "zugang"
+   ],
+   "art": "einschätzung"
+  },
+  "deutschland": {
+   "text": "Die EU rief Israel nach dem Treffer auf den UN-Posten erneut auf, die Pufferzone und das Abkommen von 1974 zu achten [8]. Die Bundesregierung antwortete den Grünen im Dezember nur allgemein, Syriens Souveränität müsse im ganzen Land wiederhergestellt werden. Israels Vorgehen bewertete sie dabei nicht [9]."
+  },
+  "deutsch_lesen": [
+   {
+    "medium": "taz",
+    "titel": "Erneute Vorstöße der israelischen Armee in Südwestsyrien",
+    "datum": "2026-10-23",
+    "url": "https://taz.de/Israelische-Militaeroperation-in-Syrien/!6224069/"
+   },
+   {
+    "medium": "ZDFheute",
+    "titel": "Israel: UN-Einrichtung in Syrien \"aus Versehen\" getroffen",
+    "datum": "2026-12-16",
+    "url": "https://www.zdfheute.de/politik/ausland/israel-syrien-angriff-un-einrichtung-blauhelme-100.html"
+   }
+  ],
+  "echo": {
+   "bundestag": {
+    "n": 3,
+    "titel": "„Golan“"
+   },
+   "wiki": {
+    "n": 737,
+    "titel": "United Nations Disengagement Observer Force"
+   }
+  },
+  "quellen": [
+   {
+    "n": 1,
+    "titel": "Israeli forces raid Syria’s Quneitra village with eight military vehicles",
+    "hrsg": "North Press Agency",
+    "datum": "2026-12-22",
+    "url": "https://npasyria.com/en/144847/",
+    "typ": "medien",
+    "kontext": "Agentur aus Nordostsyrien, stützt sich hier auf einen Korrespondenten des syrischen Staatsfernsehens"
+   },
+   {
+    "n": 2,
+    "titel": "Security Council Renews United Nations Disengagement Observer Force Mandate (SC/16545, Resolution 2842)",
+    "hrsg": "Vereinte Nationen, Presseabteilung",
+    "datum": "2026-12-17",
+    "url": "https://press.un.org/en/2026/sc16545.doc.htm",
+    "typ": "un",
+    "kontext": "Sitzungsbericht mit den Reden aller Seiten, darunter Israel, Syrien und Nepal"
+   },
+   {
+    "n": 3,
+    "titel": "Peacekeepers’ Deaths Cloud Prospects for Monitoring an Israel-Syria Security Deal",
+    "hrsg": "The Media Line",
+    "datum": "2026-12-19",
+    "url": "https://themedialine.org/top-stories/peacekeepers-deaths-cloud-prospects-for-monitoring-an-israel-syria-security-deal/",
+    "typ": "medien",
+    "kontext": "US-amerikanische Nachrichtenagentur, Bericht aus Damaskus mit Stimmen beider Seiten"
+   },
+   {
+    "n": 4,
+    "titel": "UNDOF (Golan), December 2026 Monthly Forecast",
+    "hrsg": "Security Council Report",
+    "datum": "2026-12-01",
+    "url": "https://www.securitycouncilreport.org/monthly-forecast/2026-12/undof-golan-15.php",
+    "typ": "forschung",
+    "kontext": "Unabhängiges Institut in New York, bereitet Sitzungen des Sicherheitsrats anhand von UN-Berichten auf"
+   },
+   {
+    "n": 5,
+    "titel": "Israeli Forces Block Quneitra Farmers From Their Land",
+    "hrsg": "Enab Baladi",
+    "datum": "2026-12-19",
+    "url": "https://english.enabbaladi.net/archives/2026/12/israeli-forces-block-quneitra-farmers-from-their-land/",
+    "typ": "medien",
+    "kontext": "Unabhängiges syrisches Medium, direkte Gespräche mit Bauern aus den Dörfern"
+   },
+   {
+    "n": 6,
+    "titel": "Quneitra Families Recount Israeli Detention of Syrian Children",
+    "hrsg": "Enab Baladi",
+    "datum": "2026-11-22",
+    "url": "https://english.enabbaladi.net/archives/2026/11/quneitra-families-recount-israeli-detention-of-syrian-children/",
+    "typ": "medien",
+    "kontext": "Berichte von Angehörigen und einem Entlassenen, Zahlen der syrischen Dokumentationsgruppe Sijil"
+   },
+   {
+    "n": 7,
+    "titel": "Besetzte Golanhöhen: Will Israel Siedlungen in Syrien errichten?",
+    "hrsg": "taz",
+    "datum": "2026-07-16",
+    "url": "https://taz.de/Besetzte-Golanhoehen/!6196580/",
+    "typ": "medien",
+    "kontext": "Deutsche Tageszeitung, Gespräch mit einem Anwalt aus Quneitra und Angaben der israelischen Armee"
+   },
+   {
+    "n": 8,
+    "titel": "Syria: Statement by the Spokesperson",
+    "hrsg": "Europäischer Auswärtiger Dienst",
+    "datum": "2026-12-17",
+    "url": "https://www.eeas.europa.eu/eeas/syria-statement-spokesperson-0_en",
+    "typ": "staat",
+    "kontext": "Offizielle Erklärung der EU nach dem Treffer auf den UN-Posten"
+   },
+   {
+    "n": 9,
+    "titel": "Antwort der Bundesregierung auf eine Kleine Anfrage zu Syrien, Drucksache 21/9816",
+    "hrsg": "Deutscher Bundestag",
+    "datum": "2026-12-14",
+    "url": "https://dserver.bundestag.de/btd/21/098/2109816.pdf",
+    "typ": "staat",
+    "kontext": "Antwort auf Fragen der Grünen, Frage 5 betrifft Israels militärisches Vorgehen"
+   },
+   {
+    "n": 10,
+    "titel": "Regierungspressekonferenz vom 21. Dezember 2026",
+    "hrsg": "Presse- und Informationsamt der Bundesregierung",
+    "datum": "2026-12-21",
+    "url": "https://www.bundesregierung.de/breg-de/aktuelles/regierungspressekonferenz-vom-21-dezember-2026-2467578",
+    "typ": "staat",
+    "kontext": "Wortprotokoll, zeigt, wonach Journalisten fragten und wozu sich die Regierung äußerte"
+   },
+   {
+    "n": 11,
+    "titel": "Trump and Israel's Eisenkot to discuss Iran, Gaza, and Syria in their first face-to-face talks",
+    "hrsg": "Associated Press, bei ABC News",
+    "datum": "2026-12-22",
+    "url": "https://abcnews.com/US/wireStory/trump-israels-eisenkot-discuss-iran-gaza-syria-face-139113145",
+    "typ": "medien",
+    "kontext": "Vorbericht einer US-Agentur zum Treffen vom 22. Dezember, stützt sich auch auf das Weiße Haus"
+   },
+   {
+    "n": 12,
+    "titel": "U.S. Aid to Israel in Four Charts",
+    "hrsg": "Council on Foreign Relations",
+    "datum": "2025-10-07",
+    "url": "https://www.cfr.org/article/us-aid-israel-four-charts",
+    "typ": "forschung",
+    "kontext": "Forschungsinstitut in Amerika. Es erklärt die Hilfe für Israel und nennt Gründe von Befürwortern und Gegnern."
+   },
+   {
+    "n": 13,
+    "titel": "Türkiye begins military training, support for Syrian army",
+    "hrsg": "Daily Sabah",
+    "datum": "2025-09-11",
+    "url": "https://www.dailysabah.com/politics/turkiye-begins-military-training-support-for-syrian-army/news",
+    "typ": "medien",
+    "kontext": "Türkische Zeitung, die der Regierung sehr nahesteht. Sie zeigt gut, wie die Regierung selbst denkt."
+   },
+   {
+    "n": 14,
+    "titel": "Charta der Vereinten Nationen, Kapitel I: Ziele und Grundsätze",
+    "hrsg": "Vereinte Nationen",
+    "datum": "1945-06-26",
+    "url": "https://www.un.org/en/about-us/un-charter/chapter-1",
+    "typ": "un",
+    "kontext": "Gründungsvertrag von 1945. Er nennt die Ziele der Vereinten Nationen, nicht diesen Ort."
+   }
+  ],
+  "opfer": null,
+  "narrative": [
+   {
+    "k": "israel",
+    "konflikt": {
+     "text": "Israel sagt, aus Südsyrien drohten Gefahren.",
+     "q": [
+      2,
+      3,
+      4
+     ]
+    },
+    "ziele": {
+     "text": "Es sagt, die Soldaten blieben auf unbestimmte Zeit. Manche Einsätze sollten Drusen schützen.",
+     "q": [
+      2,
+      3,
+      4
+     ]
+    },
+    "gegner": null,
+    "unterstuetzer": [
+     {
+      "wer": "Amerika (USA)",
+      "konflikt": null,
+      "ziele": {
+       "text": "Viele Abgeordnete der Republikaner sagen, die Hilfe mache auch Amerika sicherer.",
+       "q": [
+        12,
+        4
+       ]
+      },
+      "gegner": null
+     }
+    ]
+   },
+   {
+    "k": "syrien",
+    "konflikt": {
+     "text": "Die Regierung sagt, eine Granate sei vielleicht ein Irrtum gewesen.",
+     "q": [
+      2,
+      3,
+      4
+     ]
+    },
+    "ziele": {
+     "text": "Sie hält am Abkommen von 1974 fest. Danach dürfen in der Zone nur Blauhelme sein.",
+     "q": [
+      2,
+      3,
+      4
+     ]
+    },
+    "gegner": {
+     "text": "Sie sagt, Israels Truppen stünden mit Absicht im Land.",
+     "q": [
+      2,
+      3,
+      4
+     ]
+    },
+    "unterstuetzer": [
+     {
+      "wer": "Türkei",
+      "konflikt": null,
+      "ziele": {
+       "text": "Die Türkei verurteilt Israels Angriffe in Syrien. Sie wolle Terrorgruppen bekämpfen.",
+       "q": [
+        13
+       ]
+      },
+      "gegner": null
+     },
+     {
+      "wer": "EU",
+      "konflikt": null,
+      "ziele": {
+       "text": "Die EU sagt, das Abkommen von 1974 müsse gelten.",
+       "q": [
+        8
+       ]
+      },
+      "gegner": null
+     }
+    ]
+   }
+  ],
+  "befunde": [
+   {
+    "zu": "Israel",
+    "text": "Im Dezember tötete Israel dort sechs Bewaffnete. Ob sie angreifen wollten, ist nicht geklärt. Laut Vereinten Nationen verletzen Israels Truppen ein Abkommen von 1974.",
+    "q": [
+     2,
+     3,
+     4
+    ]
+   },
+   {
+    "zu": "Regierung Syriens",
+    "text": "Auch die Vereinten Nationen sagen: In dieser Zone dürfen nur ihre Blauhelme sein.",
+    "q": [
+     3,
+     4
+    ]
+   },
+   {
+    "zu": "Familien in den Dörfern",
+    "text": "Auch eine Untersuchung der Vereinten Nationen zählte viele Festgenommene. Die genaue Zahl ist unklar.",
+    "q": [
+     4,
+     6
+    ]
+   }
+  ],
+  "stimmen": [
+   {
+    "wer": "Familien in den Dörfern",
+    "text": "Ein Bauer sagt: Soldaten schickten mich vom Feld. Eltern wissen nicht, wo ihre Kinder festgehalten werden.",
+    "q": [
+     5,
+     6
+    ]
+   },
+   {
+    "wer": "Familien in den Dörfern",
+    "text": "Die Eltern bestreiten die Vorwürfe. Sie wollen, dass ihre Kinder freikommen.",
+    "q": [
+     6
+    ]
+   }
+  ],
+  "eckdaten": {
+   "beginn": {
+    "text": "2024",
+    "hinweis": "Israel rückt nach Assads Sturz vor",
+    "q": [
+     3,
+     4
+    ]
+   },
+   "rechte": [
+    {
+     "text": "Israelische Soldaten nahmen laut einer Zählung 287 Menschen fest. Manche Familien wissen nicht, wo ihre Angehörigen sind.",
+     "q": [
+      6
+     ]
+    }
+   ],
+   "zivil": {
+    "text": "9",
+    "von": 9,
+    "bis": null,
+    "hinweis": "",
+    "q": [
+     "U"
+    ]
+   },
+   "soldaten": {
+    "text": "25",
+    "von": 25,
+    "bis": null,
+    "hinweis": "",
+    "q": [
+     "U"
+    ]
+   },
+   "unklar": {
+    "text": "7",
+    "von": 7,
+    "bis": null,
+    "hinweis": "",
+    "q": [
+     "U"
+    ]
+   },
+   "gezaehlt": {
+    "ab": "Dezember 2024",
+    "bis": "November 2026",
+    "gebiet": "Israels Angriffe in Syrien",
+    "gesamt": [
+     41,
+     41
+    ]
+   },
+   "anmerkung": "",
+   "quellen": {
+    "U": {
+     "hrsg": "UCDP, Universität Uppsala",
+     "titel": "Georeferenced Event Dataset 26.1 und Monatsdaten bis November 2026 (CC BY 4.0), eigene Auswertung",
+     "datum": "2026-11",
+     "url": "https://ucdp.uu.se/downloads/",
+     "kontext": "Forschungsprogramm in Schweden, das seit Jahrzehnten Kriegstote zählt."
+    }
+   },
+   "stand": "2026-12-23"
+  },
+  "zuletzt": [
+   {
+    "d": "2026-12-16",
+    "ort": [
+     "Berg Hermon",
+     1127,
+     255.9
+    ],
+    "q": [
+     {
+      "h": "The Media Line",
+      "d": "2026-12-19",
+      "k": "US-amerikanische Nachrichtenagentur, Bericht aus Damaskus mit Stimmen beider Seiten",
+      "u": "https://themedialine.org/top-stories/peacekeepers-deaths-cloud-prospects-for-monitoring-an-israel-syria-security-deal/"
+     },
+     {
+      "h": "Vereinte Nationen, Presseabteilung",
+      "d": "2026-12-17",
+      "k": "Sitzungsbericht mit den Reden aller Seiten, darunter Israel, Syrien und Nepal",
+      "u": "https://press.un.org/en/2026/sc16545.doc.htm"
+     }
+    ],
+    "satz": "Eine israelische Granate trifft einen Posten der UN. Vier Blauhelme aus Nepal sterben, elf werden verletzt.",
+    "mehr": "Israels Armee nennt es einen Unfall: Ein Soldat habe falsche Daten eingegeben. Sie stoppte den Artilleriebeschuss in ihrer Zone in Südsyrien. Einen Tag später verlängerte der UN-Sicherheitsrat die Mission einstimmig bis Ende Juni 2027.",
+    "offen": "Wer untersucht. Nepal verlangt eine unabhängige Prüfung. Syriens Außenminister macht Israel voll verantwortlich."
+   },
+   {
+    "d": "2026-12-22",
+    "ort": [
+     "Quneitra",
+     1127.1,
+     257.8
+    ],
+    "q": [
+     {
+      "h": "North Press Agency",
+      "d": "2026-12-22",
+      "k": "Agentur aus Nordostsyrien, stützt sich hier auf einen Korrespondenten des syrischen Staatsfernsehens",
+      "u": "https://npasyria.com/en/144847/"
+     },
+     {
+      "h": "The Times of Israel",
+      "d": "2026-12-23",
+      "k": "Israelische Zeitung, Bericht über das Treffen von Trump und Eisenkot.",
+      "u": "https://www.timesofisrael.com/in-first-meeting-trump-lauds-eisenkots-tremendous-victory-says-no-immediate-plan-to-attack-iran"
+     }
+    ],
+    "satz": "Israelische Soldaten durchsuchen Häuser in einem Dorf bei Quneitra. Das meldet Syriens Staatsfernsehen.",
+    "mehr": "Am selben Tag sagte US-Präsident Trump nach einem Treffen mit Israels Regierungschef Eisenkot, Israel werde die Pufferzone räumen.",
+    "offen": "Ob das stimmt. Laut der Times of Israel ist unklar, ob Eisenkot dem zugestimmt hat."
+   }
+  ],
+  "alt": "Trennungszone im Südwesten",
+  "vl": "Syrien",
+  "vo": "Trennungszone am Golan"
+ },
+ "karte": {
+  "id": "syrien-golan",
+  "name": {
+   "$": "/text/name"
+  },
+  "land": {
+   "$": "/text/land"
+  },
+  "region": {
+   "$": "/text/region"
+  },
+  "art": {
+   "$": "/text/art"
+  },
+  "art2": {
+   "$": "/text/art2"
+  },
+  "kurz": {
+   "$": "/text/kurz"
+  },
+  "stand_datum": {
+   "$": "/text/stand_datum"
+  },
+  "beginn_jahr": {
+   "$": "/text/beginn_jahr"
+  },
+  "x": 1127.5,
+  "y": 257.9,
+  "bekannt": false,
+  "krise": "krieg",
+  "karte": {
+   "wer": "Israel VS Syrien",
+   "seit": {
+    "$": "/text/eckdaten/beginn/text"
+   },
+   "warum": "Seit 1974 gab es hier eine Pufferzone ohne Militär. Als Syriens Präsident Assad im Dezember 2024 gestürzt wurde, rückte Israel ein und nennt das Schutz. Syrien verlangt die Rückkehr zum alten Abkommen.",
+   "tote": "Belegt: 9 Zivilisten, 25 Kämpfer. Bei 7 weiteren ist es unklar.",
+   "folgen": "185 gemeldete Vorfälle in 20 Tagen, etwa Durchsuchungen und Sperren."
+  },
+  "folgen": [],
+  "neu": "2026-12-22",
+  "sb": 59,
+  "nz": {
+   "d": "2026-12-22",
+   "k": "Soldaten durchsuchen Dorf",
+   "o": "Syrien, Golan"
+  },
+  "alt": {
+   "$": "/text/alt"
+  },
+  "vl": {
+   "$": "/text/vl"
+  },
+  "vo": {
+   "$": "/text/vo"
+  }
+ },
+ "teilen": {
+  "id": "syrien-golan",
+  "name": {
+   "$": "/text/name"
+  },
+  "land": {
+   "$": "/text/land"
+  },
+  "stand": {
+   "$": "/text/stand_datum"
+  },
+  "x": 1127.5,
+  "y": 257.9,
+  "seit": {
+   "$": "/text/eckdaten/beginn/text"
+  },
+  "wer": {
+   "$": "/karte/karte/wer"
+  },
+  "warum": {
+   "$": "/karte/karte/warum"
+  },
+  "worum": {
+   "$": "/text/verlauf/worum"
+  },
+  "q": [
+   "Security Council Report",
+   "The Media Line"
+  ],
+  "st": [
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/0/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/0/satz"
+    },
+    "q": [
+     "Security Council Report"
+    ],
+    "f": {
+     "d": "syrien-golan/0/0",
+     "cap": "Golanhöhen, Oktober 1967: zerstörte Fahrzeuge der syrischen Armee.",
+     "von": "מאיר שמיר",
+     "liz": "CC BY 2.5",
+     "a": 0
+    },
+    "p": []
+   },
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/1/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/1/satz"
+    },
+    "q": [
+     "Security Council Report"
+    ],
+    "f": null,
+    "p": []
+   },
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/2/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/2/satz"
+    },
+    "q": [
+     "The Media Line"
+    ],
+    "f": null,
+    "p": [
+     [
+      1125.6,
+      241.5
+     ],
+     [
+      1126.3,
+      243.6
+     ],
+     [
+      1127,
+      256.2
+     ],
+     [
+      1127,
+      256.9
+     ],
+     [
+      1127,
+      257.6
+     ],
+     [
+      1127,
+      258.3
+     ],
+     [
+      1127.7,
+      241.5
+     ],
+     [
+      1127.7,
+      254.1
+     ],
+     [
+      1127.7,
+      256.2
+     ],
+     [
+      1127.7,
+      257.6
+     ],
+     [
+      1127.7,
+      258.3
+     ],
+     [
+      1127.7,
+      259.7
+     ],
+     [
+      1128.4,
+      244.3
+     ],
+     [
+      1128.4,
+      253.4
+     ],
+     [
+      1128.4,
+      254.8
+     ],
+     [
+      1129.1,
+      254.8
+     ],
+     [
+      1129.1,
+      258.3
+     ],
+     [
+      1129.1,
+      259.7
+     ],
+     [
+      1129.8,
+      247.8
+     ],
+     [
+      1129.8,
+      248.5
+     ],
+     [
+      1129.8,
+      249.2
+     ],
+     [
+      1129.8,
+      255.5
+     ],
+     [
+      1130.5,
+      239.4
+     ],
+     [
+      1130.5,
+      244.3
+     ],
+     [
+      1130.5,
+      247.1
+     ],
+     [
+      1130.5,
+      247.8
+     ],
+     [
+      1130.5,
+      255.5
+     ],
+     [
+      1131.2,
+      235.9
+     ],
+     [
+      1131.9,
+      235.2
+     ],
+     [
+      1131.9,
+      245
+     ],
+     [
+      1131.9,
+      248.5
+     ],
+     [
+      1132.6,
+      237.3
+     ],
+     [
+      1132.6,
+      238
+     ],
+     [
+      1132.6,
+      247.8
+     ],
+     [
+      1138.9,
+      247.8
+     ],
+     [
+      1147.3,
+      242.2
+     ],
+     [
+      1147.3,
+      242.9
+     ],
+     [
+      1148,
+      242.9
+     ],
+     [
+      1148,
+      243.6
+     ],
+     [
+      1149.4,
+      245
+     ],
+     [
+      1149.4,
+      245.7
+     ],
+     [
+      1150.1,
+      245
+     ],
+     [
+      1152.2,
+      247.8
+     ],
+     [
+      1152.2,
+      248.5
+     ],
+     [
+      1152.2,
+      249.2
+     ]
+    ]
+   },
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/3/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/3/satz"
+    },
+    "q": [
+     "The Media Line",
+     "Security Council Report"
+    ],
+    "f": null,
+    "p": [
+     [
+      1125.6,
+      241.5
+     ],
+     [
+      1126.3,
+      243.6
+     ],
+     [
+      1127,
+      256.2
+     ],
+     [
+      1127,
+      256.9
+     ],
+     [
+      1127,
+      257.6
+     ],
+     [
+      1127,
+      258.3
+     ],
+     [
+      1127.7,
+      241.5
+     ],
+     [
+      1127.7,
+      254.1
+     ],
+     [
+      1127.7,
+      256.2
+     ],
+     [
+      1127.7,
+      257.6
+     ],
+     [
+      1127.7,
+      258.3
+     ],
+     [
+      1127.7,
+      259.7
+     ],
+     [
+      1128.4,
+      244.3
+     ],
+     [
+      1128.4,
+      253.4
+     ],
+     [
+      1128.4,
+      254.8
+     ],
+     [
+      1129.1,
+      254.8
+     ],
+     [
+      1129.1,
+      258.3
+     ],
+     [
+      1129.1,
+      259.7
+     ],
+     [
+      1129.8,
+      247.8
+     ],
+     [
+      1129.8,
+      248.5
+     ],
+     [
+      1129.8,
+      249.2
+     ],
+     [
+      1129.8,
+      255.5
+     ],
+     [
+      1130.5,
+      239.4
+     ],
+     [
+      1130.5,
+      244.3
+     ],
+     [
+      1130.5,
+      247.1
+     ],
+     [
+      1130.5,
+      247.8
+     ],
+     [
+      1130.5,
+      255.5
+     ],
+     [
+      1131.2,
+      235.9
+     ],
+     [
+      1131.9,
+      235.2
+     ],
+     [
+      1131.9,
+      245
+     ],
+     [
+      1131.9,
+      248.5
+     ],
+     [
+      1132.6,
+      237.3
+     ],
+     [
+      1132.6,
+      238
+     ],
+     [
+      1132.6,
+      247.8
+     ],
+     [
+      1138.9,
+      247.8
+     ],
+     [
+      1147.3,
+      242.2
+     ],
+     [
+      1147.3,
+      242.9
+     ],
+     [
+      1148,
+      242.9
+     ],
+     [
+      1148,
+      243.6
+     ],
+     [
+      1149.4,
+      245
+     ],
+     [
+      1149.4,
+      245.7
+     ],
+     [
+      1150.1,
+      245
+     ],
+     [
+      1152.2,
+      247.8
+     ],
+     [
+      1152.2,
+      248.5
+     ],
+     [
+      1152.2,
+      249.2
+     ]
+    ]
+   },
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/4/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/4/satz"
+    },
+    "q": [
+     "Security Council Report"
+    ],
+    "f": null,
+    "p": [
+     [
+      1127,
+      256.2
+     ],
+     [
+      1127,
+      256.9
+     ],
+     [
+      1127.7,
+      259
+     ],
+     [
+      1128.4,
+      253.4
+     ],
+     [
+      1129.1,
+      254.8
+     ],
+     [
+      1129.1,
+      256.9
+     ],
+     [
+      1129.1,
+      259.7
+     ],
+     [
+      1129.1,
+      261.1
+     ],
+     [
+      1129.8,
+      254.8
+     ],
+     [
+      1129.8,
+      256.2
+     ],
+     [
+      1131.2,
+      260.4
+     ],
+     [
+      1131.2,
+      261.1
+     ]
+    ]
+   },
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/5/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/5/satz"
+    },
+    "q": [
+     "Security Council Report"
+    ],
+    "f": null,
+    "p": [
+     [
+      1131.2,
+      260.4
+     ]
+    ]
+   },
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/6/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/6/satz"
+    },
+    "q": [
+     "North Press Agency",
+     "Security Council Report",
+     "Enab Baladi"
+    ],
+    "f": null,
+    "p": [
+     [
+      1131.2,
+      260.4
+     ]
+    ]
+   }
+  ],
+  "tote": [
+   {
+    "k": "Zivilisten",
+    "t": {
+     "$": "/text/eckdaten/zivil/text"
+    },
+    "h": ""
+   },
+   {
+    "k": "Soldaten und Kämpfer",
+    "t": {
+     "$": "/text/eckdaten/soldaten/text"
+    },
+    "h": ""
+   },
+   {
+    "k": "Nicht zuzuordnen",
+    "t": {
+     "$": "/text/eckdaten/unklar/text"
+    },
+    "h": ""
+   }
+  ],
+  "totq": [
+   "UCDP"
+  ],
+  "zeitraum": "Dezember 2024 bis November 2026, Israels Angriffe in Syrien",
+  "anm": "",
+  "totst": {
+   "$": "/text/eckdaten/stand"
+  },
+  "narr": [
+   {
+    "n": "Israel",
+    "t": {
+     "$": "/text/narrative/0/konflikt/text"
+    },
+    "q": [
+     {
+      "$": "/text/verlauf/gruppen/1/helfer/0/wer"
+     },
+     "The Media Line",
+     "Security Council Report"
+    ]
+   },
+   {
+    "n": {
+     "$": "/text/verlauf/gruppen/1/name"
+    },
+    "t": {
+     "$": "/text/narrative/1/konflikt/text"
+    },
+    "q": [
+     {
+      "$": "/text/verlauf/gruppen/1/helfer/0/wer"
+     },
+     "The Media Line",
+     "Security Council Report"
+    ]
+   }
+  ],
+  "n": [
+   [
+    "Kuneitra",
+    1127.1,
+    257.8
+   ],
+   [
+    "Hermon",
+    1127.1,
+    255.7
+   ],
+   [
+    "Chan Arnabeh",
+    1127.4,
+    257.3
+   ]
+  ],
+  "alt": {
+   "$": "/text/alt"
+  },
+  "vl": {
+   "$": "/text/vl"
+  },
+  "vo": {
+   "$": "/text/vo"
+  }
+ },
+ "suche": {
+  "g": [
+   "Israel",
+   "Regierung Syriens"
+  ],
+  "w": "Absicht Acker Artilleriebeschuss Asbah Assad Assads Aufträge Baladi Baschar Begleiter Berg Bergs Berufsausbildung Damaskus Daraa Davor Direkte Dokumentationsstelle Drusen Eisenkot Enab Fahrzeugen Festgenommene Festgenommenen Flugplatz Gefahren Gegners Gharbija Gipfel Golan Golanhöhen Granate Grenzdörfern Grünen Hermon Hisbollah Irrtum Jugendlichen Kauf Libanon Line Media Militäreinsatz Militärflugplatz Nepal Ortes Pflügen Pufferzone Quneitra Razzien Rechnung Regierungspressekonferenz Republikaner Richtung Saatgut Samdanija Schlägen Schnitt Sicherheitsabkommen Sicherheitsvakuum Sijil Staatsfernsehen Streifen Sturz Syriens Säen Südsyrien Südwesten Treffer Trennungszone Truppenpräsenz UN-Botschafter UN-Generalsekretärs UN-Mandat UN-Posten UN-Soldaten UN-Untersuchungskommission UNDOF US-Präsident Umland Vorfälle Vorstöße Waffenfirmen Winteraussaat Zone Zurückhaltung"
+ }
+}

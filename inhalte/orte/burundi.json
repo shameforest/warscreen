@@ -1,0 +1,1663 @@
+{
+ "id": "burundi",
+ "text": {
+  "id": "burundi",
+  "name": "Burundi",
+  "land": "Burundi",
+  "region": "Ostafrika und Horn von Afrika",
+  "lat": -3.2,
+  "lon": 29.8,
+  "alltag_land": "Burundi",
+  "art": "herrschaft",
+  "art2": "zuflucht",
+  "kurz": "Eine Partei regiert Burundi fast ohne Gegner, viele Kritiker leben im Exil. Zugleich fliehen Menschen aus dem Kongo hierher, für die kaum Hilfe da ist.",
+  "beginn_jahr": 2015,
+  "dauer_worte": "seit dem Streit um die dritte Amtszeit des Präsidenten im Jahr 2015",
+  "reichweite": "land",
+  "verlauf": {
+   "wo": "Kleines Land in Ostafrika, neben Ruanda, Tansania und dem Kongo.",
+   "worum": "Eine Partei regiert fast ohne Gegner, und nebenan im Kongo ist Krieg.",
+   "menschen": "Viele Kritiker leben im Ausland. Geflüchtete aus dem Kongo bekommen zu wenig zu essen.",
+   "bleibt": "Ein bekannter Gegner darf nicht zur Wahl antreten. Der Krieg im Kongo rückt an die Grenze.",
+   "gruppen": [
+    {
+     "k": "regierung",
+     "typ": "regierung",
+     "name": "Regierung von Burundi",
+     "wer": "Die regierende Partei, ihre Behörden und die Armee.",
+     "will": "Sie sagt, Burundi mache die Region stabiler.",
+     "q": [
+      1,
+      9
+     ],
+     "helfer": [
+      {
+       "wer": "Armee des Kongo",
+       "womit": "Beide Armeen kämpfen seit 2022 im Osten des Kongo zusammen gegen die Rebellen.",
+       "grund": null,
+       "eigen": "Kongo bekommt so Tausende Soldaten dazu.",
+       "q": [
+        3
+       ],
+       "kurz": null
+      },
+      {
+       "wer": "Deutschland",
+       "womit": "Es kündigte 2026 Geld für Nothilfe an und will enger mit Burundi arbeiten.",
+       "grund": "Deutschland lobt, dass Burundi Geflüchtete aufnimmt.",
+       "eigen": null,
+       "q": [
+        9,
+        11
+       ],
+       "kurz": "Deutschland",
+       "ab": 2026
+      }
+     ],
+     "anders": {
+      "text": "Burundi will wieder mehr Geld und Fachleute aus Deutschland. Deutschland verlangt Reformen in der Wirtschaft.",
+      "q": [
+       9,
+       11
+      ]
+     }
+    },
+    {
+     "k": "kritiker",
+     "typ": "menschen",
+     "name": "Gegner der Regierung",
+     "wer": "Politiker wie Agathon Rwasa und Menschen, die ins Ausland flohen.",
+     "will": "Rwasa will bei der Wahl antreten.",
+     "q": [
+      1,
+      5
+     ],
+     "helfer": [],
+     "anders": null
+    },
+    {
+     "k": "rebellen",
+     "typ": "bewaffnete",
+     "name": "Rebellen im Kongo",
+     "wer": "Ihr Bündnis heißt FRN. Dazu gehört die Miliz M23.",
+     "will": "Sie wollen, dass Burundis Soldaten abziehen.",
+     "q": [
+      2,
+      3
+     ],
+     "helfer": [
+      {
+       "wer": "Ruanda",
+       "womit": "Fachleute der Vereinten Nationen berichten von Hilfe für die Rebellen. Ruanda nennt die Berichte Lügen.",
+       "grund": "Ruanda sagt: Burundi und Kongo arbeiten mit einer Miliz zusammen, die uns bedroht. Beide bestreiten das.",
+       "eigen": null,
+       "q": [
+        3
+       ],
+       "kurz": "Ruanda (umstritten)",
+       "ab": 2025
+      }
+     ],
+     "anders": {
+      "text": "Im Dezember 2026 sprach Burundis Präsident mit den Rebellen. Kurz darauf wurde trotzdem weiter gekämpft.",
+      "q": [
+       2
+      ]
+     }
+    },
+    {
+     "k": "gefl",
+     "typ": "menschen",
+     "name": "Geflüchtete aus dem Kongo",
+     "wer": "Familien, die vor dem Krieg über die Grenze fliehen.",
+     "will": null,
+     "q": [
+      2,
+      8
+     ],
+     "helfer": [
+      {
+       "wer": "Burundi",
+       "womit": "Es lässt die Menschen ins Land und bringt sie in Lager.",
+       "grund": null,
+       "eigen": null,
+       "q": [
+        8,
+        11
+       ],
+       "kurz": null
+      },
+      {
+       "wer": "International Rescue Committee",
+       "womit": "Die Hilfsgruppe gibt ihnen an der Grenze Wasser und Essen.",
+       "grund": null,
+       "eigen": null,
+       "q": [
+        8
+       ],
+       "kurz": "Rescue Committee",
+       "ab": 2026
+      },
+      {
+       "wer": "Deutschland und die EU",
+       "womit": "Sie geben Geld an das Flüchtlingshilfswerk der Vereinten Nationen.",
+       "grund": "Deutschlands Regierung sagt allgemein: Helfen entspricht deutschen Werten und Interessen. Wer Hilfe hat, muss seltener fliehen.",
+       "eigen": null,
+       "q": [
+        11,
+        13
+       ],
+       "kurz": "Deutschland und EU",
+       "ab": 2026
+      }
+     ],
+     "anders": null
+    },
+    {
+     "k": "un",
+     "typ": "helfer",
+     "name": "Vereinte Nationen",
+     "wer": "Ihr Welternährungsprogramm gibt Geflüchteten Essen.",
+     "will": "Es braucht dringend neues Geld.",
+     "q": [
+      6
+     ],
+     "helfer": [
+      {
+       "wer": "Vereinigte Staaten und Belgien",
+       "womit": "Ihr Geld verhinderte, dass die Hilfe schon im Oktober 2026 endete.",
+       "grund": null,
+       "eigen": null,
+       "q": [
+        6
+       ],
+       "kurz": "USA und Belgien",
+       "ab": 2026
+      }
+     ],
+     "anders": null
+    }
+   ],
+   "stationen": [
+    {
+     "jahr": "1990er",
+     "satz": "In den 1990er Jahren kommt es zum Bürgerkrieg. Es geht um die Macht zwischen Hutu und Tutsi.",
+     "warum": null,
+     "q": [
+      1
+     ],
+     "lage": [
+      [
+       "regierung",
+       "kampf",
+       "rebellen"
+      ]
+     ],
+     "nr": "n0",
+     "text": "Nach der Unabhängigkeit 1962 ringen Politiker der Hutu-Mehrheit und der Tutsi-Minderheit mit großer Gewalt um die Macht. In den 1990er Jahren wird daraus ein Bürgerkrieg [1]."
+    },
+    {
+     "jahr": "2000",
+     "satz": "Nach dem Bürgerkrieg teilt ein Vertrag die Macht zwischen zwei Volksgruppen auf.",
+     "warum": "Politiker beider Gruppen hatten lange um die Macht gekämpft.",
+     "q": [
+      1
+     ],
+     "lage": [],
+     "nr": "0",
+     "text": "Der Friedensvertrag von Arusha teilt die Macht ab 2000 zwischen beiden Gruppen auf [1]."
+    },
+    {
+     "jahr": "April 2015",
+     "satz": "Präsident Nkurunziza tritt noch einmal an, obwohl nur zwei Amtszeiten vorgesehen sind.",
+     "warum": null,
+     "q": [
+      1
+     ],
+     "lage": [
+      [
+       "regierung",
+       "streit",
+       "kritiker"
+      ]
+     ],
+     "nr": "n1",
+     "beginn": "Politische Krise",
+     "text": "2015 tritt Präsident Pierre Nkurunziza noch einmal an, obwohl nur zwei Amtszeiten vorgesehen sind [1]."
+    },
+    {
+     "jahr": "2015",
+     "satz": "Menschen protestieren. Sicherheitskräfte beenden die Proteste mit Gewalt, und Hunderttausende fliehen.",
+     "warum": "Der Präsident tritt noch einmal an. Erlaubt sind nur zwei Amtszeiten.",
+     "q": [
+      1
+     ],
+     "lage": [
+      [
+       "regierung",
+       "gewalt",
+       "kritiker"
+      ]
+     ],
+     "nr": "1",
+     "text": "Menschen protestieren dagegen. Sicherheitskräfte beenden die Proteste mit Gewalt, Hunderttausende fliehen. Seitdem verläuft der Konflikt vor allem zwischen Regierung und Opposition [1]."
+    },
+    {
+     "jahr": "2022",
+     "satz": "Burundi schickt Soldaten in den Kongo. Sie helfen dort der Regierung im Krieg.",
+     "warum": null,
+     "q": [
+      3
+     ],
+     "lage": [
+      [
+       "regierung",
+       "kampf",
+       "rebellen"
+      ]
+     ],
+     "nr": "2",
+     "text": "2022 kommt der Krieg im Nachbarland dazu: Burundi schickt Soldaten in den Ostkongo, die dort an der Seite der Regierung kämpfen [3]."
+    },
+    {
+     "jahr": "2026",
+     "satz": "Ein bekannter Gegner darf bei der nächsten Wahl nicht antreten.",
+     "warum": "Das Verfassungsgericht lehnt seine Beschwerde ab. Er hält das für falsch.",
+     "q": [
+      5
+     ],
+     "lage": [
+      [
+       "regierung",
+       "streit",
+       "kritiker"
+      ],
+      [
+       "regierung",
+       "kampf",
+       "rebellen"
+      ]
+     ],
+     "nr": "3",
+     "text": "Im eigenen Land bleibt die Opposition schwach: Ein bekannter Gegner darf bei der nächsten Wahl nicht antreten. Das Verfassungsgericht lehnt seine Beschwerde ab, er hält das für falsch [5]."
+    },
+    {
+     "jahr": "2026",
+     "satz": "Der Krieg rückt an die Grenze. Tausende fliehen nach Burundi.",
+     "warum": "Laut örtlichen Quellen weichen Burundis Soldaten zurück, und die Rebellen rücken nach.",
+     "q": [
+      2,
+      3,
+      6
+     ],
+     "lage": [
+      [
+       "regierung",
+       "kampf",
+       "rebellen"
+      ],
+      [
+       "un",
+       "hilfe",
+       "gefl"
+      ]
+     ],
+     "nr": "4",
+     "text": "Zugleich rückt der Krieg im Kongo an die Grenze. Laut örtlichen Quellen weichen Burundis Soldaten zurück, die Rebellen rücken nach, und Tausende fliehen nach Burundi [2][3][6]."
+    }
+   ]
+  },
+  "entstehung": "Nach der Unabhängigkeit von Belgien 1962 stritten Politiker der Hutu-Mehrheit und der Tutsi-Minderheit mit großer Gewalt um die Macht, in den 1990er Jahren kam es zum Bürgerkrieg [1]. Der Friedensvertrag von Arusha teilte die Macht ab 2000 zwischen beiden Gruppen auf [1]. 2015 trat Präsident Pierre Nkurunziza trotz der Begrenzung auf zwei Amtszeiten noch einmal an. Seine Regierung ließ Proteste niederschlagen, die meisten Radiosender wurden geschlossen, und Hunderttausende flohen in die Nachbarländer [1]. Seitdem verläuft der Konflikt vor allem zwischen Regierung und Opposition, weniger zwischen Hutu und Tutsi [1]. Dazu kommt der Krieg nebenan: Seit August 2022 kämpft Burundis Armee im Osten des Kongo an der Seite der kongolesischen Regierung [3].",
+  "stand": "Am 21. Dezember 2026 meldete das Exilmedium SOS Médias Burundi, dass burundische und kongolesische Soldaten im Osten des Kongo Stellungen aufgeben und sich bis etwa fünf Kilometer vor die Grenze zurückziehen [3]. Das Rebellenbündnis FRN, dessen stärkster Teil die Miliz M23 ist, rückt nach [3]. Kurz zuvor schlugen laut Anwohnern Geschosse auf burundischem Boden ein [2]. Tausende flohen über die Grenze, ein Übergangslager gilt als überfüllt [2][3]. Im Land selbst wird vor der Präsidentenwahl der Raum enger. Der bekannte Oppositionspolitiker Agathon Rwasa darf nicht antreten, das Verfassungsgericht wies seine Beschwerde am 1. Dezember ab [5]. Human Rights Watch wirft der Parteijugend Imbonerakure und örtlichen Beamten Einschüchterung und Misshandlungen vor [4]. Geflüchtete bekommen laut Welternährungsprogramm weniger als die Hälfte der nötigen Nahrung [6].",
+  "stand_datum": "2026-12-21",
+  "ausblick": "Ohne neues Geld endet die Nahrungshilfe für die meisten Geflüchteten laut Welternährungsprogramm im Januar 2027 [6]. Der Wahlkampf läuft vom 10. bis 30. April, gewählt wird am 3. Mai 2027 [5]. Viel hängt vom Krieg im Kongo ab. Rückt die Front näher, erwarten Helfer noch mehr Ankommende [8]. Burundis Präsident empfing Anfang Dezember Vertreter der FRN, sie fordern den Abzug seiner Truppen [2]. Ein gutes Zeichen wäre, wenn die Friedensgespräche in Doha wieder beginnen [3], ein schlechtes weitere Einschläge auf burundischem Boden.",
+  "umstritten": "Der Rückzug der Truppen ist nicht unabhängig bestätigt, die Angaben stammen aus örtlichen Quellen [3]. Burundi und der Kongo werfen Ruanda vor, die M23 zu unterstützen, auch UN-Fachleute berichten davon. Ruanda bestreitet das und wirft beiden vor, mit der Hutu-Miliz FDLR zusammenzuarbeiten [3].",
+  "blickwinkel": [
+   {
+    "wer": "Geflüchtete Mutter aus dem Kongo",
+    "sicht": "Eine Mutter von sechs Kindern erzählt Helfern, in der Nähe ihres Hauses sei eine Bombe explodiert. Sie habe nichts mitnehmen können und sei mit den Kindern nachts den anderen über die Grenze gefolgt.",
+    "q": [
+     8
+    ]
+   },
+   {
+    "wer": "Regierung von Burundi",
+    "sicht": "Außenminister Bizimana nennt Burundi einen stabilen Faktor in der Region. Europäische Partner sollten sich vor allem auf amtliche Quellen stützen, um ein sachliches Bild des Landes zu bekommen.",
+    "q": [
+     9
+    ]
+   },
+   {
+    "wer": "Oppositionspolitiker Agathon Rwasa",
+    "sicht": "Rwasa sagt, er habe den Vorsitz seiner Partei nicht freiwillig verloren und dürfe deshalb unabhängig antreten. Seine Anwälte halten die Kandidatur für verfassungsgemäß, Wahlkommission und Gericht sehen das anders.",
+    "q": [
+     5
+    ]
+   }
+  ],
+  "groesse": [
+   {
+    "worte": "Bei der letzten Parlamentswahl gewann die Regierungspartei jeden Sitz, über den abgestimmt wurde.",
+    "beleg": {
+     "zahl": "96,5 % der Stimmen und alle zur Wahl stehenden Sitze",
+     "bezug": "Partei CNDD-FDD bei der Wahl zur Nationalversammlung im Juni 2025, nach Angaben von Human Rights Watch",
+     "stand": "2025-06-05",
+     "q": [
+      4
+     ]
+    }
+   },
+   {
+    "worte": "Auf rund achtzig Einwohner kommt ein Mensch, der aus dem Kongo geflohen ist.",
+    "beleg": {
+     "zahl": "153.000 Geflüchtete auf 12,29 Mio. Menschen",
+     "bezug": "Rechenweg: 12,29 Mio. in der Ernährungsanalyse erfasste Menschen geteilt durch 153.000 Geflüchtete (International Rescue Committee) = rund 80",
+     "stand": "2026-12-03",
+     "q": [
+      7,
+      8
+     ]
+    }
+   },
+   {
+    "worte": "Kurz vor der neuen Ernte hat fast jeder fünfte Mensch im Land nicht verlässlich genug zu essen.",
+    "beleg": {
+     "zahl": "2,22 Mio. Menschen, 18 %",
+     "bezug": "IPC-Stufe 3 oder schlimmer, Prognose für November und Dezember 2026, bezogen auf 12,29 Mio. erfasste Menschen",
+     "stand": "2026-11-30",
+     "q": [
+      7
+     ]
+    }
+   }
+  ],
+  "warum": {
+   "text": "Aus Burundi selbst dringt wenig nach außen: Die meisten Radiosender wurden 2015 geschlossen, viele Journalisten gingen ins Exil [1]. Wer floh, kam vor allem in die Nachbarländer [1], also weit weg von deutschen Redaktionen. In der Medienauswertung, die CARE jährlich beauftragt, stand Burundi in neun von zehn Ausgaben unter den am wenigsten beachteten Krisen, während die palästinensischen Gebiete, Syrien und die Ukraine viel Raum bekamen [10]. Geberländer hielten Burundi zudem vor 2015 lange für eine Erfolgsgeschichte und scheuten laute Kritik [1]. Auf Deutsch berichtet am ehesten ein Fachportal wie Fokus Afrika. Größere Beiträge großer Medien vom Dezember fanden sich nicht.",
+   "gruende": [
+    "zugang",
+    "ueberlagerung",
+    "diaspora"
+   ],
+   "art": "belegt"
+  },
+  "deutschland": {
+   "text": "Burundi gehörte bis zum Ersten Weltkrieg zur Kolonie Deutsch-Ostafrika [11]. Im Oktober 2026 führte Staatsministerin Serap Güler dort nach eigenen Worten die ersten politischen Gespräche einer Bundesregierung seit 2011. Sie sagte 500.000 Euro für humanitäre Hilfe und Unterstützung für das Nationalmuseum zu [11]."
+  },
+  "deutsch_lesen": [
+   {
+    "medium": "Fokus Afrika",
+    "titel": "Burundi lässt sieben Kandidaten zur Präsidentschaftswahl zu – Agathon Rwasa scheitert vor Verfassungsgericht",
+    "datum": "2026-12-07",
+    "url": "https://fokus-afrika.de/burundi-laesst-sieben-kandidaten-zur-praesidentschaftswahl-zu-agathon-rwasa-scheitert-vor-verfassungsgericht/"
+   },
+   {
+    "medium": "Bundeszentrale für politische Bildung",
+    "titel": "Konfliktporträt Burundi",
+    "datum": "2020-10-05",
+    "url": "https://www.bpb.de/themen/kriege-konflikte/dossier-kriege-konflikte/212902/burundi/"
+   }
+  ],
+  "echo": {
+   "bundestag": {
+    "n": 2,
+    "titel": "„Burundi“"
+   },
+   "wiki": {
+    "n": null,
+    "text": "Einen eigenen Artikel zu diesem Konflikt haben wir in der deutschen Wikipedia nicht gefunden."
+   }
+  },
+  "quellen": [
+   {
+    "n": 1,
+    "titel": "Konfliktporträt Burundi (Julia Grauvogel)",
+    "hrsg": "Bundeszentrale für politische Bildung",
+    "datum": "2020-10-05",
+    "url": "https://www.bpb.de/themen/kriege-konflikte/dossier-kriege-konflikte/212902/burundi/",
+    "typ": "forschung",
+    "kontext": "Überblick einer Politikwissenschaftlerin, gut für die Vorgeschichte, endet 2020"
+   },
+   {
+    "n": 2,
+    "titel": "Burundi–RDC : la guerre dans la plaine de la Rusizi fait des morts et déborde sur le territoire burundais",
+    "hrsg": "SOS Médias Burundi",
+    "datum": "2026-12-18",
+    "url": "https://www.sosmediasburundi.org/2026/12/18/burundi-rdc-la-guerre-dans-la-plaine-de-la-rusizi-fait-des-morts-et-deborde-sur-le-territoire-burundais/",
+    "typ": "medien",
+    "kontext": "Burundisches Exilmedium, stützt sich auf Anwohner an der Grenze und nennt offene Fragen"
+   },
+   {
+    "n": 3,
+    "titel": "RDC–Sud-Kivu : Le FRN fait reculer les forces burundaises et congolaises jusqu'aux portes du Burundi",
+    "hrsg": "SOS Médias Burundi",
+    "datum": "2026-12-22",
+    "url": "https://www.sosmediasburundi.org/2026/12/22/rdc-sud-kivu-le-frn-fait-reculer-les-forces-burundaises-et-congolaises-jusquaux-portes-du-burundi/",
+    "typ": "medien",
+    "kontext": "Burundisches Exilmedium mit Quellen vor Ort, Truppenangaben nicht unabhängig bestätigt"
+   },
+   {
+    "n": 4,
+    "titel": "World Report 2026: Burundi",
+    "hrsg": "Human Rights Watch",
+    "datum": "2026",
+    "url": "https://www.hrw.org/world-report/2026/country-chapters/burundi",
+    "typ": "ngo",
+    "kontext": "Jahresbericht einer Menschenrechtsorganisation über 2025, deutlich kritisch zur Regierung"
+   },
+   {
+    "n": 5,
+    "titel": "Burundi lässt sieben Kandidaten zur Präsidentschaftswahl zu – Agathon Rwasa scheitert vor Verfassungsgericht",
+    "hrsg": "Fokus Afrika",
+    "datum": "2026-12-07",
+    "url": "https://fokus-afrika.de/burundi-laesst-sieben-kandidaten-zur-praesidentschaftswahl-zu-agathon-rwasa-scheitert-vor-verfassungsgericht/",
+    "typ": "medien",
+    "kontext": "Deutschsprachiges Afrika-Portal, gibt Angaben der Wahlkommission und Rwasas Sicht wieder"
+   },
+   {
+    "n": 6,
+    "titel": "125,000 refugees in Burundi risk losing food assistance without urgent funding",
+    "hrsg": "Welternährungsprogramm (WFP)",
+    "datum": "2026-11-03",
+    "url": "https://www.wfp.org/news/125000-refugees-burundi-risk-losing-food-assistance-without-urgent-funding",
+    "typ": "un",
+    "kontext": "Spendenaufruf der Organisation, die die Nahrung verteilt; eigenes Interesse an Geld"
+   },
+   {
+    "n": 7,
+    "titel": "Burundi : Analyse IPC de l'insécurité alimentaire aiguë, sept 2026–mars 2027",
+    "hrsg": "IPC, wiedergegeben bei ARIB.INFO",
+    "datum": "2026-11-30",
+    "url": "https://www.arib.info/index.php?Itemid=138&id=24231&option=com_content&task=view",
+    "typ": "un",
+    "kontext": "Gemeinsame Analyse von Behörden, UN und Hilfswerken, hier als Abdruck des ReliefWeb-Textes"
+   },
+   {
+    "n": 8,
+    "titel": "Burundi sees largest influx of refugees in a year as 1,725 people, mostly children, flee conflict in eastern DRC",
+    "hrsg": "International Rescue Committee",
+    "datum": "2026-12-03",
+    "url": "https://www.rescue.org/press-release/burundi-sees-largest-influx-refugees-year-1725-people-mostly-children-flee-conflict",
+    "typ": "ngo",
+    "kontext": "Hilfsorganisation mit Teams an der Grenze, enthält Stimmen von Ankommenden"
+   },
+   {
+    "n": 9,
+    "titel": "Burundi's Foreign Minister Receives German Minister of State",
+    "hrsg": "Außenministerium von Burundi",
+    "datum": "2026-10-23",
+    "url": "https://www.mae.gov.bi/en/burundis-foreign-minister-receives-german-minister-of-state-for-talks-on-strengthening-bilateral-cooperation/",
+    "typ": "staat",
+    "kontext": "Amtliche Darstellung der Regierung, zeigt ihre Sicht auf das eigene Land"
+   },
+   {
+    "n": 10,
+    "titel": "CARE Krisenreport 2025: Zehn humanitäre Katastrophen, die 2025 keine Schlagzeilen machten",
+    "hrsg": "CARE Österreich",
+    "datum": "2026-01",
+    "url": "https://care.at/wp-content/uploads/2026/01/Krisenreport_25_AT_web.pdf",
+    "typ": "ngo",
+    "kontext": "Auswertung von Online-Artikeln in fünf Sprachen, darunter Deutsch, Januar bis September 2025"
+   },
+   {
+    "n": 11,
+    "titel": "Serap Güler in Burundi: Deutschland kündigt 500.000 Euro Hilfe an",
+    "hrsg": "Fokus Afrika",
+    "datum": "2026-10-23",
+    "url": "https://fokus-afrika.de/serap-gueler-in-burundi-deutschland-kuendigt-500-000-euro-hilfe-an-regierung-fordert-engere-zusammenarbeit/",
+    "typ": "medien",
+    "kontext": "Bericht über den Besuch, stützt sich auf Angaben beider Regierungen"
+   },
+   {
+    "n": 12,
+    "titel": "Burundi sends extra battalion to DRC conflict",
+    "hrsg": "AFP, veröffentlicht bei Eyewitness News",
+    "datum": "2025-02-07",
+    "url": "https://ewn.co.za/2025/02/07/burundi-sends-extra-battalion-to-drc-conflict",
+    "typ": "medien",
+    "kontext": "Nachrichtenagentur. Beruft sich auf Offiziere aus Burundi, die ihren Namen nicht nennen wollten."
+   },
+   {
+    "n": 13,
+    "titel": "Bericht der Bundesregierung über die deutsche humanitäre Hilfe im Ausland 2022 bis 2025 (Drucksache 21/6500)",
+    "hrsg": "Deutscher Bundestag",
+    "datum": "2026-06-10",
+    "url": "https://dserver.bundestag.de/btd/21/065/2106500.pdf",
+    "typ": "staat",
+    "kontext": "Die Bundesregierung beschreibt ihre eigene Hilfe. Es geht um Hilfe allgemein, nicht um diesen Ort."
+   }
+  ],
+  "opfer": null,
+  "narrative": [
+   {
+    "k": "rebellen",
+    "konflikt": null,
+    "ziele": {
+     "text": "Die Rebellen sagen, Burundis Soldaten müssten den Kongo verlassen.",
+     "q": [
+      2,
+      3
+     ]
+    },
+    "gegner": null,
+    "unterstuetzer": [
+     {
+      "wer": "Ruanda",
+      "konflikt": null,
+      "ziele": {
+       "text": "Ruanda sagt, Burundi und Kongo arbeiteten mit einer Miliz zusammen, die Ruanda bedrohe. Beide bestreiten das.",
+       "q": [
+        3
+       ]
+      },
+      "gegner": null
+     }
+    ]
+   },
+   {
+    "k": "regierung",
+    "konflikt": {
+     "text": "Der Außenminister sagt, Burundi sorge für Ruhe in der Region. Europa solle vor allem amtlichen Quellen glauben.",
+     "q": [
+      9,
+      12
+     ]
+    },
+    "ziele": {
+     "text": "Aus der Armee heißt es, sie gehe im Kongo gegen Rebellen vor, die Burundi angreifen.",
+     "q": [
+      9,
+      12
+     ]
+    },
+    "gegner": {
+     "text": "Der Präsident sagt, Ruanda bereite etwas gegen Burundi vor.",
+     "q": [
+      9,
+      12
+     ]
+    },
+    "unterstuetzer": [
+     {
+      "wer": "Deutschland",
+      "konflikt": null,
+      "ziele": {
+       "text": {
+        "$": "/text/verlauf/gruppen/0/helfer/1/grund"
+       },
+       "q": [
+        9,
+        11
+       ]
+      },
+      "gegner": null
+     }
+    ]
+   }
+  ],
+  "befunde": [
+   {
+    "zu": "Regierung von Burundi",
+    "text": "Burundi nahm viele Geflüchtete auf. Seine Soldaten kämpfen im Kongo mit. Zu Hause werden Kritiker bedroht und geschlagen.",
+    "q": [
+     3,
+     4,
+     11
+    ]
+   },
+   {
+    "zu": "Gegner der Regierung",
+    "text": "Er wurde 2024 als Parteichef abgesetzt. Das Gericht wies seine Klage ab. Menschenrechtler beschreiben Drohungen und Zensur bei Wahlen.",
+    "q": [
+     4,
+     5
+    ]
+   },
+   {
+    "zu": "Rebellen im Kongo",
+    "text": "Burundis Soldaten kämpfen im Kongo, an der Seite der Armee dort. Die Rebellen bekommen laut Vereinten Nationen selbst Hilfe aus Ruanda.",
+    "q": [
+     2,
+     3
+    ]
+   },
+   {
+    "zu": "Vereinte Nationen",
+    "text": "Die Geflüchteten bekommen schon weniger als die Hälfte. Fachleute melden: In ganz Burundi wächst der Hunger.",
+    "q": [
+     6,
+     7
+    ]
+   }
+  ],
+  "stimmen": [
+   {
+    "wer": "Gegner der Regierung",
+    "text": "Oppositionschef Rwasa sagt: Ich habe die Führung meiner Partei nicht freiwillig verloren.",
+    "q": [
+     5
+    ]
+   },
+   {
+    "wer": "Gegner der Regierung",
+    "text": "Er will unabhängig gegen den Präsidenten antreten. Den Ausschluss hält er für falsch.",
+    "q": [
+     5
+    ]
+   },
+   {
+    "wer": "Geflüchtete aus dem Kongo",
+    "text": "Eine Mutter von sechs Kindern erzählt: Neben unserem Haus schlug eine Bombe ein.",
+    "q": [
+     8
+    ]
+   },
+   {
+    "wer": "Geflüchtete aus dem Kongo",
+    "text": "Sie suchen Schutz vor den Kämpfen im Kongo.",
+    "q": [
+     8
+    ]
+   },
+   {
+    "wer": "Vereinte Nationen",
+    "text": "Sie sagen: Schon jetzt reicht das Essen nicht. Ohne neues Geld endet die Hilfe im Januar 2027.",
+    "q": [
+     6
+    ]
+   },
+   {
+    "wer": "Vereinte Nationen",
+    "text": "Mehr als hunderttausend Menschen hängen von dieser Hilfe ab.",
+    "q": [
+     6
+    ]
+   }
+  ],
+  "eckdaten": {
+   "beginn": {
+    "text": "2015",
+    "hinweis": "Politische Krise",
+    "q": [
+     1
+    ]
+   },
+   "rechte": [
+    {
+     "text": "Der Parteijugend und örtlichen Beamten werden Einschüchterung und Misshandlungen vorgeworfen.",
+     "q": [
+      4
+     ]
+    }
+   ],
+   "zivil": {
+    "text": "rund 760",
+    "von": 764,
+    "bis": null,
+    "hinweis": "",
+    "q": [
+     "U"
+    ]
+   },
+   "soldaten": {
+    "text": "rund 320",
+    "von": 318,
+    "bis": null,
+    "hinweis": "",
+    "q": [
+     "U"
+    ]
+   },
+   "gezaehlt": {
+    "ab": "April 2015",
+    "bis": "November 2026",
+    "gebiet": "ganzes Land",
+    "gesamt": [
+     910,
+     1323
+    ]
+   },
+   "anmerkung": "",
+   "quellen": {
+    "U": {
+     "hrsg": "UCDP, Universität Uppsala",
+     "titel": "Georeferenced Event Dataset 26.1 und Monatsdaten bis November 2026 (CC BY 4.0), eigene Auswertung",
+     "datum": "2026-11",
+     "url": "https://ucdp.uu.se/downloads/",
+     "kontext": "Forschungsprogramm in Schweden, das seit Jahrzehnten Kriegstote zählt."
+    }
+   },
+   "stand": "2026-12-23"
+  },
+  "zuletzt": [
+   {
+    "d": "2026-12-01",
+    "ort": [
+     "Gitega",
+     1105.1,
+     523.9
+    ],
+    "q": [
+     {
+      "h": "Fokus Afrika",
+      "d": "2026-12-07",
+      "k": "Deutschsprachiges Afrika-Portal, gibt Angaben der Wahlkommission und Rwasas Sicht wieder",
+      "u": "https://fokus-afrika.de/burundi-laesst-sieben-kandidaten-zur-praesidentschaftswahl-zu-agathon-rwasa-scheitert-vor-verfassungsgericht/"
+     }
+    ],
+    "st": 5,
+    "satz": "Das Verfassungsgericht lässt den bekannten Oppositionspolitiker Agathon Rwasa nicht zur Präsidentenwahl zu.",
+    "mehr": "Die Wahl ist am 3. Mai 2027. Das Gericht sagt, Rwasa trete als Unabhängiger an, gehöre aber noch einer Partei an. Sieben andere Bewerber sind zugelassen.",
+    "offen": "Ob das Recht richtig angewandt wurde. Rwasas Anwalt hält die Kandidatur für zulässig."
+   },
+   {
+    "d": "2026-12-21",
+    "ort": [
+     "Rusizi-Ebene",
+     1101,
+     522.2
+    ],
+    "q": [
+     {
+      "h": "SOS Médias Burundi",
+      "d": "2026-12-22",
+      "k": "Burundisches Exilmedium mit Quellen vor Ort, Truppenangaben nicht unabhängig bestätigt",
+      "u": "https://www.sosmediasburundi.org/2026/12/22/rdc-sud-kivu-le-frn-fait-reculer-les-forces-burundaises-et-congolaises-jusquaux-portes-du-burundi/"
+     }
+    ],
+    "st": 6,
+    "satz": "Burundis Soldaten ziehen sich im Osten des Kongo laut einem Exilmedium bis nahe an die eigene Grenze zurück.",
+    "mehr": "Die Rebellen des Bündnisses FRN rücken nach. Viele Menschen fliehen nach Burundi.",
+    "offen": "Ob der Rückzug so stattfand. Unabhängig bestätigt ist er nicht. Ruanda bestreitet, die Rebellen zu unterstützen."
+   }
+  ],
+  "vl": "Burundi"
+ },
+ "karte": {
+  "id": "burundi",
+  "name": {
+   "$": "/text/name"
+  },
+  "land": {
+   "$": "/text/land"
+  },
+  "region": {
+   "$": "/text/region"
+  },
+  "art": {
+   "$": "/text/art"
+  },
+  "art2": {
+   "$": "/text/art2"
+  },
+  "kurz": {
+   "$": "/text/kurz"
+  },
+  "stand_datum": {
+   "$": "/text/stand_datum"
+  },
+  "beginn_jahr": {
+   "$": "/text/beginn_jahr"
+  },
+  "x": 1104.4,
+  "y": 522.2,
+  "bekannt": false,
+  "krise": "politik",
+  "unter": "Unterdrückung",
+  "karte": {
+   "wer": "Regierungspartei VS Opposition",
+   "seit": {
+    "$": "/text/eckdaten/beginn/text"
+   },
+   "warum": "2015 trat der Präsident trotz Begrenzung noch einmal an und ließ Proteste niederschlagen. Hunderttausende flohen. Seither regiert eine Partei fast allein, Burundis Soldaten kämpfen zudem im Kongo.",
+   "tote": "Belegt: rund 760 Zivilisten, rund 320 Kämpfer.",
+   "folgen": "Fast jeder fünfte Mensch hat nicht genug zu essen."
+  },
+  "folgen": [
+   "hunger",
+   "flucht"
+  ],
+  "neu": "2026-12-22",
+  "sb": 10,
+  "nz": {
+   "d": "2026-12-21",
+   "k": "Rückzug an die Grenze gemeldet"
+  },
+  "vl": {
+   "$": "/text/vl"
+  }
+ },
+ "teilen": {
+  "id": "burundi",
+  "name": {
+   "$": "/text/name"
+  },
+  "land": {
+   "$": "/text/land"
+  },
+  "stand": {
+   "$": "/text/stand_datum"
+  },
+  "x": 1104.4,
+  "y": 522.2,
+  "seit": {
+   "$": "/text/eckdaten/beginn/text"
+  },
+  "wer": {
+   "$": "/karte/karte/wer"
+  },
+  "warum": {
+   "$": "/karte/karte/warum"
+  },
+  "worum": {
+   "$": "/text/verlauf/worum"
+  },
+  "q": [
+   "Bundeszentrale für politische Bildung",
+   "SOS Médias Burundi"
+  ],
+  "st": [
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/0/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/0/satz"
+    },
+    "q": [
+     "Bundeszentrale für politische Bildung"
+    ],
+    "f": null,
+    "p": [
+     [
+      1103.9,
+      529.9
+     ]
+    ]
+   },
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/1/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/1/satz"
+    },
+    "q": [
+     "Bundeszentrale für politische Bildung"
+    ],
+    "f": null,
+    "p": [
+     [
+      1101.1,
+      522.9
+     ],
+     [
+      1101.8,
+      521.5
+     ],
+     [
+      1101.8,
+      522.2
+     ],
+     [
+      1101.8,
+      522.9
+     ],
+     [
+      1101.8,
+      523.6
+     ],
+     [
+      1101.8,
+      524.3
+     ],
+     [
+      1101.8,
+      525
+     ],
+     [
+      1101.8,
+      527.1
+     ],
+     [
+      1102.5,
+      520.8
+     ],
+     [
+      1102.5,
+      522.2
+     ],
+     [
+      1102.5,
+      522.9
+     ],
+     [
+      1102.5,
+      523.6
+     ],
+     [
+      1102.5,
+      524.3
+     ],
+     [
+      1102.5,
+      525
+     ],
+     [
+      1102.5,
+      527.8
+     ],
+     [
+      1103.2,
+      520.8
+     ],
+     [
+      1103.2,
+      522.2
+     ],
+     [
+      1103.2,
+      522.9
+     ],
+     [
+      1103.2,
+      523.6
+     ],
+     [
+      1103.2,
+      524.3
+     ],
+     [
+      1103.2,
+      527.1
+     ],
+     [
+      1103.2,
+      529.9
+     ],
+     [
+      1103.2,
+      530.6
+     ],
+     [
+      1103.9,
+      522.9
+     ],
+     [
+      1103.9,
+      523.6
+     ],
+     [
+      1103.9,
+      525
+     ],
+     [
+      1103.9,
+      529.2
+     ],
+     [
+      1103.9,
+      529.9
+     ],
+     [
+      1103.9,
+      530.6
+     ],
+     [
+      1103.9,
+      531.3
+     ],
+     [
+      1104.6,
+      519.4
+     ],
+     [
+      1104.6,
+      525.7
+     ],
+     [
+      1104.6,
+      526.4
+     ],
+     [
+      1104.6,
+      528.5
+     ],
+     [
+      1104.6,
+      529.9
+     ],
+     [
+      1104.6,
+      530.6
+     ],
+     [
+      1105.3,
+      523.6
+     ],
+     [
+      1105.3,
+      524.3
+     ],
+     [
+      1105.3,
+      525
+     ],
+     [
+      1105.3,
+      525.7
+     ],
+     [
+      1105.3,
+      527.1
+     ],
+     [
+      1105.3,
+      528.5
+     ],
+     [
+      1105.3,
+      529.2
+     ],
+     [
+      1105.3,
+      529.9
+     ],
+     [
+      1106,
+      522.9
+     ],
+     [
+      1106,
+      524.3
+     ],
+     [
+      1106,
+      525
+     ],
+     [
+      1106,
+      525.7
+     ],
+     [
+      1106,
+      526.4
+     ],
+     [
+      1106,
+      527.1
+     ],
+     [
+      1106,
+      527.8
+     ],
+     [
+      1106,
+      528.5
+     ],
+     [
+      1106,
+      529.2
+     ],
+     [
+      1106.7,
+      517.3
+     ],
+     [
+      1106.7,
+      524.3
+     ],
+     [
+      1106.7,
+      525
+     ],
+     [
+      1106.7,
+      525.7
+     ],
+     [
+      1106.7,
+      526.4
+     ],
+     [
+      1106.7,
+      527.1
+     ],
+     [
+      1106.7,
+      527.8
+     ],
+     [
+      1106.7,
+      528.5
+     ],
+     [
+      1107.4,
+      524.3
+     ],
+     [
+      1107.4,
+      525.7
+     ],
+     [
+      1107.4,
+      526.4
+     ],
+     [
+      1108.1,
+      520.8
+     ],
+     [
+      1108.1,
+      521.5
+     ],
+     [
+      1108.1,
+      523.6
+     ],
+     [
+      1108.1,
+      524.3
+     ],
+     [
+      1108.8,
+      522.9
+     ],
+     [
+      1109.5,
+      522.9
+     ]
+    ]
+   },
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/2/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/2/satz"
+    },
+    "q": [
+     "Bundeszentrale für politische Bildung"
+    ],
+    "f": null,
+    "p": [
+     [
+      1101.1,
+      520.1
+     ],
+     [
+      1101.8,
+      520.1
+     ],
+     [
+      1101.8,
+      522.9
+     ],
+     [
+      1101.8,
+      523.6
+     ],
+     [
+      1102.5,
+      519.4
+     ],
+     [
+      1102.5,
+      520.1
+     ],
+     [
+      1102.5,
+      522.2
+     ],
+     [
+      1102.5,
+      523.6
+     ],
+     [
+      1102.5,
+      524.3
+     ],
+     [
+      1103.2,
+      522.9
+     ],
+     [
+      1103.2,
+      523.6
+     ],
+     [
+      1103.2,
+      524.3
+     ],
+     [
+      1105.3,
+      524.3
+     ]
+    ]
+   },
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/3/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/3/satz"
+    },
+    "q": [
+     "Bundeszentrale für politische Bildung"
+    ],
+    "f": {
+     "d": "burundi/3/0",
+     "cap": "Bujumbura, 18. Mai 2015: Soldaten im Viertel Cibitoke nach dem gescheiterten Putsch.",
+     "von": "VOA",
+     "liz": "gemeinfrei",
+     "a": 0
+    },
+    "p": [
+     [
+      1101.1,
+      520.1
+     ],
+     [
+      1101.8,
+      520.1
+     ],
+     [
+      1101.8,
+      522.9
+     ],
+     [
+      1101.8,
+      523.6
+     ],
+     [
+      1102.5,
+      519.4
+     ],
+     [
+      1102.5,
+      520.1
+     ],
+     [
+      1102.5,
+      522.2
+     ],
+     [
+      1102.5,
+      523.6
+     ],
+     [
+      1102.5,
+      524.3
+     ],
+     [
+      1103.2,
+      522.9
+     ],
+     [
+      1103.2,
+      523.6
+     ],
+     [
+      1103.2,
+      524.3
+     ],
+     [
+      1105.3,
+      524.3
+     ]
+    ]
+   },
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/4/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/4/satz"
+    },
+    "q": [
+     "SOS Médias Burundi"
+    ],
+    "f": {
+     "d": "burundi/4/0",
+     "cap": "Somalia, 16. Januar 2021: Soldaten aus Burundi in der Truppe der Afrikanischen Union.",
+     "von": "AMISOM Public Information",
+     "liz": "gemeinfrei",
+     "a": 1
+    },
+    "p": [
+     [
+      1100.4,
+      518
+     ],
+     [
+      1100.4,
+      518.7
+     ],
+     [
+      1100.4,
+      519.4
+     ],
+     [
+      1100.4,
+      520.1
+     ],
+     [
+      1101.1,
+      518.7
+     ],
+     [
+      1101.1,
+      519.4
+     ],
+     [
+      1101.1,
+      520.1
+     ],
+     [
+      1101.1,
+      520.8
+     ],
+     [
+      1101.1,
+      521.5
+     ],
+     [
+      1101.8,
+      521.5
+     ],
+     [
+      1101.8,
+      522.9
+     ],
+     [
+      1101.8,
+      523.6
+     ],
+     [
+      1101.8,
+      524.3
+     ],
+     [
+      1102.5,
+      520.1
+     ],
+     [
+      1102.5,
+      522.9
+     ],
+     [
+      1102.5,
+      524.3
+     ],
+     [
+      1103.2,
+      525.7
+     ],
+     [
+      1103.2,
+      527.8
+     ],
+     [
+      1103.9,
+      524.3
+     ],
+     [
+      1104.6,
+      520.1
+     ],
+     [
+      1104.6,
+      523.6
+     ],
+     [
+      1104.6,
+      527.1
+     ],
+     [
+      1104.6,
+      529.2
+     ],
+     [
+      1105.3,
+      523.6
+     ],
+     [
+      1105.3,
+      529.9
+     ],
+     [
+      1106,
+      516.6
+     ],
+     [
+      1106,
+      517.3
+     ],
+     [
+      1106,
+      522.9
+     ],
+     [
+      1106,
+      527.8
+     ],
+     [
+      1106.7,
+      527.1
+     ],
+     [
+      1108.1,
+      522.9
+     ],
+     [
+      1108.1,
+      524.3
+     ]
+    ]
+   },
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/5/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/5/satz"
+    },
+    "q": [
+     "Fokus Afrika"
+    ],
+    "f": null,
+    "p": [
+     [
+      1100.4,
+      519.4
+     ],
+     [
+      1101.8,
+      520.8
+     ],
+     [
+      1101.8,
+      523.6
+     ],
+     [
+      1101.8,
+      524.3
+     ],
+     [
+      1102.5,
+      522.2
+     ],
+     [
+      1103.9,
+      519.4
+     ],
+     [
+      1103.9,
+      522.9
+     ],
+     [
+      1105.3,
+      521.5
+     ],
+     [
+      1105.3,
+      522.9
+     ],
+     [
+      1106,
+      519.4
+     ],
+     [
+      1106.7,
+      520.1
+     ],
+     [
+      1107.4,
+      519.4
+     ],
+     [
+      1107.4,
+      525
+     ]
+    ]
+   },
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/6/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/6/satz"
+    },
+    "q": [
+     "SOS Médias Burundi",
+     "Welternährungsprogramm"
+    ],
+    "f": null,
+    "p": [
+     [
+      1100.4,
+      519.4
+     ],
+     [
+      1101.8,
+      520.8
+     ],
+     [
+      1101.8,
+      523.6
+     ],
+     [
+      1101.8,
+      524.3
+     ],
+     [
+      1102.5,
+      522.2
+     ],
+     [
+      1103.9,
+      519.4
+     ],
+     [
+      1103.9,
+      522.9
+     ],
+     [
+      1105.3,
+      521.5
+     ],
+     [
+      1105.3,
+      522.9
+     ],
+     [
+      1106,
+      519.4
+     ],
+     [
+      1106.7,
+      520.1
+     ],
+     [
+      1107.4,
+      519.4
+     ],
+     [
+      1107.4,
+      525
+     ]
+    ]
+   }
+  ],
+  "tote": [
+   {
+    "k": "Zivilisten",
+    "t": {
+     "$": "/text/eckdaten/zivil/text"
+    },
+    "h": ""
+   },
+   {
+    "k": "Soldaten und Kämpfer",
+    "t": {
+     "$": "/text/eckdaten/soldaten/text"
+    },
+    "h": ""
+   }
+  ],
+  "totq": [
+   "UCDP"
+  ],
+  "zeitraum": "April 2015 bis November 2026, ganzes Land",
+  "anm": "",
+  "totst": {
+   "$": "/text/eckdaten/stand"
+  },
+  "narr": [
+   {
+    "n": {
+     "$": "/text/verlauf/gruppen/0/name"
+    },
+    "t": {
+     "$": "/text/narrative/1/konflikt/text"
+    },
+    "q": [
+     "Außenministerium von Burundi",
+     "AFP"
+    ]
+   }
+  ],
+  "n": [
+   [
+    "Bujumbura",
+    1101.9,
+    523.5
+   ],
+   [
+    "Uvira",
+    1100.7,
+    523.7
+   ],
+   [
+    "Gitega",
+    1105.1,
+    523.9
+   ],
+   [
+    "Rumonge",
+    1102.3,
+    527.9
+   ]
+  ],
+  "vl": {
+   "$": "/text/vl"
+  }
+ },
+ "suche": {
+  "g": [
+   "Regierung von Burundi",
+   "Rebellen im Kongo",
+   "Vereinte Nationen"
+  ],
+  "w": "Agathon Amtszeiten Ankommende Anwohnern Anwälte Arusha Ausgaben Ausschluss Beamten Begrenzung Belgien Bizimana Bombe Burundi Burundis Bürgerkrieg CARE CNDD-FDD Committee Deutsch-Ostafrika Doha Einschläge Einschüchterung Erfolgsgeschichte Erlaubt Ernährungsanalyse Ersten Exilmedium FDLR Fachportal Faktor Flüchtlingshilfswerk Fokus Geberländer Geschosse Größere Güler Hauses Helfern Hilfsgruppe Hutu Hutu-Mehrheit Hutu-Miliz Imbonerakure Kandidatur Klage Kleines Kritik Lügen Medienauswertung Misshandlungen Médias Nationalmuseum Nationalversammlung Neben Nkurunziza Oppositionschef Oppositionspolitiker Parlamentswahl Parteichef Parteijugend Pierre Präsidentenwahl Radiosender Rebellenbündnis Reformen Rescue Rwasa Rückt Rückzug Serap Sitz Sitze Staatsministerin Tansania Tutsi Tutsi-Minderheit Verfassungsgericht Vorsitz Wahlkampf Wahlkommission Weltkrieg Zensur Übergangslager"
+ }
+}

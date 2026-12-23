@@ -1,0 +1,500 @@
+{
+ "id": "indonesien-flores",
+ "text": {
+  "id": "indonesien-flores",
+  "name": "Indonesien, Flores nach dem Erdbeben",
+  "land": "Indonesien",
+  "region": "Südostasien und Pazifik",
+  "lat": -8.4,
+  "lon": 120.7,
+  "alltag_land": "Indonesien",
+  "art": "natur",
+  "art2": "zuflucht",
+  "kurz": "Im August 2026 zerstörte ein Erdbeben auf der indonesischen Insel Flores viele Häuser. Vier Monate später ist nur ein Teil der Notunterkünfte fertig.",
+  "beginn_jahr": 2026,
+  "dauer_worte": "Seit gut vier Monaten",
+  "reichweite": "region",
+  "eckdaten": {
+   "beginn": {
+    "text": "2026",
+    "hinweis": "Schweres Erdbeben im August",
+    "q": [
+     5
+    ]
+   },
+   "zivil": {
+    "text": "142, davon 48 direkt durch das Beben",
+    "von": 48,
+    "bis": 142,
+    "hinweis": "94 Menschen starben danach in Notunterkünften. Laut Behörde waren das meist Ältere mit chronischen Krankheiten. Stand 15. September, neuere Zahlen fanden wir nicht.",
+    "q": [
+     3,
+     4
+    ]
+   },
+   "rechte": [
+    {
+     "text": "Eine Witwe mit fünf Kindern sagt, sie habe vom Staat noch keine Hilfe bekommen. Sie lebt in einem Zelt.",
+     "q": [
+      1
+     ]
+    },
+    {
+     "text": "Bis zum 15. Dezember waren 648 von 2.648 geplanten Notunterkünften fertig.",
+     "q": [
+      1
+     ]
+    }
+   ],
+   "anmerkung": "",
+   "quellen": {},
+   "not": 1,
+   "stand": "2026-12-23"
+  },
+  "verlauf": {
+   "wo": "Flores ist eine Insel im Osten Indonesiens. Besonders betroffen ist der Westen der Insel.",
+   "worum": "Ein Erdbeben hat Häuser zerstört. Die Notunterkünfte werden später fertig als geplant.",
+   "menschen": "Manche Familien leben in Zelten und Hütten aus Bambus. Bei Regen wird es nass.",
+   "bleibt": "Viele warten auf eine Unterkunft. Später sollen feste Häuser folgen.",
+   "gruppen": [
+    {
+     "k": "regierung",
+     "typ": "regierung",
+     "name": "Regierung von Indonesien",
+     "wer": "Ihre Katastrophenbehörde plant und baut die Unterkünfte.",
+     "will": "Sie will die Notunterkünfte bis Ende Dezember fertigstellen.",
+     "q": [
+      1
+     ],
+     "helfer": [],
+     "sagt": null,
+     "anders": null,
+     "recht": null
+    },
+    {
+     "k": "helfer",
+     "typ": "helfer",
+     "name": "Freiwillige vor Ort",
+     "wer": "Eine Gruppe aus dem Dorf Ronting hilft seit den ersten Stunden.",
+     "will": "Sie will, dass jemand das gelieferte Baumaterial prüft.",
+     "q": [
+      1
+     ],
+     "helfer": [],
+     "sagt": null,
+     "anders": null,
+     "recht": null
+    },
+    {
+     "k": "menschen",
+     "typ": "menschen",
+     "name": "Familien auf Flores",
+     "wer": "Viele leben an der Nordküste, direkt am Meer.",
+     "will": null,
+     "q": [
+      1
+     ],
+     "helfer": [],
+     "sagt": {
+      "text": "Eine Bewohnerin sagt, der versprochene Zement sei nie gekommen.",
+      "q": [
+       1
+      ]
+     },
+     "anders": null,
+     "recht": null
+    }
+   ],
+   "stationen": [
+    {
+     "jahr": "August 2026",
+     "satz": "Die Erde bebt, das Meer überspült Küsten. Viele Menschen schlafen in Zelten.",
+     "warum": null,
+     "q": [
+      5,
+      2,
+      1
+     ],
+     "lage": [
+      [
+       "helfer",
+       "hilfe",
+       "menschen"
+      ]
+     ],
+     "nr": "0",
+     "beginn": {
+      "$": "/text/eckdaten/beginn/hinweis"
+     },
+     "text": "Am 15. August 2026 bebt nahe der Nordküste von Flores die Erde, mit Stärke 7,7 [5]. Das Meer überspült Küsten. Mehr als 180.000 Menschen verlassen ihr Zuhause [2]."
+    },
+    {
+     "jahr": "September 2026",
+     "satz": "Behörden prüfen beschädigte Häuser. Viele Familien verlassen die Zeltlager.",
+     "warum": null,
+     "q": [
+      1,
+      3
+     ],
+     "lage": [
+      [
+       "regierung",
+       "hilfe",
+       "menschen"
+      ]
+     ],
+     "nr": "1",
+     "text": "Behörden prüfen mehr als 100.000 beschädigte Häuser [3]. Bis Ende September sinkt die Zahl der Menschen in Zelten auf 22.383 [1]."
+    },
+    {
+     "jahr": "Dezember 2026",
+     "satz": "Erst ein Teil der Notunterkünfte ist fertig. Freiwillige versorgen Familien mit Essen.",
+     "warum": null,
+     "q": [
+      1
+     ],
+     "lage": [
+      [
+       "regierung",
+       "hilfe",
+       "menschen"
+      ],
+      [
+       "helfer",
+       "hilfe",
+       "menschen"
+      ]
+     ],
+     "nr": "2",
+     "text": "Mitte Dezember sind 648 von 2.648 geplanten Notunterkünften fertig. Freiwillige versorgen Familien, die noch in Zelten und Hütten leben [1]."
+    }
+   ]
+  },
+  "entstehung": "Am 15. August 2026 bebte nahe der Nordküste von Flores die Erde, Stärke 7,7 in etwa zehn Kilometern Tiefe. Rund 870.000 Menschen lebten dort, wo die Erschütterung sehr stark oder stärker war [5]. Bis zum 24. August zählte die Katastrophenbehörde 1.603 Verletzte, 180.327 Vertriebene und 73.818 beschädigte Häuser. Am schwersten traf es die Bezirke Manggarai und Ost-Manggarai [2]. Mitte September war von 103.427 beschädigten Häusern die Rede, die Prüfung lief noch [3].",
+  "stand": "Die Zahl der Menschen in Zelten sank laut Behörde bis zum 30. September von 179.037 auf 22.383. Bis zum 15. Dezember waren 648 von 2.648 Notunterkünften fertig, 2.109 galten als im Bau. Zusammen ergibt das 109 mehr als geplant, eine Erklärung fand das Medium Floresa nicht. Im Dorf Satar Kampas in Ost-Manggarai leben Familien weiter in Zelten oder Hütten. Dort haben laut Freiwilligen 41 von 125 schwer beschädigten Häusern eine Notunterkunft [1].",
+  "ausblick": "Die Katastrophenbehörde will die Notunterkünfte bis Ende Dezember fertigstellen. Ihre Zielzahl hat sich seit September mehrfach geändert [1]. Für leicht und mittel beschädigte Häuser gibt es laut Behörde 15 oder 30 Millionen Rupiah, für schwer beschädigte sind dauerhafte Neubauten vorgesehen [2].",
+  "umstritten": "Umstritten ist, wie die Toten in den Notunterkünften zu zählen sind. Die Behörde betont, sie seien nicht wegen fehlender Versorgung gestorben, sondern meist an Krankheiten wie Schlaganfall und Diabetes [4]. Bewohner klagen über Kosten und fehlendes Material. Die Behörde erklärt Beschwerden über Zusatzkosten in Manggarai damit, dass Empfänger das Verfahren nicht verstanden hätten. Örtliche Beamte antworteten Floresa nicht [1].",
+  "blickwinkel": [
+   {
+    "wer": "Nurbaiti, 37, Witwe aus Satar Kampas",
+    "sicht": "Sie lebt mit fünf Kindern im Zelt, das jüngste ist fünf Monate alt. Vom Staat sei nie jemand gekommen.",
+    "q": [
+     1
+    ]
+   },
+   {
+    "wer": "Mohammad Usman, 90, aus Satar Kampas",
+    "sicht": "Sein Haus am Strand ist zerstört. Nun arbeite seine Frau, damit die Familie zu essen hat.",
+    "q": [
+     1
+    ]
+   },
+   {
+    "wer": "Berton Panjaitan, Sprecher der Katastrophenbehörde",
+    "sicht": "Die Toten in den Unterkünften seien nicht an Verletzungen gestorben. Meist seien es ältere Menschen mit chronischen Krankheiten gewesen.",
+    "q": [
+     4
+    ]
+   }
+  ],
+  "groesse": [
+   {
+    "worte": "Von vier geplanten Notunterkünften war Mitte Dezember etwa eine fertig.",
+    "beleg": {
+     "zahl": "648 von 2.648 Unterkünften",
+     "bezug": "Notunterkünfte auf Flores, Stand 15. Dezember",
+     "stand": "2026-12-21",
+     "q": [
+      1
+     ]
+    }
+   },
+   {
+    "worte": "Kurz nach dem Beben hatten so viele Menschen kein Zuhause, wie in einer Großstadt leben.",
+    "beleg": {
+     "zahl": "180.327 Vertriebene",
+     "bezug": "sieben Bezirke auf Flores",
+     "stand": "2026-08-24",
+     "q": [
+      2
+     ]
+    }
+   }
+  ],
+  "warum": {
+   "text": "Nach dem Beben wurde täglich gezählt, später seltener [2][3]. Vier Monate danach haben wir nur noch eine ausführliche Reportage gefunden, auf Indonesisch von einem örtlichen Medium [1]. Die betroffenen Dörfer liegen verstreut an der Küste einer Insel. Indonesien hatte in dem Jahr noch eine zweite große Notlage: In Aceh ist der Wiederaufbau nach den Fluten von 2025 noch nicht geschafft.",
+   "gruende": [
+    "anlass",
+    "ueberlagerung"
+   ],
+   "art": "einschätzung"
+  },
+  "stand_datum": "2026-12-23",
+  "deutschland": null,
+  "deutsch_lesen": [],
+  "quellen": [
+   {
+    "n": 1,
+    "titel": "BNPB Targetkan Huntara Rampung Desember, Korban Gempa di Pantura Flores Masih Bertahan di Tenda Terpal",
+    "hrsg": "Floresa",
+    "datum": "2026-12-21",
+    "url": "https://floresa.co/reportase/mendalam/91859/2026/12/21/bnpb-targetkan-huntara-rampung-desember-korban-gempa-di-pantura-flores-masih-bertahan-di-tenda-terpal",
+    "typ": "medien",
+    "kontext": "Unabhängiges Medium aus Flores, Reportage aus Ost-Manggarai."
+   },
+   {
+    "n": 2,
+    "titel": "Update Gempa M7,7 NTT: 100 Korban Meninggal, 180 Ribu Warga Mengungsi",
+    "hrsg": "Media Indonesia",
+    "datum": "2026-08-24",
+    "url": "https://mediaindonesia.com/nusantara/925336/update-gempa-m77-ntt-100-korban-meninggal-180-ribu-warga-mengungsi",
+    "typ": "medien",
+    "kontext": "Tageszeitung, Zahlen der Katastrophenbehörde je Bezirk."
+   },
+   {
+    "n": 3,
+    "titel": "Flores earthquake toll reaches 142 as 46,461 remain displaced",
+    "hrsg": "WorldsAid",
+    "datum": "2026-09-15",
+    "url": "https://worldsaid.com/updates/1007-east-nusa-tenggara-earthquake-response-expands-as-displacement-rises/",
+    "typ": "ngo",
+    "kontext": "Sammelt Meldungen der Katastrophenbehörde, Stand 15. September."
+   },
+   {
+    "n": 4,
+    "titel": "BNPB Klarifikasi Data 94 Korban Gempa Flores NTT Meninggal di Pengungsian",
+    "hrsg": "Republika",
+    "datum": "2026-09-17",
+    "url": "https://news.republika.co.id/berita/tlicbu409/bnpb-klarifikasi-data-94-korban-gempa-flores-ntt-meninggal-di-pengungsian",
+    "typ": "medien",
+    "kontext": "Klarstellung der Katastrophenbehörde zu Toten in Notunterkünften."
+   },
+   {
+    "n": 5,
+    "titel": "Overall Red Earthquake in Indonesia, 14 Aug 2026 21:58 UTC",
+    "hrsg": "GDACS, Warnsystem von UN und EU",
+    "datum": "2026-08-14",
+    "url": "https://www.gdacs.org/report.aspx?eventtype=EQ&eventid=1558059",
+    "typ": "un",
+    "kontext": "Automatische Einschätzung kurz nach dem Beben."
+   }
+  ],
+  "narrative": [],
+  "befunde": [],
+  "stimmen": [],
+  "echo": [],
+  "zuletzt": [
+   {
+    "d": "2026-12-15",
+    "ort": [
+     "Ronting",
+     1606.1,
+     560.6
+    ],
+    "q": [
+     {
+      "h": "Floresa",
+      "d": "2026-12-21",
+      "k": "Unabhängiges Medium aus Flores, Reportage aus Ost-Manggarai.",
+      "u": "https://floresa.co/reportase/mendalam/91859/2026/12/21/bnpb-targetkan-huntara-rampung-desember-korban-gempa-di-pantura-flores-masih-bertahan-di-tenda-terpal"
+     }
+    ],
+    "st": 2,
+    "satz": "648 von 2.648 geplanten Notunterkünften auf Flores sind fertig.",
+    "mehr": "Die Katastrophenbehörde will alle bis Ende Dezember fertigstellen. Manche Familien leben weiter in Zelten und Hütten aus Bambus.",
+    "offen": "Fertige und angefangene Unterkünfte ergeben zusammen 109 mehr als geplant. Eine Erklärung dafür fand das Medium Floresa nicht."
+   }
+  ],
+  "alt": "Flores nach dem Erdbeben",
+  "vl": "Indonesien",
+  "vo": "Flores nach dem Erdbeben"
+ },
+ "karte": {
+  "id": "indonesien-flores",
+  "x": 1606.3,
+  "y": 561,
+  "name": {
+   "$": "/text/name"
+  },
+  "land": {
+   "$": "/text/land"
+  },
+  "region": {
+   "$": "/text/region"
+  },
+  "art": {
+   "$": "/text/art"
+  },
+  "art2": {
+   "$": "/text/art2"
+  },
+  "kurz": {
+   "$": "/text/kurz"
+  },
+  "stand_datum": {
+   "$": "/text/stand_datum"
+  },
+  "beginn_jahr": {
+   "$": "/text/beginn_jahr"
+  },
+  "bekannt": false,
+  "krise": "natur",
+  "unter": "Erdbeben",
+  "karte": {
+   "wer": "Kein Kampf zweier Seiten;;Betroffen: Familien auf Flores",
+   "seit": {
+    "$": "/text/eckdaten/beginn/text"
+   },
+   "warum": "Am 15. August 2026 bebte vor der Nordküste die Erde, mit Stärke 7,7. Tausende Familien verloren ihr Haus. Die Notunterkünfte werden später fertig als geplant.",
+   "tote": "142, davon 48 direkt durch das Beben.",
+   "folgen": "648 von 2.648 geplanten Notunterkünften waren Mitte Dezember fertig."
+  },
+  "folgen": [
+   "flucht"
+  ],
+  "neu": "2026-12-21",
+  "nz": {
+   "d": "2026-12-15",
+   "k": "Erst ein Viertel ist fertig",
+   "o": "Indonesien, Flores"
+  },
+  "alt": {
+   "$": "/text/alt"
+  },
+  "vl": {
+   "$": "/text/vl"
+  },
+  "vo": {
+   "$": "/text/vo"
+  }
+ },
+ "teilen": {
+  "id": "indonesien-flores",
+  "name": {
+   "$": "/text/name"
+  },
+  "land": {
+   "$": "/text/land"
+  },
+  "stand": {
+   "$": "/text/stand_datum"
+  },
+  "x": 1606.3,
+  "y": 561,
+  "seit": {
+   "$": "/text/eckdaten/beginn/text"
+  },
+  "wer": {
+   "$": "/karte/karte/wer"
+  },
+  "warum": {
+   "$": "/karte/karte/warum"
+  },
+  "worum": {
+   "$": "/text/verlauf/worum"
+  },
+  "q": [
+   "GDACS",
+   "Media Indonesia",
+   "WorldsAid"
+  ],
+  "st": [
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/0/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/0/satz"
+    },
+    "q": [
+     "GDACS",
+     "Media Indonesia",
+     "Floresa"
+    ],
+    "f": null,
+    "p": []
+   },
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/1/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/1/satz"
+    },
+    "q": [
+     "Floresa",
+     "WorldsAid"
+    ],
+    "f": null,
+    "p": []
+   },
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/2/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/2/satz"
+    },
+    "q": [
+     "Floresa"
+    ],
+    "f": null,
+    "p": []
+   }
+  ],
+  "tote": [
+   {
+    "k": "Zivilisten",
+    "t": {
+     "$": "/text/eckdaten/zivil/text"
+    },
+    "h": {
+     "$": "/text/eckdaten/zivil/hinweis"
+    }
+   }
+  ],
+  "totq": [
+   "WorldsAid",
+   "Republika"
+  ],
+  "zeitraum": "",
+  "anm": "",
+  "totst": {
+   "$": "/text/eckdaten/stand"
+  },
+  "narr": [],
+  "n": [
+   [
+    "Reo",
+    1605.1,
+    560.2
+   ],
+   [
+    "Ruteng",
+    1604.9,
+    562.5
+   ],
+   [
+    "Ronting",
+    1606.1,
+    560.6
+   ]
+  ],
+  "alt": {
+   "$": "/text/alt"
+  },
+  "vl": {
+   "$": "/text/vl"
+  },
+  "vo": {
+   "$": "/text/vo"
+  }
+ },
+ "suche": {
+  "g": [
+   "Regierung von Indonesien",
+   "Freiwillige vor Ort"
+  ],
+  "w": "Aceh Bambus Baumaterial Beben Berton Beschwerden Besonders Diabetes Empfänger Erde Erschütterung Flores Floresa Freiwillige Freiwilligen Hütten Indonesien Indonesiens Indonesisch Kampas Katastrophenbehörde Kilometern Krankheiten Küsten Manggarai Meist Metern Mohammad Neubauten Nordküste Notunterkunft Nurbaiti Ost-Manggarai Panjaitan Rede Ronting Rupiah Satar Schlaganfall Strand Stunden Stärke Tiefe Tsunami Unterkünfte Usman Verletzungen Witwe Zelt Zeltlager Zement Zielzahl Zusammen Zusatzkosten Ältere"
+ }
+}

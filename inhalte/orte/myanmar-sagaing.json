@@ -1,0 +1,3110 @@
+{
+ "id": "myanmar-sagaing",
+ "text": {
+  "id": "myanmar-sagaing",
+  "name": "Myanmar, Sagaing und Magway",
+  "land": "Myanmar",
+  "region": "Südostasien und Pazifik",
+  "lat": 22.3,
+  "lon": 95,
+  "alltag_land": "Myanmar",
+  "art": "krieg",
+  "art2": "zuflucht",
+  "kurz": "Im Kernland Myanmars kämpfen Gruppen aus den Dörfern gegen das Militär. Soldaten brennen Häuser nieder, und in vielen Orten ist das Internet abgeschaltet.",
+  "beginn_jahr": 2021,
+  "dauer_worte": "Länger, als ein Kind in die Grundschule geht",
+  "reichweite": "region",
+  "verlauf": {
+   "wo": "Myanmar liegt in Südostasien, zwischen Indien und Thailand. Sagaing und Magway gehören zum Kernland.",
+   "worum": "Dorfbewohner kämpfen gegen Generäle, die 2021 die Macht übernommen haben.",
+   "menschen": "Häuser werden niedergebrannt, sehr viele Familien fliehen. In vielen Orten ist das Internet abgeschaltet.",
+   "bleibt": "Die Armee will das Gebiet vor einer Wahl zurückholen. Ein Fachmann glaubt nicht, dass sie verhandeln will.",
+   "gruppen": [
+    {
+     "k": "armee",
+     "typ": "regierung",
+     "name": "Armee von Myanmar",
+     "wer": "Ihre Generäle haben 2021 die Macht übernommen. Heute stützt sie eine neue Regierung.",
+     "will": "Sie nennt die Kämpfer Terroristen und will Gebiete zurückholen.",
+     "q": [
+      3,
+      8
+     ],
+     "helfer": [
+      {
+       "wer": "China",
+       "womit": "Es stützt die Regierung politisch und wirtschaftlich.",
+       "grund": "China sagt: Es steht fest zu Myanmars Unabhängigkeit und Sicherheit.",
+       "eigen": "Fachleute nennen Rohstoffe, Handelswege und Ruhe an der Grenze.",
+       "q": [
+        11
+       ],
+       "kurz": "China",
+       "ab": 2021
+      },
+      {
+       "wer": "Russland",
+       "womit": "Es liefert Waffen, Öl und Treibstoff für Flugzeuge. Die Machtübernahme von 2021 erkannte es sofort an.",
+       "grund": null,
+       "eigen": "Fachleute sagen: Es gewinnt einen treuen Partner und einen Käufer für Öl und Waffen.",
+       "q": [
+        12
+       ],
+       "kurz": "Russland",
+       "ab": 2021
+      }
+     ],
+     "anders": {
+      "text": "Russland und China verfolgen eigene Geschäfte. Fachleute sagen: Die Generäle misstrauen China. Darum suchen sie auch Hilfe in Russland.",
+      "q": [
+       12
+      ]
+     }
+    },
+    {
+     "k": "kaempfer",
+     "typ": "bewaffnete",
+     "name": "Kämpfer aus den Dörfern",
+     "wer": "Sie nennen sich Volksverteidigungskräfte. Anfangs hatten sie Schleudern und einfache Gewehre.",
+     "will": null,
+     "q": [
+      8
+     ],
+     "helfer": [
+      {
+       "wer": "Verbündete Rebellengruppen",
+       "womit": "Sie gaben ihnen bessere Waffen. Am Anfang hatten viele nur Schleudern und alte Gewehre.",
+       "grund": null,
+       "eigen": null,
+       "q": [
+        8
+       ],
+       "kurz": "Verbündete Rebellen",
+       "ab": 2021
+      },
+      {
+       "wer": "Menschen aus den Dörfern",
+       "womit": "Manche geben den Kämpfern, was sie entbehren können.",
+       "grund": "Bewohner sagen: Nach den Bränden ist ihre Wut größer als ihre Angst.",
+       "eigen": null,
+       "q": [
+        8
+       ],
+       "kurz": null
+      }
+     ],
+     "anders": null
+    },
+    {
+     "k": "familien",
+     "typ": "menschen",
+     "name": "Familien in den Dörfern",
+     "wer": "Menschen in einer trockenen Gegend im Kernland von Myanmar.",
+     "will": "Manche machen sich schon auf die nächste Flucht bereit.",
+     "q": [
+      4
+     ],
+     "helfer": [
+      {
+       "wer": "Deutschland",
+       "womit": "Es bezahlt 2026 Nothilfe für Myanmar. Örtliche Gruppen verteilen einen Teil davon.",
+       "grund": "Deutschlands Regierung sagt allgemein: Helfen entspricht deutschen Werten und Interessen. Wer Hilfe hat, muss seltener fliehen.",
+       "eigen": null,
+       "q": [
+        10,
+        14
+       ],
+       "kurz": "Deutschland",
+       "ab": 2026
+      }
+     ],
+     "anders": null
+    }
+   ],
+   "stationen": [
+    {
+     "jahr": "2021",
+     "satz": "Generäle übernehmen die Macht. Bewohner protestieren und greifen dann zu Waffen.",
+     "warum": null,
+     "q": [
+      8
+     ],
+     "lage": [
+      [
+       "kaempfer",
+       "kampf",
+       "armee"
+      ]
+     ],
+     "nr": "0",
+     "beginn": {
+      "$": "/text/eckdaten/beginn/hinweis"
+     },
+     "text": "Im Februar 2021 übernehmen Generäle in Myanmar die Macht. In Sagaing, wo das Militär lange seine Soldaten warb, protestieren Bewohner und greifen dann zu Waffen [3][8]."
+    },
+    {
+     "jahr": "2022",
+     "satz": "Soldaten greifen Dörfer an und zünden Häuser an. Das halten die Vereinten Nationen fest.",
+     "warum": null,
+     "q": [
+      8
+     ],
+     "lage": [
+      [
+       "armee",
+       "kampf",
+       "kaempfer"
+      ],
+      [
+       "armee",
+       "gewalt",
+       "familien"
+      ]
+     ],
+     "nr": "1",
+     "text": "2022 greifen Soldaten dort Dörfer an und zünden Häuser an. Das halten UN und Medien fest. Das Militär nennt die Kämpfer Terroristen [8]."
+    },
+    {
+     "jahr": "2023",
+     "satz": "In keinem Jahr seit 2021 sind hier mehr Tote durch Gewalt belegt: rund 1.200.",
+     "warum": null,
+     "q": [
+      "U"
+     ],
+     "lage": [],
+     "nr": "nu",
+     "text": "Die Kämpfer bekommen bessere Waffen von verbündeten Gruppen [8]. 2023 ist das Jahr mit den meisten belegten Toten seit 2021: rund 1.200."
+    },
+    {
+     "jahr": "2026",
+     "satz": "Eine neue Regierung tritt an, gestützt von der Armee. Danach gibt es noch mehr Angriffe.",
+     "warum": null,
+     "q": [
+      3
+     ],
+     "lage": [
+      [
+       "armee",
+       "kampf",
+       "kaempfer"
+      ],
+      [
+       "armee",
+       "gewalt",
+       "familien"
+      ]
+     ],
+     "nr": "2",
+     "text": "Im April 2026 tritt eine neue, vom Militär gestützte Regierung an. Seitdem gibt es laut Reuters deutlich mehr Angriffe auf Zivilisten [3]."
+    },
+    {
+     "jahr": "2026",
+     "satz": "Bewohner berichten, dass Soldaten wieder Häuser niederbrennen. Sehr viele Menschen fliehen.",
+     "warum": "Die Armee will das Gebiet vor einer Wahl im April 2027 zurückholen.",
+     "q": [
+      1,
+      3
+     ],
+     "lage": [
+      [
+       "armee",
+       "kampf",
+       "kaempfer"
+      ],
+      [
+       "armee",
+       "gewalt",
+       "familien"
+      ]
+     ],
+     "nr": "3",
+     "text": "Die Armee will das Gebiet vor einer Wahl im April 2027 zurückholen. Bewohner berichten von niedergebrannten Häusern, sehr viele fliehen [1][3]."
+    },
+    {
+     "jahr": "13. Dezember 2026",
+     "satz": "Gruppen gegen die Armee nehmen an der Straße zwischen Tigyaing und Katha mehrere Posten ein.",
+     "warum": null,
+     "q": [
+      1
+     ],
+     "lage": [
+      [
+       "kaempfer",
+       "kampf",
+       "armee"
+      ]
+     ],
+     "nr": "n0",
+     "text": "Die Gegenseite greift ebenfalls an: Im Dezember nehmen Gruppen gegen die Armee mehrere Posten an der Straße zwischen Tigyaing und Katha ein [1]."
+    },
+    {
+     "jahr": "18. Dezember 2026",
+     "satz": "An zwei Stellen in Sagaing wird gekämpft. Zehntausende fliehen.",
+     "warum": null,
+     "q": [
+      1
+     ],
+     "lage": [
+      [
+       "armee",
+       "kampf",
+       "kaempfer"
+      ]
+     ],
+     "nr": "n1",
+     "text": "Wenige Tage später wird an zwei Stellen in Sagaing gekämpft, Zehntausende fliehen [1]."
+    }
+   ]
+  },
+  "entstehung": "Sagaing und Magway liegen in der Trockenzone, dem buddhistischen Kernland Myanmars. Hier warb das Militär lange seine Soldaten an. [3] In Sagaing leben vor allem Birmanen, die größte Volksgruppe des Landes. Am 1. Februar 2021 übernahm das Militär durch einen Putsch die Macht. Aus Protesten wurde ein bewaffneter Kampf. Bewohner gründeten Volksverteidigungskräfte, kurz PDF. Anfangs hatten sie Schleudern und einfache Gewehre, später bessere Waffen von verbündeten Gruppen. Das Militär nennt sie Terroristen. Schon 2022 dokumentierten UN und Medien, wie Soldaten in Sagaing Dörfer angriffen und Häuser anzündeten. [8] Im April 2026 trat eine neue, vom Militär gestützte Regierung an. Seitdem gibt es laut Reuters deutlich mehr Angriffe auf Zivilisten. [3]",
+  "stand": "Am 18. Dezember 2026 meldete die Network Media Group Kämpfe an zwei Stellen in Sagaing, vor denen Zehntausende flohen. Im Landkreis Wetlet rückten nach Angaben von Bewohnern und Gruppen gegen die Armee rund 800 Soldaten vor und brannten in sechs Dörfern Häuser nieder. An der Straße zwischen Tigyaing und Katha nahmen Gruppen gegen die Armee am 13. Dezember mehrere Posten ein. Das Militär antwortete mit Drohnen. [1] In Mindon in der Region Magway werfen Anwohner dem Militär vor, junge Vertriebene als menschliche Schutzschilde entführt und getötet zu haben. [2] Ende November traf ein Luftangriff eine Schule in Magway. Das Militär erklärte, dort hätten sich Kämpfer versammelt und Zivilisten seien nicht verletzt worden. Die Opposition widerspricht. [3]",
+  "stand_datum": "2026-12-18",
+  "ausblick": "Im April 2027 sind Nachwahlen geplant, auch in Orten, in denen bisher nicht gewählt werden konnte. Das Militär will vorher Gebiete zurückholen. Mit den Volksverteidigungskräften will es nach Einschätzung eines Fachmanns nicht verhandeln. [3] Das Forschungsprojekt ACLED erwartete im August für das folgende halbe Jahr mehr Kämpfe in Sagaing, Magway und Mandalay. Einen entscheidenden Sieg des Militärs hält ACLED für unwahrscheinlich. [9] Gute Zeichen wären ein wieder eingeschaltetes Telefonnetz und Ernten ohne neue Brände.",
+  "umstritten": "Die Zahl der verbrannten Häuser stammt von der Gruppe Data for Myanmar und reicht bis Mai 2026. Der Sender RFA hält seine eigene Zählung für 2026 eher für zu niedrig. [4] Wie viele Menschen bei einzelnen Angriffen sterben, lässt sich ohne Netz oft nicht klären. Die Einwohnerzahl ist von 2014. [7]",
+  "blickwinkel": [
+   {
+    "wer": "Menschen aus niedergebrannten Dörfern",
+    "sicht": "Aus dem Landkreis Chaung-U in Sagaing heißt es, das eigene Dorf sei etwa sechsmal in Brand gesetzt worden. Andere Befragte aus der Trockenzone erzählen, dass sie ihren ganzen Besitz verloren haben und sich schon auf die nächste Flucht vorbereiten.",
+    "q": [
+     4
+    ]
+   },
+   {
+    "wer": "Widerstandsgruppen in Wetlet und Katha",
+    "sicht": "Sie sperren Straßen und verweisen dabei auf Truppenbewegungen. Vertriebenen raten sie, vor der Heimkehr bei den örtlichen Kämpfern nachzufragen. Das Militär lasse oft Soldaten in den Dörfern zurück. Ein Bewohner sagt, auch die Sperren machten den Menschen große Schwierigkeiten.",
+    "q": [
+     1
+    ]
+   },
+   {
+    "wer": "Militär",
+    "sicht": "Es nennt die bewaffneten Gruppen Terroristen. Den Angriff auf die Schule in Magway begründet es mit einem Treffen von Kämpfern, das ein Informant gemeldet habe. Zivilisten seien dabei nicht zu Schaden gekommen.",
+    "q": [
+     3,
+     8
+    ]
+   }
+  ],
+  "groesse": [
+   {
+    "worte": "In der Region Sagaing ist etwa jeder vierte Mensch vertrieben.",
+    "beleg": {
+     "zahl": "1.335.200 Vertriebene",
+     "bezug": "geteilt durch 5.325.347 Einwohner der Volkszählung 2014 ergibt 25 Prozent; neuere verlässliche Einwohnerzahlen fehlen",
+     "stand": "2026-12-07",
+     "q": [
+      6,
+      7
+     ]
+    }
+   },
+   {
+    "worte": "Fast die Hälfte aller Menschen, die in Myanmar aus ihren Dörfern fliehen mussten, lebt in Sagaing und der Nachbarregion Magway.",
+    "beleg": {
+     "zahl": "1.808.900 von 4.035.500 Vertriebenen",
+     "bezug": "Sagaing 1.335.200 plus Magway 473.700, geteilt durch die Gesamtzahl für Myanmar, ergibt 45 Prozent",
+     "stand": "2026-12-07",
+     "q": [
+      6
+     ]
+    }
+   },
+   {
+    "worte": "Von fünf Häusern, die seit dem Putsch im Land niedergebrannt wurden, standen drei in Sagaing.",
+    "beleg": {
+     "zahl": "80.133 von 132.893 Häusern",
+     "bezug": "Zählung der Gruppe Data for Myanmar von Februar 2021 bis Mai 2026; das sind 60 Prozent",
+     "stand": "2026-05-31",
+     "q": [
+      4
+     ]
+    }
+   }
+  ],
+  "warum": {
+   "text": "In mehr als vier von zehn Landkreisen Myanmars sind Telefon und Internet gekappt. Von Juli bis September 2026 fielen fast alle gezählten Luftangriffe auf Gebiete ohne Netz. [5] Bilder und Zeugenberichte erreichen das Ausland deshalb spät oder gar nicht. Dazu kommt die Form dieses Krieges. Er besteht aus vielen kleinen Gruppen und Hunderten Dörfern, deren Namen hier niemand kennt. Deutschsprachige Medien melden einzelne schwere Luftangriffe, im August etwa auf ein Kloster in Sagaing. Der Alltag aus Razzien, Bränden und Flucht kommt kaum vor. Berichte über die Brände vom Dezember 2026 waren auf Deutsch nicht zu finden.",
+   "gruende": [
+    "zugang",
+    "anlass"
+   ],
+   "art": "einschätzung"
+  },
+  "deutschland": {
+   "text": "Die Bundesregierung sagt, über die Luftangriffe wisse sie nicht mehr, als öffentlich berichtet wird. Sie bezahlt humanitäre Hilfe in Myanmar, unter anderem über Malteser International, die Welthungerhilfe und das Deutsche Rote Kreuz. [10]"
+  },
+  "deutsch_lesen": [
+   {
+    "medium": "ORF",
+    "titel": "Tote bei Angriff der Militärjunta in Myanmar",
+    "datum": "2026-08-21",
+    "url": "https://orf.at/stories/3439852"
+   },
+   {
+    "medium": "taz",
+    "titel": "Vier Jahre nach dem Putsch in Myanmar: „Die Schlacht um das Kernland der Birmanen“",
+    "datum": "2025-01-30",
+    "url": "https://taz.de/Vier-Jahre-nach-dem-Putsch-in-Myanmar/!6062355/"
+   }
+  ],
+  "echo": {
+   "bundestag": {
+    "n": 6,
+    "titel": "„Myanmar“"
+   },
+   "wiki": {
+    "n": 4215,
+    "titel": "Bürgerkrieg in Myanmar seit 2021"
+   }
+  },
+  "quellen": [
+   {
+    "n": 1,
+    "titel": "Heavy fighting in Sagaing Region displaces thousands, forces road closures",
+    "hrsg": "Network Media Group / Burma News International",
+    "datum": "2026-12-18",
+    "url": "https://www.bnionline.net/en/news/heavy-fighting-sagaing-region-displaces-thousands-forces-road-closures",
+    "typ": "medien",
+    "kontext": "Exilmedium; stützt sich auf anonyme Bewohner und Widerstandsgruppen"
+   },
+   {
+    "n": 2,
+    "titel": "Displaced civilians abducted and killed by junta troops in Magway Region's Mindon Township",
+    "hrsg": "Network Media Group / Burma News International",
+    "datum": "2026-12-10",
+    "url": "https://www.bnionline.net/en/news/displaced-civilians-abducted-and-killed-junta-troops-magway-regions-mindon-township",
+    "typ": "betroffene",
+    "kontext": "Aussagen örtlicher Quellen und einer Vertriebenen; nicht unabhängig geprüft"
+   },
+   {
+    "n": 3,
+    "titel": "Myanmar military strikes central heartland to crush resistance",
+    "hrsg": "Reuters / New Straits Times",
+    "datum": "2026-12-01",
+    "url": "https://www.nst.com.my/amp/world/region/2026/12/1590116/myanmar-military-strikes-central-heartland-crush-resistance",
+    "typ": "medien",
+    "kontext": "Nachrichtenagentur; befragt Fachleute und zitiert die Erklärung des Militärs"
+   },
+   {
+    "n": 4,
+    "titel": "Myanmar military's arson campaign continues despite transition to civilian government",
+    "hrsg": "Radio Free Asia",
+    "datum": "2026-12-01",
+    "url": "https://rfa.org/english/myanmar/2026/12/01/myanmar-military-arson-campaign/",
+    "typ": "medien",
+    "kontext": "Von den USA finanzierter Sender; nutzt Zählungen der Gruppe Data for Myanmar"
+   },
+   {
+    "n": 5,
+    "titel": "No internet, no advance warning: 11 killed in Myanmar military bombing in Sagaing",
+    "hrsg": "Radio Free Asia",
+    "datum": "2026-11-10",
+    "url": "https://rfa.org/english/myanmar/2026/11/10/starlink-burma-civil-war-scam-center/",
+    "typ": "medien",
+    "kontext": "Von den USA finanzierter Sender; nutzt Daten des Myanmar Internet Project"
+   },
+   {
+    "n": 6,
+    "titel": "Myanmar: Operational Data Portal",
+    "hrsg": "UNHCR",
+    "datum": "2026-12-07",
+    "url": "https://data.unhcr.org/en/country/mmr",
+    "typ": "un",
+    "kontext": "Laufende Schätzung der UN; umkämpfte Gebiete sind unsicher erfasst"
+   },
+   {
+    "n": 7,
+    "titel": "The 2014 Myanmar Population and Housing Census: The Union Report",
+    "hrsg": "Regierung von Myanmar, veröffentlicht bei der UN-Statistikabteilung",
+    "datum": "2015-05",
+    "url": "https://unstats.un.org/unsd/demographic/sources/census/wphc/Myanmar/MMR-2015-05.pdf",
+    "typ": "staat",
+    "kontext": "Amtliche Volkszählung aus der Zeit vor dem Putsch, mit Unterstützung der UN"
+   },
+   {
+    "n": 8,
+    "titel": "Resistance smolders as Sagaing burns",
+    "hrsg": "Radio Free Asia",
+    "datum": "2022-10-06",
+    "url": "https://www.rfa.org/english/special-reports/sagaing-burns/",
+    "typ": "medien",
+    "kontext": "Reportage mit Aussagen von Kämpferinnen, Abgeordneten und Überlebenden; Nähe zum Widerstand"
+   },
+   {
+    "n": 9,
+    "titel": "Myanmar outlook: Fighting is set to intensify in the center of the country",
+    "hrsg": "ACLED",
+    "datum": "2026-08-06",
+    "url": "https://acleddata.com/report/myanmar-outlook-fighting-set-intensify-center-country",
+    "typ": "forschung",
+    "kontext": "Forschungsprojekt, das Konfliktereignisse aus Medien und örtlichen Quellen auswertet"
+   },
+   {
+    "n": 10,
+    "titel": "Antwort der Bundesregierung: Lage in Myanmar nach den Scheinwahlen (Drucksache 21/9417)",
+    "hrsg": "Deutscher Bundestag",
+    "datum": "2026-11-25",
+    "url": "https://dserver.bundestag.de/btd/21/094/2109417.pdf",
+    "typ": "staat",
+    "kontext": "Antwort auf Fragen der Linken; die Regierung stellt ihr eigenes Handeln dar"
+   },
+   {
+    "n": 11,
+    "titel": "China deepens its foothold in post-coup Myanmar",
+    "hrsg": "East Asia Forum",
+    "datum": "2026-06-07",
+    "url": "https://eastasiaforum.org/2026/06/07/china-deepens-its-foothold-in-post-coup-myanmar/",
+    "typ": "forschung",
+    "kontext": "Fachzeitschrift der Australischen Nationaluniversität. Der Beitrag gibt die Einschätzung der Autoren wieder und nennt Chinas eigene Worte."
+   },
+   {
+    "n": 12,
+    "titel": "Oil, Arms, and Recognition: How Far Will Russia’s Partnership With Myanmar Go?",
+    "hrsg": "Carnegie Endowment for International Peace",
+    "datum": "2026-11-30",
+    "url": "https://carnegieendowment.org/russia-eurasia/politika/2026/11/russia-myanman-current-relationships",
+    "typ": "forschung",
+    "kontext": "Amerikanisches Forschungsinstitut mit einem eigenen Team zu Russland. Es sieht die russische Regierung kritisch."
+   },
+   {
+    "n": 13,
+    "titel": "Myanmar air raids kill at least 70 civilians, including children",
+    "hrsg": "Al Jazeera",
+    "datum": "2026-11-29",
+    "url": "https://www.aljazeera.com/news/2026/11/29/myanmar-air-raids-kill-at-least-70-civilians-including-children",
+    "typ": "medien",
+    "kontext": "Nachrichtensender aus Katar, den der Staat dort bezahlt. Der Bericht stammt von der Agentur Associated Press."
+   },
+   {
+    "n": 14,
+    "titel": "Bericht der Bundesregierung über die deutsche humanitäre Hilfe im Ausland 2022 bis 2025 (Drucksache 21/6500)",
+    "hrsg": "Deutscher Bundestag",
+    "datum": "2026-06-10",
+    "url": "https://dserver.bundestag.de/btd/21/065/2106500.pdf",
+    "typ": "staat",
+    "kontext": "Die Bundesregierung beschreibt ihre eigene Hilfe. Es geht um Hilfe allgemein, nicht um diesen Ort."
+   }
+  ],
+  "opfer": null,
+  "narrative": [
+   {
+    "k": "armee",
+    "konflikt": {
+     "text": "Die Armee sagte früher zu solchen Angriffen, sie treffe nur militärische Ziele.",
+     "q": [
+      8,
+      9,
+      13
+     ]
+    },
+    "ziele": null,
+    "gegner": {
+     "text": "Sie nennt die Kämpfer Terroristen.",
+     "q": [
+      8,
+      9,
+      13
+     ]
+    },
+    "unterstuetzer": [
+     {
+      "wer": "China",
+      "konflikt": null,
+      "ziele": {
+       "text": "China sagt, es stehe fest zu Myanmars Unabhängigkeit und Sicherheit.",
+       "q": [
+        11
+       ]
+      },
+      "gegner": null
+     }
+    ]
+   },
+   {
+    "k": "kaempfer",
+    "konflikt": {
+     "text": "Die Kämpfer sagen, Soldaten rückten an. Geflohene sollten vor der Rückkehr bei ihnen nachfragen.",
+     "q": [
+      1,
+      3,
+      8
+     ]
+    },
+    "ziele": {
+     "text": "Sie kämpfen seit der Machtübernahme von 2021 gegen die Herrschaft der Generäle.",
+     "q": [
+      1,
+      3,
+      8
+     ]
+    },
+    "gegner": null,
+    "unterstuetzer": [
+     {
+      "wer": "Menschen aus den Dörfern",
+      "konflikt": null,
+      "ziele": {
+       "text": "Bewohner sagen, nach den Bränden sei ihre Wut größer als ihre Angst.",
+       "q": [
+        8
+       ]
+      },
+      "gegner": null
+     }
+    ]
+   }
+  ],
+  "befunde": [
+   {
+    "zu": "Armee von Myanmar",
+    "text": "Die Vereinten Nationen berichten von getöteten Kindern. Getroffen wurden im November 2026 auch eine Hochzeit, ein Wohngebiet und eine Schule.",
+    "q": [
+     3
+    ]
+   },
+   {
+    "zu": "Kämpfer aus den Dörfern",
+    "text": "Bewohner bestätigen: Soldaten rücken an und zünden Häuser an. Fachleute sehen auch Kämpfe zwischen Gruppen gegen die Armee, etwa um Öl.",
+    "q": [
+     1,
+     9
+    ]
+   },
+   {
+    "zu": "Familien in den Dörfern",
+    "text": "Eine Beobachtungsgruppe zählte 2026 in vielen Dörfern abgebrannte Häuser. Verantwortlich macht der Bericht die Armee und Gruppen an ihrer Seite.",
+    "q": [
+     4
+    ]
+   }
+  ],
+  "stimmen": [
+   {
+    "wer": "Familien in den Dörfern",
+    "text": "Bewohner erzählen, ihr Dorf sei immer wieder angezündet worden. Viele können seit Jahren nicht zurück.",
+    "q": [
+     4
+    ]
+   }
+  ],
+  "eckdaten": {
+   "beginn": {
+    "text": "2021",
+    "hinweis": "Widerstand nach dem Putsch",
+    "q": [
+     8
+    ]
+   },
+   "rechte": [
+    {
+     "text": "Luftangriffe trafen 2025 eine Schule, ein Kloster und ein Lager für Vertriebene.",
+     "q": [
+      "HMM"
+     ]
+    },
+    {
+     "text": "Das Militär zwingt junge Männer zum Dienst.",
+     "q": [
+      "HMM"
+     ]
+    }
+   ],
+   "zivil": {
+    "text": "rund 2.800",
+    "von": 2778,
+    "bis": null,
+    "hinweis": "",
+    "q": [
+     "U"
+    ]
+   },
+   "soldaten": {
+    "text": "rund 1.300",
+    "von": 1287,
+    "bis": null,
+    "hinweis": "",
+    "q": [
+     "U"
+    ]
+   },
+   "unklar": {
+    "text": "rund 410",
+    "von": 410,
+    "bis": null,
+    "hinweis": "",
+    "q": [
+     "U"
+    ]
+   },
+   "gezaehlt": {
+    "ab": "Februar 2021",
+    "bis": "November 2026",
+    "gebiet": "Region Sagaing",
+    "gesamt": [
+     4283,
+     11576
+    ]
+   },
+   "anmerkung": "Die Zahl der Kämpfer ist wahrscheinlich viel zu niedrig.",
+   "quellen": {
+    "HMM": {
+     "hrsg": "Human Rights Watch",
+     "titel": "World Report 2026, Myanmar",
+     "datum": "2026",
+     "url": "https://www.hrw.org/world-report/2026/country-chapters/myanmar",
+     "kontext": ""
+    },
+    "U": {
+     "hrsg": "UCDP, Universität Uppsala",
+     "titel": "Georeferenced Event Dataset 26.1 und Monatsdaten bis November 2026 (CC BY 4.0), eigene Auswertung",
+     "datum": "2026-11",
+     "url": "https://ucdp.uu.se/downloads/",
+     "kontext": "Forschungsprogramm in Schweden, das seit Jahrzehnten Kriegstote zählt."
+    }
+   },
+   "stand": "2026-12-23"
+  },
+  "zuletzt": [
+   {
+    "d": "2026-12-13",
+    "ort": [
+     "Tigyaing",
+     1453.8,
+     323.2
+    ],
+    "q": [
+     {
+      "h": "Network Media Group / Burma News International",
+      "d": "2026-12-18",
+      "k": "Exilmedium; stützt sich auf anonyme Bewohner und Widerstandsgruppen",
+      "u": "https://www.bnionline.net/en/news/heavy-fighting-sagaing-region-displaces-thousands-forces-road-closures"
+     }
+    ],
+    "st": 5,
+    "satz": {
+     "$": "/text/verlauf/stationen/5/satz"
+    },
+    "mehr": "Sie melden fünf eroberte Posten. Das Militär antwortete mit Drohnen.",
+    "offen": "Ob sie die Posten halten. Alle Angaben kommen von einer Seite."
+   },
+   {
+    "d": "2026-12-18",
+    "ort": [
+     "Wetlet",
+     1454,
+     333.1
+    ],
+    "q": [
+     {
+      "h": "Network Media Group / Burma News International",
+      "d": "2026-12-18",
+      "k": "Exilmedium; stützt sich auf anonyme Bewohner und Widerstandsgruppen",
+      "u": "https://www.bnionline.net/en/news/heavy-fighting-sagaing-region-displaces-thousands-forces-road-closures"
+     }
+    ],
+    "st": 6,
+    "satz": {
+     "$": "/text/verlauf/stationen/6/satz"
+    },
+    "mehr": "Bei Wetlet rückten rund 800 Soldaten vor. Sie sollen in sechs Dörfern Häuser niedergebrannt haben, sagen Bewohner und Gruppen gegen die Armee.",
+    "offen": "Wie viele Menschen starben. Eine Erklärung des Militärs fehlt in dem Bericht."
+   }
+  ],
+  "alt": "Sagaing und Magway",
+  "vl": "Myanmar",
+  "vo": "Sagaing und Magway"
+ },
+ "karte": {
+  "id": "myanmar-sagaing",
+  "name": {
+   "$": "/text/name"
+  },
+  "land": {
+   "$": "/text/land"
+  },
+  "region": {
+   "$": "/text/region"
+  },
+  "art": {
+   "$": "/text/art"
+  },
+  "art2": {
+   "$": "/text/art2"
+  },
+  "kurz": {
+   "$": "/text/kurz"
+  },
+  "stand_datum": {
+   "$": "/text/stand_datum"
+  },
+  "beginn_jahr": {
+   "$": "/text/beginn_jahr"
+  },
+  "x": 1449.9,
+  "y": 333.6,
+  "bekannt": false,
+  "krise": "krieg",
+  "karte": {
+   "wer": "Militär VS Kämpfer aus den Dörfern (PDF)",
+   "seit": {
+    "$": "/text/eckdaten/beginn/text"
+   },
+   "warum": "2021 übernahm das Militär durch einen Putsch die Macht. Aus Protesten wurde ein bewaffneter Kampf, Dorfbewohner gründeten eigene Truppen. Das Militär nennt sie Terroristen und brennt Dörfer nieder.",
+   "tote": "Belegt: rund 2.800 Zivilisten, rund 1.300 Kämpfer.",
+   "folgen": "Rund 80.000 Häuser niedergebrannt. 1,3 Millionen Vertriebene."
+  },
+  "folgen": [
+   "hunger",
+   "flucht"
+  ],
+  "neu": "2026-12-18",
+  "sb": 43,
+  "nz": {
+   "d": "2026-12-18",
+   "k": "Zehntausende fliehen",
+   "o": "Myanmar, Sagaing"
+  },
+  "alt": {
+   "$": "/text/alt"
+  },
+  "vl": {
+   "$": "/text/vl"
+  },
+  "vo": {
+   "$": "/text/vo"
+  }
+ },
+ "teilen": {
+  "id": "myanmar-sagaing",
+  "name": {
+   "$": "/text/name"
+  },
+  "land": {
+   "$": "/text/land"
+  },
+  "stand": {
+   "$": "/text/stand_datum"
+  },
+  "x": 1449.9,
+  "y": 333.6,
+  "seit": {
+   "$": "/text/eckdaten/beginn/text"
+  },
+  "wer": {
+   "$": "/karte/karte/wer"
+  },
+  "warum": {
+   "$": "/karte/karte/warum"
+  },
+  "worum": {
+   "$": "/text/verlauf/worum"
+  },
+  "q": [
+   "Reuters / New Straits Times",
+   "Radio Free Asia"
+  ],
+  "st": [
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/0/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/0/satz"
+    },
+    "q": [
+     "Radio Free Asia"
+    ],
+    "f": {
+     "d": "myanmar-sagaing/0/0",
+     "cap": "Rangun, 15. Februar 2021: Soldaten bei einem Protest gegen den Putsch.",
+     "von": "Voice of America Burmese",
+     "liz": "gemeinfrei",
+     "a": 0
+    },
+    "p": [
+     [
+      1443.4,
+      318.5
+     ],
+     [
+      1443.4,
+      319.9
+     ],
+     [
+      1443.4,
+      326.9
+     ],
+     [
+      1443.4,
+      328.3
+     ],
+     [
+      1444.1,
+      319.9
+     ],
+     [
+      1444.1,
+      327.6
+     ],
+     [
+      1444.8,
+      330.4
+     ],
+     [
+      1445.5,
+      329.7
+     ],
+     [
+      1446.9,
+      329
+     ],
+     [
+      1447.6,
+      307.3
+     ],
+     [
+      1447.6,
+      327.6
+     ],
+     [
+      1447.6,
+      329
+     ],
+     [
+      1447.6,
+      330.4
+     ],
+     [
+      1448.3,
+      336
+     ],
+     [
+      1448.3,
+      336.7
+     ],
+     [
+      1449,
+      322
+     ],
+     [
+      1449,
+      324.8
+     ],
+     [
+      1449,
+      333.2
+     ],
+     [
+      1449,
+      333.9
+     ],
+     [
+      1449,
+      336.7
+     ],
+     [
+      1449.7,
+      322.7
+     ],
+     [
+      1449.7,
+      328.3
+     ],
+     [
+      1449.7,
+      329.7
+     ],
+     [
+      1449.7,
+      333.9
+     ],
+     [
+      1449.7,
+      334.6
+     ],
+     [
+      1449.7,
+      336
+     ],
+     [
+      1450.4,
+      324.8
+     ],
+     [
+      1450.4,
+      327.6
+     ],
+     [
+      1450.4,
+      330.4
+     ],
+     [
+      1450.4,
+      331.1
+     ],
+     [
+      1450.4,
+      332.5
+     ],
+     [
+      1450.4,
+      334.6
+     ],
+     [
+      1450.4,
+      336
+     ],
+     [
+      1451.1,
+      322.7
+     ],
+     [
+      1451.1,
+      329.7
+     ],
+     [
+      1451.1,
+      334.6
+     ],
+     [
+      1451.1,
+      335.3
+     ],
+     [
+      1451.8,
+      323.4
+     ],
+     [
+      1451.8,
+      326.2
+     ],
+     [
+      1451.8,
+      330.4
+     ],
+     [
+      1451.8,
+      331.1
+     ],
+     [
+      1451.8,
+      333.2
+     ],
+     [
+      1451.8,
+      333.9
+     ],
+     [
+      1451.8,
+      336
+     ],
+     [
+      1451.8,
+      336.7
+     ],
+     [
+      1452.5,
+      317.8
+     ],
+     [
+      1452.5,
+      322.7
+     ],
+     [
+      1452.5,
+      323.4
+     ],
+     [
+      1452.5,
+      324.1
+     ],
+     [
+      1452.5,
+      333.2
+     ],
+     [
+      1452.5,
+      333.9
+     ],
+     [
+      1452.5,
+      336.7
+     ],
+     [
+      1452.5,
+      337.4
+     ],
+     [
+      1452.5,
+      338.1
+     ],
+     [
+      1453.2,
+      322
+     ],
+     [
+      1453.2,
+      329.7
+     ],
+     [
+      1453.2,
+      331.8
+     ],
+     [
+      1453.2,
+      332.5
+     ],
+     [
+      1453.2,
+      336
+     ],
+     [
+      1453.9,
+      319.9
+     ],
+     [
+      1453.9,
+      323.4
+     ],
+     [
+      1453.9,
+      331.8
+     ],
+     [
+      1453.9,
+      332.5
+     ],
+     [
+      1453.9,
+      333.2
+     ],
+     [
+      1453.9,
+      333.9
+     ],
+     [
+      1453.9,
+      336
+     ],
+     [
+      1454.6,
+      333.2
+     ],
+     [
+      1455.3,
+      333.2
+     ],
+     [
+      1455.3,
+      333.9
+     ]
+    ]
+   },
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/1/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/1/satz"
+    },
+    "q": [
+     "Radio Free Asia"
+    ],
+    "f": {
+     "d": "myanmar-sagaing/1/0",
+     "cap": "Sagaing, 2021: Gefecht mit Kämpfern der Volksverteidigungskräfte PDF.",
+     "von": "Myanmar Now News",
+     "liz": "CC BY 3.0",
+     "a": 1
+    },
+    "p": [
+     [
+      1443.4,
+      319.9
+     ],
+     [
+      1443.4,
+      322
+     ],
+     [
+      1443.4,
+      323.4
+     ],
+     [
+      1443.4,
+      325.5
+     ],
+     [
+      1443.4,
+      326.9
+     ],
+     [
+      1443.4,
+      328.3
+     ],
+     [
+      1444.1,
+      319.9
+     ],
+     [
+      1444.1,
+      327.6
+     ],
+     [
+      1444.1,
+      330.4
+     ],
+     [
+      1444.8,
+      324.1
+     ],
+     [
+      1445.5,
+      321.3
+     ],
+     [
+      1445.5,
+      323.4
+     ],
+     [
+      1446.2,
+      319.9
+     ],
+     [
+      1446.9,
+      329
+     ],
+     [
+      1446.9,
+      331.1
+     ],
+     [
+      1446.9,
+      331.8
+     ],
+     [
+      1448.3,
+      315
+     ],
+     [
+      1448.3,
+      329.7
+     ],
+     [
+      1448.3,
+      332.5
+     ],
+     [
+      1448.3,
+      336
+     ],
+     [
+      1449,
+      322
+     ],
+     [
+      1449,
+      324.8
+     ],
+     [
+      1449,
+      331.8
+     ],
+     [
+      1449,
+      332.5
+     ],
+     [
+      1449,
+      333.2
+     ],
+     [
+      1449,
+      334.6
+     ],
+     [
+      1449,
+      336
+     ],
+     [
+      1449,
+      336.7
+     ],
+     [
+      1449.7,
+      328.3
+     ],
+     [
+      1449.7,
+      329.7
+     ],
+     [
+      1449.7,
+      332.5
+     ],
+     [
+      1449.7,
+      333.2
+     ],
+     [
+      1449.7,
+      333.9
+     ],
+     [
+      1449.7,
+      334.6
+     ],
+     [
+      1449.7,
+      335.3
+     ],
+     [
+      1449.7,
+      336
+     ],
+     [
+      1450.4,
+      317.8
+     ],
+     [
+      1450.4,
+      324.8
+     ],
+     [
+      1450.4,
+      326.9
+     ],
+     [
+      1450.4,
+      327.6
+     ],
+     [
+      1450.4,
+      328.3
+     ],
+     [
+      1450.4,
+      331.1
+     ],
+     [
+      1450.4,
+      332.5
+     ],
+     [
+      1450.4,
+      334.6
+     ],
+     [
+      1450.4,
+      335.3
+     ],
+     [
+      1450.4,
+      336
+     ],
+     [
+      1450.4,
+      336.7
+     ],
+     [
+      1451.1,
+      321.3
+     ],
+     [
+      1451.1,
+      322.7
+     ],
+     [
+      1451.1,
+      328.3
+     ],
+     [
+      1451.1,
+      329
+     ],
+     [
+      1451.1,
+      329.7
+     ],
+     [
+      1451.1,
+      330.4
+     ],
+     [
+      1451.1,
+      333.2
+     ],
+     [
+      1451.1,
+      334.6
+     ],
+     [
+      1451.1,
+      335.3
+     ],
+     [
+      1451.1,
+      336
+     ],
+     [
+      1451.8,
+      323.4
+     ],
+     [
+      1451.8,
+      326.2
+     ],
+     [
+      1451.8,
+      328.3
+     ],
+     [
+      1451.8,
+      329.7
+     ],
+     [
+      1451.8,
+      330.4
+     ],
+     [
+      1451.8,
+      331.1
+     ],
+     [
+      1451.8,
+      332.5
+     ],
+     [
+      1451.8,
+      333.9
+     ],
+     [
+      1451.8,
+      335.3
+     ],
+     [
+      1451.8,
+      336
+     ],
+     [
+      1451.8,
+      336.7
+     ],
+     [
+      1451.8,
+      337.4
+     ],
+     [
+      1452.5,
+      319.2
+     ],
+     [
+      1452.5,
+      319.9
+     ],
+     [
+      1452.5,
+      323.4
+     ],
+     [
+      1452.5,
+      324.8
+     ],
+     [
+      1452.5,
+      325.5
+     ],
+     [
+      1452.5,
+      329
+     ],
+     [
+      1452.5,
+      329.7
+     ],
+     [
+      1452.5,
+      330.4
+     ],
+     [
+      1452.5,
+      331.1
+     ],
+     [
+      1452.5,
+      331.8
+     ],
+     [
+      1452.5,
+      333.9
+     ],
+     [
+      1452.5,
+      335.3
+     ],
+     [
+      1452.5,
+      336
+     ],
+     [
+      1452.5,
+      337.4
+     ],
+     [
+      1452.5,
+      338.1
+     ],
+     [
+      1453.2,
+      319.9
+     ],
+     [
+      1453.2,
+      322.7
+     ],
+     [
+      1453.2,
+      323.4
+     ],
+     [
+      1453.2,
+      329.7
+     ],
+     [
+      1453.2,
+      330.4
+     ],
+     [
+      1453.2,
+      331.1
+     ],
+     [
+      1453.2,
+      332.5
+     ],
+     [
+      1453.2,
+      333.2
+     ],
+     [
+      1453.2,
+      334.6
+     ],
+     [
+      1453.2,
+      335.3
+     ],
+     [
+      1453.2,
+      336
+     ],
+     [
+      1453.2,
+      336.7
+     ],
+     [
+      1453.9,
+      319.9
+     ],
+     [
+      1453.9,
+      320.6
+     ],
+     [
+      1453.9,
+      323.4
+     ],
+     [
+      1453.9,
+      331.8
+     ],
+     [
+      1453.9,
+      333.2
+     ],
+     [
+      1453.9,
+      333.9
+     ],
+     [
+      1453.9,
+      335.3
+     ],
+     [
+      1453.9,
+      336
+     ],
+     [
+      1454.6,
+      318.5
+     ],
+     [
+      1454.6,
+      319.9
+     ],
+     [
+      1454.6,
+      332.5
+     ],
+     [
+      1454.6,
+      334.6
+     ],
+     [
+      1454.6,
+      335.3
+     ],
+     [
+      1454.6,
+      336
+     ],
+     [
+      1454.6,
+      338.1
+     ],
+     [
+      1455.3,
+      333.9
+     ],
+     [
+      1455.3,
+      334.6
+     ],
+     [
+      1456,
+      335.3
+     ],
+     [
+      1456,
+      336.7
+     ]
+    ]
+   },
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/2/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/2/satz"
+    },
+    "q": [
+     "UCDP"
+    ],
+    "f": null,
+    "p": [
+     [
+      1442.7,
+      322.7
+     ],
+     [
+      1443.4,
+      319.2
+     ],
+     [
+      1443.4,
+      320.6
+     ],
+     [
+      1443.4,
+      321.3
+     ],
+     [
+      1443.4,
+      326.9
+     ],
+     [
+      1443.4,
+      327.6
+     ],
+     [
+      1444.1,
+      319.9
+     ],
+     [
+      1444.1,
+      327.6
+     ],
+     [
+      1444.1,
+      329.7
+     ],
+     [
+      1444.8,
+      316.4
+     ],
+     [
+      1445.5,
+      319.2
+     ],
+     [
+      1445.5,
+      323.4
+     ],
+     [
+      1445.5,
+      326.9
+     ],
+     [
+      1445.5,
+      329.7
+     ],
+     [
+      1446.2,
+      317.1
+     ],
+     [
+      1446.2,
+      319.9
+     ],
+     [
+      1446.2,
+      327.6
+     ],
+     [
+      1446.9,
+      329
+     ],
+     [
+      1448.3,
+      315
+     ],
+     [
+      1448.3,
+      332.5
+     ],
+     [
+      1448.3,
+      333.9
+     ],
+     [
+      1448.3,
+      336
+     ],
+     [
+      1448.3,
+      336.7
+     ],
+     [
+      1449,
+      317.8
+     ],
+     [
+      1449,
+      322
+     ],
+     [
+      1449,
+      324.8
+     ],
+     [
+      1449,
+      332.5
+     ],
+     [
+      1449,
+      333.2
+     ],
+     [
+      1449,
+      334.6
+     ],
+     [
+      1449,
+      336
+     ],
+     [
+      1449,
+      336.7
+     ],
+     [
+      1449.7,
+      315.7
+     ],
+     [
+      1449.7,
+      328.3
+     ],
+     [
+      1449.7,
+      329.7
+     ],
+     [
+      1449.7,
+      333.9
+     ],
+     [
+      1449.7,
+      334.6
+     ],
+     [
+      1449.7,
+      335.3
+     ],
+     [
+      1449.7,
+      336
+     ],
+     [
+      1450.4,
+      317.8
+     ],
+     [
+      1450.4,
+      324.8
+     ],
+     [
+      1450.4,
+      329
+     ],
+     [
+      1450.4,
+      331.1
+     ],
+     [
+      1450.4,
+      332.5
+     ],
+     [
+      1450.4,
+      333.2
+     ],
+     [
+      1450.4,
+      333.9
+     ],
+     [
+      1450.4,
+      334.6
+     ],
+     [
+      1450.4,
+      335.3
+     ],
+     [
+      1450.4,
+      336
+     ],
+     [
+      1450.4,
+      336.7
+     ],
+     [
+      1451.1,
+      321.3
+     ],
+     [
+      1451.1,
+      322
+     ],
+     [
+      1451.1,
+      322.7
+     ],
+     [
+      1451.1,
+      323.4
+     ],
+     [
+      1451.1,
+      328.3
+     ],
+     [
+      1451.1,
+      329
+     ],
+     [
+      1451.1,
+      329.7
+     ],
+     [
+      1451.1,
+      330.4
+     ],
+     [
+      1451.1,
+      331.1
+     ],
+     [
+      1451.1,
+      334.6
+     ],
+     [
+      1451.1,
+      335.3
+     ],
+     [
+      1451.1,
+      336
+     ],
+     [
+      1451.8,
+      319.2
+     ],
+     [
+      1451.8,
+      322
+     ],
+     [
+      1451.8,
+      323.4
+     ],
+     [
+      1451.8,
+      325.5
+     ],
+     [
+      1451.8,
+      326.2
+     ],
+     [
+      1451.8,
+      327.6
+     ],
+     [
+      1451.8,
+      328.3
+     ],
+     [
+      1451.8,
+      329.7
+     ],
+     [
+      1451.8,
+      330.4
+     ],
+     [
+      1451.8,
+      331.1
+     ],
+     [
+      1451.8,
+      331.8
+     ],
+     [
+      1451.8,
+      333.9
+     ],
+     [
+      1451.8,
+      335.3
+     ],
+     [
+      1451.8,
+      336
+     ],
+     [
+      1451.8,
+      336.7
+     ],
+     [
+      1451.8,
+      337.4
+     ],
+     [
+      1451.8,
+      338.1
+     ],
+     [
+      1452.5,
+      319.2
+     ],
+     [
+      1452.5,
+      319.9
+     ],
+     [
+      1452.5,
+      323.4
+     ],
+     [
+      1452.5,
+      329.7
+     ],
+     [
+      1452.5,
+      330.4
+     ],
+     [
+      1452.5,
+      331.8
+     ],
+     [
+      1452.5,
+      333.2
+     ],
+     [
+      1452.5,
+      333.9
+     ],
+     [
+      1452.5,
+      336
+     ],
+     [
+      1452.5,
+      337.4
+     ],
+     [
+      1452.5,
+      338.8
+     ],
+     [
+      1453.2,
+      319.9
+     ],
+     [
+      1453.2,
+      329.7
+     ],
+     [
+      1453.2,
+      330.4
+     ],
+     [
+      1453.2,
+      331.1
+     ],
+     [
+      1453.2,
+      331.8
+     ],
+     [
+      1453.2,
+      332.5
+     ],
+     [
+      1453.2,
+      333.2
+     ],
+     [
+      1453.2,
+      333.9
+     ],
+     [
+      1453.2,
+      335.3
+     ],
+     [
+      1453.2,
+      336
+     ],
+     [
+      1453.2,
+      336.7
+     ],
+     [
+      1453.9,
+      319.9
+     ],
+     [
+      1453.9,
+      323.4
+     ],
+     [
+      1453.9,
+      331.8
+     ],
+     [
+      1453.9,
+      333.2
+     ],
+     [
+      1453.9,
+      333.9
+     ],
+     [
+      1453.9,
+      334.6
+     ],
+     [
+      1453.9,
+      335.3
+     ],
+     [
+      1453.9,
+      336
+     ],
+     [
+      1454.6,
+      319.9
+     ],
+     [
+      1454.6,
+      333.2
+     ],
+     [
+      1454.6,
+      333.9
+     ],
+     [
+      1454.6,
+      334.6
+     ],
+     [
+      1454.6,
+      335.3
+     ],
+     [
+      1454.6,
+      336
+     ],
+     [
+      1455.3,
+      335.3
+     ],
+     [
+      1455.3,
+      336
+     ],
+     [
+      1455.3,
+      336.7
+     ],
+     [
+      1456,
+      335.3
+     ],
+     [
+      1456,
+      336.7
+     ]
+    ]
+   },
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/3/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/3/satz"
+    },
+    "q": [
+     "Reuters / New Straits Times"
+    ],
+    "f": null,
+    "p": [
+     [
+      1442.7,
+      322.7
+     ],
+     [
+      1443.4,
+      323.4
+     ],
+     [
+      1443.4,
+      326.9
+     ],
+     [
+      1444.1,
+      327.6
+     ],
+     [
+      1445.5,
+      319.2
+     ],
+     [
+      1448.3,
+      315
+     ],
+     [
+      1448.3,
+      335.3
+     ],
+     [
+      1448.3,
+      336
+     ],
+     [
+      1449,
+      322
+     ],
+     [
+      1449,
+      324.8
+     ],
+     [
+      1449,
+      333.2
+     ],
+     [
+      1449,
+      336
+     ],
+     [
+      1449.7,
+      328.3
+     ],
+     [
+      1449.7,
+      329.7
+     ],
+     [
+      1449.7,
+      336.7
+     ],
+     [
+      1450.4,
+      326.2
+     ],
+     [
+      1450.4,
+      328.3
+     ],
+     [
+      1450.4,
+      331.1
+     ],
+     [
+      1450.4,
+      332.5
+     ],
+     [
+      1450.4,
+      336
+     ],
+     [
+      1451.1,
+      331.1
+     ],
+     [
+      1451.1,
+      334.6
+     ],
+     [
+      1451.1,
+      335.3
+     ],
+     [
+      1451.8,
+      323.4
+     ],
+     [
+      1451.8,
+      326.2
+     ],
+     [
+      1451.8,
+      327.6
+     ],
+     [
+      1451.8,
+      329.7
+     ],
+     [
+      1451.8,
+      330.4
+     ],
+     [
+      1451.8,
+      331.1
+     ],
+     [
+      1451.8,
+      332.5
+     ],
+     [
+      1451.8,
+      334.6
+     ],
+     [
+      1451.8,
+      336
+     ],
+     [
+      1451.8,
+      336.7
+     ],
+     [
+      1452.5,
+      317.8
+     ],
+     [
+      1452.5,
+      319.9
+     ],
+     [
+      1452.5,
+      329.7
+     ],
+     [
+      1452.5,
+      331.1
+     ],
+     [
+      1452.5,
+      331.8
+     ],
+     [
+      1452.5,
+      337.4
+     ],
+     [
+      1453.2,
+      319.9
+     ],
+     [
+      1453.2,
+      329.7
+     ],
+     [
+      1453.2,
+      330.4
+     ],
+     [
+      1453.2,
+      331.8
+     ],
+     [
+      1453.2,
+      334.6
+     ],
+     [
+      1453.9,
+      323.4
+     ],
+     [
+      1453.9,
+      327.6
+     ],
+     [
+      1453.9,
+      329.7
+     ],
+     [
+      1453.9,
+      330.4
+     ],
+     [
+      1453.9,
+      331.8
+     ],
+     [
+      1453.9,
+      332.5
+     ],
+     [
+      1453.9,
+      333.9
+     ],
+     [
+      1453.9,
+      334.6
+     ],
+     [
+      1454.6,
+      322
+     ],
+     [
+      1454.6,
+      333.9
+     ],
+     [
+      1454.6,
+      335.3
+     ]
+    ]
+   },
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/4/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/4/satz"
+    },
+    "q": [
+     "Network Media Group / Burma News International",
+     "Reuters / New Straits Times"
+    ],
+    "f": null,
+    "p": [
+     [
+      1442.7,
+      322.7
+     ],
+     [
+      1443.4,
+      323.4
+     ],
+     [
+      1443.4,
+      326.9
+     ],
+     [
+      1444.1,
+      327.6
+     ],
+     [
+      1445.5,
+      319.2
+     ],
+     [
+      1448.3,
+      315
+     ],
+     [
+      1448.3,
+      335.3
+     ],
+     [
+      1448.3,
+      336
+     ],
+     [
+      1449,
+      322
+     ],
+     [
+      1449,
+      324.8
+     ],
+     [
+      1449,
+      333.2
+     ],
+     [
+      1449,
+      336
+     ],
+     [
+      1449.7,
+      328.3
+     ],
+     [
+      1449.7,
+      329.7
+     ],
+     [
+      1449.7,
+      336.7
+     ],
+     [
+      1450.4,
+      326.2
+     ],
+     [
+      1450.4,
+      328.3
+     ],
+     [
+      1450.4,
+      331.1
+     ],
+     [
+      1450.4,
+      332.5
+     ],
+     [
+      1450.4,
+      336
+     ],
+     [
+      1451.1,
+      331.1
+     ],
+     [
+      1451.1,
+      334.6
+     ],
+     [
+      1451.1,
+      335.3
+     ],
+     [
+      1451.8,
+      323.4
+     ],
+     [
+      1451.8,
+      326.2
+     ],
+     [
+      1451.8,
+      327.6
+     ],
+     [
+      1451.8,
+      329.7
+     ],
+     [
+      1451.8,
+      330.4
+     ],
+     [
+      1451.8,
+      331.1
+     ],
+     [
+      1451.8,
+      332.5
+     ],
+     [
+      1451.8,
+      334.6
+     ],
+     [
+      1451.8,
+      336
+     ],
+     [
+      1451.8,
+      336.7
+     ],
+     [
+      1452.5,
+      317.8
+     ],
+     [
+      1452.5,
+      319.9
+     ],
+     [
+      1452.5,
+      329.7
+     ],
+     [
+      1452.5,
+      331.1
+     ],
+     [
+      1452.5,
+      331.8
+     ],
+     [
+      1452.5,
+      337.4
+     ],
+     [
+      1453.2,
+      319.9
+     ],
+     [
+      1453.2,
+      329.7
+     ],
+     [
+      1453.2,
+      330.4
+     ],
+     [
+      1453.2,
+      331.8
+     ],
+     [
+      1453.2,
+      334.6
+     ],
+     [
+      1453.9,
+      323.4
+     ],
+     [
+      1453.9,
+      327.6
+     ],
+     [
+      1453.9,
+      329.7
+     ],
+     [
+      1453.9,
+      330.4
+     ],
+     [
+      1453.9,
+      331.8
+     ],
+     [
+      1453.9,
+      332.5
+     ],
+     [
+      1453.9,
+      333.9
+     ],
+     [
+      1453.9,
+      334.6
+     ],
+     [
+      1454.6,
+      322
+     ],
+     [
+      1454.6,
+      333.9
+     ],
+     [
+      1454.6,
+      335.3
+     ]
+    ]
+   },
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/5/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/5/satz"
+    },
+    "q": [
+     "Network Media Group / Burma News International"
+    ],
+    "f": null,
+    "p": [
+     [
+      1442.7,
+      322.7
+     ],
+     [
+      1443.4,
+      323.4
+     ],
+     [
+      1443.4,
+      326.9
+     ],
+     [
+      1444.1,
+      327.6
+     ],
+     [
+      1445.5,
+      319.2
+     ],
+     [
+      1448.3,
+      315
+     ],
+     [
+      1448.3,
+      335.3
+     ],
+     [
+      1448.3,
+      336
+     ],
+     [
+      1449,
+      322
+     ],
+     [
+      1449,
+      324.8
+     ],
+     [
+      1449,
+      333.2
+     ],
+     [
+      1449,
+      336
+     ],
+     [
+      1449.7,
+      328.3
+     ],
+     [
+      1449.7,
+      329.7
+     ],
+     [
+      1449.7,
+      336.7
+     ],
+     [
+      1450.4,
+      326.2
+     ],
+     [
+      1450.4,
+      328.3
+     ],
+     [
+      1450.4,
+      331.1
+     ],
+     [
+      1450.4,
+      332.5
+     ],
+     [
+      1450.4,
+      336
+     ],
+     [
+      1451.1,
+      331.1
+     ],
+     [
+      1451.1,
+      334.6
+     ],
+     [
+      1451.1,
+      335.3
+     ],
+     [
+      1451.8,
+      323.4
+     ],
+     [
+      1451.8,
+      326.2
+     ],
+     [
+      1451.8,
+      327.6
+     ],
+     [
+      1451.8,
+      329.7
+     ],
+     [
+      1451.8,
+      330.4
+     ],
+     [
+      1451.8,
+      331.1
+     ],
+     [
+      1451.8,
+      332.5
+     ],
+     [
+      1451.8,
+      334.6
+     ],
+     [
+      1451.8,
+      336
+     ],
+     [
+      1451.8,
+      336.7
+     ],
+     [
+      1452.5,
+      317.8
+     ],
+     [
+      1452.5,
+      319.9
+     ],
+     [
+      1452.5,
+      329.7
+     ],
+     [
+      1452.5,
+      331.1
+     ],
+     [
+      1452.5,
+      331.8
+     ],
+     [
+      1452.5,
+      337.4
+     ],
+     [
+      1453.2,
+      319.9
+     ],
+     [
+      1453.2,
+      329.7
+     ],
+     [
+      1453.2,
+      330.4
+     ],
+     [
+      1453.2,
+      331.8
+     ],
+     [
+      1453.2,
+      334.6
+     ],
+     [
+      1453.9,
+      323.4
+     ],
+     [
+      1453.9,
+      327.6
+     ],
+     [
+      1453.9,
+      329.7
+     ],
+     [
+      1453.9,
+      330.4
+     ],
+     [
+      1453.9,
+      331.8
+     ],
+     [
+      1453.9,
+      332.5
+     ],
+     [
+      1453.9,
+      333.9
+     ],
+     [
+      1453.9,
+      334.6
+     ],
+     [
+      1454.6,
+      322
+     ],
+     [
+      1454.6,
+      333.9
+     ],
+     [
+      1454.6,
+      335.3
+     ]
+    ]
+   },
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/6/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/6/satz"
+    },
+    "q": [
+     "Network Media Group / Burma News International"
+    ],
+    "f": null,
+    "p": [
+     [
+      1442.7,
+      322.7
+     ],
+     [
+      1443.4,
+      323.4
+     ],
+     [
+      1443.4,
+      326.9
+     ],
+     [
+      1444.1,
+      327.6
+     ],
+     [
+      1445.5,
+      319.2
+     ],
+     [
+      1448.3,
+      315
+     ],
+     [
+      1448.3,
+      335.3
+     ],
+     [
+      1448.3,
+      336
+     ],
+     [
+      1449,
+      322
+     ],
+     [
+      1449,
+      324.8
+     ],
+     [
+      1449,
+      333.2
+     ],
+     [
+      1449,
+      336
+     ],
+     [
+      1449.7,
+      328.3
+     ],
+     [
+      1449.7,
+      329.7
+     ],
+     [
+      1449.7,
+      336.7
+     ],
+     [
+      1450.4,
+      326.2
+     ],
+     [
+      1450.4,
+      328.3
+     ],
+     [
+      1450.4,
+      331.1
+     ],
+     [
+      1450.4,
+      332.5
+     ],
+     [
+      1450.4,
+      336
+     ],
+     [
+      1451.1,
+      331.1
+     ],
+     [
+      1451.1,
+      334.6
+     ],
+     [
+      1451.1,
+      335.3
+     ],
+     [
+      1451.8,
+      323.4
+     ],
+     [
+      1451.8,
+      326.2
+     ],
+     [
+      1451.8,
+      327.6
+     ],
+     [
+      1451.8,
+      329.7
+     ],
+     [
+      1451.8,
+      330.4
+     ],
+     [
+      1451.8,
+      331.1
+     ],
+     [
+      1451.8,
+      332.5
+     ],
+     [
+      1451.8,
+      334.6
+     ],
+     [
+      1451.8,
+      336
+     ],
+     [
+      1451.8,
+      336.7
+     ],
+     [
+      1452.5,
+      317.8
+     ],
+     [
+      1452.5,
+      319.9
+     ],
+     [
+      1452.5,
+      329.7
+     ],
+     [
+      1452.5,
+      331.1
+     ],
+     [
+      1452.5,
+      331.8
+     ],
+     [
+      1452.5,
+      337.4
+     ],
+     [
+      1453.2,
+      319.9
+     ],
+     [
+      1453.2,
+      329.7
+     ],
+     [
+      1453.2,
+      330.4
+     ],
+     [
+      1453.2,
+      331.8
+     ],
+     [
+      1453.2,
+      334.6
+     ],
+     [
+      1453.9,
+      323.4
+     ],
+     [
+      1453.9,
+      327.6
+     ],
+     [
+      1453.9,
+      329.7
+     ],
+     [
+      1453.9,
+      330.4
+     ],
+     [
+      1453.9,
+      331.8
+     ],
+     [
+      1453.9,
+      332.5
+     ],
+     [
+      1453.9,
+      333.9
+     ],
+     [
+      1453.9,
+      334.6
+     ],
+     [
+      1454.6,
+      322
+     ],
+     [
+      1454.6,
+      333.9
+     ],
+     [
+      1454.6,
+      335.3
+     ]
+    ]
+   }
+  ],
+  "tote": [
+   {
+    "k": "Zivilisten",
+    "t": {
+     "$": "/text/eckdaten/zivil/text"
+    },
+    "h": ""
+   },
+   {
+    "k": "Soldaten und Kämpfer",
+    "t": {
+     "$": "/text/eckdaten/soldaten/text"
+    },
+    "h": ""
+   },
+   {
+    "k": "Nicht zuzuordnen",
+    "t": {
+     "$": "/text/eckdaten/unklar/text"
+    },
+    "h": ""
+   }
+  ],
+  "totq": [
+   "UCDP"
+  ],
+  "zeitraum": "Februar 2021 bis November 2026, Region Sagaing",
+  "anm": {
+   "$": "/text/eckdaten/anmerkung"
+  },
+  "totst": {
+   "$": "/text/eckdaten/stand"
+  },
+  "narr": [
+   {
+    "n": {
+     "$": "/text/verlauf/gruppen/0/name"
+    },
+    "t": {
+     "$": "/text/narrative/0/konflikt/text"
+    },
+    "q": [
+     "Radio Free Asia",
+     "ACLED",
+     "Al Jazeera"
+    ]
+   },
+   {
+    "n": {
+     "$": "/text/verlauf/gruppen/1/name"
+    },
+    "t": {
+     "$": "/text/narrative/1/konflikt/text"
+    },
+    "q": [
+     "Network Media Group / Burma News International",
+     "Reuters / New Straits Times",
+     "Radio Free Asia"
+    ]
+   }
+  ],
+  "n": [
+   [
+    "Monywa",
+    1450.9,
+    334.9
+   ],
+   [
+    "Yinmabin",
+    1449.7,
+    335.1
+   ],
+   [
+    "Shwebo",
+    1453.2,
+    331.6
+   ],
+   [
+    "Kani",
+    1448.9,
+    332.6
+   ]
+  ],
+  "alt": {
+   "$": "/text/alt"
+  },
+  "vl": {
+   "$": "/text/vl"
+  },
+  "vo": {
+   "$": "/text/vo"
+  }
+ },
+ "suche": {
+  "g": [
+   "Armee von Myanmar",
+   "Kämpfer aus den Dörfern"
+  ],
+  "w": "Anfangs Anwohner Beobachtungsgruppe Birmanen Brand Brände Bränden Chaung-U Darum Data Einwohnerzahlen Fachmanns Form Forschungsprojekt Getroffen Gewehre Hochzeit Hunderten Informant Katha Kernland Kloster Landkreis Landkreisen Magway Malteser Mandalay Media Mindon Nachwahlen Network Razzien Rebellengruppen Rote Sagaing Schaden Schleudern Schutzschilde Schwierigkeiten Sieg Telefon Telefonnetz Tigyaing Trockenzone Truppenbewegungen Verantwortlich Volksverteidigungskräfte Volksverteidigungskräften Volkszählung Welthungerhilfe Wetlet Widerstandsgruppen Wohngebiet Zeugenberichte"
+ }
+}

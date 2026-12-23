@@ -1,0 +1,2071 @@
+{
+ "id": "indien-maoisten",
+ "text": {
+  "id": "indien-maoisten",
+  "name": "Indien, Bastar (Maoisten)",
+  "land": "Indien",
+  "region": "Zentral- und Südasien",
+  "lat": 19.1,
+  "lon": 81.6,
+  "alltag_land": "Indien",
+  "art": "krieg",
+  "kurz": "In Zentralindien kämpften Maoisten fast sechzig Jahre gegen den Staat. Im März 2026 erklärte die Regierung den Sieg. Dorfbewohner fürchten nun den Bergbau.",
+  "beginn_jahr": 1967,
+  "dauer_worte": "Fast sechzig Jahre",
+  "reichweite": "region",
+  "eckdaten": {
+   "beginn": {
+    "text": "1967",
+    "hinweis": "Bauernaufstand im Dorf Naxalbari",
+    "q": [
+     6
+    ]
+   },
+   "rechte": [
+    {
+     "text": "Bürgerrechtler sagen, manche Gefechte seien inszeniert gewesen und Getötete keine Kämpfer.",
+     "q": [
+      6
+     ]
+    },
+    {
+     "text": "In vier Dörfern um Chinnari wurden von 2011 bis 2026 laut Scroll 17 Menschen von der Polizei und fünf von Maoisten getötet.",
+     "q": [
+      5
+     ]
+    }
+   ],
+   "zivil": {
+    "text": "rund 2.900",
+    "von": 2923,
+    "bis": null,
+    "hinweis": "",
+    "q": [
+     "U"
+    ]
+   },
+   "soldaten": {
+    "text": "rund 7.400",
+    "von": 7437,
+    "bis": null,
+    "hinweis": "",
+    "q": [
+     "U"
+    ]
+   },
+   "gezaehlt": {
+    "ab": "Januar 1989",
+    "bis": "November 2026",
+    "gebiet": "Kämpfe und Angriffe der Maoisten in ganz Indien",
+    "gesamt": [
+     10274,
+     11897
+    ]
+   },
+   "mehr": [
+    4
+   ],
+   "anmerkung": "Die Datenbank beginnt 1989. Tote aus den Jahren 1967 bis 1988 fehlen. Die Datenbank SATP zählt von 2000 bis 2026 zusammen 12.182 Tote, darunter 4.138 Zivilisten.",
+   "quellen": {
+    "U": {
+     "hrsg": "UCDP, Universität Uppsala",
+     "titel": "Georeferenced Event Dataset 26.1 und Monatsdaten bis November 2026 (CC BY 4.0), eigene Auswertung",
+     "datum": "2026-11",
+     "url": "https://ucdp.uu.se/downloads/",
+     "kontext": "Forschungsprogramm in Schweden, das seit Jahrzehnten Kriegstote zählt."
+    }
+   },
+   "stand": "2026-12-23"
+  },
+  "verlauf": {
+   "wo": "Der Konflikt lag vor allem in den Wäldern Zentralindiens, besonders in der Region Bastar.",
+   "worum": "Die Maoisten wollten den Staat stürzen. Es ging auch um Land, Wald und Bergbau.",
+   "menschen": "Dorfbewohner standen zwischen beiden Seiten. Polizei und Maoisten töteten Menschen aus denselben Dörfern.",
+   "bleibt": "Die meisten Maoisten haben aufgegeben oder wurden getötet. Offen ist, wer über Wald und Bodenschätze entscheidet.",
+   "gruppen": [
+    {
+     "k": "indien",
+     "typ": "regierung",
+     "name": "Indien",
+     "wer": "Die Regierung in Delhi, die Bundesstaaten und ihre Polizei.",
+     "will": "Sie will die Maoisten auflösen und die Region wirtschaftlich entwickeln.",
+     "q": [
+      1,
+      6
+     ],
+     "helfer": [],
+     "sagt": null,
+     "anders": null,
+     "recht": null
+    },
+    {
+     "k": "maoisten",
+     "typ": "bewaffnete",
+     "name": "Maoisten",
+     "wer": "Bewaffnete kommunistische Gruppe, auch Naxaliten genannt. Sie hatte einst bis zu 20.000 Kämpfer.",
+     "will": "Sie wollten den Staat durch einen langen Krieg stürzen.",
+     "q": [
+      1,
+      7
+     ],
+     "helfer": [],
+     "sagt": null,
+     "anders": null,
+     "recht": null
+    },
+    {
+     "k": "menschen",
+     "typ": "menschen",
+     "name": "Menschen in Bastar",
+     "wer": "Viele gehören zu den Adivasi, den Ureinwohnern Indiens. Sie leben vom Wald.",
+     "will": null,
+     "q": [
+      6,
+      1
+     ],
+     "helfer": [],
+     "sagt": {
+      "text": "Ein junger Mann sagt: Der Bergbau wird alles um uns herum schmutzig machen.",
+      "q": [
+       1
+      ]
+     },
+     "anders": null,
+     "recht": null
+    }
+   ],
+   "stationen": [
+    {
+     "jahr": "1967",
+     "satz": "Im Dorf Naxalbari erheben sich Bauern. Daraus entsteht die Bewegung der Naxaliten.",
+     "warum": null,
+     "q": [
+      6
+     ],
+     "lage": [
+      [
+       "maoisten",
+       "kampf",
+       "indien"
+      ]
+     ],
+     "nr": "0",
+     "beginn": {
+      "$": "/text/eckdaten/beginn/hinweis"
+     },
+     "text": "1967 erheben sich im Dorf Naxalbari Bauern. Nach dem Dorf heißen ihre Anhänger bis heute Naxaliten [6]."
+    },
+    {
+     "jahr": "2004–2009",
+     "satz": "Mehrere Gruppen schließen sich zusammen. Die Regierung beginnt eine große Offensive.",
+     "warum": null,
+     "q": [
+      6
+     ],
+     "lage": [
+      [
+       "indien",
+       "kampf",
+       "maoisten"
+      ]
+     ],
+     "nr": "1",
+     "text": "2004 schließen sich mehrere Gruppen zur Kommunistischen Partei Indiens (Maoisten) zusammen. 2009 startet die Regierung eine große Offensive [6]."
+    },
+    {
+     "jahr": "2010",
+     "satz": "In keinem Jahr seit 1989 sind hier mehr Tote durch Gewalt belegt: rund 890.",
+     "warum": null,
+     "q": [
+      "U"
+     ],
+     "lage": [],
+     "nr": "nu",
+     "text": "Die Kämpfe werden heftiger. 2010 ist das Jahr mit den meisten belegten Toten seit 1989: rund 890."
+    },
+    {
+     "jahr": "2025",
+     "satz": "Sicherheitskräfte töten den Anführer der Maoisten.",
+     "warum": "Die Regierung will die Bewegung bis Ende März 2026 beenden.",
+     "q": [
+      6
+     ],
+     "lage": [
+      [
+       "indien",
+       "kampf",
+       "maoisten"
+      ]
+     ],
+     "nr": "2",
+     "text": "Innenminister Amit Shah setzt eine Frist: Bis Ende März 2026 soll die Bewegung am Ende sein. Im Mai 2025 töten Sicherheitskräfte ihren Anführer [6]."
+    },
+    {
+     "jahr": "2026",
+     "satz": "Die Regierung erklärt den Sieg. Hunderte Maoisten geben auf.",
+     "warum": null,
+     "q": [
+      1,
+      3
+     ],
+     "lage": [
+      [
+       "indien",
+       "druck",
+       "maoisten"
+      ],
+      [
+       "menschen",
+       "streit",
+       "indien"
+      ]
+     ],
+     "nr": "3",
+     "text": "Im März 2026 erklärt die Regierung den Sieg [1]. Hunderte Maoisten geben auf [3]. Dorfbewohner fürchten nun, dass der Bergbau in ihre Wälder kommt. Ein Minister sagt, es gehe nicht um Bodenschätze [1]."
+    }
+   ]
+  },
+  "entstehung": "Der Name Naxaliten geht auf das Dorf Naxalbari zurück, wo 1967 ein Aufstand begann. 2004 entstand aus mehreren Gruppen die Kommunistische Partei Indiens (Maoisten), 2009 startete die Regierung eine große Offensive [6]. Die Maoisten hatten einst bis zu 20.000 Kämpfer [1]. In ihren Gebieten ging es auch um Bodenschätze, Bergbau und Vertreibung [6]. Innenminister Amit Shah setzte eine Frist bis zum 31. März 2026, um die Bewegung zu beenden. Im Mai 2025 töteten Sicherheitskräfte ihren Anführer [6]. Von 2024 bis 2026 wurden laut der Datenbank SATP 706 Menschen getötet, 4.839 ergaben sich [4].",
+  "stand": "Im März 2026 erklärte die Regierung den Sieg [1]. Im Bundesstaat Telangana ergaben sich 2026 rund 260 Maoisten, der frühere Generalsekretär Ganapathy noch nicht [3]. Anfang Dezember meldete die Polizei, im Bezirk Kanker habe der letzte aktive Maoist aufgegeben [2]. Sicherheitskräfte haben ein Netz von 450 befestigten Stützpunkten aufgebaut. Dorfbewohner befürchten, dass nun der Bergbau in ihre Wälder kommt. Ein Minister von Chhattisgarh sagt, es gehe nicht um Bodenschätze [1].",
+  "ausblick": "In Dörfern wie Chinnari suchen Angehörige nach Aufklärung und Versöhnung [5]. Offen ist, ob Stützpunkte der Polizei bleiben und wie viel Wald für Minen freigegeben wird. Eine Anwältin rechnet damit, dass der Bergbau jetzt stark ausgeweitet wird. Die Regierung verspricht Entwicklung [1].",
+  "umstritten": "Umstritten ist, wie viele der Getöteten Kämpfer waren. Die Organisation PUCL spricht von inszenierten Gefechten [6]. The Wire berichtet, zu getöteten Zivilisten gebe es keine Strafverfahren [4]. Umstritten ist auch der Zweck des Einsatzes: Kritiker sehen den Zugang zu Bodenschätzen als Grund, die Regierung nennt Sicherheit und Entwicklung [1].",
+  "befunde": [
+   {
+    "text": "The Wire wertete Daten von SATP aus: Von 2000 bis 2026 wurden 12.182 Menschen getötet, darunter 4.138 Zivilisten.",
+    "q": [
+     4
+    ]
+   }
+  ],
+  "narrative": [
+   {
+    "k": "indien",
+    "konflikt": {
+     "text": "Innenminister Shah sagt, die Region gehe nun den Weg der Entwicklung. Die Regierung erklärte die Maoisten im März 2026 für besiegt.",
+     "q": [
+      1
+     ]
+    },
+    "ziele": {
+     "text": "Sie nennt als Ziel, die Bewegung zu beenden und die Region zu entwickeln. Ein Minister sagt, mit Bodenschätzen habe das nichts zu tun.",
+     "q": [
+      6,
+      1
+     ]
+    },
+    "gegner": null,
+    "unterstuetzer": []
+   },
+   {
+    "k": "maoisten",
+    "konflikt": {
+     "text": "Die Maoisten sprechen von einem Volkskrieg. Ihren Kampf gegen die Offensive der Regierung nennen sie einen Verteidigungskrieg.",
+     "q": [
+      7
+     ]
+    },
+    "ziele": {
+     "text": "Sie nennen als Ziel den Sieg einer neuen demokratischen Revolution.",
+     "q": [
+      7
+     ]
+    },
+    "gegner": {
+     "text": "Hauptfeind sei die Regierungspartei BJP. Sie nennen diese und die Organisation RSS faschistisch.",
+     "q": [
+      7
+     ]
+    },
+    "unterstuetzer": []
+   }
+  ],
+  "blickwinkel": [
+   {
+    "wer": "Sonuram Gutta, 25, aus Chhattisgarh",
+    "sicht": "Die Maoisten zwangen ihn zum Mitkämpfen. Er ist froh, dass sie weg sind, sie hätten durch Angst geherrscht. Nun fürchtet er, der Bergbau werde alles schmutzig machen.",
+    "q": [
+     1
+    ]
+   },
+   {
+    "wer": "Umesh Sundam, aus dem Dorf Tarlaguda",
+    "sicht": "Sicherheitskräfte erschossen seinen Bruder und nannten ihn fälschlich einen Kämpfer. Wegen der Maoisten sei die Gegend dreißig Jahre zurück, sagt er.",
+    "q": [
+     1
+    ]
+   },
+   {
+    "wer": "Shalini Gera, Anwältin",
+    "sicht": "Sie erwartet, dass der Staat nach dem Ende der Maoisten beim Bergbau aufs Ganze geht.",
+    "q": [
+     1
+    ]
+   },
+   {
+    "wer": "Vijay Sharma, Minister in Chhattisgarh",
+    "sicht": "Er widerspricht: Es gehe dort nicht um Bodenschätze.",
+    "q": [
+     1
+    ]
+   }
+  ],
+  "groesse": [
+   {
+    "worte": "Mehr als zwölftausend Menschen wurden in gut einem Vierteljahrhundert getötet.",
+    "beleg": {
+     "zahl": "12.182 Getötete",
+     "bezug": "2000 bis 2026, alle Seiten zusammen",
+     "stand": "2026-04-22",
+     "q": [
+      4
+     ]
+    }
+   },
+   {
+    "worte": "Tausende Maoisten haben in den letzten Jahren aufgegeben.",
+    "beleg": {
+     "zahl": "4.839 ergaben sich",
+     "bezug": "2024 bis 2026",
+     "stand": "2026-04-22",
+     "q": [
+      4
+     ]
+    }
+   }
+  ],
+  "warum": {
+   "text": "Der Konflikt lag in abgelegenen Wäldern und wurde fast nur innerhalb Indiens geführt. Bei Gefechten kommt die erste Darstellung meist von der Polizei. Ob Getötete Kämpfer oder Dorfbewohner waren, blieb oft strittig [6]. Strafverfahren, in denen das geklärt würde, gab es zu getöteten Zivilisten laut The Wire nicht [4]. Auch die Maoisten töteten Menschen, die sie für Informanten hielten [4]. Wer in den Dörfern lebt, hatte also Gründe, mit Fremden nicht offen zu sprechen.",
+   "gruende": [
+    "zugang"
+   ],
+   "art": "einschätzung"
+  },
+  "stand_datum": "2026-12-23",
+  "deutschland": null,
+  "deutsch_lesen": [],
+  "art2": null,
+  "quellen": [
+   {
+    "n": 1,
+    "titel": "Peace or profit? As Maoist rebels fade, villagers in India’s Chhattisgarh state fear mining will take over their forests",
+    "hrsg": "AFP über Malay Mail",
+    "datum": "2026-04-23",
+    "url": "https://www.malaymail.com/news/world/2026/04/23/peace-or-profit-as-maoist-rebels-fade-villagers-in-indias-chhattisgarh-state-fear-mining-will-take-over-their-forests/217230",
+    "typ": "medien",
+    "kontext": "Agenturreportage aus Chhattisgarh."
+   },
+   {
+    "n": 2,
+    "titel": "Last active Maoist in Chhattisgarh’s Kanker surrenders",
+    "hrsg": "ETV Bharat",
+    "datum": "2026-12-05",
+    "url": "https://www.etvbharat.com/en/state/last-active-maoist-in-chhattisgarh-kanker-surrenders-search-underway-for-hidden-arms-and-supplies-enn26120500929",
+    "typ": "medien",
+    "kontext": "Indischer Sender, Angaben der Polizei."
+   },
+   {
+    "n": 3,
+    "titel": "2026 marks collapse of Maoist movement in former stronghold Telangana",
+    "hrsg": "Telangana Today",
+    "datum": "2026-12-20",
+    "url": "https://telanganatoday.com/2026-marks-collapse-of-maoist-movement-in-former-stronghold-telangana",
+    "typ": "medien",
+    "kontext": "Regionale Zeitung, Jahresrückblick."
+   },
+   {
+    "n": 4,
+    "titel": "The End of Naxalism, the End of Accountability",
+    "hrsg": "The Wire",
+    "datum": "2026-04-22",
+    "url": "https://m.thewire.in/article/rights/the-end-of-naxalism-the-end-of-accountability",
+    "typ": "medien",
+    "kontext": "Indisches Onlinemedium, kritisch gegenüber der Regierung. Zahlen aus der Datenbank SATP."
+   },
+   {
+    "n": 5,
+    "titel": "Bastar village looks for truth and reconciliation as Maoist-police strife ends",
+    "hrsg": "Scroll",
+    "datum": "2026-09-28",
+    "url": "https://scroll.in/article/1096042/bastar-village-looks-for-truth-and-reconciliation-as-maoist-police-strife-ends",
+    "typ": "medien",
+    "kontext": "Indisches Onlinemedium, Reportage aus dem Dorf Chinnari."
+   },
+   {
+    "n": 6,
+    "titel": "‘Warzone’: Why Indian forces have launched a deadly assault on Maoists",
+    "hrsg": "Al Jazeera",
+    "datum": "2025-05-22",
+    "url": "https://www.aljazeera.com/news/2025/5/22/warzone-why-indian-forces-have-launched-a-deadly-assault-on-maoists",
+    "typ": "medien",
+    "kontext": "Sender aus Katar, Überblick über Geschichte und Ziele."
+   },
+   {
+    "n": 7,
+    "titel": "Erklärung der Zentralen Militärkommission",
+    "hrsg": "Kommunistische Partei Indiens (Maoisten) über BannedThought",
+    "datum": "2025-11-14",
+    "url": "http://bannedthought.net/India/CPI-Maoist-Docs/Statements-2025/2025-11-14_CMC_Eng.pdf",
+    "typ": "betroffene",
+    "kontext": "Text einer Konfliktpartei. Genutzt nur für ihre eigene Darstellung."
+   }
+  ],
+  "stimmen": [],
+  "echo": [],
+  "zuletzt": [
+   {
+    "d": "2026-12-05",
+    "ort": [
+     "Kanker",
+     1380,
+     348.2
+    ],
+    "q": [
+     {
+      "h": "ETV Bharat",
+      "d": "2026-12-05",
+      "k": "Indischer Sender, Angaben der Polizei.",
+      "u": "https://www.etvbharat.com/en/state/last-active-maoist-in-chhattisgarh-kanker-surrenders-search-underway-for-hidden-arms-and-supplies-enn26120500929"
+     },
+     {
+      "h": "Telangana Today",
+      "d": "2026-12-20",
+      "k": "Regionale Zeitung, Jahresrückblick.",
+      "u": "https://telanganatoday.com/2026-marks-collapse-of-maoist-movement-in-former-stronghold-telangana"
+     }
+    ],
+    "satz": "Im Bezirk Kanker gibt laut Polizei der letzte aktive Maoist auf.",
+    "mehr": "Kanker liegt im Bundesstaat Chhattisgarh. Im März hatte die Regierung den Sieg über die Maoisten erklärt.",
+    "offen": "Nach bekannten Anführern wird weiter gesucht. Der frühere Generalsekretär Ganapathy hat sich nicht ergeben."
+   }
+  ],
+  "alt": "Bastar (Maoisten)",
+  "vl": "Indien",
+  "vo": "Bastar (Maoisten)"
+ },
+ "karte": {
+  "id": "indien-maoisten",
+  "x": 1381.9,
+  "y": 356.7,
+  "name": {
+   "$": "/text/name"
+  },
+  "land": {
+   "$": "/text/land"
+  },
+  "region": {
+   "$": "/text/region"
+  },
+  "art": {
+   "$": "/text/art"
+  },
+  "art2": null,
+  "kurz": {
+   "$": "/text/kurz"
+  },
+  "stand_datum": {
+   "$": "/text/stand_datum"
+  },
+  "beginn_jahr": {
+   "$": "/text/beginn_jahr"
+  },
+  "bekannt": false,
+  "krise": "krieg",
+  "karte": {
+   "wer": "Indien VS Maoisten",
+   "seit": {
+    "$": "/text/eckdaten/beginn/text"
+   },
+   "warum": "1967 erhoben sich Bauern im Dorf Naxalbari. Daraus entstand eine kommunistische Bewegung, die den Staat stürzen wollte. Es ging auch um Land, Wald und Bergbau. Im März 2026 erklärte die Regierung den Sieg.",
+   "tote": "Belegt: rund 2.900 Zivilisten, rund 7.400 Kämpfer, gezählt ab 1989.",
+   "folgen": "Dorfbewohner fürchten, dass der Bergbau in ihre Wälder kommt."
+  },
+  "folgen": [],
+  "neu": "2026-12-20",
+  "nz": {
+   "d": "2026-12-05",
+   "k": "Kanker: Letzter Maoist gibt auf",
+   "o": "Indien, Bastar"
+  },
+  "alt": {
+   "$": "/text/alt"
+  },
+  "vl": {
+   "$": "/text/vl"
+  },
+  "vo": {
+   "$": "/text/vo"
+  }
+ },
+ "teilen": {
+  "id": "indien-maoisten",
+  "name": {
+   "$": "/text/name"
+  },
+  "land": {
+   "$": "/text/land"
+  },
+  "stand": {
+   "$": "/text/stand_datum"
+  },
+  "x": 1381.9,
+  "y": 356.7,
+  "seit": {
+   "$": "/text/eckdaten/beginn/text"
+  },
+  "wer": {
+   "$": "/karte/karte/wer"
+  },
+  "warum": {
+   "$": "/karte/karte/warum"
+  },
+  "worum": {
+   "$": "/text/verlauf/worum"
+  },
+  "q": [
+   "Al Jazeera",
+   "AFP über Malay Mail",
+   "The Wire"
+  ],
+  "st": [
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/0/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/0/satz"
+    },
+    "q": [
+     "Al Jazeera"
+    ],
+    "f": null,
+    "p": []
+   },
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/1/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/1/satz"
+    },
+    "q": [
+     "Al Jazeera"
+    ],
+    "f": null,
+    "p": [
+     [
+      1350.3,
+      395.5
+     ],
+     [
+      1351,
+      353.5
+     ],
+     [
+      1351,
+      398.3
+     ],
+     [
+      1351.7,
+      397.6
+     ],
+     [
+      1352.4,
+      397.6
+     ],
+     [
+      1352.4,
+      398.3
+     ],
+     [
+      1352.4,
+      399
+     ],
+     [
+      1353.1,
+      399.7
+     ],
+     [
+      1354.5,
+      389.2
+     ],
+     [
+      1355.9,
+      350
+     ],
+     [
+      1362.2,
+      373.8
+     ],
+     [
+      1362.9,
+      388.5
+     ],
+     [
+      1362.9,
+      398.3
+     ],
+     [
+      1363.6,
+      355.6
+     ],
+     [
+      1363.6,
+      361.2
+     ],
+     [
+      1364.3,
+      390.6
+     ],
+     [
+      1365,
+      390.6
+     ],
+     [
+      1365,
+      391.3
+     ],
+     [
+      1365.7,
+      341.6
+     ],
+     [
+      1365.7,
+      360.5
+     ],
+     [
+      1365.7,
+      382.9
+     ],
+     [
+      1365.7,
+      392.7
+     ],
+     [
+      1366.4,
+      361.2
+     ],
+     [
+      1366.4,
+      369.6
+     ],
+     [
+      1366.4,
+      422.1
+     ],
+     [
+      1367.1,
+      373.1
+     ],
+     [
+      1367.1,
+      375.2
+     ],
+     [
+      1367.1,
+      376.6
+     ],
+     [
+      1367.8,
+      359.1
+     ],
+     [
+      1367.8,
+      360.5
+     ],
+     [
+      1367.8,
+      377.3
+     ],
+     [
+      1367.8,
+      390.6
+     ],
+     [
+      1368.5,
+      354.9
+     ],
+     [
+      1368.5,
+      356.3
+     ],
+     [
+      1368.5,
+      375.2
+     ],
+     [
+      1368.5,
+      376.6
+     ],
+     [
+      1368.5,
+      377.3
+     ],
+     [
+      1368.5,
+      380.8
+     ],
+     [
+      1369.2,
+      371
+     ],
+     [
+      1369.2,
+      376.6
+     ],
+     [
+      1369.2,
+      393.4
+     ],
+     [
+      1369.9,
+      359.8
+     ],
+     [
+      1369.9,
+      375.2
+     ],
+     [
+      1369.9,
+      385.7
+     ],
+     [
+      1370.6,
+      373.1
+     ],
+     [
+      1370.6,
+      379.4
+     ],
+     [
+      1370.6,
+      383.6
+     ],
+     [
+      1370.6,
+      384.3
+     ],
+     [
+      1370.6,
+      390.6
+     ],
+     [
+      1370.6,
+      394.8
+     ],
+     [
+      1371.3,
+      350.7
+     ],
+     [
+      1371.3,
+      377.3
+     ],
+     [
+      1371.3,
+      379.4
+     ],
+     [
+      1372,
+      361.2
+     ],
+     [
+      1372,
+      365.4
+     ],
+     [
+      1372,
+      368.2
+     ],
+     [
+      1372.7,
+      362.6
+     ],
+     [
+      1372.7,
+      378
+     ],
+     [
+      1372.7,
+      388.5
+     ],
+     [
+      1373.4,
+      340.9
+     ],
+     [
+      1373.4,
+      344.4
+     ],
+     [
+      1373.4,
+      348.6
+     ],
+     [
+      1373.4,
+      364.7
+     ],
+     [
+      1373.4,
+      365.4
+     ],
+     [
+      1373.4,
+      368.9
+     ],
+     [
+      1373.4,
+      377.3
+     ],
+     [
+      1374.1,
+      340.9
+     ],
+     [
+      1374.1,
+      348.6
+     ],
+     [
+      1374.1,
+      349.3
+     ],
+     [
+      1374.1,
+      350
+     ],
+     [
+      1374.1,
+      352.1
+     ],
+     [
+      1374.1,
+      352.8
+     ],
+     [
+      1374.1,
+      354.9
+     ],
+     [
+      1374.1,
+      357
+     ],
+     [
+      1374.1,
+      360.5
+     ],
+     [
+      1374.1,
+      375.9
+     ],
+     [
+      1374.1,
+      378
+     ],
+     [
+      1374.1,
+      382.9
+     ],
+     [
+      1374.8,
+      341.6
+     ],
+     [
+      1374.8,
+      342.3
+     ],
+     [
+      1374.8,
+      347.2
+     ],
+     [
+      1374.8,
+      347.9
+     ],
+     [
+      1374.8,
+      350
+     ],
+     [
+      1374.8,
+      351.4
+     ],
+     [
+      1374.8,
+      352.1
+     ],
+     [
+      1374.8,
+      354.2
+     ],
+     [
+      1374.8,
+      354.9
+     ],
+     [
+      1374.8,
+      358.4
+     ],
+     [
+      1374.8,
+      364.7
+     ],
+     [
+      1374.8,
+      378.7
+     ],
+     [
+      1374.8,
+      380.8
+     ],
+     [
+      1375.5,
+      344.4
+     ],
+     [
+      1375.5,
+      347.2
+     ],
+     [
+      1375.5,
+      347.9
+     ],
+     [
+      1375.5,
+      348.6
+     ],
+     [
+      1375.5,
+      350
+     ],
+     [
+      1375.5,
+      351.4
+     ],
+     [
+      1375.5,
+      352.1
+     ],
+     [
+      1375.5,
+      352.8
+     ],
+     [
+      1375.5,
+      354.2
+     ],
+     [
+      1375.5,
+      354.9
+     ],
+     [
+      1375.5,
+      358.4
+     ],
+     [
+      1375.5,
+      360.5
+     ],
+     [
+      1375.5,
+      362.6
+     ],
+     [
+      1375.5,
+      363.3
+     ],
+     [
+      1375.5,
+      364
+     ],
+     [
+      1375.5,
+      365.4
+     ],
+     [
+      1375.5,
+      375.2
+     ],
+     [
+      1375.5,
+      378.7
+     ],
+     [
+      1376.2,
+      346.5
+     ],
+     [
+      1376.2,
+      349.3
+     ],
+     [
+      1376.2,
+      353.5
+     ],
+     [
+      1376.2,
+      359.1
+     ],
+     [
+      1376.2,
+      361.2
+     ],
+     [
+      1376.2,
+      361.9
+     ],
+     [
+      1376.2,
+      365.4
+     ],
+     [
+      1376.9,
+      346.5
+     ],
+     [
+      1376.9,
+      348.6
+     ],
+     [
+      1376.9,
+      354.2
+     ],
+     [
+      1376.9,
+      355.6
+     ]
+    ]
+   },
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/2/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/2/satz"
+    },
+    "q": [
+     "UCDP"
+    ],
+    "f": null,
+    "p": [
+     [
+      1355.9,
+      350
+     ],
+     [
+      1367.1,
+      358.4
+     ],
+     [
+      1371.3,
+      350.7
+     ],
+     [
+      1371.3,
+      357
+     ],
+     [
+      1372.7,
+      378
+     ],
+     [
+      1373.4,
+      340.9
+     ],
+     [
+      1373.4,
+      347.9
+     ],
+     [
+      1373.4,
+      349.3
+     ],
+     [
+      1373.4,
+      357
+     ],
+     [
+      1373.4,
+      358.4
+     ],
+     [
+      1374.1,
+      340.2
+     ],
+     [
+      1374.1,
+      345.8
+     ],
+     [
+      1374.1,
+      350
+     ],
+     [
+      1374.1,
+      352.8
+     ],
+     [
+      1374.8,
+      342.3
+     ],
+     [
+      1374.8,
+      346.5
+     ],
+     [
+      1374.8,
+      347.2
+     ],
+     [
+      1374.8,
+      347.9
+     ],
+     [
+      1374.8,
+      350
+     ],
+     [
+      1374.8,
+      354.9
+     ],
+     [
+      1374.8,
+      356.3
+     ],
+     [
+      1374.8,
+      359.1
+     ],
+     [
+      1374.8,
+      359.8
+     ],
+     [
+      1375.5,
+      347.9
+     ],
+     [
+      1375.5,
+      348.6
+     ],
+     [
+      1375.5,
+      352.8
+     ],
+     [
+      1375.5,
+      358.4
+     ],
+     [
+      1375.5,
+      360.5
+     ],
+     [
+      1375.5,
+      363.3
+     ],
+     [
+      1376.2,
+      348.6
+     ],
+     [
+      1376.2,
+      350.7
+     ],
+     [
+      1376.9,
+      340.9
+     ],
+     [
+      1376.9,
+      348.6
+     ],
+     [
+      1376.9,
+      354.2
+     ],
+     [
+      1377.6,
+      349.3
+     ],
+     [
+      1377.6,
+      358.4
+     ],
+     [
+      1377.6,
+      360.5
+     ],
+     [
+      1377.6,
+      361.2
+     ],
+     [
+      1378.3,
+      351.4
+     ],
+     [
+      1378.3,
+      352.8
+     ],
+     [
+      1378.3,
+      358.4
+     ],
+     [
+      1378.3,
+      360.5
+     ],
+     [
+      1378.3,
+      362.6
+     ],
+     [
+      1379,
+      357
+     ],
+     [
+      1379,
+      359.1
+     ],
+     [
+      1379,
+      359.8
+     ],
+     [
+      1379,
+      360.5
+     ],
+     [
+      1379,
+      364
+     ],
+     [
+      1379.7,
+      357.7
+     ],
+     [
+      1379.7,
+      361.9
+     ],
+     [
+      1379.7,
+      363.3
+     ],
+     [
+      1379.7,
+      364
+     ],
+     [
+      1379.7,
+      367.5
+     ],
+     [
+      1380.4,
+      353.5
+     ],
+     [
+      1380.4,
+      360.5
+     ],
+     [
+      1380.4,
+      361.9
+     ],
+     [
+      1380.4,
+      365.4
+     ],
+     [
+      1381.1,
+      339.5
+     ],
+     [
+      1381.1,
+      359.1
+     ],
+     [
+      1381.1,
+      360.5
+     ],
+     [
+      1381.1,
+      361.2
+     ],
+     [
+      1381.8,
+      356.3
+     ],
+     [
+      1381.8,
+      360.5
+     ],
+     [
+      1381.8,
+      363.3
+     ],
+     [
+      1381.8,
+      365.4
+     ],
+     [
+      1381.8,
+      366.1
+     ],
+     [
+      1382.5,
+      350
+     ],
+     [
+      1382.5,
+      355.6
+     ],
+     [
+      1382.5,
+      359.1
+     ],
+     [
+      1382.5,
+      362.6
+     ],
+     [
+      1382.5,
+      366.8
+     ],
+     [
+      1383.2,
+      341.6
+     ],
+     [
+      1383.2,
+      364.7
+     ],
+     [
+      1383.9,
+      350.7
+     ],
+     [
+      1383.9,
+      364
+     ],
+     [
+      1384.6,
+      345.1
+     ],
+     [
+      1384.6,
+      362.6
+     ],
+     [
+      1385.3,
+      319.9
+     ],
+     [
+      1386,
+      318.5
+     ],
+     [
+      1386,
+      359.1
+     ],
+     [
+      1386,
+      362.6
+     ],
+     [
+      1386,
+      364
+     ],
+     [
+      1386.7,
+      315
+     ],
+     [
+      1386.7,
+      317.8
+     ],
+     [
+      1386.7,
+      359.1
+     ],
+     [
+      1386.7,
+      364
+     ],
+     [
+      1386.7,
+      364.7
+     ],
+     [
+      1386.7,
+      367.5
+     ],
+     [
+      1387.4,
+      320.6
+     ],
+     [
+      1387.4,
+      364
+     ],
+     [
+      1387.4,
+      364.7
+     ],
+     [
+      1388.1,
+      315.7
+     ],
+     [
+      1388.1,
+      357.7
+     ],
+     [
+      1388.1,
+      366.8
+     ],
+     [
+      1388.8,
+      303.1
+     ],
+     [
+      1388.8,
+      317.1
+     ],
+     [
+      1389.5,
+      302.4
+     ],
+     [
+      1389.5,
+      322
+     ],
+     [
+      1389.5,
+      359.1
+     ],
+     [
+      1389.5,
+      360.5
+     ],
+     [
+      1390.2,
+      317.1
+     ],
+     [
+      1390.2,
+      322.7
+     ],
+     [
+      1390.2,
+      323.4
+     ],
+     [
+      1390.2,
+      335.3
+     ],
+     [
+      1390.2,
+      357
+     ],
+     [
+      1390.2,
+      357.7
+     ],
+     [
+      1390.2,
+      358.4
+     ],
+     [
+      1390.2,
+      359.1
+     ],
+     [
+      1390.9,
+      307.3
+     ],
+     [
+      1390.9,
+      323.4
+     ],
+     [
+      1390.9,
+      333.9
+     ],
+     [
+      1390.9,
+      358.4
+     ],
+     [
+      1391.6,
+      303.8
+     ],
+     [
+      1391.6,
+      315
+     ],
+     [
+      1391.6,
+      316.4
+     ],
+     [
+      1391.6,
+      335.3
+     ],
+     [
+      1391.6,
+      358.4
+     ],
+     [
+      1392.3,
+      323.4
+     ],
+     [
+      1392.3,
+      328.3
+     ],
+     [
+      1392.3,
+      329
+     ]
+    ]
+   },
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/3/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/3/satz"
+    },
+    "q": [
+     "Al Jazeera"
+    ],
+    "f": null,
+    "p": [
+     [
+      1346.1,
+      289.1
+     ],
+     [
+      1369.2,
+      336
+     ],
+     [
+      1371.3,
+      350.7
+     ],
+     [
+      1372.7,
+      333.2
+     ],
+     [
+      1372.7,
+      333.9
+     ],
+     [
+      1373.4,
+      339.5
+     ],
+     [
+      1374.8,
+      334.6
+     ],
+     [
+      1375.5,
+      348.6
+     ],
+     [
+      1375.5,
+      352.8
+     ],
+     [
+      1376.2,
+      350.7
+     ],
+     [
+      1376.2,
+      351.4
+     ],
+     [
+      1376.2,
+      353.5
+     ],
+     [
+      1376.2,
+      354.2
+     ],
+     [
+      1376.2,
+      355.6
+     ],
+     [
+      1376.2,
+      357.7
+     ],
+     [
+      1376.2,
+      358.4
+     ],
+     [
+      1376.9,
+      355.6
+     ],
+     [
+      1376.9,
+      357
+     ],
+     [
+      1376.9,
+      361.9
+     ],
+     [
+      1377.6,
+      352.8
+     ],
+     [
+      1377.6,
+      356.3
+     ],
+     [
+      1377.6,
+      357.7
+     ],
+     [
+      1377.6,
+      358.4
+     ],
+     [
+      1377.6,
+      360.5
+     ],
+     [
+      1377.6,
+      361.2
+     ],
+     [
+      1378.3,
+      352.1
+     ],
+     [
+      1378.3,
+      352.8
+     ],
+     [
+      1378.3,
+      361.9
+     ],
+     [
+      1378.3,
+      362.6
+     ],
+     [
+      1379,
+      355.6
+     ],
+     [
+      1379,
+      357
+     ],
+     [
+      1379,
+      357.7
+     ],
+     [
+      1379,
+      359.1
+     ],
+     [
+      1379,
+      359.8
+     ],
+     [
+      1379,
+      361.2
+     ],
+     [
+      1379,
+      361.9
+     ],
+     [
+      1379,
+      363.3
+     ],
+     [
+      1379.7,
+      347.9
+     ],
+     [
+      1379.7,
+      354.2
+     ],
+     [
+      1379.7,
+      357.7
+     ],
+     [
+      1379.7,
+      361.2
+     ],
+     [
+      1379.7,
+      361.9
+     ],
+     [
+      1379.7,
+      362.6
+     ],
+     [
+      1379.7,
+      365.4
+     ],
+     [
+      1380.4,
+      354.9
+     ],
+     [
+      1380.4,
+      356.3
+     ],
+     [
+      1380.4,
+      361.2
+     ],
+     [
+      1380.4,
+      364
+     ],
+     [
+      1380.4,
+      364.7
+     ],
+     [
+      1380.4,
+      365.4
+     ],
+     [
+      1381.1,
+      339.5
+     ],
+     [
+      1381.1,
+      361.2
+     ],
+     [
+      1381.8,
+      360.5
+     ],
+     [
+      1381.8,
+      361.9
+     ],
+     [
+      1381.8,
+      364.7
+     ],
+     [
+      1381.8,
+      366.1
+     ],
+     [
+      1382.5,
+      345.8
+     ],
+     [
+      1382.5,
+      359.8
+     ],
+     [
+      1382.5,
+      361.2
+     ],
+     [
+      1382.5,
+      362.6
+     ],
+     [
+      1382.5,
+      364
+     ],
+     [
+      1383.2,
+      345.8
+     ],
+     [
+      1383.9,
+      349.3
+     ],
+     [
+      1383.9,
+      367.5
+     ],
+     [
+      1383.9,
+      368.2
+     ],
+     [
+      1384.6,
+      347.9
+     ],
+     [
+      1386,
+      370.3
+     ],
+     [
+      1387.4,
+      318.5
+     ],
+     [
+      1389.5,
+      322
+     ],
+     [
+      1389.5,
+      325.5
+     ],
+     [
+      1390.2,
+      324.8
+     ],
+     [
+      1390.9,
+      321.3
+     ],
+     [
+      1391.6,
+      320.6
+     ],
+     [
+      1391.6,
+      326.2
+     ],
+     [
+      1391.6,
+      350.7
+     ],
+     [
+      1393,
+      348.6
+     ],
+     [
+      1394.4,
+      322.7
+     ],
+     [
+      1395.1,
+      328.3
+     ],
+     [
+      1395.8,
+      333.9
+     ],
+     [
+      1395.8,
+      347.9
+     ],
+     [
+      1396.5,
+      333.2
+     ],
+     [
+      1396.5,
+      333.9
+     ],
+     [
+      1397.2,
+      321.3
+     ],
+     [
+      1397.9,
+      322.7
+     ],
+     [
+      1397.9,
+      331.8
+     ],
+     [
+      1397.9,
+      334.6
+     ],
+     [
+      1398.6,
+      331.1
+     ],
+     [
+      1400,
+      324.1
+     ],
+     [
+      1400.7,
+      331.8
+     ],
+     [
+      1402.1,
+      316.4
+     ],
+     [
+      1402.1,
+      324.1
+     ],
+     [
+      1418.9,
+      304.5
+     ]
+    ]
+   },
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/4/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/4/satz"
+    },
+    "q": [
+     "AFP über Malay Mail",
+     "Telangana Today"
+    ],
+    "f": null,
+    "p": [
+     [
+      1376.2,
+      351.4
+     ],
+     [
+      1376.9,
+      353.5
+     ],
+     [
+      1377.6,
+      358.4
+     ],
+     [
+      1377.6,
+      361.9
+     ],
+     [
+      1378.3,
+      362.6
+     ],
+     [
+      1379,
+      360.5
+     ],
+     [
+      1379,
+      361.2
+     ],
+     [
+      1379.7,
+      347.9
+     ],
+     [
+      1380.4,
+      360.5
+     ],
+     [
+      1380.4,
+      364.7
+     ],
+     [
+      1381.1,
+      312.2
+     ],
+     [
+      1395.8,
+      350
+     ],
+     [
+      1397.9,
+      334.6
+     ],
+     [
+      1398.6,
+      333.9
+     ]
+    ]
+   }
+  ],
+  "tote": [
+   {
+    "k": "Zivilisten",
+    "t": {
+     "$": "/text/eckdaten/zivil/text"
+    },
+    "h": ""
+   },
+   {
+    "k": "Soldaten und Kämpfer",
+    "t": {
+     "$": "/text/eckdaten/soldaten/text"
+    },
+    "h": ""
+   }
+  ],
+  "totq": [
+   "UCDP",
+   "The Wire"
+  ],
+  "zeitraum": "Januar 1989 bis November 2026, Kämpfe und Angriffe der Maoisten in ganz Indien",
+  "anm": {
+   "$": "/text/eckdaten/anmerkung"
+  },
+  "totst": {
+   "$": "/text/eckdaten/stand"
+  },
+  "narr": [
+   {
+    "n": "Indien",
+    "t": {
+     "$": "/text/narrative/0/konflikt/text"
+    },
+    "q": [
+     "AFP über Malay Mail"
+    ]
+   },
+   {
+    "n": "Maoisten",
+    "t": {
+     "$": "/text/narrative/1/konflikt/text"
+    },
+    "q": [
+     "Kommunistische Partei Indiens über BannedThought"
+    ]
+   }
+  ],
+  "n": [
+   [
+    "Naxalbari",
+    1407,
+    302.4
+   ],
+   [
+    "Dantewada",
+    1380.7,
+    358.1
+   ],
+   [
+    "Narayanpur",
+    1379.3,
+    352.2
+   ],
+   [
+    "Kanker",
+    1380,
+    348.2
+   ]
+  ],
+  "alt": {
+   "$": "/text/alt"
+  },
+  "vl": {
+   "$": "/text/vl"
+  },
+  "vo": {
+   "$": "/text/vo"
+  }
+ },
+ "suche": {
+  "g": [
+   "Indien",
+   "Maoisten"
+  ],
+  "w": "Adivasi Amit Anwältin Aufklärung Bastar Bodenschätzen Bruder Bürgerrechtler Chhattisgarh Chinnari Datenbank Delhi Einsatzes Fremden Ganapathy Ganze Gefechte Gefechten Generalsekretär Gera Gutta Hauptfeind Ihren Informanten Kanker Kommunistische Kommunistischen Maoist Maoisten Mitkämpfen Naxalbari Naxaliten Offensive PUCL Revolution SATP Scroll Shah Shalini Sharma Sieg Sonuram Strafverfahren Stützpunkten Sundam Tarlaguda Telangana Umesh Ureinwohnern Versöhnung Verteidigungskrieg Vierteljahrhundert Vijay Volkskrieg Wald Wire Wälder Wäldern Zentralindien Zentralindiens Zweck"
+ }
+}

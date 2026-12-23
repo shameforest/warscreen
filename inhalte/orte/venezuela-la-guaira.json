@@ -1,0 +1,879 @@
+{
+ "id": "venezuela-la-guaira",
+ "text": {
+  "id": "venezuela-la-guaira",
+  "name": "Venezuela, La Guaira nach dem Erdbeben",
+  "land": "Venezuela",
+  "region": "Lateinamerika und Karibik",
+  "lat": 10.6,
+  "lon": -66.9,
+  "alltag_land": "Venezuela",
+  "art": "versorgung",
+  "art2": "herrschaft",
+  "kurz": "Ein halbes Jahr nach zwei schweren Erdbeben will Venezuelas Regierung alle Notlager an der Küste schließen, doch viele Familien haben noch keine Wohnung.",
+  "beginn_jahr": 2026,
+  "dauer_worte": "Ein halbes Jahr: vom Sommeranfang bis Weihnachten",
+  "reichweite": "region",
+  "verlauf": {
+   "wo": "Venezuela liegt im Norden von Südamerika. La Guaira ist die Küste bei der Hauptstadt Caracas.",
+   "worum": "Nach zwei schweren Erdbeben warten viele Familien noch immer auf eine Wohnung.",
+   "menschen": "Manche leben in Zelten, andere bei Verwandten. Angehörige suchen selbst nach Vermissten.",
+   "bleibt": "Es gibt noch nicht genug Wohnungen. Ein Bewohner sagt, Kredite seien schwer zu bekommen.",
+   "gruppen": [
+    {
+     "k": "regierung",
+     "typ": "regierung",
+     "name": "Regierung von Venezuela",
+     "wer": "Delcy Rodríguez führt sie vorübergehend, seit Anfang 2026.",
+     "will": "Sie verspricht jeder Familie aus den Lagern noch 2026 eine Wohnung.",
+     "q": [
+      7,
+      3
+     ],
+     "helfer": [
+      {
+       "wer": "Vereinigte Staaten (USA)",
+       "womit": "Sie versprachen viel Geld für Nothilfe nach dem Beben.",
+       "grund": "Präsident Trump sagte: Das Land ist bereit und fähig zu helfen.",
+       "eigen": "Sie helfen laut Berichten vor allem politisch wichtigen Ländern. Trump spricht auch vom Öl.",
+       "q": [
+        11,
+        12
+       ],
+       "kurz": "USA",
+       "ab": 2026
+      },
+      {
+       "wer": "Kolumbien",
+       "womit": "Das Nachbarland schickte Retter, viele Hilfsgüter und ein Feldkrankenhaus.",
+       "grund": null,
+       "eigen": null,
+       "q": [
+        7
+       ],
+       "kurz": "Kolumbien",
+       "ab": 2026
+      },
+      {
+       "wer": "Deutschland",
+       "womit": "Es gab Geld für Nothilfe. Die Bundeswehr flog Retter und Hilfsgüter ins Land.",
+       "grund": "Deutschlands Regierung sagt allgemein: Helfen entspricht deutschen Werten und Interessen. Wer Hilfe hat, muss seltener fliehen.",
+       "eigen": null,
+       "q": [
+        9,
+        10,
+        13
+       ],
+       "kurz": "Deutschland",
+       "ab": 2026
+      }
+     ],
+     "anders": {
+      "text": "Amerikanische Soldaten nahmen im Januar 2026 Präsident Maduro mit. Die Regierung nennt das Entführung. Ein Fachmann sagt: Viele fürchten um Venezuelas Selbstbestimmung.",
+      "q": [
+       7,
+       12
+      ]
+     }
+    },
+    {
+     "k": "familien",
+     "typ": "menschen",
+     "name": "Familien nach dem Beben",
+     "wer": "Menschen in La Guaira, die ihr Zuhause verloren haben.",
+     "will": "Viele helfen sich gegenseitig in einem eigenen Netzwerk.",
+     "q": [
+      1
+     ],
+     "helfer": [
+      {
+       "wer": "Vereinte Nationen",
+       "womit": "Ihre Organisation für Migration hilft Menschen in den Lagern.",
+       "grund": "Das ist Auftrag der Vereinten Nationen: Ihre Charta verlangt, Frieden zu sichern und bei Not zusammenzuarbeiten.",
+       "eigen": null,
+       "q": [
+        5,
+        14
+       ],
+       "kurz": "Vereinte Nationen",
+       "ab": 2026
+      },
+      {
+       "wer": "Nachbarn und Angehörige",
+       "womit": "Sie gruben als Erste mit den Händen nach Verschütteten.",
+       "grund": null,
+       "eigen": null,
+       "q": [
+        4,
+        7
+       ],
+       "kurz": "Nachbarn",
+       "ab": 2026
+      }
+     ],
+     "anders": null
+    },
+    {
+     "k": "amnesty",
+     "typ": "helfer",
+     "name": "Menschenrechtler",
+     "wer": "Die Organisation Amnesty International. Sie hat mit Betroffenen gesprochen.",
+     "will": "Sie sagt, die Hilfe kam spät und war schlecht abgestimmt.",
+     "q": [
+      4
+     ],
+     "helfer": [],
+     "anders": null
+    }
+   ],
+   "stationen": [
+    {
+     "jahr": "1999",
+     "satz": "Nach Erdrutschen baut der Staat neue Häuser an der Küste. Manche stürzen später beim Beben ein.",
+     "warum": null,
+     "q": [
+      7
+     ],
+     "lage": [],
+     "nr": "0",
+     "text": "In La Guaira, an der Küste bei Caracas, gibt es 1999 schwere Erdrutsche. Danach baut der Staat dort neue Häuser. Manche davon stürzen später beim Beben ein [7]."
+    },
+    {
+     "jahr": "2026",
+     "satz": "Amerikanische Soldaten nehmen den Präsidenten gefangen. Eine Nachfolgerin regiert vorübergehend.",
+     "warum": null,
+     "q": [
+      7
+     ],
+     "lage": [],
+     "nr": "1",
+     "text": "Nach zehn Krisenjahren ist der Staat schwach. Im Januar 2026 nehmen US-Soldaten Präsident Nicolás Maduro gefangen. Delcy Rodríguez regiert seither übergangsweise [7]."
+    },
+    {
+     "jahr": "2026",
+     "satz": "Die Erde bebt zweimal kurz nacheinander. Häuser stürzen ein, Nachbarn graben nach Verschütteten.",
+     "warum": null,
+     "q": [
+      5,
+      7,
+      4
+     ],
+     "lage": [
+      [
+       "amnesty",
+       "streit",
+       "regierung"
+      ]
+     ],
+     "nr": "2",
+     "beginn": "Zwei schwere Erdbeben",
+     "text": "Am 24. Juni bebt die Erde zweimal kurz nacheinander, mit Stärke 7,2 und 7,5. Häuser stürzen ein, Nachbarn graben nach Verschütteten [5][7]. Amnesty nennt die staatliche Hilfe spät und schlecht abgestimmt, die Regierung widerspricht [4][7]."
+    },
+    {
+     "jahr": "2026",
+     "satz": "Die Regierung will alle Notlager schließen. Viele Familien haben aber noch keine Wohnung.",
+     "warum": "Sie sagt, bis Jahresende könne jede Familie aus den Lagern umziehen.",
+     "q": [
+      2,
+      3,
+      1,
+      4
+     ],
+     "lage": [
+      [
+       "regierung",
+       "hilfe",
+       "familien"
+      ],
+      [
+       "amnesty",
+       "streit",
+       "regierung"
+      ]
+     ],
+     "nr": "3",
+     "text": "Mehr als 20.000 Menschen kamen in Lagern unter [7]. Die Regierung will diese bis Jahresende schließen. Viele Familien haben aber noch keine Wohnung [1][2][3][4]."
+    },
+    {
+     "jahr": "7. Dezember 2026",
+     "satz": "Die Regierung übergibt 520 neue Wohnungen in Caracas und drei weiteren Bundesstaaten.",
+     "warum": null,
+     "q": [
+      3
+     ],
+     "lage": [
+      [
+       "regierung",
+       "hilfe",
+       "familien"
+      ]
+     ],
+     "nr": "n0",
+     "text": "Anfang Dezember übergibt die Regierung 520 neue Wohnungen in Caracas und drei weiteren Bundesstaaten [3]."
+    },
+    {
+     "jahr": "21. Dezember 2026",
+     "satz": "In Catia La Mar brennt ein Lager, in dem 32 Familien leben. Laut Zivilschutz wird niemand verletzt.",
+     "warum": null,
+     "q": [
+      6
+     ],
+     "lage": [],
+     "nr": "n1",
+     "text": "Andere warten weiter im Lager. In Catia La Mar brennt eines, in dem 32 Familien leben. Laut Zivilschutz wird niemand verletzt [6]."
+    }
+   ]
+  },
+  "entstehung": "Am 24. Juni 2026 bebte in Nordvenezuela zweimal kurz nacheinander die Erde, mit den Stärken 7,2 und 7,5 [5]. Besonders traf es La Guaira, den Küstenstaat bei der Hauptstadt Caracas. Dort stürzten Ferienwohnungen ein und Sozialbauten, die der Staat nach den Erdrutschen von 1999 errichtet hatte [7]. Der Staat war nach zehn Krisenjahren schwach. Im Januar hatten US-Soldaten Präsident Nicolás Maduro gefangen genommen, seither regiert Delcy Rodríguez übergangsweise [7]. Zuerst gruben Nachbarn nach Verschütteten [7]. Amnesty International wirft den Behörden nach Gesprächen mit Betroffenen vor, spät und schlecht abgestimmt geholfen zu haben [4]. Rodríguez sagt, der Staat habe sofort reagiert [7]. Mehr als 20.000 Menschen kamen in Lagern unter [7], etwa in Schulen und auf Sportanlagen [4].",
+  "stand": "Am 21. Dezember 2026 brannte in Catia La Mar im Bundesstaat La Guaira ein Lager, in dem 32 Familien lebten. Laut Zivilschutz wurde niemand verletzt, die Familien sollen in Übergangswohnungen ziehen [6]. Bis zum 31. Dezember will die Regierung alle Lager schließen [2]. Am 7. Dezember übergab Rodríguez 520 neue Wohnungen in Caracas und drei weiteren Bundesstaaten [3]. Am 19. Dezember berichtete die Zeitung El Diario, dass Betroffene weiter auf Wohnungen warten. Manche leben in Zelten, andere zahlen Miete oder wohnen bei Verwandten und Freunden [1]. Der Gouverneur meldete im November mehr als zwei Drittel des Schutts als geräumt [2]. Ein Bewohner klagt über Reste in Kellern und Staub, der krank mache [1]. Auch Kredite seien schwer zu bekommen: Ihm selbst wurde einer zunächst verweigert, weil sein Haus amtlich nur als unbewohnbar gilt und nicht als eingestürzt [1].",
+  "stand_datum": "2026-12-21",
+  "ausblick": "Nach dem 31. Dezember 2026 zeigt sich, ob die Familien in feste Wohnungen kommen oder nur in weitere Übergangslösungen. Die Regierung nennt die Umzüge freiwillig [3]. Ab 2027 will die UN-Organisation für Migration vor allem Häuser instand setzen [5]. Ein Netzwerk von Überlebenden erwartet im Februar oder März eigene Untersuchungen [1]. Gute Zeichen wären veröffentlichte Bodengutachten und eine Liste der Vermissten. Schlecht wäre, wenn Familien in rissige Häuser zurückkehren müssten.",
+  "umstritten": "Wie viele Menschen vermisst werden, ist offen: Die nationale Regierung nannte im Juni 157 [8], der Gouverneur später 1.579 allein für La Guaira, Listen von Bürgern enthalten über 41.000 Meldungen mit Fehlern und Doppelungen [4]. Für die Lager fehlt eine unabhängig geprüfte Zahl vom Dezember.",
+  "blickwinkel": [
+   {
+    "wer": "José Luis Farías, Bewohner von La Guaira, dessen Haus beschädigt ist",
+    "sicht": "Anträge auf Kredit muss er in Caracas stellen, seiner wurde zunächst abgelehnt. Mit anderen Überlebenden hat er sich in einem Netzwerk mit dreißig Arbeitsgruppen organisiert. Er bittet die Medien, weiter hinzusehen.",
+    "q": [
+     1
+    ]
+   },
+   {
+    "wer": "Übergangsregierung von Delcy Rodríguez",
+    "sicht": "Noch vor Jahresende soll jede Familie aus den Lagern in eine eigene Wohnung ziehen können. Neben Neubauten gebe es Hilfe bei der Miete, beim Kauf gebrauchter Wohnungen und bei Reparaturen.",
+    "q": [
+     3
+    ]
+   },
+   {
+    "wer": "Amnesty International",
+    "sicht": "Die Behörden hätten Betroffene erfasst, ihnen aber nicht erklärt, wer wann eine Wohnung bekommt. Ein Gesetz gegen unabhängige Organisationen erschwere die Hilfe zusätzlich. Angehörige suchten ihre Vermissten auf eigene Faust.",
+    "q": [
+     4
+    ]
+   }
+  ],
+  "groesse": [
+   {
+    "worte": "Fünf Wochen vor der Schließung der Lager in La Guaira hatte fast die Hälfte der Familien dort noch keine andere Unterkunft.",
+    "beleg": {
+     "zahl": "rund 1.800 von 4.046 Familien",
+     "bezug": "4.046 Familien in Lagern minus 2.219 umgezogene = 1.827, das sind 45 Prozent; Angabe des Gouverneurs, nicht unabhängig geprüft",
+     "stand": "2026-11-24",
+     "q": [
+      2
+     ]
+    }
+   },
+   {
+    "worte": "Mehr als jedes sechste überprüfte Gebäude gilt als hochgefährlich.",
+    "beleg": {
+     "zahl": "11.001 von 60.785 untersuchten Gebäuden",
+     "bezug": "11.001 ÷ 60.785 = 18 Prozent; Regierungsangaben für alle Erdbebengebiete, wiedergegeben von der UN-Organisation für Migration",
+     "stand": "2026-08-24",
+     "q": [
+      5
+     ]
+    }
+   },
+   {
+    "worte": "Ende Oktober lebten noch so viele Menschen in Notlagern, wie eine kleinere deutsche Stadt Einwohner hat.",
+    "beleg": {
+     "zahl": "23.901 Menschen in 107 Lagern und ähnlichen Unterkünften",
+     "bezug": "alle Erdbebengebiete, nicht nur La Guaira; Zählung der UN-Organisation für Migration",
+     "stand": "2026-10-31",
+     "q": [
+      5
+     ]
+    }
+   }
+  ],
+  "warum": {
+   "text": "Im Juni und Juli 2026 waren die Beben auch in Deutschland eine große Nachricht, die Bundeswehr flog Hilfe ein. Am 17. Juli endete ihr Einsatz [9]. Inzwischen geht es in Berichten aus Venezuela vor allem um die Macht nach Maduros Festnahme: um Öl, die Rückkehr der Opposition und Begnadigungen, so auf der Themenseite der Tagesschau. Dass Notlager zum Jahresende schließen, ist dagegen ein Verwaltungstermin ohne neue Bilder. Auch Zahlen fehlen: Noch im Dezember stammten die neuesten amtlichen Opferzahlen vom 24. August [5], die Menschenrechtsorganisation Provea forderte schon im September neue [8].",
+   "gruende": [
+    "ueberlagerung",
+    "anlass",
+    "zahlen"
+   ],
+   "art": "einschätzung"
+  },
+  "deutschland": {
+   "text": "Die Bundeswehr brachte ab dem 26. Juni 2026 rund 131 Tonnen Hilfsgüter und Material sowie 300 Einsatzkräfte ins Land [9]. Deutschland gab zusätzlich 5,5 Millionen Euro, unter anderem über einen UN-Fonds, Caritas und Diakonie. Die Diakonie Katastrophenhilfe plant Hilfe bis 2029 [10]."
+  },
+  "deutsch_lesen": [
+   {
+    "medium": "Euronews",
+    "titel": "Erneutes Beben erschüttert Caracas: Einwohner fliehen auf die Straßen",
+    "datum": "2026-12-11",
+    "url": "https://de.euronews.com/2026/12/11/erneutes-beben-erschuttert-caracas-einwohner-fliehen-auf-die-strassen"
+   },
+   {
+    "medium": "deutschland.de",
+    "titel": "Venezuela: Deutsche Hilfe nach dem Erdbeben",
+    "datum": "2026-09-04",
+    "url": "https://www.deutschland.de/de/venezuela-deutsche-hilfe-nach-dem-erdbeben"
+   }
+  ],
+  "echo": {
+   "bundestag": {
+    "n": 72,
+    "titel": "„Venezuela“"
+   },
+   "wiki": {
+    "n": 2784,
+    "titel": "Erdbeben in Venezuela 2026"
+   }
+  },
+  "quellen": [
+   {
+    "n": 1,
+    "titel": "Afectados por el doble terremoto en La Guaira denunciaron que siguen sin respuestas sobre la reconstrucción",
+    "hrsg": "El Diario",
+    "datum": "2026-12-19",
+    "url": "https://eldiario.com/2026/12/19/afectados-terremotos-en-la-guaira/",
+    "typ": "betroffene",
+    "kontext": "Unabhängige Zeitung aus Caracas, gibt ein Radiogespräch mit einem Betroffenen wieder"
+   },
+   {
+    "n": 2,
+    "titel": "Venezuela Wants Quake Camps Closed by Dec 31",
+    "hrsg": "The Rio Times",
+    "datum": "2026-11-26",
+    "url": "https://www.riotimesonline.com/venezuela-quake-camps-december-31-deadline/",
+    "typ": "medien",
+    "kontext": "Zeitung aus Brasilien, wertet Angaben des Gouverneurs aus und nennt sie ungeprüft"
+   },
+   {
+    "n": 3,
+    "titel": "Presidenta (E) Delcy Rodríguez entrega 520 viviendas a damnificados del doblete sísmico",
+    "hrsg": "teleSUR",
+    "datum": "2026-12-07",
+    "url": "https://www.telesurtv.net/venezuela-delcy-rodriguez-viviendas/",
+    "typ": "staat",
+    "kontext": "Vom venezolanischen Staat getragener Sender, gibt die Sicht der Regierung wieder"
+   },
+   {
+    "n": 4,
+    "titel": "Venezuela: A tres meses del doble terremoto sigue ausente una respuesta centrada en derechos humanos",
+    "hrsg": "Amnesty International",
+    "datum": "2026-09-23",
+    "url": "https://www.amnesty.org/es/latest/news/2026/09/venezuela-a-tres-meses-del-doble-terremoto-sigue-ausente-una-respuesta-centrada-en-derechos-humanos/",
+    "typ": "ngo",
+    "kontext": "Beruht auf Gesprächen mit 21 Betroffenen; die Organisation prüft, ob Staaten Menschenrechte achten"
+   },
+   {
+    "n": 5,
+    "titel": "IOM Venezuela Flash Appeal: 2026 Earthquake Response (July – December 2026)",
+    "hrsg": "Internationale Organisation für Migration (IOM)",
+    "datum": "2026-12-03",
+    "url": "https://reliefweb.int/report/venezuela-bolivarian-republic/iom-venezuela-flash-appeal-2026-earthquake-response-july-december-2026-0",
+    "typ": "un",
+    "kontext": "Spendenaufruf der UN-Organisation, nutzt auch Zahlen der venezolanischen Regierung"
+   },
+   {
+    "n": 6,
+    "titel": "Incendio en campamento de damnificados en La Guaira deja 32 familias afectadas",
+    "hrsg": "El Informador Venezuela",
+    "datum": "2026-12-22",
+    "url": "https://elinformadorve.com/22/12/2026/actualidad/incendio-en-campamento-de-damnificados-en-la-guaira-deja-32-familias-afectadas",
+    "typ": "medien",
+    "kontext": "Regionale Nachrichtenseite, stützt sich auf Zivilschutz und Gouverneur"
+   },
+   {
+    "n": 7,
+    "titel": "Venezuela: crónica de un Estado bajo los escombros",
+    "hrsg": "Nueva Sociedad",
+    "datum": "2026-07-15",
+    "url": "https://nuso.org/articulo/venezuela-terremoto-estado-crisis/",
+    "typ": "medien",
+    "kontext": "Reportage einer lateinamerikanischen Zeitschrift für Politik, mit Stimmen aus La Guaira"
+   },
+   {
+    "n": 8,
+    "titel": "Provea exigió actualizar las cifras de muertos y desaparecidos del doble terremoto en Venezuela",
+    "hrsg": "El Diario",
+    "datum": "2026-09-30",
+    "url": "https://eldiario.com/2026/09/30/prozea-exige-actualizacion-cifras-terremoto/",
+    "typ": "medien",
+    "kontext": "Bericht über eine Forderung der venezolanischen Menschenrechtsorganisation Provea"
+   },
+   {
+    "n": 9,
+    "titel": "Venezuela: Bundeswehr flog Rettungskräfte und Hilfsgüter in Erdbebengebiet",
+    "hrsg": "Bundeswehr",
+    "datum": "2026-07-17",
+    "url": "https://www.bundeswehr.de/de/auftrag/weitere-auftraege/internationale-katastrophenhilfe-bundeswehr/venezuala-2026-6121108",
+    "typ": "staat",
+    "kontext": "Die Bundeswehr berichtet über ihren eigenen Einsatz"
+   },
+   {
+    "n": 10,
+    "titel": "Venezuela: Deutsche Hilfe nach dem Erdbeben",
+    "hrsg": "deutschland.de",
+    "datum": "2026-09-04",
+    "url": "https://www.deutschland.de/de/venezuela-deutsche-hilfe-nach-dem-erdbeben",
+    "typ": "staat",
+    "kontext": "Portal im Auftrag des Auswärtigen Amts, stellt deutsche Hilfe vor"
+   },
+   {
+    "n": 11,
+    "titel": "U.S. pledges generous earthquake relief to Venezuela",
+    "hrsg": "NPR",
+    "datum": "2026-06-26",
+    "url": "https://www.npr.org/2026/06/26/nx-s1-5870652/venezuela-earthquake-usaid-u-s-aid",
+    "typ": "medien",
+    "kontext": "Öffentlicher Radiosender in den Vereinigten Staaten. Er lässt auch Kritiker der eigenen Regierung zu Wort kommen."
+   },
+   {
+    "n": 12,
+    "titel": "Earthquake tests growing ties between US, Venezuela",
+    "hrsg": "The Boston Globe / The New York Times",
+    "datum": "2026-06-27",
+    "url": "https://www.bostonglobe.com/2026/06/27/world/us-venezuela-earthquake-tests-growing-ties/",
+    "typ": "medien",
+    "kontext": "Große amerikanische Zeitung, der Text stammt von der New York Times. Er nennt Trumps Worte und die Einschätzung von Fachleuten."
+   },
+   {
+    "n": 13,
+    "titel": "Bericht der Bundesregierung über die deutsche humanitäre Hilfe im Ausland 2022 bis 2025 (Drucksache 21/6500)",
+    "hrsg": "Deutscher Bundestag",
+    "datum": "2026-06-10",
+    "url": "https://dserver.bundestag.de/btd/21/065/2106500.pdf",
+    "typ": "staat",
+    "kontext": "Die Bundesregierung beschreibt ihre eigene Hilfe. Es geht um Hilfe allgemein, nicht um diesen Ort."
+   },
+   {
+    "n": 14,
+    "titel": "Charta der Vereinten Nationen, Kapitel I: Ziele und Grundsätze",
+    "hrsg": "Vereinte Nationen",
+    "datum": "1945-06-26",
+    "url": "https://www.un.org/en/about-us/un-charter/chapter-1",
+    "typ": "un",
+    "kontext": "Gründungsvertrag von 1945. Er nennt die Ziele der Vereinten Nationen, nicht diesen Ort."
+   }
+  ],
+  "opfer": null,
+  "narrative": [
+   {
+    "k": "regierung",
+    "konflikt": {
+     "text": "Die Regierung sagt, der Staat habe sofort geholfen.",
+     "q": [
+      7
+     ]
+    },
+    "ziele": null,
+    "gegner": {
+     "text": "Der Parlamentschef sagt, Politiker im Ausland hätten absichtlich Leute zum Rettungsort gerufen.",
+     "q": [
+      7
+     ]
+    },
+    "unterstuetzer": [
+     {
+      "wer": "Vereinigte Staaten (USA)",
+      "konflikt": null,
+      "ziele": {
+       "text": "Präsident Trump sagte, sein Land sei bereit und fähig zu helfen.",
+       "q": [
+        11,
+        12
+       ]
+      },
+      "gegner": null
+     },
+     {
+      "wer": "Deutschland",
+      "konflikt": null,
+      "ziele": {
+       "text": "Deutschlands Regierung sagt allgemein, Helfen entspreche deutschen Werten und Interessen. Wer Hilfe habe, müsse seltener fliehen.",
+       "q": [
+        9,
+        10,
+        13
+       ]
+      },
+      "gegner": null
+     }
+    ]
+   }
+  ],
+  "befunde": [
+   {
+    "zu": "Regierung von Venezuela",
+    "text": "Retter waren im Einsatz. Betroffene berichten: Hilfe kam spät, zuerst gruben Nachbarn. Beweise für Störer im Ausland nennen unsere Quellen nicht.",
+    "q": [
+     4,
+     7
+    ]
+   },
+   {
+    "zu": "Familien nach dem Beben",
+    "text": "Auch Amnesty sprach mit Betroffenen. Behörden schrieben sie auf, erklärten ihnen oft nicht, wie es weitergeht.",
+    "q": [
+     4
+    ]
+   },
+   {
+    "zu": "Menschenrechtler",
+    "text": "Dass zuerst Nachbarn halfen, sagt auch ein Bericht aus Venezuela. Amnesty sprach nur mit 21 Menschen. Zum Gesetz haben wir nur die Angabe von Amnesty.",
+    "q": [
+     4,
+     7
+    ]
+   }
+  ],
+  "stimmen": [
+   {
+    "wer": "Familien nach dem Beben",
+    "text": "Sie sagen: Monate nach dem Beben warten viele noch auf Antworten und eine Wohnung. Darum helfen sie sich gegenseitig.",
+    "q": [
+     1
+    ]
+   },
+   {
+    "wer": "Menschenrechtler",
+    "text": "Die Organisation sagt: Die Hilfe kam spät und war schlecht abgestimmt. Ein Gesetz behindert unabhängige Helfer.",
+    "q": [
+     4
+    ]
+   },
+   {
+    "wer": "Menschenrechtler",
+    "text": "Sie will, dass der Staat bei der Hilfe die Rechte der Menschen achtet.",
+    "q": [
+     4
+    ]
+   }
+  ],
+  "eckdaten": {
+   "beginn": {
+    "text": "2026",
+    "hinweis": "Zwei schwere Erdbeben",
+    "q": [
+     7
+    ]
+   },
+   "rechte": [
+    {
+     "text": "Amnesty wirft den Behörden vor, spät und schlecht abgestimmt geholfen zu haben.",
+     "q": [
+      4
+     ]
+    }
+   ],
+   "kein": {
+    "text": "Hier geht es nicht um einen Krieg vor Ort",
+    "hinweis": "Hier geht es um die Folgen zweier Erdbeben. Beim Angriff der USA auf Venezuela im Januar 2026 starben laut der Datenbank UCDP rund 80 Menschen, fast alle Kämpfer."
+   },
+   "anmerkung": "",
+   "quellen": {
+    "U": {
+     "hrsg": "UCDP, Universität Uppsala",
+     "titel": "Georeferenced Event Dataset 26.1 und Monatsdaten bis November 2026 (CC BY 4.0), eigene Auswertung",
+     "datum": "2026-11",
+     "url": "https://ucdp.uu.se/downloads/",
+     "kontext": "Forschungsprogramm in Schweden, das seit Jahrzehnten Kriegstote zählt."
+    }
+   },
+   "stand": "2026-12-23"
+  },
+  "zuletzt": [
+   {
+    "d": "2026-12-07",
+    "ort": [
+     "Caracas",
+     570.8,
+     420
+    ],
+    "q": [
+     {
+      "h": "teleSUR",
+      "d": "2026-12-07",
+      "k": "Vom venezolanischen Staat getragener Sender, gibt die Sicht der Regierung wieder",
+      "u": "https://www.telesurtv.net/venezuela-delcy-rodriguez-viviendas/"
+     },
+     {
+      "h": "The Rio Times",
+      "d": "2026-11-26",
+      "k": "Zeitung aus Brasilien, wertet Angaben des Gouverneurs aus und nennt sie ungeprüft",
+      "u": "https://www.riotimesonline.com/venezuela-quake-camps-december-31-deadline/"
+     },
+     {
+      "h": "El Diario",
+      "d": "2026-12-19",
+      "k": "Unabhängige Zeitung aus Caracas, gibt ein Radiogespräch mit einem Betroffenen wieder",
+      "u": "https://eldiario.com/2026/12/19/afectados-terremotos-en-la-guaira/"
+     }
+    ],
+    "st": 4,
+    "satz": {
+     "$": "/text/verlauf/stationen/4/satz"
+    },
+    "mehr": "Bis zum 31. Dezember will sie alle Lager für Betroffene der Erdbeben schließen.",
+    "offen": "Wie viele noch warten. Betroffene berichten, dass sie weiter in Zelten oder bei Verwandten leben."
+   },
+   {
+    "d": "2026-12-21",
+    "ort": [
+     "Catia La Mar",
+     570,
+     419.1
+    ],
+    "q": [
+     {
+      "h": "El Informador Venezuela",
+      "d": "2026-12-22",
+      "k": "Regionale Nachrichtenseite, stützt sich auf Zivilschutz und Gouverneur",
+      "u": "https://elinformadorve.com/22/12/2026/actualidad/incendio-en-campamento-de-damnificados-en-la-guaira-deja-32-familias-afectadas"
+     }
+    ],
+    "st": 5,
+    "satz": "In einem Lager für Betroffene der Erdbeben brennt es. 109 Menschen verlieren ihre Unterkunft.",
+    "mehr": "Der Zivilschutz meldet keine Verletzten. Die 32 Familien sollen in Übergangswohnungen ziehen.",
+    "offen": "Die genaue Ursache. Erste Hinweise deuten auf ein Problem mit dem Strom."
+   }
+  ],
+  "alt": "La Guaira nach dem Erdbeben",
+  "vl": "Venezuela",
+  "vo": "La Guaira nach dem Erdbeben"
+ },
+ "karte": {
+  "id": "venezuela-la-guaira",
+  "name": {
+   "$": "/text/name"
+  },
+  "land": {
+   "$": "/text/land"
+  },
+  "region": {
+   "$": "/text/region"
+  },
+  "art": {
+   "$": "/text/art"
+  },
+  "art2": {
+   "$": "/text/art2"
+  },
+  "kurz": {
+   "$": "/text/kurz"
+  },
+  "stand_datum": {
+   "$": "/text/stand_datum"
+  },
+  "beginn_jahr": {
+   "$": "/text/beginn_jahr"
+  },
+  "x": 570.8,
+  "y": 419.1,
+  "bekannt": false,
+  "krise": "natur",
+  "unter": "Erdbeben",
+  "karte": {
+   "wer": "Kein Kampf zweier Seiten;;Betroffen: Familien in Notlagern",
+   "seit": {
+    "$": "/text/eckdaten/beginn/text"
+   },
+   "warum": "Am 24. Juni 2026 bebte die Erde zweimal, mit Stärke 7,2 und 7,5. Der Staat war nach zehn Krisenjahren schwach. Viele haben noch keine Wohnung, die Lager sollen trotzdem schließen.",
+   "tote": "Keine geprüfte Zahl.",
+   "folgen": "Rund 11.000 von 61.000 geprüften Gebäuden gelten als hochgefährlich."
+  },
+  "folgen": [],
+  "neu": "2026-12-22",
+  "sb": 66,
+  "nz": {
+   "d": "2026-12-21",
+   "k": "Feuer in einem Notlager",
+   "o": "Venezuela, La Guaira"
+  },
+  "alt": {
+   "$": "/text/alt"
+  },
+  "vl": {
+   "$": "/text/vl"
+  },
+  "vo": {
+   "$": "/text/vo"
+  }
+ },
+ "teilen": {
+  "id": "venezuela-la-guaira",
+  "name": {
+   "$": "/text/name"
+  },
+  "land": {
+   "$": "/text/land"
+  },
+  "stand": {
+   "$": "/text/stand_datum"
+  },
+  "x": 570.8,
+  "y": 419.1,
+  "seit": {
+   "$": "/text/eckdaten/beginn/text"
+  },
+  "wer": {
+   "$": "/karte/karte/wer"
+  },
+  "warum": {
+   "$": "/karte/karte/warum"
+  },
+  "worum": {
+   "$": "/text/verlauf/worum"
+  },
+  "q": [
+   "Internationale Organisation für Migration",
+   "Nueva Sociedad",
+   {
+    "$": "/text/blickwinkel/2/wer"
+   }
+  ],
+  "st": [
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/0/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/0/satz"
+    },
+    "q": [
+     "Nueva Sociedad"
+    ],
+    "f": null,
+    "p": []
+   },
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/1/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/1/satz"
+    },
+    "q": [
+     "Nueva Sociedad"
+    ],
+    "f": null,
+    "p": []
+   },
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/2/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/2/satz"
+    },
+    "q": [
+     "Internationale Organisation für Migration",
+     "Nueva Sociedad",
+     {
+      "$": "/text/blickwinkel/2/wer"
+     }
+    ],
+    "f": {
+     "d": "venezuela-la-guaira/2/0",
+     "cap": "La Guaira, 28. Juni 2026: Menschen suchen in zerstörten Häusern.",
+     "von": "U.S. Marines 24MEU by Lance Cpl. Allison White",
+     "liz": "gemeinfrei",
+     "a": 0
+    },
+    "p": []
+   },
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/3/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/3/satz"
+    },
+    "q": [
+     "The Rio Times",
+     "teleSUR",
+     "El Diario",
+     {
+      "$": "/text/blickwinkel/2/wer"
+     }
+    ],
+    "f": null,
+    "p": []
+   },
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/4/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/4/satz"
+    },
+    "q": [
+     "teleSUR"
+    ],
+    "f": null,
+    "p": []
+   },
+   {
+    "j": {
+     "$": "/text/verlauf/stationen/5/jahr"
+    },
+    "s": {
+     "$": "/text/verlauf/stationen/5/satz"
+    },
+    "q": [
+     "El Informador Venezuela"
+    ],
+    "f": null,
+    "p": []
+   }
+  ],
+  "tote": [],
+  "totq": [],
+  "zeitraum": "",
+  "anm": "",
+  "totst": {
+   "$": "/text/eckdaten/stand"
+  },
+  "narr": [
+   {
+    "n": {
+     "$": "/text/verlauf/gruppen/0/name"
+    },
+    "t": {
+     "$": "/text/narrative/0/konflikt/text"
+    },
+    "q": [
+     "Nueva Sociedad"
+    ]
+   }
+  ],
+  "n": [
+   [
+    "Caracas",
+    570.7,
+    420
+   ],
+   [
+    "Caraballeda",
+    571,
+    419.1
+   ],
+   [
+    "Catia La Mar",
+    570,
+    419.1
+   ]
+  ],
+  "alt": {
+   "$": "/text/alt"
+  },
+  "vl": {
+   "$": "/text/vl"
+  },
+  "vo": {
+   "$": "/text/vo"
+  }
+ },
+ "suche": {
+  "g": [
+   "Regierung von Venezuela",
+   "Menschenrechtler"
+  ],
+  "w": "Amerikanische Anträge Antworten Arbeitsgruppen Beben Begnadigungen Besonders Bodengutachten Bürgern Caracas Caritas Catia Darum Delcy Diakonie Diario Doppelungen Einsatzkräfte Erdbebengebiete Erde Erdrutschen Erste Farías Faust Fehlern Feldkrankenhaus Ferienwohnungen Freunden Fünf Gebäude Gebäuden Gouverneurs Guaira Händen José Katastrophenhilfe Kauf Kellern Kredite Krisenjahren Küstenstaat Listen Luis Maduro Maduros Miete Nachfolgerin Neben Netzwerk Neubauten Nicolás Noch Nordvenezuela Notlager Notlagern Opferzahlen Parlamentschef Provea Regierungsangaben Reparaturen Reste Retter Rettungsort Rodríguez Schlecht Schließung Schutts Sommeranfang Sozialbauten Sportanlagen Staub Stärken Störer Themenseite Tonnen UN-Fonds US-Soldaten Umzüge Venezuela Venezuelas Verschütteten Verwaltungstermin Wohnung Zivilschutz Übergangslösungen Übergangsregierung Übergangswohnungen Überlebenden"
+ }
+}
