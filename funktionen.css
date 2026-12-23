@@ -868,6 +868,15 @@ summary u{white-space:nowrap}
 @media(max-width:380px){.fs1 .ft .fj:not(.sj):not(.sgz){font-size:29px}.fs1 .ft .fj.sgz{font-size:41px}}
 @media(max-height:799px) and (max-width:699px){.ft.sm.offen .fsz{padding:10px 14px;font-size:18px;line-height:1.28}.ft.sm .szr .fsz{font-size:19px}}
 #film .ft.fzl0 .fj,.stl p{flex-wrap:wrap}
+.samk.n9{grid-template-columns:repeat(9,minmax(0,1fr))}.saml h4{font-size:17px;margin:0;padding:8px 0 2px}
+.ezk{display:flex;align-items:center;gap:10px;min-width:0}.ezk i{display:grid;place-items:center;width:40px;height:40px;border-radius:50%;background:var(--akz);flex:none}.ezk i:is(.menschen,.helfer){background:var(--blau)}.ezk i.ausland{background:#fff}.ezk .ik{width:24px;height:24px;fill:#141414}.ezk .fwer{font-size:clamp(17px,1.6vw,22px);line-height:1.2;font-weight:800;min-width:0;flex:1}.szr .ezk{padding-bottom:8px;color:#141414}.szr .ezk i.ausland{background:#141414}.szr .ezk i.ausland .ik{fill:#fff}
+.ezl{display:grid;gap:16px;width:min(760px,100%)}.ezl .ezk .fwer{font-size:clamp(20px,2.2vw,30px)}.ezl .ezk i{width:52px;height:52px}.ezl .ezk .ik{width:31px;height:31px}.ezl small{display:block;padding:4px 0 0 62px;font-size:15px;color:#c9c9c9}.ezl .leer .ezk i,.szr.leer .ezk i{background:none;border:2px dashed #9a9a9a}.ezl .leer .ik{fill:#fff}
+.szr.leer{background:none;border:3px dashed #9a9a9a;color:#fff}.szr.leer :is(.ezk,.fsz){color:#fff!important}.szr.leer .ik{fill:#fff}.szr.leer:after{display:none}.ezb .szr:after{display:none!important}
+.ezp{display:flex;align-items:center;gap:7px;margin:0!important;font-size:15px;color:#d6d6d6}.ezp i{width:11px;height:11px;border-radius:50%;border:2px solid #b5b5b5}.ezp i.an{background:var(--akz);border-color:var(--akz)}.ezp span{padding-left:4px}
+@container story (min-width:700px){.ezb.n2{grid-template-columns:repeat(2,minmax(0,1fr));width:min(1000px,100%);max-width:none}}
+@media(max-width:860px){.samk.n9{grid-template-columns:repeat(3,minmax(0,1fr))}}@media(min-width:640px) and (max-width:860px){.samk.n9{grid-template-columns:repeat(9,minmax(0,1fr))}}
+@media(max-height:799px) and (max-width:699px){.ezk i{width:32px;height:32px}.szr .ezk{padding-bottom:4px}}
+@container story (max-width:560px){#film .fkn b:has(small){display:block;-webkit-line-clamp:none;font-size:14px;line-height:1.12}#film .fkn b small{font-size:12.5px}}
 
 #menu #zufall{display:block;width:100%;margin:0;padding:0;min-height:48px;font-size:inherit;text-align:inherit;white-space:normal}
 /* Auf der Karte bleibt von den Zusatzfiltern nur „Alles zeigen“, solange eine Gruppe ausgeblendet ist */
