@@ -894,4 +894,31 @@ summary u{white-space:nowrap}
 @container story (max-width:360px){#film .fkn .fkseite{padding:3px 8px;flex:1 1 0}#film .fkseite .ik{display:none}#film .fkseite b{font-size:13.5px}#film .fkseite small{font-size:12px;text-decoration:underline;text-underline-offset:3px}}
 #menu #zufall{padding:10px 0}
 
+/* ---- Einfacher (einfacher/umbau.py) ---- */
+.ein .etl{font-size:16px;font-weight:700;line-height:1.2;margin:0;padding:14px 0 8px;letter-spacing:0}
+.ein .samr{padding-block:26px 0}.ein .samn{padding-bottom:30px}.ein .samr h2{padding-bottom:16px}
+.ein .samt{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0 32px;overflow:visible;padding:0}.ein .samr .samh{margin-bottom:6px;max-width:760px}
+.ein .samr .samt button{width:auto;display:grid;grid-template-columns:auto minmax(0,1fr);justify-items:start;align-items:center;gap:14px;text-align:left;padding:10px 0;align-items:start}.ein .samt .ent{align-self:center}
+.ein .samt u{border-width:2px;padding:2px}.ein .samt i{width:50px;height:50px}.ein .samt b{font-size:22px}.ein .samt i small{font-size:12px}
+.ein .samr .samt .ent{font-size:17px;line-height:1.35;font-weight:600;color:var(--ink);text-align:left;min-height:0}.ent small{display:block;font-size:14px;font-weight:400;color:var(--leise)}.ent em{font-style:normal;font-weight:400;color:var(--leise);white-space:nowrap}
+.ein .samk{grid-template-columns:repeat(6,minmax(0,1fr))}.ein .samk.e7{grid-template-columns:repeat(7,minmax(0,1fr))}.ein .samk.e5{grid-template-columns:repeat(5,minmax(0,1fr))}.ein .samk.e4{grid-template-columns:repeat(4,minmax(0,1fr))}
+.ein .fakt{padding-top:30px}
+.b-seiten .sg .ehf{padding-top:8px;font-size:15px;line-height:1.4}.ehf .dhm{display:inline;min-height:0;padding:4px 0;font-size:inherit}
+.ein .tat button{background:none;border:0;padding:0 14px 0 0;color:var(--leise);font-weight:600;text-decoration:underline;text-decoration-color:var(--strich);text-underline-offset:5px}.ein .tat button:hover{color:var(--ink)}
+.ein .dle{padding-top:26px}.lesen1{margin:0;border-block:1px solid var(--strich)}.lesen1>summary{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;width:100%;min-height:72px;text-decoration:none}.lesen1>summary b{display:block;font-size:20px;line-height:1.25}.lesen1>summary small{display:block;font-weight:400;font-size:15px;color:var(--leise)}.lesen1>div{padding-bottom:16px}.sam.ein .zr>summary{padding-right:0}
+#welt .satz .tippo{display:block!important;line-height:1.4;order:-1;color:var(--ink);max-width:none;pointer-events:auto}.zerk{padding:10px 4px;margin:-10px 0;color:var(--leise);text-decoration:underline;text-underline-offset:4px}.karte .tipp{display:none}
+#eak{display:none}.mli.kurz>li:nth-child(n+7){display:none}.emehr{margin-top:14px}#mmg details{margin:0 0 8px}
+@media(max-width:860px){
+ .ein .samt{grid-template-columns:minmax(0,1fr)}.ein .samr .samt button+button{border-top:1px solid var(--strich)}
+ .ein .samn{margin-right:0}.ein .samr .samh{width:100%}.ein .samr .samt .ent{font-size:16px}
+ .ein .samk,.ein .samk.e5{grid-template-columns:repeat(3,minmax(0,1fr));gap:18px 6px}.ein .samk.e7,.ein .samk.e4{grid-template-columns:repeat(4,minmax(0,1fr))}
+ .b-seiten .sg .ehf{font-size:14px;line-height:1.38}
+ .sam.ein>.hak{padding-block:14px 0}
+ #eak{display:grid;gap:6px;color:var(--leise);font-size:15px}#eak select{font:inherit;font-size:18px;font-weight:700;min-height:52px;width:100%;padding:0 12px;border:2px solid var(--strich);border-radius:8px;background:var(--flaeche);color:var(--ink)}.mi .ak{display:none}}
+@media(min-width:640px) and (max-width:860px){.ein .samk{grid-template-columns:repeat(6,minmax(0,1fr))}.ein .samk.e7{grid-template-columns:repeat(7,minmax(0,1fr))}.ein .samk.e5{grid-template-columns:repeat(5,minmax(0,1fr))}}
+@media(max-width:640px){#satz,#satz .dazu{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:4px 12px}#satz .f-krieg{grid-column:auto}#satz .dazu{display:contents}#satz .fil{font-size:16px!important;min-height:44px;display:flex;align-items:center;justify-content:flex-start;gap:4px;border-bottom-width:2px}#satz .fil .lg{display:none}#satz .fil .ku{display:inline}#satz .fil i{margin-left:auto}
+ .karte{min-height:0;height:264px}.zo{display:none}}
+.lesen1::details-content{transition:none!important}
+#welt:has(.alsliste) .satz .tippo{display:none!important}
+
 #menu .vers{margin-top:18px;font-size:14px;color:var(--leise)}
