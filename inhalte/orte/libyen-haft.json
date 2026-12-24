@@ -51,7 +51,8 @@
        "q": [
         2
        ],
-       "kurz": null
+       "kurz": null,
+       "innen": 1
       }
      ],
      "anders": null
@@ -139,7 +140,8 @@
         2,
         8
        ],
-       "kurz": null
+       "kurz": null,
+       "innen": 1
       }
      ],
      "anders": {
@@ -717,7 +719,50 @@
   ],
   "alt": "Haftsystem in Westlibyen",
   "vl": "Libyen",
-  "vo": "Haftzentren im Westen"
+  "vo": "Haftzentren im Westen",
+  "rolle": {
+   "eu": {
+    "s": "r",
+    "a": "GMF",
+    "t": "Die EU hilft Libyens Küstenwache seit 2016 mit Geld, Schulung und Ausrüstung. Es sollen weniger Menschen nach Europa kommen.",
+    "q": [
+     2,
+     8,
+     11
+    ],
+    "m": [
+     [
+      "Im Zusammenhang",
+      "Deutschland nahm El Hishri im Juli 2025 fest und übergab ihn an das Gericht in Den Haag. Zugleich verlängerte der Bundestag am 12. November 2026 den Bundeswehreinsatz in der EU-Mission IRINI vor Libyen um ein Jahr. Die Mission soll Waffenschmuggel aufdecken und hilft auch, die libysche Küstenwache aufzubauen.",
+      [
+       3,
+       9,
+       10
+      ]
+     ]
+    ]
+   },
+   "de": {
+    "s": "r",
+    "a": "SA",
+    "t": "Deutschland nahm 2025 den Verdächtigen El Hishri fest und übergab ihn nach Den Haag. Die Bundeswehr ist Teil der EU-Mission vor Libyen.",
+    "q": [
+     3,
+     9
+    ],
+    "m": [
+     [
+      "Im Zusammenhang",
+      "Deutschland nahm El Hishri im Juli 2025 fest und übergab ihn an das Gericht in Den Haag. Zugleich verlängerte der Bundestag am 12. November 2026 den Bundeswehreinsatz in der EU-Mission IRINI vor Libyen um ein Jahr. Die Mission soll Waffenschmuggel aufdecken und hilft auch, die libysche Küstenwache aufzubauen.",
+      [
+       3,
+       9,
+       10
+      ]
+     ]
+    ]
+   }
+  }
  },
  "karte": {
   "id": "libyen-haft",

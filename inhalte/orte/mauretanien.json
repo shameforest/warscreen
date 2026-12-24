@@ -63,7 +63,8 @@
        "q": [
         3
        ],
-       "kurz": null
+       "kurz": null,
+       "innen": 1
       }
      ],
      "anders": {
@@ -644,7 +645,46 @@
   ],
   "alt": "Hodh Ech Chargui",
   "vl": "Mauretanien",
-  "vo": "Hodh Ech Chargui"
+  "vo": "Hodh Ech Chargui",
+  "rolle": {
+   "eu": {
+    "s": "r",
+    "a": "GF",
+    "t": "Die EU gibt Mauretanien seit 2024 viel Geld, auch für Grenzen und Polizei. Es sollen weniger Menschen mit Booten nach Europa kommen.",
+    "q": [
+     4,
+     6
+    ],
+    "m": [
+     [
+      "Im Zusammenhang",
+      "Das Entwicklungsministerium zahlt 20,8 Millionen Euro für ein Projekt bis 2029, das Geflüchteten und Aufnahmegemeinden hilft. Zugleich gibt Human Rights Watch der EU eine Mitverantwortung für Misshandlungen von Migranten durch mauretanische Sicherheitskräfte. Mauretanien weist das zurück, die EU-Kommission beruft sich auf die Menschenrechte.",
+      [
+       6,
+       9
+      ]
+     ]
+    ]
+   },
+   "de": {
+    "s": "r",
+    "a": "G",
+    "t": "Deutschland zahlt 20,8 Millionen Euro für ein Projekt bis 2029. Es hilft Geflüchteten und den Gemeinden, die sie aufnehmen.",
+    "q": [
+     9
+    ],
+    "m": [
+     [
+      "Im Zusammenhang",
+      "Das Entwicklungsministerium zahlt 20,8 Millionen Euro für ein Projekt bis 2029, das Geflüchteten und Aufnahmegemeinden hilft. Zugleich gibt Human Rights Watch der EU eine Mitverantwortung für Misshandlungen von Migranten durch mauretanische Sicherheitskräfte. Mauretanien weist das zurück, die EU-Kommission beruft sich auf die Menschenrechte.",
+      [
+       6,
+       9
+      ]
+     ]
+    ]
+   }
+  }
  },
  "karte": {
   "id": "mauretanien",

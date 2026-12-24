@@ -1076,3 +1076,6 @@ body.glas:has(.zeit) #gl-leiste{visibility:hidden}
 @media(max-height:520px){.fwi{padding-inline:14px}.fwi b{font-size:17px}}
 /* Bisheriger Schriftzug ohne Bild */
 .logo .wma{width:auto;height:18px}body.glas .logo .wma{height:22px}@media(min-width:861px){.logo .wma{height:21px}body.glas .logo .wma{height:27px}}@media(max-height:520px){body.glas .logo .wma{height:19px}}
+
+.szh :is(.hX,.hF) i{background:#4a4a4a}
+.rol h2{margin:0}

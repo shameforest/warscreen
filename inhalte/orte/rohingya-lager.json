@@ -54,7 +54,8 @@
         11
        ],
        "kurz": null,
-       "ab": 2017
+       "ab": 2017,
+       "innen": 1
       }
      ],
      "anders": {
@@ -858,7 +859,35 @@
   ],
   "alt": "Rohingya-Lager Cox’s Bazar",
   "vl": "Bangladesch",
-  "vo": "Rohingya-Lager Cox’s Bazar"
+  "vo": "Rohingya-Lager Cox’s Bazar",
+  "rolle": {
+   "eu": {
+    "s": "r",
+    "a": "H",
+    "t": "Die EU bezahlt mit anderen Ländern Essen und Hilfe in den Lagern.",
+    "q": [
+     4
+    ]
+   },
+   "de": {
+    "s": "r",
+    "a": "HD",
+    "t": "Deutschland zahlte rund 15 Millionen Euro für den gemeinsamen Hilfsplan. Die meisten Förderungen enden 2026 oder Mitte 2027.",
+    "q": [
+     8
+    ],
+    "m": [
+     [
+      "Im Zusammenhang",
+      "Das Auswärtige Amt gab 2026 bisher 4,54 Millionen Euro für humanitäre Hilfe in Bangladesch. Rund 15 Millionen Euro zahlte die Bundesregierung nach eigenen Angaben für den gemeinsamen Hilfsplan. Die meisten Förderungen laufen Ende 2026 oder Mitte 2027 aus. Dem Verfahren gegen Myanmar hatte sich Deutschland angeschlossen.",
+      [
+       6,
+       8
+      ]
+     ]
+    ]
+   }
+  }
  },
  "karte": {
   "id": "rohingya-lager",

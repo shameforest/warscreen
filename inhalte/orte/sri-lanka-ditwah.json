@@ -215,7 +215,9 @@
    "art": "einschätzung"
   },
   "stand_datum": "2026-12-23",
-  "deutschland": null,
+  "deutschland": {
+   "text": "Die EU gab zuerst 2,35 Millionen Euro und im Februar 2026 noch eine Million Euro dazu. [6] Deutschland schickte Hilfe für rund 500.000 Euro. Das Technische Hilfswerk brachte Zelte, Wasser und Gerät. [7]"
+  },
   "deutsch_lesen": [],
   "quellen": [
    {
@@ -262,6 +264,24 @@
     "url": "https://www.worldweatherattribution.org/increasing-heavy-rainfall-and-extreme-flood-heights-in-a-warming-climate-threaten-densely-populated-regions-across-sri-lanka-and-the-malacca-strait/",
     "typ": "forschung",
     "kontext": "Forschungsgruppe, die den Einfluss der Erwärmung auf einzelne Wetterereignisse untersucht."
+   },
+   {
+    "n": 6,
+    "titel": "EU steps up humanitarian assistance for Sri Lanka with additional €1 million",
+    "hrsg": "EU-Vertretung in Sri Lanka",
+    "datum": "2026-02-27",
+    "url": "https://eeas.europa.eu/delegations/sri-lanka/eu-steps-humanitarian-assistance-sri-lanka-additional-%E2%82%AC1-million_en",
+    "typ": "staat",
+    "kontext": "Mitteilung der EU über eigene Hilfe"
+   },
+   {
+    "n": 7,
+    "titel": "Germany extends €500,000 emergency assistance to Sri Lanka following cyclone Ditwah",
+    "hrsg": "Daily Mirror",
+    "datum": "2025-12-11",
+    "url": "https://www.dailymirror.lk/latest-news/Germany-extends-500-000-emergency-assistance-to-Sri-Lanka-following-cyclone-Ditwah/342-327577",
+    "typ": "medien",
+    "kontext": "Tageszeitung aus Sri Lanka"
    }
   ],
   "narrative": [],
@@ -292,7 +312,25 @@
   ],
   "alt": "Bergland nach Zyklon Ditwah",
   "vl": "Sri Lanka",
-  "vo": "Bergland nach Zyklon Ditwah"
+  "vo": "Bergland nach Zyklon Ditwah",
+  "rolle": {
+   "eu": {
+    "s": "r",
+    "a": "H",
+    "t": "Die EU gab zuerst 2,35 Millionen Euro und im Februar 2026 noch eine Million Euro dazu.",
+    "q": [
+     6
+    ]
+   },
+   "de": {
+    "s": "r",
+    "a": "H",
+    "t": "Deutschland schickte Hilfe für rund 500.000 Euro. Das Technische Hilfswerk brachte Zelte, Wasser und Gerät.",
+    "q": [
+     7
+    ]
+   }
+  }
  },
  "karte": {
   "id": "sri-lanka-ditwah",

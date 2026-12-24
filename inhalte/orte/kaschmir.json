@@ -444,7 +444,9 @@
    "art": "einschätzung"
   },
   "stand_datum": "2026-12-23",
-  "deutschland": null,
+  "deutschland": {
+   "text": "Die EU verurteilte 2025 den Anschlag von Pahalgam. Sie bot an, mit allen Seiten für Entspannung zu arbeiten. [14] Bundeskanzler Merz rief Indien und Pakistan im Mai 2025 auf, ruhig zu bleiben und den Streit nicht zu verschärfen. [15]"
+  },
   "deutsch_lesen": [],
   "quellen": [
    {
@@ -563,6 +565,24 @@
     "url": "https://cpj.org/2026/08/pakistan-introduces-sweeping-rules-to-restrict-foreign-media-amid-kashmir-unrest/",
     "typ": "ngo",
     "kontext": "Organisation zum Schutz von Journalisten aus New York."
+   },
+   {
+    "n": 14,
+    "titel": "India/Pakistan: Statement by the High Representative on behalf of the European Union",
+    "hrsg": "Regierung Islands, Wortlaut der EU",
+    "datum": "2025-05-08",
+    "url": "https://www.stjornarradid.is/raduneyti/utanrikisraduneytid/utanrikisradherra/stok-raeda-utanrikirradherra/2025-05-08-India-Pakistan-Statement-by-the-High-Representative-on-behalf-of-the-European-Union-on-the-latest-developments",
+    "typ": "staat",
+    "kontext": "Erklärung im Namen aller 27 Mitgliedstaaten"
+   },
+   {
+    "n": 15,
+    "titel": "Germany’s Merz calls on India and Pakistan to de-escalate",
+    "hrsg": "Yahoo News",
+    "datum": "2025-05",
+    "url": "https://www.yahoo.com/news/germanys-merz-calls-india-pakistan-233932515.html",
+    "typ": "medien",
+    "kontext": "Agenturmeldung vom Antrittsbesuch in Paris"
    }
   ],
   "stimmen": [],
@@ -596,7 +616,25 @@
    }
   ],
   "vl": "Kaschmir",
-  "vo": "zwischen Indien und Pakistan"
+  "vo": "zwischen Indien und Pakistan",
+  "rolle": {
+   "eu": {
+    "s": "r",
+    "a": "D",
+    "t": "Die EU verurteilte 2025 den Anschlag von Pahalgam. Sie bot an, mit allen Seiten für Entspannung zu arbeiten.",
+    "q": [
+     14
+    ]
+   },
+   "de": {
+    "s": "r",
+    "a": "D",
+    "t": "Bundeskanzler Merz rief Indien und Pakistan im Mai 2025 auf, ruhig zu bleiben und den Streit nicht zu verschärfen.",
+    "q": [
+     15
+    ]
+   }
+  }
  },
  "karte": {
   "id": "kaschmir",

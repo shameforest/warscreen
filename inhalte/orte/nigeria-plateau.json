@@ -39,7 +39,8 @@
        "q": [
         4
        ],
-       "kurz": null
+       "kurz": null,
+       "innen": 1
       }
      ],
      "anders": null
@@ -665,7 +666,45 @@
   ],
   "alt": "Plateau und Middle Belt",
   "vl": "Nigeria",
-  "vo": "Plateau und Middle Belt"
+  "vo": "Plateau und Middle Belt",
+  "rolle": {
+   "eu": {
+    "s": "r",
+    "a": "D",
+    "t": "Das Parlament der EU verlangte im Juli 2026, einen Angriff in Plateau unabhängig zu untersuchen.",
+    "q": [
+     8
+    ],
+    "m": [
+     [
+      "Im Zusammenhang",
+      "Die Organisation Genocide Watch spricht von einem Völkermord an Christen. Die Bundesregierung folgt dem nicht. Ihr Beauftragter für Religionsfreiheit, Thomas Rachel, reiste im April 2026 nach Abuja und in den Bundesstaat Benue. Das Europaparlament verlangte im Juli 2026, einen Angriff in Plateau unabhängig zu untersuchen.",
+      [
+       8,
+       9
+      ]
+     ]
+    ]
+   },
+   "de": {
+    "s": "r",
+    "a": "GD",
+    "t": "Deutschland bezahlt Projekte für faire Gerichte und besseres Zusammenleben. Sein Beauftragter für Religionsfreiheit reiste 2026 in die Region.",
+    "q": [
+     9
+    ],
+    "m": [
+     [
+      "Im Zusammenhang",
+      "Die Organisation Genocide Watch spricht von einem Völkermord an Christen. Die Bundesregierung folgt dem nicht. Ihr Beauftragter für Religionsfreiheit, Thomas Rachel, reiste im April 2026 nach Abuja und in den Bundesstaat Benue. Das Europaparlament verlangte im Juli 2026, einen Angriff in Plateau unabhängig zu untersuchen.",
+      [
+       8,
+       9
+      ]
+     ]
+    ]
+   }
+  }
  },
  "karte": {
   "id": "nigeria-plateau",

@@ -94,7 +94,8 @@
        "q": [
         1
        ],
-       "kurz": null
+       "kurz": null,
+       "innen": 1
       }
      ],
      "anders": {
@@ -500,6 +501,15 @@
     "url": "https://www.un.org/en/about-us/un-charter/chapter-1",
     "typ": "un",
     "kontext": "Gründungsvertrag von 1945. Er nennt die Ziele der Vereinten Nationen, nicht diesen Ort."
+   },
+   {
+    "n": 13,
+    "titel": "EU response to the crisis in Sudan",
+    "hrsg": "Rat der Europäischen Union",
+    "datum": "2026-07-24",
+    "url": "https://www.consilium.europa.eu/en/policies/sudan/",
+    "typ": "staat",
+    "kontext": "Übersicht der EU über eigene Hilfe und Sanktionen"
    }
   ],
   "opfer": null,
@@ -730,7 +740,43 @@
   ],
   "alt": "Abyei",
   "vl": "Sudan und Südsudan",
-  "vo": "Abyei"
+  "vo": "Abyei",
+  "rolle": {
+   "eu": {
+    "s": "r",
+    "a": "HX",
+    "t": "Die EU gab von 2023 bis 2026 rund 598 Millionen Euro Nothilfe für Menschen im ganzen Sudan. Abyei nennt sie dabei nicht eigens.",
+    "q": [
+     13
+    ],
+    "m": [
+     [
+      "Sanktionen",
+      "Gegen 13 Personen und 8 Organisationen im Sudan gelten Sanktionen der EU, dazu ein Verbot, Waffen zu liefern.",
+      [
+       13
+      ]
+     ]
+    ]
+   },
+   "de": {
+    "s": "r",
+    "a": "G",
+    "t": "Deutschland bezahlt die Friedenstruppe mit. Es trägt knapp sechs Prozent der Pflichtbeiträge für den Einsatz in Abyei.",
+    "q": [
+     10
+    ],
+    "m": [
+     [
+      "Im Zusammenhang",
+      "Deutschland bezahlt die Friedenstruppe mit: Es trägt knapp sechs Prozent der Pflichtbeiträge, die alle UN-Mitglieder für den Einsatz in Abyei leisten. Eine eigene deutsche Initiative zum Status von Abyei fand sich bei der Recherche nicht.",
+      [
+       10
+      ]
+     ]
+    ]
+   }
+  }
  },
  "karte": {
   "id": "abyei",

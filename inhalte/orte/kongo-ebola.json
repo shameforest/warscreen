@@ -287,6 +287,15 @@
     "url": "https://abcnews.com/Health/wireStory/families-grieving-ebola-deaths-congo-christmas-joy-139139490",
     "typ": "medien",
     "kontext": "Agenturreportage aus Bunia und Beni."
+   },
+   {
+    "n": 6,
+    "titel": "L’Union européenne alloue 15 millions d’euros d’aide humanitaire face à l’épidémie d’Ebola",
+    "hrsg": "EU-Vertretung in der Zentralafrikanischen Republik",
+    "datum": "2026-06-02",
+    "url": "https://www.eeas.europa.eu/delegations/r%C3%A9publique-centrafricaine/l%E2%80%99union-europ%C3%A9enne-alloue-15-millions-d%E2%80%99euros-d%E2%80%99aide-humanitaire-face-%C3%A0-l%E2%80%99%C3%A9pid%C3%A9mie-d%E2%80%99ebola-en_fr",
+    "typ": "staat",
+    "kontext": "Mitteilung der EU über eigene Hilfe"
    }
   ],
   "narrative": [],
@@ -342,7 +351,44 @@
   ],
   "alt": "Ebola im Ostkongo",
   "vl": "DR Kongo",
-  "vo": "Ebola im Osten"
+  "vo": "Ebola im Osten",
+  "rolle": {
+   "eu": {
+    "s": "r",
+    "a": "H",
+    "t": "Die EU gab im Juni 2026 weitere 15 Millionen Euro gegen Ebola. Ihre Behörde ECDC schätzt jede Woche das Risiko ein.",
+    "q": [
+     6,
+     4
+    ],
+    "m": [
+     [
+      "Im Zusammenhang",
+      "Einzelne Erkrankte wurden zur Behandlung nach Europa geflogen, auch nach Deutschland. Das Risiko für die Bevölkerung in der EU gilt als sehr gering.",
+      [
+       4
+      ]
+     ]
+    ]
+   },
+   "de": {
+    "s": "r",
+    "a": "H",
+    "t": "Einzelne Erkrankte wurden zur Behandlung nach Europa geflogen, auch nach Deutschland.",
+    "q": [
+     4
+    ],
+    "m": [
+     [
+      "Im Zusammenhang",
+      "Einzelne Erkrankte wurden zur Behandlung nach Europa geflogen, auch nach Deutschland. Das Risiko für die Bevölkerung in der EU gilt als sehr gering.",
+      [
+       4
+      ]
+     ]
+    ]
+   }
+  }
  },
  "karte": {
   "id": "kongo-ebola",

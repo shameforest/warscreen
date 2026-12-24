@@ -562,6 +562,15 @@
     "url": "https://www.thenationalnews.com/news/gulf/2026/01/05/uae-saudi-arabia-yemen/",
     "typ": "medien",
     "kontext": "Zeitung aus Abu Dhabi, die der Führung der Emirate nahesteht. Sie zeigt vor allem deren eigene Sicht."
+   },
+   {
+    "n": 16,
+    "titel": "EU allocates €93m aid to Yemen amid soaring displacement and hunger",
+    "hrsg": "The Brussels Times",
+    "datum": "2026-12-02",
+    "url": "https://www.brusselstimes.com/2433310/eu-allocates-e93m-aid-to-yemen-in-2026-amid-soaring-displacement-and-hunger",
+    "typ": "medien",
+    "kontext": "Zeitung aus Brüssel über eine Mitteilung der EU-Kommission"
    }
   ],
   "opfer": null,
@@ -846,7 +855,35 @@
     "offen": "Wie viele Menschen verletzt oder getötet wurden. Die Zahlen kommen von den Kriegsparteien und sind nicht unabhängig geprüft."
    }
   ],
-  "vl": "Jemen"
+  "vl": "Jemen",
+  "rolle": {
+   "eu": {
+    "s": "r",
+    "a": "H",
+    "t": "Die EU kündigte im Dezember 2026 weitere 93 Millionen Euro Nothilfe für den Jemen an.",
+    "q": [
+     16
+    ]
+   },
+   "de": {
+    "s": "r",
+    "a": "W",
+    "t": "Deutschland genehmigte im ersten Halbjahr 2026 Rüstungsexporte an Saudi-Arabien für rund 96 Millionen Euro. Das Land führt das Bündnis an, das im Jemen bombardiert.",
+    "q": [
+     10
+    ],
+    "m": [
+     [
+      "Im Zusammenhang",
+      "Saudi-Arabien führt das Bündnis an, das im Jemen bombardiert. Im ersten Halbjahr 2026 genehmigte die Bundesregierung 73 Rüstungsexporte dorthin im Wert von rund 96 Millionen Euro. Das war vor dem neuen Ausbruch des Krieges im Juli.",
+      [
+       1,
+       10
+      ]
+     ]
+    ]
+   }
+  }
  },
  "karte": {
   "id": "jemen",

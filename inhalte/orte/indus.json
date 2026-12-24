@@ -630,7 +630,22 @@
   ],
   "alt": "Indusbecken und Kaschmir",
   "vl": "Indien und Pakistan",
-  "vo": "Indusbecken und Kaschmir"
+  "vo": "Indusbecken und Kaschmir",
+  "rolle": {
+   "eu": {
+    "s": "k",
+    "z": "Eine Stellungnahme der EU zum Urteil von 2026 war nicht zu finden.",
+    "q": []
+   },
+   "de": {
+    "s": "r",
+    "a": "G",
+    "t": "Deutschland half, den Wasservertrag möglich zu machen. 1960 sagte es 126 Millionen Mark für neue Wasserbauten in Pakistan zu.",
+    "q": [
+     10
+    ]
+   }
+  }
  },
  "karte": {
   "id": "indus",

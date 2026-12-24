@@ -82,7 +82,8 @@
         4
        ],
        "kurz": "25 Abgeordnete",
-       "ab": 2026
+       "ab": 2026,
+       "innen": 1
       }
      ],
      "anders": {
@@ -492,6 +493,15 @@
     "url": "https://nit.com.au/08-12-2026/27939/the-mine-that-helped-plunge-bougainville-into-war-could-now-fund-its-self-governance",
     "typ": "medien",
     "kontext": "Australische Zeitung für indigene Themen. Die Reportage stammt von der Umweltredaktion Mongabay und lässt Befürworter und Gegner der Mine sprechen."
+   },
+   {
+    "n": 13,
+    "titel": "Statement on the outcome of the Bougainville referendum on independence",
+    "hrsg": "EU-Vertretung in Papua-Neuguinea",
+    "datum": "2019-12-12",
+    "url": "https://www.eeas.europa.eu/delegations/papua-new-guinea/statement-outcome-bougainville-referendum-independence_en",
+    "typ": "staat",
+    "kontext": "Erklärung der EU nach der Abstimmung"
    }
   ],
   "opfer": null,
@@ -701,7 +711,36 @@
   ],
   "alt": "Bougainville",
   "vl": "Papua-Neuguinea",
-  "vo": "Bougainville"
+  "vo": "Bougainville",
+  "rolle": {
+   "eu": {
+    "s": "r",
+    "a": "DG",
+    "t": "Die EU begrüßte 2019 die Abstimmung über die Unabhängigkeit. Sie bezahlte ein Programm für Gespräche zwischen beiden Seiten mit.",
+    "q": [
+     13
+    ]
+   },
+   "de": {
+    "s": "r",
+    "a": "GD",
+    "t": "Bougainville war einmal deutsche Kolonie. Deutschland half, die Abstimmung von 2019 zu bezahlen, und finanzierte 2024 Kurse für Vermittlung.",
+    "q": [
+     8,
+     9
+    ],
+    "m": [
+     [
+      "Im Zusammenhang",
+      "Bougainville kam Ende des 19. Jahrhunderts zum deutschen Kolonialreich. Das Auswärtige Amt half, die Abstimmung von 2019 zu bezahlen. 2024 finanzierte es auch Kurse für Dialog und Vermittlung. Sie leitete das Zentrum für Internationale Friedenseinsätze, eine Einrichtung des Bundes.",
+      [
+       8,
+       9
+      ]
+     ]
+    ]
+   }
+  }
  },
  "karte": {
   "id": "bougainville",

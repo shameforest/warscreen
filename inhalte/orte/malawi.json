@@ -466,6 +466,15 @@
     "url": "https://www.un.org/en/about-us/un-charter/chapter-1",
     "typ": "un",
     "kontext": "Gründungsvertrag von 1945. Er nennt die Ziele der Vereinten Nationen, nicht diesen Ort."
+   },
+   {
+    "n": 13,
+    "titel": "European Union launches a new EUR 143 million Annual Action Plan 2026 for Malawi",
+    "hrsg": "EU-Vertretung in Malawi",
+    "datum": "2026-08-21",
+    "url": "https://www.eeas.europa.eu/delegations/malawi/european-union-launches-new-eur143-million-annual-action-plan-aap-2026-malawi_en",
+    "typ": "staat",
+    "kontext": "Mitteilung der EU über eigene Programme"
    }
   ],
   "opfer": null,
@@ -627,7 +636,34 @@
     "offen": "Ob der Mais reicht. Der staatlichen Reserve fehlen 230.000 von 300.000 Tonnen."
    }
   ],
-  "vl": "Malawi"
+  "vl": "Malawi",
+  "rolle": {
+   "eu": {
+    "s": "r",
+    "a": "G",
+    "t": "Die EU startete 2026 ein Paket von 143 Millionen Euro für Malawi. Es fließt in Landwirtschaft, Energie und Ausbildung.",
+    "q": [
+     13
+    ]
+   },
+   "de": {
+    "s": "r",
+    "a": "G",
+    "t": "Deutschland sagte im Dezember 2025 rund 69 Millionen Euro zu. Ein Teil geht als Bargeld an sehr arme Familien.",
+    "q": [
+     9
+    ],
+    "m": [
+     [
+      "Im Zusammenhang",
+      "Deutschland arbeitet seit über sechzig Jahren mit Malawi zusammen. Im Dezember 2025 sagte die Bundesregierung in Bonn 68,8 Millionen Euro zu. Ein Teil fließt in das staatliche Programm, das sehr armen Familien regelmäßig Bargeld auszahlt. Weitere Schwerpunkte sind Gesundheit, Ernährung und der Kampf gegen Korruption.",
+      [
+       9
+      ]
+     ]
+    ]
+   }
+  }
  },
  "karte": {
   "id": "malawi",

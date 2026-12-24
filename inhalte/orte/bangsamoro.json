@@ -131,7 +131,8 @@
         2
        ],
        "kurz": "Behörden vor Ort",
-       "ab": 2026
+       "ab": 2026,
+       "innen": 1
       },
       {
        "wer": "Deutschland",
@@ -487,6 +488,15 @@
     "url": "https://verafiles.org/articles/bangsamoro-peace-process-sufficiently-off-track-as-normalization-lags",
     "typ": "medien",
     "kontext": "Unabhängige philippinische Redaktion für Recherche und Faktenprüfung. Sie zitiert einen Forscher und unabhängige Beobachter des Friedensvertrags."
+   },
+   {
+    "n": 12,
+    "titel": "European Union pours P8.5 billion for peace and development initiatives in Mindanao",
+    "hrsg": "MindaNews",
+    "datum": "2026-02",
+    "url": "https://mindanews.com/top-stories/2026/02/european-union-pours-p8-5-billion-for-peace-and-development-initiatives-in-mindanao/",
+    "typ": "medien",
+    "kontext": "Nachrichtenseite aus Mindanao"
    }
   ],
   "opfer": null,
@@ -653,7 +663,34 @@
   ],
   "alt": "Bangsamoro",
   "vl": "Philippinen",
-  "vo": "Bangsamoro"
+  "vo": "Bangsamoro",
+  "rolle": {
+   "eu": {
+    "s": "r",
+    "a": "GD",
+    "t": "Die EU gab seit 2020 mindestens 8,5 Milliarden Pesos für Frieden und Entwicklung auf Mindanao. Das meiste ging an die Region Bangsamoro.",
+    "q": [
+     12
+    ]
+   },
+   "de": {
+    "s": "r",
+    "a": "D",
+    "t": "Deutschland bezahlt Fachleute des Zivilen Friedensdienstes. Sie helfen auf Mindanao, Streit ohne Gewalt zu lösen.",
+    "q": [
+     10
+    ],
+    "m": [
+     [
+      "Im Zusammenhang",
+      "Das deutsche Entwicklungsministerium bezahlt Fachkräfte des Zivilen Friedensdienstes auf Mindanao, auch für Bangsamoro. Sie arbeiten für die staatliche Entwicklungsgesellschaft GIZ mit Hochschulen und örtlichen Gruppen. Ziel sind Gespräche, bei denen auch Frauen, Jugendliche, Indigene und Vertriebene gehört werden.",
+      [
+       10
+      ]
+     ]
+    ]
+   }
+  }
  },
  "karte": {
   "id": "bangsamoro",

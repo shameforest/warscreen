@@ -108,7 +108,8 @@
         7
        ],
        "kurz": "Nachbarn",
-       "ab": 2026
+       "ab": 2026,
+       "innen": 1
       }
      ],
      "anders": null
@@ -449,6 +450,15 @@
     "url": "https://www.un.org/en/about-us/un-charter/chapter-1",
     "typ": "un",
     "kontext": "Gründungsvertrag von 1945. Er nennt die Ziele der Vereinten Nationen, nicht diesen Ort."
+   },
+   {
+    "n": 15,
+    "titel": "EU provides extra €20 million in aid for Venezuela after earthquake",
+    "hrsg": "Reuters über Internazionale",
+    "datum": "2026-07-15",
+    "url": "https://www.internazionale.it/ultime-notizie-reuters/2026/07/15/eu-provides-extra-20-million-in-aid-for-venezuela-after-earthquake",
+    "typ": "medien",
+    "kontext": "Meldung einer Nachrichtenagentur"
    }
   ],
   "opfer": null,
@@ -635,7 +645,36 @@
   ],
   "alt": "La Guaira nach dem Erdbeben",
   "vl": "Venezuela",
-  "vo": "La Guaira nach dem Erdbeben"
+  "vo": "La Guaira nach dem Erdbeben",
+  "rolle": {
+   "eu": {
+    "s": "r",
+    "a": "H",
+    "t": "Die EU gab nach dem Beben erst fünf und dann weitere 20 Millionen Euro. Damit bezahlt sie auch medizinisches Gerät.",
+    "q": [
+     15
+    ]
+   },
+   "de": {
+    "s": "r",
+    "a": "HS",
+    "t": "Die Bundeswehr flog rund 131 Tonnen Hilfsgüter und Material sowie 300 Einsatzkräfte ins Land. Dazu kamen 5,5 Millionen Euro.",
+    "q": [
+     9,
+     10
+    ],
+    "m": [
+     [
+      "Im Zusammenhang",
+      "Die Bundeswehr brachte ab dem 26. Juni 2026 rund 131 Tonnen Hilfsgüter und Material sowie 300 Einsatzkräfte ins Land. Deutschland gab zusätzlich 5,5 Millionen Euro, unter anderem über einen UN-Fonds, Caritas und Diakonie. Die Diakonie Katastrophenhilfe plant Hilfe bis 2029.",
+      [
+       9,
+       10
+      ]
+     ]
+    ]
+   }
+  }
  },
  "karte": {
   "id": "venezuela-la-guaira",

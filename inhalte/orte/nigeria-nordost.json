@@ -776,7 +776,44 @@
   ],
   "alt": "Borno",
   "vl": "Nigeria",
-  "vo": "Borno"
+  "vo": "Borno",
+  "rolle": {
+   "eu": {
+    "s": "r",
+    "a": "GM",
+    "t": "Die EU bezahlt Wiederaufbau in Borno. Nigerias Armee bekommt Geld für Schutz vor Bomben und Drohnen, aber keine Waffen.",
+    "q": [
+     10,
+     14
+    ],
+    "m": [
+     [
+      "Im Zusammenhang",
+      "Im Februar 2026 reiste eine Abordnung der EU, der deutschen und der französischen Botschaft und der UN fünf Tage lang durch Borno. Auch die deutsche Entwicklungsorganisation GIZ war dabei. Die deutsche Botschaft warb dafür, von der Nothilfe zu langfristiger Entwicklung überzugehen.",
+      [
+       10
+      ]
+     ]
+    ]
+   },
+   "de": {
+    "s": "r",
+    "a": "GD",
+    "t": "Deutschland hilft mit beim Wiederaufbau in Borno. Es wirbt dafür, von Nothilfe zu langfristiger Entwicklung überzugehen.",
+    "q": [
+     10
+    ],
+    "m": [
+     [
+      "Im Zusammenhang",
+      "Im Februar 2026 reiste eine Abordnung der EU, der deutschen und der französischen Botschaft und der UN fünf Tage lang durch Borno. Auch die deutsche Entwicklungsorganisation GIZ war dabei. Die deutsche Botschaft warb dafür, von der Nothilfe zu langfristiger Entwicklung überzugehen.",
+      [
+       10
+      ]
+     ]
+    ]
+   }
+  }
  },
  "karte": {
   "id": "nigeria-nordost",

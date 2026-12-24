@@ -53,7 +53,8 @@
         8
        ],
        "kurz": "Miliz aus Tigray",
-       "ab": 2025
+       "ab": 2025,
+       "innen": 1
       }
      ],
      "anders": {
@@ -563,6 +564,15 @@
     "url": "https://www.un.org/en/about-us/un-charter/chapter-1",
     "typ": "un",
     "kontext": "Gründungsvertrag von 1945. Er nennt die Ziele der Vereinten Nationen, nicht diesen Ort."
+   },
+   {
+    "n": 13,
+    "titel": "Germany reaffirms support for Pretoria agreement",
+    "hrsg": "Addis Standard über allAfrica",
+    "datum": "2026-01-23",
+    "url": "https://allafrica.com/stories/202601230390.html",
+    "typ": "medien",
+    "kontext": "Äthiopisches Nachrichtenmagazin über ein Treffen der Außenminister"
    }
   ],
   "opfer": null,
@@ -790,7 +800,43 @@
   ],
   "alt": "Tigray",
   "vl": "Äthiopien",
-  "vo": "Tigray"
+  "vo": "Tigray",
+  "rolle": {
+   "eu": {
+    "s": "r",
+    "a": "GD",
+    "t": "Die EU zahlt Äthiopien wieder direkt Geld für den Haushalt. Sie rügte die Partei aus Tigray, aber laut Fachleuten nicht, dass Tigrays Wirtschaft abgeschnitten ist.",
+    "q": [
+     3
+    ],
+    "m": [
+     [
+      "Im Zusammenhang",
+      "Die EU nahm ihre direkte Haushaltshilfe für Äthiopien wieder auf. Die Stiftung Wissenschaft und Politik bemängelt, dass die EU die TPLF rügte, die wirtschaftliche Isolierung Tigrays aber nicht. Sie rät der Bundesregierung, auf ein ausgewogenes Auftreten der EU gegenüber beiden Seiten zu achten.",
+      [
+       3
+      ]
+     ]
+    ]
+   },
+   "de": {
+    "s": "r",
+    "a": "D",
+    "t": "Außenminister Wadephul sagte im Januar 2026, Deutschland unterstütze weiter den Frieden und die volle Umsetzung des Abkommens von Pretoria.",
+    "q": [
+     13
+    ],
+    "m": [
+     [
+      "Im Zusammenhang",
+      "Die EU nahm ihre direkte Haushaltshilfe für Äthiopien wieder auf. Die Stiftung Wissenschaft und Politik bemängelt, dass die EU die TPLF rügte, die wirtschaftliche Isolierung Tigrays aber nicht. Sie rät der Bundesregierung, auf ein ausgewogenes Auftreten der EU gegenüber beiden Seiten zu achten.",
+      [
+       3
+      ]
+     ]
+    ]
+   }
+  }
  },
  "karte": {
   "id": "aethiopien-tigray",

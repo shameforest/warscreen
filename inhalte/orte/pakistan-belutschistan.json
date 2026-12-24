@@ -800,7 +800,48 @@
   ],
   "alt": "Belutschistan",
   "vl": "Pakistan",
-  "vo": "Belutschistan"
+  "vo": "Belutschistan",
+  "rolle": {
+   "eu": {
+    "s": "r",
+    "a": "L",
+    "t": "Pakistan darf viele Waren billiger in die EU verkaufen. Dafür verlangt die EU, dass es Menschenrechte achtet.",
+    "q": [
+     5
+    ],
+    "m": [
+     [
+      "Im Zusammenhang",
+      "Im Mai 2026 lag dem Bund ein Antrag auf eine Kreditgarantie von bis zu 600 Millionen US-Dollar für Kupfer aus Pakistan vor. Laut der Organisation PowerShift geht es um Reko Diq. Die EU erlässt Pakistan Zölle und verlangt dafür, dass es Menschenrechtsabkommen umsetzt.",
+      [
+       5,
+       9,
+       10
+      ]
+     ]
+    ]
+   },
+   "de": {
+    "s": "r",
+    "a": "GL",
+    "t": "Deutschland prüfte 2026 eine Garantie für einen Kredit von bis zu 600 Millionen Dollar. Es geht um Kupfer aus Pakistan.",
+    "q": [
+     9,
+     10
+    ],
+    "m": [
+     [
+      "Im Zusammenhang",
+      "Im Mai 2026 lag dem Bund ein Antrag auf eine Kreditgarantie von bis zu 600 Millionen US-Dollar für Kupfer aus Pakistan vor. Laut der Organisation PowerShift geht es um Reko Diq. Die EU erlässt Pakistan Zölle und verlangt dafür, dass es Menschenrechtsabkommen umsetzt.",
+      [
+       5,
+       9,
+       10
+      ]
+     ]
+    ]
+   }
+  }
  },
  "karte": {
   "id": "pakistan-belutschistan",

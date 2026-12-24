@@ -91,7 +91,8 @@
        "q": [
         3
        ],
-       "kurz": null
+       "kurz": null,
+       "innen": 1
       }
      ],
      "anders": {
@@ -512,6 +513,24 @@
     "url": "https://acleddata.com/report/myanmar-outlook-fighting-set-intensify-center-country",
     "typ": "forschung",
     "kontext": "Forschungsprojekt, das Konfliktereignisse aus Medien und örtlichen Quellen auswertet"
+   },
+   {
+    "n": 15,
+    "titel": "Sanctions against Myanmar",
+    "hrsg": "Rat der Europäischen Union",
+    "datum": "2026-04-27",
+    "url": "https://www.consilium.europa.eu/en/policies/sanctions-against-myanmar/",
+    "typ": "staat",
+    "kontext": "Übersicht der EU über ihre Sanktionen"
+   },
+   {
+    "n": 16,
+    "titel": "Myanmar/Burma",
+    "hrsg": "Europäische Kommission, Humanitäre Hilfe",
+    "datum": "2026-11-06",
+    "url": "https://civil-protection-humanitarian-aid.ec.europa.eu/where/asia-and-pacific/myanmarburma_en",
+    "typ": "staat",
+    "kontext": "Übersicht der EU über eigene Nothilfe"
    }
   ],
   "opfer": null,
@@ -725,7 +744,35 @@
   ],
   "alt": "Nördlicher Shan-Staat",
   "vl": "Myanmar",
-  "vo": "Nördlicher Shan-Staat"
+  "vo": "Nördlicher Shan-Staat",
+  "rolle": {
+   "eu": {
+    "s": "r",
+    "a": "XH",
+    "t": "Die EU verbietet Waffenlieferungen an Myanmar. Ihre Sanktionen gegen die Armeeführung gelten bis April 2027. Für das ganze Land gab sie 2026 rund 58 Millionen Euro Nothilfe.",
+    "q": [
+     15,
+     16
+    ]
+   },
+   "de": {
+    "s": "r",
+    "a": "L",
+    "t": "Im Shan-Staat werden Seltene Erden abgebaut. Deutschland verweist seine Firmen auf das Lieferkettengesetz.",
+    "q": [
+     8
+    ],
+    "m": [
+     [
+      "Im Zusammenhang",
+      "Die Bundesregierung weiß, dass sich der Abbau Seltener Erden in den Shan-Staat ausweitet und dass bewaffnete Gruppen wie auch das Militär daran verdienen. Deutsche Firmen verweist sie auf das Lieferkettengesetz und auf Beratungsangebote.",
+      [
+       8
+      ]
+     ]
+    ]
+   }
+  }
  },
  "karte": {
   "id": "myanmar-shan",

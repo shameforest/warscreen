@@ -434,6 +434,15 @@
     "url": "https://www.drweb.de/bauxit/",
     "typ": "medien",
     "kontext": "Deutsches Onlinemagazin; wertet Außenhandelsdaten und Firmenangaben aus"
+   },
+   {
+    "n": 11,
+    "titel": "Regional Resource Governance in West Africa",
+    "hrsg": "GIZ",
+    "datum": "2024",
+    "url": "https://www.giz.de/en/downloads/giz2024-en-west-africa-resource-governance.pdf",
+    "typ": "staat",
+    "kontext": "Beschreibung des Projekts durch die staatliche Entwicklungsgesellschaft"
    }
   ],
   "opfer": null,
@@ -605,7 +614,34 @@
   ],
   "alt": "Goldregion Siguiri",
   "vl": "Guinea",
-  "vo": "Goldregion Siguiri"
+  "vo": "Goldregion Siguiri",
+  "rolle": {
+   "eu": {
+    "s": "r",
+    "a": "G",
+    "t": "Die EU gab drei Millionen Euro für ein Projekt bis Ende 2025. Westafrikas Staaten, auch Guinea, sollten Bergbau besser regeln. Siguiri wird nicht genannt.",
+    "q": [
+     11
+    ]
+   },
+   "de": {
+    "s": "r",
+    "a": "GL",
+    "t": "Deutschland bezahlte bis Ende 2025 mit der EU ein Projekt für bessere Regeln im Bergbau, auch in Guinea. Siguiri wird darin nicht genannt.",
+    "q": [
+     11
+    ],
+    "m": [
+     [
+      "Im Zusammenhang",
+      "Mit dem Gold aus Siguiri fanden wir keine direkte Verbindung. Deutschland hängt aber bei einem anderen Rohstoff an Guinea. 2025 kamen 93 Prozent der deutschen Bauxitimporte von dort. In Stade wird daraus Tonerde für Aluminium. Der Eigentümer des Werks ist an einer Mine in Guinea beteiligt.",
+      [
+       10
+      ]
+     ]
+    ]
+   }
+  }
  },
  "karte": {
   "id": "guinea-siguiri",

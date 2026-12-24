@@ -329,7 +329,9 @@
    "art": "einschätzung"
   },
   "stand_datum": "2026-12-23",
-  "deutschland": null,
+  "deutschland": {
+   "text": "Die EU führt die Kommunistische Partei der Philippinen und ihre Kämpfer auf ihrer Terrorliste. Ihr Geld in der EU ist gesperrt. [7] Eine eigene Rolle Deutschlands fanden wir nicht. Deutsche Friedensprojekte gibt es auf der Insel Mindanao, der Konflikt mit den Kommunisten wird dort nicht genannt. 2025 vereinbarten beide Länder, bei Verteidigung enger zusammenzuarbeiten. [8] [9]"
+  },
   "deutsch_lesen": [],
   "art2": null,
   "quellen": [
@@ -386,6 +388,33 @@
     "url": "https://cpj.org/special-reports/journalist-jailings-rise-to-341-in-2026/",
     "typ": "ngo",
     "kontext": "Jährliche Zählung inhaftierter Journalisten."
+   },
+   {
+    "n": 7,
+    "titel": "Mitteilung C/2026/2633 zur Terrorliste",
+    "hrsg": "Amtsblatt der Europäischen Union",
+    "datum": "2026-05-06",
+    "url": "https://eur-lex.europa.eu/eli/C/2026/2633/oj/eng/pdf",
+    "typ": "staat",
+    "kontext": "Amtliche Mitteilung an die gelisteten Gruppen"
+   },
+   {
+    "n": 8,
+    "titel": "Governance, Peace and Security",
+    "hrsg": "GIZ",
+    "datum": "2026-08",
+    "url": "https://www.giz.de/sites/default/files/media/els-document/2026-08/governance-peace-and-security.pdf",
+    "typ": "staat",
+    "kontext": "Liste der deutschen Projekte auf den Philippinen"
+   },
+   {
+    "n": 9,
+    "titel": "Germany, Philippines sign defence agreement",
+    "hrsg": "The Star mit Reuters",
+    "datum": "2025-05-16",
+    "url": "https://www.thestar.com.my/aseanplus/aseanplus-news/2025/05/16/germany-philippines-sign-defence-agreement",
+    "typ": "medien",
+    "kontext": "Agenturmeldung in einer Zeitung aus Malaysia"
    }
   ],
   "befunde": [],
@@ -439,7 +468,25 @@
   ],
   "alt": "Negros und ländliche Philippinen",
   "vl": "Philippinen",
-  "vo": "Negros und ländliche Gebiete"
+  "vo": "Negros und ländliche Gebiete",
+  "rolle": {
+   "eu": {
+    "s": "r",
+    "a": "X",
+    "t": "Die EU führt die Kommunistische Partei der Philippinen und ihre Kämpfer auf ihrer Terrorliste. Ihr Geld in der EU ist gesperrt.",
+    "q": [
+     7
+    ]
+   },
+   "de": {
+    "s": "k",
+    "z": "Deutsche Friedensprojekte gibt es auf der Insel Mindanao, der Konflikt mit den Kommunisten wird dort nicht genannt. 2025 vereinbarten beide Länder, bei Verteidigung enger zusammenzuarbeiten.",
+    "q": [
+     8,
+     9
+    ]
+   }
+  }
  },
  "karte": {
   "id": "philippinen-kommunisten",

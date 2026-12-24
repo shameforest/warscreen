@@ -124,7 +124,8 @@
        "q": [
         6
        ],
-       "kurz": null
+       "kurz": null,
+       "innen": 1
       }
      ],
      "anders": {
@@ -795,7 +796,51 @@
   ],
   "alt": "Cabo Delgado",
   "vl": "Mosambik",
-  "vo": "Cabo Delgado"
+  "vo": "Cabo Delgado",
+  "rolle": {
+   "eu": {
+    "s": "r",
+    "a": "MG",
+    "t": "Die EU bildet Mosambiks Soldaten aus. Bis Mai 2026 bezahlte sie auch Ruandas Einsatz mit.",
+    "q": [
+     5,
+     12,
+     13
+    ],
+    "m": [
+     [
+      "Im Zusammenhang",
+      "Die EU hat schnelle Eingreiftruppen der Armee ausgebildet und unterstützt sie bis Ende 2028 weiter. Siemens Energy will Turbinen für das Gasprojekt von TotalEnergies liefern. Die Menschenrechtler vom ECCHR zeigten TotalEnergies an: mutmaßliche Beihilfe zu Verbrechen von Soldaten, die das Projekt 2021 bewachten. Der Konzern weist das zurück.",
+      [
+       5,
+       7,
+       8,
+       10
+      ]
+     ]
+    ]
+   },
+   "de": {
+    "s": "r",
+    "a": "L",
+    "t": "Die deutsche Firma Siemens Energy will Turbinen für das Gasprojekt im Norden liefern.",
+    "q": [
+     10
+    ],
+    "m": [
+     [
+      "Im Zusammenhang",
+      "Die EU hat schnelle Eingreiftruppen der Armee ausgebildet und unterstützt sie bis Ende 2028 weiter. Siemens Energy will Turbinen für das Gasprojekt von TotalEnergies liefern. Die Menschenrechtler vom ECCHR zeigten TotalEnergies an: mutmaßliche Beihilfe zu Verbrechen von Soldaten, die das Projekt 2021 bewachten. Der Konzern weist das zurück.",
+      [
+       5,
+       7,
+       8,
+       10
+      ]
+     ]
+    ]
+   }
+  }
  },
  "karte": {
   "id": "mosambik",

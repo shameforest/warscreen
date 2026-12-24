@@ -166,7 +166,8 @@
        "q": [
         11
        ],
-       "kurz": null
+       "kurz": null,
+       "innen": 1
       },
       {
        "wer": "Vereinte Nationen",
@@ -824,7 +825,36 @@
   ],
   "alt": "Südlibanon",
   "vl": "Libanon",
-  "vo": "Süden"
+  "vo": "Süden",
+  "rolle": {
+   "eu": {
+    "s": "r",
+    "a": "SM",
+    "t": "Eine neue Mission der EU übernimmt einen Teil der Aufgaben, die bisher die Vereinten Nationen hatten.",
+    "q": [
+     7
+    ]
+   },
+   "de": {
+    "s": "r",
+    "a": "SW",
+    "t": "Die deutsche Marine half zwanzig Jahre lang der UN-Truppe. Deutschland genehmigte von April bis Juni 2026 auch Rüstungsexporte nach Israel für rund 736 Millionen Euro.",
+    "q": [
+     7,
+     10
+    ],
+    "m": [
+     [
+      "Im Zusammenhang",
+      "Die deutsche Marine gehörte zwanzig Jahre zur UN-Truppe, ihr letztes Schiff verließ Beirut am 7. Dezember 2026. Zugleich genehmigte die Bundesregierung von April bis Juni 2026 Rüstungsexporte nach Israel für rund 736 Millionen Euro, etwa zwei Drittel davon für ein großes Marineprojekt.",
+      [
+       7,
+       10
+      ]
+     ]
+    ]
+   }
+  }
  },
  "karte": {
   "id": "libanon-sued",

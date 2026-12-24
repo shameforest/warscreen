@@ -93,7 +93,8 @@
         5
        ],
        "kurz": "Verbündete im Norden",
-       "ab": 2009
+       "ab": 2009,
+       "innen": 1
       }
      ],
      "anders": null
@@ -164,7 +165,8 @@
         2
        ],
        "kurz": "Örtliche Helfer",
-       "ab": 2026
+       "ab": 2026,
+       "innen": 1
       },
       {
        "wer": "Südkorea",
@@ -552,6 +554,24 @@
     "url": "https://carnegieendowment.org/russia-eurasia/politika/2026/11/russia-myanman-current-relationships",
     "typ": "forschung",
     "kontext": "Amerikanisches Forschungsinstitut mit einem eigenen Team zu Russland. Es sieht die russische Regierung kritisch."
+   },
+   {
+    "n": 15,
+    "titel": "Sanctions against Myanmar",
+    "hrsg": "Rat der Europäischen Union",
+    "datum": "2026-04-27",
+    "url": "https://www.consilium.europa.eu/en/policies/sanctions-against-myanmar/",
+    "typ": "staat",
+    "kontext": "Übersicht der EU über ihre Sanktionen"
+   },
+   {
+    "n": 16,
+    "titel": "Myanmar/Burma",
+    "hrsg": "Europäische Kommission, Humanitäre Hilfe",
+    "datum": "2026-11-06",
+    "url": "https://civil-protection-humanitarian-aid.ec.europa.eu/where/asia-and-pacific/myanmarburma_en",
+    "typ": "staat",
+    "kontext": "Übersicht der EU über eigene Nothilfe"
    }
   ],
   "opfer": null,
@@ -804,7 +824,36 @@
   ],
   "alt": "Rakhine",
   "vl": "Myanmar",
-  "vo": "Rakhine"
+  "vo": "Rakhine",
+  "rolle": {
+   "eu": {
+    "s": "r",
+    "a": "XH",
+    "t": "Die EU verbietet Waffenlieferungen an Myanmar. Ihre Sanktionen gegen die Armeeführung gelten bis April 2027. Für das ganze Land gab sie 2026 rund 58 Millionen Euro Nothilfe.",
+    "q": [
+     15,
+     16
+    ]
+   },
+   "de": {
+    "s": "r",
+    "a": "D",
+    "t": "Deutschland schloss sich 2023 dem Verfahren gegen Myanmar in Den Haag an. Es geht um den Vorwurf des Völkermords.",
+    "q": [
+     10,
+     4
+    ],
+    "m": [
+     [
+      "Im Zusammenhang",
+      "Deutschland schloss sich 2023 mit fünf weiteren Staaten dem Verfahren in Den Haag an. Es ging um die Frage, wie die Völkermordkonvention auszulegen ist. Das Gericht folgte dem gemeinsamen Ansatz in weiten Teilen.",
+      [
+       10
+      ]
+     ]
+    ]
+   }
+  }
  },
  "karte": {
   "id": "myanmar-rakhine",

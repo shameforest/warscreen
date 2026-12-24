@@ -1170,6 +1170,15 @@
     "url": "https://www.sipri.org/commentary/topical-backgrounder/2025/how-top-arms-exporters-have-responded-war-gaza-2025-update",
     "typ": "forschung",
     "kontext": "Schwedisches Institut, vergleicht, wie Lieferländer auf den Krieg reagierten."
+   },
+   {
+    "n": 37,
+    "titel": "EU steps up international support for Palestinians with major initiative for Gaza’s early recovery",
+    "hrsg": "Europäische Kommission",
+    "datum": "2026-07-13",
+    "url": "https://north-africa-middle-east-gulf.ec.europa.eu/news/eu-steps-international-support-palestinians-major-initiative-gazas-early-recovery-and-stronger-2026-07-13_en",
+    "typ": "staat",
+    "kontext": "Mitteilung der EU über eigene und fremde Zusagen"
    }
   ],
   "zuletzt": [
@@ -1250,7 +1259,45 @@
    }
   ],
   "vl": "Gaza",
-  "vo": "Israel und Palästina"
+  "vo": "Israel und Palästina",
+  "rolle": {
+   "eu": {
+    "s": "r",
+    "a": "GH",
+    "t": "Die EU sammelte im Juli 2026 mit anderen Gebern 883,6 Millionen Euro für den Wiederaufbau in Gaza.",
+    "q": [
+     37
+    ],
+    "m": [
+     [
+      "Geld für die Palästinensische Autonomiebehörde",
+      "Dafür sagte die EU-Kommission 310 Millionen Euro für 2026 und 2027 zu. Bedingung sind Reformen.",
+      [
+       37
+      ]
+     ]
+    ]
+   },
+   "de": {
+    "s": "r",
+    "a": "WH",
+    "t": "Deutschland genehmigte von Januar bis September 2026 Rüstungsexporte nach Israel für rund 903 Millionen Euro. Seit Oktober 2023 stellte es bis zu 420 Millionen Euro für Nothilfe bereit.",
+    "q": [
+     15,
+     22
+    ],
+    "m": [
+     [
+      "Im Zusammenhang",
+      "Die Bundesregierung genehmigte von Januar bis September 2026 Rüstungsexporte nach Israel für rund 903 Millionen Euro. Genehmigt heißt nicht geliefert, und der größte Posten ist ein einzelnes Projekt. Sie stellte seit Oktober 2023 bis zu 420 Millionen Euro für humanitäre Hilfe bereit. Die Lage in Gaza nennt sie katastrophal.",
+      [
+       15,
+       22
+      ]
+     ]
+    ]
+   }
+  }
  },
  "karte": {
   "id": "gaza",

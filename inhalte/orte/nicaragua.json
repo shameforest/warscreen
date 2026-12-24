@@ -716,7 +716,44 @@
    }
   ],
   "alt": "Nicaragua und Exil in Costa Rica",
-  "vl": "Nicaragua"
+  "vl": "Nicaragua",
+  "rolle": {
+   "eu": {
+    "s": "r",
+    "a": "X",
+    "t": "Die EU verlängerte ihre Sanktionen bis Oktober 2027. Sie treffen 21 Personen, darunter Rosario Murillo und drei ihrer Kinder.",
+    "q": [
+     9
+    ],
+    "m": [
+     [
+      "Im Zusammenhang",
+      "Die EU hat ihre Sanktionen bis Oktober 2027 verlängert. Sie treffen 21 Personen, darunter Murillo und drei ihrer Kinder, sowie drei Einrichtungen. Vor dem Internationalen Gerichtshof klagt Nicaragua gegen Deutschland wegen Waffen für Israel. Deutschland hält die Klage für unzulässig.",
+      [
+       9,
+       11
+      ]
+     ]
+    ]
+   },
+   "de": {
+    "s": "k",
+    "z": "Nicaragua klagt in Den Haag gegen Deutschland, wegen Waffen für Israel. Mit der Unterdrückung im eigenen Land hat das Verfahren nichts zu tun.",
+    "q": [
+     11
+    ],
+    "m": [
+     [
+      "Im Zusammenhang",
+      "Die EU hat ihre Sanktionen bis Oktober 2027 verlängert. Sie treffen 21 Personen, darunter Murillo und drei ihrer Kinder, sowie drei Einrichtungen. Vor dem Internationalen Gerichtshof klagt Nicaragua gegen Deutschland wegen Waffen für Israel. Deutschland hält die Klage für unzulässig.",
+      [
+       9,
+       11
+      ]
+     ]
+    ]
+   }
+  }
  },
  "karte": {
   "id": "nicaragua",

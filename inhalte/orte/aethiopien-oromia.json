@@ -39,7 +39,8 @@
         2
        ],
        "kurz": "Frühere Kämpfer",
-       "ab": 2024
+       "ab": 2024,
+       "innen": 1
       }
      ],
      "anders": {
@@ -68,7 +69,8 @@
         3
        ],
        "kurz": "Tigray und Amhara",
-       "ab": 2026
+       "ab": 2026,
+       "innen": 1
       }
      ],
      "anders": {
@@ -498,6 +500,15 @@
     "url": "https://abaytimes.com/politics/olf-demands-ethiopia-withdraw-its-constitutional-amendments",
     "typ": "medien",
     "kontext": "Kleines Onlinemedium; gibt eine Erklärung der Oppositionspartei OLF vom 21. Dezember wieder."
+   },
+   {
+    "n": 11,
+    "titel": "EU provides €61m in humanitarian aid as tensions rise in Ethiopia",
+    "hrsg": "IEU Monitoring",
+    "datum": "2026-09-28",
+    "url": "https://ieu-monitoring.com/editorial/eu-provides-e61m-in-humanitarian-aid-as-tensions-rise-in-ethiopia/1251029/",
+    "typ": "medien",
+    "kontext": "Nachrichtendienst, gibt eine Mitteilung der EU wieder"
    }
   ],
   "opfer": null,
@@ -700,7 +711,25 @@
   ],
   "alt": "Oromia, Arsi und Moyale",
   "vl": "Äthiopien",
-  "vo": "Oromia, Arsi und Moyale"
+  "vo": "Oromia, Arsi und Moyale",
+  "rolle": {
+   "eu": {
+    "s": "r",
+    "a": "H",
+    "t": "Die EU gab 2026 für Äthiopien 61 Millionen Euro Nothilfe. Oromia gehört zu den Regionen, die davon Hilfe bekommen.",
+    "q": [
+     11
+    ]
+   },
+   "de": {
+    "s": "r",
+    "a": "G",
+    "t": "Amnesty International nennt Deutschland den größten Geldgeber Äthiopiens. Die Organisation verlangt, dass es Druck macht, damit Übergriffe aufgeklärt werden.",
+    "q": [
+     9
+    ]
+   }
+  }
  },
  "karte": {
   "id": "aethiopien-oromia",

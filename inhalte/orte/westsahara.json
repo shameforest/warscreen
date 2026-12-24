@@ -807,7 +807,48 @@
    }
   ],
   "vl": "Westsahara",
-  "vo": "und Lager bei Tindouf"
+  "vo": "und Lager bei Tindouf",
+  "rolle": {
+   "eu": {
+    "s": "r",
+    "a": "L",
+    "t": "Die EU schloss 2025 ein neues Handelsabkommen mit Marokko, das auch die Westsahara betrifft. Das ältere hatte das oberste Gericht der EU gekippt.",
+    "q": [
+     8
+    ],
+    "m": [
+     [
+      "Im Zusammenhang",
+      "Die Bundeswehr stellte seit 2013 Militärbeobachter für die UN-Mission, der letzte ging am 6. Dezember 2026. Der Europäische Gerichtshof kippte 2024 EU-Abkommen mit Marokko für die Westsahara, weil deren Volk nicht zugestimmt hatte. Gegen die Neuregelung hatte die Bundesregierung keine Vorbehalte. Deutschland zahlt auch für die Nahrungshilfe.",
+      [
+       4,
+       6,
+       8
+      ]
+     ]
+    ]
+   },
+   "de": {
+    "s": "r",
+    "a": "SH",
+    "t": "Deutschland stellte seit 2013 Beobachter für die UN-Mission, der letzte ging im Dezember 2026. Es zahlt auch für Essen in den Lagern.",
+    "q": [
+     4,
+     6
+    ],
+    "m": [
+     [
+      "Im Zusammenhang",
+      "Die Bundeswehr stellte seit 2013 Militärbeobachter für die UN-Mission, der letzte ging am 6. Dezember 2026. Der Europäische Gerichtshof kippte 2024 EU-Abkommen mit Marokko für die Westsahara, weil deren Volk nicht zugestimmt hatte. Gegen die Neuregelung hatte die Bundesregierung keine Vorbehalte. Deutschland zahlt auch für die Nahrungshilfe.",
+      [
+       4,
+       6,
+       8
+      ]
+     ]
+    ]
+   }
+  }
  },
  "karte": {
   "id": "westsahara",

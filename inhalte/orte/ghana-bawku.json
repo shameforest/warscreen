@@ -39,7 +39,8 @@
        "q": [
         4
        ],
-       "kurz": null
+       "kurz": null,
+       "innen": 1
       }
      ],
      "anders": {
@@ -135,7 +136,8 @@
        "q": [
         4
        ],
-       "kurz": null
+       "kurz": null,
+       "innen": 1
       }
      ],
      "anders": null
@@ -741,7 +743,45 @@
   ],
   "alt": "Bawku",
   "vl": "Ghana",
-  "vo": "Bawku"
+  "vo": "Bawku",
+  "rolle": {
+   "eu": {
+    "s": "r",
+    "a": "MD",
+    "t": "Die EU liefert der Armee Ghanas Ausrüstung. Im März 2026 schlossen beide eine Partnerschaft für Sicherheit.",
+    "q": [
+     9
+    ],
+    "m": [
+     [
+      "Im Zusammenhang",
+      "Im März 2026 schloss die EU mit Ghana eine Sicherheitspartnerschaft und übergab Militärtechnik für die Armee. Deutschland bezahlte mit den USA ab 2023 ein Programm gegen Gewalt im Norden Ghanas, das auch Bezirke in Bawkus Region erreichen sollte. Einen eigenen deutschen Beitrag zum Frieden in Bawku fanden wir nicht.",
+      [
+       9,
+       10
+      ]
+     ]
+    ]
+   },
+   "de": {
+    "s": "r",
+    "a": "GM",
+    "t": "Deutschland bezahlte mit den USA ein Programm gegen Gewalt im Norden Ghanas. Einen eigenen Beitrag zum Frieden in Bawku fanden wir nicht.",
+    "q": [
+     10
+    ],
+    "m": [
+     [
+      "Im Zusammenhang",
+      "Im März 2026 schloss die EU mit Ghana eine Sicherheitspartnerschaft und übergab Militärtechnik für die Armee. Deutschland bezahlte mit den USA ab 2023 ein Programm gegen Gewalt im Norden Ghanas, das auch Bezirke in Bawkus Region erreichen sollte. Einen eigenen deutschen Beitrag zum Frieden in Bawku fanden wir nicht.",
+      [
+       9,
+       10
+      ]
+     ]
+    ]
+   }
+  }
  },
  "karte": {
   "id": "ghana-bawku",

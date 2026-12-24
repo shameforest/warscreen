@@ -765,7 +765,25 @@
     "offen": "Ob Präsident und neue Verfassung rechtmäßig sind. Die Opposition bestreitet das."
    }
   ],
-  "vl": "Somalia"
+  "vl": "Somalia",
+  "rolle": {
+   "eu": {
+    "s": "r",
+    "a": "D",
+    "t": "Die EU redet mit, wie es mit der Truppe der Afrikanischen Union weitergeht. Im November 2026 lud sie dazu nach Brüssel ein.",
+    "q": [
+     8
+    ]
+   },
+   "de": {
+    "s": "r",
+    "a": "F",
+    "t": "Deutschland schiebt nach Somalia ab. Von Januar bis September 2026 waren es 35 Menschen.",
+    "q": [
+     10
+    ]
+   }
+  }
  },
  "karte": {
   "id": "somalia",

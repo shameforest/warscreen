@@ -148,7 +148,8 @@
         11
        ],
        "kurz": null,
-       "ab": 2025
+       "ab": 2025,
+       "innen": 1
       }
      ],
      "anders": null
@@ -779,7 +780,34 @@
   ],
   "alt": "Suwaida",
   "vl": "Syrien",
-  "vo": "Suwaida"
+  "vo": "Suwaida",
+  "rolle": {
+   "eu": {
+    "s": "r",
+    "a": "G",
+    "t": "Die EU gibt Geld für den Wiederaufbau Syriens.",
+    "q": [
+     5
+    ]
+   },
+   "de": {
+    "s": "r",
+    "a": "G",
+    "t": "Deutschland bezahlt in Suwaida und an anderen Orten ein Projekt für Wasser und Abwasser. Es läuft bis 2029.",
+    "q": [
+     5
+    ],
+    "m": [
+     [
+      "Im Zusammenhang",
+      "Die Bundesregierung nennt Suwaida als einen von mehreren Orten eines Projekts für Wasser und Abwasser, das die staatliche Bank KfW mit UNICEF bis 2029 umsetzt. Die Forderung nach einem Abschiebestopp für Syrien macht sie sich nicht zu eigen. Zuständig seien die Bundesländer.",
+      [
+       5
+      ]
+     ]
+    ]
+   }
+  }
  },
  "karte": {
   "id": "syrien-suwaida",

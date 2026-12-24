@@ -550,6 +550,24 @@
     "url": "https://www.un.org/en/about-us/un-charter/chapter-1",
     "typ": "un",
     "kontext": "Gründungsvertrag von 1945. Er nennt die Ziele der Vereinten Nationen, nicht diesen Ort."
+   },
+   {
+    "n": 16,
+    "titel": "Beschluss (GASP) 2026/2385 des Rates, zusammengefasst",
+    "hrsg": "Lovguiden",
+    "datum": "2026-10-27",
+    "url": "https://www.lovguiden.dk/en/det-offentlige/eur-lex-eu-tidende/2026-10-27-eu-forlaenger-militaermission-i-centralafrika-til-2028-og-omdoeber-den",
+    "typ": "medien",
+    "kontext": "Dänische Seite, fasst Beschlüsse der EU automatisch zusammen"
+   },
+   {
+    "n": 17,
+    "titel": "EU announces €235 million in humanitarian aid for West and Central Africa",
+    "hrsg": "Europäische Kommission",
+    "datum": "2026-04-22",
+    "url": "https://civil-protection-humanitarian-aid.ec.europa.eu/news-stories/news/eu-announces-eur235-million-humanitarian-aid-west-and-central-africa-2026-04-22_en",
+    "typ": "staat",
+    "kontext": "Mitteilung der EU über eigene Hilfe"
    }
   ],
   "opfer": null,
@@ -795,7 +813,44 @@
     "offen": "Ob das Urteil Bestand hat. Einer der drei wurde in Abwesenheit verurteilt."
    }
   ],
-  "vl": "Zentralafrikanische Republik"
+  "vl": "Zentralafrikanische Republik",
+  "rolle": {
+   "eu": {
+    "s": "r",
+    "a": "MH",
+    "t": "Die EU hilft Armee und Polizei des Landes. Ihre Militärmission wurde im Oktober 2026 bis August 2028 verlängert.",
+    "q": [
+     16
+    ],
+    "m": [
+     [
+      "Nothilfe",
+      "Die EU gab 2026 rund 22 Millionen Euro Nothilfe für das Land.",
+      [
+       17
+      ]
+     ]
+    ]
+   },
+   "de": {
+    "s": "r",
+    "a": "H",
+    "t": "Deutschland zahlt in den Nothilfefonds der Vereinten Nationen für das Land. 2024 waren es 4,25 Millionen Euro, 2026 noch zwei Millionen.",
+    "q": [
+     10
+    ],
+    "m": [
+     [
+      "Im Zusammenhang",
+      "Deutschland zahlte 2024 noch 4,25 Millionen Euro in den UN-Nothilfefonds für das Land. Für 2025 und 2026 nannte die Bundesregierung je 2 Millionen. Das Sonderstrafgericht in Bangui lebt von freiwilligen Beiträgen aus dem Ausland. Seit die USA ausgestiegen sind, droht ihm die Schließung, wenn sich keine neuen Geldgeber finden.",
+      [
+       10,
+       11
+      ]
+     ]
+    ]
+   }
+  }
  },
  "karte": {
   "id": "zar",

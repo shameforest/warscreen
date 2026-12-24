@@ -40,7 +40,8 @@
         4
        ],
        "kurz": null,
-       "ab": 2023
+       "ab": 2023,
+       "innen": 1
       },
       {
        "wer": "Europäische Union",
@@ -729,7 +730,45 @@
   ],
   "alt": "Vertriebene aus Bergkarabach",
   "vl": "Armenien",
-  "vo": "Vertriebene aus Bergkarabach"
+  "vo": "Vertriebene aus Bergkarabach",
+  "rolle": {
+   "eu": {
+    "s": "r",
+    "a": "HGM",
+    "t": "Die EU bezahlt Nothilfe für die Geflohenen und gibt Armenien Geld für Wirtschaft und Straßen. Die Armee bekommt Ausrüstung, aber keine Waffen.",
+    "q": [
+     12
+    ],
+    "m": [
+     [
+      "Im Zusammenhang",
+      "Der bundeseigene Energiekonzern SEFE schloss im Juni 2025 einen Vertrag über zehn Jahre Gas mit dem aserbaidschanischen Staatskonzern SOCAR. Das Europäische Parlament bekräftigte dagegen 2026 das Recht der Vertriebenen auf eine sichere Rückkehr. Aserbaidschan bestellte daraufhin die EU-Botschafterin ein.",
+      [
+       7,
+       9
+      ]
+     ]
+    ]
+   },
+   "de": {
+    "s": "r",
+    "a": "L",
+    "t": "Eine deutsche Staatsfirma kauft zehn Jahre lang Gas aus Aserbaidschan. Der Vertrag stammt vom Juni 2025.",
+    "q": [
+     9
+    ],
+    "m": [
+     [
+      "Im Zusammenhang",
+      "Der bundeseigene Energiekonzern SEFE schloss im Juni 2025 einen Vertrag über zehn Jahre Gas mit dem aserbaidschanischen Staatskonzern SOCAR. Das Europäische Parlament bekräftigte dagegen 2026 das Recht der Vertriebenen auf eine sichere Rückkehr. Aserbaidschan bestellte daraufhin die EU-Botschafterin ein.",
+      [
+       7,
+       9
+      ]
+     ]
+    ]
+   }
+  }
  },
  "karte": {
   "id": "armenien",

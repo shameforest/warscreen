@@ -192,7 +192,8 @@
        "q": [
         20
        ],
-       "kurz": null
+       "kurz": null,
+       "innen": 1
       }
      ],
      "anders": {
@@ -640,6 +641,15 @@
     "url": "https://www.euronews.com/2025/03/09/turkish-defence-firm-linked-to-sudans-devastating-civil-war-after-alleged-secret-arms-ship",
     "typ": "medien",
     "kontext": "Europäischer Nachrichtensender. Er fasst eine Recherche der Washington Post und Sudans Klage gegen die Emirate zusammen."
+   },
+   {
+    "n": 23,
+    "titel": "EU response to the crisis in Sudan",
+    "hrsg": "Rat der Europäischen Union",
+    "datum": "2026-07-24",
+    "url": "https://www.consilium.europa.eu/en/policies/sudan/",
+    "typ": "staat",
+    "kontext": "Übersicht der EU über eigene Hilfe und Sanktionen"
    }
   ],
   "opfer": {
@@ -983,7 +993,44 @@
   ],
   "alt": "Darfur",
   "vl": "Sudan",
-  "vo": "Darfur"
+  "vo": "Darfur",
+  "rolle": {
+   "eu": {
+    "s": "r",
+    "a": "XH",
+    "t": "Die EU verhängte Sanktionen gegen 13 Personen und 8 Organisationen. Waffen dürfen nicht geliefert werden, und seit Juli 2026 ist der Handel mit Gold verboten.",
+    "q": [
+     23
+    ],
+    "m": [
+     [
+      "Nothilfe",
+      "Von 2023 bis 2026 gab die EU rund 598 Millionen Euro für Menschen im ganzen Sudan.",
+      [
+       23
+      ]
+     ]
+    ]
+   },
+   "de": {
+    "s": "r",
+    "a": "W",
+    "t": "Deutschland genehmigt weiter Rüstungsexporte an die Vereinigten Arabischen Emirate. Ob Waffen von dort in den Sudan gelangen können, ließ es offen.",
+    "q": [
+     10
+    ],
+    "m": [
+     [
+      "Im Zusammenhang",
+      "Die Bundesregierung genehmigte vom 1. Juli bis 7. Oktober 2026 Rüstungsausfuhren in die Vereinigten Arabischen Emirate für rund 2,6 Millionen Euro. Ob sie ausschließen kann, dass deutsche Waffen von dort in den Sudan gelangen, ließ sie offen. Sie prüfe vorab den Verbleib. Die Emirate bestreiten, eine Kriegspartei auszurüsten.",
+      [
+       3,
+       10
+      ]
+     ]
+    ]
+   }
+  }
  },
  "karte": {
   "id": "sudan-darfur",

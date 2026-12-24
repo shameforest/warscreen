@@ -403,7 +403,9 @@
    "art": "einschätzung"
   },
   "stand_datum": "2026-12-23",
-  "deutschland": null,
+  "deutschland": {
+   "text": "Die EU rief im Februar 2026 beide Länder auf, sich zu mäßigen und zu reden. Von Afghanistan verlangt sie, gegen Terrorgruppen vorzugehen. [12] Deutschland bezahlt Projekte, bei denen Menschen über die Grenze hinweg zusammenarbeiten. Neue sind für 2026 geplant. [13]"
+  },
   "deutsch_lesen": [],
   "art2": null,
   "quellen": [
@@ -505,6 +507,24 @@
     "url": "https://cpj.org/2026/08/pakistan-introduces-sweeping-rules-to-restrict-foreign-media-amid-kashmir-unrest/",
     "typ": "ngo",
     "kontext": "Organisation zum Schutz von Journalisten aus New York."
+   },
+   {
+    "n": 12,
+    "titel": "EU urges Afghanistan and Pakistan to de-escalate",
+    "hrsg": "Dawn mit Reuters",
+    "datum": "2026-02-28",
+    "url": "https://www.dawn.com/news/1976352",
+    "typ": "medien",
+    "kontext": "Tageszeitung aus Pakistan"
+   },
+   {
+    "n": 13,
+    "titel": "Erklärung zum Treffen der Außenminister „Zentralasien und Deutschland“",
+    "hrsg": "Auswärtiges Amt",
+    "datum": "2026-02-11",
+    "url": "https://www.auswaertiges-amt.de/de/newsroom/2755726-2755726",
+    "typ": "staat",
+    "kontext": "Gemeinsame Erklärung nach einem Ministertreffen"
    }
   ],
   "stimmen": [],
@@ -564,7 +584,25 @@
   ],
   "alt": "Grenze Afghanistan–Pakistan",
   "vl": "Afghanistan und Pakistan",
-  "vo": "Grenzgebiet"
+  "vo": "Grenzgebiet",
+  "rolle": {
+   "eu": {
+    "s": "r",
+    "a": "D",
+    "t": "Die EU rief im Februar 2026 beide Länder auf, sich zu mäßigen und zu reden. Von Afghanistan verlangt sie, gegen Terrorgruppen vorzugehen.",
+    "q": [
+     12
+    ]
+   },
+   "de": {
+    "s": "r",
+    "a": "G",
+    "t": "Deutschland bezahlt Projekte, bei denen Menschen über die Grenze hinweg zusammenarbeiten. Neue sind für 2026 geplant.",
+    "q": [
+     13
+    ]
+   }
+  }
  },
  "karte": {
   "id": "grenze-afghanistan-pakistan",

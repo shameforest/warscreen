@@ -337,7 +337,9 @@
    "art": "einschätzung"
   },
   "stand_datum": "2026-12-23",
-  "deutschland": null,
+  "deutschland": {
+   "text": "Die EU gab Kenias Armee Ausrüstung für drei Milliarden Schilling. Waffen sind nicht dabei. Vor allem die Marine soll damit die Küste schützen. [12] Deutschland unterstützt ein Zentrum in Nairobi. Dort lernen Soldaten, versteckte Bomben zu finden und zu entschärfen. [13]"
+  },
   "deutsch_lesen": [],
   "quellen": [
    {
@@ -438,6 +440,24 @@
     "url": "https://www.hrw.org/report/2016/07/21/deaths-and-disappearances/abuses-counterterrorism-operations-nairobi-and",
     "typ": "ngo",
     "kontext": "Untersuchung einer internationalen Menschenrechtsorganisation."
+   },
+   {
+    "n": 12,
+    "titel": "KDF receives non-lethal equipment from the EU",
+    "hrsg": "EU-Vertretung in Kenia",
+    "datum": "2026-11-04",
+    "url": "https://www.eeas.europa.eu/delegations/kenya/kdf-receives-non-lethal-equipment-eu_en",
+    "typ": "staat",
+    "kontext": "Mitteilung der EU über eigene Hilfe"
+   },
+   {
+    "n": 13,
+    "titel": "Kenya, Germany strengthen counter-IED and peace support training",
+    "hrsg": "Capital FM",
+    "datum": "2026-01-22",
+    "url": "https://capitalfm.africa/kenya-germany-strengthen-counter-ied-and-peace-support-training/",
+    "typ": "medien",
+    "kontext": "Radiosender aus Nairobi"
    }
   ],
   "befunde": [],
@@ -485,7 +505,25 @@
   ],
   "alt": "Nordosten und Küste Kenias",
   "vl": "Kenia",
-  "vo": "Nordosten und Küste"
+  "vo": "Nordosten und Küste",
+  "rolle": {
+   "eu": {
+    "s": "r",
+    "a": "M",
+    "t": "Die EU gab Kenias Armee Ausrüstung für drei Milliarden Schilling. Waffen sind nicht dabei. Vor allem die Marine soll damit die Küste schützen.",
+    "q": [
+     12
+    ]
+   },
+   "de": {
+    "s": "r",
+    "a": "M",
+    "t": "Deutschland unterstützt ein Zentrum in Nairobi. Dort lernen Soldaten, versteckte Bomben zu finden und zu entschärfen.",
+    "q": [
+     13
+    ]
+   }
+  }
  },
  "karte": {
   "id": "kenia-al-shabaab",

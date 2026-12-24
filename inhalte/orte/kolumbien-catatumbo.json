@@ -467,6 +467,15 @@
     "url": "https://www.aljazeera.com/news/2026/11/19/on-the-same-page-hegseth-hails-us-ties-with-colombias-de-la-espriella",
     "typ": "medien",
     "kontext": "Nachrichtensender aus Katar, den der Staat dort bezahlt. Der Bericht zitiert den amerikanischen Verteidigungsminister und einen Fachmann aus Kolumbien."
+   },
+   {
+    "n": 12,
+    "titel": "Colombia",
+    "hrsg": "Europäische Kommission, Humanitäre Hilfe",
+    "datum": "2026-08-28",
+    "url": "https://civil-protection-humanitarian-aid.ec.europa.eu/where/latin-america-and-caribbean/colombia_en",
+    "typ": "staat",
+    "kontext": "Übersicht der EU über eigene Nothilfe"
    }
   ],
   "opfer": null,
@@ -676,7 +685,43 @@
   ],
   "alt": "Catatumbo",
   "vl": "Kolumbien",
-  "vo": "Catatumbo"
+  "vo": "Catatumbo",
+  "rolle": {
+   "eu": {
+    "s": "r",
+    "a": "H",
+    "t": "Die EU gab 2026 für ganz Kolumbien über 19 Millionen Euro Nothilfe. Catatumbo nennt sie in der Übersicht nicht eigens.",
+    "q": [
+     12
+    ],
+    "m": [
+     [
+      "Im Zusammenhang",
+      "Union und SPD schreiben in ihrem Bundestagsantrag vom Dezember 2026, Europa sei inzwischen der größte Absatzmarkt für Kokain. Deutschland soll Kolumbiens Polizei, Justiz und Armee stärken helfen, auch bei der Abwehr von Drohnen, und zugleich auf die Einhaltung der Menschenrechte achten.",
+      [
+       10
+      ]
+     ]
+    ]
+   },
+   "de": {
+    "s": "r",
+    "a": "D",
+    "t": "Union und SPD wollen, dass Deutschland Kolumbiens Polizei, Justiz und Armee stärkt. Europa sei der größte Markt für Kokain.",
+    "q": [
+     10
+    ],
+    "m": [
+     [
+      "Im Zusammenhang",
+      "Union und SPD schreiben in ihrem Bundestagsantrag vom Dezember 2026, Europa sei inzwischen der größte Absatzmarkt für Kokain. Deutschland soll Kolumbiens Polizei, Justiz und Armee stärken helfen, auch bei der Abwehr von Drohnen, und zugleich auf die Einhaltung der Menschenrechte achten.",
+      [
+       10
+      ]
+     ]
+    ]
+   }
+  }
  },
  "karte": {
   "id": "kolumbien-catatumbo",

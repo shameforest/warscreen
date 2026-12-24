@@ -337,7 +337,9 @@
    "art": "einschätzung"
   },
   "stand_datum": "2026-12-23",
-  "deutschland": null,
+  "deutschland": {
+   "text": "Eine eigene Rolle der EU fanden wir nicht. Die EU spricht mit Nigeria über Sicherheit, der Südosten kommt in ihrer Mitteilung vom Februar 2026 nicht vor. Das EU-Land Finnland verurteilte den Aktivisten Simon Ekpa, der von dort aus für Biafra warb. [10] [11] Eine eigene Rolle Deutschlands fanden wir nicht. Eine Haltung der Bundesregierung zum heutigen Konflikt um Biafra war nicht zu finden."
+  },
   "deutsch_lesen": [],
   "quellen": [
    {
@@ -420,6 +422,24 @@
     "url": "https://www.globalsecurity.org/military/world/war/biafra.htm",
     "typ": "forschung",
     "kontext": "US-Informationsdienst, Überblick über den Krieg von 1967 bis 1970."
+   },
+   {
+    "n": 10,
+    "titel": "The European Union and Nigeria launch first Peace, Security and Defence Dialogue",
+    "hrsg": "Europäischer Auswärtiger Dienst",
+    "datum": "2026-02-19",
+    "url": "https://www.eeas.europa.eu/eeas/european-union-and-nigeria-launch-first-peace-security-and-defence-dialogue-and-agree-enhance_en",
+    "typ": "staat",
+    "kontext": "Mitteilung der EU über ein Treffen"
+   },
+   {
+    "n": 11,
+    "titel": "Nigeria: Finnish court reduces Simon Ekpa’s jail term",
+    "hrsg": "allAfrica",
+    "datum": "2026-10-15",
+    "url": "https://allafrica.com/stories/202610160102.html",
+    "typ": "medien",
+    "kontext": "Bericht über das Urteil eines finnischen Gerichts"
    }
   ],
   "stimmen": [],
@@ -453,7 +473,22 @@
   ],
   "alt": "Biafra (Südosten Nigerias)",
   "vl": "Nigeria",
-  "vo": "Südosten (Biafra)"
+  "vo": "Südosten (Biafra)",
+  "rolle": {
+   "eu": {
+    "s": "k",
+    "z": "Die EU spricht mit Nigeria über Sicherheit, der Südosten kommt in ihrer Mitteilung vom Februar 2026 nicht vor. Das EU-Land Finnland verurteilte den Aktivisten Simon Ekpa, der von dort aus für Biafra warb.",
+    "q": [
+     10,
+     11
+    ]
+   },
+   "de": {
+    "s": "k",
+    "z": "Eine Haltung der Bundesregierung zum heutigen Konflikt um Biafra war nicht zu finden.",
+    "q": []
+   }
+  }
  },
  "karte": {
   "id": "nigeria-biafra",

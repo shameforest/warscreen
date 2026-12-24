@@ -476,6 +476,24 @@
     "url": "https://www.aljazeera.com/news/2026/11/19/on-the-same-page-hegseth-hails-us-ties-with-colombias-de-la-espriella",
     "typ": "medien",
     "kontext": "Nachrichtensender aus Katar, den der Staat dort bezahlt. Der Bericht zitiert den amerikanischen Verteidigungsminister und einen Fachmann aus Kolumbien."
+   },
+   {
+    "n": 13,
+    "titel": "Visit by EU Special Envoy bolsters Europe’s support for territorial peacebuilding",
+    "hrsg": "EU-Vertretung in Kolumbien",
+    "datum": "2026-02-24",
+    "url": "https://www.eeas.europa.eu/delegations/colombia/visit-eu-special-envoy-bolsters-europes-support-territorial-peacebuilding-and-rural-progress_en",
+    "typ": "staat",
+    "kontext": "Mitteilung der EU über die Reise ihres Beauftragten"
+   },
+   {
+    "n": 14,
+    "titel": "Colombia",
+    "hrsg": "Europäische Kommission, Humanitäre Hilfe",
+    "datum": "2026-08-28",
+    "url": "https://civil-protection-humanitarian-aid.ec.europa.eu/where/latin-america-and-caribbean/colombia_en",
+    "typ": "staat",
+    "kontext": "Übersicht der EU über eigene Nothilfe"
    }
   ],
   "opfer": null,
@@ -674,7 +692,36 @@
   ],
   "alt": "Pazifikküste und Friedensabkommen",
   "vl": "Kolumbien",
-  "vo": "Pazifikküste und Friedensabkommen"
+  "vo": "Pazifikküste und Friedensabkommen",
+  "rolle": {
+   "eu": {
+    "s": "r",
+    "a": "DGH",
+    "t": "Die EU unterstützt das Friedensabkommen mit Projekten und einem eigenen Sondergesandten. Dazu kommt Nothilfe, auch für die Pazifikküste.",
+    "q": [
+     13,
+     14
+    ]
+   },
+   "de": {
+    "s": "r",
+    "a": "G",
+    "t": "Deutschland half beim Frieden mit vielen Projekten. Hilfsorganisationen sagen, sie sollen bis 2028 enden.",
+    "q": [
+     10
+    ],
+    "m": [
+     [
+      "Im Zusammenhang",
+      "Union und SPD wollen laut ihrem Bundestagsantrag die Sonderjustiz weiter unterstützen und zugleich enger mit Kolumbiens Polizei und Armee zusammenarbeiten. Zehn deutsche Organisationen werfen der Bundesregierung vor, sich aus der Friedensförderung zurückziehen zu wollen. Die Projekte sollen demnach bis 2028 enden.",
+      [
+       9,
+       10
+      ]
+     ]
+    ]
+   }
+  }
  },
  "karte": {
   "id": "kolumbien-pazifik",

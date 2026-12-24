@@ -501,6 +501,15 @@
     "url": "https://www.un.org/en/about-us/un-charter/chapter-1",
     "typ": "un",
     "kontext": "Gründungsvertrag von 1945. Er nennt die Ziele der Vereinten Nationen, nicht diesen Ort."
+   },
+   {
+    "n": 15,
+    "titel": "EU-Projekt ISECA in der Grenzregion Sughd",
+    "hrsg": "24.kg",
+    "datum": "2025-03-11",
+    "url": "https://24.kg/en/article/322363",
+    "typ": "medien",
+    "kontext": "Nachrichtenagentur aus Kirgisistan"
    }
   ],
   "opfer": null,
@@ -683,7 +692,34 @@
   ],
   "alt": "Batken",
   "vl": "Kirgisistan und Tadschikistan",
-  "vo": "Grenze bei Batken"
+  "vo": "Grenze bei Batken",
+  "rolle": {
+   "eu": {
+    "s": "r",
+    "a": "G",
+    "t": "Die EU gibt drei Millionen Euro für Schutzräume und Sportplätze auf der tadschikischen Seite der Grenze.",
+    "q": [
+     15
+    ]
+   },
+   "de": {
+    "s": "r",
+    "a": "G",
+    "t": "Deutschland bezahlt bessere Kanäle und Trinkwasser in 27 Dörfern an der Grenze. Das soll das Verhältnis zu den Nachbarn stärken.",
+    "q": [
+     10
+    ],
+    "m": [
+     [
+      "Im Zusammenhang",
+      "Die Bundesregierung bezahlt über die Stiftung PATRIP das Vorhaben „Wasser für Frieden“. Es verbessert Kanäle und Trinkwasser in 27 Grenzdörfern in Batken und soll das Verhältnis zu den Nachbarn stärken.",
+      [
+       10
+      ]
+     ]
+    ]
+   }
+  }
  },
  "karte": {
   "id": "kirgisistan-batken",

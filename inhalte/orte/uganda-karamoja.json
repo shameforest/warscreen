@@ -457,6 +457,15 @@
     "url": "https://www.internazionale.it/ultime-notizie-reuters/2026/05/14/us-pledges-new-humanitarian-aid-to-un-says-it-must-align-with-trump-s-interests",
     "typ": "medien",
     "kontext": "Nachrichtenagentur, gibt den zuständigen Beamten im Außenministerium wieder. Es geht um Hilfe allgemein, nicht um diesen Ort."
+   },
+   {
+    "n": 13,
+    "titel": "European Union launches project to improve Karamoja’s response to shocks",
+    "hrsg": "Welternährungsprogramm",
+    "datum": "2021-09-01",
+    "url": "https://www.wfp.org/news/european-union-launches-project-improve-karamojas-response-shocks",
+    "typ": "un",
+    "kontext": "Mitteilung des Hilfswerks, das das Geld bekommt"
    }
   ],
   "opfer": null,
@@ -602,7 +611,35 @@
   ],
   "alt": "Karamoja",
   "vl": "Uganda",
-  "vo": "Karamoja"
+  "vo": "Karamoja",
+  "rolle": {
+   "eu": {
+    "s": "r",
+    "a": "G",
+    "t": "Die EU startete 2021 mit vier Millionen Euro ein Projekt in Karamoja. Früh vor schlechtem Wetter gewarnt, sollen Familien besser durch Notzeiten kommen.",
+    "q": [
+     13
+    ]
+   },
+   "de": {
+    "s": "r",
+    "a": "G",
+    "t": "Deutschland bezahlt Wasserstellen und Dämme für Viehhalter in Karamoja.",
+    "q": [
+     9
+    ],
+    "m": [
+     [
+      "Im Zusammenhang",
+      "Die staatliche KfW Entwicklungsbank bezahlt ein Projekt für Wasserspeicher und Dämme für Viehhalter in Karamoja. Der Bau der zwei großen Erddämme stand im Oktober 2026 noch bevor. Die Welthungerhilfe gab 185.000 Euro aus ihrem Nothilfefonds.",
+      [
+       9,
+       10
+      ]
+     ]
+    ]
+   }
+  }
  },
  "karte": {
   "id": "uganda-karamoja",

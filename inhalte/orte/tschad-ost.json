@@ -40,7 +40,8 @@
         1,
         6
        ],
-       "kurz": null
+       "kurz": null,
+       "innen": 1
       },
       {
        "wer": "Flüchtlingshilfe der Vereinten Nationen",
@@ -523,6 +524,15 @@
     "url": "https://www.un.org/en/about-us/un-charter/chapter-1",
     "typ": "un",
     "kontext": "Gründungsvertrag von 1945. Er nennt die Ziele der Vereinten Nationen, nicht diesen Ort."
+   },
+   {
+    "n": 16,
+    "titel": "Chad",
+    "hrsg": "Europäische Kommission, Humanitäre Hilfe",
+    "datum": "2026-04-21",
+    "url": "https://civil-protection-humanitarian-aid.ec.europa.eu/where/africa/chad_en",
+    "typ": "staat",
+    "kontext": "Übersicht der EU über eigene Nothilfe"
    }
   ],
   "opfer": null,
@@ -693,7 +703,35 @@
   ],
   "alt": "Osttschad",
   "vl": "Tschad",
-  "vo": "Osten"
+  "vo": "Osten",
+  "rolle": {
+   "eu": {
+    "s": "r",
+    "a": "H",
+    "t": "Die EU gab 2026 rund 61 Millionen Euro für Geflüchtete und Rückkehrer aus dem Sudan, die im Tschad leben.",
+    "q": [
+     16
+    ]
+   },
+   "de": {
+    "s": "r",
+    "a": "G",
+    "t": "Deutschland arbeitet seit November 2025 wieder direkt mit dem Tschad zusammen. Es bezahlt Essen, Wasser und Schulen, aber nicht die Regierung.",
+    "q": [
+     10
+    ],
+    "m": [
+     [
+      "Im Zusammenhang",
+      "Deutschland nahm die direkte Zusammenarbeit mit dem Tschad im November 2025 wieder auf, nach einer Pause seit 2008. Es fördert Infrastruktur im Osten, zahlt aber nicht an die Regierung in N'Djamena. Zugleich hat Deutschland wie andere Geber seine Hilfe gekürzt.",
+      [
+       10,
+       11
+      ]
+     ]
+    ]
+   }
+  }
  },
  "karte": {
   "id": "tschad-ost",

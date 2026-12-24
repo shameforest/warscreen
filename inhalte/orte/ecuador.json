@@ -680,7 +680,43 @@
     "offen": "Wo die meisten Vermissten sind."
    }
   ],
-  "vl": "Ecuador"
+  "vl": "Ecuador",
+  "rolle": {
+   "eu": {
+    "s": "r",
+    "a": "A",
+    "t": "Die EU-Polizeibehörde Europol meldete 2025 einen Schlag gegen eine Bande, die Kokain aus Ecuador nach Europa brachte.",
+    "q": [
+     10
+    ],
+    "m": [
+     [
+      "Im Zusammenhang",
+      "Kokain aus Ecuador kommt in Containern auch nach Deutschland. 2025 meldete Europol einen Schlag gegen eine Bande, deren Zellen in Deutschland und Spanien den Transport in Europa regelten. Das Landeskriminalamt Baden-Württemberg und Stuttgarter Zollfahnder waren beteiligt.",
+      [
+       10
+      ]
+     ]
+    ]
+   },
+   "de": {
+    "s": "r",
+    "a": "A",
+    "t": "Kokain aus Ecuador kommt in Containern auch nach Deutschland. 2025 half die deutsche Polizei, eine Bande zu zerschlagen.",
+    "q": [
+     10
+    ],
+    "m": [
+     [
+      "Im Zusammenhang",
+      "Kokain aus Ecuador kommt in Containern auch nach Deutschland. 2025 meldete Europol einen Schlag gegen eine Bande, deren Zellen in Deutschland und Spanien den Transport in Europa regelten. Das Landeskriminalamt Baden-Württemberg und Stuttgarter Zollfahnder waren beteiligt.",
+      [
+       10
+      ]
+     ]
+    ]
+   }
+  }
  },
  "karte": {
   "id": "ecuador",

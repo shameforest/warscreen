@@ -96,7 +96,8 @@
         6,
         7
        ],
-       "kurz": null
+       "kurz": null,
+       "innen": 1
       }
      ],
      "anders": null
@@ -667,7 +668,44 @@
   ],
   "alt": "Sudanesische Geflüchtete in Ägypten",
   "vl": "Ägypten",
-  "vo": "Geflüchtete aus dem Sudan"
+  "vo": "Geflüchtete aus dem Sudan",
+  "rolle": {
+   "eu": {
+    "s": "r",
+    "a": "GF",
+    "t": "Die EU gibt Ägypten von 2024 bis 2027 sehr viel Geld. Ein kleiner Teil ist für Migration gedacht.",
+    "q": [
+     6,
+     9
+    ],
+    "m": [
+     [
+      "Im Zusammenhang",
+      "Deutschland trägt als EU-Mitglied das Abkommen mit Ägypten mit. Am 9. Dezember 2026 führten beide Außenminister in Kairo den ersten strategischen Dialog. Ihre Erklärung nennt Handel, Verteidigung, Fachkräfte und den Sudan, aber nicht die Geflüchteten in Ägypten.",
+      [
+       10
+      ]
+     ]
+    ]
+   },
+   "de": {
+    "s": "r",
+    "a": "D",
+    "t": "Deutschland trägt als Mitglied der EU das Abkommen mit Ägypten mit. Im Dezember 2026 sprachen beide Außenminister über Handel, Verteidigung und den Sudan.",
+    "q": [
+     10
+    ],
+    "m": [
+     [
+      "Im Zusammenhang",
+      "Deutschland trägt als EU-Mitglied das Abkommen mit Ägypten mit. Am 9. Dezember 2026 führten beide Außenminister in Kairo den ersten strategischen Dialog. Ihre Erklärung nennt Handel, Verteidigung, Fachkräfte und den Sudan, aber nicht die Geflüchteten in Ägypten.",
+      [
+       10
+      ]
+     ]
+    ]
+   }
+  }
  },
  "karte": {
   "id": "aegypten-gefluechtete",

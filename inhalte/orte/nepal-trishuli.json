@@ -279,6 +279,15 @@
     "url": "https://www.worldweatherattribution.org/rapid-warming-in-the-himalaya-exacerbates-geohazard-cascades-beyond-adaptation-limits/",
     "typ": "forschung",
     "kontext": "Forschungsgruppe, die den Einfluss der Erwärmung auf einzelne Ereignisse untersucht."
+   },
+   {
+    "n": 6,
+    "titel": "The EU provides further NPR 89 million in humanitarian aid and relief supplies for flood-affected communities in Nepal",
+    "hrsg": "EU-Vertretung in Nepal",
+    "datum": "2026-09-03",
+    "url": "https://www.eeas.europa.eu/delegations/nepal/eu-provides-further-npr-89-million-humanitarian-aid-and-relief-supplies-flood-affected-communities_en",
+    "typ": "staat",
+    "kontext": "Mitteilung der EU über eigene Hilfe"
    }
   ],
   "narrative": [],
@@ -321,7 +330,34 @@
   ],
   "alt": "Trishuli-Tal nach der Flut",
   "vl": "Nepal",
-  "vo": "Trishuli-Tal nach der Flut"
+  "vo": "Trishuli-Tal nach der Flut",
+  "rolle": {
+   "eu": {
+    "s": "r",
+    "a": "H",
+    "t": "Die EU gab nach der Flut 2,5 Millionen Euro. Dazu schickte sie über 80 Tonnen Hilfsgüter mit dem Flugzeug.",
+    "q": [
+     6
+    ]
+   },
+   "de": {
+    "s": "r",
+    "a": "H",
+    "t": "Deutschland bezahlt Hilfe der UN-Organisation für Migration mit. Sie verteilte Zelte, Decken und Solarlampen.",
+    "q": [
+     3
+    ],
+    "m": [
+     [
+      "Im Zusammenhang",
+      "Das Auswärtige Amt gehört zu den Geldgebern der Hilfe, die die UN-Organisation für Migration in Nepal leistet. Sie verteilte unter anderem Zelte, Decken und Solarlampen.",
+      [
+       3
+      ]
+     ]
+    ]
+   }
+  }
  },
  "karte": {
   "id": "nepal-trishuli",

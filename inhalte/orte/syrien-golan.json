@@ -756,7 +756,45 @@
   ],
   "alt": "Trennungszone im Südwesten",
   "vl": "Syrien",
-  "vo": "Trennungszone am Golan"
+  "vo": "Trennungszone am Golan",
+  "rolle": {
+   "eu": {
+    "s": "r",
+    "a": "D",
+    "t": "Die EU verlangt von Israel, die Zone zwischen beiden Ländern und das Abkommen von 1974 zu achten.",
+    "q": [
+     8
+    ],
+    "m": [
+     [
+      "Im Zusammenhang",
+      "Die EU rief Israel nach dem Treffer auf den UN-Posten erneut auf, die Pufferzone und das Abkommen von 1974 zu achten. Die Bundesregierung antwortete den Grünen im Dezember nur allgemein, Syriens Souveränität müsse im ganzen Land wiederhergestellt werden. Israels Vorgehen bewertete sie dabei nicht.",
+      [
+       8,
+       9
+      ]
+     ]
+    ]
+   },
+   "de": {
+    "s": "r",
+    "a": "D",
+    "t": "Deutschland sagt, Syriens Souveränität müsse im ganzen Land gelten. Israels Vorgehen bewertete es dabei nicht.",
+    "q": [
+     9
+    ],
+    "m": [
+     [
+      "Im Zusammenhang",
+      "Die EU rief Israel nach dem Treffer auf den UN-Posten erneut auf, die Pufferzone und das Abkommen von 1974 zu achten. Die Bundesregierung antwortete den Grünen im Dezember nur allgemein, Syriens Souveränität müsse im ganzen Land wiederhergestellt werden. Israels Vorgehen bewertete sie dabei nicht.",
+      [
+       8,
+       9
+      ]
+     ]
+    ]
+   }
+  }
  },
  "karte": {
   "id": "syrien-golan",

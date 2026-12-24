@@ -750,7 +750,36 @@
     "offen": "Warum. Die Regierung spricht von Waffenhandel und Verbindungen zu Boko Haram. Die Mahamid bestreiten das und vermuten politische Gründe."
    }
   ],
-  "vl": "Niger"
+  "vl": "Niger",
+  "rolle": {
+   "eu": {
+    "s": "r",
+    "a": "H",
+    "t": "Die EU bezahlt Nothilfe. Nach eigenen Angaben gab 2025 niemand mehr als sie.",
+    "q": [
+     7
+    ]
+   },
+   "de": {
+    "s": "r",
+    "a": "SG",
+    "t": "Die Bundeswehr gab 2024 ihren Stützpunkt in Niamey auf. Deutschland zahlt weiter für Bildung und Arbeit, aber nicht direkt an die Zentralregierung.",
+    "q": [
+     4,
+     8
+    ],
+    "m": [
+     [
+      "Im Zusammenhang",
+      "Die Bundeswehr gab ihren Stützpunkt in Niamey Ende August 2024 auf, weil ein neues Abkommen über den Status der Soldaten fehlte. Anfang Dezember 2026 sagte Deutschland weitere zehn Millionen Euro für Bildung und Arbeit zu. Es ist nach eigenen Angaben Nigers größter staatlicher Partner. Seit 2025 soll kein Geld direkt an die Zentralregierung gehen.",
+      [
+       4,
+       8
+      ]
+     ]
+    ]
+   }
+  }
  },
  "karte": {
   "id": "niger",

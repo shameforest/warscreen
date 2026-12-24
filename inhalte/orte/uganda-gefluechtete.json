@@ -40,7 +40,8 @@
        "q": [
         3
        ],
-       "kurz": null
+       "kurz": null,
+       "innen": 1
       },
       {
        "wer": "Europäische Union",
@@ -159,7 +160,8 @@
        "q": [
         10
        ],
-       "kurz": null
+       "kurz": null,
+       "innen": 1
       }
      ],
      "anders": {
@@ -726,7 +728,47 @@
   ],
   "alt": "Fluchtsiedlungen im Norden",
   "vl": "Uganda",
-  "vo": "Fluchtsiedlungen im Norden"
+  "vo": "Fluchtsiedlungen im Norden",
+  "rolle": {
+   "eu": {
+    "s": "r",
+    "a": "H",
+    "t": "Die EU bezahlt Geld, das Familien auf das Handy bekommen. Damit kaufen sie Essen.",
+    "q": [
+     7
+    ],
+    "m": [
+     [
+      "Im Zusammenhang",
+      "Deutschland sagte Uganda im November 2026 nach Angaben des dortigen Finanzministeriums 50 Millionen Euro für zwei Jahre zu, vor allem für Wasser und Strom, auch in der Aufnahmeregion West Nile. Zeitweise prüften Deutschland und andere EU-Staaten Uganda als Partner für Abschiebezentren, das erste ist nun in Ruanda geplant.",
+      [
+       9,
+       10,
+       11
+      ]
+     ]
+    ]
+   },
+   "de": {
+    "s": "r",
+    "a": "G",
+    "t": "Deutschland sagte Uganda 2026 für zwei Jahre 50 Millionen Euro zu, vor allem für Wasser und Strom.",
+    "q": [
+     11
+    ],
+    "m": [
+     [
+      "Im Zusammenhang",
+      "Deutschland sagte Uganda im November 2026 nach Angaben des dortigen Finanzministeriums 50 Millionen Euro für zwei Jahre zu, vor allem für Wasser und Strom, auch in der Aufnahmeregion West Nile. Zeitweise prüften Deutschland und andere EU-Staaten Uganda als Partner für Abschiebezentren, das erste ist nun in Ruanda geplant.",
+      [
+       9,
+       10,
+       11
+      ]
+     ]
+    ]
+   }
+  }
  },
  "karte": {
   "id": "uganda-gefluechtete",

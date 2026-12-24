@@ -40,7 +40,8 @@
         9
        ],
        "kurz": "Kirchengemeinde",
-       "ab": 2016
+       "ab": 2016,
+       "innen": 1
       }
      ],
      "anders": null
@@ -457,6 +458,15 @@
     "url": "https://www.everycrsreport.com/files/2025-04-15_IF12967_22cdc4c34a0a198a31d60c25a2fe5dd72a3b0fed.html",
     "typ": "staat",
     "kontext": "Kurzer Überblick für Abgeordnete in Washington. Er blickt auf das Land vor allem aus amerikanischer Sicht."
+   },
+   {
+    "n": 13,
+    "titel": "Saving mothers, saving futures: EU supports maternal and child health in North-West Cameroon",
+    "hrsg": "Europäische Kommission, Humanitäre Hilfe",
+    "datum": "2025-04-07",
+    "url": "https://civil-protection-humanitarian-aid.ec.europa.eu/news-stories/stories/saving-mothers-saving-futures-eu-supports-maternal-and-child-health-north-west-cameroon_en",
+    "typ": "staat",
+    "kontext": "Bericht der EU über ein Projekt, das sie bezahlt"
    }
   ],
   "opfer": null,
@@ -639,7 +649,36 @@
   ],
   "alt": "Anglophone Regionen",
   "vl": "Kamerun",
-  "vo": "Englischsprachige Regionen"
+  "vo": "Englischsprachige Regionen",
+  "rolle": {
+   "eu": {
+    "s": "r",
+    "a": "H",
+    "t": "Die EU bezahlt mit, dass Mütter und Kinder rund um Bamenda kostenlos behandelt werden.",
+    "q": [
+     13
+    ]
+   },
+   "de": {
+    "s": "r",
+    "a": "D",
+    "t": "Deutschland war hier Kolonialmacht. Es unterstützte 2021 die Vermittlung der Schweiz und sagt, der Anstoß zum Frieden müsse aus Kamerun kommen.",
+    "q": [
+     4,
+     11
+    ],
+    "m": [
+     [
+      "Im Zusammenhang",
+      "Deutschland war hier Kolonialmacht. 2021 fragte die FDP im Bundestag, ob daraus besondere Verantwortung folgt. Die Bundesregierung antwortete, der Anstoß zum Frieden müsse aus Kamerun kommen. Sie unterstützte damals die Vermittlung der Schweiz.",
+      [
+       4,
+       11
+      ]
+     ]
+    ]
+   }
+  }
  },
  "karte": {
   "id": "kamerun-anglophon",

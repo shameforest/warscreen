@@ -326,7 +326,9 @@
    "art": "einschätzung"
   },
   "stand_datum": "2026-12-23",
-  "deutschland": null,
+  "deutschland": {
+   "text": "Eine eigene Rolle der EU fanden wir nicht. Die EU und Angola sprachen im Februar 2026 über Sicherheit, Handel und Menschenrechte. Cabinda kommt in ihrer Erklärung nicht vor. [9] Eine eigene Rolle Deutschlands fanden wir nicht. Eine Haltung der Bundesregierung zum Konflikt um Cabinda war nicht zu finden."
+  },
   "deutsch_lesen": [],
   "quellen": [
    {
@@ -400,6 +402,15 @@
     "url": "https://www.globalsecurity.org/military/world/war/cabinda.htm",
     "typ": "forschung",
     "kontext": "US-Informationsdienst, Überblick über den Verlauf."
+   },
+   {
+    "n": 9,
+    "titel": "Comunicado conjunto União Europeia–Angola",
+    "hrsg": "EU und Angola",
+    "datum": "2026-02-26",
+    "url": "https://www.eeas.europa.eu/eeas/comunicado-conjunto-uni%C3%A3o-europeia-angola-caminho-conjunto-7%C2%AA-reuni%C3%A3o-ministerial-26-de-fevereiro-de_pti",
+    "typ": "staat",
+    "kontext": "Gemeinsame Erklärung nach einem Ministertreffen"
    }
   ],
   "befunde": [],
@@ -453,7 +464,21 @@
   ],
   "alt": "Cabinda",
   "vl": "Angola",
-  "vo": "Cabinda"
+  "vo": "Cabinda",
+  "rolle": {
+   "eu": {
+    "s": "k",
+    "z": "Die EU und Angola sprachen im Februar 2026 über Sicherheit, Handel und Menschenrechte. Cabinda kommt in ihrer Erklärung nicht vor.",
+    "q": [
+     9
+    ]
+   },
+   "de": {
+    "s": "k",
+    "z": "Eine Haltung der Bundesregierung zum Konflikt um Cabinda war nicht zu finden.",
+    "q": []
+   }
+  }
  },
  "karte": {
   "id": "angola-cabinda",

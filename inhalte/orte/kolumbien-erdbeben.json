@@ -204,7 +204,9 @@
    "art": "einschätzung"
   },
   "stand_datum": "2026-12-23",
-  "deutschland": null,
+  "deutschland": {
+   "text": "Die EU gab nach dem Beben vom 10. August 2026 zusätzlich 2,25 Millionen Euro. [5] Deutschland sagte 2.500 Wasserfilter und 3.000 Sätze Kochgeschirr zu. Darum hatten Kolumbiens Behörden gebeten. [6] [7]"
+  },
   "deutsch_lesen": [],
   "quellen": [
    {
@@ -242,6 +244,33 @@
     "url": "https://www.paho.org/es/documentos/informe-situacion-6-colombia-terremoto-agosto-2026-27-agosto-2026",
     "typ": "un",
     "kontext": "Lagebericht mit Angaben zum Beben."
+   },
+   {
+    "n": 5,
+    "titel": "Colombia",
+    "hrsg": "Europäische Kommission, Humanitäre Hilfe",
+    "datum": "2026-08-28",
+    "url": "https://civil-protection-humanitarian-aid.ec.europa.eu/where/latin-america-and-caribbean/colombia_en",
+    "typ": "staat",
+    "kontext": "Übersicht der EU über eigene Nothilfe"
+   },
+   {
+    "n": 6,
+    "titel": "Colombia ha recibido más de 220 toneladas de ayuda humanitaria internacional",
+    "hrsg": "Außenministerium Kolumbiens",
+    "datum": "2026-08-16",
+    "url": "https://cancilleria.gov.co/sala-de-prensa/noticias/colombia-ha-recibido-mas-de-220-toneladas-de-ayuda-humanitaria-internacional-tras-el-sismo-del-10-de-agosto",
+    "typ": "staat",
+    "kontext": "Liste der Hilfe, die nach dem Beben ankam"
+   },
+   {
+    "n": 7,
+    "titel": "Regierungspressekonferenz vom 12. August 2026",
+    "hrsg": "Auswärtiges Amt",
+    "datum": "2026-08-12",
+    "url": "https://www.auswaertiges-amt.de/de/newsroom/regierungspressekonferenz-2798162",
+    "typ": "staat",
+    "kontext": "Auskunft der Bundesregierung vor der Presse"
    }
   ],
   "narrative": [],
@@ -278,7 +307,26 @@
   ],
   "alt": "Chocó nach dem Erdbeben",
   "vl": "Kolumbien",
-  "vo": "Chocó nach dem Erdbeben"
+  "vo": "Chocó nach dem Erdbeben",
+  "rolle": {
+   "eu": {
+    "s": "r",
+    "a": "H",
+    "t": "Die EU gab nach dem Beben vom 10. August 2026 zusätzlich 2,25 Millionen Euro.",
+    "q": [
+     5
+    ]
+   },
+   "de": {
+    "s": "r",
+    "a": "H",
+    "t": "Deutschland sagte 2.500 Wasserfilter und 3.000 Sätze Kochgeschirr zu. Darum hatten Kolumbiens Behörden gebeten.",
+    "q": [
+     6,
+     7
+    ]
+   }
+  }
  },
  "karte": {
   "id": "kolumbien-erdbeben",

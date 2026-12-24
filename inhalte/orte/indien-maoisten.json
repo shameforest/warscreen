@@ -341,7 +341,9 @@
    "art": "einschätzung"
   },
   "stand_datum": "2026-12-23",
-  "deutschland": null,
+  "deutschland": {
+   "text": "Eine eigene Rolle der EU fanden wir nicht. Die EU und Indien sprechen regelmäßig über Terror. In der Mitteilung vom September 2025 kommen die Maoisten nicht vor. [8] Eine eigene Rolle Deutschlands fanden wir nicht. Die Bundesregierung beantwortete im November 2026 viele Fragen zu Indien. Die Maoisten kommen darin nicht vor. [9]"
+  },
   "deutsch_lesen": [],
   "art2": null,
   "quellen": [
@@ -407,6 +409,24 @@
     "url": "http://bannedthought.net/India/CPI-Maoist-Docs/Statements-2025/2025-11-14_CMC_Eng.pdf",
     "typ": "betroffene",
     "kontext": "Text einer Konfliktpartei. Genutzt nur für ihre eigene Darstellung."
+   },
+   {
+    "n": 8,
+    "titel": "EU and India: Joint press release on the 15th Counter-Terrorism Dialogue",
+    "hrsg": "EU und Indien",
+    "datum": "2025-09-09",
+    "url": "https://www.eeas.europa.eu/eeas/eu-and-india-joint-press-release-15th-counter-terrorism-dialogue_en",
+    "typ": "staat",
+    "kontext": "Gemeinsame Mitteilung nach einem Treffen in Brüssel"
+   },
+   {
+    "n": 9,
+    "titel": "Antwort der Bundesregierung, Drucksache 21/9264",
+    "hrsg": "Deutscher Bundestag",
+    "datum": "2026-11-16",
+    "url": "https://dserver.bundestag.de/btd/21/092/2109264.pdf",
+    "typ": "staat",
+    "kontext": "Auskunft der Bundesregierung zu ihrer Indienpolitik"
    }
   ],
   "stimmen": [],
@@ -440,7 +460,23 @@
   ],
   "alt": "Bastar (Maoisten)",
   "vl": "Indien",
-  "vo": "Bastar (Maoisten)"
+  "vo": "Bastar (Maoisten)",
+  "rolle": {
+   "eu": {
+    "s": "k",
+    "z": "Die EU und Indien sprechen regelmäßig über Terror. In der Mitteilung vom September 2025 kommen die Maoisten nicht vor.",
+    "q": [
+     8
+    ]
+   },
+   "de": {
+    "s": "k",
+    "z": "Die Bundesregierung beantwortete im November 2026 viele Fragen zu Indien. Die Maoisten kommen darin nicht vor.",
+    "q": [
+     9
+    ]
+   }
+  }
  },
  "karte": {
   "id": "indien-maoisten",

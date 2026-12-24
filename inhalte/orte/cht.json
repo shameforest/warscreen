@@ -72,7 +72,8 @@
         2
        ],
        "kurz": null,
-       "ab": 1979
+       "ab": 1979,
+       "innen": 1
       }
      ],
      "anders": {
@@ -440,6 +441,15 @@
     "url": "https://www.thedailystar.net/opinion/views/news/lets-not-stall-the-implementation-cht-accord-any-longer-3950631",
     "typ": "betroffene",
     "kontext": "Meinungsbeitrag eines indigenen Autors, nennt Zahlen der Regierung und der PCJSS"
+   },
+   {
+    "n": 12,
+    "titel": "CHT state minister stresses stronger EU, UNDP cooperation",
+    "hrsg": "Dhaka Tribune mit UNB",
+    "datum": "2026-12-08",
+    "url": "https://www.dhakatribune.com/bangladesh/government-affairs/427035/cht-state-minister-stresses-stronger-eu-undp",
+    "typ": "medien",
+    "kontext": "Tageszeitung aus Bangladesch über ein Treffen mit der EU"
    }
   ],
   "opfer": null,
@@ -669,7 +679,34 @@
   ],
   "alt": "Chittagong Hill Tracts",
   "vl": "Bangladesch",
-  "vo": "Chittagong Hill Tracts"
+  "vo": "Chittagong Hill Tracts",
+  "rolle": {
+   "eu": {
+    "s": "r",
+    "a": "G",
+    "t": "Die EU bezahlt in den Chittagong Hill Tracts ein Projekt der Vereinten Nationen. Familien sollen dort sicherer leben und verdienen können.",
+    "q": [
+     12
+    ]
+   },
+   "de": {
+    "s": "r",
+    "a": "D",
+    "t": "Deutschland empfahl Bangladesch, die Rechte indigener Völker anzuerkennen. Eigene Projekte mit den Bawm hat es nicht.",
+    "q": [
+     9
+    ],
+    "m": [
+     [
+      "Im Zusammenhang",
+      "Deutschland empfahl Bangladesch, die Rechte indigener Völker anzuerkennen. Die Regierung nahm das nur zur Kenntnis. Eigene Projekte mit den Bawm hat das Auswärtige Amt nicht, es unterstützt in der Region die Lager der Rohingya.",
+      [
+       9
+      ]
+     ]
+    ]
+   }
+  }
  },
  "karte": {
   "id": "cht",

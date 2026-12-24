@@ -339,6 +339,15 @@
     "url": "https://dserver.bundestag.de/btd/21/083/2108361.pdf",
     "typ": "staat",
     "kontext": "Antwort der Bundesregierung auf eine Anfrage."
+   },
+   {
+    "n": 9,
+    "titel": "Von der Leyen’s heatwave plan comes as Europe runs out of time to adapt",
+    "hrsg": "Euronews",
+    "datum": "2026-09-16",
+    "url": "https://www.euronews.com/2026/09/16/von-der-leyens-heatwave-plan-comes-as-europe-runs-out-of-time-to-adapt",
+    "typ": "medien",
+    "kontext": "Bericht über eine Rede der Kommissionspräsidentin"
    }
   ],
   "narrative": [],
@@ -375,7 +384,34 @@
   ],
   "alt": "Hitze in Europa",
   "vl": "Europa",
-  "vo": "Hitzewellen"
+  "vo": "Hitzewellen",
+  "rolle": {
+   "eu": {
+    "s": "r",
+    "a": "A",
+    "t": "Die EU kündigte im September 2026 einen Plan gegen Hitzewellen an. Er soll früher warnen und besonders Gefährdete schützen.",
+    "q": [
+     9
+    ]
+   },
+   "de": {
+    "s": "r",
+    "a": "A",
+    "t": "In Deutschland starben 2026 nach Schätzung des Robert Koch-Instituts rund 16.000 Menschen an Hitze.",
+    "q": [
+     4
+    ],
+    "m": [
+     [
+      "Im Zusammenhang",
+      "Das Robert Koch-Institut schätzt für Deutschland rund 16.000 Hitzetote bis Mitte September 2026, möglich sind 14.400 bis 17.600. Etwa drei Viertel von ihnen waren mindestens 75 Jahre alt. In den Jahren 2018 und 2019 waren es jeweils etwa 7.000 oder mehr.",
+      [
+       4
+      ]
+     ]
+    ]
+   }
+  }
  },
  "karte": {
   "id": "europa-hitze",

@@ -39,7 +39,8 @@
        "q": [
         12
        ],
-       "kurz": null
+       "kurz": null,
+       "innen": 1
       }
      ],
      "anders": null
@@ -607,7 +608,43 @@
   ],
   "alt": "Manipur",
   "vl": "Indien",
-  "vo": "Manipur"
+  "vo": "Manipur",
+  "rolle": {
+   "eu": {
+    "s": "r",
+    "a": "DL",
+    "t": "Das Parlament der EU forderte Indien 2023 auf, die Gewalt zu beenden und Beobachter hereinzulassen. 2026 unterzeichneten die EU und Indien ein Handelsabkommen.",
+    "q": [
+     11,
+     6
+    ],
+    "m": [
+     [
+      "Im Zusammenhang",
+      "Das Europäische Parlament forderte Indien 2023 auf, die Gewalt zu beenden, das Internet freizugeben und Beobachter hereinzulassen. Menschenrechte sollten auch im Handel mit Indien zählen. Am 16. Dezember 2026 unterzeichneten die EU und Indien ein Handelsabkommen. Das Europäische Parlament muss noch zustimmen.",
+      [
+       6,
+       11
+      ]
+     ]
+    ]
+   },
+   "de": {
+    "s": "k",
+    "z": "Eine eigene Erklärung der Bundesregierung zur Gewalt in Manipur war nicht zu finden.",
+    "q": [],
+    "m": [
+     [
+      "Im Zusammenhang",
+      "Das Europäische Parlament forderte Indien 2023 auf, die Gewalt zu beenden, das Internet freizugeben und Beobachter hereinzulassen. Menschenrechte sollten auch im Handel mit Indien zählen. Am 16. Dezember 2026 unterzeichneten die EU und Indien ein Handelsabkommen. Das Europäische Parlament muss noch zustimmen.",
+      [
+       6,
+       11
+      ]
+     ]
+    ]
+   }
+  }
  },
  "karte": {
   "id": "manipur",

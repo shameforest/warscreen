@@ -613,7 +613,45 @@
     "offen": "Ob das Militär einen früheren Termin für die Wahl nennt."
    }
   ],
-  "vl": "Guinea-Bissau"
+  "vl": "Guinea-Bissau",
+  "rolle": {
+   "eu": {
+    "s": "r",
+    "a": "L",
+    "t": "Die EU zahlt bis 2029 jedes Jahr 17 Millionen Euro. Dafür dürfen Schiffe aus fünf Ländern der EU vor der Küste fischen.",
+    "q": [
+     9
+    ],
+    "m": [
+     [
+      "Im Zusammenhang",
+      "Die EU zahlt Guinea-Bissau bis 2029 jedes Jahr 17 Millionen Euro, damit Schiffe aus fünf EU-Ländern dort fischen und die Behörden Hilfe bekommen. Eine Aussetzung nach dem Putsch haben wir nicht gefunden. Deutschland hilft vor allem über EU, UN und Hilfswerke. Viele Bissauer haben einst in der DDR studiert.",
+      [
+       9,
+       10
+      ]
+     ]
+    ]
+   },
+   "de": {
+    "s": "r",
+    "a": "H",
+    "t": "Deutschland hilft vor allem über die EU, die Vereinten Nationen und Hilfswerke.",
+    "q": [
+     10
+    ],
+    "m": [
+     [
+      "Im Zusammenhang",
+      "Die EU zahlt Guinea-Bissau bis 2029 jedes Jahr 17 Millionen Euro, damit Schiffe aus fünf EU-Ländern dort fischen und die Behörden Hilfe bekommen. Eine Aussetzung nach dem Putsch haben wir nicht gefunden. Deutschland hilft vor allem über EU, UN und Hilfswerke. Viele Bissauer haben einst in der DDR studiert.",
+      [
+       9,
+       10
+      ]
+     ]
+    ]
+   }
+  }
  },
  "karte": {
   "id": "guinea-bissau",

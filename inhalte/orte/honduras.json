@@ -108,7 +108,8 @@
        "q": [
         3
        ],
-       "kurz": null
+       "kurz": null,
+       "innen": 1
       }
      ],
      "anders": null
@@ -468,6 +469,24 @@
     "url": "https://www.univision.com/noticias/mundo/prete-hegseth-plantea-operaciones-militares-con-honduras-y-dice-que-eeuu-no-cedera-su-patio-trasero",
     "typ": "medien",
     "kontext": "Spanischsprachiger Fernsehsender aus den Vereinigten Staaten. Der Text zitiert den amerikanischen Verteidigungsminister."
+   },
+   {
+    "n": 14,
+    "titel": "IRC joins efforts with Plan International, Save the Children and Médicos del Mundo in new EU-funded project",
+    "hrsg": "International Rescue Committee",
+    "datum": "2026-08-24",
+    "url": "https://www.rescue.org/eu/press-release/irc-joins-efforts-plan-international-save-children-and-medicos-del-mundo-new-eu",
+    "typ": "ngo",
+    "kontext": "Mitteilung eines Hilfswerks, das das Geld bekommt"
+   },
+   {
+    "n": 15,
+    "titel": "Central America and Mexico",
+    "hrsg": "Europäische Kommission, Humanitäre Hilfe",
+    "datum": "2026-02-06",
+    "url": "https://civil-protection-humanitarian-aid.ec.europa.eu/where/latin-america-and-caribbean/central-america-and-mexico_en",
+    "typ": "staat",
+    "kontext": "Übersicht der EU über eigene Nothilfe"
    }
   ],
   "opfer": null,
@@ -662,7 +681,43 @@
     "offen": "Wie viele Vertriebene keine Hilfe bekamen."
    }
   ],
-  "vl": "Honduras"
+  "vl": "Honduras",
+  "rolle": {
+   "eu": {
+    "s": "r",
+    "a": "H",
+    "t": "Die EU gibt 2,1 Millionen Euro für ein Hilfsprojekt in Guatemala, Honduras und El Salvador. Es läuft bis Mai 2027.",
+    "q": [
+     14
+    ],
+    "m": [
+     [
+      "Lage in der Region",
+      "Die EU schreibt, extreme Gewalt habe in Mittelamerika Not ausgelöst, die mit Kriegsgebieten vergleichbar sei.",
+      [
+       15
+      ]
+     ]
+    ]
+   },
+   "de": {
+    "s": "r",
+    "a": "L",
+    "t": "Palmöl aus dem Tal Aguán gelangt laut deutschen Organisationen über Händler auch nach Deutschland. Dort werden Familien im Streit um Land vertrieben.",
+    "q": [
+     11
+    ],
+    "m": [
+     [
+      "Im Zusammenhang",
+      "Im Tal Aguán im Norden werden Familien im Streit um Palmölplantagen vertrieben. Deutsche Organisationen kritisieren, dass Palmöl des Konzerns Dinant von dort über Händler auch nach Deutschland gelangt. Sie fordern Firmen auf, dort nicht mehr zu kaufen. Das Palmöl trägt ein Siegel für Nachhaltigkeit.",
+      [
+       11
+      ]
+     ]
+    ]
+   }
+  }
  },
  "karte": {
   "id": "honduras",

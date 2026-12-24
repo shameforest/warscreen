@@ -542,6 +542,24 @@
     "url": "https://www.aljazeera.com/news/2025/6/17/are-commercial-interests-driving-ugandas-military-operations-in-dr-congo",
     "typ": "medien",
     "kontext": "Sender aus Katar, vom Staat Katar bezahlt. Der Bericht lässt Ugandas Armeesprecher und Forscher aus dem Kongo zu Wort kommen."
+   },
+   {
+    "n": 15,
+    "titel": "L’Union européenne alloue 15 millions d’euros d’aide humanitaire face à l’épidémie d’Ebola",
+    "hrsg": "EU-Vertretung in der Zentralafrikanischen Republik",
+    "datum": "2026-06-02",
+    "url": "https://www.eeas.europa.eu/delegations/r%C3%A9publique-centrafricaine/l%E2%80%99union-europ%C3%A9enne-alloue-15-millions-d%E2%80%99euros-d%E2%80%99aide-humanitaire-face-%C3%A0-l%E2%80%99%C3%A9pid%C3%A9mie-d%E2%80%99ebola-en_fr",
+    "typ": "staat",
+    "kontext": "Mitteilung der EU über eigene Hilfe"
+   },
+   {
+    "n": 16,
+    "titel": "L’UE indignée par le dernier massacre commis par les ADF en Ituri",
+    "hrsg": "Actualité.cd",
+    "datum": "2025-08-01",
+    "url": "https://actualite.cd/index.php/2025/08/01/lue-indignee-par-le-dernier-massacre-commis-par-les-adf-en-ituri-et-appelle-la-cessation",
+    "typ": "medien",
+    "kontext": "Nachrichtenseite aus Kinshasa, zitiert den Sprecher der EU"
    }
   ],
   "opfer": null,
@@ -797,7 +815,35 @@
   ],
   "alt": "Ituri",
   "vl": "DR Kongo",
-  "vo": "Ituri"
+  "vo": "Ituri",
+  "rolle": {
+   "eu": {
+    "s": "r",
+    "a": "HD",
+    "t": "Die EU gab 2026 weitere 15 Millionen Euro gegen Ebola im Kongo und in Uganda. Massaker der ADF in Ituri verurteilte sie öffentlich.",
+    "q": [
+     15,
+     16
+    ]
+   },
+   "de": {
+    "s": "r",
+    "a": "H",
+    "t": "Deutschland gab der Weltgesundheitsorganisation nach dem Ausbruch von Ebola vier Millionen Euro.",
+    "q": [
+     10
+    ],
+    "m": [
+     [
+      "Im Zusammenhang",
+      "Das Auswärtige Amt gab der Weltgesundheitsorganisation nach dem Ebola-Ausbruch vier Millionen Euro. Die Bundesregierung schreibt selbst, dass Helfer sich wegen der Kämpfe im Ostkongo nur eingeschränkt bewegen können.",
+      [
+       10
+      ]
+     ]
+    ]
+   }
+  }
  },
  "karte": {
   "id": "kongo-ituri",

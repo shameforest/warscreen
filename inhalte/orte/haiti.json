@@ -91,7 +91,8 @@
        "q": [
         1
        ],
-       "kurz": null
+       "kurz": null,
+       "innen": 1
       }
      ],
      "anders": null
@@ -769,7 +770,34 @@
     "offen": "Wo die Wege verlaufen und ob sie schon offen sind."
    }
   ],
-  "vl": "Haiti"
+  "vl": "Haiti",
+  "rolle": {
+   "eu": {
+    "a": "X",
+    "t": "Die EU setzte am 16. November 2026 vier der Banden auf ihre Sanktionsliste für Menschenrechtsverletzungen.",
+    "q": [
+     10
+    ],
+    "s": "r"
+   },
+   "de": {
+    "a": "GM",
+    "t": "Deutschland zahlte bis Mai 2026 gut ein Viertel des Geldes im Fonds für die internationale Truppe. Mehr gab nur Kanada.",
+    "q": [
+     1
+    ],
+    "m": [
+     [
+      "Und die Bundeswehr?",
+      "Die Bundeswehr sagte im August Lufttransporte zu, hilft bei der Ausbildung und liefert Schutzausrüstung.",
+      [
+       7
+      ]
+     ]
+    ],
+    "s": "r"
+   }
+  }
  },
  "karte": {
   "id": "haiti",

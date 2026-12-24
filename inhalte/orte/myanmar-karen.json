@@ -372,7 +372,9 @@
    "art": "belegt"
   },
   "stand_datum": "2026-12-23",
-  "deutschland": null,
+  "deutschland": {
+   "text": "Die EU gibt 15 Millionen Euro für Geflohene aus Myanmar in neun Lagern an Thailands Grenze. Waffenlieferungen an Myanmar verbietet sie. [14] [15] Deutschland gab 2026 rund 12,8 Millionen Euro Hilfe für ganz Myanmar. Die Karen nennt die Bundesregierung dabei nicht eigens. [17]"
+  },
   "deutsch_lesen": [],
   "quellen": [
    {
@@ -491,6 +493,42 @@
     "url": "https://english.dvb.no/myanmar-ranks-8th-worst-jailer-of-journalists-worldwide-with-15-behind-bars-cpj/",
     "typ": "medien",
     "kontext": "Exilmedium, gibt die Jahreszählung des Komitees zum Schutz von Journalisten wieder."
+   },
+   {
+    "n": 14,
+    "titel": "European Union launches new programme to support sustainable solutions for Myanmar displaced persons in Thailand",
+    "hrsg": "EU-Vertretung in Thailand",
+    "datum": "2026-04-20",
+    "url": "https://eeas.europa.eu/delegations/thailand/european-union-launches-new-programme-support-sustainable-solutions-myanmar-displaced-persons_en",
+    "typ": "staat",
+    "kontext": "Mitteilung der EU über ein eigenes Programm"
+   },
+   {
+    "n": 15,
+    "titel": "Sanctions against Myanmar",
+    "hrsg": "Rat der Europäischen Union",
+    "datum": "2026-04-27",
+    "url": "https://www.consilium.europa.eu/en/policies/sanctions-against-myanmar/",
+    "typ": "staat",
+    "kontext": "Übersicht der EU über ihre Sanktionen"
+   },
+   {
+    "n": 16,
+    "titel": "Myanmar/Burma",
+    "hrsg": "Europäische Kommission, Humanitäre Hilfe",
+    "datum": "2026-11-06",
+    "url": "https://civil-protection-humanitarian-aid.ec.europa.eu/where/asia-and-pacific/myanmarburma_en",
+    "typ": "staat",
+    "kontext": "Übersicht der EU über eigene Nothilfe"
+   },
+   {
+    "n": 17,
+    "titel": "Antwort der Bundesregierung, Drucksache 21/9417",
+    "hrsg": "Deutscher Bundestag",
+    "datum": "2026-11-25",
+    "url": "https://dserver.bundestag.de/btd/21/094/2109417.pdf",
+    "typ": "staat",
+    "kontext": "Auskunft der Bundesregierung auf Fragen von Abgeordneten"
    }
   ],
   "stimmen": [],
@@ -543,7 +581,35 @@
   ],
   "alt": "Karen (Kayin)",
   "vl": "Myanmar",
-  "vo": "Karen (Kayin)"
+  "vo": "Karen (Kayin)",
+  "rolle": {
+   "eu": {
+    "s": "r",
+    "a": "HX",
+    "t": "Die EU gibt 15 Millionen Euro für Geflohene aus Myanmar in neun Lagern an Thailands Grenze. Waffenlieferungen an Myanmar verbietet sie.",
+    "q": [
+     14,
+     15
+    ],
+    "m": [
+     [
+      "Nothilfe",
+      "Für ganz Myanmar gab die EU 2026 rund 58 Millionen Euro Nothilfe.",
+      [
+       16
+      ]
+     ]
+    ]
+   },
+   "de": {
+    "s": "r",
+    "a": "H",
+    "t": "Deutschland gab 2026 rund 12,8 Millionen Euro Hilfe für ganz Myanmar. Die Karen nennt die Bundesregierung dabei nicht eigens.",
+    "q": [
+     17
+    ]
+   }
+  }
  },
  "karte": {
   "id": "myanmar-karen",

@@ -503,7 +503,36 @@
   ],
   "alt": "Türkei und PKK",
   "vl": "Türkei",
-  "vo": "Konflikt mit der PKK"
+  "vo": "Konflikt mit der PKK",
+  "rolle": {
+   "eu": {
+    "s": "r",
+    "a": "X",
+    "t": "Die EU führt die PKK auf ihrer Liste terroristischer Organisationen.",
+    "q": [
+     10,
+     11,
+     6
+    ]
+   },
+   "de": {
+    "s": "r",
+    "a": "A",
+    "t": "Die PKK darf in Deutschland seit 1993 nicht tätig sein. Daran ändert der Friedensprozess laut Innenministerium vorerst nichts.",
+    "q": [
+     11
+    ],
+    "m": [
+     [
+      "Im Zusammenhang",
+      "In Deutschland darf sich die PKK seit 1993 nicht betätigen. Ein Gericht stufte sie 2010 zusätzlich als ausländische terroristische Vereinigung ein. Das Bundesinnenministerium sagte im August 2026, daran ändere der Friedensprozess vorerst nichts. Über das Verbot läuft ein Gerichtsverfahren.",
+      [
+       11
+      ]
+     ]
+    ]
+   }
+  }
  },
  "karte": {
   "id": "tuerkei-pkk",

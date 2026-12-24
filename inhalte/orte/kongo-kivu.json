@@ -156,7 +156,8 @@
        "q": [
         11
        ],
-       "kurz": null
+       "kurz": null,
+       "innen": 1
       }
      ],
      "anders": {
@@ -533,6 +534,24 @@
     "url": "https://www.un.org/en/about-us/un-charter/chapter-1",
     "typ": "un",
     "kontext": "Gründungsvertrag von 1945. Er nennt die Ziele der Vereinten Nationen, nicht diesen Ort."
+   },
+   {
+    "n": 16,
+    "titel": "EU Council extends sanctions concerning the DRC and adds Rwanda’s mining authority chief to the list",
+    "hrsg": "Informat",
+    "datum": "2026-12-15",
+    "url": "https://informat.ro/en/eu/eu-council-extends-sanctions-concerning-the-drc-and-adds-rwandas-mining-authority-chief-to-the-list-152448",
+    "typ": "medien",
+    "kontext": "Nachrichtenseite über einen Beschluss der EU-Staaten"
+   },
+   {
+    "n": 17,
+    "titel": "L’UE annonce plus de 81 millions d’euros d’aide humanitaire",
+    "hrsg": "EU-Vertretung in Burundi",
+    "datum": "2026-02-19",
+    "url": "https://www.eeas.europa.eu/delegations/burundi/lue-annonce-plus-de-81-millions-deuros-daide-humanitaire-alors-que-le-conflit-dans-lest-de-la_fr",
+    "typ": "staat",
+    "kontext": "Mitteilung der EU über eigene Hilfe"
    }
   ],
   "opfer": null,
@@ -843,7 +862,53 @@
   ],
   "alt": "Nord- und Südkivu",
   "vl": "DR Kongo",
-  "vo": "Nord- und Südkivu"
+  "vo": "Nord- und Südkivu",
+  "rolle": {
+   "eu": {
+    "s": "r",
+    "a": "XH",
+    "t": "Die EU verlängerte ihre Sanktionen bis Dezember 2027. Neu auf der Liste steht die Leiterin von Ruandas Bergbaubehörde.",
+    "q": [
+     16
+    ],
+    "m": [
+     [
+      "Nothilfe",
+      "Für den ganzen Kongo gab die EU 2026 rund 68 Millionen Euro Nothilfe.",
+      [
+       17
+      ]
+     ],
+     [
+      "Im Zusammenhang",
+      "Deutschland hat die Entwicklungszusammenarbeit mit Ruanda seit März 2025 eingeschränkt, wegen Ruandas völkerrechtswidrigem Vorgehen im Ostkongo. Zugleich plant es mit vier EU-Staaten ein Zentrum in Ruanda für abgelehnte Asylbewerber. Ruanda will das Abkommen nach eigenen Angaben im Januar 2027 unterschreiben.",
+      [
+       8,
+       9
+      ]
+     ]
+    ]
+   },
+   "de": {
+    "s": "r",
+    "a": "XF",
+    "t": "Deutschland schränkte 2025 die Zusammenarbeit mit Ruanda ein, wegen Ruandas Vorgehen im Ostkongo. Zugleich plant es dort ein Zentrum für abgelehnte Asylbewerber.",
+    "q": [
+     8,
+     9
+    ],
+    "m": [
+     [
+      "Im Zusammenhang",
+      "Deutschland hat die Entwicklungszusammenarbeit mit Ruanda seit März 2025 eingeschränkt, wegen Ruandas völkerrechtswidrigem Vorgehen im Ostkongo. Zugleich plant es mit vier EU-Staaten ein Zentrum in Ruanda für abgelehnte Asylbewerber. Ruanda will das Abkommen nach eigenen Angaben im Januar 2027 unterschreiben.",
+      [
+       8,
+       9
+      ]
+     ]
+    ]
+   }
+  }
  },
  "karte": {
   "id": "kongo-kivu",

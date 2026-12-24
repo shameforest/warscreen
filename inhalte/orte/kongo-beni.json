@@ -131,7 +131,8 @@
         12
        ],
        "kurz": null,
-       "ab": 2021
+       "ab": 2021,
+       "innen": 1
       }
      ],
      "anders": {
@@ -520,6 +521,24 @@
     "url": "https://www.un.org/en/about-us/un-charter/chapter-1",
     "typ": "un",
     "kontext": "Gründungsvertrag von 1945. Er nennt die Ziele der Vereinten Nationen, nicht diesen Ort."
+   },
+   {
+    "n": 14,
+    "titel": "EU sanctions ADF commander Mahmood Hassan over Kasese, Beni attacks",
+    "hrsg": "SoftPower News",
+    "datum": "2023-07-31",
+    "url": "https://softpower.ug/eu-sanctions-adf-commander-mahmood-hassan-over-kasese-beni-attacks/",
+    "typ": "medien",
+    "kontext": "Nachrichtenseite aus Uganda über einen Beschluss der EU"
+   },
+   {
+    "n": 15,
+    "titel": "L’UE annonce plus de 81 millions d’euros d’aide humanitaire",
+    "hrsg": "EU-Vertretung in Burundi",
+    "datum": "2026-02-19",
+    "url": "https://www.eeas.europa.eu/delegations/burundi/lue-annonce-plus-de-81-millions-deuros-daide-humanitaire-alors-que-le-conflit-dans-lest-de-la_fr",
+    "typ": "staat",
+    "kontext": "Mitteilung der EU über eigene Hilfe"
    }
   ],
   "opfer": null,
@@ -741,7 +760,43 @@
   ],
   "alt": "Beni und Lubero",
   "vl": "DR Kongo",
-  "vo": "Beni und Lubero"
+  "vo": "Beni und Lubero",
+  "rolle": {
+   "eu": {
+    "s": "r",
+    "a": "XH",
+    "t": "Die EU setzte 2023 einen Anführer der ADF auf ihre Sanktionsliste. Er soll Überfälle bei Beni geplant haben.",
+    "q": [
+     14
+    ],
+    "m": [
+     [
+      "Nothilfe",
+      "Für den ganzen Kongo gab die EU 2026 rund 68 Millionen Euro Nothilfe.",
+      [
+       15
+      ]
+     ]
+    ]
+   },
+   "de": {
+    "s": "r",
+    "a": "H",
+    "t": "Deutschland hilft in Beni einem Krankenhaus und einem Lager für Vertriebene. Ein Projekt nimmt frühere Kämpfer in Dörfer auf.",
+    "q": [
+     9
+    ],
+    "m": [
+     [
+      "Im Zusammenhang",
+      "Der Menschenrechtsbeauftragte der Bundesregierung, Lars Castellucci, besuchte Ende April 2026 Beni. Nach seinem Bericht hilft Deutschland dort über das Rote Kreuz dem Krankenhaus, über die UN einem Lager für Vertriebene und mit einem Projekt, das frühere Milizionäre in Dörfer aufnimmt.",
+      [
+       9
+      ]
+     ]
+    ]
+   }
+  }
  },
  "karte": {
   "id": "kongo-beni",

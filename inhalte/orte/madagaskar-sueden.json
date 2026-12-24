@@ -205,7 +205,9 @@
    "art": "einschätzung"
   },
   "stand_datum": "2026-12-23",
-  "deutschland": null,
+  "deutschland": {
+   "text": "Die EU bezahlt im Süden ein Programm für Landwirtschaft und Fischzucht. In Fort-Dauphin entstand daraus eine Schule für Fischzucht. [7] Deutschland bezahlt mit der EU ein Projekt, damit Bauern in Madagaskar besser mit dem Klimawandel zurechtkommen. [7]"
+  },
   "deutsch_lesen": [],
   "quellen": [
    {
@@ -261,6 +263,15 @@
     "url": "https://www.futurity.org/madagascar-drought-climate-change-3204382/",
     "typ": "forschung",
     "kontext": "Bericht über eine Studie zur Länge der Regenzeit."
+   },
+   {
+    "n": 7,
+    "titel": "L’Union européenne, l’Allemagne et la France s’engagent",
+    "hrsg": "GIZ",
+    "datum": "2025-12-17",
+    "url": "https://www.giz.de/de/regionen/afrika/madagaskar/news/lunion-europeenne-lallemagne-et-la-france-sengagent-pour-le",
+    "typ": "staat",
+    "kontext": "Mitteilung der staatlichen Entwicklungsgesellschaft"
    }
   ],
   "narrative": [],
@@ -302,7 +313,25 @@
   ],
   "alt": "Süden von Madagaskar",
   "vl": "Madagaskar",
-  "vo": "Süden"
+  "vo": "Süden",
+  "rolle": {
+   "eu": {
+    "s": "r",
+    "a": "GH",
+    "t": "Die EU bezahlt im Süden ein Programm für Landwirtschaft und Fischzucht. In Fort-Dauphin entstand daraus eine Schule für Fischzucht.",
+    "q": [
+     7
+    ]
+   },
+   "de": {
+    "s": "r",
+    "a": "G",
+    "t": "Deutschland bezahlt mit der EU ein Projekt, damit Bauern in Madagaskar besser mit dem Klimawandel zurechtkommen.",
+    "q": [
+     7
+    ]
+   }
+  }
  },
  "karte": {
   "id": "madagaskar-sueden",

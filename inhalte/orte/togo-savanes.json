@@ -39,7 +39,8 @@
        "q": [
         5
        ],
-       "kurz": null
+       "kurz": null,
+       "innen": 1
       },
       {
        "wer": "Europäische Union",
@@ -647,7 +648,48 @@
   ],
   "alt": "Savanes",
   "vl": "Togo",
-  "vo": "Savanes"
+  "vo": "Savanes",
+  "rolle": {
+   "eu": {
+    "s": "r",
+    "a": "G",
+    "t": "Die EU bezahlt ein Programm gegen Streit um Land. Junge Leute und Frauen sollen leichter Felder bekommen.",
+    "q": [
+     1
+    ],
+    "m": [
+     [
+      "Im Zusammenhang",
+      "Togo war von 1884 bis 1914 deutsche Kolonie. Seit 2023 bezahlte das Auswärtige Amt zusammen mit den USA ein Programm, das Gewalt im Norden von Togo, Benin und Ghana vorbeugen soll. Geplant war es bis April 2026. Was danach kommt, konnten wir nicht klären. Die EU bezahlt das neue Programm in Dapaong.",
+      [
+       1,
+       9,
+       10
+      ]
+     ]
+    ]
+   },
+   "de": {
+    "s": "r",
+    "a": "G",
+    "t": "Togo war bis 1914 deutsche Kolonie. Deutschland bezahlte seit 2023 mit den USA ein Programm, das Gewalt im Norden vorbeugen soll.",
+    "q": [
+     10,
+     9
+    ],
+    "m": [
+     [
+      "Im Zusammenhang",
+      "Togo war von 1884 bis 1914 deutsche Kolonie. Seit 2023 bezahlte das Auswärtige Amt zusammen mit den USA ein Programm, das Gewalt im Norden von Togo, Benin und Ghana vorbeugen soll. Geplant war es bis April 2026. Was danach kommt, konnten wir nicht klären. Die EU bezahlt das neue Programm in Dapaong.",
+      [
+       1,
+       9,
+       10
+      ]
+     ]
+    ]
+   }
+  }
  },
  "karte": {
   "id": "togo-savanes",

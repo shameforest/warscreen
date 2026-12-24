@@ -409,7 +409,25 @@
   ],
   "alt": "Fluten an Ecuadors Küste",
   "vl": "Ecuador",
-  "vo": "Fluten an der Küste"
+  "vo": "Fluten an der Küste",
+  "rolle": {
+   "eu": {
+    "s": "r",
+    "a": "H",
+    "t": "Die EU gab 1,2 Millionen Euro für Essen, sauberes Wasser und Hygiene.",
+    "q": [
+     3
+    ]
+   },
+   "de": {
+    "s": "r",
+    "a": "H",
+    "t": "Ecuador bestätigte Hilfe aus Deutschland. Einzelheiten nennt der Bericht nicht.",
+    "q": [
+     2
+    ]
+   }
+  }
  },
  "karte": {
   "id": "ecuador-kueste",

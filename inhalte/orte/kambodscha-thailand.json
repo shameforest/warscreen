@@ -139,7 +139,8 @@
         6
        ],
        "kurz": "Licadho",
-       "ab": 2026
+       "ab": 2026,
+       "innen": 1
       },
       {
        "wer": "Europäische Union",
@@ -176,7 +177,8 @@
         10
        ],
        "kurz": null,
-       "ab": 2025
+       "ab": 2025,
+       "innen": 1
       },
       {
        "wer": "Europäische Union",
@@ -795,7 +797,44 @@
   ],
   "alt": "Grenzgebiet Kambodscha/Thailand",
   "vl": "Kambodscha und Thailand",
-  "vo": "Grenzgebiet"
+  "vo": "Grenzgebiet",
+  "rolle": {
+   "eu": {
+    "s": "r",
+    "a": "GA",
+    "t": "Die EU gibt drei Millionen Euro, damit in beiden Ländern Minen geräumt werden und Vertrauen wächst.",
+    "q": [
+     9
+    ],
+    "m": [
+     [
+      "Im Zusammenhang",
+      "Die EU gibt drei Millionen Euro für Minenräumung und Vertrauensbildung in beiden Ländern. In der Schlichtung über die Seegrenze sitzt der Deutsche Rüdiger Wolfrum, den Thailand benannt hat. Eine eigene Vermittlung der Bundesregierung ließ sich nicht finden.",
+      [
+       4,
+       9
+      ]
+     ]
+    ]
+   },
+   "de": {
+    "s": "k",
+    "z": "In der Schlichtung über die Seegrenze sitzt der Deutsche Rüdiger Wolfrum. Thailand hat ihn benannt, nicht die Bundesregierung.",
+    "q": [
+     4
+    ],
+    "m": [
+     [
+      "Im Zusammenhang",
+      "Die EU gibt drei Millionen Euro für Minenräumung und Vertrauensbildung in beiden Ländern. In der Schlichtung über die Seegrenze sitzt der Deutsche Rüdiger Wolfrum, den Thailand benannt hat. Eine eigene Vermittlung der Bundesregierung ließ sich nicht finden.",
+      [
+       4,
+       9
+      ]
+     ]
+    ]
+   }
+  }
  },
  "karte": {
   "id": "kambodscha-thailand",

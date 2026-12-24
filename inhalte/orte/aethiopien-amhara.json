@@ -113,7 +113,8 @@
        "q": [
         8
        ],
-       "kurz": null
+       "kurz": null,
+       "innen": 1
       }
      ],
      "anders": {
@@ -791,7 +792,45 @@
   ],
   "alt": "Amhara",
   "vl": "Äthiopien",
-  "vo": "Amhara"
+  "vo": "Amhara",
+  "rolle": {
+   "eu": {
+    "s": "r",
+    "a": "G",
+    "t": "Die EU zahlt seit April 2026 wieder Geld direkt an die Regierung. Wegen des Krieges in Tigray hatte sie das gestoppt.",
+    "q": [
+     10
+    ],
+    "m": [
+     [
+      "Im Zusammenhang",
+      "Deutschland sagte Äthiopien im Dezember 2025 rund 206 Millionen Euro zu, davon 100 Millionen direkt für den Staatshaushalt. Die EU kündigte im April 2026 an, ihre Haushaltshilfe wieder aufzunehmen. Human Rights Watch kritisiert das: Übergriffe, auch in Amhara, seien weitergegangen und kaum aufgearbeitet worden.",
+      [
+       9,
+       10
+      ]
+     ]
+    ]
+   },
+   "de": {
+    "s": "r",
+    "a": "G",
+    "t": "Deutschland sagte Äthiopien im Dezember 2025 rund 206 Millionen Euro zu. Davon gehen 100 Millionen direkt in den Staatshaushalt.",
+    "q": [
+     9
+    ],
+    "m": [
+     [
+      "Im Zusammenhang",
+      "Deutschland sagte Äthiopien im Dezember 2025 rund 206 Millionen Euro zu, davon 100 Millionen direkt für den Staatshaushalt. Die EU kündigte im April 2026 an, ihre Haushaltshilfe wieder aufzunehmen. Human Rights Watch kritisiert das: Übergriffe, auch in Amhara, seien weitergegangen und kaum aufgearbeitet worden.",
+      [
+       9,
+       10
+      ]
+     ]
+    ]
+   }
+  }
  },
  "karte": {
   "id": "aethiopien-amhara",

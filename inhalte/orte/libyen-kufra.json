@@ -52,7 +52,8 @@
        "q": [
         7
        ],
-       "kurz": null
+       "kurz": null,
+       "innen": 1
       }
      ],
      "anders": {
@@ -163,7 +164,8 @@
        "q": [
         10
        ],
-       "kurz": null
+       "kurz": null,
+       "innen": 1
       }
      ],
      "anders": {
@@ -717,7 +719,47 @@
   ],
   "alt": "Kufra",
   "vl": "Libyen",
-  "vo": "Kufra"
+  "vo": "Kufra",
+  "rolle": {
+   "eu": {
+    "a": "FGH",
+    "t": "Die EU arbeitet mit den Behörden der Familie Haftar zusammen, um Migration zu begrenzen. Im Oktober genehmigte sie dafür weitere 25 Millionen Euro.",
+    "q": [
+     10
+    ],
+    "m": [
+     [
+      "Hilfe vor Ort",
+      "Die EU bezahlt in Kufra ärztliche Hilfe mit, etwa gegen Tuberkulose.",
+      [
+       5
+      ]
+     ],
+     [
+      "Im Zusammenhang",
+      "Die EU bezahlt in Kufra ärztliche Hilfe mit, etwa gegen Tuberkulose. Gleichzeitig arbeitet sie mit den Behörden der Familie Haftar zusammen, um Migration zu begrenzen. Im Oktober genehmigte sie dafür weitere 25 Millionen Euro. Eine eigene deutsche Rolle in Kufra fanden wir nicht.",
+      [
+       5,
+       10
+      ]
+     ]
+    ],
+    "s": "r"
+   },
+   "de": {
+    "s": "k",
+    "m": [
+     [
+      "Im Zusammenhang",
+      "Die EU bezahlt in Kufra ärztliche Hilfe mit, etwa gegen Tuberkulose. Gleichzeitig arbeitet sie mit den Behörden der Familie Haftar zusammen, um Migration zu begrenzen. Im Oktober genehmigte sie dafür weitere 25 Millionen Euro. Eine eigene deutsche Rolle in Kufra fanden wir nicht.",
+      [
+       5,
+       10
+      ]
+     ]
+    ]
+   }
+  }
  },
  "karte": {
   "id": "libyen-kufra",

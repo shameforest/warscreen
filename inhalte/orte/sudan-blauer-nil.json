@@ -590,6 +590,24 @@
     "url": "https://dserver.bundestag.de/btd/21/088/2108849.pdf",
     "typ": "staat",
     "kontext": "Antwort der Bundesregierung auf Fragen der Fraktion Die Linke. Der Vorspann gibt die Sicht der Fragenden wieder."
+   },
+   {
+    "n": 20,
+    "titel": "EU response to the crisis in Sudan",
+    "hrsg": "Rat der Europäischen Union",
+    "datum": "2026-07-24",
+    "url": "https://www.consilium.europa.eu/en/policies/sudan/",
+    "typ": "staat",
+    "kontext": "Übersicht der EU über eigene Hilfe und Sanktionen"
+   },
+   {
+    "n": 21,
+    "titel": "EU and Member States pledge over €812 million in response to crisis in Sudan",
+    "hrsg": "Europäische Kommission",
+    "datum": "2026-04-15",
+    "url": "https://civil-protection-humanitarian-aid.ec.europa.eu/news-stories/news/eu-and-member-states-pledge-over-eur812-million-response-crisis-sudan-2026-04-15_en",
+    "typ": "staat",
+    "kontext": "Mitteilung der EU über eigene Zusagen"
    }
   ],
   "opfer": {
@@ -869,7 +887,44 @@
   ],
   "alt": "Blauer Nil",
   "vl": "Sudan",
-  "vo": "Blauer Nil"
+  "vo": "Blauer Nil",
+  "rolle": {
+   "eu": {
+    "s": "r",
+    "a": "HX",
+    "t": "Die EU gab von 2023 bis 2026 rund 598 Millionen Euro Nothilfe für den ganzen Sudan. Den Blauen Nil nennt sie nicht eigens.",
+    "q": [
+     20
+    ],
+    "m": [
+     [
+      "Sanktionen",
+      "Gegen 13 Personen und 8 Organisationen im Sudan gelten Sanktionen der EU, dazu ein Verbot, Waffen zu liefern.",
+      [
+       20
+      ]
+     ]
+    ]
+   },
+   "de": {
+    "s": "r",
+    "a": "HD",
+    "t": "Deutschland teilte dem Sudan 2026 rund 42 Millionen Euro Nothilfe zu. Mit anderen lud es zu einer großen Hilfskonferenz nach Berlin ein.",
+    "q": [
+     10,
+     21
+    ],
+    "m": [
+     [
+      "Im Zusammenhang",
+      "Deutschland hat für 2026 aus seiner Sudan-Hilfe 42,3 Millionen Euro dem Sudan zugeteilt, 26,2 Millionen Äthiopien und 26,5 Millionen dem Südsudan (Stand September). Eine deutsche Stellungnahme zu den Vorwürfen gegen Äthiopien haben wir nicht gefunden.",
+      [
+       10
+      ]
+     ]
+    ]
+   }
+  }
  },
  "karte": {
   "id": "sudan-blauer-nil",

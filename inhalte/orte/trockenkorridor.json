@@ -229,7 +229,9 @@
    "art": "einschätzung"
   },
   "stand_datum": "2026-12-23",
-  "deutschland": null,
+  "deutschland": {
+   "text": "Die EU gab im Oktober 2026 eine weitere Million Euro für Guatemala und Honduras. Familien bekommen Bargeld für Essen und sauberes Wasser. [6] Eine eigene Rolle Deutschlands fanden wir nicht. Eigene Hilfe der Bundesregierung gegen die Dürre von 2026 war nicht zu finden."
+  },
   "deutsch_lesen": [],
   "quellen": [
    {
@@ -276,6 +278,15 @@
     "url": "https://www.wfp.org/news/el-nino-adds-new-hunger-hotspots-conflict-continues-drive-risk-famine-warn-fao-and-wfp",
     "typ": "un",
     "kontext": "Bericht zweier UN-Organisationen über Hunger weltweit."
+   },
+   {
+    "n": 6,
+    "titel": "EU gibt eine Million Euro für Dürrehilfe in Mittelamerika, zusammengefasst",
+    "hrsg": "Lovguiden",
+    "datum": "2026-10-13",
+    "url": "https://www.lovguiden.dk/en/det-offentlige/europa-kommissionen-press-corner/2026-10-13-eu-afsaetter-1-mio-euro-til-toerkeramte-i-mellemamerika-efter-el-nio",
+    "typ": "medien",
+    "kontext": "Dänische Seite, fasst eine Rede der zuständigen EU-Kommissarin automatisch zusammen"
    }
   ],
   "narrative": [],
@@ -306,7 +317,22 @@
   ],
   "alt": "Dürre im Trockenkorridor",
   "vl": "Guatemala und Honduras",
-  "vo": "Dürre im Trockenkorridor"
+  "vo": "Dürre im Trockenkorridor",
+  "rolle": {
+   "eu": {
+    "s": "r",
+    "a": "H",
+    "t": "Die EU gab im Oktober 2026 eine weitere Million Euro für Guatemala und Honduras. Familien bekommen Bargeld für Essen und sauberes Wasser.",
+    "q": [
+     6
+    ]
+   },
+   "de": {
+    "s": "k",
+    "z": "Eigene Hilfe der Bundesregierung gegen die Dürre von 2026 war nicht zu finden.",
+    "q": []
+   }
+  }
  },
  "karte": {
   "id": "trockenkorridor",

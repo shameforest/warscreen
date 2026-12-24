@@ -102,7 +102,8 @@
         4
        ],
        "kurz": "Frauennetzwerk",
-       "ab": 2026
+       "ab": 2026,
+       "innen": 1
       }
      ],
      "anders": null
@@ -464,6 +465,15 @@
     "url": "https://www.malaymail.com/news/world/2026/09/18/southern-thailands-insurgent-group-wants-power-not-just-peace-talks-even-with-malaysia-at-the-table/235625",
     "typ": "medien",
     "kontext": "Seltenes Interview der Agentur AFP mit dem Sprecher der BRN-Verhandler."
+   },
+   {
+    "n": 12,
+    "titel": "Inclusive peacebuilding in Thailand’s southern border provinces",
+    "hrsg": "Minority Rights Group",
+    "datum": "2022-02-14",
+    "url": "https://minorityrights.org/programmes/inclusive-peacebuilding-in-thailands-southern-border-province/",
+    "typ": "ngo",
+    "kontext": "Menschenrechtsorganisation über ihr Projekt mit Geld der EU"
    }
   ],
   "opfer": null,
@@ -665,7 +675,34 @@
   ],
   "alt": "Pattani, Yala, Narathiwat",
   "vl": "Thailand",
-  "vo": "Pattani, Yala, Narathiwat"
+  "vo": "Pattani, Yala, Narathiwat",
+  "rolle": {
+   "eu": {
+    "s": "r",
+    "a": "G",
+    "t": "Die EU bezahlte von 2022 bis Januar 2025 ein Projekt im Süden Thailands. Minderheiten sollten beim Frieden mitreden können.",
+    "q": [
+     12
+    ]
+   },
+   "de": {
+    "s": "r",
+    "a": "D",
+    "t": "Ein Forscher nennt Deutschland und die Schweiz führend bei der Unterstützung der Friedensgespräche. Ihren Ansatz hält er für zu gutgläubig.",
+    "q": [
+     10
+    ],
+    "m": [
+     [
+      "Im Zusammenhang",
+      "Ein unabhängiger Forscher nennt Deutschland und die Schweiz führend bei der internationalen Unterstützung der Friedensgespräche. Er hält deren Ansatz für zu gutgläubig, weil Treffen allein noch kein Vertrauen schaffen. Wie hoch der deutsche Beitrag ist, sagt er nicht.",
+      [
+       10
+      ]
+     ]
+    ]
+   }
+  }
  },
  "karte": {
   "id": "thailand-sued",

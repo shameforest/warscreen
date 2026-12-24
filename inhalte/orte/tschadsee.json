@@ -630,7 +630,37 @@
   ],
   "alt": "Tschadsee",
   "vl": "Tschad",
-  "vo": "Tschadsee"
+  "vo": "Tschadsee",
+  "rolle": {
+   "eu": {
+    "s": "r",
+    "a": "GM",
+    "t": "Die EU unterstützt die gemeinsame Truppe der Nachbarländer mit Geld, Drohnen, Booten und Ausbildung.",
+    "q": [
+     12
+    ]
+   },
+   "de": {
+    "s": "r",
+    "a": "G",
+    "t": "Deutschland bezahlt das Aufbauprogramm der Vereinten Nationen am Tschadsee mit. Zugleich kürzt es seine Hilfe.",
+    "q": [
+     11,
+     1
+    ],
+    "m": [
+     [
+      "Im Zusammenhang",
+      "Deutschland gehört zu den Geldgebern des UN-Aufbauprogramms am Tschadsee und bezahlt mit anderen die Sicherheitsberatung für Helfer. Zugleich kürzt es seine Hilfe. Die deutsche Botschaft lud im November 2026 in N'Djamena zu einer Debatte über Klima und Sicherheit am See ein.",
+      [
+       1,
+       3,
+       11
+      ]
+     ]
+    ]
+   }
+  }
  },
  "karte": {
   "id": "tschadsee",

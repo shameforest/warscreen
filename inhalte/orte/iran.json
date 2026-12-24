@@ -1137,6 +1137,24 @@
     "url": "https://www.euronews.com/2026/03/10/what-role-does-the-us-base-in-germanys-ramstein-play-in-iran-war",
     "typ": "medien",
     "kontext": "Bericht über den Stützpunkt und die Haltung der Bundesregierung."
+   },
+   {
+    "n": 39,
+    "titel": "The EU imposes sanctions on Iran over the closure of the Strait of Hormuz",
+    "hrsg": "EUnews",
+    "datum": "2026-06-08",
+    "url": "https://www.eunews.it/en/2026/06/08/the-eu-imposes-sanctions-on-iran-over-the-closure-of-the-strait-of-hormuz-kallas-this-is-the-first-time-and-we-will-do-it-again-if-necessary/",
+    "typ": "medien",
+    "kontext": "Nachrichtenseite zur EU aus Italien"
+   },
+   {
+    "n": 40,
+    "titel": "Sanctions against Iran",
+    "hrsg": "Rat der Europäischen Union",
+    "datum": "2026",
+    "url": "https://www.consilium.europa.eu/en/policies/sanctions-against-iran",
+    "typ": "staat",
+    "kontext": "Übersicht der EU über ihre Sanktionen"
    }
   ],
   "zuletzt": [
@@ -1204,7 +1222,37 @@
     "offen": "Ob es ein Abkommen gibt. Der Iran verlangt ein Ende des Krieges, der Sanktionen und der Seeblockade. Die USA lehnten das im November ab."
    }
   ],
-  "vl": "Iran"
+  "vl": "Iran",
+  "rolle": {
+   "eu": {
+    "s": "r",
+    "a": "X",
+    "t": "Die EU verhängte im Juni 2026 Sanktionen, weil der Iran die Straße von Hormus sperrt. Die Revolutionsgarden stehen auf ihrer Terrorliste.",
+    "q": [
+     39,
+     40
+    ]
+   },
+   "de": {
+    "s": "r",
+    "a": "DA",
+    "t": "Die USA steuern Einsätze über ihren Stützpunkt in Ramstein. Deutschland lässt das zu und sagt, es sei nicht Teil des Krieges.",
+    "q": [
+     38
+    ],
+    "m": [
+     [
+      "Im Zusammenhang",
+      "Die Bundesregierung teilte im März die Ziele der USA und Israels, warnte aber vor einem langen Krieg. Im April bot sie Minenjagdboote für die Straße von Hormus an, aber erst nach dem Ende der Kämpfe. Im Dezember lud Außenminister Wadephul sieben Staaten nach Berlin ein. Er sagte, der Iran nehme dort den Welthandel in Geiselhaft.",
+      [
+       28,
+       30,
+       29
+      ]
+     ]
+    ]
+   }
+  }
  },
  "karte": {
   "id": "iran",

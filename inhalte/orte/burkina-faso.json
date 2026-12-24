@@ -698,7 +698,45 @@
     "offen": "Wie viele Menschen starben. Ein Bewohner sprach von etwa zehn, die Agentur EFE konnte das nicht bestätigen. Die Behörden äußerten sich nicht."
    }
   ],
-  "vl": "Burkina Faso"
+  "vl": "Burkina Faso",
+  "rolle": {
+   "eu": {
+    "s": "r",
+    "a": "H",
+    "t": "Die EU gibt 2026 zunächst 27,5 Millionen Euro Nothilfe. Sie bezahlt auch einen Hubschrauber, der Helfer in abgeschnittene Orte bringt.",
+    "q": [
+     9
+    ],
+    "m": [
+     [
+      "Im Zusammenhang",
+      "Deutschland gehört zu den neun EU-Staaten, die Ende 2026 von der EU-Kommission verlangten, wieder mit Burkina Faso, Mali und Niger zusammenzuarbeiten. Knapp 200 Millionen Euro sollen der Bevölkerung zugutekommen. Die burkinische Menschenrechtlerin Binta Sidibé-Gascon lehnt das ab. Für Nothilfe gibt die EU 2026 zunächst 27,5 Millionen Euro.",
+      [
+       7,
+       9
+      ]
+     ]
+    ]
+   },
+   "de": {
+    "s": "r",
+    "a": "D",
+    "t": "Deutschland verlangte Ende 2026 mit acht anderen EU-Staaten, wieder mit Burkina Faso, Mali und Niger zusammenzuarbeiten.",
+    "q": [
+     7
+    ],
+    "m": [
+     [
+      "Im Zusammenhang",
+      "Deutschland gehört zu den neun EU-Staaten, die Ende 2026 von der EU-Kommission verlangten, wieder mit Burkina Faso, Mali und Niger zusammenzuarbeiten. Knapp 200 Millionen Euro sollen der Bevölkerung zugutekommen. Die burkinische Menschenrechtlerin Binta Sidibé-Gascon lehnt das ab. Für Nothilfe gibt die EU 2026 zunächst 27,5 Millionen Euro.",
+      [
+       7,
+       9
+      ]
+     ]
+    ]
+   }
+  }
  },
  "karte": {
   "id": "burkina-faso",

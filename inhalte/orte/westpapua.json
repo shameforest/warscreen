@@ -114,7 +114,8 @@
         3
        ],
        "kurz": "Kirchen, Verwandte",
-       "ab": 2026
+       "ab": 2026,
+       "innen": 1
       }
      ],
      "anders": null
@@ -137,7 +138,8 @@
        "q": [
         7
        ],
-       "kurz": null
+       "kurz": null,
+       "innen": 1
       }
      ],
      "anders": null
@@ -704,7 +706,25 @@
   ],
   "alt": "Westpapua",
   "vl": "Indonesien",
-  "vo": "Westpapua"
+  "vo": "Westpapua",
+  "rolle": {
+   "eu": {
+    "s": "r",
+    "a": "L",
+    "t": "Das Parlament der EU stimmte 2026 einem Handelsabkommen mit Indonesien zu. Es äußerte zugleich Sorge über Gewalt in Westpapua.",
+    "q": [
+     9
+    ]
+   },
+   "de": {
+    "s": "r",
+    "a": "W",
+    "t": "Deutschland genehmigte 2013 den Verkauf von 103 Panzern an Indonesien. Dass sie in Westpapua eingesetzt wurden, fanden wir nicht belegt.",
+    "q": [
+     10
+    ]
+   }
+  }
  },
  "karte": {
   "id": "westpapua",

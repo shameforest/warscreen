@@ -125,7 +125,8 @@
         8,
         11
        ],
-       "kurz": null
+       "kurz": null,
+       "innen": 1
       },
       {
        "wer": "International Rescue Committee",
@@ -770,7 +771,35 @@
     "offen": "Ob der Rückzug so stattfand. Unabhängig bestätigt ist er nicht. Ruanda bestreitet, die Rebellen zu unterstützen."
    }
   ],
-  "vl": "Burundi"
+  "vl": "Burundi",
+  "rolle": {
+   "eu": {
+    "s": "r",
+    "a": "H",
+    "t": "Die EU gibt Geld an das Flüchtlingshilfswerk der Vereinten Nationen. Es versorgt Geflüchtete aus dem Kongo.",
+    "q": [
+     11,
+     13
+    ]
+   },
+   "de": {
+    "s": "r",
+    "a": "HD",
+    "t": "Deutschland sagte im Oktober 2026 Geld für Nothilfe zu: 500.000 Euro. Es waren die ersten politischen Gespräche seit 2011.",
+    "q": [
+     11
+    ],
+    "m": [
+     [
+      "Im Zusammenhang",
+      "Burundi gehörte bis zum Ersten Weltkrieg zur Kolonie Deutsch-Ostafrika. Im Oktober 2026 führte Staatsministerin Serap Güler dort nach eigenen Worten die ersten politischen Gespräche einer Bundesregierung seit 2011. Sie sagte 500.000 Euro für humanitäre Hilfe und Unterstützung für das Nationalmuseum zu.",
+      [
+       11
+      ]
+     ]
+    ]
+   }
+  }
  },
  "karte": {
   "id": "burundi",

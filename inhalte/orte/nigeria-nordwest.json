@@ -710,7 +710,35 @@
   ],
   "alt": "Nordwestnigeria",
   "vl": "Nigeria",
-  "vo": "Nordwesten"
+  "vo": "Nordwesten",
+  "rolle": {
+   "eu": {
+    "s": "r",
+    "a": "GM",
+    "t": "Die EU gibt Geld für Nigerias Armee: für Schutz vor Bomben und Drohnen und für Geräte für die Nacht. Waffen sind nicht dabei.",
+    "q": [
+     12
+    ]
+   },
+   "de": {
+    "s": "r",
+    "a": "D",
+    "t": "Deutschland unterstützt Treffen von Fachleuten. Es geht darum, Gewalt zu verhindern und Aussteigern zu helfen.",
+    "q": [
+     10
+    ],
+    "m": [
+     [
+      "Im Zusammenhang",
+      "Das Auswärtige Amt unterstützte im Oktober 2026 eine Fachtagung in Abuja mit dem Bonner Konfliktforschungsinstitut BICC. Der stellvertretende deutsche Botschafter sagte dort, das Lösegeld werde in den Städten ausgegeben, und Mittelsleute säßen überall in der Gesellschaft. Auch die UN-Befragung zu den Banden förderte das Amt mit.",
+      [
+       2,
+       10
+      ]
+     ]
+    ]
+   }
+  }
  },
  "karte": {
   "id": "nigeria-nordwest",

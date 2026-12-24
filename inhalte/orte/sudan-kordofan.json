@@ -131,7 +131,8 @@
        "q": [
         2
        ],
-       "kurz": null
+       "kurz": null,
+       "innen": 1
       }
      ],
      "anders": {
@@ -160,7 +161,8 @@
        "q": [
         2
        ],
-       "kurz": null
+       "kurz": null,
+       "innen": 1
       }
      ],
      "anders": null
@@ -612,6 +614,15 @@
     "url": "https://wtop.com/world/2026/12/ap-exclusive-sudan-paramilitary-chief-denies-personal-responsibility-for-atrocities-in-interview/",
     "typ": "medien",
     "kontext": "Seltene Reise nach Darfur; die RSF begleitete das Team, beim Gespräch mit Zeugen war sie nicht dabei."
+   },
+   {
+    "n": 21,
+    "titel": "EU response to the crisis in Sudan",
+    "hrsg": "Rat der Europäischen Union",
+    "datum": "2026-07-24",
+    "url": "https://www.consilium.europa.eu/en/policies/sudan/",
+    "typ": "staat",
+    "kontext": "Übersicht der EU über eigene Hilfe und Sanktionen"
    }
   ],
   "opfer": {
@@ -885,7 +896,43 @@
   ],
   "alt": "Kordofan und Nuba-Berge",
   "vl": "Sudan",
-  "vo": "Kordofan und Nuba-Berge"
+  "vo": "Kordofan und Nuba-Berge",
+  "rolle": {
+   "eu": {
+    "s": "r",
+    "a": "XH",
+    "t": "Die EU verhängte Sanktionen gegen 13 Personen und 8 Organisationen. Waffen dürfen nicht geliefert werden, und seit Juli 2026 ist der Handel mit Gold verboten.",
+    "q": [
+     21
+    ],
+    "m": [
+     [
+      "Im Zusammenhang",
+      "Aus Kordofan und Darfur kommt Gummiarabikum, ein Baumharz für Cola und Süßigkeiten. Zwei der vier wichtigsten Importeure in Europa sind laut der Organisation Pax deutsche Firmen. Die RSF nimmt Bauern Ernten ab und kassiert an Transporten, auch die Armee dürfte laut einer Forscherin verdienen. Die EU-Sanktionen von 2026 erwähnen das Harz nicht.",
+      [
+       10
+      ]
+     ]
+    ]
+   },
+   "de": {
+    "s": "r",
+    "a": "L",
+    "t": "Aus Kordofan kommt ein Harz für Cola und Süßigkeiten. Zwei der vier wichtigsten Käufer in Europa sind laut der Organisation Pax deutsche Firmen.",
+    "q": [
+     10
+    ],
+    "m": [
+     [
+      "Im Zusammenhang",
+      "Aus Kordofan und Darfur kommt Gummiarabikum, ein Baumharz für Cola und Süßigkeiten. Zwei der vier wichtigsten Importeure in Europa sind laut der Organisation Pax deutsche Firmen. Die RSF nimmt Bauern Ernten ab und kassiert an Transporten, auch die Armee dürfte laut einer Forscherin verdienen. Die EU-Sanktionen von 2026 erwähnen das Harz nicht.",
+      [
+       10
+      ]
+     ]
+    ]
+   }
+  }
  },
  "karte": {
   "id": "sudan-kordofan",

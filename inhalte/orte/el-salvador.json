@@ -95,7 +95,8 @@
         4,
         12
        ],
-       "kurz": null
+       "kurz": null,
+       "innen": 1
       }
      ],
      "anders": null
@@ -120,7 +121,8 @@
         7,
         8
        ],
-       "kurz": null
+       "kurz": null,
+       "innen": 1
       }
      ],
      "anders": null
@@ -491,6 +493,15 @@
     "url": "https://www.wlrn.org/americas/2025-07-14/how-el-salvador-is-reaping-rewards-from-trumps-deportation-agenda",
     "typ": "medien",
     "kontext": "Große amerikanische Zeitung mit eigener Recherche. Sie berichtet kritisch über Trump und Bukele, nennt aber auch deren Antworten."
+   },
+   {
+    "n": 13,
+    "titel": "Antwort der Bundesregierung, Drucksache 21/3859",
+    "hrsg": "Deutscher Bundestag",
+    "datum": "2026-01-28",
+    "url": "https://dserver.bundestag.de/btd/21/038/2103859.pdf",
+    "typ": "staat",
+    "kontext": "Auskunft der Bundesregierung auf Fragen von Abgeordneten"
    }
   ],
   "opfer": null,
@@ -703,7 +714,43 @@
     "offen": "Das Urteil steht noch aus."
    }
   ],
-  "vl": "El Salvador"
+  "vl": "El Salvador",
+  "rolle": {
+   "eu": {
+    "s": "r",
+    "a": "LGD",
+    "t": "Die EU arbeitet mit El Salvador bei Handel, Entwicklung und gegen Drogenschmuggel zusammen. Im Februar 2026 sprachen beide auch über den Rechtsstaat.",
+    "q": [
+     10
+    ],
+    "m": [
+     [
+      "Im Zusammenhang",
+      "Die EU sprach im Februar 2026 in Brüssel mit El Salvador über engere Zusammenarbeit gegen organisierte Kriminalität und über den Rechtsstaat. Der Handelsteil des Abkommens mit Zentralamerika gilt für das Land seit 2013.",
+      [
+       10
+      ]
+     ]
+    ]
+   },
+   "de": {
+    "s": "r",
+    "a": "G",
+    "t": "Deutschland bezahlt Projekte der Heinrich-Böll-Stiftung für Menschenrechte und Demokratie. Eine eigene Haltung zum Ausnahmezustand fanden wir nicht.",
+    "q": [
+     13
+    ],
+    "m": [
+     [
+      "Im Zusammenhang",
+      "Die EU sprach im Februar 2026 in Brüssel mit El Salvador über engere Zusammenarbeit gegen organisierte Kriminalität und über den Rechtsstaat. Der Handelsteil des Abkommens mit Zentralamerika gilt für das Land seit 2013.",
+      [
+       10
+      ]
+     ]
+    ]
+   }
+  }
  },
  "karte": {
   "id": "el-salvador",

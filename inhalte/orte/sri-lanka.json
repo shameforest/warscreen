@@ -678,7 +678,48 @@
   ],
   "alt": "Chemmani und die Verschwundenen",
   "vl": "Sri Lanka",
-  "vo": "Chemmani und die Verschwundenen"
+  "vo": "Chemmani und die Verschwundenen",
+  "rolle": {
+   "eu": {
+    "s": "r",
+    "a": "L",
+    "t": "Sri Lanka darf viele Waren billiger in die EU verkaufen. Dafür verlangt die EU, dass es Menschenrechte achtet.",
+    "q": [
+     10
+    ],
+    "m": [
+     [
+      "Im Zusammenhang",
+      "Deutschland gab bei der UN-Resolution zu Sri Lanka laut Human Rights Watch um 2022 seine führende Rolle ab, stellte die Fassung von 2025 aber mit vor. Die EU erlässt Sri Lanka Zölle und verlangt dafür, dass 27 Abkommen etwa zu Menschenrechten gelten. Ihr Prüfbericht von 2026 sieht Fortschritte, nennt die Umsetzung aber langsam und ungleich.",
+      [
+       9,
+       10,
+       11
+      ]
+     ]
+    ]
+   },
+   "de": {
+    "s": "r",
+    "a": "D",
+    "t": "Deutschland brachte 2025 mit anderen Staaten eine Resolution der Vereinten Nationen zu Sri Lanka ein. Seine führende Rolle hatte es um 2022 abgegeben.",
+    "q": [
+     9,
+     11
+    ],
+    "m": [
+     [
+      "Im Zusammenhang",
+      "Deutschland gab bei der UN-Resolution zu Sri Lanka laut Human Rights Watch um 2022 seine führende Rolle ab, stellte die Fassung von 2025 aber mit vor. Die EU erlässt Sri Lanka Zölle und verlangt dafür, dass 27 Abkommen etwa zu Menschenrechten gelten. Ihr Prüfbericht von 2026 sieht Fortschritte, nennt die Umsetzung aber langsam und ungleich.",
+      [
+       9,
+       10,
+       11
+      ]
+     ]
+    ]
+   }
+  }
  },
  "karte": {
   "id": "sri-lanka",

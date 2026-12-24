@@ -54,7 +54,8 @@
         9
        ],
        "kurz": null,
-       "ab": 2024
+       "ab": 2024,
+       "innen": 1
       },
       {
        "wer": "Deutschland",
@@ -119,7 +120,8 @@
         6,
         3
        ],
-       "kurz": null
+       "kurz": null,
+       "innen": 1
       }
      ],
      "anders": null
@@ -532,6 +534,15 @@
     "url": "https://www.un.org/en/about-us/un-charter/chapter-1",
     "typ": "un",
     "kontext": "Gründungsvertrag von 1945. Er nennt die Ziele der Vereinten Nationen, nicht diesen Ort."
+   },
+   {
+    "n": 12,
+    "titel": "European Union commemorates Yazidi victims and renews its call for justice",
+    "hrsg": "EU-Vertretung im Irak",
+    "datum": "2025-08-03",
+    "url": "https://www.eeas.europa.eu/delegations/iraq/european-union-commemorates-yazidi-victims-and-renews-its-call-justice_en",
+    "typ": "staat",
+    "kontext": "Erklärung der EU zum Jahrestag"
    }
   ],
   "opfer": null,
@@ -754,7 +765,35 @@
   ],
   "alt": "Sindschar",
   "vl": "Irak",
-  "vo": "Sindschar"
+  "vo": "Sindschar",
+  "rolle": {
+   "eu": {
+    "s": "r",
+    "a": "D",
+    "t": "Die EU ruft die Regierungen in Bagdad und Kurdistan auf, ihr Abkommen für Sindschar umzusetzen.",
+    "q": [
+     12
+    ]
+   },
+   "de": {
+    "s": "r",
+    "a": "FD",
+    "t": "Deutschland nahm mehr als tausend Frauen zur Behandlung auf. Der Bundestag nennt die Taten Völkermord. Zugleich wurde auch in den Irak abgeschoben.",
+    "q": [
+     9,
+     8
+    ],
+    "m": [
+     [
+      "Im Zusammenhang",
+      "Der Bundestag erkannte die Verbrechen im Januar 2023 als Völkermord an. Nach Angaben eines geladenen Anwalts begannen im selben Jahr Abschiebungen in den Irak, auch von Jesiden. Im Februar 2026 hörte der Innenausschuss Fachleute zu einem Bleiberecht an. Eine Entscheidung darüber fanden wir nicht.",
+      [
+       8
+      ]
+     ]
+    ]
+   }
+  }
  },
  "karte": {
   "id": "irak-sindschar",

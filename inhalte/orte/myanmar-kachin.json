@@ -82,7 +82,8 @@
         3
        ],
        "kurz": "Verbündete Gruppen",
-       "ab": 2024
+       "ab": 2024,
+       "innen": 1
       },
       {
        "wer": "Käufer in China",
@@ -123,7 +124,8 @@
        "q": [
         1
        ],
-       "kurz": null
+       "kurz": null,
+       "innen": 1
       }
      ],
      "anders": null
@@ -511,6 +513,24 @@
     "url": "https://www.iseas.edu.sg/wp-content/uploads/2026/07/ISEAS-Perspective_2026_49.pdf",
     "typ": "forschung",
     "kontext": "Staatlich gefördertes Institut in Singapur; Autor arbeitet beim Institut ISP-Myanmar"
+   },
+   {
+    "n": 15,
+    "titel": "Sanctions against Myanmar",
+    "hrsg": "Rat der Europäischen Union",
+    "datum": "2026-04-27",
+    "url": "https://www.consilium.europa.eu/en/policies/sanctions-against-myanmar/",
+    "typ": "staat",
+    "kontext": "Übersicht der EU über ihre Sanktionen"
+   },
+   {
+    "n": 16,
+    "titel": "Myanmar/Burma",
+    "hrsg": "Europäische Kommission, Humanitäre Hilfe",
+    "datum": "2026-11-06",
+    "url": "https://civil-protection-humanitarian-aid.ec.europa.eu/where/asia-and-pacific/myanmarburma_en",
+    "typ": "staat",
+    "kontext": "Übersicht der EU über eigene Nothilfe"
    }
   ],
   "opfer": null,
@@ -682,7 +702,37 @@
   ],
   "alt": "Kachin",
   "vl": "Myanmar",
-  "vo": "Kachin"
+  "vo": "Kachin",
+  "rolle": {
+   "eu": {
+    "s": "r",
+    "a": "XH",
+    "t": "Die EU verbietet Waffenlieferungen an Myanmar. Ihre Sanktionen gegen die Armeeführung gelten bis April 2027. Für das ganze Land gab sie 2026 rund 58 Millionen Euro Nothilfe.",
+    "q": [
+     15,
+     16
+    ]
+   },
+   "de": {
+    "s": "r",
+    "a": "L",
+    "t": "Deutschland kaufte 2024 besonders viele Magnete und Legierungen aus China. Rohstoffe dafür kommen auch aus Minen in Kachin.",
+    "q": [
+     10,
+     9
+    ],
+    "m": [
+     [
+      "Im Zusammenhang",
+      "Laut Heinrich-Böll-Stiftung lag Deutschland 2024 beim Import von Magneten und Legierungen aus China an der Spitze. Die Bundesregierung berichtet von Vertreibung und Ausbeutung in Myanmars Minen, auch unter der KIO sei der Abbau kaum geregelt. Firmen verweist sie auf das Lieferkettengesetz.",
+      [
+       9,
+       10
+      ]
+     ]
+    ]
+   }
+  }
  },
  "karte": {
   "id": "myanmar-kachin",

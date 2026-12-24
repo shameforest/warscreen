@@ -660,7 +660,45 @@
   ],
   "alt": "Ostroute übers Rote Meer",
   "vl": "Dschibuti und Jemen",
-  "vo": "Fluchtroute übers Rote Meer"
+  "vo": "Fluchtroute übers Rote Meer",
+  "rolle": {
+   "eu": {
+    "s": "r",
+    "a": "MD",
+    "t": "Die EU hilft der Küstenwache im Jemen. Ab 2027 will sie mehr tun, auch gegen Waffenschmuggel.",
+    "q": [
+     8
+    ],
+    "m": [
+     [
+      "Im Zusammenhang",
+      "Deutschland bildete ab 2009 saudische Grenzschützer aus. Das Innenministerium gab 2023 an, das sei nach Berichten über Menschenrechtsverletzungen beendet worden. Im Grenzgebiet zum Jemen habe es keine Ausbildung gegeben. Heute sitzen Deutschland und die EU im Lenkungsausschuss einer Partnerschaft für die jemenitische Küstenwache.",
+      [
+       1,
+       9
+      ]
+     ]
+    ]
+   },
+   "de": {
+    "s": "r",
+    "a": "MD",
+    "t": "Deutschland schulte ab 2009 Grenzschützer Saudi-Arabiens. Das endete nach Berichten über Menschenrechtsverletzungen.",
+    "q": [
+     9
+    ],
+    "m": [
+     [
+      "Im Zusammenhang",
+      "Deutschland bildete ab 2009 saudische Grenzschützer aus. Das Innenministerium gab 2023 an, das sei nach Berichten über Menschenrechtsverletzungen beendet worden. Im Grenzgebiet zum Jemen habe es keine Ausbildung gegeben. Heute sitzen Deutschland und die EU im Lenkungsausschuss einer Partnerschaft für die jemenitische Küstenwache.",
+      [
+       1,
+       9
+      ]
+     ]
+    ]
+   }
+  }
  },
  "karte": {
   "id": "ostroute",

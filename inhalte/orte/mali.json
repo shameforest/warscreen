@@ -85,7 +85,8 @@
        "q": [
         3
        ],
-       "kurz": null
+       "kurz": null,
+       "innen": 1
       }
      ],
      "anders": {
@@ -115,7 +116,8 @@
        "q": [
         3
        ],
-       "kurz": null
+       "kurz": null,
+       "innen": 1
       },
       {
        "wer": "Ukraine",
@@ -729,7 +731,45 @@
     "offen": "Wer im Auto saß und ob russische Kämpfer beteiligt waren. Ein Amtsträger aus der Gegend sagt das."
    }
   ],
-  "vl": "Mali"
+  "vl": "Mali",
+  "rolle": {
+   "eu": {
+    "s": "r",
+    "a": "H",
+    "t": "Die EU-Kommission war 2026 der größte Geber von Nothilfe in Mali.",
+    "q": [
+     6
+    ],
+    "m": [
+     [
+      "Im Zusammenhang",
+      "Deutschland gab in Mali zwischen 2013 und 2023 mehr als fünf Milliarden Euro für Militär, Sicherheit und Entwicklung aus. Danach endete die militärische Zusammenarbeit weitgehend. Entwicklungshilfe läuft weiter, soll aber an der Regierung vorbeigehen. Bei der Nothilfe war Deutschland 2026 der zweitgrößte Geber nach der EU-Kommission.",
+      [
+       6,
+       10
+      ]
+     ]
+    ]
+   },
+   "de": {
+    "s": "r",
+    "a": "SGH",
+    "t": "Deutschland gab in Mali von 2013 bis 2023 mehr als fünf Milliarden Euro für Militär, Sicherheit und Entwicklung aus. Heute hilft es an der Regierung vorbei.",
+    "q": [
+     10
+    ],
+    "m": [
+     [
+      "Im Zusammenhang",
+      "Deutschland gab in Mali zwischen 2013 und 2023 mehr als fünf Milliarden Euro für Militär, Sicherheit und Entwicklung aus. Danach endete die militärische Zusammenarbeit weitgehend. Entwicklungshilfe läuft weiter, soll aber an der Regierung vorbeigehen. Bei der Nothilfe war Deutschland 2026 der zweitgrößte Geber nach der EU-Kommission.",
+      [
+       6,
+       10
+      ]
+     ]
+    ]
+   }
+  }
  },
  "karte": {
   "id": "mali",

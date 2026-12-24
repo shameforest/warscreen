@@ -230,7 +230,9 @@
    "art": "einschätzung"
   },
   "stand_datum": "2026-12-23",
-  "deutschland": null,
+  "deutschland": {
+   "text": "Die EU bot nach dem Beben vom August 2026 Satellitenbilder an, um bei der Suche nach Verschütteten zu helfen. [6] Eine eigene Rolle Deutschlands fanden wir nicht. Eine eigene Hilfe der Bundesregierung nach dem Beben war nicht zu finden."
+  },
   "deutsch_lesen": [],
   "quellen": [
    {
@@ -277,6 +279,15 @@
     "url": "https://www.gdacs.org/report.aspx?eventtype=EQ&eventid=1558059",
     "typ": "un",
     "kontext": "Automatische Einschätzung kurz nach dem Beben."
+   },
+   {
+    "n": 6,
+    "titel": "EU offers satellite support for Indonesia’s earthquake search and rescue",
+    "hrsg": "Caliber.Az",
+    "datum": "2026-08-15",
+    "url": "https://caliber.az/en/post/eu-offers-satellite-support-for-indonesia-s-earthquake-search-and-rescue",
+    "typ": "medien",
+    "kontext": "Nachrichtenseite aus Aserbaidschan, zitiert die Kommissionspräsidentin"
    }
   ],
   "narrative": [],
@@ -307,7 +318,22 @@
   ],
   "alt": "Flores nach dem Erdbeben",
   "vl": "Indonesien",
-  "vo": "Flores nach dem Erdbeben"
+  "vo": "Flores nach dem Erdbeben",
+  "rolle": {
+   "eu": {
+    "s": "r",
+    "a": "A",
+    "t": "Die EU bot nach dem Beben vom August 2026 Satellitenbilder an, um bei der Suche nach Verschütteten zu helfen.",
+    "q": [
+     6
+    ]
+   },
+   "de": {
+    "s": "k",
+    "z": "Eine eigene Hilfe der Bundesregierung nach dem Beben war nicht zu finden.",
+    "q": []
+   }
+  }
  },
  "karte": {
   "id": "indonesien-flores",

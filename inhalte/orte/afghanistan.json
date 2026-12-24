@@ -501,6 +501,15 @@
     "url": "https://www.cfr.org/backgrounder/taliban-afghanistan",
     "typ": "forschung",
     "kontext": "Forschungsinstitut in Amerika. Der Text wurde im Februar 2026 erneuert und sieht die Taliban kritisch."
+   },
+   {
+    "n": 13,
+    "titel": "European Union to provide EUR 20 million to support Afghanistan returnees",
+    "hrsg": "EU-Vertretung in Afghanistan",
+    "datum": "2026-06-21",
+    "url": "https://www.eeas.europa.eu/delegations/afghanistan/european-union-provide-eur-20-million-support-afghanistan-returnees_en",
+    "typ": "staat",
+    "kontext": "Mitteilung der EU über eigene Hilfe"
    }
   ],
   "opfer": null,
@@ -729,7 +738,34 @@
     "offen": "Was ihr vorgeworfen wird. Die Taliban antworteten nicht auf Anfragen."
    }
   ],
-  "vl": "Afghanistan"
+  "vl": "Afghanistan",
+  "rolle": {
+   "eu": {
+    "s": "r",
+    "a": "H",
+    "t": "Die EU gibt 20 Millionen Euro für Rückkehrer und Vertriebene in Afghanistan. Das Geld läuft über die UN-Organisation für Migration.",
+    "q": [
+     13
+    ]
+   },
+   "de": {
+    "s": "r",
+    "a": "DF",
+    "t": "Deutschland schiebt nach Afghanistan ab. Dafür arbeitet es mit Beamten zusammen, die von den Taliban entsandt sind.",
+    "q": [
+     8
+    ],
+    "m": [
+     [
+      "Im Zusammenhang",
+      "Deutschland schiebt selbst nach Afghanistan ab: 219 Menschen von Januar bis Oktober 2026. Zur Vorbereitung befragen afghanische Vertreter die Betroffenen, um Ersatzpapiere auszustellen. Zwei von den Taliban entsandte Konsularbeamte sind seit 2025 in Deutschland zugelassen.",
+      [
+       8
+      ]
+     ]
+    ]
+   }
+  }
  },
  "karte": {
   "id": "afghanistan",

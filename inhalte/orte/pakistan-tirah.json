@@ -41,7 +41,8 @@
         4
        ],
        "kurz": "Menschenrechtler",
-       "ab": 2026
+       "ab": 2026,
+       "innen": 1
       },
       {
        "wer": "Regierung der Provinz",
@@ -55,7 +56,8 @@
        ],
        "kurz": "Provinzregierung",
        "ab": 2025,
-       "bis": 2026
+       "bis": 2026,
+       "innen": 1
       }
      ],
      "anders": null
@@ -304,7 +306,9 @@
    ],
    "art": "einschätzung"
   },
-  "deutschland": null,
+  "deutschland": {
+   "text": "Die EU bezahlt mit Deutschland ein Projekt für bessere Verwaltung vor Ort. Es arbeitet auch im Bezirk Khyber, zu dem Tirah gehört. [15] Deutschland gibt bis Ende 2027 rund 15,9 Millionen Euro für bessere Verwaltung vor Ort. Das Projekt arbeitet auch im Bezirk Khyber, zu dem Tirah gehört. [15]"
+  },
   "deutsch_lesen": [
    {
     "medium": "taz",
@@ -449,6 +453,24 @@
     "url": "https://www.dawn.com/news/1980396",
     "typ": "medien",
     "kontext": "Große Zeitung aus Pakistan. Die Zahlen stammen von einem Friedensforschungsinstitut in Stockholm."
+   },
+   {
+    "n": 15,
+    "titel": "Participatory Local Governance",
+    "hrsg": "GIZ",
+    "datum": "2025-07",
+    "url": "https://www.giz.de/sites/default/files/media/pkb-document/2025-07/giz2025-en-participatory-local-governance.pdf",
+    "typ": "staat",
+    "kontext": "Beschreibung des Projekts durch die staatliche Entwicklungsgesellschaft"
+   },
+   {
+    "n": 16,
+    "titel": "EU commission pledges 126m euros for Pakistan, Iran, Afghanistan",
+    "hrsg": "Dawn",
+    "datum": "2026-01-22",
+    "url": "https://www.dawn.com/news/1968332",
+    "typ": "medien",
+    "kontext": "Tageszeitung aus Pakistan"
    }
   ],
   "opfer": null,
@@ -596,7 +618,34 @@
   ],
   "alt": "Tirah-Tal",
   "vl": "Pakistan",
-  "vo": "Tirah-Tal"
+  "vo": "Tirah-Tal",
+  "rolle": {
+   "eu": {
+    "s": "r",
+    "a": "G",
+    "t": "Die EU bezahlt mit Deutschland ein Projekt für bessere Verwaltung vor Ort. Es arbeitet auch im Bezirk Khyber, zu dem Tirah gehört.",
+    "q": [
+     15
+    ],
+    "m": [
+     [
+      "Nothilfe",
+      "Für Pakistan, Iran und Afghanistan zusammen plante die EU 2026 rund 126 Millionen Euro Nothilfe. Tirah wird in dem Bericht nicht genannt.",
+      [
+       16
+      ]
+     ]
+    ]
+   },
+   "de": {
+    "s": "r",
+    "a": "G",
+    "t": "Deutschland gibt bis Ende 2027 rund 15,9 Millionen Euro für bessere Verwaltung vor Ort. Das Projekt arbeitet auch im Bezirk Khyber, zu dem Tirah gehört.",
+    "q": [
+     15
+    ]
+   }
+  }
  },
  "karte": {
   "id": "pakistan-tirah",

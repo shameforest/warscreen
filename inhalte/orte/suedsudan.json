@@ -755,7 +755,46 @@
     "offen": "Es ist eine Prognose, festgestellt ist die Hungersnot noch nicht. Offen ist, ob Helfer rechtzeitig hinkommen."
    }
   ],
-  "vl": "Südsudan"
+  "vl": "Südsudan",
+  "rolle": {
+   "eu": {
+    "s": "r",
+    "a": "D",
+    "t": "Die EU kritisierte im Dezember 2026 mit Deutschland und anderen Gebern die neuen Regeln für Hilfsorganisationen.",
+    "q": [
+     10
+    ],
+    "m": [
+     [
+      "Im Zusammenhang",
+      "Der Bundestag verlängerte am 15. Oktober 2026 die deutsche Beteiligung an der UN-Mission UNMISS bis Ende Oktober 2027, mit höchstens 50 Soldatinnen und Soldaten. Am 21. Dezember kritisierte Deutschland mit anderen Gebern und der EU die neuen Auflagen für Hilfsorganisationen.",
+      [
+       9,
+       10
+      ]
+     ]
+    ]
+   },
+   "de": {
+    "s": "r",
+    "a": "SH",
+    "t": "Deutschland beteiligt sich mit höchstens 50 Soldaten an der UN-Truppe im Südsudan. Es bezahlt auch Nothilfe.",
+    "q": [
+     9,
+     10
+    ],
+    "m": [
+     [
+      "Im Zusammenhang",
+      "Der Bundestag verlängerte am 15. Oktober 2026 die deutsche Beteiligung an der UN-Mission UNMISS bis Ende Oktober 2027, mit höchstens 50 Soldatinnen und Soldaten. Am 21. Dezember kritisierte Deutschland mit anderen Gebern und der EU die neuen Auflagen für Hilfsorganisationen.",
+      [
+       9,
+       10
+      ]
+     ]
+    ]
+   }
+  }
  },
  "karte": {
   "id": "suedsudan",

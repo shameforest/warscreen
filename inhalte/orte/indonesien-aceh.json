@@ -205,7 +205,9 @@
    "art": "einschätzung"
   },
   "stand_datum": "2026-12-23",
-  "deutschland": null,
+  "deutschland": {
+   "text": "Eine eigene Rolle der EU fanden wir nicht. Eigene Hilfe der EU nach den Fluten war nicht zu finden. Indonesien nahm im Dezember 2025 laut einem Bürgermeister keine Hilfe fremder Regierungen an. [6] Eine eigene Rolle Deutschlands fanden wir nicht. Bundeskanzler Merz sprach im Dezember 2025 sein Beileid aus. Indonesien nahm damals laut einem Bürgermeister keine Hilfe fremder Regierungen an. [7] [6]"
+  },
   "deutsch_lesen": [],
   "quellen": [
    {
@@ -252,6 +254,24 @@
     "url": "https://www.worldweatherattribution.org/increasing-heavy-rainfall-and-extreme-flood-heights-in-a-warming-climate-threaten-densely-populated-regions-across-sri-lanka-and-the-malacca-strait/",
     "typ": "forschung",
     "kontext": "Forschungsgruppe, die den Einfluss der Erwärmung auf einzelne Wetterereignisse untersucht."
+   },
+   {
+    "n": 6,
+    "titel": "Outrage as govt blocks foreign disaster aid to Sumatra",
+    "hrsg": "The Jakarta Post",
+    "datum": "2025-12-19",
+    "url": "https://www.thejakartapost.com/indonesia/2025/12/20/outrage-as-govt-blocks-foreign-disaster-aid-to-sumatra",
+    "typ": "medien",
+    "kontext": "Tageszeitung aus Jakarta"
+   },
+   {
+    "n": 7,
+    "titel": "Kondolenztelegramm von Bundeskanzler Merz",
+    "hrsg": "Bundesregierung",
+    "datum": "2025-12-03",
+    "url": "https://www.bundesregierung.de/breg-de/aktuelles/kondolenztelegramm-von-bundeskanzler-merz-an-den-praesidenten-der-republik-indonesien-prabowo-subianto-2397382",
+    "typ": "staat",
+    "kontext": "Wortlaut des Schreibens"
    }
   ],
   "narrative": [],
@@ -288,7 +308,24 @@
   ],
   "alt": "Aceh nach den Fluten",
   "vl": "Indonesien",
-  "vo": "Aceh nach den Fluten"
+  "vo": "Aceh nach den Fluten",
+  "rolle": {
+   "eu": {
+    "s": "k",
+    "z": "Eigene Hilfe der EU nach den Fluten war nicht zu finden. Indonesien nahm im Dezember 2025 laut einem Bürgermeister keine Hilfe fremder Regierungen an.",
+    "q": [
+     6
+    ]
+   },
+   "de": {
+    "s": "k",
+    "z": "Bundeskanzler Merz sprach im Dezember 2025 sein Beileid aus. Indonesien nahm damals laut einem Bürgermeister keine Hilfe fremder Regierungen an.",
+    "q": [
+     7,
+     6
+    ]
+   }
+  }
  },
  "karte": {
   "id": "indonesien-aceh",

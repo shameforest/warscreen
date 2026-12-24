@@ -1268,7 +1268,52 @@
     ]
    }
   ],
-  "vl": "Ukraine"
+  "vl": "Ukraine",
+  "rolle": {
+   "eu": {
+    "a": "GWMX",
+    "t": "Die EU gibt der Ukraine einen Kredit über neunzig Milliarden Euro. Gegen Russland verhängt sie Sanktionen.",
+    "q": [
+     18,
+     34
+    ],
+    "m": [
+     [
+      "Waffen und Ausbildung",
+      "Von 2022 bis 2025 bezahlte sie Waffen und Ausrüstung für 6,4 Milliarden Euro. Rund 97.000 Soldaten hat sie ausgebildet.",
+      [
+       18,
+       34
+      ]
+     ]
+    ],
+    "s": "r"
+   },
+   "de": {
+    "a": "WGH",
+    "t": "Deutschland leistete seit Februar 2022 über 45,7 Milliarden Euro zivile Hilfe. Rund 57,8 Milliarden Euro militärische Hilfe sind geleistet oder für kommende Jahre bereitgestellt.",
+    "q": [
+     20
+    ],
+    "m": [
+     [
+      "Stand der Zahlen",
+      "Ende September 2026.",
+      [
+       20
+      ]
+     ],
+     [
+      "Sicherheit nach dem Krieg",
+      "Außenminister Wadephul sagt, Sicherheitsgarantien müssten militärisch abgesichert sein, die Bundeswehr werde Teil der Lösung sein.",
+      [
+       11
+      ]
+     ]
+    ],
+    "s": "r"
+   }
+  }
  },
  "karte": {
   "id": "ukraine",

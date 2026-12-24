@@ -625,7 +625,45 @@
   ],
   "alt": "Extrême-Nord",
   "vl": "Kamerun",
-  "vo": "Äußerster Norden"
+  "vo": "Äußerster Norden",
+  "rolle": {
+   "eu": {
+    "s": "r",
+    "a": "GM",
+    "t": "Die EU unterstützt die gemeinsame Truppe der Nachbarländer mit Geld, Drohnen, Booten und Ausbildung.",
+    "q": [
+     12
+    ],
+    "m": [
+     [
+      "Im Zusammenhang",
+      "Das Auswärtige Amt bezahlte in den vergangenen Jahren Lebensmittel für Vertriebene in Zamay. Weil Mittel gekürzt werden, droht diese Hilfe zu enden, schreibt die Caritas. Die EU bezahlte den Bericht der UN-Organisation für Migration über die jüngste Flucht aus Waza.",
+      [
+       1,
+       10
+      ]
+     ]
+    ]
+   },
+   "de": {
+    "s": "r",
+    "a": "H",
+    "t": "Deutschland bezahlte Lebensmittel für Vertriebene in Zamay. Weil Mittel gekürzt werden, droht diese Hilfe laut Caritas zu enden.",
+    "q": [
+     10
+    ],
+    "m": [
+     [
+      "Im Zusammenhang",
+      "Das Auswärtige Amt bezahlte in den vergangenen Jahren Lebensmittel für Vertriebene in Zamay. Weil Mittel gekürzt werden, droht diese Hilfe zu enden, schreibt die Caritas. Die EU bezahlte den Bericht der UN-Organisation für Migration über die jüngste Flucht aus Waza.",
+      [
+       1,
+       10
+      ]
+     ]
+    ]
+   }
+  }
  },
  "karte": {
   "id": "kamerun-nord",

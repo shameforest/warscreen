@@ -71,7 +71,8 @@
        "q": [
         1
        ],
-       "kurz": null
+       "kurz": null,
+       "innen": 1
       },
       {
        "wer": "Waffenschmuggler aus dem Norden",
@@ -104,7 +105,8 @@
        "q": [
         3
        ],
-       "kurz": null
+       "kurz": null,
+       "innen": 1
       }
      ],
      "anders": null
@@ -497,6 +499,15 @@
     "url": "https://www.pbs.org/newshour/world/us-and-mexico-pledge-ongoing-joint-security-efforts-during-dhs-secretary-mullin-visit",
     "typ": "medien",
     "kontext": "Große Nachrichtenagentur aus den Vereinigten Staaten. Der Bericht gibt vor allem die Worte der mexikanischen Regierung wieder."
+   },
+   {
+    "n": 14,
+    "titel": "Central America and Mexico",
+    "hrsg": "Europäische Kommission, Humanitäre Hilfe",
+    "datum": "2026-02-06",
+    "url": "https://civil-protection-humanitarian-aid.ec.europa.eu/where/latin-america-and-caribbean/central-america-and-mexico_en",
+    "typ": "staat",
+    "kontext": "Übersicht der EU über eigene Nothilfe"
    }
   ],
   "opfer": null,
@@ -727,7 +738,34 @@
   ],
   "alt": "Chiapas, Guerrero, Sinaloa",
   "vl": "Mexiko",
-  "vo": "Chiapas, Guerrero, Sinaloa"
+  "vo": "Chiapas, Guerrero, Sinaloa",
+  "rolle": {
+   "eu": {
+    "s": "r",
+    "a": "H",
+    "t": "Die EU plante 2026 elf Millionen Euro Nothilfe für Mittelamerika und Mexiko. Sie hilft auch Kindern und Familien, die Gewalt erleben.",
+    "q": [
+     14
+    ]
+   },
+   "de": {
+    "s": "r",
+    "a": "WD",
+    "t": "Rund 4.700 Gewehre von Heckler & Koch gelangten bis 2009 in Unruheprovinzen, für die es keine Erlaubnis gab. Ein deutsches Gericht verurteilte zwei Ex-Mitarbeiter.",
+    "q": [
+     11
+    ],
+    "m": [
+     [
+      "Im Zusammenhang",
+      "Von 2006 bis 2009 gelangten rund 4.700 Sturmgewehre samt Zubehör von Heckler & Koch in Unruheprovinzen, für die es keine Erlaubnis gab. Solche Waffen sollen 2014 in Guerrero bei der Entführung von Studenten benutzt worden sein. Der Bundesgerichtshof bestätigte die Urteile gegen zwei Ex-Mitarbeiter weitgehend.",
+      [
+       11
+      ]
+     ]
+    ]
+   }
+  }
  },
  "karte": {
   "id": "mexiko",

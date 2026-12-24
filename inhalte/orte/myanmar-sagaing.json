@@ -80,7 +80,8 @@
         8
        ],
        "kurz": "Verbündete Rebellen",
-       "ab": 2021
+       "ab": 2021,
+       "innen": 1
       },
       {
        "wer": "Menschen aus den Dörfern",
@@ -90,7 +91,8 @@
        "q": [
         8
        ],
-       "kurz": null
+       "kurz": null,
+       "innen": 1
       }
      ],
      "anders": null
@@ -482,6 +484,24 @@
     "url": "https://dserver.bundestag.de/btd/21/065/2106500.pdf",
     "typ": "staat",
     "kontext": "Die Bundesregierung beschreibt ihre eigene Hilfe. Es geht um Hilfe allgemein, nicht um diesen Ort."
+   },
+   {
+    "n": 15,
+    "titel": "Sanctions against Myanmar",
+    "hrsg": "Rat der Europäischen Union",
+    "datum": "2026-04-27",
+    "url": "https://www.consilium.europa.eu/en/policies/sanctions-against-myanmar/",
+    "typ": "staat",
+    "kontext": "Übersicht der EU über ihre Sanktionen"
+   },
+   {
+    "n": 16,
+    "titel": "Myanmar/Burma",
+    "hrsg": "Europäische Kommission, Humanitäre Hilfe",
+    "datum": "2026-11-06",
+    "url": "https://civil-protection-humanitarian-aid.ec.europa.eu/where/asia-and-pacific/myanmarburma_en",
+    "typ": "staat",
+    "kontext": "Übersicht der EU über eigene Nothilfe"
    }
   ],
   "opfer": null,
@@ -711,7 +731,35 @@
   ],
   "alt": "Sagaing und Magway",
   "vl": "Myanmar",
-  "vo": "Sagaing und Magway"
+  "vo": "Sagaing und Magway",
+  "rolle": {
+   "eu": {
+    "s": "r",
+    "a": "XH",
+    "t": "Die EU verbietet Waffenlieferungen an Myanmar. Ihre Sanktionen gegen die Armeeführung gelten bis April 2027. Für das ganze Land gab sie 2026 rund 58 Millionen Euro Nothilfe.",
+    "q": [
+     15,
+     16
+    ]
+   },
+   "de": {
+    "s": "r",
+    "a": "H",
+    "t": "Deutschland bezahlt Nothilfe für Myanmar. Örtliche Gruppen verteilen einen Teil davon.",
+    "q": [
+     10
+    ],
+    "m": [
+     [
+      "Im Zusammenhang",
+      "Die Bundesregierung sagt, über die Luftangriffe wisse sie nicht mehr, als öffentlich berichtet wird. Sie bezahlt humanitäre Hilfe in Myanmar, unter anderem über Malteser International, die Welthungerhilfe und das Deutsche Rote Kreuz.",
+      [
+       10
+      ]
+     ]
+    ]
+   }
+  }
  },
  "karte": {
   "id": "myanmar-sagaing",
