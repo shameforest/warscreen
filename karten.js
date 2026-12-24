@@ -2,7 +2,7 @@
    Aufbau jedes Bildes: oben Karte oder Foto, darunter die belegten Angaben mit Quelle und Stand.
    Ein eigener Kommentar steht immer außerhalb dieses Feldes und ist als solcher beschriftet. */
 const ADRESSE=(location.host+location.pathname.replace(/index\.html$/,'')).replace(/\/$/,''); /* immer die Adresse, unter der die Seite gerade läuft */
-const FARBE={grund:'#1c1c1c',flaeche:'#2a2a2a',land:'#4a4a4a',grenze:'#1c1c1c',tinte:'#ffffff',leise:'#c4c4c4',gelb:'#ffd21f',rot:'#ff7565',blau:'#85baff',schwarz:'#141414'};
+const FARBE={grund:'#0c1626',flaeche:'#18263b',land:'#22364f',grenze:'#0c1626',tinte:'#ffffff',leise:'#b3c0d1',gelb:'#ffd21f',rot:'#ff7565',blau:'#85baff',schwarz:'#141414'};
 /* oben, unten, rechts: Bereiche, die die App mit eigenen Knöpfen überdeckt */
 const FORMATE={
  story:{w:1080,h:1920,oben:250,unten:340,rechts:0},
